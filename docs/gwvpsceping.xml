@@ -6,7 +6,17 @@
     <description>Posts from x.com/gwvpsceping</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 28 Nov 2026 18:00:02 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 22:30:00 +0000</lastBuildDate>
+    <item>
+      <title>🇺🇸 YIN-NET 荫云美国双 ISP VPS 测评：GTT 网络、原生 IP，支持 ChatGPT 解锁！ YIN-N</title>
+      <link>https://x.com/gwvpsceping/status/2126805838207553585</link>
+      <description>&lt;p&gt;🇺🇸 YIN-NET 荫云美国双 ISP VPS 测评：GTT 网络、原生 IP，支持 ChatGPT 解锁！&lt;br/&gt;&lt;br/&gt;YIN-NET 荫云美国双 ISP VPS，提供 4 款月付套餐，1核1G 起，原价 $6/月起，使用站长永久 7 折优惠码后更划算。&lt;br/&gt;&lt;br/&gt;📦 套餐配置（月付）：&lt;br/&gt;- VPS ①：1核1G / 10GB / 100Mbps / 1TB流量，$6&lt;br/&gt;- VPS ②：2核2G / 20GB / 200Mbps / 2TB流量，$10&lt;br/&gt;- VPS ③：4核4G / 50GB / 300Mbps / 3TB流量，$18&lt;br/&gt;- VPS ④：8核8G / 100GB / 300Mbps / 5TB流量，$28&lt;br/&gt;&lt;br/&gt;🔍 美国 VPS 实测（VPS ①）：&lt;br/&gt;- CPU：Intel Xeon E5-2680 v4&lt;br/&gt;- Geekbench 5：单核 580，多核 561&lt;br/&gt;- 硬盘顺序读写：330 / 352 MB/s&lt;br/&gt;- IP：美国洛杉矶原生 IP，ASN AS3257（GTT）&lt;br/&gt;- TikTok、Disney+、Netflix、YouTube、Prime Video、ChatGPT 均解锁&lt;br/&gt;- Reddit 屏蔽，SMTP 25 端口出站阻断&lt;br/&gt;&lt;br/&gt;🌐 网络表现：&lt;br/&gt;- 三网回程均检测到 GTT → AS4837&lt;br/&gt;- 国内大部分节点 TCP 延迟约 150–230ms&lt;br/&gt;- 普通直连线路，非 CN2 GIA 精品线路&lt;br/&gt;&lt;br/&gt;⚠️ 注意：&lt;br/&gt;虽然产品名称包含双 ISP，但本次测试 IP 的 ASN 为 GTT，单个 IP 的检测无法独立验证双 ISP 接入情况。国内测速部分节点出现 ERROR，不能据此判断实际带宽上限。&lt;br/&gt;&lt;br/&gt;🎁 优惠信息：&lt;br/&gt;永久 7 折优惠码：gwvpsceping&lt;br/&gt;&lt;br/&gt;折后月付：&lt;br/&gt;- VPS ①：$4.2/月&lt;br/&gt;- VPS ②：$7/月&lt;br/&gt;- VPS ③：$12.6/月&lt;br/&gt;- VPS ④：$19.6/月&lt;br/&gt;&lt;br/&gt;官网及购买：https://www.yin-net.com/index.php?rp=/store/isp-vps&amp;amp;aff=1&lt;br/&gt;&lt;br/&gt;适合需要美国原生 IP、流媒体及 AI 服务解锁的用户，建议结合自身线路需求选择。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYOUOo5aIAAJ8eR.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;🇺🇸 YIN-NET 荫云美国双 ISP VPS 测评：GTT 网络、原生 IP，支持 ChatGPT 解锁！&lt;br/&gt;&lt;br/&gt;YIN-NET 荫云美国双 ISP VPS，提供 4 款月付套餐，1核1G 起，原价 $6/月起，使用站长永久 7 折优惠码后更划算。&lt;br/&gt;&lt;br/&gt;📦 套餐配置（月付）：&lt;br/&gt;- VPS ①：1核1G / 10GB / 100Mbps / 1TB流量，$6&lt;br/&gt;- VPS ②：2核2G / 20GB / 200Mbps / 2TB流量，$10&lt;br/&gt;- VPS ③：4核4G / 50GB / 300Mbps / 3TB流量，$18&lt;br/&gt;- VPS ④：8核8G / 100GB / 300Mbps / 5TB流量，$28&lt;br/&gt;&lt;br/&gt;🔍 美国 VPS 实测（VPS ①）：&lt;br/&gt;- CPU：Intel Xeon E5-2680 v4&lt;br/&gt;- Geekbench 5：单核 580，多核 561&lt;br/&gt;- 硬盘顺序读写：330 / 352 MB/s&lt;br/&gt;- IP：美国洛杉矶原生 IP，ASN AS3257（GTT）&lt;br/&gt;- TikTok、Disney+、Netflix、YouTube、Prime Video、ChatGPT 均解锁&lt;br/&gt;- Reddit 屏蔽，SMTP 25 端口出站阻断&lt;br/&gt;&lt;br/&gt;🌐 网络表现：&lt;br/&gt;- 三网回程均检测到 GTT → AS4837&lt;br/&gt;- 国内大部分节点 TCP 延迟约 150–230ms&lt;br/&gt;- 普通直连线路，非 CN2 GIA 精品线路&lt;br/&gt;&lt;br/&gt;⚠️ 注意：&lt;br/&gt;虽然产品名称包含双 ISP，但本次测试 IP 的 ASN 为 GTT，单个 IP 的检测无法独立验证双 ISP 接入情况。国内测速部分节点出现 ERROR，不能据此判断实际带宽上限。&lt;br/&gt;&lt;br/&gt;🎁 优惠信息：&lt;br/&gt;永久 7 折优惠码：gwvpsceping&lt;br/&gt;&lt;br/&gt;折后月付：&lt;br/&gt;- VPS ①：$4.2/月&lt;br/&gt;- VPS ②：$7/月&lt;br/&gt;- VPS ③：$12.6/月&lt;br/&gt;- VPS ④：$19.6/月&lt;br/&gt;&lt;br/&gt;官网及购买：https://www.yin-net.com/index.php?rp=/store/isp-vps&amp;amp;aff=1&lt;br/&gt;&lt;br/&gt;适合需要美国原生 IP、流媒体及 AI 服务解锁的用户，建议结合自身线路需求选择。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYOUOo5aIAAJ8eR.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2126805838207553585</guid>
+      <pubDate>Sat, 28 Nov 2026 22:30:00 +0000</pubDate>
+    </item>
     <item>
       <title>🔥 DediRock 美国 VPS 特价：年付 $12.88，申请可获 4TB 月流量！ DediRock 推出超低</title>
       <link>https://x.com/gwvpsceping/status/2126737896371839260</link>
@@ -186,16 +196,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYNpt2OaUAAboWe.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/gwvpsceping/status/2126674975021002843</guid>
       <pubDate>Sat, 28 Nov 2026 13:50:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>#美国VPS #当云 #DangYun 当云 DangYun US.G 美国国际网络云服务器，采用 AMD EPYC Mi</title>
-      <link>https://x.com/gwvpsceping/status/2126664833374535918</link>
-      <description>&lt;p&gt;#美国VPS #当云 #DangYun&lt;br/&gt;&lt;br/&gt;当云 DangYun US.G 美国国际网络云服务器，采用 AMD EPYC Milan 处理器，Ceph 集群三副本架构，主打纯国际大带宽，不走中国大陆优化线路，适合海外业务、网站部署及全球网络应用。&lt;br/&gt;&lt;br/&gt;套餐价格（月付，美元）：&lt;br/&gt;&lt;br/&gt;- 1核1G / 50GB / 1G-100G流量：$3.10/月&lt;br/&gt;- 1核1G / 50GB / 1Mbps：$3.01/月&lt;br/&gt;- 1核1G / 50GB / 10Mbps：$3.15/月&lt;br/&gt;- 2核2G / 50GB / 30Mbps：$5.45/月&lt;br/&gt;- 4核4G / 50GB / 50Mbps：$9.75/月&lt;br/&gt;- 8核8G / 50GB / 100Mbps：$19/月&lt;br/&gt;- 16核16G / 50GB / 150Mbps：$38/月&lt;br/&gt;- 32核32G / 50GB / 200Mbps：$77.50/月&lt;br/&gt;- 64核64G / 50GB / 300Mbps：$156.50/月&lt;br/&gt;&lt;br/&gt;网络及硬件特点：&lt;br/&gt;- 美国节点，独享美国至全球国际网络&lt;br/&gt;- 纯国际大带宽（Global Transit）&lt;br/&gt;- AMD EPYC Milan 处理器&lt;br/&gt;- Ceph 集群三副本架构，企业级高可用&lt;br/&gt;- 提供多档 CPU、内存及带宽配置&lt;br/&gt;&lt;br/&gt;优惠及支付方式：&lt;br/&gt;- 月付：原价&lt;br/&gt;- 半年付：9折&lt;br/&gt;- 年付：8折&lt;br/&gt;- 支持支付宝、AlipayHK、VISA&lt;br/&gt;- 支持 USDT-TRC20&lt;br/&gt;- 币安、欧易、火币内部转账 USDT 免手续费&lt;br/&gt;&lt;br/&gt;购买链接：https://10041.dangyun.com/cloud/us-g.html&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYNuNRlacAEOQIj.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;#美国VPS #当云 #DangYun&lt;br/&gt;&lt;br/&gt;当云 DangYun US.G 美国国际网络云服务器，采用 AMD EPYC Milan 处理器，Ceph 集群三副本架构，主打纯国际大带宽，不走中国大陆优化线路，适合海外业务、网站部署及全球网络应用。&lt;br/&gt;&lt;br/&gt;套餐价格（月付，美元）：&lt;br/&gt;&lt;br/&gt;- 1核1G / 50GB / 1G-100G流量：$3.10/月&lt;br/&gt;- 1核1G / 50GB / 1Mbps：$3.01/月&lt;br/&gt;- 1核1G / 50GB / 10Mbps：$3.15/月&lt;br/&gt;- 2核2G / 50GB / 30Mbps：$5.45/月&lt;br/&gt;- 4核4G / 50GB / 50Mbps：$9.75/月&lt;br/&gt;- 8核8G / 50GB / 100Mbps：$19/月&lt;br/&gt;- 16核16G / 50GB / 150Mbps：$38/月&lt;br/&gt;- 32核32G / 50GB / 200Mbps：$77.50/月&lt;br/&gt;- 64核64G / 50GB / 300Mbps：$156.50/月&lt;br/&gt;&lt;br/&gt;网络及硬件特点：&lt;br/&gt;- 美国节点，独享美国至全球国际网络&lt;br/&gt;- 纯国际大带宽（Global Transit）&lt;br/&gt;- AMD EPYC Milan 处理器&lt;br/&gt;- Ceph 集群三副本架构，企业级高可用&lt;br/&gt;- 提供多档 CPU、内存及带宽配置&lt;br/&gt;&lt;br/&gt;优惠及支付方式：&lt;br/&gt;- 月付：原价&lt;br/&gt;- 半年付：9折&lt;br/&gt;- 年付：8折&lt;br/&gt;- 支持支付宝、AlipayHK、VISA&lt;br/&gt;- 支持 USDT-TRC20&lt;br/&gt;- 币安、欧易、火币内部转账 USDT 免手续费&lt;br/&gt;&lt;br/&gt;购买链接：https://10041.dangyun.com/cloud/us-g.html&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYNuNRlacAEOQIj.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2126664833374535918</guid>
-      <pubDate>Sat, 28 Nov 2026 13:09:42 +0000</pubDate>
     </item>
   </channel>
 </rss>
