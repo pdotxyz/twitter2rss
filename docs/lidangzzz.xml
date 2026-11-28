@@ -6,7 +6,17 @@
     <description>Posts from x.com/lidangzzz</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 28 Nov 2026 16:46:44 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 19:29:46 +0000</lastBuildDate>
+    <item>
+      <title>RT: fiapp 下个大版本，支持无限张图表同屏， 无限指标，无限图表，屏幕多大，表就有多大 </title>
+      <link>https://x.com/fiapp_pro/status/2126760480391979444</link>
+      <description>&lt;p&gt;fiapp 下个大版本，支持无限张图表同屏，&lt;br/&gt;&lt;br/&gt;无限指标，无限图表，屏幕多大，表就有多大&lt;br/&gt;&lt;br/&gt;还限制这玩意来收费的看盘软件等死吧。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYPFGIFakAAhUWR.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;fiapp 下个大版本，支持无限张图表同屏，&lt;br/&gt;&lt;br/&gt;无限指标，无限图表，屏幕多大，表就有多大&lt;br/&gt;&lt;br/&gt;还限制这玩意来收费的看盘软件等死吧。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYPFGIFakAAhUWR.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fiapp_pro/status/2126760480391979444</guid>
+      <pubDate>Sat, 28 Nov 2026 19:29:46 +0000</pubDate>
+    </item>
     <item>
       <title>所有支持汉服的爹妈，都应该让自家小孩穿着汉服上下学，从小学到中学，每天在全班和全</title>
       <link>https://x.com/lidangzzz/status/2126719452490186844</link>
@@ -174,14 +184,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/lidangzzz/status/2126173779734708363"&gt;@lidangzzz&lt;/a&gt;&lt;/p&gt;&lt;p&gt;每隔几周，我都会反思从零开始设计一个LLM-Agent-native programming language的特性，我现在的想法是这样的。&lt;br/&gt;&lt;br/&gt;A语言：&lt;br/&gt;&lt;br/&gt;1. 强类型，这一点是不会变的，强类型是套套，是所有安全的第一层基础；&lt;br/&gt;&lt;br/&gt;2. 动态语言+interpreter+高效率JIT，而不是compile+execute，也不是compile+virtual machine，因为大量script需要执行和销毁，所以减少编译中间的各种object、lib、binary、cache是一个非常重要的基础，目标就是减少对存储的消耗；&lt;br/&gt;&lt;br/&gt;3. 作为一个全新的语言，你需要喂一个巨大的specs和tutorial给LLM Agent用于理解和生成代码，所以尽可能地精简语法，大幅度砍掉语法糖，减少范式，减少编译器的复杂度，最大限度压榨interpreter自身tokenizer和parser的性能。&lt;br/&gt;&lt;br/&gt;B语言：&lt;br/&gt;&lt;br/&gt;1. 强类型，先把套套戴上；&lt;br/&gt;&lt;br/&gt;2. 砍语法，砍语法糖，语法精简，语法干净得如同lisp，一切继续为了tokenizer和parser的极致性能服务；&lt;br/&gt;&lt;br/&gt;3. 静态编译，静态运行，incrementally compile每个文件，但是保存一个global cache folder，几十个agent在一个codebase工作的时候，遇见大量重复编译的文件，直接保存在一个单一的global cache folder；&lt;br/&gt;&lt;br/&gt;4. 拉满optimization，因为是incrementally compile改动文件，单个文件拉满optimization问题不大；&lt;br/&gt;&lt;br/&gt;5. 设置一个global cache manager，允许每个compiler去checkout latest diff去更新管理，这个我还没想好，容我把这个完善一下，总之就是每段source code和cache&lt;br/&gt;可以通过这段source code的最快checksum作为index来进行cache manager里查找。&lt;br/&gt;&lt;br/&gt;一旦查找checksum发现编译完成，就停止编译，直接fetch binary/lib/cache/object file。&lt;br/&gt;&lt;br/&gt;这样1000 local agent可以最大限度地共享一份cache，减少对你珍贵的NAND硬盘的占用。&lt;br/&gt;&lt;br/&gt;你们说，A好还是B好？&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/lidangzzz/status/2126180013057732798</guid>
       <pubDate>Fri, 27 Nov 2026 05:03:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>每隔几周，我都会反思从零开始设计一个LLM-Agent-native programming language的特性</title>
-      <link>https://x.com/lidangzzz/status/2126173779734708363</link>
-      <description>&lt;p&gt;每隔几周，我都会反思从零开始设计一个LLM-Agent-native programming language的特性，我现在的想法是这样的。&lt;br/&gt;&lt;br/&gt;A语言：&lt;br/&gt;&lt;br/&gt;1. 强类型，这一点是不会变的，强类型是套套，是所有安全的第一层基础；&lt;br/&gt;&lt;br/&gt;2. 动态语言+interpreter+高效率JIT，而不是compile+execute，也不是compile+virtual machine，因为大量script需要执行和销毁，所以减少编译中间的各种object、lib、binary、cache是一个非常重要的基础，目标就是减少对存储的消耗；&lt;br/&gt;&lt;br/&gt;3. 作为一个全新的语言，你需要喂一个巨大的specs和tutorial给LLM Agent用于理解和生成代码，所以尽可能地精简语法，大幅度砍掉语法糖，减少范式，减少编译器的复杂度，最大限度压榨interpreter自身tokenizer和parser的性能。&lt;br/&gt;&lt;br/&gt;B语言：&lt;br/&gt;&lt;br/&gt;1. 强类型，先把套套戴上；&lt;br/&gt;&lt;br/&gt;2. 砍语法，砍语法糖，语法精简，语法干净得如同lisp，一切继续为了tokenizer和parser的极致性能服务；&lt;br/&gt;&lt;br/&gt;3. 静态编译，静态运行，incrementally compile每个文件，但是保存一个global cache folder，几十个agent在一个codebase工作的时候，遇见大量重复编译的文件，直接保存在一个单一的global cache folder；&lt;br/&gt;&lt;br/&gt;4. 拉满optimization，因为是incrementally compile改动文件，单个文件拉满optimization问题不大；&lt;br/&gt;&lt;br/&gt;5. 设置一个global cache manager，允许每个compiler去checkout latest diff去更新管理，这个我还没想好，容我把这个完善一下，总之就是每段source code和cache&lt;br/&gt;可以通过这段source code的最快checksum作为index来进行cache manager里查找。&lt;br/&gt;&lt;br/&gt;一旦查找checksum发现编译完成，就停止编译，直接fetch binary/lib/cache/object file。&lt;br/&gt;&lt;br/&gt;这样1000 local agent可以最大限度地共享一份cache，减少对你珍贵的NAND硬盘的占用。&lt;br/&gt;&lt;br/&gt;你们说，A好还是B好？&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;每隔几周，我都会反思从零开始设计一个LLM-Agent-native programming language的特性，我现在的想法是这样的。&lt;br/&gt;&lt;br/&gt;A语言：&lt;br/&gt;&lt;br/&gt;1. 强类型，这一点是不会变的，强类型是套套，是所有安全的第一层基础；&lt;br/&gt;&lt;br/&gt;2. 动态语言+interpreter+高效率JIT，而不是compile+execute，也不是compile+virtual machine，因为大量script需要执行和销毁，所以减少编译中间的各种object、lib、binary、cache是一个非常重要的基础，目标就是减少对存储的消耗；&lt;br/&gt;&lt;br/&gt;3. 作为一个全新的语言，你需要喂一个巨大的specs和tutorial给LLM Agent用于理解和生成代码，所以尽可能地精简语法，大幅度砍掉语法糖，减少范式，减少编译器的复杂度，最大限度压榨interpreter自身tokenizer和parser的性能。&lt;br/&gt;&lt;br/&gt;B语言：&lt;br/&gt;&lt;br/&gt;1. 强类型，先把套套戴上；&lt;br/&gt;&lt;br/&gt;2. 砍语法，砍语法糖，语法精简，语法干净得如同lisp，一切继续为了tokenizer和parser的极致性能服务；&lt;br/&gt;&lt;br/&gt;3. 静态编译，静态运行，incrementally compile每个文件，但是保存一个global cache folder，几十个agent在一个codebase工作的时候，遇见大量重复编译的文件，直接保存在一个单一的global cache folder；&lt;br/&gt;&lt;br/&gt;4. 拉满optimization，因为是incrementally compile改动文件，单个文件拉满optimization问题不大；&lt;br/&gt;&lt;br/&gt;5. 设置一个global cache manager，允许每个compiler去checkout latest diff去更新管理，这个我还没想好，容我把这个完善一下，总之就是每段source code和cache&lt;br/&gt;可以通过这段source code的最快checksum作为index来进行cache manager里查找。&lt;br/&gt;&lt;br/&gt;一旦查找checksum发现编译完成，就停止编译，直接fetch binary/lib/cache/object file。&lt;br/&gt;&lt;br/&gt;这样1000 local agent可以最大限度地共享一份cache，减少对你珍贵的NAND硬盘的占用。&lt;br/&gt;&lt;br/&gt;你们说，A好还是B好？&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2126173779734708363</guid>
-      <pubDate>Fri, 27 Nov 2026 04:38:26 +0000</pubDate>
     </item>
   </channel>
 </rss>
