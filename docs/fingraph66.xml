@@ -6,7 +6,17 @@
     <description>Posts from x.com/fingraph66</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 29 Nov 2026 18:52:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 19:53:00 +0000</lastBuildDate>
+    <item>
+      <title>下图显示了上周美股主题ETF的表现。 来源：边际Lab x FinGraph财经图集</title>
+      <link>https://x.com/fingraph66/status/2127128713955508336</link>
+      <description>&lt;p&gt;下图显示了上周美股主题ETF的表现。&lt;br/&gt;来源：边际Lab x FinGraph财经图集&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYTB_01bMAAJBlz.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;下图显示了上周美股主题ETF的表现。&lt;br/&gt;来源：边际Lab x FinGraph财经图集&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYTB_01bMAAJBlz.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fingraph66/status/2127128713955508336</guid>
+      <pubDate>Sun, 29 Nov 2026 19:53:00 +0000</pubDate>
+    </item>
     <item>
       <title>下图显示了上周全球大宗商品期货的表现。 来源：边际Lab x FinGraph财经图集</title>
       <link>https://x.com/fingraph66/status/2127113362798436391</link>
@@ -196,16 +206,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYQF8fQaAAAG5mr.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fingraph66/status/2126952050164379890</guid>
       <pubDate>Sun, 29 Nov 2026 08:11:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>根据达拉斯联储的研究，AI对2022年后薪资增长的影响呈现显著分化，在经验溢价较低的职</title>
-      <link>https://x.com/fingraph66/status/2126943493574869335</link>
-      <description>&lt;p&gt;根据达拉斯联储的研究，AI对2022年后薪资增长的影响呈现显著分化，在经验溢价较低的职业中，AI风险敞口每增加一个标准差，薪资增长率便降低0.28个百分点，而在经验溢价高的职业中则反而提升0.2个百分点。这种差异源于AI在低经验溢价岗位上对人力形成替代，从而压低薪资，而在高经验溢价岗位上则与资深员工形成互补，提升了其生产率和薪酬。&lt;br/&gt;来源：达拉斯联邦储备银行&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYQnTUMa0AANUyW.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;根据达拉斯联储的研究，AI对2022年后薪资增长的影响呈现显著分化，在经验溢价较低的职业中，AI风险敞口每增加一个标准差，薪资增长率便降低0.28个百分点，而在经验溢价高的职业中则反而提升0.2个百分点。这种差异源于AI在低经验溢价岗位上对人力形成替代，从而压低薪资，而在高经验溢价岗位上则与资深员工形成互补，提升了其生产率和薪酬。&lt;br/&gt;来源：达拉斯联邦储备银行&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYQnTUMa0AANUyW.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fingraph66/status/2126943493574869335</guid>
-      <pubDate>Sun, 29 Nov 2026 07:37:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

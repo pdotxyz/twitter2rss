@@ -6,7 +6,15 @@
     <description>Posts from x.com/MarsBit2022</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 29 Nov 2026 16:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 20:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Anthropic将成全球最赚钱公司，25岁AI股神167页绝密信刷屏 25岁投资人Leopold Aschenb</title>
+      <link>https://x.com/MarsBit2022/status/2127130476586709120</link>
+      <description>&lt;p&gt;Anthropic将成全球最赚钱公司，25岁AI股神167页绝密信刷屏&lt;br/&gt;&lt;br/&gt;25岁投资人Leopold Aschenbrenner发布167页长信，预测Anthropic将凭借AI自我驱动研发（RSI）、内部超30% Claude算力自用、AI虚拟部门深度渗透组织运营等优势，在2027年底成为全球最赚钱公司；其推理毛利率达86%，年化收入有望突破万亿美元，并引发英伟达、苹果、微软等科技巨头的估值重估与生存模式重构。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261129111411819564.html?lang=zh-CN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Anthropic将成全球最赚钱公司，25岁AI股神167页绝密信刷屏&lt;br/&gt;&lt;br/&gt;25岁投资人Leopold Aschenbrenner发布167页长信，预测Anthropic将凭借AI自我驱动研发（RSI）、内部超30% Claude算力自用、AI虚拟部门深度渗透组织运营等优势，在2027年底成为全球最赚钱公司；其推理毛利率达86%，年化收入有望突破万亿美元，并引发英伟达、苹果、微软等科技巨头的估值重估与生存模式重构。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261129111411819564.html?lang=zh-CN&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2127130476586709120</guid>
+      <pubDate>Sun, 29 Nov 2026 20:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>何一：币安最大的威胁永远来自内部 币安联席CEO何一在泰国区块链周上回应安全事件整改</title>
       <link>https://x.com/MarsBit2022/status/2127070078940442959</link>
@@ -158,14 +166,6 @@
       <content:encoded>&lt;p&gt;⚡Michael Saylor：AI 破解加密技术完全可以通过升级应对&lt;br/&gt;&lt;br/&gt;针对知名投资人 Chamath Palihapitiya 撰文提出 “比特币是否注定归零” 这一问题，Strategy 创始人 Michael Saylor 评论怒批称，该论点存在逻辑谬误，比特币并非软件，而是一种经济协议，其性质类似于阿拉伯数字、六十进制时间系统、公制单位体系及英语。Michael Saylor 进一步指出，如果 AI 能够破解现有加密技术，所有数字商业活动都将面临风险，而解决方案是升级至下一代加密技术，而非认定比特币将因此归零。&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/MarsBit2022/status/2126513725268230349</guid>
       <pubDate>Sat, 28 Nov 2026 03:09:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>⚡观点：BTC 不会轻易被 AI 攻破，双重加密机制构成独立防线且将超越当前密码学技术 S</title>
-      <link>https://x.com/MarsBit2022/status/2126512969492332918</link>
-      <description>&lt;p&gt;⚡观点：BTC 不会轻易被 AI 攻破，双重加密机制构成独立防线且将超越当前密码学技术&lt;br/&gt;&lt;br/&gt;Strive 比特币战略副总裁 Joe Burnett 发文表示，市场低估了 AI 永久攻破比特币的难度，比特币大多数资产受到两层独立加密机制保护：第一层是哈希机制，用于隐藏公钥；第二层是数字签名，用于证明资产所有者授权交易。两层机制依赖不同的数学难题，即使其中一层被攻破，另一层仍然有效。 Joe Burnett 指出，假设 AI 能够通过公钥推导出私钥，对于尚未公开公钥的比特币地址，攻击者仍无法直接利用这一突破，因为哈希机制依然隐藏着公钥。 反之，即使 AI 能够从哈希值还原公钥，攻击者仍需生成有效签名才能转移资产。只要另一层加密机制仍然安全，用户就有机会将资产转移至更安全的地址格式，关键在于两项加密机制被攻破之间能够间隔多长时间。比特币可以在其中一层失效后、另一层仍然有效时完成升级，而且相关升级工作无需等到加密机制真正面临威胁才启动。 Joe Burnett 补充称，比特币本质上是一套软件系统，持币者有充分动力维护其安全性，预计比特币最终能够超越当前所使用的密码学技术。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;⚡观点：BTC 不会轻易被 AI 攻破，双重加密机制构成独立防线且将超越当前密码学技术&lt;br/&gt;&lt;br/&gt;Strive 比特币战略副总裁 Joe Burnett 发文表示，市场低估了 AI 永久攻破比特币的难度，比特币大多数资产受到两层独立加密机制保护：第一层是哈希机制，用于隐藏公钥；第二层是数字签名，用于证明资产所有者授权交易。两层机制依赖不同的数学难题，即使其中一层被攻破，另一层仍然有效。 Joe Burnett 指出，假设 AI 能够通过公钥推导出私钥，对于尚未公开公钥的比特币地址，攻击者仍无法直接利用这一突破，因为哈希机制依然隐藏着公钥。 反之，即使 AI 能够从哈希值还原公钥，攻击者仍需生成有效签名才能转移资产。只要另一层加密机制仍然安全，用户就有机会将资产转移至更安全的地址格式，关键在于两项加密机制被攻破之间能够间隔多长时间。比特币可以在其中一层失效后、另一层仍然有效时完成升级，而且相关升级工作无需等到加密机制真正面临威胁才启动。 Joe Burnett 补充称，比特币本质上是一套软件系统，持币者有充分动力维护其安全性，预计比特币最终能够超越当前所使用的密码学技术。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2126512969492332918</guid>
-      <pubDate>Sat, 28 Nov 2026 03:06:15 +0000</pubDate>
     </item>
   </channel>
 </rss>
