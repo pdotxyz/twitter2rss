@@ -44,3 +44,7 @@ BusinessInsider
 MacroMicroMe
 FarsideUK
 tferriss
+nejm
+TheLancet
+bmj_latest
+JAMA_current
