@@ -6,7 +6,27 @@
     <description>Posts from x.com/fingraph66</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 29 Nov 2026 16:14:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 17:53:00 +0000</lastBuildDate>
+    <item>
+      <title>下图显示了上周标普500各行业的表现。 来源：边际Lab x FinGraph财经图集</title>
+      <link>https://x.com/fingraph66/status/2127098514845143258</link>
+      <description>&lt;p&gt;下图显示了上周标普500各行业的表现。&lt;br/&gt;来源：边际Lab x FinGraph财经图集&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYTB8oIbQAAETj6.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;下图显示了上周标普500各行业的表现。&lt;br/&gt;来源：边际Lab x FinGraph财经图集&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYTB8oIbQAAETj6.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fingraph66/status/2127098514845143258</guid>
+      <pubDate>Sun, 29 Nov 2026 17:53:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Media post</title>
+      <link>https://x.com/fingraph66/status/2127088951957549355</link>
+      <description>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYQGt3ibkAAzFUX.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYQGt3ibkAAzFUX.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fingraph66/status/2127088951957549355</guid>
+      <pubDate>Sun, 29 Nov 2026 17:15:00 +0000</pubDate>
+    </item>
     <item>
       <title>Media post</title>
       <link>https://x.com/fingraph66/status/2127073600780022183</link>
@@ -186,28 +206,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYQHALXaoAAR6Jr.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fingraph66/status/2126938208608874770</guid>
       <pubDate>Sun, 29 Nov 2026 07:16:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Media post</title>
-      <link>https://x.com/fingraph66/status/2126936950439379096</link>
-      <description>&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYQF4pkaAAAIsay.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYQF4pkaAAAIsay.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fingraph66/status/2126936950439379096</guid>
-      <pubDate>Sun, 29 Nov 2026 07:11:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>伯恩斯坦表示，随着AI架构从传统大语言模型向自主智能体（Agentic AI）演进，算力需求</title>
-      <link>https://x.com/fingraph66/status/2126928394231468323</link>
-      <description>&lt;p&gt;伯恩斯坦表示，随着AI架构从传统大语言模型向自主智能体（Agentic AI）演进，算力需求正从GPU大规模并行计算转向CPU主导的低延迟序列处理，预计到2030年，AI集群中GPU与CPU的配比将从峰值时期的约8比1逆转至2比1。这一转变的核心逻辑在于，自主智能体架构中涉及的多步工作流编排、工具调用及多智能体协同等任务高度依赖CPU，使其在AI工作负载中的算力占比从约14%提升至50%。受此结构性转变及云服务商持续资本开支的双重驱动，全球服务器CPU市场规模预计将从2025年的370亿美元扩张至2030年的2230亿美元。&lt;br/&gt;来源：伯恩斯坦&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYQnBNVbUAE1Wq3.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYQnLMOaUAAIRPq.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;伯恩斯坦表示，随着AI架构从传统大语言模型向自主智能体（Agentic AI）演进，算力需求正从GPU大规模并行计算转向CPU主导的低延迟序列处理，预计到2030年，AI集群中GPU与CPU的配比将从峰值时期的约8比1逆转至2比1。这一转变的核心逻辑在于，自主智能体架构中涉及的多步工作流编排、工具调用及多智能体协同等任务高度依赖CPU，使其在AI工作负载中的算力占比从约14%提升至50%。受此结构性转变及云服务商持续资本开支的双重驱动，全球服务器CPU市场规模预计将从2025年的370亿美元扩张至2030年的2230亿美元。&lt;br/&gt;来源：伯恩斯坦&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYQnBNVbUAE1Wq3.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYQnLMOaUAAIRPq.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fingraph66/status/2126928394231468323</guid>
-      <pubDate>Sun, 29 Nov 2026 06:37:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
