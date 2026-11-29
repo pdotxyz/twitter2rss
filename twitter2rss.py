@@ -25,6 +25,7 @@ import re
 import sys
 import time
 import unicodedata
+import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 
 import requests
@@ -111,19 +112,38 @@ def build_description(status, translations):
     return "\n".join(parts)
 
 
-def build_feed(user, statuses):
+def load_old_items(user):
+    """{guid: (title, description)} from the previously published feed."""
+    for path in (f"docs/{user}.xml", f"{user}.xml"):
+        try:
+            root = ET.parse(path).getroot()
+        except (OSError, ET.ParseError):
+            continue
+        return {
+            item.findtext("guid"): (item.findtext("title"), item.findtext("description"))
+            for item in root.iter("item")
+        }
+    return {}
+
+
+def build_feed(user, statuses, old_items=None):
+    old_items = old_items or {}
+    # Same tweet can appear twice (e.g. a self-retweet); keep the first.
+    seen = set()
+    statuses = [s for s in statuses if s.get("url") and not (s["url"] in seen or seen.add(s["url"]))]
+
     feed = FeedGenerator()
     feed.title(f"@{user}")
     feed.link(href=f"https://x.com/{user}")
     feed.description(f"Posts from x.com/{user}")
 
-    translations = translate_zh(statuses + [s.get("quote") for s in statuses])
+    # Google Translate is not deterministic; only translate new posts so
+    # published items never change (readers would re-send them).
+    new = [s for s in statuses if s["url"] not in old_items]
+    translations = translate_zh(new + [s.get("quote") for s in new])
 
     for status in statuses:
-        url = status.get("url")
-        if not url:
-            continue
-
+        url = status["url"]
         entry = feed.add_entry(order="append")
         entry.id(url)
         entry.link(href=url)
@@ -140,9 +160,10 @@ def build_feed(user, statuses):
         title = title or "Media post"
         if status.get("reposted_by"):
             title = f"RT: {title}"
-        entry.title(title)
-
         description = build_description(status, translations)
+        if url in old_items:
+            title, description = old_items[url]
+        entry.title(title)
         entry.description(description)
         entry.content(description, type="html")
 
@@ -166,7 +187,7 @@ def user_name(text):
 
 
 def update_feed(user):
-    feed = build_feed(user, fetch_statuses(user))
+    feed = build_feed(user, fetch_statuses(user), load_old_items(user))
     if not feed.entry():
         raise ValueError("no posts found (private, suspended, or API error?)")
     feed.rss_file(f"{user}.xml", pretty=True)
