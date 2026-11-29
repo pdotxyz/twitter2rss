@@ -6,7 +6,17 @@
     <description>Posts from x.com/fingraph66</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 29 Nov 2026 14:52:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 15:14:00 +0000</lastBuildDate>
+    <item>
+      <title>Media post</title>
+      <link>https://x.com/fingraph66/status/2127058501302460872</link>
+      <description>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYQGk09a4AA_Gg4.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYQGk09a4AA_Gg4.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fingraph66/status/2127058501302460872</guid>
+      <pubDate>Sun, 29 Nov 2026 15:14:00 +0000</pubDate>
+    </item>
     <item>
       <title>下图显示了上周全球主要货币兑美元的表现。 来源：边际Lab x FinGraph财经图集</title>
       <link>https://x.com/fingraph66/status/2127052964724633943</link>
@@ -198,16 +208,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYQFy-7acAAb2zN.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fingraph66/status/2126921850890711198</guid>
       <pubDate>Sun, 29 Nov 2026 06:11:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>尽管摩根大通全球制造业PMI仍稳守在52以上的扩张区间，但伦敦现货铜价近期却突然向下</title>
-      <link>https://x.com/fingraph66/status/2126905241748517253</link>
-      <description>&lt;p&gt;尽管摩根大通全球制造业PMI仍稳守在52以上的扩张区间，但伦敦现货铜价近期却突然向下破位并跌至每磅5.52美元，与全球制造业景气度出现显著背离。这可能意味着铜价正提前抢跑未来尚未体现在企业调查中的需求恶化。&lt;br/&gt;来源：Haver Analytics&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYQEslFakAA7WD8.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;尽管摩根大通全球制造业PMI仍稳守在52以上的扩张区间，但伦敦现货铜价近期却突然向下破位并跌至每磅5.52美元，与全球制造业景气度出现显著背离。这可能意味着铜价正提前抢跑未来尚未体现在企业调查中的需求恶化。&lt;br/&gt;来源：Haver Analytics&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYQEslFakAA7WD8.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fingraph66/status/2126905241748517253</guid>
-      <pubDate>Sun, 29 Nov 2026 05:05:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

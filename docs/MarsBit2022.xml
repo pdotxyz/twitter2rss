@@ -6,7 +6,15 @@
     <description>Posts from x.com/MarsBit2022</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 29 Nov 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 16:00:00 +0000</lastBuildDate>
+    <item>
+      <title>何一：币安最大的威胁永远来自内部 币安联席CEO何一在泰国区块链周上回应安全事件整改</title>
+      <link>https://x.com/MarsBit2022/status/2127070078940442959</link>
+      <description>&lt;p&gt;何一：币安最大的威胁永远来自内部&lt;br/&gt;&lt;br/&gt;币安联席CEO何一在泰国区块链周上回应安全事件整改、AI应用与风险管控、TradFi业务进展、资产多元化（股票/黄金/石油）及生态平衡等核心议题，强调内部治理、客观性与公平性是平台长期存续的关键，指出最大威胁来自内部认知偏差与组织停滞，而非外部竞争。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261128181412629958.html?lang=zh-CN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;何一：币安最大的威胁永远来自内部&lt;br/&gt;&lt;br/&gt;币安联席CEO何一在泰国区块链周上回应安全事件整改、AI应用与风险管控、TradFi业务进展、资产多元化（股票/黄金/石油）及生态平衡等核心议题，强调内部治理、客观性与公平性是平台长期存续的关键，指出最大威胁来自内部认知偏差与组织停滞，而非外部竞争。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261128181412629958.html?lang=zh-CN&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2127070078940442959</guid>
+      <pubDate>Sun, 29 Nov 2026 16:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>大神Karpathy又整活，Claude 7小时把真实美国搬进《文明》 Andrej Karpathy 利用 Clau</title>
       <link>https://x.com/MarsBit2022/status/2127009680899883434</link>
@@ -158,14 +166,6 @@
       <content:encoded>&lt;p&gt;⚡观点：BTC 不会轻易被 AI 攻破，双重加密机制构成独立防线且将超越当前密码学技术&lt;br/&gt;&lt;br/&gt;Strive 比特币战略副总裁 Joe Burnett 发文表示，市场低估了 AI 永久攻破比特币的难度，比特币大多数资产受到两层独立加密机制保护：第一层是哈希机制，用于隐藏公钥；第二层是数字签名，用于证明资产所有者授权交易。两层机制依赖不同的数学难题，即使其中一层被攻破，另一层仍然有效。 Joe Burnett 指出，假设 AI 能够通过公钥推导出私钥，对于尚未公开公钥的比特币地址，攻击者仍无法直接利用这一突破，因为哈希机制依然隐藏着公钥。 反之，即使 AI 能够从哈希值还原公钥，攻击者仍需生成有效签名才能转移资产。只要另一层加密机制仍然安全，用户就有机会将资产转移至更安全的地址格式，关键在于两项加密机制被攻破之间能够间隔多长时间。比特币可以在其中一层失效后、另一层仍然有效时完成升级，而且相关升级工作无需等到加密机制真正面临威胁才启动。 Joe Burnett 补充称，比特币本质上是一套软件系统，持币者有充分动力维护其安全性，预计比特币最终能够超越当前所使用的密码学技术。&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/MarsBit2022/status/2126512969492332918</guid>
       <pubDate>Sat, 28 Nov 2026 03:06:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>⚡观点：比特币持续反弹需要USDT供应量恢复增长 11 月 28 日，CryptoQuant 报告称，US</title>
-      <link>https://x.com/MarsBit2022/status/2126492206886477891</link>
-      <description>&lt;p&gt;⚡观点：比特币持续反弹需要USDT供应量恢复增长&lt;br/&gt;&lt;br/&gt;11 月 28 日，CryptoQuant 报告称，USDT 供应量持续收缩期间，比特币难以实现持续性价格上涨。过去 60 天，Ethereum 和 Tron 链上的 USDT 供应量减少 81 亿美元，降幅达 4.4%，创 2022 年 8 月以来最大 60 日跌幅，目前总供应量为 1745 亿美元，较今年 5 月历史高点减少 129 亿美元。 其中，供应量下降几乎全部来自 Ethereum 链。10 月 9 日至 11 月 23 日，持有者向 Tether 在 Ethereum 上的国库地址返还 116.5 亿美元 USDT，而国库仅向外发行 41.9 亿美元。同期，Tether 还分两批销毁了 80 亿美元 USDT。CryptoQuant 指出，Bitfinex 和 Binance 占 Ethereum 链 USDT 返还总量的 89%，但 Binance 部分资金实际上是在 Ethereum 与 Tron 之间转移，并不代表其 USDT 持仓减少。 自 2022 年以来，比特币曾 39 次收于历史新高，但没有一次发生在 USDT 供应量收缩期间。USDT 供应量下降时，比特币 60 日平均跌幅为 9.5%；供应量增长时，60 日平均涨幅为 7.6%。 流动性恢复是比特币实现可持续价格复苏的必要条件，目前重点关注三个信号：USDT 供应量恢复 60 日增长、Ethereum 链 USDT 供应量停止下降，以及 Tether 国库 USDT 净流出重新超过净流入。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;⚡观点：比特币持续反弹需要USDT供应量恢复增长&lt;br/&gt;&lt;br/&gt;11 月 28 日，CryptoQuant 报告称，USDT 供应量持续收缩期间，比特币难以实现持续性价格上涨。过去 60 天，Ethereum 和 Tron 链上的 USDT 供应量减少 81 亿美元，降幅达 4.4%，创 2022 年 8 月以来最大 60 日跌幅，目前总供应量为 1745 亿美元，较今年 5 月历史高点减少 129 亿美元。 其中，供应量下降几乎全部来自 Ethereum 链。10 月 9 日至 11 月 23 日，持有者向 Tether 在 Ethereum 上的国库地址返还 116.5 亿美元 USDT，而国库仅向外发行 41.9 亿美元。同期，Tether 还分两批销毁了 80 亿美元 USDT。CryptoQuant 指出，Bitfinex 和 Binance 占 Ethereum 链 USDT 返还总量的 89%，但 Binance 部分资金实际上是在 Ethereum 与 Tron 之间转移，并不代表其 USDT 持仓减少。 自 2022 年以来，比特币曾 39 次收于历史新高，但没有一次发生在 USDT 供应量收缩期间。USDT 供应量下降时，比特币 60 日平均跌幅为 9.5%；供应量增长时，60 日平均涨幅为 7.6%。 流动性恢复是比特币实现可持续价格复苏的必要条件，目前重点关注三个信号：USDT 供应量恢复 60 日增长、Ethereum 链 USDT 供应量停止下降，以及 Tether 国库 USDT 净流出重新超过净流入。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2126492206886477891</guid>
-      <pubDate>Sat, 28 Nov 2026 01:43:45 +0000</pubDate>
     </item>
   </channel>
 </rss>
