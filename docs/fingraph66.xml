@@ -6,7 +6,17 @@
     <description>Posts from x.com/fingraph66</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 29 Nov 2026 20:16:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 20:53:00 +0000</lastBuildDate>
+    <item>
+      <title>下图显示了上周美国信用类ETF的表现。 来源：边际Lab x FinGraph财经图集</title>
+      <link>https://x.com/fingraph66/status/2127143813453844635</link>
+      <description>&lt;p&gt;下图显示了上周美国信用类ETF的表现。&lt;br/&gt;来源：边际Lab x FinGraph财经图集&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYTCEoZbEAA50bz.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;下图显示了上周美国信用类ETF的表现。&lt;br/&gt;来源：边际Lab x FinGraph财经图集&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYTCEoZbEAA50bz.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fingraph66/status/2127143813453844635</guid>
+      <pubDate>Sun, 29 Nov 2026 20:53:00 +0000</pubDate>
+    </item>
     <item>
       <title>Media post</title>
       <link>https://x.com/fingraph66/status/2127134502036377717</link>
@@ -196,16 +206,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYQGCBJbEAAC2DP.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fingraph66/status/2126967401128599682</guid>
       <pubDate>Sun, 29 Nov 2026 09:12:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Media post</title>
-      <link>https://x.com/fingraph66/status/2126953308258758945</link>
-      <description>&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYQG84AbcAEtBpY.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYQG84AbcAEtBpY.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fingraph66/status/2126953308258758945</guid>
-      <pubDate>Sun, 29 Nov 2026 08:16:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

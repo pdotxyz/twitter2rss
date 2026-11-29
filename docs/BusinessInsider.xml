@@ -6,7 +6,15 @@
     <description>Posts from x.com/BusinessInsider</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 29 Nov 2026 20:13:03 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 20:42:14 +0000</lastBuildDate>
+    <item>
+      <title>《焦虑的一代》的作者为那些努力管理孩子的屏幕时间的父母提供了一些建议。 https://b</title>
+      <link>https://x.com/BusinessInsider/status/2127141107024687218</link>
+      <description>&lt;p&gt;《焦虑的一代》的作者为那些努力管理孩子的屏幕时间的父母提供了一些建议。 https://bit.ly/3WYoYWT&lt;/p&gt;&lt;p&gt;The author of the &amp;#x27;The Anxious Generation&amp;#x27; has some advice for parents struggling to manage their kids&amp;#x27; screen time. https://bit.ly/3WYoYWT&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;《焦虑的一代》的作者为那些努力管理孩子的屏幕时间的父母提供了一些建议。 https://bit.ly/3WYoYWT&lt;/p&gt;&lt;p&gt;The author of the &amp;#x27;The Anxious Generation&amp;#x27; has some advice for parents struggling to manage their kids&amp;#x27; screen time. https://bit.ly/3WYoYWT&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/BusinessInsider/status/2127141107024687218</guid>
+      <pubDate>Sun, 29 Nov 2026 20:42:14 +0000</pubDate>
+    </item>
     <item>
       <title>Leopold Aschenbrenner 的下一个人工智能大赌注：数十亿个机器人 https://bit.ly/4jf5</title>
       <link>https://x.com/BusinessInsider/status/2127133761678573810</link>
@@ -158,14 +166,6 @@
       <content:encoded>&lt;p&gt;美国陆军可能为那些苦苦寻找数据中心所在地的科技公司和开发商提供了一个解决方案。 https://bit.ly/4B0sxKM&lt;/p&gt;&lt;p&gt;The US Army may have a solution for tech companies and developers struggling to find a home for their data centers. https://bit.ly/4B0sxKM&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/BusinessInsider/status/2126758979611116009</guid>
       <pubDate>Sat, 28 Nov 2026 19:23:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>传统主播正在加紧添加垂直短视频。 https://bit.ly/4zJuslP</title>
-      <link>https://x.com/BusinessInsider/status/2126723698946138593</link>
-      <description>&lt;p&gt;传统主播正在加紧添加垂直短视频。 https://bit.ly/4zJuslP&lt;/p&gt;&lt;p&gt;Traditional streamers are sprinting to add short vertical videos. https://bit.ly/4zJuslP&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;传统主播正在加紧添加垂直短视频。 https://bit.ly/4zJuslP&lt;/p&gt;&lt;p&gt;Traditional streamers are sprinting to add short vertical videos. https://bit.ly/4zJuslP&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/BusinessInsider/status/2126723698946138593</guid>
-      <pubDate>Sat, 28 Nov 2026 17:03:37 +0000</pubDate>
     </item>
   </channel>
 </rss>
