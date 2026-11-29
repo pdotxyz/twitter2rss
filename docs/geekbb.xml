@@ -6,7 +6,19 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 28 Nov 2026 15:34:13 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 02:52:23 +0000</lastBuildDate>
+    <item>
+      <title>做 AI 的这帮人脑子是不是都有点……</title>
+      <link>https://x.com/geekbb/status/2126871867848028628</link>
+      <description>&lt;p&gt;做 AI 的这帮人脑子是不是都有点……&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYQqO6kboAAU7qo.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/tweet_video_thumb/HYQqsApbwAA5Xt-.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;做 AI 的这帮人脑子是不是都有点……&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYQqO6kboAAU7qo.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/tweet_video_thumb/HYQqsApbwAA5Xt-.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2126871867848028628</guid>
+      <pubDate>Sun, 29 Nov 2026 02:52:23 +0000</pubDate>
+    </item>
     <item>
       <title>RK3588 KVM 主机上运行的Darwin 版的 Docker 轻量级容器引擎，未来已来？ https://git</title>
       <link>https://x.com/geekbb/status/2126701200674574369</link>
@@ -230,16 +242,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/DilumSanjaya/status/2125634298720260243"&gt;@DilumSanjaya&lt;/a&gt;&lt;/p&gt;&lt;p&gt;制作了一个逐步学习电学的应用程序。&lt;br/&gt;&lt;br/&gt;家里的日常用品如何运作、什么可以保证您的安全，以及一些神奇的技巧。&lt;br/&gt;&lt;br/&gt;37 节课。 21 种语言。&lt;br/&gt;https://how-its-wired.vercel.app&lt;/p&gt;&lt;p&gt;Made an app for learning electricity, step by step.&lt;br/&gt;&lt;br/&gt;How everyday things in your home work, what keeps you safe, and a few tricks that feel like magic.&lt;br/&gt;&lt;br/&gt;37 lessons. 21 languages.&lt;br/&gt;https://how-its-wired.vercel.app&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2125632169674723328/img/0ZeYav-pwMp8Ehme.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2125836448842784801</guid>
       <pubDate>Thu, 26 Nov 2026 06:18:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>每个美国孩子都将获得两股 SpaceX 股票</title>
-      <link>https://x.com/geekbb/status/2125820937585205417</link>
-      <description>&lt;p&gt;每个美国孩子都将获得两股 SpaceX 股票&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/elonmusk/status/2125797463047258119"&gt;@elonmusk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;美国的每个孩子都会收到两份 SpaceX 股票，一份来自公司，一份来自我个人&lt;/p&gt;&lt;p&gt;Every child in America will receive two SpaceX shares, one from the company and one from me personally&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;每个美国孩子都将获得两股 SpaceX 股票&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/elonmusk/status/2125797463047258119"&gt;@elonmusk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;美国的每个孩子都会收到两份 SpaceX 股票，一份来自公司，一份来自我个人&lt;/p&gt;&lt;p&gt;Every child in America will receive two SpaceX shares, one from the company and one from me personally&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2125820937585205417</guid>
-      <pubDate>Thu, 26 Nov 2026 05:16:22 +0000</pubDate>
     </item>
   </channel>
 </rss>
