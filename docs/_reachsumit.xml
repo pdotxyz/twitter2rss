@@ -8,6 +8,30 @@
     <generator>python-feedgen</generator>
     <lastBuildDate>Thu, 26 Nov 2026 06:51:03 +0000</lastBuildDate>
     <item>
+      <title>RT: 我今天分享“indago-embed-small-preview”的初步评估。它是一个 1B 参数、SOTA、上下文</title>
+      <link>https://x.com/n0riskn0r3ward/status/2125341725032087578</link>
+      <description>&lt;p&gt;我今天分享“indago-embed-small-preview”的初步评估。它是一个 1B 参数、SOTA、上下文、量化感知嵌入模型。&lt;br/&gt;&lt;br/&gt;在过去的三周里，我用自己的钱在消费级 GPU 上自行训练了它。&lt;/p&gt;&lt;p&gt;I&amp;#x27;m sharing preliminary evals of `indago-embed-small-preview` today. It&amp;#x27;s a 1B parameter, SOTA, contextual, quantization aware embedding model.&lt;br/&gt;&lt;br/&gt;I trained it by myself, with my own money, on consumer GPUs over the last three weeks.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HX6yzBOWIAA1Yek.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HX6y0G-XYAA0l4X.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HX6y1Y3WgAAH1mh.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HX64KY8WAAEbJFC.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HX64LqqW0AA0NJq.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HX64Tq_XgAAPa8H.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HX64VS7WgAEPjfL.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HX66VPMXAAALU1S.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;我今天分享“indago-embed-small-preview”的初步评估。它是一个 1B 参数、SOTA、上下文、量化感知嵌入模型。&lt;br/&gt;&lt;br/&gt;在过去的三周里，我用自己的钱在消费级 GPU 上自行训练了它。&lt;/p&gt;&lt;p&gt;I&amp;#x27;m sharing preliminary evals of `indago-embed-small-preview` today. It&amp;#x27;s a 1B parameter, SOTA, contextual, quantization aware embedding model.&lt;br/&gt;&lt;br/&gt;I trained it by myself, with my own money, on consumer GPUs over the last three weeks.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HX6yzBOWIAA1Yek.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HX6y0G-XYAA0l4X.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HX6y1Y3WgAAH1mh.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HX64KY8WAAEbJFC.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HX64LqqW0AA0NJq.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HX64Tq_XgAAPa8H.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HX64VS7WgAEPjfL.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HX66VPMXAAALU1S.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/n0riskn0r3ward/status/2125341725032087578</guid>
+      <pubDate>Tue, 24 Nov 2026 21:32:08 +0000</pubDate>
+    </item>
+    <item>
       <title>当重新排名者一起工作时：无需联合训练即可更好更快地重新排名 研究单独训练的重新排</title>
       <link>https://x.com/_reachsumit/status/2125844769322795165</link>
       <description>&lt;p&gt;当重新排名者一起工作时：无需联合训练即可更好更快地重新排名&lt;br/&gt;&lt;br/&gt;研究单独训练的重新排名器的 RAG 级联，发现添加轻量级第一阶段评分器可以提高准确性和速度，尽管增益因设置而异。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.33844&lt;/p&gt;&lt;p&gt;When Rerankers Work Together: Better and Faster Reranking without Joint Training&lt;br/&gt;&lt;br/&gt;Studies RAG cascades of separately trained rerankers and finds that adding a lightweight first-stage scorer can improve accuracy and speed, though gains vary by setup.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.33844&lt;/p&gt;</description>
@@ -56,10 +80,10 @@
       <pubDate>Wed, 25 Nov 2026 18:57:19 +0000</pubDate>
     </item>
     <item>
-      <title>推荐系统的多个基础模型的用户自适应融合 通过加权每个用户的分数来融合文本和视觉基</title>
+      <title>推荐系统多个基础模型的用户自适应融合 通过加权每个用户的分数来融合文本和视觉基础</title>
       <link>https://x.com/_reachsumit/status/2125665033153892564</link>
-      <description>&lt;p&gt;推荐系统的多个基础模型的用户自适应融合&lt;br/&gt;&lt;br/&gt;通过加权每个用户的分数来融合文本和视觉基础模型以进行推荐，因为不同的模型可以帮助不同的用户。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.31951&lt;br/&gt;👨🏽‍💻 https://github.com/kswoo97/UFFO&lt;/p&gt;&lt;p&gt;User-Adaptive Fusion of Multiple Foundation Models for Recommender Systems&lt;br/&gt;&lt;br/&gt;Fuses text and vision foundation models for recommendation by weighting their scores per user, since different models help different users.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.31951&lt;br/&gt;👨🏽‍💻 https://github.com/kswoo97/UFFO&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;推荐系统的多个基础模型的用户自适应融合&lt;br/&gt;&lt;br/&gt;通过加权每个用户的分数来融合文本和视觉基础模型以进行推荐，因为不同的模型可以帮助不同的用户。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.31951&lt;br/&gt;👨🏽‍💻 https://github.com/kswoo97/UFFO&lt;/p&gt;&lt;p&gt;User-Adaptive Fusion of Multiple Foundation Models for Recommender Systems&lt;br/&gt;&lt;br/&gt;Fuses text and vision foundation models for recommendation by weighting their scores per user, since different models help different users.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.31951&lt;br/&gt;👨🏽‍💻 https://github.com/kswoo97/UFFO&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;推荐系统多个基础模型的用户自适应融合&lt;br/&gt;&lt;br/&gt;通过加权每个用户的分数来融合文本和视觉基础模型以进行推荐，因为不同的模型可以帮助不同的用户。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.31951&lt;br/&gt;👨🏽‍💻 https://github.com/kswoo97/UFFO&lt;/p&gt;&lt;p&gt;User-Adaptive Fusion of Multiple Foundation Models for Recommender Systems&lt;br/&gt;&lt;br/&gt;Fuses text and vision foundation models for recommendation by weighting their scores per user, since different models help different users.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.31951&lt;br/&gt;👨🏽‍💻 https://github.com/kswoo97/UFFO&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;推荐系统多个基础模型的用户自适应融合&lt;br/&gt;&lt;br/&gt;通过加权每个用户的分数来融合文本和视觉基础模型以进行推荐，因为不同的模型可以帮助不同的用户。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.31951&lt;br/&gt;👨🏽‍💻 https://github.com/kswoo97/UFFO&lt;/p&gt;&lt;p&gt;User-Adaptive Fusion of Multiple Foundation Models for Recommender Systems&lt;br/&gt;&lt;br/&gt;Fuses text and vision foundation models for recommendation by weighting their scores per user, since different models help different users.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.31951&lt;br/&gt;👨🏽‍💻 https://github.com/kswoo97/UFFO&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/_reachsumit/status/2125665033153892564</guid>
       <pubDate>Wed, 25 Nov 2026 18:56:51 +0000</pubDate>
     </item>
@@ -158,14 +182,6 @@
       <content:encoded>&lt;p&gt;权重编码：通过使用 LLM 代理进行直接权重编辑来发展 Web 规模的推荐系统&lt;br/&gt;&lt;br/&gt;Pinterest 提出了权重编码，其中 LLM 代理通过编辑其权重而不是重新训练来改进生产推荐器，且无需更改服务。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.29613&lt;/p&gt;&lt;p&gt;Weight Coding: Evolving Web-Scale Recommenders through Direct Weight Edits with LLM Agents&lt;br/&gt;&lt;br/&gt;Pinterest presents weight coding, where an LLM agent improves a production recommender by editing its weights instead of retraining, with no serving changes.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.29613&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/_reachsumit/status/2125426982976655422</guid>
       <pubDate>Wed, 25 Nov 2026 03:10:55 +0000</pubDate>
-    </item>
-    <item>
-      <title>代理时代的检索增强一代：传统、现在与前景 对 RAG 的整个生命周期（从索引到编排）进</title>
-      <link>https://x.com/_reachsumit/status/2125426862143017143</link>
-      <description>&lt;p&gt;代理时代的检索增强一代：传统、现在与前景&lt;br/&gt;&lt;br/&gt;对 RAG 的整个生命周期（从索引到编排）进行了调查，将代理工作流程视为自己的范例，还涵盖了评估。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.30181&lt;/p&gt;&lt;p&gt;Retrieval-Augmented Generation in the Agentic Era: Tradition, Present, and Prospect&lt;br/&gt;&lt;br/&gt;Surveys RAG across its full lifecycle, from indexing to orchestration, treats agentic workflows as a paradigm of their own, also covers evaluation.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.30181&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;代理时代的检索增强一代：传统、现在与前景&lt;br/&gt;&lt;br/&gt;对 RAG 的整个生命周期（从索引到编排）进行了调查，将代理工作流程视为自己的范例，还涵盖了评估。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.30181&lt;/p&gt;&lt;p&gt;Retrieval-Augmented Generation in the Agentic Era: Tradition, Present, and Prospect&lt;br/&gt;&lt;br/&gt;Surveys RAG across its full lifecycle, from indexing to orchestration, treats agentic workflows as a paradigm of their own, also covers evaluation.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.30181&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2125426862143017143</guid>
-      <pubDate>Wed, 25 Nov 2026 03:10:27 +0000</pubDate>
     </item>
   </channel>
 </rss>
