@@ -6,14 +6,24 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 29 Nov 2026 10:14:19 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 11:41:22 +0000</lastBuildDate>
+    <item>
+      <title>用 C# 5 加 WinForms 给 FFmpeg 套了层便携壳子，将 FFmpeg 的全部功能集成在一个窗口</title>
+      <link>https://x.com/geekbb/status/2127004990845952070</link>
+      <description>&lt;p&gt;用 C# 5 加 WinForms 给 FFmpeg 套了层便携壳子，将 FFmpeg 的全部功能集成在一个窗口中。&lt;br/&gt;&lt;br/&gt;https://github.com/Aaronstanley78/FFmpeg-Forge-Desktop&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYSjXJwboAAZ2EH.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;用 C# 5 加 WinForms 给 FFmpeg 套了层便携壳子，将 FFmpeg 的全部功能集成在一个窗口中。&lt;br/&gt;&lt;br/&gt;https://github.com/Aaronstanley78/FFmpeg-Forge-Desktop&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYSjXJwboAAZ2EH.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2127004990845952070</guid>
+      <pubDate>Sun, 29 Nov 2026 11:41:22 +0000</pubDate>
+    </item>
     <item>
       <title>未来是不是可以在 Cloudflare 服务端白嫖一台常驻 Linux VPS？ 也许真香的是这种形态 </title>
       <link>https://x.com/geekbb/status/2126983084411376040</link>
       <description>&lt;p&gt;未来是不是可以在 Cloudflare 服务端白嫖一台常驻 Linux VPS？&lt;br/&gt;&lt;br/&gt;也许真香的是这种形态&lt;br/&gt;unkernel 的逻辑是把 CPU 和内存开销推给你的浏览器/手机，而 Cloudflare 只负责存储和网络，算力在本地，状态在边缘的零成本云电脑。&lt;br/&gt;&lt;br/&gt;打开你自己的 Cloudflare Pages 域名，0.3 秒就能恢复出属于你自己的完整 Linux 桌面和开发环境，而 Cloudflare 这边几乎不花一分钱。&lt;br/&gt;&lt;br/&gt;拿 Cloudflare 的 Pages + R2 免费额度当底座，给自己搭一个随时随地打开浏览器就能用的便携个人 Linux，现在就已经可以折腾起来了。&lt;br/&gt;&lt;br/&gt;https://github.com/pithings/unkernel&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/rauchg/status/2126416223592473046"&gt;@rauchg&lt;/a&gt;&lt;/p&gt;&lt;p&gt;https://unkernel.dev 绝对不真实。它在浏览器选项卡中运行完整的 Linux 内核和发行版。没有任何技巧。完整的东西。它可以运行编码代理，甚至可以在 Chrome 中运行 Chrome 🤯，而且它……快！？&lt;/p&gt;&lt;p&gt;https://unkernel.dev is absolutely unreal. It runs a full Linux kernal and distro in a browser tab. No tricks. The full thing. It can run coding agents, it can even run Chrome inside Chrome 🤯 and it&amp;#x27;s… fast!?&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2126415323046019072/img/_7w36L753cVggxQ3.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/rauchg/status/2126416223592473046"&gt;@rauchg&lt;/a&gt;&lt;/p&gt;&lt;p&gt;https://unkernel.dev 绝对不真实。它在浏览器选项卡中运行完整的 Linux 内核和发行版。没有任何技巧。完整的东西。它可以运行编码代理，甚至可以在 Chrome 中运行 Chrome 🤯 而且它......快！？&lt;/p&gt;&lt;p&gt;https://unkernel.dev is absolutely unreal. It runs a full Linux kernal and distro in a browser tab. No tricks. The full thing. It can run coding agents, it can even run Chrome inside Chrome 🤯 and it&amp;#x27;s… fast!?&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2126415323046019072/img/_7w36L753cVggxQ3.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
       <content:encoded>&lt;p&gt;未来是不是可以在 Cloudflare 服务端白嫖一台常驻 Linux VPS？&lt;br/&gt;&lt;br/&gt;也许真香的是这种形态&lt;br/&gt;unkernel 的逻辑是把 CPU 和内存开销推给你的浏览器/手机，而 Cloudflare 只负责存储和网络，算力在本地，状态在边缘的零成本云电脑。&lt;br/&gt;&lt;br/&gt;打开你自己的 Cloudflare Pages 域名，0.3 秒就能恢复出属于你自己的完整 Linux 桌面和开发环境，而 Cloudflare 这边几乎不花一分钱。&lt;br/&gt;&lt;br/&gt;拿 Cloudflare 的 Pages + R2 免费额度当底座，给自己搭一个随时随地打开浏览器就能用的便携个人 Linux，现在就已经可以折腾起来了。&lt;br/&gt;&lt;br/&gt;https://github.com/pithings/unkernel&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/rauchg/status/2126416223592473046"&gt;@rauchg&lt;/a&gt;&lt;/p&gt;&lt;p&gt;https://unkernel.dev 绝对不真实。它在浏览器选项卡中运行完整的 Linux 内核和发行版。没有任何技巧。完整的东西。它可以运行编码代理，甚至可以在 Chrome 中运行 Chrome 🤯，而且它……快！？&lt;/p&gt;&lt;p&gt;https://unkernel.dev is absolutely unreal. It runs a full Linux kernal and distro in a browser tab. No tricks. The full thing. It can run coding agents, it can even run Chrome inside Chrome 🤯 and it&amp;#x27;s… fast!?&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2126415323046019072/img/_7w36L753cVggxQ3.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/rauchg/status/2126416223592473046"&gt;@rauchg&lt;/a&gt;&lt;/p&gt;&lt;p&gt;https://unkernel.dev 绝对不真实。它在浏览器选项卡中运行完整的 Linux 内核和发行版。没有任何技巧。完整的东西。它可以运行编码代理，甚至可以在 Chrome 中运行 Chrome 🤯 而且它......快！？&lt;/p&gt;&lt;p&gt;https://unkernel.dev is absolutely unreal. It runs a full Linux kernal and distro in a browser tab. No tricks. The full thing. It can run coding agents, it can even run Chrome inside Chrome 🤯 and it&amp;#x27;s… fast!?&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2126415323046019072/img/_7w36L753cVggxQ3.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2126983084411376040</guid>
       <pubDate>Sun, 29 Nov 2026 10:14:19 +0000</pubDate>
     </item>
@@ -228,16 +238,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYDYmwwaQAAn28h.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2125937892992360754</guid>
       <pubDate>Thu, 26 Nov 2026 13:01:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>从来没有质疑过孙哥的实力，我的实力只允许我用 DeepSeek-V4.1-Flash-1017 跑 2 个小</title>
-      <link>https://x.com/geekbb/status/2125927958124941779</link>
-      <description>&lt;p&gt;从来没有质疑过孙哥的实力，我的实力只允许我用 DeepSeek-V4.1-Flash-1017 跑  2 个小时，但是蜜雪冰城我可以全款拿下。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/justinsuntron/status/2125919748391334067"&gt;@justinsuntron&lt;/a&gt;&lt;/p&gt;&lt;p&gt;看到小红书上有人质疑我的财富量级。就这么说吧：昨天我写代码做任务，敢让Claude Fable 5.2 Ultracode 跑了 11 个小时。&lt;br/&gt;&lt;br/&gt;开的是 API，按量计费。&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;从来没有质疑过孙哥的实力，我的实力只允许我用 DeepSeek-V4.1-Flash-1017 跑  2 个小时，但是蜜雪冰城我可以全款拿下。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/justinsuntron/status/2125919748391334067"&gt;@justinsuntron&lt;/a&gt;&lt;/p&gt;&lt;p&gt;看到小红书上有人质疑我的财富量级。就这么说吧：昨天我写代码做任务，敢让Claude Fable 5.2 Ultracode 跑了 11 个小时。&lt;br/&gt;&lt;br/&gt;开的是 API，按量计费。&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2125927958124941779</guid>
-      <pubDate>Thu, 26 Nov 2026 12:21:37 +0000</pubDate>
     </item>
   </channel>
 </rss>
