@@ -6,7 +6,17 @@
     <description>Posts from x.com/foxshuo</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 28 Nov 2026 04:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 02:00:01 +0000</lastBuildDate>
+    <item>
+      <title>真的很羞耻么？</title>
+      <link>https://x.com/foxshuo/status/2126858689802051721</link>
+      <description>&lt;p&gt;真的很羞耻么？&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2126738818112045056/img/c_o1PEMD91Vbjkav.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;真的很羞耻么？&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2126738818112045056/img/c_o1PEMD91Vbjkav.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/foxshuo/status/2126858689802051721</guid>
+      <pubDate>Sun, 29 Nov 2026 02:00:01 +0000</pubDate>
+    </item>
     <item>
       <title>今日份的AI作业：暗影黑皮的阿努比斯。</title>
       <link>https://x.com/foxshuo/status/2126526497980826010</link>
@@ -186,16 +196,6 @@
       <content:encoded>&lt;p&gt;GPT-6.2 Astra发布了，比较普遍的评价是，强但不好用，对齐做得太过了，执行任务畏首畏尾。&lt;br/&gt;&lt;br/&gt;Gemini 4的全家桶这个月基本上也发完了，说是重回牌桌没毛，但也就那样，没有超预期的表现。&lt;br/&gt;&lt;br/&gt;虽然很多人不愿意承认，在事实层面，Anthropic已经占据了一个不可被选中和挑战的绝对领先地位，掌控着整个前沿模型的发布节奏，被不被蒸馏、要不要狙击、利润如何定，全由它说了算。&lt;br/&gt;&lt;br/&gt;这个心智建立得太要命了，然后今天就又看到了消息——或者说嘴脸——Anthropoic又决定上调IPO发行价了，再次回归1.5万亿这个估值线，原因不难猜：&lt;br/&gt;&lt;br/&gt;在座各位，一个能打的都没有⋯⋯&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/foxshuo/status/2123048075799527613</guid>
       <pubDate>Wed, 18 Nov 2026 13:38:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>今天的小作文，说小米大模型的负责人罗福莉想要分拆融资，但雷总还没松口。 罗福莉在</title>
-      <link>https://x.com/foxshuo/status/2122987426058563994</link>
-      <description>&lt;p&gt;今天的小作文，说小米大模型的负责人罗福莉想要分拆融资，但雷总还没松口。&lt;br/&gt;&lt;br/&gt;罗福莉在小米的职级已经是升无可升的22级了，再往上就是合伙人了，但她的年龄又太小了，不太可能给，所以⋯⋯&lt;br/&gt;&lt;br/&gt;另外，这条消息传了大半天了，目前还没有得到证实或者证伪，晚点、elsewhere都没跟，但小米那边也没动静，就很诡谲的一片沉默。&lt;br/&gt;&lt;br/&gt;最早的信源是「Top华人科创社」，听起来像营销号，但其实不是，是一个专攻科技圈人事变动的社群，有过很多次提前命中的记录。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HXZQP4zaIAAj-eh.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;今天的小作文，说小米大模型的负责人罗福莉想要分拆融资，但雷总还没松口。&lt;br/&gt;&lt;br/&gt;罗福莉在小米的职级已经是升无可升的22级了，再往上就是合伙人了，但她的年龄又太小了，不太可能给，所以⋯⋯&lt;br/&gt;&lt;br/&gt;另外，这条消息传了大半天了，目前还没有得到证实或者证伪，晚点、elsewhere都没跟，但小米那边也没动静，就很诡谲的一片沉默。&lt;br/&gt;&lt;br/&gt;最早的信源是「Top华人科创社」，听起来像营销号，但其实不是，是一个专攻科技圈人事变动的社群，有过很多次提前命中的记录。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HXZQP4zaIAAj-eh.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/foxshuo/status/2122987426058563994</guid>
-      <pubDate>Wed, 18 Nov 2026 09:37:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
