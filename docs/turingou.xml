@@ -6,7 +6,27 @@
     <description>Posts from x.com/turingou</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 28 Nov 2026 10:11:08 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 06:41:43 +0000</lastBuildDate>
+    <item>
+      <title>不要在自己的电脑上进行研发，使用这些 UltraPlan 提供的云服务器和云项目。目前我的</title>
+      <link>https://x.com/turingou/status/2126929581181657495</link>
+      <description>&lt;p&gt;不要在自己的电脑上进行研发，使用这些 UltraPlan 提供的云服务器和云项目。目前我的最佳实践就是 Claude Projects Beta 版本，如果非要用自己的电脑，建议只用来做构建&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/madawei2699/status/2126693299285262340"&gt;@madawei2699&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我的16g+256g M4 macmini也每时每刻处于爆掉的状态，一旦antigravity，codex并行开搞，不是磁盘爆就是内存爆，几乎每天都需要让deepseek来快速清理磁盘和内存😂哪怕有agent云环境某些也需要在本地才能搞，试了下 @AmpCode 感觉理论上应该能解决这个问题，如果模型能支持 gemini 订阅就好了&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;不要在自己的电脑上进行研发，使用这些 UltraPlan 提供的云服务器和云项目。目前我的最佳实践就是 Claude Projects Beta 版本，如果非要用自己的电脑，建议只用来做构建&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/madawei2699/status/2126693299285262340"&gt;@madawei2699&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我的16g+256g M4 macmini也每时每刻处于爆掉的状态，一旦antigravity，codex并行开搞，不是磁盘爆就是内存爆，几乎每天都需要让deepseek来快速清理磁盘和内存😂哪怕有agent云环境某些也需要在本地才能搞，试了下 @AmpCode 感觉理论上应该能解决这个问题，如果模型能支持 gemini 订阅就好了&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/turingou/status/2126929581181657495</guid>
+      <pubDate>Sun, 29 Nov 2026 06:41:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>如果你已经订阅了 Google AI Ultra Plan，它甚至还附赠一台 VPS，它账户每月赠送的 GC</title>
+      <link>https://x.com/turingou/status/2126923237485613140</link>
+      <description>&lt;p&gt;如果你已经订阅了 Google AI Ultra Plan，它甚至还附赠一台 VPS，它账户每月赠送的 GCP 额度，可以开一台台湾（亚洲最便宜 GCP）2 核 4 GB（e2-medium）型号 VPS 而无需额外花钱，从东京 ping 过去只有 50-60ms，对大陆的朋友来说，甚至可以用它搭建梯子。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYRZUqgaIAA838C.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;如果你已经订阅了 Google AI Ultra Plan，它甚至还附赠一台 VPS，它账户每月赠送的 GCP 额度，可以开一台台湾（亚洲最便宜 GCP）2 核 4 GB（e2-medium）型号 VPS 而无需额外花钱，从东京 ping 过去只有 50-60ms，对大陆的朋友来说，甚至可以用它搭建梯子。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYRZUqgaIAA838C.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/turingou/status/2126923237485613140</guid>
+      <pubDate>Sun, 29 Nov 2026 06:16:30 +0000</pubDate>
+    </item>
     <item>
       <title>长此以往，我怀疑人类还是否可能再拥有 insight，语言的空间一但采用自动化的实验逼近</title>
       <link>https://x.com/turingou/status/2126619895454650614</link>
@@ -176,26 +196,6 @@
       <content:encoded>&lt;p&gt;小豆的连接器相比于 Muse 或者是 Grokbot 的，实在是太少太少了&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/turingou/status/2125951009801552062</guid>
       <pubDate>Thu, 26 Nov 2026 13:53:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>越来越多的普通用户开始尝试我之前使用个人助理（比如说 Grok bot）来管理自己的一日</title>
-      <link>https://x.com/turingou/status/2125911028362043637</link>
-      <description>&lt;p&gt;越来越多的普通用户开始尝试我之前使用个人助理（比如说 Grok bot）来管理自己的一日三餐。&lt;br/&gt;&lt;br/&gt;个人助理能够达到的水准，基本上和正常人类是一致的。但在许多发达国家，要实现正常人类完成这样的服务，成本不可想象。这种产品一旦出现就会绑定使用体验，无法再回去以前的生活了&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/yufuinnomori_28/status/2125874610386403666"&gt;@yufuinnomori_28&lt;/a&gt;&lt;/p&gt;&lt;p&gt;museが圧倒的に便利がすぎてmuse依存に陥っている。例えば「ネットスーパーで適当に3日分の買い物をして。献立はヘルシオとホットクックで作れるものを中心に味噌汁やサラダを添えることを想定して」と入力をすると勝手に買い物をして夕方までに届けてくれる。&lt;br/&gt;そしてホットクックやヘルシオのレシピも送ってくれる。&lt;br/&gt;更に事前に夜のタイムスケジュールを送っておくと調理開始のタイミングをmuseが判断して通知を送ってくれる。&lt;br/&gt;神のようなアプリ。AIはここまで来たんだと恐怖すら覚える。&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;越来越多的普通用户开始尝试我之前使用个人助理（比如说 Grok bot）来管理自己的一日三餐。&lt;br/&gt;&lt;br/&gt;个人助理能够达到的水准，基本上和正常人类是一致的。但在许多发达国家，要实现正常人类完成这样的服务，成本不可想象。这种产品一旦出现就会绑定使用体验，无法再回去以前的生活了&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/yufuinnomori_28/status/2125874610386403666"&gt;@yufuinnomori_28&lt;/a&gt;&lt;/p&gt;&lt;p&gt;museが圧倒的に便利がすぎてmuse依存に陥っている。例えば「ネットスーパーで適当に3日分の買い物をして。献立はヘルシオとホットクックで作れるものを中心に味噌汁やサラダを添えることを想定して」と入力をすると勝手に買い物をして夕方までに届けてくれる。&lt;br/&gt;そしてホットクックやヘルシオのレシピも送ってくれる。&lt;br/&gt;更に事前に夜のタイムスケジュールを送っておくと調理開始のタイミングをmuseが判断して通知を送ってくれる。&lt;br/&gt;神のようなアプリ。AIはここまで来たんだと恐怖すら覚える。&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/turingou/status/2125911028362043637</guid>
-      <pubDate>Thu, 26 Nov 2026 11:14:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>我几个月之前不是在用 GPT 操作一个专业的视频剪辑软件叫达芬奇，然后做 vlog 嘛？这</title>
-      <link>https://x.com/turingou/status/2125908285215953101</link>
-      <description>&lt;p&gt;我几个月之前不是在用 GPT 操作一个专业的视频剪辑软件叫达芬奇，然后做 vlog 嘛？这个其实是完全在云电脑当中帮啵啵设置的，就很简单：直接在他的云电脑里面登录你的苹果 Apple 相册，剩下的所有事情都交给 Claude Code 来做。效果其实蛮好的，做个人的相册回忆、旅行 MV、Vlog，甚至任何你可以想到的，都可以让它自动发挥！而且因为 X 也是在那边登录的，所以它可以借助数据来形成飞轮&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/bobo_sumi/status/2125424235476848879"&gt;@bobo_sumi&lt;/a&gt;&lt;/p&gt;&lt;p&gt;「ふわりここに」MV✧&lt;br/&gt;&lt;br/&gt;封面是今年看完 toe 的那晚拍的&lt;br/&gt;喝了一点柠檬酒 两个人一前一后走着 有一搭没一搭说着无厘头的话&lt;br/&gt;抬头 天还没完全黑 留着我喜欢的蓝色&lt;br/&gt;星星隐约闪着 心情也跟着ふわり地往天上飘…&lt;br/&gt;&lt;br/&gt;这支 MV 是 Claude 读完我的相册剪的&lt;br/&gt;它照着歌词挑画面 唱到「かぜ かぜ」「なにも&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2125295352706412544/img/yuxZXGNnnOR99BWr.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;我几个月之前不是在用 GPT 操作一个专业的视频剪辑软件叫达芬奇，然后做 vlog 嘛？这个其实是完全在云电脑当中帮啵啵设置的，就很简单：直接在他的云电脑里面登录你的苹果 Apple 相册，剩下的所有事情都交给 Claude Code 来做。效果其实蛮好的，做个人的相册回忆、旅行 MV、Vlog，甚至任何你可以想到的，都可以让它自动发挥！而且因为 X 也是在那边登录的，所以它可以借助数据来形成飞轮&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/bobo_sumi/status/2125424235476848879"&gt;@bobo_sumi&lt;/a&gt;&lt;/p&gt;&lt;p&gt;「ふわりここに」MV✧&lt;br/&gt;&lt;br/&gt;封面是今年看完 toe 的那晚拍的&lt;br/&gt;喝了一点柠檬酒 两个人一前一后走着 有一搭没一搭说着无厘头的话&lt;br/&gt;抬头 天还没完全黑 留着我喜欢的蓝色&lt;br/&gt;星星隐约闪着 心情也跟着ふわり地往天上飘…&lt;br/&gt;&lt;br/&gt;这支 MV 是 Claude 读完我的相册剪的&lt;br/&gt;它照着歌词挑画面 唱到「かぜ かぜ」「なにも&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2125295352706412544/img/yuxZXGNnnOR99BWr.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/turingou/status/2125908285215953101</guid>
-      <pubDate>Thu, 26 Nov 2026 11:03:27 +0000</pubDate>
     </item>
   </channel>
 </rss>
