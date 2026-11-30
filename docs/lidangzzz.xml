@@ -6,7 +6,35 @@
     <description>Posts from x.com/lidangzzz</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 30 Nov 2026 19:50:02 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 21:28:28 +0000</lastBuildDate>
+    <item>
+      <title>就AI听床师们反复复读“破解RSA”这件事，我的观点很简单： 一个conjecture/hypnosis数</title>
+      <link>https://x.com/lidangzzz/status/2127515126345724053</link>
+      <description>&lt;p&gt;就AI听床师们反复复读“破解RSA”这件事，我的观点很简单：&lt;br/&gt;&lt;br/&gt;一个conjecture/hypnosis数学猜想被证明/证伪，是一个复杂但可预测的事情，我今年讲了一整年，搜索空间巨大，可能需要非常复杂的方法和路径推断出来，同时验证非常简单（lean4），&lt;br/&gt;&lt;br/&gt;虽然人脑子证不出来，但是人脑子知道局限性在于自己的智力、算力、能力、知识储备，没办法构建足够复杂且路径正确的证明工具，&lt;br/&gt;&lt;br/&gt;如果用agent辅助搜索证明，用lean4去验证，那么就彻底解决了人脑子的瓶颈，那么这个猜想是迟早会被证明或者证伪的，这是一定会发生的。&lt;br/&gt;&lt;br/&gt;但是一个加密算法被彻底破解，这是一个几乎不可能的事情，&lt;br/&gt;&lt;br/&gt;原因很简单，人脑子虽然笨，但是知道一个已经成熟的cryptography学术领域共识的加密算法，是一个heavily proof-based方法，绝大多数的情况是可以被证明是安全的，沿着现有的数学体系，就能保证一个算法的安全性，&lt;br/&gt;&lt;br/&gt;哪怕算法不是100%不可攻破的，至少现有的proof-based theory完备数学证明可以导出一个加密算法被攻破的概率是极低的，这是已经有数学工具的结果，&lt;br/&gt;&lt;br/&gt;就是说，我的人脑子再笨，但我也要相信现有的数学体系，现有数学体系已经证明它的安全性的尺度，那么就不会被破解，&lt;br/&gt;&lt;br/&gt;还有一种概率，就是构建一些方法去碰撞一些加密算法的结果，可能会以较大概率（提升几个数量级）去搞到一个可以爆破的方法，&lt;br/&gt;&lt;br/&gt;这种方法过去一直存在，但一般构造条件非常苛刻，对于绝大多数的场景也不适用，而且一旦出现了这种现象，大批大批的码农也会连夜敲代码研究换掉现有算法。&lt;br/&gt;&lt;br/&gt;就这么简单的一个事情，绝大多数高考600分以下智力二等残废的这些民办三本文科AI听床师们是不懂的，他们只想不断在推特上反复传播扩散“这次世界真的完蛋了，全倒闭了”这种观点。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;就AI听床师们反复复读“破解RSA”这件事，我的观点很简单：&lt;br/&gt;&lt;br/&gt;一个conjecture/hypnosis数学猜想被证明/证伪，是一个复杂但可预测的事情，我今年讲了一整年，搜索空间巨大，可能需要非常复杂的方法和路径推断出来，同时验证非常简单（lean4），&lt;br/&gt;&lt;br/&gt;虽然人脑子证不出来，但是人脑子知道局限性在于自己的智力、算力、能力、知识储备，没办法构建足够复杂且路径正确的证明工具，&lt;br/&gt;&lt;br/&gt;如果用agent辅助搜索证明，用lean4去验证，那么就彻底解决了人脑子的瓶颈，那么这个猜想是迟早会被证明或者证伪的，这是一定会发生的。&lt;br/&gt;&lt;br/&gt;但是一个加密算法被彻底破解，这是一个几乎不可能的事情，&lt;br/&gt;&lt;br/&gt;原因很简单，人脑子虽然笨，但是知道一个已经成熟的cryptography学术领域共识的加密算法，是一个heavily proof-based方法，绝大多数的情况是可以被证明是安全的，沿着现有的数学体系，就能保证一个算法的安全性，&lt;br/&gt;&lt;br/&gt;哪怕算法不是100%不可攻破的，至少现有的proof-based theory完备数学证明可以导出一个加密算法被攻破的概率是极低的，这是已经有数学工具的结果，&lt;br/&gt;&lt;br/&gt;就是说，我的人脑子再笨，但我也要相信现有的数学体系，现有数学体系已经证明它的安全性的尺度，那么就不会被破解，&lt;br/&gt;&lt;br/&gt;还有一种概率，就是构建一些方法去碰撞一些加密算法的结果，可能会以较大概率（提升几个数量级）去搞到一个可以爆破的方法，&lt;br/&gt;&lt;br/&gt;这种方法过去一直存在，但一般构造条件非常苛刻，对于绝大多数的场景也不适用，而且一旦出现了这种现象，大批大批的码农也会连夜敲代码研究换掉现有算法。&lt;br/&gt;&lt;br/&gt;就这么简单的一个事情，绝大多数高考600分以下智力二等残废的这些民办三本文科AI听床师们是不懂的，他们只想不断在推特上反复传播扩散“这次世界真的完蛋了，全倒闭了”这种观点。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2127515126345724053</guid>
+      <pubDate>Mon, 30 Nov 2026 21:28:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>X上的人足够多，光谱足够巨大复杂，信息壁垒非常严重，每个圈子都不想看其他圈子的内</title>
+      <link>https://x.com/lidangzzz/status/2127511548549554487</link>
+      <description>&lt;p&gt;X上的人足够多，光谱足够巨大复杂，信息壁垒非常严重，每个圈子都不想看其他圈子的内容，越魔怔越隔离，比如粉红、反贼、辱A、辱B、AI听床、web3、皇汉、川粉、精日、中南海听床、民运、反台的、反疫苗的，&lt;br/&gt;&lt;br/&gt;threads上价值观非常趋同，就是从X逃离出来的本国母语日子人，给人一种早期twitter的感觉。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/strrlthedev/status/2127482888773910659"&gt;@strrlthedev&lt;/a&gt;&lt;/p&gt;&lt;p&gt;貌似 Threads 上面比 X 上活人多多了… 是个不错的地方&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;X上的人足够多，光谱足够巨大复杂，信息壁垒非常严重，每个圈子都不想看其他圈子的内容，越魔怔越隔离，比如粉红、反贼、辱A、辱B、AI听床、web3、皇汉、川粉、精日、中南海听床、民运、反台的、反疫苗的，&lt;br/&gt;&lt;br/&gt;threads上价值观非常趋同，就是从X逃离出来的本国母语日子人，给人一种早期twitter的感觉。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/strrlthedev/status/2127482888773910659"&gt;@strrlthedev&lt;/a&gt;&lt;/p&gt;&lt;p&gt;貌似 Threads 上面比 X 上活人多多了… 是个不错的地方&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2127511548549554487</guid>
+      <pubDate>Mon, 30 Nov 2026 21:14:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>RT: cursor 正式被夺舍， SpaceX 吞并完成， 原班子创业大成功，财富自由全跑路。</title>
+      <link>https://x.com/fiapp_pro/status/2127476387602956757</link>
+      <description>&lt;p&gt;cursor 正式被夺舍，&lt;br/&gt;&lt;br/&gt;SpaceX 吞并完成，&lt;br/&gt;&lt;br/&gt;原班子创业大成功，财富自由全跑路。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/build/status/2127470300136964424"&gt;@build&lt;/a&gt;&lt;/p&gt;&lt;p&gt;今天，Cursor 变成了 Grok Build。&lt;br/&gt;&lt;br/&gt;我们还从头开始重写了它。它的速度提高了 3-10 倍，并且使用的内存更少。&lt;/p&gt;&lt;p&gt;Today, Cursor becomes Grok Build.&lt;br/&gt;&lt;br/&gt;We also rewrote it from scratch. It’s 3-10x faster and uses less memory.&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYZLEH9WIAIfj-s.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;cursor 正式被夺舍，&lt;br/&gt;&lt;br/&gt;SpaceX 吞并完成，&lt;br/&gt;&lt;br/&gt;原班子创业大成功，财富自由全跑路。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/build/status/2127470300136964424"&gt;@build&lt;/a&gt;&lt;/p&gt;&lt;p&gt;今天，Cursor 变成了 Grok Build。&lt;br/&gt;&lt;br/&gt;我们还从头开始重写了它。它的速度提高了 3-10 倍，并且使用的内存更少。&lt;/p&gt;&lt;p&gt;Today, Cursor becomes Grok Build.&lt;br/&gt;&lt;br/&gt;We also rewrote it from scratch. It’s 3-10x faster and uses less memory.&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYZLEH9WIAIfj-s.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fiapp_pro/status/2127476387602956757</guid>
+      <pubDate>Mon, 30 Nov 2026 18:54:32 +0000</pubDate>
+    </item>
     <item>
       <title>1. 我支持药物科普，但我不推荐任何人在互联网上推荐别人购买处方药，因为你根本不知</title>
       <link>https://x.com/lidangzzz/status/2127490356195324385</link>
@@ -164,34 +192,6 @@
       <content:encoded>&lt;p&gt;我个人理解，LLM benchmark应该像智库一样做consulting，是可以持续挣钱的。&lt;br/&gt;&lt;br/&gt;比如商业模式最成熟的一类数据咨询，就是各种民调，客户就是关注民调的大企业和行业巨头们，5%的结论给大家免费看，100%的完整报告可以一次性付一大笔钱买，也可以拆分成几个部分买，也可以额外付费直接买真人咨询服务。&lt;br/&gt;&lt;br/&gt;这种consulting需要一些专业认证，需要长期砸钱维护自己的权威性、品牌和口碑，比如付钱让ISO认证，让一些行业组织认证，常年接触一些传统行业和其他行业的超级大客户，常年给他们提供金牌服务等等。&lt;br/&gt;&lt;br/&gt;很多大企业需要常年买这种consulting服务，比如买哪家LLM，买哪家self hosted GPU服务，用哪家agent，买哪家coding plan和API，采购哪家sandbox和storage，买哪些infra for agent，这些都是他们面临的真实问题，&lt;br/&gt;&lt;br/&gt;目前这种服务提供大部分还是传统consulting服务的公司，里面提供服务的都是北美民办三本LAC文科宝妈拿chatgpt直接给你的AI slop pdf文档和slides，我相信他们一定是狗屁不懂，&lt;br/&gt;&lt;br/&gt;在做的各位tech nerd真心实意提供的服务，一定更值钱，更有口碑，更专业。&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/lidangzzz/status/2127033533751328928</guid>
       <pubDate>Sun, 29 Nov 2026 13:34:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>我理解穿汉服， 但我不理解民办三本文科宝妈们天天让孩子穿汉服上学，并且天天把自家</title>
-      <link>https://x.com/lidangzzz/status/2127021673694269622</link>
-      <description>&lt;p&gt;我理解穿汉服，&lt;br/&gt;&lt;br/&gt;但我不理解民办三本文科宝妈们天天让孩子穿汉服上学，并且天天把自家娃发在抖音上，还教育别人“汉人小孩必须穿汉服”。&lt;br/&gt;&lt;br/&gt;现实中穿汉服的都是自己穿着玩，网上这些穿汉服的基本一口一个“汉人”、“鞑子”，仿佛这个世界上谁不穿汉服谁就是杀了他亲妈的满人一样。&lt;br/&gt;&lt;br/&gt;这个圈子现在这么魔怔了？&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYSybbOWIAAhZ9Q.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;我理解穿汉服，&lt;br/&gt;&lt;br/&gt;但我不理解民办三本文科宝妈们天天让孩子穿汉服上学，并且天天把自家娃发在抖音上，还教育别人“汉人小孩必须穿汉服”。&lt;br/&gt;&lt;br/&gt;现实中穿汉服的都是自己穿着玩，网上这些穿汉服的基本一口一个“汉人”、“鞑子”，仿佛这个世界上谁不穿汉服谁就是杀了他亲妈的满人一样。&lt;br/&gt;&lt;br/&gt;这个圈子现在这么魔怔了？&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYSybbOWIAAhZ9Q.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2127021673694269622</guid>
-      <pubDate>Sun, 29 Nov 2026 12:47:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>2027年买房指导攻略 https://x.com/i/spaces/1evmZQpOvYLYXA</title>
-      <link>https://x.com/lidangzzz/status/2127015336499187856</link>
-      <description>&lt;p&gt;2027年买房指导攻略 https://x.com/i/spaces/1evmZQpOvYLYXA&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;2027年买房指导攻略 https://x.com/i/spaces/1evmZQpOvYLYXA&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2127015336499187856</guid>
-      <pubDate>Sun, 29 Nov 2026 12:22:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>实话实说，就编程这一块，北大哲学系本科+博士学历+清华科学史教授title，没有天津耀</title>
-      <link>https://x.com/lidangzzz/status/2127004543556948185</link>
-      <description>&lt;p&gt;实话实说，就编程这一块，北大哲学系本科+博士学历+清华科学史教授title，没有天津耀华中学初中学历含金量高。&lt;br/&gt;&lt;br/&gt;至少现在的天津耀华中学初中生，闭着眼用C语言手写merge sort没有任何问题，&lt;br/&gt;&lt;br/&gt;不会像这个胡翌霖跟个大傻逼一样说出来这种话。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/ritsu8964/status/2127003088536154316"&gt;@ritsu8964&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@lidangzzz 北大哲学和大专计算机哪个有含金量？&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;实话实说，就编程这一块，北大哲学系本科+博士学历+清华科学史教授title，没有天津耀华中学初中学历含金量高。&lt;br/&gt;&lt;br/&gt;至少现在的天津耀华中学初中生，闭着眼用C语言手写merge sort没有任何问题，&lt;br/&gt;&lt;br/&gt;不会像这个胡翌霖跟个大傻逼一样说出来这种话。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/ritsu8964/status/2127003088536154316"&gt;@ritsu8964&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@lidangzzz 北大哲学和大专计算机哪个有含金量？&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2127004543556948185</guid>
-      <pubDate>Sun, 29 Nov 2026 11:39:35 +0000</pubDate>
     </item>
   </channel>
 </rss>
