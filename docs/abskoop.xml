@@ -6,7 +6,15 @@
     <description>Posts from x.com/abskoop</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 30 Nov 2026 14:34:40 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:28:22 +0000</lastBuildDate>
+    <item>
+      <title>有了AI后 人人都是伟大的产品经理 好样的👍</title>
+      <link>https://x.com/abskoop/status/2127424506587426842</link>
+      <description>&lt;p&gt;有了AI后 &lt;br/&gt;&lt;br/&gt;人人都是伟大的产品经理 &lt;br/&gt;&lt;br/&gt;好样的👍&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;有了AI后 &lt;br/&gt;&lt;br/&gt;人人都是伟大的产品经理 &lt;br/&gt;&lt;br/&gt;好样的👍&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/abskoop/status/2127424506587426842</guid>
+      <pubDate>Mon, 30 Nov 2026 15:28:22 +0000</pubDate>
+    </item>
     <item>
       <title>原来ChatGPT诞生已经4年了 今天可是ChatGPT生日 我也属于早期的一批ChatGPT用户了 第</title>
       <link>https://x.com/abskoop/status/2127410992258879752</link>
@@ -210,16 +218,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HX_ghMlbgAASk1c.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/abskoop/status/2125664632140701772</guid>
       <pubDate>Wed, 25 Nov 2026 18:55:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>Muse的logo动画有点过分可爱了吧</title>
-      <link>https://x.com/abskoop/status/2125606528774541484</link>
-      <description>&lt;p&gt;Muse的logo动画有点过分可爱了吧&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HX-qeKda4AAVQKs.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Muse的logo动画有点过分可爱了吧&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HX-qeKda4AAVQKs.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/abskoop/status/2125606528774541484</guid>
-      <pubDate>Wed, 25 Nov 2026 15:04:22 +0000</pubDate>
     </item>
   </channel>
 </rss>

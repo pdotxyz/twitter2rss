@@ -6,7 +6,23 @@
     <description>Posts from x.com/MarsBit2022</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 30 Nov 2026 13:39:45 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 16:00:00 +0000</lastBuildDate>
+    <item>
+      <title>国会听证会和英伟达GTC大会在“同一天”，黄仁勋下周如何亮相？ 英伟达CEO黄仁勋在复职</title>
+      <link>https://x.com/MarsBit2022/status/2127432465929343344</link>
+      <description>&lt;p&gt;国会听证会和英伟达GTC大会在“同一天”，黄仁勋下周如何亮相？&lt;br/&gt;&lt;br/&gt;英伟达CEO黄仁勋在复职后遭遇日程冲突：12月1日需出席众议院三委员会闭门质询，12月3日作为唯一证人出席参议院银行委员会公开听证会，与其原定主持的GTC华盛顿大会撞期；公司被迫由高管代讲主题演讲。听证会聚焦AI出口管制、公司治理及政府干预，同时面临司法部、SEC等多重调查；GTC转向强调AI基础设施、物理AI与开放模型，力推Vera Rubin平台及DSX POD等新品；资本市场则担忧AI资本支出回报率及供应链扰动，东南亚出口受限已波及亚洲半导体产业链。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261129140610338633.html?lang=zh-CN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;国会听证会和英伟达GTC大会在“同一天”，黄仁勋下周如何亮相？&lt;br/&gt;&lt;br/&gt;英伟达CEO黄仁勋在复职后遭遇日程冲突：12月1日需出席众议院三委员会闭门质询，12月3日作为唯一证人出席参议院银行委员会公开听证会，与其原定主持的GTC华盛顿大会撞期；公司被迫由高管代讲主题演讲。听证会聚焦AI出口管制、公司治理及政府干预，同时面临司法部、SEC等多重调查；GTC转向强调AI基础设施、物理AI与开放模型，力推Vera Rubin平台及DSX POD等新品；资本市场则担忧AI资本支出回报率及供应链扰动，东南亚出口受限已波及亚洲半导体产业链。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261129140610338633.html?lang=zh-CN&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2127432465929343344</guid>
+      <pubDate>Mon, 30 Nov 2026 16:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>⚡观点：比特币不受量子计算传闻影响，其抗量子签名方案采用更保守的哈希方案 11 月 3</title>
+      <link>https://x.com/MarsBit2022/status/2127426195134501047</link>
+      <description>&lt;p&gt;⚡观点：比特币不受量子计算传闻影响，其抗量子签名方案采用更保守的哈希方案&lt;br/&gt;&lt;br/&gt;11 月 30 日，Blockstream 联合创始人 Adam Back 表示，比特币持有者无需担忧近期的量子计算相关传闻。他指出，比特币并不使用 NIST 基于格（lattice）的 ML-DSA 算法（即便该算法受到所谓泄露的标题党论文影响）；量子计算机目前仍处于实验阶段。此外，比特币的抗量子（PQ）签名提案采用的是更保守的、基于哈希的 SLH-DSA 方案，并针对比特币进行了优化，即 SHRINCS。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;⚡观点：比特币不受量子计算传闻影响，其抗量子签名方案采用更保守的哈希方案&lt;br/&gt;&lt;br/&gt;11 月 30 日，Blockstream 联合创始人 Adam Back 表示，比特币持有者无需担忧近期的量子计算相关传闻。他指出，比特币并不使用 NIST 基于格（lattice）的 ML-DSA 算法（即便该算法受到所谓泄露的标题党论文影响）；量子计算机目前仍处于实验阶段。此外，比特币的抗量子（PQ）签名提案采用的是更保守的、基于哈希的 SLH-DSA 方案，并针对比特币进行了优化，即 SHRINCS。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2127426195134501047</guid>
+      <pubDate>Mon, 30 Nov 2026 15:35:05 +0000</pubDate>
+    </item>
     <item>
       <title>⚡Tom Lee：AI加剧网络安全担忧，有助于推动资产上链进程 11 月 30 日，Bitmine 董事</title>
       <link>https://x.com/MarsBit2022/status/2127397171171676411</link>
@@ -150,22 +166,6 @@
       <content:encoded>&lt;p&gt;WLFI闪崩50%、USD1脱锚，特朗普家族的加密帝国崩塌？&lt;br/&gt;&lt;br/&gt;特朗普家族加密项目World Liberty Financial遭遇严重危机：治理代币WLFI单日闪崩超50%、累计下跌近96%；为避免抵押50亿枚WLFI的巨额借贷被清算，项目方割肉抛售1.2万枚ETH亏损近2000万美元，并将资金紧急转入Dolomite；旗下稳定币USD1一度脱锚6%，市值月缩水超10亿美元；同时面临民主党主导的国会多委员会调查及政治风险上升，弹劾概率达74%。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261128161040026620.html?lang=zh-CN&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/MarsBit2022/status/2126949282880315451</guid>
       <pubDate>Sun, 29 Nov 2026 08:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>CoinShares 研究主管：比特币接近熊市尾声，突破 9 万美元还缺什么？ CoinShares研究</title>
-      <link>https://x.com/MarsBit2022/status/2126888884005220731</link>
-      <description>&lt;p&gt;CoinShares 研究主管：比特币接近熊市尾声，突破 9 万美元还缺什么？&lt;br/&gt;&lt;br/&gt;CoinShares研究主管James Butterfill分析指出，比特币链上估值已处周期低位，RSI与MVRV指标显示超卖，或接近熊市尾声；但短期仍将震荡于6万至9万美元区间，突破需货币政策转向或重大催化剂；机构配置比例微升至1.3%，分散投资成首要动机，投机占比降至9%。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261127180419305857.html?lang=zh-CN&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;CoinShares 研究主管：比特币接近熊市尾声，突破 9 万美元还缺什么？&lt;br/&gt;&lt;br/&gt;CoinShares研究主管James Butterfill分析指出，比特币链上估值已处周期低位，RSI与MVRV指标显示超卖，或接近熊市尾声；但短期仍将震荡于6万至9万美元区间，突破需货币政策转向或重大催化剂；机构配置比例微升至1.3%，分散投资成首要动机，投机占比降至9%。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261127180419305857.html?lang=zh-CN&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2126888884005220731</guid>
-      <pubDate>Sun, 29 Nov 2026 04:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>⚡Alliance 创始合伙人 Qiao Wang：标普或先破 8000 点，随后结束本轮牛市 Alliance </title>
-      <link>https://x.com/MarsBit2022/status/2126876197074407709</link>
-      <description>&lt;p&gt;⚡Alliance 创始合伙人 Qiao Wang：标普或先破 8000 点，随后结束本轮牛市&lt;br/&gt;&lt;br/&gt;Alliance 创始合伙人、Messari 前产品负责人 Qiao Wang 在其个人账号发文，阐述其对股市的基准情形判断。 Qiao Wang 称，股市还将至少有两到三个月的上涨，标普 500 或将突破 8000 点并再创新高，空头投降后，始于 2022 年的牛市将结束。他指出，此轮回调较为极端，恐慌指数 VIX 一度升至 40，反弹同样可能较为猛烈；一季度财报或表现较好，通胀也将回落。即便指数未能创新高，仍可能出现猛烈反弹。 不过他预计，二季度现实将显现，空头可能被证明是对的，只是早了一个小周期。他称，资金正流向实体经济，云厂商开始举债并增发，人工智能实验室营收或在放缓，指数盈利更可能下行。此后或将出现新冠疫情以来最大规模的刺激，各类资产可能大幅上涨，比特币将再次成为涨幅最快的资产。刺激的触发因素将是实质性熊市或经济衰退，两党都可能支持。上述内容为其个人观点。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;⚡Alliance 创始合伙人 Qiao Wang：标普或先破 8000 点，随后结束本轮牛市&lt;br/&gt;&lt;br/&gt;Alliance 创始合伙人、Messari 前产品负责人 Qiao Wang 在其个人账号发文，阐述其对股市的基准情形判断。 Qiao Wang 称，股市还将至少有两到三个月的上涨，标普 500 或将突破 8000 点并再创新高，空头投降后，始于 2022 年的牛市将结束。他指出，此轮回调较为极端，恐慌指数 VIX 一度升至 40，反弹同样可能较为猛烈；一季度财报或表现较好，通胀也将回落。即便指数未能创新高，仍可能出现猛烈反弹。 不过他预计，二季度现实将显现，空头可能被证明是对的，只是早了一个小周期。他称，资金正流向实体经济，云厂商开始举债并增发，人工智能实验室营收或在放缓，指数盈利更可能下行。此后或将出现新冠疫情以来最大规模的刺激，各类资产可能大幅上涨，比特币将再次成为涨幅最快的资产。刺激的触发因素将是实质性熊市或经济衰退，两党都可能支持。上述内容为其个人观点。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2126876197074407709</guid>
-      <pubDate>Sun, 29 Nov 2026 03:09:35 +0000</pubDate>
     </item>
   </channel>
 </rss>

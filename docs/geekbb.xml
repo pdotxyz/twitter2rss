@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 30 Nov 2026 15:00:16 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:45:54 +0000</lastBuildDate>
+    <item>
+      <title>好有创意，把程序坞变成你的 AI 油量表。 不用挨个切进五六个 AI 客户端或网页后台翻</title>
+      <link>https://x.com/geekbb/status/2127428920282841289</link>
+      <description>&lt;p&gt;好有创意，把程序坞变成你的 AI 油量表。&lt;br/&gt;&lt;br/&gt;不用挨个切进五六个 AI 客户端或网页后台翻用量，把剩余额度和重置倒计时直接挂在 macOS 程序坞和菜单栏上。&lt;br/&gt;&lt;br/&gt;https://github.com/HazelKahlil/AgentGauge&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYYlC86asAEqm3I.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;好有创意，把程序坞变成你的 AI 油量表。&lt;br/&gt;&lt;br/&gt;不用挨个切进五六个 AI 客户端或网页后台翻用量，把剩余额度和重置倒计时直接挂在 macOS 程序坞和菜单栏上。&lt;br/&gt;&lt;br/&gt;https://github.com/HazelKahlil/AgentGauge&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYYlC86asAEqm3I.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2127428920282841289</guid>
+      <pubDate>Mon, 30 Nov 2026 15:45:54 +0000</pubDate>
+    </item>
     <item>
       <title>我的 Google 帐号在 2024 年 3 月就被封了，还记得当时仅仅是因为用了 Gemini 2.5 做</title>
       <link>https://x.com/geekbb/status/2127246908225987043</link>
@@ -212,18 +222,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYNJFg3aAAAtAnj.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2126625122245361900</guid>
       <pubDate>Sat, 28 Nov 2026 10:31:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>大部分谷歌都没有收到优惠推送，只有一个号弹了优惠提示(请忽略存储空间)。 点进去看</title>
-      <link>https://x.com/geekbb/status/2126612509939601806</link>
-      <description>&lt;p&gt;大部分谷歌都没有收到优惠推送，只有一个号弹了优惠提示(请忽略存储空间)。&lt;br/&gt;&lt;br/&gt;点进去看，确实有包年 40% 的折扣，但只限 Google AI Plus，没有 Pro。&lt;br/&gt;&lt;br/&gt;再点旁边的福利按钮，里面毛都没有，这就是宇宙第一大厂 Google 做出来的产品……&lt;br/&gt;&lt;br/&gt;玩不起就玩不起吧，你能拿他咋办呢。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYM9XqUbUAAY7h8.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYM8ujHaEAA9rCV.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;大部分谷歌都没有收到优惠推送，只有一个号弹了优惠提示(请忽略存储空间)。&lt;br/&gt;&lt;br/&gt;点进去看，确实有包年 40% 的折扣，但只限 Google AI Plus，没有 Pro。&lt;br/&gt;&lt;br/&gt;再点旁边的福利按钮，里面毛都没有，这就是宇宙第一大厂 Google 做出来的产品……&lt;br/&gt;&lt;br/&gt;玩不起就玩不起吧，你能拿他咋办呢。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYM9XqUbUAAY7h8.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYM8ujHaEAA9rCV.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2126612509939601806</guid>
-      <pubDate>Sat, 28 Nov 2026 09:41:47 +0000</pubDate>
     </item>
   </channel>
 </rss>

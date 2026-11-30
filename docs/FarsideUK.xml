@@ -6,7 +6,15 @@
     <description>Posts from x.com/FarsideUK</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 30 Nov 2026 13:38:19 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:08:03 +0000</lastBuildDate>
+    <item>
+      <title>RT: @zkDragon 埃隆·马斯克（ELON MUSK）散布 RSA 被破坏的谣言 这确实是有史以来最糟糕的</title>
+      <link>https://x.com/udiWertheimer/status/2127419395035086972</link>
+      <description>&lt;p&gt;@zkDragon 埃隆·马斯克（ELON MUSK）散布 RSA 被破坏的谣言&lt;br/&gt;&lt;br/&gt;这确实是有史以来最糟糕的“负责任的披露”，是整个密码学领域的耻辱。我没有夸张&lt;/p&gt;&lt;p&gt;@zkDragon it got to a point that ELON MUSK was spreading rumors of RSA breaking&lt;br/&gt;&lt;br/&gt;this is quite literally the worst “responsible disclosure” of all time, a disgrace to the entire field of cryptography. i am not exaggerating&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;@zkDragon 埃隆·马斯克（ELON MUSK）散布 RSA 被破坏的谣言&lt;br/&gt;&lt;br/&gt;这确实是有史以来最糟糕的“负责任的披露”，是整个密码学领域的耻辱。我没有夸张&lt;/p&gt;&lt;p&gt;@zkDragon it got to a point that ELON MUSK was spreading rumors of RSA breaking&lt;br/&gt;&lt;br/&gt;this is quite literally the worst “responsible disclosure” of all time, a disgrace to the entire field of cryptography. i am not exaggerating&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/udiWertheimer/status/2127419395035086972</guid>
+      <pubDate>Mon, 30 Nov 2026 15:08:03 +0000</pubDate>
+    </item>
     <item>
       <title>RT: 经确认，该论文为： “二分圆环上小阶积分格和模格的拟多项式量子算法” 你可以看出 Ant</title>
       <link>https://x.com/Rob1Ham/status/2127396811975332125</link>
@@ -176,14 +184,6 @@
       <content:encoded>&lt;p&gt;以太坊 ETF 每日流量 - 美元&lt;br/&gt;&lt;br/&gt;富兰克林 ($EZET): 0 百万&lt;/p&gt;&lt;p&gt;Ethereum ETF Daily Flow - US$&lt;br/&gt;&lt;br/&gt;Franklin ($EZET): 0 million&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/FarsideUK/status/2126471785918923185</guid>
       <pubDate>Sat, 28 Nov 2026 00:22:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>Solana ETF 每日流量 - 美元 富兰克林 ($SOEZ)：0 百万</title>
-      <link>https://x.com/FarsideUK/status/2126471784107032841</link>
-      <description>&lt;p&gt;Solana ETF 每日流量 - 美元&lt;br/&gt;&lt;br/&gt;富兰克林 ($SOEZ)：0 百万&lt;/p&gt;&lt;p&gt;Solana ETF Daily Flow - US$&lt;br/&gt;&lt;br/&gt;Franklin ($SOEZ): 0 million&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Solana ETF 每日流量 - 美元&lt;br/&gt;&lt;br/&gt;富兰克林 ($SOEZ)：0 百万&lt;/p&gt;&lt;p&gt;Solana ETF Daily Flow - US$&lt;br/&gt;&lt;br/&gt;Franklin ($SOEZ): 0 million&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/FarsideUK/status/2126471784107032841</guid>
-      <pubDate>Sat, 28 Nov 2026 00:22:35 +0000</pubDate>
     </item>
   </channel>
 </rss>
