@@ -6,7 +6,19 @@
     <description>Posts from x.com/turingou</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 29 Nov 2026 06:41:43 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 11:59:53 +0000</lastBuildDate>
+    <item>
+      <title>这两天花了点时间做了个小东西，把所有云端 Agent 的云电脑当中的浏览器，以及能使用</title>
+      <link>https://x.com/turingou/status/2127372038478471319</link>
+      <description>&lt;p&gt;这两天花了点时间做了个小东西，把所有云端 Agent 的云电脑当中的浏览器，以及能使用的真实手机，全部汇集在一个地方，这样接管就变得方便多了。&lt;br/&gt;&lt;br/&gt;比如说 Agent 要帮你打开一个网站或者打开一个 App，通过这种方式就可以让它自动填入密码，支持 Apple 密码和 1Password&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYXxmBVbEAAhINp.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYXxmBma0AA8N8D.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;这两天花了点时间做了个小东西，把所有云端 Agent 的云电脑当中的浏览器，以及能使用的真实手机，全部汇集在一个地方，这样接管就变得方便多了。&lt;br/&gt;&lt;br/&gt;比如说 Agent 要帮你打开一个网站或者打开一个 App，通过这种方式就可以让它自动填入密码，支持 Apple 密码和 1Password&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYXxmBVbEAAhINp.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYXxmBma0AA8N8D.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/turingou/status/2127372038478471319</guid>
+      <pubDate>Mon, 30 Nov 2026 11:59:53 +0000</pubDate>
+    </item>
     <item>
       <title>不要在自己的电脑上进行研发，使用这些 UltraPlan 提供的云服务器和云项目。目前我的</title>
       <link>https://x.com/turingou/status/2126929581181657495</link>
@@ -188,14 +200,6 @@
       <content:encoded>&lt;p&gt;我在想，未来 2 到 3 年有一段时间，我可能不会再经常旅游了。现在旅游更像是 Vibe Coding 当中的一个甜点。&lt;br/&gt;&lt;br/&gt;这世界上每分每秒都发生着剧烈、重大的变化，我现在已经很难发现有其他事情比这件事情更上瘾、更值得去做、更有乐趣。&lt;br/&gt;&lt;br/&gt;在年中的时候，我曾有一段时间一直在外面玩，很重要的原因是因为我相信大家在年初开始 Vibe Coding 都经历了 burnout。但是休息一段时间之后，你会发现所有的事情不仅没有变慢，能做的事情不仅没有变少，反而是呈爆发式加速增长。也就是说，我们现在所处的时间节点看起来非常平静，甚至在平静下面隐藏着一些危机，但实际上是一个宏大的人类从未经历过的时代的开端。&lt;br/&gt;&lt;br/&gt;有的时候我觉得，这已经不是赚钱与否、是否创造一个产品、享受乐趣这么简单的一件事。&lt;br/&gt;&lt;br/&gt;于我而言，谁不想一起创造一个我们前所未见的、从亘古到现在都没有出现过的伟大时代呢？这样伟大的时代，不可能，也不应该仅仅属于硅谷。&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/turingou/status/2125984146954838432</guid>
       <pubDate>Thu, 26 Nov 2026 16:04:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>小豆的连接器相比于 Muse 或者是 Grokbot 的，实在是太少太少了</title>
-      <link>https://x.com/turingou/status/2125951009801552062</link>
-      <description>&lt;p&gt;小豆的连接器相比于 Muse 或者是 Grokbot 的，实在是太少太少了&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;小豆的连接器相比于 Muse 或者是 Grokbot 的，实在是太少太少了&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/turingou/status/2125951009801552062</guid>
-      <pubDate>Thu, 26 Nov 2026 13:53:13 +0000</pubDate>
     </item>
   </channel>
 </rss>
