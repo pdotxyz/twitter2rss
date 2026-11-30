@@ -6,7 +6,15 @@
     <description>Posts from x.com/fxtrader</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 30 Nov 2026 09:35:24 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 13:47:26 +0000</lastBuildDate>
+    <item>
+      <title>Anthropic CEO Dario Amodei表示，下一代模型的训练至少推迟六周，从原定的11月延至1</title>
+      <link>https://x.com/fxtrader/status/2127399106507358320</link>
+      <description>&lt;p&gt;Anthropic CEO Dario Amodei表示，下一代模型的训练至少推迟六周，从原定的11月延至1月，争取更多时间来加强模型权重的安全保护，并提高模型对齐的质量。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Anthropic CEO Dario Amodei表示，下一代模型的训练至少推迟六周，从原定的11月延至1月，争取更多时间来加强模型权重的安全保护，并提高模型对齐的质量。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fxtrader/status/2127399106507358320</guid>
+      <pubDate>Mon, 30 Nov 2026 13:47:26 +0000</pubDate>
+    </item>
     <item>
       <title>伊朗外交部发言人巴加埃今日回应有关伊朗将星链设备用于军事用途的报道时表示，伊方缴</title>
       <link>https://x.com/fxtrader/status/2127335678442926359</link>
@@ -142,14 +150,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/fxtrader/status/2126990594375557503"&gt;@fxtrader&lt;/a&gt;&lt;/p&gt;&lt;p&gt;韩联社：韩国金融界29日达成共识，将向此前已承诺的10.76万亿韩元规模的证券市场稳定基金缴纳出资款。&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fxtrader/status/2127194389558731224</guid>
       <pubDate>Mon, 30 Nov 2026 00:13:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>韩联社：韩国金融界29日达成共识，将向此前已承诺的10.76万亿韩元规模的证券市场稳定</title>
-      <link>https://x.com/fxtrader/status/2126990594375557503</link>
-      <description>&lt;p&gt;韩联社：韩国金融界29日达成共识，将向此前已承诺的10.76万亿韩元规模的证券市场稳定基金缴纳出资款。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;韩联社：韩国金融界29日达成共识，将向此前已承诺的10.76万亿韩元规模的证券市场稳定基金缴纳出资款。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fxtrader/status/2126990594375557503</guid>
-      <pubDate>Sun, 29 Nov 2026 10:44:09 +0000</pubDate>
     </item>
   </channel>
 </rss>
