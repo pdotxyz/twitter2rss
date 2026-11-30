@@ -6,7 +6,15 @@
     <description>Posts from x.com/foxshuo</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 29 Nov 2026 02:00:01 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 03:10:00 +0000</lastBuildDate>
+    <item>
+      <title>斯坦福大学发了一篇论文，统计了一家知名图库平台（没有透露具体名字）在2023年开放AI</title>
+      <link>https://x.com/foxshuo/status/2127238688866492916</link>
+      <description>&lt;p&gt;斯坦福大学发了一篇论文，统计了一家知名图库平台（没有透露具体名字）在2023年开放AI图片上传和售卖之后的数据变化，非常残酷：&lt;br/&gt;&lt;br/&gt;- 月均新增图片的总体产能涨了136%，但真实图片的产能下降了15%，被AI挤压得极其严重；&lt;br/&gt;&lt;br/&gt;- 活跃创作者的总体数量增加47%，其中贡献真实图片的摄影师数量却减少了29%，依然是一个此消彼长的对比；&lt;br/&gt;&lt;br/&gt;- 全站图片的销量大涨82%，而真实图片的销量依然背离大盘，下跌了28%，饭碗肉眼可见的被砸碎了；&lt;br/&gt;&lt;br/&gt;论文的结论是，AI促成的供给井喷，确实带动了市场的水涨船高，但真实作品的生产者并没有吃到红利，大盘的繁荣非但和他们无关，甚至是在侵蚀他们的收入。&lt;br/&gt;&lt;br/&gt;想起重轻老师在好几年前的一期播客里说的话：&lt;br/&gt;&lt;br/&gt;「恐惧AI是没用的，而且所有心理安慰都是假的。比如说什么AI会把枯燥无味的、没有创造性的那部分工作给你替代掉，然后你剩下的工作才是真正有创造性的。有一个算一个，这种说法都是放屁，它明显就是在替代你有创造性的那部分，你在说什么？咱们能不能别这样，就是不要骗自己，弄些精神鸦片啊，这有啥意思？」&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;斯坦福大学发了一篇论文，统计了一家知名图库平台（没有透露具体名字）在2023年开放AI图片上传和售卖之后的数据变化，非常残酷：&lt;br/&gt;&lt;br/&gt;- 月均新增图片的总体产能涨了136%，但真实图片的产能下降了15%，被AI挤压得极其严重；&lt;br/&gt;&lt;br/&gt;- 活跃创作者的总体数量增加47%，其中贡献真实图片的摄影师数量却减少了29%，依然是一个此消彼长的对比；&lt;br/&gt;&lt;br/&gt;- 全站图片的销量大涨82%，而真实图片的销量依然背离大盘，下跌了28%，饭碗肉眼可见的被砸碎了；&lt;br/&gt;&lt;br/&gt;论文的结论是，AI促成的供给井喷，确实带动了市场的水涨船高，但真实作品的生产者并没有吃到红利，大盘的繁荣非但和他们无关，甚至是在侵蚀他们的收入。&lt;br/&gt;&lt;br/&gt;想起重轻老师在好几年前的一期播客里说的话：&lt;br/&gt;&lt;br/&gt;「恐惧AI是没用的，而且所有心理安慰都是假的。比如说什么AI会把枯燥无味的、没有创造性的那部分工作给你替代掉，然后你剩下的工作才是真正有创造性的。有一个算一个，这种说法都是放屁，它明显就是在替代你有创造性的那部分，你在说什么？咱们能不能别这样，就是不要骗自己，弄些精神鸦片啊，这有啥意思？」&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/foxshuo/status/2127238688866492916</guid>
+      <pubDate>Mon, 30 Nov 2026 03:10:00 +0000</pubDate>
+    </item>
     <item>
       <title>真的很羞耻么？</title>
       <link>https://x.com/foxshuo/status/2126858689802051721</link>
@@ -188,14 +196,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2122995281293922305/img/SfhSykMXoPJvX17M.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/foxshuo/status/2123076010111295644</guid>
       <pubDate>Wed, 18 Nov 2026 15:29:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>GPT-6.2 Astra发布了，比较普遍的评价是，强但不好用，对齐做得太过了，执行任务畏首</title>
-      <link>https://x.com/foxshuo/status/2123048075799527613</link>
-      <description>&lt;p&gt;GPT-6.2 Astra发布了，比较普遍的评价是，强但不好用，对齐做得太过了，执行任务畏首畏尾。&lt;br/&gt;&lt;br/&gt;Gemini 4的全家桶这个月基本上也发完了，说是重回牌桌没毛，但也就那样，没有超预期的表现。&lt;br/&gt;&lt;br/&gt;虽然很多人不愿意承认，在事实层面，Anthropic已经占据了一个不可被选中和挑战的绝对领先地位，掌控着整个前沿模型的发布节奏，被不被蒸馏、要不要狙击、利润如何定，全由它说了算。&lt;br/&gt;&lt;br/&gt;这个心智建立得太要命了，然后今天就又看到了消息——或者说嘴脸——Anthropoic又决定上调IPO发行价了，再次回归1.5万亿这个估值线，原因不难猜：&lt;br/&gt;&lt;br/&gt;在座各位，一个能打的都没有⋯⋯&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;GPT-6.2 Astra发布了，比较普遍的评价是，强但不好用，对齐做得太过了，执行任务畏首畏尾。&lt;br/&gt;&lt;br/&gt;Gemini 4的全家桶这个月基本上也发完了，说是重回牌桌没毛，但也就那样，没有超预期的表现。&lt;br/&gt;&lt;br/&gt;虽然很多人不愿意承认，在事实层面，Anthropic已经占据了一个不可被选中和挑战的绝对领先地位，掌控着整个前沿模型的发布节奏，被不被蒸馏、要不要狙击、利润如何定，全由它说了算。&lt;br/&gt;&lt;br/&gt;这个心智建立得太要命了，然后今天就又看到了消息——或者说嘴脸——Anthropoic又决定上调IPO发行价了，再次回归1.5万亿这个估值线，原因不难猜：&lt;br/&gt;&lt;br/&gt;在座各位，一个能打的都没有⋯⋯&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/foxshuo/status/2123048075799527613</guid>
-      <pubDate>Wed, 18 Nov 2026 13:38:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
