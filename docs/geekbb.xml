@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 30 Nov 2026 10:43:10 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 12:01:16 +0000</lastBuildDate>
+    <item>
+      <title>最好用的 macOS、Windows 和 Linux 的轻量级、高性能 Docker 平替方案 kiri 更新到 V0</title>
+      <link>https://x.com/geekbb/status/2127372388669288459</link>
+      <description>&lt;p&gt;最好用的 macOS、Windows 和 Linux 的轻量级、高性能 Docker 平替方案 kiri 更新到 V0.3 了。&lt;br/&gt;&lt;br/&gt;- 内置自研构建引擎 Kiri Forge，本地有基础镜像时，首次构建最高快 23×、改单文件重建最高快 19×、无改动最高快 39×&lt;br/&gt;- 可在 Settings → Storage 迁移数据目录，并用 kiri storage reclaim 清理磁盘空间。&lt;br/&gt;- 新增 4 个实用命令：kiri doctor（环境检查）、kiri engine（引擎控制）、kiri scan（镜像扫描）、kiri registry（镜像源配置）。&lt;br/&gt;- Compose 与 USB 转正：脱离 Beta，内置 Docker Compose v5.8.0，新增 Linux 托盘图标，支持 42 种语言。&lt;br/&gt;&lt;br/&gt;https://github.com/libracoder/kiri/releases/tag/v0.3.0&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYXwisSbUAAco10.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;最好用的 macOS、Windows 和 Linux 的轻量级、高性能 Docker 平替方案 kiri 更新到 V0.3 了。&lt;br/&gt;&lt;br/&gt;- 内置自研构建引擎 Kiri Forge，本地有基础镜像时，首次构建最高快 23×、改单文件重建最高快 19×、无改动最高快 39×&lt;br/&gt;- 可在 Settings → Storage 迁移数据目录，并用 kiri storage reclaim 清理磁盘空间。&lt;br/&gt;- 新增 4 个实用命令：kiri doctor（环境检查）、kiri engine（引擎控制）、kiri scan（镜像扫描）、kiri registry（镜像源配置）。&lt;br/&gt;- Compose 与 USB 转正：脱离 Beta，内置 Docker Compose v5.8.0，新增 Linux 托盘图标，支持 42 种语言。&lt;br/&gt;&lt;br/&gt;https://github.com/libracoder/kiri/releases/tag/v0.3.0&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYXwisSbUAAco10.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2127372388669288459</guid>
+      <pubDate>Mon, 30 Nov 2026 12:01:16 +0000</pubDate>
+    </item>
     <item>
       <title>以前我听说，买入标普 500 指数，你就拥有美国最强大的 500 家企业，就是让苹果、微软</title>
       <link>https://x.com/geekbb/status/2127352732285833478</link>
@@ -216,20 +226,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYL_AaEbUAA3KfC.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2126542407986806863</guid>
       <pubDate>Sat, 28 Nov 2026 05:03:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>神经病，我只敢开汉化了，不明白 Google 这家伙为什么不让用户自行获取模型额度信息，</title>
-      <link>https://x.com/geekbb/status/2126500936852045897</link>
-      <description>&lt;p&gt;神经病，我只敢开汉化了，不明白 Google 这家伙为什么不让用户自行获取模型额度信息，你们在怕什么？！&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYLY9XFawAAbVqz.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYLZJFfasAAq1cV.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/bozhou_ai/status/2126341614801232128"&gt;@bozhou_ai&lt;/a&gt;&lt;/p&gt;&lt;p&gt;关于使用 agy 会不会封号，开发人员已经给出了回复&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYJIWq-bUAAV4u1.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;神经病，我只敢开汉化了，不明白 Google 这家伙为什么不让用户自行获取模型额度信息，你们在怕什么？！&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYLY9XFawAAbVqz.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYLZJFfasAAq1cV.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/bozhou_ai/status/2126341614801232128"&gt;@bozhou_ai&lt;/a&gt;&lt;/p&gt;&lt;p&gt;关于使用 agy 会不会封号，开发人员已经给出了回复&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYJIWq-bUAAV4u1.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2126500936852045897</guid>
-      <pubDate>Sat, 28 Nov 2026 02:18:26 +0000</pubDate>
     </item>
   </channel>
 </rss>
