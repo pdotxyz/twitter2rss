@@ -6,7 +6,27 @@
     <description>Posts from x.com/lidangzzz</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 30 Nov 2026 09:19:29 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 16:05:35 +0000</lastBuildDate>
+    <item>
+      <title>乐死我了，有人在抖音上扒评论区，把《后会有期》的真相找出来了。 青稚：小纯最近个</title>
+      <link>https://x.com/lidangzzz/status/2127433870693777818</link>
+      <description>&lt;p&gt;乐死我了，有人在抖音上扒评论区，把《后会有期》的真相找出来了。&lt;br/&gt;&lt;br/&gt;青稚：小纯最近个人数值有点不太行，不够有冲劲，你帮我说说他&lt;br/&gt;&lt;br/&gt;管理层：青稚找我告状了，说你个人素质方面不行啊，训练偷懒&lt;br/&gt;&lt;br/&gt;白小纯：你这个傻逼，为什么背后偷偷说我人品不行？&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYYptS7X0AArhd7.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;乐死我了，有人在抖音上扒评论区，把《后会有期》的真相找出来了。&lt;br/&gt;&lt;br/&gt;青稚：小纯最近个人数值有点不太行，不够有冲劲，你帮我说说他&lt;br/&gt;&lt;br/&gt;管理层：青稚找我告状了，说你个人素质方面不行啊，训练偷懒&lt;br/&gt;&lt;br/&gt;白小纯：你这个傻逼，为什么背后偷偷说我人品不行？&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYYptS7X0AArhd7.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2127433870693777818</guid>
+      <pubDate>Mon, 30 Nov 2026 16:05:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>好奇BBC现在还有在中国的新闻采编权吗？居然还没吊销？</title>
+      <link>https://x.com/lidangzzz/status/2127428056243724730</link>
+      <description>&lt;p&gt;好奇BBC现在还有在中国的新闻采编权吗？居然还没吊销？&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYYkirnWgAArhKC.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;好奇BBC现在还有在中国的新闻采编权吗？居然还没吊销？&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYYkirnWgAArhKC.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2127428056243724730</guid>
+      <pubDate>Mon, 30 Nov 2026 15:42:28 +0000</pubDate>
+    </item>
     <item>
       <title>Google自家的李鸿忠出现了🤣🤣🤣</title>
       <link>https://x.com/lidangzzz/status/2127331671968260595</link>
@@ -174,26 +194,6 @@
       <content:encoded>&lt;p&gt;我总结一下：100个Agent并行出活儿的时代，codebase management必须同时满足以下三个设计：&lt;br/&gt;&lt;br/&gt;1. package必须统一管理，相同package必须在一个manager下面统一管好，读或者编译的时候直接link过去（pnpm、cargo、uv等等常见工具已经完整支持）；&lt;br/&gt;&lt;br/&gt;2. 对于编译型语言，不仅要求增量式编译， 而且必须满足多个agent编译同一份module或者lib时只编译一次，要保证编译后的binary/lib/dll/crates可以被多个agent共用，这样80%以上的compiling编译的时间就会砍掉，80%以上的硬盘也会省下来（bazel for C++/C/rust、sccache for C++/C/rust等等也已经实现）；&lt;br/&gt;&lt;br/&gt;好了，这时候你会意识到，哪怕对于google和meta这种大公司，bazel和sccache已经能解决了绝大多数问题，已经可以足够一些超级大的项目进行分布式、增量、巨大并发、复杂依赖、巨大组织的code management的所有问题，那么直接照搬给100个本地agent，也没有大问题。&lt;br/&gt;&lt;br/&gt;然而今天此时此刻，这是不够的，因为bazel和sccache对于cache的管理是单向的，client提交需求，server看看是否hit the cache，然后决定是否编译，&lt;br/&gt;&lt;br/&gt;但是这些server是无法决定这些cache能否被保留，一旦不被保留，甚至整个codebase都没了，所有dependency也都没了，这些存在local storage就是个大问题。&lt;br/&gt;&lt;br/&gt;因为你的本地storage是有限的，哪怕你的macbook pro是8TB的，也是很容易被这些cache把硬盘彻底占满，影响了我们本地硬盘存储和swap的空间。&lt;br/&gt;&lt;br/&gt;所以还要必须满足……&lt;br/&gt;&lt;br/&gt;3. 设立一个server，以暴君的形态和名义，掌管所有client，每个client控制一个repo，每台本地agent、docker agent、remote agent可能会有多个client，总之每个client工作之前，必须首先在server上进行注册备案，&lt;br/&gt;&lt;br/&gt;server对每个client codebase进行dependency引用计数，如果每个client添加一个dependency package，需要上报给server，server需要修改或者添加这个dependency的引用计数，并且指向这个client；如果client删除了一个或者多个dependency，需要主动上报给server，server也修改这个dependency的引用和计数，并且一旦这个dependency没人用了，就直接删除，或者扔到trash bin里面随时删除。&lt;br/&gt;&lt;br/&gt;trash bin里面的dependency包括源代码和编译好的binary，当server需要恢复的时候，可以直接恢复，或者当trash bin增大到一定大小的时候，server可以直接按照时间删除，或者按照历史最大引用的大小排序，最少引用的dependency可以直接删除。&lt;br/&gt;&lt;br/&gt;当然，用户可以disable trash bin这个功能，那么server就直接自动主动删除所有无人引用的package。&lt;br/&gt;&lt;br/&gt;总而言之，server维护一个巨大的reference graph，里面包括所有client（每个repo）的地址和位置，以及client需要的所有dependency，并且当client需要一个dependency的时候，server需要准备好，&lt;br/&gt;&lt;br/&gt;当client需要both source codes and binary的时候，server可以尝试去fetch binary和source code，如果没有binary，server需要自己第一时间编译好binary，&lt;br/&gt;&lt;br/&gt;对于client而言，每一步对dependency进行添加和删除，必须向server进行汇报，以方便server第一时间完成准备，同时client也完全可以本地fetch和准备所有dependency，并且完成所有编译，但是默认应该从server端进行所有dependency的fetch和compile，server端可以在本地或者远程进行编译，server端也可以直接fetch binary和source code。&lt;br/&gt;&lt;br/&gt;--&lt;br/&gt;&lt;br/&gt;好了，之前你的agent跑100个agent管理100个rust repo占了1000GB的硬盘，后来你用了ccache依然能有100GB，现在你的本地所有artifacts只需要20GB了。&lt;br/&gt;&lt;br/&gt;这就是agent时代需要的东西，我会马上开源给你们，马上，立刻，等等我，我说到做到。&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/lidangzzz/status/2126897877976773054</guid>
       <pubDate>Sun, 29 Nov 2026 04:35:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>乐死我了， 你见过哪个日本人跟汉服魔怔人一样，天天在大街上喊“汉服才是中国人穿的衣</title>
-      <link>https://x.com/lidangzzz/status/2126859217323565274</link>
-      <description>&lt;p&gt;乐死我了，&lt;br/&gt;&lt;br/&gt;你见过哪个日本人跟汉服魔怔人一样，天天在大街上喊“汉服才是中国人穿的衣服”、“不穿汉服不配当中国人”，逼着孩子日常穿着汉服去学校？&lt;br/&gt;&lt;br/&gt;汉服跟吃素一样，这种人永远不满足于自己穿自己用，这种人最大的爱好就是道德绑架别人，“日常出门你不改汉服你就不是中国人”、“你吃肉就是在杀生”。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/8HvStlWXPzBDMud/status/2126848077059465617"&gt;@8HvStlWXPzBDMud&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@lidangzzz 评论区里经常有人说穿汉服不实用，那我想问：日本的和服实用吗？西装实用吗？大家都穿优衣库得了，都穿运动服得了。  有点精神追求，不挺好的吗？ 现在是各个民族都有各个民族的文化，唯独汉族人的文化越来越少了。&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;乐死我了，&lt;br/&gt;&lt;br/&gt;你见过哪个日本人跟汉服魔怔人一样，天天在大街上喊“汉服才是中国人穿的衣服”、“不穿汉服不配当中国人”，逼着孩子日常穿着汉服去学校？&lt;br/&gt;&lt;br/&gt;汉服跟吃素一样，这种人永远不满足于自己穿自己用，这种人最大的爱好就是道德绑架别人，“日常出门你不改汉服你就不是中国人”、“你吃肉就是在杀生”。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/8HvStlWXPzBDMud/status/2126848077059465617"&gt;@8HvStlWXPzBDMud&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@lidangzzz 评论区里经常有人说穿汉服不实用，那我想问：日本的和服实用吗？西装实用吗？大家都穿优衣库得了，都穿运动服得了。  有点精神追求，不挺好的吗？ 现在是各个民族都有各个民族的文化，唯独汉族人的文化越来越少了。&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2126859217323565274</guid>
-      <pubDate>Sun, 29 Nov 2026 02:02:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>RT: fiapp 下个大版本，支持无限张图表同屏， 无限指标，无限图表，屏幕多大，表就有多大 </title>
-      <link>https://x.com/fiapp_pro/status/2126760480391979444</link>
-      <description>&lt;p&gt;fiapp 下个大版本，支持无限张图表同屏，&lt;br/&gt;&lt;br/&gt;无限指标，无限图表，屏幕多大，表就有多大&lt;br/&gt;&lt;br/&gt;还限制这玩意来收费的看盘软件等死吧。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYPFGIFakAAhUWR.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;fiapp 下个大版本，支持无限张图表同屏，&lt;br/&gt;&lt;br/&gt;无限指标，无限图表，屏幕多大，表就有多大&lt;br/&gt;&lt;br/&gt;还限制这玩意来收费的看盘软件等死吧。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYPFGIFakAAhUWR.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fiapp_pro/status/2126760480391979444</guid>
-      <pubDate>Sat, 28 Nov 2026 19:29:46 +0000</pubDate>
     </item>
   </channel>
 </rss>
