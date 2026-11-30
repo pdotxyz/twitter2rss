@@ -6,7 +6,15 @@
     <description>Posts from x.com/tferriss</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 28 Nov 2026 17:57:45 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 00:56:21 +0000</lastBuildDate>
+    <item>
+      <title>“我认为英雄是一个懂得自由所带来的责任程度的人。” — 鲍勃·迪伦</title>
+      <link>https://x.com/tferriss/status/2127205055732285816</link>
+      <description>&lt;p&gt;“我认为英雄是一个懂得自由所带来的责任程度的人。” — 鲍勃·迪伦&lt;/p&gt;&lt;p&gt;“I think of a hero as someone who understands the degree of responsibility that comes with his freedom.” — ​Bob Dylan&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;“我认为英雄是一个懂得自由所带来的责任程度的人。” — 鲍勃·迪伦&lt;/p&gt;&lt;p&gt;“I think of a hero as someone who understands the degree of responsibility that comes with his freedom.” — ​Bob Dylan&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/tferriss/status/2127205055732285816</guid>
+      <pubDate>Mon, 30 Nov 2026 00:56:21 +0000</pubDate>
+    </item>
     <item>
       <title>如何保持积极和充满希望——我的剧本</title>
       <link>https://x.com/tferriss/status/2126737323840720904</link>
@@ -134,16 +142,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HXobbhnawAATcfZ.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/HowToPrompt__/status/2124040349068964215</guid>
       <pubDate>Sat, 21 Nov 2026 07:20:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>人工智能证明的工作＃1。</title>
-      <link>https://x.com/tferriss/status/2124301210006278175</link>
-      <description>&lt;p&gt;人工智能证明的工作＃1。&lt;/p&gt;&lt;p&gt;AI-proof job #1.&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/PanKotek109/status/2124057421475696901"&gt;@PanKotek109&lt;/a&gt;&lt;/p&gt;&lt;p&gt;A Wy w jaki sposób dorabiacie do pensji? 🤣&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2124057386163798016/img/3yNc0PfItenxJ1-D.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;人工智能证明的工作＃1。&lt;/p&gt;&lt;p&gt;AI-proof job #1.&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/PanKotek109/status/2124057421475696901"&gt;@PanKotek109&lt;/a&gt;&lt;/p&gt;&lt;p&gt;A Wy w jaki sposób dorabiacie do pensji? 🤣&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2124057386163798016/img/3yNc0PfItenxJ1-D.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/tferriss/status/2124301210006278175</guid>
-      <pubDate>Sun, 22 Nov 2026 00:37:30 +0000</pubDate>
     </item>
   </channel>
 </rss>
