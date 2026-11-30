@@ -6,7 +6,19 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 30 Nov 2026 03:42:39 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 05:49:31 +0000</lastBuildDate>
+    <item>
+      <title>这个话我要裱起来，封禁账号、取消黑五新客优惠、自定义Agent 四倍计费，发酵到这一步</title>
+      <link>https://x.com/geekbb/status/2127278833372152007</link>
+      <description>&lt;p&gt;这个话我要裱起来，封禁账号、取消黑五新客优惠、自定义Agent 四倍计费，发酵到这一步，Google 已深陷舆论泥潭。我给你们出一招，赶紧用上 tibo 重置大法，一天重置一次，连续七天……&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYWaVMUb0AAyjW8.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/mjmeyer/status/2127141388202762714"&gt;@mjmeyer&lt;/a&gt;&lt;/p&gt;&lt;p&gt;谷歌关于我们如何使用代理的想法至少有一年的历史&lt;/p&gt;&lt;p&gt;google’s idea of how we use agents is dated by at least a year&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;这个话我要裱起来，封禁账号、取消黑五新客优惠、自定义Agent 四倍计费，发酵到这一步，Google 已深陷舆论泥潭。我给你们出一招，赶紧用上 tibo 重置大法，一天重置一次，连续七天……&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYWaVMUb0AAyjW8.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/mjmeyer/status/2127141388202762714"&gt;@mjmeyer&lt;/a&gt;&lt;/p&gt;&lt;p&gt;谷歌关于我们如何使用代理的想法至少有一年的历史&lt;/p&gt;&lt;p&gt;google’s idea of how we use agents is dated by at least a year&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2127278833372152007</guid>
+      <pubDate>Mon, 30 Nov 2026 05:49:31 +0000</pubDate>
+    </item>
     <item>
       <title>我的 Google 帐号在 2024 年 3 月就被封了，还记得当时仅仅是因为用了 Gemini 2.5 做</title>
       <link>https://x.com/geekbb/status/2127246908225987043</link>
@@ -232,16 +244,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYIx8_ObcAAQ4Ny.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2126321838976532718</guid>
       <pubDate>Fri, 27 Nov 2026 14:26:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>对喽，现在情况就是这个情况。</title>
-      <link>https://x.com/geekbb/status/2126306055324053987</link>
-      <description>&lt;p&gt;对喽，现在情况就是这个情况。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYIOnVdbEAAFqTf.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;对喽，现在情况就是这个情况。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYIOnVdbEAAFqTf.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2126306055324053987</guid>
-      <pubDate>Fri, 27 Nov 2026 13:24:03 +0000</pubDate>
     </item>
   </channel>
 </rss>
