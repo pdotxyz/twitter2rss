@@ -6,7 +6,17 @@
     <description>Posts from x.com/openmarket_xyz</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 28 Nov 2026 14:55:08 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 14:08:17 +0000</lastBuildDate>
+    <item>
+      <title>我们发布了新的警报声音和样式，以及订单流和选项指示器的更新。 从 44 种警报声音中</title>
+      <link>https://x.com/openmarket_xyz/status/2127404351971062052</link>
+      <description>&lt;p&gt;我们发布了新的警报声音和样式，以及订单流和选项指示器的更新。&lt;br/&gt;&lt;br/&gt;从 44 种警报声音中选择并让它们响起，直到您停止它们为止。将警报线缩小到一个小标签，或隐藏它们。&lt;br/&gt;&lt;br/&gt;两个新指标加入列表：订单流信号和裸水平。使用它们来发现 OI、Delta 和清算同时飙升的蜡烛，并查看价格尚未恢复的水平。&lt;br/&gt;&lt;br/&gt;对于期权交易者来说，净流量现在过滤到今天的到期日、价外或两者。&lt;/p&gt;&lt;p&gt;We&amp;#x27;ve released new alert sounds and styles, plus updates to our order flow and options indicators.&lt;br/&gt;&lt;br/&gt;Pick from 44 alert sounds and let them ring until you stop them. Shrink alert lines to a small tag, or hide them.&lt;br/&gt;&lt;br/&gt;Two new indicators join the list: Order Flow Signals and Naked Levels. Use them to spot the candles where OI, delta and liquidations spike together, and to see the levels price has not returned to yet.&lt;br/&gt;&lt;br/&gt;For options traders, Net Flow now filters to today&amp;#x27;s expiries, out of the money, or both.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYYNWeca4AAG2Ox.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;我们发布了新的警报声音和样式，以及订单流和选项指示器的更新。&lt;br/&gt;&lt;br/&gt;从 44 种警报声音中选择并让它们响起，直到您停止它们为止。将警报线缩小到一个小标签，或隐藏它们。&lt;br/&gt;&lt;br/&gt;两个新指标加入列表：订单流信号和裸水平。使用它们来发现 OI、Delta 和清算同时飙升的蜡烛，并查看价格尚未恢复的水平。&lt;br/&gt;&lt;br/&gt;对于期权交易者来说，净流量现在过滤到今天的到期日、价外或两者。&lt;/p&gt;&lt;p&gt;We&amp;#x27;ve released new alert sounds and styles, plus updates to our order flow and options indicators.&lt;br/&gt;&lt;br/&gt;Pick from 44 alert sounds and let them ring until you stop them. Shrink alert lines to a small tag, or hide them.&lt;br/&gt;&lt;br/&gt;Two new indicators join the list: Order Flow Signals and Naked Levels. Use them to spot the candles where OI, delta and liquidations spike together, and to see the levels price has not returned to yet.&lt;br/&gt;&lt;br/&gt;For options traders, Net Flow now filters to today&amp;#x27;s expiries, out of the money, or both.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYYNWeca4AAG2Ox.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/openmarket_xyz/status/2127404351971062052</guid>
+      <pubDate>Mon, 30 Nov 2026 14:08:17 +0000</pubDate>
+    </item>
     <item>
       <title>PSA：机器人一直在使用 OpenMarket 的名义传播有关我们的虚假声明，同时在其个人资料</title>
       <link>https://x.com/openmarket_xyz/status/2126691368680738939</link>
@@ -188,16 +198,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HWdYADab0AAa4wR.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/openmarket_xyz/status/2118759407202996436</guid>
       <pubDate>Fri, 06 Nov 2026 17:36:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>从今天开始，OpenMarket 将逐笔传输来自每个交易所、暗池和批发商的每笔美国股票交易</title>
-      <link>https://x.com/openmarket_xyz/status/2118355898867581226</link>
-      <description>&lt;p&gt;从今天开始，OpenMarket 将逐笔传输来自每个交易所、暗池和批发商的每笔美国股票交易。&lt;br/&gt;&lt;br/&gt;TradingView 没有胶带，零暗池打印，并且可以根据蜡烛颜色猜测订单流。我们从每笔交易中计算它。&lt;br/&gt;&lt;br/&gt;现在每个人都可以看到：&lt;br/&gt;→ 完整的磁带。每只美国上市股票和 ETF 的每笔交易，无论明市还是暗市，从盘前到盘后&lt;br/&gt;→ 根据实际填充构建的足迹、CVD 和增量&lt;br/&gt;→ 买卖热图显示当天的交易量&lt;br/&gt;→ 暗池印刷品按其确切价格绘制&lt;br/&gt;→ 超过 100 万美元的期权横扫股市&lt;br/&gt;→ 同一张图表上的 GEX 热图、交易商定位和隐含波动率&lt;br/&gt;&lt;br/&gt;目前，美国近一半的股票交易量是在场外交易的。如果你的图表只显示活跃的交易所，那么你就看到了一半的市场。&lt;/p&gt;&lt;p&gt;Starting today, OpenMarket streams every US stock trade, tick by tick, from every exchange, dark pool and wholesaler.&lt;br/&gt;&lt;br/&gt;TradingView has no tape, zero dark pool prints, and order flow guessed from candle color. We calculate it from every trade.&lt;br/&gt;&lt;br/&gt;What everyone can now see:&lt;br/&gt;→ The full tape. Every trade in every US-listed stock and ETF, lit and dark, premarket to after hours&lt;br/&gt;→ Footprint, CVD and delta built from actual fills&lt;br/&gt;→ Buy and sell heatmaps showing where the day&amp;#x27;s volume traded&lt;br/&gt;→ Dark pool prints plotted at their exact price&lt;br/&gt;→ $1M+ options blocks and sweeps beside the stock tape&lt;br/&gt;→ GEX heatmaps, dealer positioning and implied volatility on the same chart&lt;br/&gt;&lt;br/&gt;Nearly half of US stock volume now trades off-exchange. If your chart only shows lit exchanges, you&amp;#x27;re seeing half the market.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2118353966748823552/img/GVREZZIMI0hWnnqV.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;从今天开始，OpenMarket 将逐笔传输来自每个交易所、暗池和批发商的每笔美国股票交易。&lt;br/&gt;&lt;br/&gt;TradingView 没有胶带，零暗池打印，并且可以根据蜡烛颜色猜测订单流。我们从每笔交易中计算它。&lt;br/&gt;&lt;br/&gt;现在每个人都可以看到：&lt;br/&gt;→ 完整的磁带。每只美国上市股票和 ETF 的每笔交易，无论明市还是暗市，从盘前到盘后&lt;br/&gt;→ 根据实际填充构建的足迹、CVD 和增量&lt;br/&gt;→ 买卖热图显示当天的交易量&lt;br/&gt;→ 暗池印刷品按其确切价格绘制&lt;br/&gt;→ 超过 100 万美元的期权横扫股市&lt;br/&gt;→ 同一张图表上的 GEX 热图、交易商定位和隐含波动率&lt;br/&gt;&lt;br/&gt;目前，美国近一半的股票交易量是在场外交易的。如果你的图表只显示活跃的交易所，那么你就看到了一半的市场。&lt;/p&gt;&lt;p&gt;Starting today, OpenMarket streams every US stock trade, tick by tick, from every exchange, dark pool and wholesaler.&lt;br/&gt;&lt;br/&gt;TradingView has no tape, zero dark pool prints, and order flow guessed from candle color. We calculate it from every trade.&lt;br/&gt;&lt;br/&gt;What everyone can now see:&lt;br/&gt;→ The full tape. Every trade in every US-listed stock and ETF, lit and dark, premarket to after hours&lt;br/&gt;→ Footprint, CVD and delta built from actual fills&lt;br/&gt;→ Buy and sell heatmaps showing where the day&amp;#x27;s volume traded&lt;br/&gt;→ Dark pool prints plotted at their exact price&lt;br/&gt;→ $1M+ options blocks and sweeps beside the stock tape&lt;br/&gt;→ GEX heatmaps, dealer positioning and implied volatility on the same chart&lt;br/&gt;&lt;br/&gt;Nearly half of US stock volume now trades off-exchange. If your chart only shows lit exchanges, you&amp;#x27;re seeing half the market.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2118353966748823552/img/GVREZZIMI0hWnnqV.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/openmarket_xyz/status/2118355898867581226</guid>
-      <pubDate>Thu, 05 Nov 2026 14:52:58 +0000</pubDate>
     </item>
   </channel>
 </rss>
