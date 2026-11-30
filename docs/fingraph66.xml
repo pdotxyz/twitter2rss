@@ -6,7 +6,17 @@
     <description>Posts from x.com/fingraph66</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 30 Nov 2026 21:11:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 22:11:00 +0000</lastBuildDate>
+    <item>
+      <title>Media post</title>
+      <link>https://x.com/fingraph66/status/2127525830796706144</link>
+      <description>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYYrH7pagAA1XRD.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYYrH7pagAA1XRD.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fingraph66/status/2127525830796706144</guid>
+      <pubDate>Mon, 30 Nov 2026 22:11:00 +0000</pubDate>
+    </item>
     <item>
       <title>Media post</title>
       <link>https://x.com/fingraph66/status/2127510731281039771</link>
@@ -196,16 +206,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYVygbDaUAAfZEm.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fingraph66/status/2127292543746314713</guid>
       <pubDate>Mon, 30 Nov 2026 06:44:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>彭博数据显示，三季度斯托克欧洲600指数成分股财报电话会中对“中国”的提及次数飙升至</title>
-      <link>https://x.com/fingraph66/status/2127277192401105311</link>
-      <description>&lt;p&gt;彭博数据显示，三季度斯托克欧洲600指数成分股财报电话会中对“中国”的提及次数飙升至近1,400次的历史新高，而管理层对华情绪指数却从上季度的0.46骤降至0.27，创2024年初以来最低。受中国本土企业竞争影响，欧企在中国市场的承压行业已从奢侈品与汽车扩散至饮料、医疗科技、化工、电梯和酒店等领域。&lt;br/&gt;来源：Bloomberg&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYVyWb7a0AAxVaC.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;彭博数据显示，三季度斯托克欧洲600指数成分股财报电话会中对“中国”的提及次数飙升至近1,400次的历史新高，而管理层对华情绪指数却从上季度的0.46骤降至0.27，创2024年初以来最低。受中国本土企业竞争影响，欧企在中国市场的承压行业已从奢侈品与汽车扩散至饮料、医疗科技、化工、电梯和酒店等领域。&lt;br/&gt;来源：Bloomberg&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYVyWb7a0AAxVaC.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fingraph66/status/2127277192401105311</guid>
-      <pubDate>Mon, 30 Nov 2026 05:43:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
