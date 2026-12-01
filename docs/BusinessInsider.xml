@@ -6,7 +6,15 @@
     <description>Posts from x.com/BusinessInsider</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 30 Nov 2026 23:12:48 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:17:48 +0000</lastBuildDate>
+    <item>
+      <title>科学家们找到了破解某些未来加密的可能方法，但这需要一台极其强大的量子计算机，这意</title>
+      <link>https://x.com/BusinessInsider/status/2127572843651023119</link>
+      <description>&lt;p&gt;科学家们找到了破解某些未来加密的可能方法，但这需要一台极其强大的量子计算机，这意味着当前的加密仍然是安全的。 https://bit.ly/3XFrdOV&lt;/p&gt;&lt;p&gt;Scientists found a possible way to crack some future encryption, but it would require an impossibly powerful quantum computer, meaning current encryption is still safe. https://bit.ly/3XFrdOV&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;科学家们找到了破解某些未来加密的可能方法，但这需要一台极其强大的量子计算机，这意味着当前的加密仍然是安全的。 https://bit.ly/3XFrdOV&lt;/p&gt;&lt;p&gt;Scientists found a possible way to crack some future encryption, but it would require an impossibly powerful quantum computer, meaning current encryption is still safe. https://bit.ly/3XFrdOV&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/BusinessInsider/status/2127572843651023119</guid>
+      <pubDate>Tue, 01 Dec 2026 01:17:48 +0000</pubDate>
+    </item>
     <item>
       <title>SpaceX 以 600 亿美元收购人工智能编码初创公司 Grok 后，将 Cursor 纳入 Grok 品牌。</title>
       <link>https://x.com/BusinessInsider/status/2127541385850994967</link>
@@ -164,14 +172,6 @@
       <content:encoded>&lt;p&gt;此次合并将是有史以来规模最大的合并。 https://bit.ly/4AiCxz7&lt;/p&gt;&lt;p&gt;The merger would be the biggest of all time. https://bit.ly/4AiCxz7&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/BusinessInsider/status/2127425511211077964</guid>
       <pubDate>Mon, 30 Nov 2026 15:32:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>Anthropic 首席执行官 Dario Amodei 在他的新文章中呼吁对一些最前沿的人工智能研究进</title>
-      <link>https://x.com/BusinessInsider/status/2127424266136166402</link>
-      <description>&lt;p&gt;Anthropic 首席执行官 Dario Amodei 在他的新文章中呼吁对一些最前沿的人工智能研究进行“速度限制”。 https://bit.ly/4B6bUNV&lt;/p&gt;&lt;p&gt;In his new essay, Anthropic CEO Dario Amodei calls for &amp;quot;speed limits&amp;quot; on some of the most cutting-edge AI research. https://bit.ly/4B6bUNV&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Anthropic 首席执行官 Dario Amodei 在他的新文章中呼吁对一些最前沿的人工智能研究进行“速度限制”。 https://bit.ly/4B6bUNV&lt;/p&gt;&lt;p&gt;In his new essay, Anthropic CEO Dario Amodei calls for &amp;quot;speed limits&amp;quot; on some of the most cutting-edge AI research. https://bit.ly/4B6bUNV&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/BusinessInsider/status/2127424266136166402</guid>
-      <pubDate>Mon, 30 Nov 2026 15:27:25 +0000</pubDate>
     </item>
   </channel>
 </rss>
