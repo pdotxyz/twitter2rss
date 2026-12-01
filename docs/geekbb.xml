@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 01 Dec 2026 07:51:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 11:15:02 +0000</lastBuildDate>
+    <item>
+      <title>Antigravity 切换自己的 Google 账号会被封吗？</title>
+      <link>https://x.com/geekbb/status/2127723139119657342</link>
+      <description>&lt;p&gt;Antigravity 切换自己的 Google 账号会被封吗？&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYcw5jKbUAAJSRF.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Antigravity 切换自己的 Google 账号会被封吗？&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYcw5jKbUAAJSRF.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2127723139119657342</guid>
+      <pubDate>Tue, 01 Dec 2026 11:15:02 +0000</pubDate>
+    </item>
     <item>
       <title>部署在自有 Cloudflare 账号上的多域名 Webmail Agent 邮箱。 基于 Workers、R2、Dura</title>
       <link>https://x.com/geekbb/status/2127671792693059978</link>
@@ -206,16 +216,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/rauchg/status/2126416223592473046"&gt;@rauchg&lt;/a&gt;&lt;/p&gt;&lt;p&gt;https://unkernel.dev 绝对不真实。它在浏览器选项卡中运行完整的 Linux 内核和发行版。没有任何技巧。完整的东西。它可以运行编码代理，甚至可以在 Chrome 中运行 Chrome 🤯 而且它......快！？&lt;/p&gt;&lt;p&gt;https://unkernel.dev is absolutely unreal. It runs a full Linux kernal and distro in a browser tab. No tricks. The full thing. It can run coding agents, it can even run Chrome inside Chrome 🤯 and it&amp;#x27;s… fast!?&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2126415323046019072/img/_7w36L753cVggxQ3.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2126983084411376040</guid>
       <pubDate>Sun, 29 Nov 2026 10:14:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>Kwrt 软路由 (PassWall + Sing-Box + MosDNS) × 集客 AC (客厅 K2TS / 卧室 K2T / 厨</title>
-      <link>https://x.com/geekbb/status/2126958341456879632</link>
-      <description>&lt;p&gt;Kwrt 软路由 (PassWall + Sing-Box + MosDNS) × 集客 AC (客厅 K2TS / 卧室 K2T / 厨房 K2T) 全链路优化。&lt;br/&gt;&lt;br/&gt;让 Gemini 4 Neon 优化家庭路由的乐趣超过了当垃圾佬折腾 NAS 的乐趣。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYRq0Kja0AAH5Dv.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Kwrt 软路由 (PassWall + Sing-Box + MosDNS) × 集客 AC (客厅 K2TS / 卧室 K2T / 厨房 K2T) 全链路优化。&lt;br/&gt;&lt;br/&gt;让 Gemini 4 Neon 优化家庭路由的乐趣超过了当垃圾佬折腾 NAS 的乐趣。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYRq0Kja0AAH5Dv.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2126958341456879632</guid>
-      <pubDate>Sun, 29 Nov 2026 08:36:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
