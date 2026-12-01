@@ -6,7 +6,25 @@
     <description>Posts from x.com/BlockBeatsAsia</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 01 Dec 2026 01:45:12 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 02:04:59 +0000</lastBuildDate>
+    <item>
+      <title>炒了几天的「AI 破解密码学」，终于真相大白。RSA 没被攻破，比特币和以太坊也没有受</title>
+      <link>https://x.com/BlockBeatsAsia/status/2127584709509341517</link>
+      <description>&lt;p&gt;炒了几天的「AI 破解密码学」，终于真相大白。RSA 没被攻破，比特币和以太坊也没有受到此次研究的影响。&lt;br/&gt;&lt;br/&gt;今天早间，@AnthropicAI 正式公布格密码理论论文，由 21 位密码学专家组成的独立审查组织 CIRG 也发布了评估结果。&lt;br/&gt;&lt;br/&gt;那么，Anthropic 到底发现了什么？&lt;br/&gt;&lt;br/&gt;简单来说，过去十年，密码学家为了抵御未来量子计算机的攻击，设计了一批新的密码锁，也就是后量子密码体系。&lt;br/&gt;&lt;br/&gt;Anthropic 此次发现了一种针对其底层数学难题的新量子算法。但这套算法只有在参数大到超乎现实的情况下，才比现有方法更快；面对今天实际部署的密码系统，反而慢得多。&lt;br/&gt;&lt;br/&gt;CIRG 算了一笔账：即便采用对攻击者最有利的假设，针对最小的参数集，进行 2 的 1000 次方次量子运算，也远远达不到该算法所需的运行代价。&lt;br/&gt;&lt;br/&gt;这项研究与此前疯传的 RSA-2048 破解传闻无关，也不影响比特币和以太坊目前使用的椭圆曲线签名算法。&lt;br/&gt;&lt;br/&gt;但为什么全球顶级密码学家依然如此重视？&lt;br/&gt;&lt;br/&gt;因为 Anthropic 在后量子密码学的数学基础上，找到了一条过去未被发现的理论加速路径。这虽然不构成现实威胁，却值得学界重新审视未来几十年的密码学安全路线。&lt;br/&gt;&lt;br/&gt;理论突破是真的，密码学末日是假的。&lt;br/&gt;&lt;br/&gt;律动用大白话拆解 Anthropic 最新论文，以及这场被传闻不断放大的密码学风波。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/BlockBeatsAsia/status/2127311679679860916"&gt;@BlockBeatsAsia&lt;/a&gt;&lt;/p&gt;&lt;p&gt;如果 AI 真的破解了 RSA，比特币还安全吗？&lt;br/&gt;&lt;br/&gt;近日，围绕 @OpenAI 和 @AnthropicAI 疑似攻破 RSA-2048 的传闻持续发酵，马斯克称自己已从多个渠道听说此事，来自斯坦福、麻省理工等机构的 21 位密码学专家也宣布成立独立密码学事件审查小组（CIRG）。&lt;br/&gt;&lt;br/&gt;那么，这两天刷屏的 RSA 到底是什么？&lt;br/&gt;&lt;br/&gt;RSA 是一种诞生于 1977 年的公钥密码算法，其安全性建立在一个数学难题上：将两个大质数相乘很容易，但想从乘积反推出这两个质数，却极其困难。&lt;br/&gt;&lt;br/&gt;RSA-2048 至今仍广泛应用于网站证书、银行系统、软件更新和身份验证等场景。一旦被攻破，全球互联网大量基础设施都可能面临安全风险。&lt;br/&gt;&lt;br/&gt;在 11 月 26 日发布的 @Bankless 播客中，两位主持人 Ryan Sean Adams @RyanSAdams 和 David Hoffman @TrustlessState 讨论了一个加密货币投资者更关心的问题：如果 RSA 被 AI 破解，下一个会不会就是比特币和以太坊所依赖的椭圆曲线密码学？&lt;br/&gt;&lt;br/&gt;虽然 RSA 与椭圆曲线密码学基于不同的数学难题，前者被攻破并不意味着后者也会失守，但主持人提出了一个值得思考的假设：如果未来一个数据中心里拥有「十亿个数学天才」，人类过去认为极难解决的数学问题，还能维持多久？&lt;br/&gt;&lt;br/&gt;过去，加密行业主要担心量子计算带来的硬件突破，而如今，AI 加速数学研究所带来的算法突破，也成为了一个不可忽视的变量。&lt;br/&gt;&lt;br/&gt;不过，最初引发讨论的计算机科学家 Scott Aaronson 随后已发文降温，称即将公布的理论密码分析成果不会危及目前正在使用的密码系统。截至目前，尚无公开证据证明 RSA-2048 已被破解。&lt;br/&gt;&lt;br/&gt;律动为大家整理了这期播客的 3 分钟中文字幕精华版，了解 RSA 破解传闻背后，加密行业真正需要关注的长期风险。&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2127280973498953729/img/YPjxrdPEb_2xk5VS.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;炒了几天的「AI 破解密码学」，终于真相大白。RSA 没被攻破，比特币和以太坊也没有受到此次研究的影响。&lt;br/&gt;&lt;br/&gt;今天早间，@AnthropicAI 正式公布格密码理论论文，由 21 位密码学专家组成的独立审查组织 CIRG 也发布了评估结果。&lt;br/&gt;&lt;br/&gt;那么，Anthropic 到底发现了什么？&lt;br/&gt;&lt;br/&gt;简单来说，过去十年，密码学家为了抵御未来量子计算机的攻击，设计了一批新的密码锁，也就是后量子密码体系。&lt;br/&gt;&lt;br/&gt;Anthropic 此次发现了一种针对其底层数学难题的新量子算法。但这套算法只有在参数大到超乎现实的情况下，才比现有方法更快；面对今天实际部署的密码系统，反而慢得多。&lt;br/&gt;&lt;br/&gt;CIRG 算了一笔账：即便采用对攻击者最有利的假设，针对最小的参数集，进行 2 的 1000 次方次量子运算，也远远达不到该算法所需的运行代价。&lt;br/&gt;&lt;br/&gt;这项研究与此前疯传的 RSA-2048 破解传闻无关，也不影响比特币和以太坊目前使用的椭圆曲线签名算法。&lt;br/&gt;&lt;br/&gt;但为什么全球顶级密码学家依然如此重视？&lt;br/&gt;&lt;br/&gt;因为 Anthropic 在后量子密码学的数学基础上，找到了一条过去未被发现的理论加速路径。这虽然不构成现实威胁，却值得学界重新审视未来几十年的密码学安全路线。&lt;br/&gt;&lt;br/&gt;理论突破是真的，密码学末日是假的。&lt;br/&gt;&lt;br/&gt;律动用大白话拆解 Anthropic 最新论文，以及这场被传闻不断放大的密码学风波。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/BlockBeatsAsia/status/2127311679679860916"&gt;@BlockBeatsAsia&lt;/a&gt;&lt;/p&gt;&lt;p&gt;如果 AI 真的破解了 RSA，比特币还安全吗？&lt;br/&gt;&lt;br/&gt;近日，围绕 @OpenAI 和 @AnthropicAI 疑似攻破 RSA-2048 的传闻持续发酵，马斯克称自己已从多个渠道听说此事，来自斯坦福、麻省理工等机构的 21 位密码学专家也宣布成立独立密码学事件审查小组（CIRG）。&lt;br/&gt;&lt;br/&gt;那么，这两天刷屏的 RSA 到底是什么？&lt;br/&gt;&lt;br/&gt;RSA 是一种诞生于 1977 年的公钥密码算法，其安全性建立在一个数学难题上：将两个大质数相乘很容易，但想从乘积反推出这两个质数，却极其困难。&lt;br/&gt;&lt;br/&gt;RSA-2048 至今仍广泛应用于网站证书、银行系统、软件更新和身份验证等场景。一旦被攻破，全球互联网大量基础设施都可能面临安全风险。&lt;br/&gt;&lt;br/&gt;在 11 月 26 日发布的 @Bankless 播客中，两位主持人 Ryan Sean Adams @RyanSAdams 和 David Hoffman @TrustlessState 讨论了一个加密货币投资者更关心的问题：如果 RSA 被 AI 破解，下一个会不会就是比特币和以太坊所依赖的椭圆曲线密码学？&lt;br/&gt;&lt;br/&gt;虽然 RSA 与椭圆曲线密码学基于不同的数学难题，前者被攻破并不意味着后者也会失守，但主持人提出了一个值得思考的假设：如果未来一个数据中心里拥有「十亿个数学天才」，人类过去认为极难解决的数学问题，还能维持多久？&lt;br/&gt;&lt;br/&gt;过去，加密行业主要担心量子计算带来的硬件突破，而如今，AI 加速数学研究所带来的算法突破，也成为了一个不可忽视的变量。&lt;br/&gt;&lt;br/&gt;不过，最初引发讨论的计算机科学家 Scott Aaronson 随后已发文降温，称即将公布的理论密码分析成果不会危及目前正在使用的密码系统。截至目前，尚无公开证据证明 RSA-2048 已被破解。&lt;br/&gt;&lt;br/&gt;律动为大家整理了这期播客的 3 分钟中文字幕精华版，了解 RSA 破解传闻背后，加密行业真正需要关注的长期风险。&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2127280973498953729/img/YPjxrdPEb_2xk5VS.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2127584709509341517</guid>
+      <pubDate>Tue, 01 Dec 2026 02:04:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>阅读原文《Anthropic公布的格密码论文，到底说了件什么事？》：https://m.theblockbea</title>
+      <link>https://x.com/BlockBeatsAsia/status/2127584715351974020</link>
+      <description>&lt;p&gt;阅读原文《Anthropic公布的格密码论文，到底说了件什么事？》：https://m.theblockbeats.info/news/64262&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;阅读原文《Anthropic公布的格密码论文，到底说了件什么事？》：https://m.theblockbeats.info/news/64262&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2127584715351974020</guid>
+      <pubDate>Tue, 01 Dec 2026 02:04:59 +0000</pubDate>
+    </item>
     <item>
       <title>投资者亏损超 56 亿美元，特朗普家族却入账超 20 亿美元。 特朗普家族 @realDonaldTru</title>
       <link>https://x.com/BlockBeatsAsia/status/2127579737367458203</link>
@@ -172,26 +190,6 @@
       <content:encoded>&lt;p&gt;一姐曼谷采访全文：https://m.theblockbeats.info/news/64247&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2126926633953264026</guid>
       <pubDate>Sun, 29 Nov 2026 06:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>年终奖 400 万元？AI 热潮下，SK 海力士员工迎来造富盛宴。 据韩国媒体报道，SK 海力</title>
-      <link>https://x.com/BlockBeatsAsia/status/2126898352579326063</link>
-      <description>&lt;p&gt;年终奖 400 万元？AI 热潮下，SK 海力士员工迎来造富盛宴。&lt;br/&gt;&lt;br/&gt;据韩国媒体报道，SK 海力士 @SKhynix 今年仅第三季度员工人均计提绩效奖金就达到 114.8 万元人民币，前三季度累计人均奖金已达 250.5 万元。&lt;br/&gt;&lt;br/&gt;若全年营业利润达到券商预测值，SK 海力士今年员工人均奖金将高达 7.85 亿韩元（约合 391.7 万元人民币），这还不包括基本工资。&lt;br/&gt;&lt;br/&gt;截至 9 月末，SK 海力士应付职工薪酬余额已突破 15 万亿韩元，约合 749 亿元人民币。&lt;br/&gt;&lt;br/&gt;受益于 AI 算力需求爆发、HBM 及传统存储芯片行情持续火热，SK 海力士与三星电子今年第三季度盈利双双创下历史新高。&lt;br/&gt;&lt;br/&gt;前有 @AnthropicAI 上市造就近 600 名身家过亿美元的员工，后有 SK 海力士员工人均奖金有望接近 400 万元人民币。&lt;br/&gt;&lt;br/&gt;AI 造富浪潮，已经从硅谷的模型公司蔓延至亚洲的半导体供应链。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYRCxJ4bcAAfoVf.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;年终奖 400 万元？AI 热潮下，SK 海力士员工迎来造富盛宴。&lt;br/&gt;&lt;br/&gt;据韩国媒体报道，SK 海力士 @SKhynix 今年仅第三季度员工人均计提绩效奖金就达到 114.8 万元人民币，前三季度累计人均奖金已达 250.5 万元。&lt;br/&gt;&lt;br/&gt;若全年营业利润达到券商预测值，SK 海力士今年员工人均奖金将高达 7.85 亿韩元（约合 391.7 万元人民币），这还不包括基本工资。&lt;br/&gt;&lt;br/&gt;截至 9 月末，SK 海力士应付职工薪酬余额已突破 15 万亿韩元，约合 749 亿元人民币。&lt;br/&gt;&lt;br/&gt;受益于 AI 算力需求爆发、HBM 及传统存储芯片行情持续火热，SK 海力士与三星电子今年第三季度盈利双双创下历史新高。&lt;br/&gt;&lt;br/&gt;前有 @AnthropicAI 上市造就近 600 名身家过亿美元的员工，后有 SK 海力士员工人均奖金有望接近 400 万元人民币。&lt;br/&gt;&lt;br/&gt;AI 造富浪潮，已经从硅谷的模型公司蔓延至亚洲的半导体供应链。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYRCxJ4bcAAfoVf.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2126898352579326063</guid>
-      <pubDate>Sun, 29 Nov 2026 04:37:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>黄金、美股、比特币，谁会率先见底？长期研究比特币周期的 @benjamincowen，给出的答</title>
-      <link>https://x.com/BlockBeatsAsia/status/2126864770238382543</link>
-      <description>&lt;p&gt;黄金、美股、比特币，谁会率先见底？长期研究比特币周期的 @benjamincowen，给出的答案是黄金。&lt;br/&gt;&lt;br/&gt;Cowen 是市场研究平台 Into The Cryptoverse @ITC_Crypto 的创始人，常用历史数据分析比特币周期与宏观流动性的关系。&lt;br/&gt;&lt;br/&gt;这次他复盘了三轮熊市，关注的是三类资产见底的先后顺序。按他的观察，黄金往往先止跌，那时美股和比特币可能还在往下走。对等 BTC 见底的人来说，除了数四年周期，还可以多看一眼金价。&lt;br/&gt;&lt;br/&gt;这次美股回调，AI 泡沫破了吗？如果黄金率先企稳，美联储政策和全球流动性又会怎样影响 BTC 的筑底节奏？&lt;br/&gt;&lt;br/&gt;3 分钟看 Cowen 对 2027 年行情的判断。👇&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2126577091437383680/img/ZgbwmbK1VO-HeBet.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;黄金、美股、比特币，谁会率先见底？长期研究比特币周期的 @benjamincowen，给出的答案是黄金。&lt;br/&gt;&lt;br/&gt;Cowen 是市场研究平台 Into The Cryptoverse @ITC_Crypto 的创始人，常用历史数据分析比特币周期与宏观流动性的关系。&lt;br/&gt;&lt;br/&gt;这次他复盘了三轮熊市，关注的是三类资产见底的先后顺序。按他的观察，黄金往往先止跌，那时美股和比特币可能还在往下走。对等 BTC 见底的人来说，除了数四年周期，还可以多看一眼金价。&lt;br/&gt;&lt;br/&gt;这次美股回调，AI 泡沫破了吗？如果黄金率先企稳，美联储政策和全球流动性又会怎样影响 BTC 的筑底节奏？&lt;br/&gt;&lt;br/&gt;3 分钟看 Cowen 对 2027 年行情的判断。👇&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2126577091437383680/img/ZgbwmbK1VO-HeBet.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2126864770238382543</guid>
-      <pubDate>Sun, 29 Nov 2026 02:24:11 +0000</pubDate>
     </item>
   </channel>
 </rss>

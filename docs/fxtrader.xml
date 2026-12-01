@@ -6,7 +6,51 @@
     <description>Posts from x.com/fxtrader</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 01 Dec 2026 01:52:55 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 02:27:22 +0000</lastBuildDate>
+    <item>
+      <title>消息：Anthropic计划就后量子加密技术的安全性发布公告。</title>
+      <link>https://x.com/fxtrader/status/2127417484592705602</link>
+      <description>&lt;p&gt;消息：Anthropic计划就后量子加密技术的安全性发布公告。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;消息：Anthropic计划就后量子加密技术的安全性发布公告。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fxtrader/status/2127417484592705602</guid>
+      <pubDate>Mon, 30 Nov 2026 15:00:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>#后续 根据Anthropic的声明，发现了一个值得密码学界重视的理论进展，但没有攻破目前</title>
+      <link>https://x.com/fxtrader/status/2127590347589161322</link>
+      <description>&lt;p&gt;#后续 根据Anthropic的声明，发现了一个值得密码学界重视的理论进展，但没有攻破目前互联网使用的主流加密标准。&lt;br/&gt;Anthropic研究涉及后量子密码学中的格密码算法，但 CIRG判断，目前的研究结果远不足以攻破现行NIST标准，也不构成当前系统的即时安全威胁。&lt;br/&gt;https://x.com/AnthropicAI/status/2127538548119339339&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/AnthropicAI/status/2127538548119339339"&gt;@AnthropicAI&lt;/a&gt;&lt;/p&gt;&lt;p&gt;今天，我们发布了一系列关于晶格密码学的理论论文，这是一种通过极其复杂的加密来保护数据的方法，所使用的数学问题被认为即使是量子计算机也无法解决。这是我们正在进行的评估模型和使加密安全更难以攻击的工作的一部分。&lt;br/&gt;&lt;br/&gt;结果对当今的安全系统没有实际的、现实的影响。一篇论文的主要成果是一种算法，理论上可以比以前已知的方法渐近更快地解决量子计算机上两个“后量子”标准（ML-KEM 和 ML-DSA）背后的一些数学问题。但它仅适用于非常大的密钥大小（比实际使用的大得多；密钥大小是保护或验证信息时使用的数据字符串的长度）。&lt;br/&gt;&lt;br/&gt;对于现实世界的密钥大小，该方法仍然比现有的方法慢得多。我们测试了它是否可以扩展以对广泛部署的安全计划构成实际威胁——但它不能。我们仍然相信 ML-KEM 和 ML-DSA 是可用的两种最强大的公钥算法。然而，这些结果确实降低了我们对两种方案所依赖的结构化网格的长期信心。我们认为结果是一个有限的信号，表明未来可能会发现结构化网格的弱点。但值得注意的是，我们今天发布的其他三篇论文增强了我们对非结构化晶格的整体信心。&lt;br/&gt;&lt;br/&gt;我们以草案形式与一组外部密码学家和美国政府分享了使用未发布的克劳德模型发现的这些结果。该组织的声明可通过以下链接获取。我们现在正在发布最具影响力的完整论文和证明，以便其他人可以测试这项工作，找到其局限性，并用它来指导更严格的标准。我们建议继续向后量子密码学过渡，使用混合设置和敏捷系统，如果在任何给定方法中发现缺陷，可以快速切换。&lt;br/&gt;&lt;br/&gt;该声明可以在这里找到：https://cirg.org/statements/1/&lt;br/&gt;&lt;br/&gt;所有四篇论文都可以在这里找到：https://github.com/anthropics/formal-math/tree/main/lattices&lt;/p&gt;&lt;p&gt;Today, we released a set of theoretical papers on lattice cryptography—a method of protecting data with extremely complex encryption, using math problems thought to be unsolvable even by quantum computers. This is part of our ongoing work on evaluating our models and on making cryptographic security harder to attack.&lt;br/&gt;&lt;br/&gt;The results do not have practical, real-world consequences for today’s security systems. The main result from one paper is an algorithm that, in theory, solves some of the math problems behind two “post-quantum” standards (ML-KEM and ML-DSA) on quantum computers asymptotically faster than previously-known methods. But it does so only for very large key sizes (much larger than are used in reality; key size is the length of the data string used when protecting or verifying information).&lt;br/&gt;&lt;br/&gt;For real-world key sizes, the method is still dramatically slower than the methods that already exist. We tested whether it could be extended to pose a practical threat to widely-deployed security schemes—it could not. We still believe that ML-KEM and ML-DSA are two of the strongest public key algorithms available. These results do, however, lower our long-term confidence in structured lattices, on which both schemes rely; we see the results as a limited signal that weaknesses in structured lattices could be found in the future. Notably, though, the other three papers we’re releasing today raise our overall confidence in unstructured lattices.&lt;br/&gt;&lt;br/&gt;We shared these results, which were found using unreleased Claude models, in draft form with a group of outside cryptographers and the US government. The group’s statement is available at the link below. We are now publishing the most impactful full papers and proofs so that others can test the work, find its limits, and use it to guide stronger standards. We recommend continuing the transition to post-quantum cryptography, using hybrid setups and agile systems that can be switched quickly if flaws are found in any given method.&lt;br/&gt;&lt;br/&gt;The statement can be found here: https://cirg.org/statements/1/&lt;br/&gt;&lt;br/&gt;All four papers are available here: https://github.com/anthropics/formal-math/tree/main/lattices&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;#后续 根据Anthropic的声明，发现了一个值得密码学界重视的理论进展，但没有攻破目前互联网使用的主流加密标准。&lt;br/&gt;Anthropic研究涉及后量子密码学中的格密码算法，但 CIRG判断，目前的研究结果远不足以攻破现行NIST标准，也不构成当前系统的即时安全威胁。&lt;br/&gt;https://x.com/AnthropicAI/status/2127538548119339339&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/AnthropicAI/status/2127538548119339339"&gt;@AnthropicAI&lt;/a&gt;&lt;/p&gt;&lt;p&gt;今天，我们发布了一系列关于晶格密码学的理论论文，这是一种通过极其复杂的加密来保护数据的方法，所使用的数学问题被认为即使是量子计算机也无法解决。这是我们正在进行的评估模型和使加密安全更难以攻击的工作的一部分。&lt;br/&gt;&lt;br/&gt;结果对当今的安全系统没有实际的、现实的影响。一篇论文的主要成果是一种算法，理论上可以比以前已知的方法渐近更快地解决量子计算机上两个“后量子”标准（ML-KEM 和 ML-DSA）背后的一些数学问题。但它仅适用于非常大的密钥大小（比实际使用的大得多；密钥大小是保护或验证信息时使用的数据字符串的长度）。&lt;br/&gt;&lt;br/&gt;对于现实世界的密钥大小，该方法仍然比现有的方法慢得多。我们测试了它是否可以扩展以对广泛部署的安全计划构成实际威胁——但它不能。我们仍然相信 ML-KEM 和 ML-DSA 是可用的两种最强大的公钥算法。然而，这些结果确实降低了我们对两种方案所依赖的结构化网格的长期信心。我们认为结果是一个有限的信号，表明未来可能会发现结构化网格的弱点。但值得注意的是，我们今天发布的其他三篇论文增强了我们对非结构化晶格的整体信心。&lt;br/&gt;&lt;br/&gt;我们以草案形式与一组外部密码学家和美国政府分享了使用未发布的克劳德模型发现的这些结果。该组织的声明可通过以下链接获取。我们现在正在发布最具影响力的完整论文和证明，以便其他人可以测试这项工作，找到其局限性，并用它来指导更严格的标准。我们建议继续向后量子密码学过渡，使用混合设置和敏捷系统，如果在任何给定方法中发现缺陷，可以快速切换。&lt;br/&gt;&lt;br/&gt;该声明可以在这里找到：https://cirg.org/statements/1/&lt;br/&gt;&lt;br/&gt;所有四篇论文都可以在这里找到：https://github.com/anthropics/formal-math/tree/main/lattices&lt;/p&gt;&lt;p&gt;Today, we released a set of theoretical papers on lattice cryptography—a method of protecting data with extremely complex encryption, using math problems thought to be unsolvable even by quantum computers. This is part of our ongoing work on evaluating our models and on making cryptographic security harder to attack.&lt;br/&gt;&lt;br/&gt;The results do not have practical, real-world consequences for today’s security systems. The main result from one paper is an algorithm that, in theory, solves some of the math problems behind two “post-quantum” standards (ML-KEM and ML-DSA) on quantum computers asymptotically faster than previously-known methods. But it does so only for very large key sizes (much larger than are used in reality; key size is the length of the data string used when protecting or verifying information).&lt;br/&gt;&lt;br/&gt;For real-world key sizes, the method is still dramatically slower than the methods that already exist. We tested whether it could be extended to pose a practical threat to widely-deployed security schemes—it could not. We still believe that ML-KEM and ML-DSA are two of the strongest public key algorithms available. These results do, however, lower our long-term confidence in structured lattices, on which both schemes rely; we see the results as a limited signal that weaknesses in structured lattices could be found in the future. Notably, though, the other three papers we’re releasing today raise our overall confidence in unstructured lattices.&lt;br/&gt;&lt;br/&gt;We shared these results, which were found using unreleased Claude models, in draft form with a group of outside cryptographers and the US government. The group’s statement is available at the link below. We are now publishing the most impactful full papers and proofs so that others can test the work, find its limits, and use it to guide stronger standards. We recommend continuing the transition to post-quantum cryptography, using hybrid setups and agile systems that can be switched quickly if flaws are found in any given method.&lt;br/&gt;&lt;br/&gt;The statement can be found here: https://cirg.org/statements/1/&lt;br/&gt;&lt;br/&gt;All four papers are available here: https://github.com/anthropics/formal-math/tree/main/lattices&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fxtrader/status/2127590347589161322</guid>
+      <pubDate>Tue, 01 Dec 2026 02:27:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>官宣访华当晚，金正恩已乘坐专列离开平壤，出发前往中国。据朝中社消息，随行人员包括</title>
+      <link>https://x.com/fxtrader/status/2127588845822865914</link>
+      <description>&lt;p&gt;官宣访华当晚，金正恩已乘坐专列离开平壤，出发前往中国。据朝中社消息，随行人员包括朝鲜外务相崔善姬以及其他朝鲜劳动党和政府高级官员。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYa2g6Ea4AA-JNG.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYa2hpdacAArZGG.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/fxtrader/status/2127206269455147047"&gt;@fxtrader&lt;/a&gt;&lt;/p&gt;&lt;p&gt;金正恩将访华。&lt;br/&gt;中共中央对外联络部发言人宣布，应中共中央总书记、中华人民共和国主席习近平邀请，朝鲜劳动党总书记、朝鲜民主主义人民共和国国务委员长金正恩将对中国进行国事访问。&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;官宣访华当晚，金正恩已乘坐专列离开平壤，出发前往中国。据朝中社消息，随行人员包括朝鲜外务相崔善姬以及其他朝鲜劳动党和政府高级官员。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYa2g6Ea4AA-JNG.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYa2hpdacAArZGG.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/fxtrader/status/2127206269455147047"&gt;@fxtrader&lt;/a&gt;&lt;/p&gt;&lt;p&gt;金正恩将访华。&lt;br/&gt;中共中央对外联络部发言人宣布，应中共中央总书记、中华人民共和国主席习近平邀请，朝鲜劳动党总书记、朝鲜民主主义人民共和国国务委员长金正恩将对中国进行国事访问。&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fxtrader/status/2127588845822865914</guid>
+      <pubDate>Tue, 01 Dec 2026 02:21:24 +0000</pubDate>
+    </item>
+    <item>
+      <title>#数据 中国11月RatingDog服务业PMI录得51.6，前值52.0，预期51.5。（连续12个月保持在</title>
+      <link>https://x.com/fxtrader/status/2127584862207164734</link>
+      <description>&lt;p&gt;#数据 中国11月RatingDog服务业PMI录得51.6，前值52.0，预期51.5。（连续12个月保持在荣枯线上）&lt;br/&gt;新订单总量和海外新订单量均出现增速放缓，新订单增速为3个月来最弱，新出口订单表现为4个月来最低。人民币走强，外需相对疲减弱，出口销售总体增幅轻微。&lt;br/&gt;产出价格降速2025年7月后最快。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYazJshaUAAmrKz.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/fxtrader/status/2127214072500523274"&gt;@fxtrader&lt;/a&gt;&lt;/p&gt;&lt;p&gt;中国11月官方制造业PMI为49.4，预期49.4，前值49.3；&lt;br/&gt;（连续两个月处于荣枯线下方）&lt;br/&gt;非制造业PMI为49.7，前值49.7；&lt;br/&gt;综合PMI为50.0，前值49.7。&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYVhqhSaAAAocti.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYVhs0ZaAAE8aT4.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYVhzlfaUAAyt-x.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;#数据 中国11月RatingDog服务业PMI录得51.6，前值52.0，预期51.5。（连续12个月保持在荣枯线上）&lt;br/&gt;新订单总量和海外新订单量均出现增速放缓，新订单增速为3个月来最弱，新出口订单表现为4个月来最低。人民币走强，外需相对疲减弱，出口销售总体增幅轻微。&lt;br/&gt;产出价格降速2025年7月后最快。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYazJshaUAAmrKz.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/fxtrader/status/2127214072500523274"&gt;@fxtrader&lt;/a&gt;&lt;/p&gt;&lt;p&gt;中国11月官方制造业PMI为49.4，预期49.4，前值49.3；&lt;br/&gt;（连续两个月处于荣枯线下方）&lt;br/&gt;非制造业PMI为49.7，前值49.7；&lt;br/&gt;综合PMI为50.0，前值49.7。&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYVhqhSaAAAocti.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYVhs0ZaAAE8aT4.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYVhzlfaUAAyt-x.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fxtrader/status/2127584862207164734</guid>
+      <pubDate>Tue, 01 Dec 2026 02:05:34 +0000</pubDate>
+    </item>
     <item>
       <title>Politico消息称，众议院情报委员会将不会参与周二对黄仁勋的闭门问询，调整为另外的两</title>
       <link>https://x.com/fxtrader/status/2127581676998189462</link>
@@ -58,14 +102,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYacP7QbYAANhtS.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fxtrader/status/2127559686568419553</guid>
       <pubDate>Tue, 01 Dec 2026 00:25:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>消息：Anthropic计划就后量子加密技术的安全性发布公告。</title>
-      <link>https://x.com/fxtrader/status/2127417484592705602</link>
-      <description>&lt;p&gt;消息：Anthropic计划就后量子加密技术的安全性发布公告。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;消息：Anthropic计划就后量子加密技术的安全性发布公告。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fxtrader/status/2127417484592705602</guid>
-      <pubDate>Mon, 30 Nov 2026 15:00:28 +0000</pubDate>
     </item>
     <item>
       <title>Anthropic CEO Dario Amodei表示，下一代模型的训练至少推迟六周，从原定的11月延至1</title>
@@ -140,30 +176,6 @@
       <content:encoded>&lt;p&gt;路透社：金正恩这次访华凸显了中国与朝下为加强经济联系而做出的又一努力，与此同时，人们也在质疑朝鲜与俄罗斯日益加深的军事关系是否使其对中国的依赖程度有所降低。&lt;br/&gt;此次访问也正值12月中旬在美国迈阿密举行的G20峰会之前，习近平可能会在峰会上与特朗普讨论朝鲜半岛相关问题。&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fxtrader/status/2127220097790218457</guid>
       <pubDate>Mon, 30 Nov 2026 01:56:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>中国11月官方制造业PMI为49.4，预期49.4，前值49.3； （连续两个月处于荣枯线下方） </title>
-      <link>https://x.com/fxtrader/status/2127214072500523274</link>
-      <description>&lt;p&gt;中国11月官方制造业PMI为49.4，预期49.4，前值49.3；&lt;br/&gt;（连续两个月处于荣枯线下方）&lt;br/&gt;非制造业PMI为49.7，前值49.7；&lt;br/&gt;综合PMI为50.0，前值49.7。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYVhqhSaAAAocti.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYVhs0ZaAAE8aT4.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYVhzlfaUAAyt-x.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;中国11月官方制造业PMI为49.4，预期49.4，前值49.3；&lt;br/&gt;（连续两个月处于荣枯线下方）&lt;br/&gt;非制造业PMI为49.7，前值49.7；&lt;br/&gt;综合PMI为50.0，前值49.7。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYVhqhSaAAAocti.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYVhs0ZaAAE8aT4.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYVhzlfaUAAyt-x.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fxtrader/status/2127214072500523274</guid>
-      <pubDate>Mon, 30 Nov 2026 01:32:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>#数据 中国11月制造业PMI原材料库存指数为3月以来新低；从业人员指数、进口指数、采购</title>
-      <link>https://x.com/fxtrader/status/2127215991319142750</link>
-      <description>&lt;p&gt;#数据 中国11月制造业PMI原材料库存指数为3月以来新低；从业人员指数、进口指数、采购量指数、在手订单指数、生产经营活动预期指数为2月以来新低，出厂价格指数创一年多以来新低。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYVjp4PaQAAyxjT.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;#数据 中国11月制造业PMI原材料库存指数为3月以来新低；从业人员指数、进口指数、采购量指数、在手订单指数、生产经营活动预期指数为2月以来新低，出厂价格指数创一年多以来新低。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYVjp4PaQAAyxjT.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fxtrader/status/2127215991319142750</guid>
-      <pubDate>Mon, 30 Nov 2026 01:39:48 +0000</pubDate>
     </item>
   </channel>
 </rss>
