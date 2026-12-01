@@ -8,6 +8,16 @@
     <generator>python-feedgen</generator>
     <lastBuildDate>Tue, 01 Dec 2026 01:39:21 +0000</lastBuildDate>
     <item>
+      <title>RT: @hackernews 精选：我们的团队通过将网络搜索从模型 API 中取出并在共享 MCP 网关后面</title>
+      <link>https://x.com/AIatDoorDash/status/2127565171736650128</link>
+      <description>&lt;p&gt;@hackernews 精选：我们的团队通过将网络搜索从模型 API 中取出并在共享 MCP 网关后面运行，将 LLM 搜索成本降低了 98%，同时又不损失准确性。 &lt;br/&gt;&lt;br/&gt;每个坐席调用一个MCP接口进行搜索。一个网关可以处理跨代理的缓存、跨提供商的自动回退以及在配置中交换搜索 API。&lt;br/&gt;&lt;br/&gt;包含我们的基准和架构的完整文章：https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/&lt;/p&gt;&lt;p&gt;Featured on @hackernews: our team cut LLM search costs by 98% without losing accuracy by pulling web search out of the model API and running it behind a shared MCP gateway. &lt;br/&gt;&lt;br/&gt;Every agent calls one MCP interface for search. One gateway handles caching across agents, automatic fallbacks across providers, and swapping search APIs in config.&lt;br/&gt;&lt;br/&gt;Full write-up with our benchmarks and architecture: https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYahLJIbIAAJ8ig.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;@hackernews 精选：我们的团队通过将网络搜索从模型 API 中取出并在共享 MCP 网关后面运行，将 LLM 搜索成本降低了 98%，同时又不损失准确性。 &lt;br/&gt;&lt;br/&gt;每个坐席调用一个MCP接口进行搜索。一个网关可以处理跨代理的缓存、跨提供商的自动回退以及在配置中交换搜索 API。&lt;br/&gt;&lt;br/&gt;包含我们的基准和架构的完整文章：https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/&lt;/p&gt;&lt;p&gt;Featured on @hackernews: our team cut LLM search costs by 98% without losing accuracy by pulling web search out of the model API and running it behind a shared MCP gateway. &lt;br/&gt;&lt;br/&gt;Every agent calls one MCP interface for search. One gateway handles caching across agents, automatic fallbacks across providers, and swapping search APIs in config.&lt;br/&gt;&lt;br/&gt;Full write-up with our benchmarks and architecture: https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYahLJIbIAAJ8ig.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/AIatDoorDash/status/2127565171736650128</guid>
+      <pubDate>Tue, 01 Dec 2026 00:47:19 +0000</pubDate>
+    </item>
+    <item>
       <title>机器学习驱动的 RAG 系统设计 训练模型以根据其设置预测 RAG 设置的执行情况，从而帮</title>
       <link>https://x.com/_reachsumit/status/2127578265447731291</link>
       <description>&lt;p&gt;机器学习驱动的 RAG 系统设计&lt;br/&gt;&lt;br/&gt;训练模型以根据其设置预测 RAG 设置的执行情况，从而帮助找到强大的设置，而无需测试每个选项。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.36150&lt;br/&gt;👨🏽‍💻 https://github.com/ai-chem/RAG-system-design&lt;/p&gt;&lt;p&gt;Machine Learning-Driven RAG System Design&lt;br/&gt;&lt;br/&gt;Trains models to predict how well a RAG setup will perform from its settings, helping find strong setups without testing every option.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.36150&lt;br/&gt;👨🏽‍💻 https://github.com/ai-chem/RAG-system-design&lt;/p&gt;</description>
@@ -174,14 +184,6 @@
       <content:encoded>&lt;p&gt;ModernELECTRA：用于分类和嵌入的紧凑型编码器的带有边界窗口重建的替换令牌检测&lt;br/&gt;&lt;br/&gt;@bioMikeee 等人。向 ELECTRA 添加令牌重建，以构建可分类和嵌入的小型编码器。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.31495&lt;br/&gt;🤗 https://huggingface.co/knowledgator/EdgeCoder-31M&lt;/p&gt;&lt;p&gt;ModernELECTRA: Replaced-Token Detection with Boundary-Window Reconstruction for Compact Encoders that Classify and Embed&lt;br/&gt;&lt;br/&gt;@bioMikeee et al. add token reconstruction to ELECTRA to build small encoders that classify and embed.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.31495&lt;br/&gt;🤗 https://huggingface.co/knowledgator/EdgeCoder-31M&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/_reachsumit/status/2125665433269535041</guid>
       <pubDate>Wed, 25 Nov 2026 18:58:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>BRAG：贝叶斯检索增强生成 Apple 引入了一种贝叶斯方法，该方法可以从使用情况中了解</title>
-      <link>https://x.com/_reachsumit/status/2125665150837694590</link>
-      <description>&lt;p&gt;BRAG：贝叶斯检索增强生成&lt;br/&gt;&lt;br/&gt;Apple 引入了一种贝叶斯方法，该方法可以从使用情况中了解哪些内存块很重要以及它们回答哪些查询，从而帮助 RAG 检索替换旧事实的新事实。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.31656&lt;/p&gt;&lt;p&gt;BRAG: Bayesian Retrieval Augmented Generation&lt;br/&gt;&lt;br/&gt;Apple introduces a Bayesian method that learns from usage which memory chunks matter and what queries they answer, helping RAG retrieve new facts that replace old ones.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.31656&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;BRAG：贝叶斯检索增强生成&lt;br/&gt;&lt;br/&gt;Apple 引入了一种贝叶斯方法，该方法可以从使用情况中了解哪些内存块很重要以及它们回答哪些查询，从而帮助 RAG 检索替换旧事实的新事实。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.31656&lt;/p&gt;&lt;p&gt;BRAG: Bayesian Retrieval Augmented Generation&lt;br/&gt;&lt;br/&gt;Apple introduces a Bayesian method that learns from usage which memory chunks matter and what queries they answer, helping RAG retrieve new facts that replace old ones.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.31656&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2125665150837694590</guid>
-      <pubDate>Wed, 25 Nov 2026 18:57:19 +0000</pubDate>
     </item>
   </channel>
 </rss>
