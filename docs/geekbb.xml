@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 01 Dec 2026 12:31:29 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 16:03:00 +0000</lastBuildDate>
+    <item>
+      <title>自从 Gemini 4 Hydrogen 发布后就没有用过其他模型了，我其实用的并不多。 antigravit</title>
+      <link>https://x.com/geekbb/status/2127795608010604810</link>
+      <description>&lt;p&gt;自从 Gemini 4 Hydrogen 发布后就没有用过其他模型了，我其实用的并不多。&lt;br/&gt;&lt;br/&gt;antigravity-codex-theme 这个插件更新 V1.5.0 增加了用量分析，看起来还挺方便，目前我只敢开 中文界面汉化、模型额度（侧边栏）、用量与分析，供大家参考。&lt;br/&gt;&lt;br/&gt;https://github.com/nkjDSLcvanv/antigravity-codex-theme&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYdyA1dbsAAcPVF.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;自从 Gemini 4 Hydrogen 发布后就没有用过其他模型了，我其实用的并不多。&lt;br/&gt;&lt;br/&gt;antigravity-codex-theme 这个插件更新 V1.5.0 增加了用量分析，看起来还挺方便，目前我只敢开 中文界面汉化、模型额度（侧边栏）、用量与分析，供大家参考。&lt;br/&gt;&lt;br/&gt;https://github.com/nkjDSLcvanv/antigravity-codex-theme&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYdyA1dbsAAcPVF.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2127795608010604810</guid>
+      <pubDate>Tue, 01 Dec 2026 16:03:00 +0000</pubDate>
+    </item>
     <item>
       <title>Antigravity 服务条款更新后，允许开发者从其他框架调用 AGY 框架，那么到目前为止，</title>
       <link>https://x.com/geekbb/status/2127742377909796965</link>
@@ -204,16 +214,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/RJasonHA/status/2126865458704056370"&gt;@RJasonHA&lt;/a&gt;&lt;/p&gt;&lt;p&gt;兄弟们没事跟Ai聊天的时候客气点，万一以后能救你呢🤡&lt;br/&gt;&lt;br/&gt;有一说一，Gemini Neon 有点义气，但不多😑&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYQk3E4bgAAALph.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2127023281660449186</guid>
       <pubDate>Sun, 29 Nov 2026 12:54:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>用 C# 5 加 WinForms 给 FFmpeg 套了层便携壳子，将 FFmpeg 的全部功能集成在一个窗口</title>
-      <link>https://x.com/geekbb/status/2127004990845952070</link>
-      <description>&lt;p&gt;用 C# 5 加 WinForms 给 FFmpeg 套了层便携壳子，将 FFmpeg 的全部功能集成在一个窗口中。&lt;br/&gt;&lt;br/&gt;https://github.com/Aaronstanley78/FFmpeg-Forge-Desktop&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYSjXJwboAAZ2EH.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;用 C# 5 加 WinForms 给 FFmpeg 套了层便携壳子，将 FFmpeg 的全部功能集成在一个窗口中。&lt;br/&gt;&lt;br/&gt;https://github.com/Aaronstanley78/FFmpeg-Forge-Desktop&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYSjXJwboAAZ2EH.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2127004990845952070</guid>
-      <pubDate>Sun, 29 Nov 2026 11:41:22 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -6,7 +6,17 @@
     <description>Posts from x.com/abskoop</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 01 Dec 2026 15:02:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 16:27:51 +0000</lastBuildDate>
+    <item>
+      <title>x可以添加工作经历了🥲 马老板到底想把x打造成什么</title>
+      <link>https://x.com/abskoop/status/2127801861570965903</link>
+      <description>&lt;p&gt;x可以添加工作经历了🥲&lt;br/&gt;&lt;br/&gt;马老板到底想把x打造成什么&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYd4NkIacAAegjS.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;x可以添加工作经历了🥲&lt;br/&gt;&lt;br/&gt;马老板到底想把x打造成什么&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYd4NkIacAAegjS.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/abskoop/status/2127801861570965903</guid>
+      <pubDate>Tue, 01 Dec 2026 16:27:51 +0000</pubDate>
+    </item>
     <item>
       <title>哈哈哈 我竟然看完了 说话一针见血</title>
       <link>https://x.com/abskoop/status/2127780258875113594</link>
@@ -196,16 +206,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYHveAMbYAAbGPZ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/abskoop/status/2126243808476373140</guid>
       <pubDate>Fri, 27 Nov 2026 09:16:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>有意思 这该不会是同一个老板开的吧</title>
-      <link>https://x.com/abskoop/status/2126216704434823298</link>
-      <description>&lt;p&gt;有意思 这该不会是同一个老板开的吧&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYG7eAlbAAAZGRm.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;有意思 这该不会是同一个老板开的吧&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYG7eAlbAAAZGRm.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/abskoop/status/2126216704434823298</guid>
-      <pubDate>Fri, 27 Nov 2026 07:29:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
