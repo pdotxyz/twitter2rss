@@ -6,7 +6,15 @@
     <description>Posts from x.com/abskoop</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 01 Dec 2026 03:32:57 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 04:45:00 +0000</lastBuildDate>
+    <item>
+      <title>好久没看到黄推了 昨晚专门搜了几个号刷了会 以为for You 会出现的 结果到现在还是没</title>
+      <link>https://x.com/abskoop/status/2127624983988048071</link>
+      <description>&lt;p&gt;好久没看到黄推了 &lt;br/&gt;&lt;br/&gt;昨晚专门搜了几个号刷了会&lt;br/&gt;&lt;br/&gt;以为for You 会出现的 结果到现在还是没有&lt;br/&gt;&lt;br/&gt;难过😕&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;好久没看到黄推了 &lt;br/&gt;&lt;br/&gt;昨晚专门搜了几个号刷了会&lt;br/&gt;&lt;br/&gt;以为for You 会出现的 结果到现在还是没有&lt;br/&gt;&lt;br/&gt;难过😕&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/abskoop/status/2127624983988048071</guid>
+      <pubDate>Tue, 01 Dec 2026 04:45:00 +0000</pubDate>
+    </item>
     <item>
       <title>换到grok premium套餐 现在推文下面 也插广告了嘛😶‍🌫️</title>
       <link>https://x.com/abskoop/status/2127606855023431993</link>
@@ -204,16 +212,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYDY1bhbcAAiLl_.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/abskoop/status/2125948940394836218</guid>
       <pubDate>Thu, 26 Nov 2026 13:45:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Scrubshot：开源截图自动打码工具。 发聊天记录、订单截图或服务器后台截图前，不用再</title>
-      <link>https://x.com/abskoop/status/2125922338156011945</link>
-      <description>&lt;p&gt;Scrubshot：开源截图自动打码工具。&lt;br/&gt;&lt;br/&gt;发聊天记录、订单截图或服务器后台截图前，不用再手动一个个找敏感信息。&lt;br/&gt;&lt;br/&gt;粘贴截图，通过浏览器本地 OCR 自动识别手机号、身份证、银行卡、API Key、Token、内网 IP 等信息，默认使用不透明色块遮挡，识别结果可逐项核对。&lt;br/&gt;&lt;br/&gt;支持批量打码、ZIP 打包导出，模型加载后可断网使用。MIT 开源，纯前端架构，支持自托管部署。&lt;br/&gt;&lt;br/&gt;👉https://www.ahhhhfs.com/98723/&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYDKEnnbYAAAKOf.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Scrubshot：开源截图自动打码工具。&lt;br/&gt;&lt;br/&gt;发聊天记录、订单截图或服务器后台截图前，不用再手动一个个找敏感信息。&lt;br/&gt;&lt;br/&gt;粘贴截图，通过浏览器本地 OCR 自动识别手机号、身份证、银行卡、API Key、Token、内网 IP 等信息，默认使用不透明色块遮挡，识别结果可逐项核对。&lt;br/&gt;&lt;br/&gt;支持批量打码、ZIP 打包导出，模型加载后可断网使用。MIT 开源，纯前端架构，支持自托管部署。&lt;br/&gt;&lt;br/&gt;👉https://www.ahhhhfs.com/98723/&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYDKEnnbYAAAKOf.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/abskoop/status/2125922338156011945</guid>
-      <pubDate>Thu, 26 Nov 2026 11:59:17 +0000</pubDate>
     </item>
   </channel>
 </rss>
