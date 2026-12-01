@@ -6,7 +6,15 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 30 Nov 2026 23:20:55 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:22:00 +0000</lastBuildDate>
+    <item>
+      <title>事情发展到现在，Google 给我一种想玩又不太玩得起的感觉。</title>
+      <link>https://x.com/geekbb/status/2127558797883498732</link>
+      <description>&lt;p&gt;事情发展到现在，Google 给我一种想玩又不太玩得起的感觉。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;事情发展到现在，Google 给我一种想玩又不太玩得起的感觉。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2127558797883498732</guid>
+      <pubDate>Tue, 01 Dec 2026 00:22:00 +0000</pubDate>
+    </item>
     <item>
       <title>这什么怪癖，Google 已深深沉迷于他们的艺术里无法自拔。 “我们听到了你们的声音，但</title>
       <link>https://x.com/geekbb/status/2127543428108132785</link>
@@ -208,18 +216,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/double_asa/status/2126600036998173175"&gt;@double_asa&lt;/a&gt;&lt;/p&gt;&lt;p&gt;改进了Antigravity的模型选择器。&lt;br/&gt;&lt;br/&gt;昨晚搓的版本忽略了用量，思考的颜色也有点跳脱。&lt;br/&gt;&lt;br/&gt;现在和原生选择器一样，支持模型选择的同时可以快速查看用量。&lt;br/&gt;&lt;br/&gt;顺手优化了思考强度的滑块手感和特效颜色。&lt;br/&gt;&lt;br/&gt;当然，依旧遵循原生感🤠。&lt;br/&gt;https://github.com/Duoasa/antigravity-quantum-pixel-picker&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2126598892544528384/img/8zF-_iW3R0o5DUSc.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2126659103862984804</guid>
       <pubDate>Sat, 28 Nov 2026 12:46:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>我去！居然找到我了～～</title>
-      <link>https://x.com/geekbb/status/2126632567931883581</link>
-      <description>&lt;p&gt;我去！居然找到我了～～&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYNRCV1aQAA3mx1.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/yetone/status/2126627402243813616"&gt;@yetone&lt;/a&gt;&lt;/p&gt;&lt;p&gt;给 Magpie 的贡献墙加了一个可视化动画来回顾历史，展望未来。&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2126627110144086016/img/uYhOqyTUcUuUCQiQ.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;我去！居然找到我了～～&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYNRCV1aQAA3mx1.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/yetone/status/2126627402243813616"&gt;@yetone&lt;/a&gt;&lt;/p&gt;&lt;p&gt;给 Magpie 的贡献墙加了一个可视化动画来回顾历史，展望未来。&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2126627110144086016/img/uYhOqyTUcUuUCQiQ.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2126632567931883581</guid>
-      <pubDate>Sat, 28 Nov 2026 11:01:29 +0000</pubDate>
     </item>
   </channel>
 </rss>

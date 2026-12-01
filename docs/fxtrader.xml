@@ -6,7 +6,33 @@
     <description>Posts from x.com/fxtrader</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 30 Nov 2026 15:00:28 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:33:29 +0000</lastBuildDate>
+    <item>
+      <title>英伟达宣布，将在以色列大规模建设人工智能基础设施，并与Crusoe、Highrise AI、Nebiu</title>
+      <link>https://x.com/fxtrader/status/2127561687670866067</link>
+      <description>&lt;p&gt;英伟达宣布，将在以色列大规模建设人工智能基础设施，并与Crusoe、Highrise AI、Nebius 及SDS AI等本地和全球合作伙伴展开合作。AI工厂部署超过20万块英伟达Blackwell和Rubin GPU，相关设施将于2030年前陆续投入运营。&lt;br/&gt;&lt;br/&gt;英伟达目前在以色列已拥有相当可观的业务布局。在第三季度，得益于以色列分公司的营收贡献，英伟达甚至占据了以色列全国经济增长总额的一半。&lt;br/&gt;&lt;br/&gt;英伟达在2020年收购了以色列公司Mellanox，目前在以色列拥有约6000名员工。&lt;br/&gt;&lt;br/&gt;以色列在建设数据中心集群方面的进展相对缓慢，而此次新建的基础设施将有助于该国将人工智能技术应用于其传统优势领域，包括网络安全、生命科学和机器人技术。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYacz1ma0AEEOyu.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYadsitasAAUUZ1.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;英伟达宣布，将在以色列大规模建设人工智能基础设施，并与Crusoe、Highrise AI、Nebius 及SDS AI等本地和全球合作伙伴展开合作。AI工厂部署超过20万块英伟达Blackwell和Rubin GPU，相关设施将于2030年前陆续投入运营。&lt;br/&gt;&lt;br/&gt;英伟达目前在以色列已拥有相当可观的业务布局。在第三季度，得益于以色列分公司的营收贡献，英伟达甚至占据了以色列全国经济增长总额的一半。&lt;br/&gt;&lt;br/&gt;英伟达在2020年收购了以色列公司Mellanox，目前在以色列拥有约6000名员工。&lt;br/&gt;&lt;br/&gt;以色列在建设数据中心集群方面的进展相对缓慢，而此次新建的基础设施将有助于该国将人工智能技术应用于其传统优势领域，包括网络安全、生命科学和机器人技术。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYacz1ma0AEEOyu.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYadsitasAAUUZ1.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fxtrader/status/2127561687670866067</guid>
+      <pubDate>Tue, 01 Dec 2026 00:33:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>密码学专家小组CIRG发布声明称，Anthropic近期发现了一种针对特定结构化格问题的量子</title>
+      <link>https://x.com/fxtrader/status/2127559686568419553</link>
+      <description>&lt;p&gt;密码学专家小组CIRG发布声明称，Anthropic近期发现了一种针对特定结构化格问题的量子准多项式时间攻击算法，涉及部分Ring-LWE和Module-LWE问题。相关问题是NIST后量子密码标准ML-KEM和ML-DSA的数学基础。不过，该算法目前需要远超实际可行范围的计算资源，尚不足以攻破现行NIST标准，也未发现针对主流格密码体系的经典攻击或针对非结构化格密码体系的量子攻击取得进展。&lt;br/&gt;&lt;br/&gt;此次发现主要影响的是对结构化格密码长期安全性的理论评估，未来攻击算法仍可能进一步优化。&lt;br/&gt;&lt;br/&gt;CIRG建议继续推进后量子密码迁移，提高密码安全等级，并推动采用不同数学基础的混合加密方案。CIRG同时呼吁AI实验室加强与密码学界的合作披露。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYab_fRakAA-890.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYacCQKbAAAPwy-.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYacP7QbYAANhtS.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;密码学专家小组CIRG发布声明称，Anthropic近期发现了一种针对特定结构化格问题的量子准多项式时间攻击算法，涉及部分Ring-LWE和Module-LWE问题。相关问题是NIST后量子密码标准ML-KEM和ML-DSA的数学基础。不过，该算法目前需要远超实际可行范围的计算资源，尚不足以攻破现行NIST标准，也未发现针对主流格密码体系的经典攻击或针对非结构化格密码体系的量子攻击取得进展。&lt;br/&gt;&lt;br/&gt;此次发现主要影响的是对结构化格密码长期安全性的理论评估，未来攻击算法仍可能进一步优化。&lt;br/&gt;&lt;br/&gt;CIRG建议继续推进后量子密码迁移，提高密码安全等级，并推动采用不同数学基础的混合加密方案。CIRG同时呼吁AI实验室加强与密码学界的合作披露。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYab_fRakAA-890.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYacCQKbAAAPwy-.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYacP7QbYAANhtS.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fxtrader/status/2127559686568419553</guid>
+      <pubDate>Tue, 01 Dec 2026 00:25:32 +0000</pubDate>
+    </item>
     <item>
       <title>消息：Anthropic计划就后量子加密技术的安全性发布公告。</title>
       <link>https://x.com/fxtrader/status/2127417484592705602</link>
@@ -130,16 +156,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYVds4RbEAAGXpO.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fxtrader/status/2127209820990443549</guid>
       <pubDate>Mon, 30 Nov 2026 01:15:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>有传闻称“有一家前沿AI实验室攻破了RSA-2048加密算法”，马斯克回复称，其从好几个人那</title>
-      <link>https://x.com/fxtrader/status/2127198924192813403</link>
-      <description>&lt;p&gt;有传闻称“有一家前沿AI实验室攻破了RSA-2048加密算法”，马斯克回复称，其从好几个人那里听说过这件事，但并未提供更多细节。&lt;br/&gt;&lt;br/&gt;RSA-2048（2048位密钥长度的RSA）目前仍在公钥密码学和电子商务相关场景中被广泛使用。据卫报报道，理论计算机科学家斯科特·阿伦森表示，从多个可靠渠道获悉的“确凿传闻”显示，主流前沿AI实验室手中很可能已握有密码学领域的重大成果。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/elonmusk/status/2127095392907248028"&gt;@elonmusk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@franzbruckhoff 我从一些人那里听到过这个&lt;/p&gt;&lt;p&gt;@franzbruckhoff I’ve heard this from a few people&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;有传闻称“有一家前沿AI实验室攻破了RSA-2048加密算法”，马斯克回复称，其从好几个人那里听说过这件事，但并未提供更多细节。&lt;br/&gt;&lt;br/&gt;RSA-2048（2048位密钥长度的RSA）目前仍在公钥密码学和电子商务相关场景中被广泛使用。据卫报报道，理论计算机科学家斯科特·阿伦森表示，从多个可靠渠道获悉的“确凿传闻”显示，主流前沿AI实验室手中很可能已握有密码学领域的重大成果。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/elonmusk/status/2127095392907248028"&gt;@elonmusk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@franzbruckhoff 我从一些人那里听到过这个&lt;/p&gt;&lt;p&gt;@franzbruckhoff I’ve heard this from a few people&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fxtrader/status/2127198924192813403</guid>
-      <pubDate>Mon, 30 Nov 2026 00:31:59 +0000</pubDate>
     </item>
   </channel>
 </rss>

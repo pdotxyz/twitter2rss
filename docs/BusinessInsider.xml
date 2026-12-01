@@ -6,7 +6,15 @@
     <description>Posts from x.com/BusinessInsider</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 30 Nov 2026 21:38:17 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 23:12:48 +0000</lastBuildDate>
+    <item>
+      <title>SpaceX 以 600 亿美元收购人工智能编码初创公司 Grok 后，将 Cursor 纳入 Grok 品牌。</title>
+      <link>https://x.com/BusinessInsider/status/2127541385850994967</link>
+      <description>&lt;p&gt;SpaceX 以 600 亿美元收购人工智能编码初创公司 Grok 后，将 Cursor 纳入 Grok 品牌。改进后的产品承诺更快的性能和新的协作功能。 https://bit.ly/4jmdWSu&lt;/p&gt;&lt;p&gt;SpaceX is bringing Cursor under the Grok brand after acquiring the AI coding startup for $60 billion. The revamped product promises faster performance and new collaboration features. https://bit.ly/4jmdWSu&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;SpaceX 以 600 亿美元收购人工智能编码初创公司 Grok 后，将 Cursor 纳入 Grok 品牌。改进后的产品承诺更快的性能和新的协作功能。 https://bit.ly/4jmdWSu&lt;/p&gt;&lt;p&gt;SpaceX is bringing Cursor under the Grok brand after acquiring the AI coding startup for $60 billion. The revamped product promises faster performance and new collaboration features. https://bit.ly/4jmdWSu&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/BusinessInsider/status/2127541385850994967</guid>
+      <pubDate>Mon, 30 Nov 2026 23:12:48 +0000</pubDate>
+    </item>
     <item>
       <title>由于英伟达首席执行官黄仁勋的事务、唐纳德·特朗普总统的干预以及美中人工智能竞赛发</title>
       <link>https://x.com/BusinessInsider/status/2127517597943939544</link>
@@ -164,14 +172,6 @@
       <content:encoded>&lt;p&gt;Anthropic 首席执行官 Dario Amodei 在他的新文章中呼吁对一些最前沿的人工智能研究进行“速度限制”。 https://bit.ly/4B6bUNV&lt;/p&gt;&lt;p&gt;In his new essay, Anthropic CEO Dario Amodei calls for &amp;quot;speed limits&amp;quot; on some of the most cutting-edge AI research. https://bit.ly/4B6bUNV&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/BusinessInsider/status/2127424266136166402</guid>
       <pubDate>Mon, 30 Nov 2026 15:27:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>视频片段显示伊朗海军无人机在霍尔木兹海峡遭到袭击。 https://bit.ly/4CxtD23</title>
-      <link>https://x.com/BusinessInsider/status/2127420748415345134</link>
-      <description>&lt;p&gt;视频片段显示伊朗海军无人机在霍尔木兹海峡遭到袭击。 https://bit.ly/4CxtD23&lt;/p&gt;&lt;p&gt;Video footage showed the strike on the Iranian naval drone in the Strait of Hormuz. https://bit.ly/4CxtD23&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;视频片段显示伊朗海军无人机在霍尔木兹海峡遭到袭击。 https://bit.ly/4CxtD23&lt;/p&gt;&lt;p&gt;Video footage showed the strike on the Iranian naval drone in the Strait of Hormuz. https://bit.ly/4CxtD23&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/BusinessInsider/status/2127420748415345134</guid>
-      <pubDate>Mon, 30 Nov 2026 15:13:26 +0000</pubDate>
     </item>
   </channel>
 </rss>
