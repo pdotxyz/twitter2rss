@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 01 Dec 2026 06:47:42 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 07:51:00 +0000</lastBuildDate>
+    <item>
+      <title>部署在自有 Cloudflare 账号上的多域名 Webmail Agent 邮箱。 基于 Workers、R2、Dura</title>
+      <link>https://x.com/geekbb/status/2127671792693059978</link>
+      <description>&lt;p&gt;部署在自有 Cloudflare 账号上的多域名 Webmail Agent 邮箱。&lt;br/&gt;&lt;br/&gt;基于 Workers、R2、Durable Objects 与 Vectorize 构建，内置 73 个 MCP 工具、CLI、TS/Python SDK 及人工发送审批机制。&lt;br/&gt;&lt;br/&gt;5 美元那个套餐应该够了&lt;br/&gt;&lt;br/&gt;https://github.com/cloudmail-hq/cloudmail&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYb01cTbEAAm3XP.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;部署在自有 Cloudflare 账号上的多域名 Webmail Agent 邮箱。&lt;br/&gt;&lt;br/&gt;基于 Workers、R2、Durable Objects 与 Vectorize 构建，内置 73 个 MCP 工具、CLI、TS/Python SDK 及人工发送审批机制。&lt;br/&gt;&lt;br/&gt;5 美元那个套餐应该够了&lt;br/&gt;&lt;br/&gt;https://github.com/cloudmail-hq/cloudmail&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYb01cTbEAAm3XP.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2127671792693059978</guid>
+      <pubDate>Tue, 01 Dec 2026 07:51:00 +0000</pubDate>
+    </item>
     <item>
       <title>终于走上正道了，刚好用了一半，重置了。🥳</title>
       <link>https://x.com/geekbb/status/2127655863737536772</link>
@@ -206,16 +216,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYRq0Kja0AAH5Dv.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2126958341456879632</guid>
       <pubDate>Sun, 29 Nov 2026 08:36:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>谷歌好像玩砸了😅</title>
-      <link>https://x.com/geekbb/status/2126941399937622231</link>
-      <description>&lt;p&gt;谷歌好像玩砸了😅&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/kr0der/status/2126867848576541120"&gt;@kr0der&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Google 帐户禁令的可怕之处在于，如果您没有社交媒体关注者，那么您的帐户可能会被 gg&lt;br/&gt;&lt;br/&gt;^ 这可能是错误的，但这就是我对 YouTube 支持不存在以及 YouTube 是 Google 的一部分的印象&lt;/p&gt;&lt;p&gt;the scary part about the Google account bans is that if you have no social media following, then it might be gg for your account&lt;br/&gt;&lt;br/&gt;^ that might be wrong but that’s the impression i get from YouTube support being non-existent and YouTube is part of Google&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;谷歌好像玩砸了😅&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/kr0der/status/2126867848576541120"&gt;@kr0der&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Google 帐户禁令的可怕之处在于，如果您没有社交媒体关注者，那么您的帐户可能会被 gg&lt;br/&gt;&lt;br/&gt;^ 这可能是错误的，但这就是我对 YouTube 支持不存在以及 YouTube 是 Google 的一部分的印象&lt;/p&gt;&lt;p&gt;the scary part about the Google account bans is that if you have no social media following, then it might be gg for your account&lt;br/&gt;&lt;br/&gt;^ that might be wrong but that’s the impression i get from YouTube support being non-existent and YouTube is part of Google&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2126941399937622231</guid>
-      <pubDate>Sun, 29 Nov 2026 07:28:41 +0000</pubDate>
     </item>
   </channel>
 </rss>
