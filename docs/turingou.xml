@@ -6,7 +6,17 @@
     <description>Posts from x.com/turingou</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 01 Dec 2026 09:44:06 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 13:00:43 +0000</lastBuildDate>
+    <item>
+      <title>这个想法也太有意思了</title>
+      <link>https://x.com/turingou/status/2127749735859749030</link>
+      <description>&lt;p&gt;这个想法也太有意思了&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/yetone/status/2127710199784042728"&gt;@yetone&lt;/a&gt;&lt;/p&gt;&lt;p&gt;突然想到支持空间音频的 AirPods 里本来就藏着运动传感器，能实时感应耳机怎么转动、哪一面朝上。于是干脆给红木筊杯做了个 AirPods 姿态数字孪生。&lt;br/&gt;&lt;br/&gt;TestFlight 公开测试：https://testflight.apple.com/join/f73ZD4yb&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2127710167399829504/img/dzAWXLURDMQuW3Tl.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;这个想法也太有意思了&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/yetone/status/2127710199784042728"&gt;@yetone&lt;/a&gt;&lt;/p&gt;&lt;p&gt;突然想到支持空间音频的 AirPods 里本来就藏着运动传感器，能实时感应耳机怎么转动、哪一面朝上。于是干脆给红木筊杯做了个 AirPods 姿态数字孪生。&lt;br/&gt;&lt;br/&gt;TestFlight 公开测试：https://testflight.apple.com/join/f73ZD4yb&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2127710167399829504/img/dzAWXLURDMQuW3Tl.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/turingou/status/2127749735859749030</guid>
+      <pubDate>Tue, 01 Dec 2026 13:00:43 +0000</pubDate>
+    </item>
     <item>
       <title>很高兴今天和大家正式介绍 Tuwa 1.0 版本！ Tuwa 这个产品自从今年年初发布以来，深受</title>
       <link>https://x.com/turingou/status/2127700258042052635</link>
@@ -190,16 +200,6 @@
       <content:encoded>&lt;p&gt;好处是它可以作为单一协调者，来管理同一个账户下面的云端项目。&lt;br/&gt;&lt;br/&gt;但是如果涉及到多个 Cloud 账户就无法管理了：因为添加其他账户会导致 Duet 切换并登出，而且大部分其他账户都没有 Duet 的内测权限&lt;br/&gt;&lt;br/&gt;它的云电脑当中浏览器限制过于严格：没有办法安装 Tailscale，也不推荐我安装 Tailscale 并把我家中电脑当做出口节点来代理流量。这就意味着大量网站它其实无法帮我登录&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/turingou/status/2126004002966089904</guid>
       <pubDate>Thu, 26 Nov 2026 17:23:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>这其中有一个问题：智能到底是不是分层的？ 普通人利用个人助理能够完成的事情，仅仅</title>
-      <link>https://x.com/turingou/status/2125991049734787449</link>
-      <description>&lt;p&gt;这其中有一个问题：智能到底是不是分层的？&lt;br/&gt;&lt;br/&gt;普通人利用个人助理能够完成的事情，仅仅是这些前沿模型能完成的事情当中的几亿分之一的功能，但我们却在使用同样的模型完成完全不同的智力创造。&lt;br/&gt;&lt;br/&gt;我们究竟应该将智力平权下放给所有人，期待超级智能在现有系统上修修补补，还是由极少部分人使用我们完全无法理解的超级智能，创造一个全新的崭新人类社会？&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/odyzhou/status/2125792312127377883"&gt;@odyzhou&lt;/a&gt;&lt;/p&gt;&lt;p&gt;华尔街和硅谷tech bro之间非常割裂&lt;br/&gt;&lt;br/&gt;tech bro已经被AI证明的各种定理吓得震惊瘫坐。这几个月AI做出的理论贡献比过去几十年加起来都多，变成AI降临派开始耍起&lt;br/&gt;&lt;br/&gt;华尔街在担心AI需求端不及预期，除了coding agent没有新的落地场景，没有清晰的ROI，半导体公司都死吧。&lt;br/&gt;&lt;br/&gt;无限的智能是否等于无限的商业价值？&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;这其中有一个问题：智能到底是不是分层的？&lt;br/&gt;&lt;br/&gt;普通人利用个人助理能够完成的事情，仅仅是这些前沿模型能完成的事情当中的几亿分之一的功能，但我们却在使用同样的模型完成完全不同的智力创造。&lt;br/&gt;&lt;br/&gt;我们究竟应该将智力平权下放给所有人，期待超级智能在现有系统上修修补补，还是由极少部分人使用我们完全无法理解的超级智能，创造一个全新的崭新人类社会？&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/odyzhou/status/2125792312127377883"&gt;@odyzhou&lt;/a&gt;&lt;/p&gt;&lt;p&gt;华尔街和硅谷tech bro之间非常割裂&lt;br/&gt;&lt;br/&gt;tech bro已经被AI证明的各种定理吓得震惊瘫坐。这几个月AI做出的理论贡献比过去几十年加起来都多，变成AI降临派开始耍起&lt;br/&gt;&lt;br/&gt;华尔街在担心AI需求端不及预期，除了coding agent没有新的落地场景，没有清晰的ROI，半导体公司都死吧。&lt;br/&gt;&lt;br/&gt;无限的智能是否等于无限的商业价值？&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/turingou/status/2125991049734787449</guid>
-      <pubDate>Thu, 26 Nov 2026 16:32:19 +0000</pubDate>
     </item>
   </channel>
 </rss>
