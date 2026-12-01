@@ -6,7 +6,17 @@
     <description>Posts from x.com/lidangzzz</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 01 Dec 2026 13:26:57 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 15:23:48 +0000</lastBuildDate>
+    <item>
+      <title>？</title>
+      <link>https://x.com/lidangzzz/status/2127785745532510565</link>
+      <description>&lt;p&gt;？&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/blackx5x624627/status/2127490622974222384"&gt;@blackx5x624627&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@lidangzzz ？&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYZdcVIaUAApKZ8.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;？&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/blackx5x624627/status/2127490622974222384"&gt;@blackx5x624627&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@lidangzzz ？&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYZdcVIaUAApKZ8.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2127785745532510565</guid>
+      <pubDate>Tue, 01 Dec 2026 15:23:48 +0000</pubDate>
+    </item>
     <item>
       <title>我都能猜到这件事的来龙去脉。 理论上，这种黑车指引牌子应该由酒店周围物业治安管理</title>
       <link>https://x.com/lidangzzz/status/2127756338784518270</link>
@@ -186,14 +196,6 @@
       <content:encoded>&lt;p&gt;4 年前的今天，OpenAI 发布 ChatGPT&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fiapp_pro/status/2127291470642286763</guid>
       <pubDate>Mon, 30 Nov 2026 06:39:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>立党新时代LLM-agent-native特色编程语言主义思想。 1. 所有programming language都是</title>
-      <link>https://x.com/lidangzzz/status/2127289955172954223</link>
-      <description>&lt;p&gt;立党新时代LLM-agent-native特色编程语言主义思想。&lt;br/&gt;&lt;br/&gt;1. 所有programming language都是LLVM的frontend，所以不要在意丑和美，一篇specs喂进去，agent会帮你写；&lt;br/&gt;&lt;br/&gt;2. 既然所有编程语言都是前端，那就应该努力在前端里加上所有的限制，来提高整个codebase下限，比如type checking拉满， 把effect，contract，constrains直接拉满，让agent来决定什么场景需要用；&lt;br/&gt;&lt;br/&gt;3. 对于一个编译型语言，agent最大的问题在于会无休止地incrementally生成编译中间的cache、artifacts、各种package或者module的编译产物，并且越来越多，哪怕sccache都无法解决，&lt;br/&gt;&lt;br/&gt;那么用proactive + incremental + 随时给你自己删的 building framework就非常重要，&lt;br/&gt;&lt;br/&gt;这个东西最大的作用不是像sccache和bazel一样增量编译，拿hash作为key进行查找——而是告诉你什么时候可以删掉什么东西，任何不用的module、package、dependency、整个repo等等，一旦不存在或者被删除，整个cache自动删除。&lt;br/&gt;&lt;br/&gt;在100个agent不断在你的硬盘上无休止无上限拉屎的今天，能够对这些artifacts和dependency精准计数、精准管理、精准删除的building system，远比只会增量的building system更有用。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;立党新时代LLM-agent-native特色编程语言主义思想。&lt;br/&gt;&lt;br/&gt;1. 所有programming language都是LLVM的frontend，所以不要在意丑和美，一篇specs喂进去，agent会帮你写；&lt;br/&gt;&lt;br/&gt;2. 既然所有编程语言都是前端，那就应该努力在前端里加上所有的限制，来提高整个codebase下限，比如type checking拉满， 把effect，contract，constrains直接拉满，让agent来决定什么场景需要用；&lt;br/&gt;&lt;br/&gt;3. 对于一个编译型语言，agent最大的问题在于会无休止地incrementally生成编译中间的cache、artifacts、各种package或者module的编译产物，并且越来越多，哪怕sccache都无法解决，&lt;br/&gt;&lt;br/&gt;那么用proactive + incremental + 随时给你自己删的 building framework就非常重要，&lt;br/&gt;&lt;br/&gt;这个东西最大的作用不是像sccache和bazel一样增量编译，拿hash作为key进行查找——而是告诉你什么时候可以删掉什么东西，任何不用的module、package、dependency、整个repo等等，一旦不存在或者被删除，整个cache自动删除。&lt;br/&gt;&lt;br/&gt;在100个agent不断在你的硬盘上无休止无上限拉屎的今天，能够对这些artifacts和dependency精准计数、精准管理、精准删除的building system，远比只会增量的building system更有用。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2127289955172954223</guid>
-      <pubDate>Mon, 30 Nov 2026 06:33:43 +0000</pubDate>
     </item>
   </channel>
 </rss>
