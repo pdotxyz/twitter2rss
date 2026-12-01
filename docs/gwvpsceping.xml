@@ -6,7 +6,17 @@
     <description>Posts from x.com/gwvpsceping</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 01 Dec 2026 09:45:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 11:01:41 +0000</lastBuildDate>
+    <item>
+      <title>Dotdotnetworks 部分VPS产品价格上调通知 受近期服务器硬件、数据中心托管及 IP 地址</title>
+      <link>https://x.com/gwvpsceping/status/2127719778848788696</link>
+      <description>&lt;p&gt;Dotdotnetworks 部分VPS产品价格上调通知&lt;br/&gt;&lt;br/&gt;受近期服务器硬件、数据中心托管及 IP 地址采购成本持续上涨的影响，为保障服务的稳定性与服务质量，经过慎重考虑，我们将对部分 VPS 产品的销售价格进行适当调整。&lt;br/&gt;&lt;br/&gt;本次价格调整将于美国西部时间 2026 年 12 月 15 日正式生效，以官网公告内容的新价格为准：https://www.dotdotnetworks.com/index.php?rp=/announcements/1/Dotdotnetworks--VPS-Product-Pricing-Adjustment-Notice.html&amp;amp;aff=47&lt;br/&gt;&lt;br/&gt;在此日期前购买的产品将不受本次价格调整影响，原有续费价格保持不变。&lt;br/&gt;&lt;br/&gt;我们将一如既往地致力于为您提供优质、稳定的服务。&lt;br/&gt;&lt;br/&gt;感谢您的理解与支持！&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYcoKwjawAANkat.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Dotdotnetworks 部分VPS产品价格上调通知&lt;br/&gt;&lt;br/&gt;受近期服务器硬件、数据中心托管及 IP 地址采购成本持续上涨的影响，为保障服务的稳定性与服务质量，经过慎重考虑，我们将对部分 VPS 产品的销售价格进行适当调整。&lt;br/&gt;&lt;br/&gt;本次价格调整将于美国西部时间 2026 年 12 月 15 日正式生效，以官网公告内容的新价格为准：https://www.dotdotnetworks.com/index.php?rp=/announcements/1/Dotdotnetworks--VPS-Product-Pricing-Adjustment-Notice.html&amp;amp;aff=47&lt;br/&gt;&lt;br/&gt;在此日期前购买的产品将不受本次价格调整影响，原有续费价格保持不变。&lt;br/&gt;&lt;br/&gt;我们将一如既往地致力于为您提供优质、稳定的服务。&lt;br/&gt;&lt;br/&gt;感谢您的理解与支持！&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYcoKwjawAANkat.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2127719778848788696</guid>
+      <pubDate>Tue, 01 Dec 2026 11:01:41 +0000</pubDate>
+    </item>
     <item>
       <title>RakSmart 年末 VPS 大促！$49.9/年起，4G 内存、2核 CPU、50G NVMe，最高 1Gbps 带宽</title>
       <link>https://x.com/gwvpsceping/status/2127700483192107019</link>
@@ -184,24 +194,6 @@
       <content:encoded>&lt;p&gt;可以买，但预期先摆正：电信能用，走的是普通国际线，不是 CN2 GIA。&lt;br/&gt;&lt;br/&gt;站内较完整的一篇是洛杉矶 DC03 入门款测评（2026-05-29，当时 $21.99/年，1核1G / 20G SSD / 3TB@1Gbps）。结论主要针对这个机房，别的机房线路可能不一样。&lt;br/&gt;&lt;br/&gt;电信整体（三网里相对最好）&lt;br/&gt;· 国内平均延迟约 184ms，部分节点 160ms 左右&lt;br/&gt;· 去程：电信 163 → 圣何塞 → Cogent → 洛杉矶，全程不是 CN2、也不是 9929&lt;br/&gt;· 回程：北京 / 上海 / 广东电信基本是 Arelion 或 Cogent 回 163，大约 160–180ms&lt;br/&gt;· 测速：苏州电信上 571 / 下 484Mbps，杭州电信上 260 / 下 521Mbps&lt;br/&gt;&lt;br/&gt;白天和晚上&lt;br/&gt;这篇测评没有单独拆白天、晚高峰，只有一次整体实测，没法拍胸脯说晚上一定怎样。它本质是传统 163 + Cogent，晚高峰比白天更容易挤，波动也会比 CN2 GIA 这类精品线更明显。你要是特别在意电信晚高峰稳，别按精品线预期来买。&lt;br/&gt;&lt;br/&gt;适不适合下手&lt;br/&gt;· 预算紧、海外建站 / 轻量用途、电信能接受 160–180ms 普通国际线 → 可以考虑&lt;br/&gt;· 要电信晚高峰稳、要 CN2 GIA / 9929 回程 → 建议换优化线路，别硬上这款&lt;br/&gt;&lt;br/&gt;近日公开动态（11-30）还在说 RackNerd 2026 黑五没下，美国 VPS 年付低至 $15.98（1核1G / 20G SSD / 6TB@1Gbps）。价格、机房和库存变化快，以下单页为准；这档和测评里的 $21.99 / 3TB 不是同一套餐。&lt;br/&gt;&lt;br/&gt;测评原文：https://www.gwvpsceping.com/18100.html&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/gwvpsceping/status/2127470284303483051</guid>
       <pubDate>Mon, 30 Nov 2026 18:30:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>深夜看看喵群友还在问什么？ “cloudcone怎么样，我主用ai和访问一些海外网站对ip纯净</title>
-      <link>https://x.com/gwvpsceping/status/2127465937410588857</link>
-      <description>&lt;p&gt;深夜看看喵群友还在问什么？&lt;br/&gt;&lt;br/&gt;“cloudcone怎么样，我主用ai和访问一些海外网站对ip纯净度要求较高”&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYZG_Q6b0AACahl.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;深夜看看喵群友还在问什么？&lt;br/&gt;&lt;br/&gt;“cloudcone怎么样，我主用ai和访问一些海外网站对ip纯净度要求较高”&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYZG_Q6b0AACahl.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2127465937410588857</guid>
-      <pubDate>Mon, 30 Nov 2026 18:13:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>CloudCone 是美西机房鸡（洛杉矶 / 圣路易斯），不是住宅 IP。你主用 AI、又对 IP 纯</title>
-      <link>https://x.com/gwvpsceping/status/2127465975956308143</link>
-      <description>&lt;p&gt;CloudCone 是美西机房鸡（洛杉矶 / 圣路易斯），不是住宅 IP。你主用 AI、又对 IP 纯净度要求高，别拿它当主力——机房段很容易被 Claude / Gemini 和不少海外站风控。&lt;br/&gt;&lt;br/&gt;它本身怎么样（站内口碑综合判断，不是绝对宇宙排名；同商家不同线路 / SKU 差很多）：&lt;br/&gt;&lt;br/&gt;- 定位：常年有特价的低价美西 VPS，适合建站、存储、轻量测试，不是「夯 / 顶级」那一档。&lt;br/&gt;- 稳定性：要有数。2026 年 1 月底洛杉矶 DC02 出过较严重的数据异常（跟控制面板被利用有关，部分磁盘损坏、数据被加密或删除，多数只能重装）。官方后来给了续费赠送和余额补偿。低价无管理机，重要数据一定要自己做异地备份。&lt;br/&gt;- 现价：黑五还有 SSD / SSD 缓存 / SC2 三个系列，最低年付 $12.24 起（1核1G、3TB 月流量、最高 1Gbps，机房看系列）。只当便宜机房鸡可以看，跟你这个用途不对口。&lt;br/&gt;- 黑五整理：https://www.gwvpsceping.com/20844.html&lt;br/&gt;- 事件回顾：https://www.gwvpsceping.com/9869.html&lt;br/&gt;&lt;br/&gt;更适合你的方向：住宅 / 双 ISP / 真家宽（价和库存以页面为准；下单前先拿测试 IP 自查纯净度，有的双 ISP 在个别数据库里仍可能被标成机房）。&lt;br/&gt;&lt;br/&gt;NovixLink（偏纯净度 / 解锁）&lt;br/&gt;- 洛杉矶 Cogent 双 ISP 住宅：月付 5.99 加元起（文中约合 $4.19）。站内写独享美国双 ISP 住宅 IPv4，并提到 Netflix、Claude、ChatGPT 等可解锁。&lt;br/&gt;- 注意：双程 BGP，没做大陆优化，你从国内连要自己看延迟。&lt;br/&gt;- 纯净度还想再冲一档、能接受加拿大：同家多伦多 Beanfield 真家宽，24.99 加元/月起。&lt;br/&gt;- https://www.gwvpsceping.com/20663.html&lt;br/&gt;- https://www.gwvpsceping.com/20850.html&lt;br/&gt;&lt;br/&gt;丽萨主机（国内访问更舒服）&lt;br/&gt;- 别看最低的年付 179.1 元，那是 9929 非原生 IP，不适合你这个用途。&lt;br/&gt;- 美国双 ISP 住宅：站内年付整理里，洛杉矶 4837 / 纽约 / 芝加哥 9 折后约 359.10 元/年；9929 双 ISP 住宅原价 499 元/年（9 折约 449.10 元）。公开账号近日报过 9929 双 ISP 住宅月付 68 元起。&lt;br/&gt;- https://www.gwvpsceping.com/20770.html&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;CloudCone 是美西机房鸡（洛杉矶 / 圣路易斯），不是住宅 IP。你主用 AI、又对 IP 纯净度要求高，别拿它当主力——机房段很容易被 Claude / Gemini 和不少海外站风控。&lt;br/&gt;&lt;br/&gt;它本身怎么样（站内口碑综合判断，不是绝对宇宙排名；同商家不同线路 / SKU 差很多）：&lt;br/&gt;&lt;br/&gt;- 定位：常年有特价的低价美西 VPS，适合建站、存储、轻量测试，不是「夯 / 顶级」那一档。&lt;br/&gt;- 稳定性：要有数。2026 年 1 月底洛杉矶 DC02 出过较严重的数据异常（跟控制面板被利用有关，部分磁盘损坏、数据被加密或删除，多数只能重装）。官方后来给了续费赠送和余额补偿。低价无管理机，重要数据一定要自己做异地备份。&lt;br/&gt;- 现价：黑五还有 SSD / SSD 缓存 / SC2 三个系列，最低年付 $12.24 起（1核1G、3TB 月流量、最高 1Gbps，机房看系列）。只当便宜机房鸡可以看，跟你这个用途不对口。&lt;br/&gt;- 黑五整理：https://www.gwvpsceping.com/20844.html&lt;br/&gt;- 事件回顾：https://www.gwvpsceping.com/9869.html&lt;br/&gt;&lt;br/&gt;更适合你的方向：住宅 / 双 ISP / 真家宽（价和库存以页面为准；下单前先拿测试 IP 自查纯净度，有的双 ISP 在个别数据库里仍可能被标成机房）。&lt;br/&gt;&lt;br/&gt;NovixLink（偏纯净度 / 解锁）&lt;br/&gt;- 洛杉矶 Cogent 双 ISP 住宅：月付 5.99 加元起（文中约合 $4.19）。站内写独享美国双 ISP 住宅 IPv4，并提到 Netflix、Claude、ChatGPT 等可解锁。&lt;br/&gt;- 注意：双程 BGP，没做大陆优化，你从国内连要自己看延迟。&lt;br/&gt;- 纯净度还想再冲一档、能接受加拿大：同家多伦多 Beanfield 真家宽，24.99 加元/月起。&lt;br/&gt;- https://www.gwvpsceping.com/20663.html&lt;br/&gt;- https://www.gwvpsceping.com/20850.html&lt;br/&gt;&lt;br/&gt;丽萨主机（国内访问更舒服）&lt;br/&gt;- 别看最低的年付 179.1 元，那是 9929 非原生 IP，不适合你这个用途。&lt;br/&gt;- 美国双 ISP 住宅：站内年付整理里，洛杉矶 4837 / 纽约 / 芝加哥 9 折后约 359.10 元/年；9929 双 ISP 住宅原价 499 元/年（9 折约 449.10 元）。公开账号近日报过 9929 双 ISP 住宅月付 68 元起。&lt;br/&gt;- https://www.gwvpsceping.com/20770.html&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2127465975956308143</guid>
-      <pubDate>Mon, 30 Nov 2026 18:13:09 +0000</pubDate>
     </item>
   </channel>
 </rss>
