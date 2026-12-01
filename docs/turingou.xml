@@ -6,7 +6,15 @@
     <description>Posts from x.com/turingou</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 01 Dec 2026 13:00:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 14:50:45 +0000</lastBuildDate>
+    <item>
+      <title>我花了很长的时间思考，自从年初以来该如何管理不同服务器上的密钥。所以在年初的时候</title>
+      <link>https://x.com/turingou/status/2127777427242033641</link>
+      <description>&lt;p&gt;我花了很长的时间思考，自从年初以来该如何管理不同服务器上的密钥。所以在年初的时候，我做了一个开源项目叫做 ShipKey。&lt;br/&gt;&lt;br/&gt;现在这件事情其实发生了比较大的变化，因为我的主要工作环境全部切换到了各大 Coding Agent 提供的云电脑当中（其中最重要的是 Claude Projects），并且需要在不同的云电脑之间互相协作。&lt;br/&gt;&lt;br/&gt;很明显，要调用企业内部的资源，需要大量的 Key 和设置脚本。设置脚本可以很简单地通过 Key 的仓库来进行协同，但是 Key 如何与同一个真相源进行同步呢？这就是这件事情比较有趣的地方。&lt;br/&gt;&lt;br/&gt;根据这个想法，我改善了 Ship Key。现在 Ship Key 可以逐渐支持以 1Password 或其他密码管理器为唯一的真相源，采用完全安全的方法，不让 Agent 接触到任何密钥的真相，但同时可以管理这些临时密钥并进行自动化轮换，让所有的云环境和你自己的 Linux 服务器，都可以在需要使用 Key 的时候来进行请求。&lt;br/&gt;&lt;br/&gt;那么如何授权请求呢？那就是利用 yobiru 的主人签名功能，采用 Passkey 用 Face ID 的方式来进行授权。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;我花了很长的时间思考，自从年初以来该如何管理不同服务器上的密钥。所以在年初的时候，我做了一个开源项目叫做 ShipKey。&lt;br/&gt;&lt;br/&gt;现在这件事情其实发生了比较大的变化，因为我的主要工作环境全部切换到了各大 Coding Agent 提供的云电脑当中（其中最重要的是 Claude Projects），并且需要在不同的云电脑之间互相协作。&lt;br/&gt;&lt;br/&gt;很明显，要调用企业内部的资源，需要大量的 Key 和设置脚本。设置脚本可以很简单地通过 Key 的仓库来进行协同，但是 Key 如何与同一个真相源进行同步呢？这就是这件事情比较有趣的地方。&lt;br/&gt;&lt;br/&gt;根据这个想法，我改善了 Ship Key。现在 Ship Key 可以逐渐支持以 1Password 或其他密码管理器为唯一的真相源，采用完全安全的方法，不让 Agent 接触到任何密钥的真相，但同时可以管理这些临时密钥并进行自动化轮换，让所有的云环境和你自己的 Linux 服务器，都可以在需要使用 Key 的时候来进行请求。&lt;br/&gt;&lt;br/&gt;那么如何授权请求呢？那就是利用 yobiru 的主人签名功能，采用 Passkey 用 Face ID 的方式来进行授权。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/turingou/status/2127777427242033641</guid>
+      <pubDate>Tue, 01 Dec 2026 14:50:45 +0000</pubDate>
+    </item>
     <item>
       <title>这个想法也太有意思了</title>
       <link>https://x.com/turingou/status/2127749735859749030</link>
