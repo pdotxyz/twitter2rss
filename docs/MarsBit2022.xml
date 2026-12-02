@@ -6,7 +6,15 @@
     <description>Posts from x.com/MarsBit2022</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 02 Dec 2026 04:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 08:00:00 +0000</lastBuildDate>
+    <item>
+      <title>MCP大更新，和Skills合体了，能跑Agent自主循环 Anthropic在MCP诞生两周年之际推出重</title>
+      <link>https://x.com/MarsBit2022/status/2128036446527451313</link>
+      <description>&lt;p&gt;MCP大更新，和Skills合体了，能跑Agent自主循环&lt;br/&gt;&lt;br/&gt;Anthropic在MCP诞生两周年之际推出重大更新，核心是Skills over MCP功能，使MCP服务器可原生集成并按需加载Skills（业务流程与操作规范），实现Agent自主循环；同时上线Tasks异步任务、Elicitation用户交互请求及文件上传能力，大幅提升Claude连接外部工具的效率与灵活性。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261130161907845983.html?lang=zh-CN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;MCP大更新，和Skills合体了，能跑Agent自主循环&lt;br/&gt;&lt;br/&gt;Anthropic在MCP诞生两周年之际推出重大更新，核心是Skills over MCP功能，使MCP服务器可原生集成并按需加载Skills（业务流程与操作规范），实现Agent自主循环；同时上线Tasks异步任务、Elicitation用户交互请求及文件上传能力，大幅提升Claude连接外部工具的效率与灵活性。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261130161907845983.html?lang=zh-CN&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2128036446527451313</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>硅谷刚跑出一个140亿独角兽，腾讯字节就把它做成了免费功能 硅谷AI语音输入公司Wispr </title>
       <link>https://x.com/MarsBit2022/status/2127976048461811923</link>
@@ -158,14 +166,6 @@
       <content:encoded>&lt;p&gt;⚡摩根士丹利：牛市下一阶段即将开启，对AI的极度悲观创造了有吸引力的入场点&lt;br/&gt;&lt;br/&gt;11 月 30 日，摩根士丹利首席美国股票策略师兼首席投资官 Mike Wilson 带领分析师团队在「每周预热」报告中写道：「上周在成交量下降、下行动能减弱的情况下重新测试低点，强化了我们的观点，即始于 6 月的调整已经结束。随着我们的基本面、情绪、仓位和技术面标准均已满足，我们认为牛市的下一轮上涨正在开始。」 策略师们表示，此前标普 500 指数在前一周触及 6910 点，此后一直保持在 7300 点下方——处于该行 7100 至 7300 点的技术支撑区间内。与此同时，摩根士丹利称，每股收益修正广度仍保持在 10% 以上的正值，而首次申领失业救济人数仍处于历史低位。 该行预测，受工业活动扩张、高端消费者强劲、人工智能持续普及、能源价格下跌以及利率波动趋稳推动，明年每股收益增长将放缓但仍具韧性。进入牛市下一阶段的最大风险之一是美联储。该团队预测，由于金融状况已接近 2022 年的紧缩水平，未来一年美联储的鹰派程度将低于许多人目前的预期。 为做好准备，策略师建议更积极地轮动至周期股，并选择性买入人工智能资本支出的受益者。他们写道：「该领域的优质标的可能在明年创出新高，因为极度悲观的情绪创造了有吸引力的入场点。」 威尔逊将博通（AVGO）、台积电（2330）、阿斯麦（ASML）、希捷科技（STX）、泛林集团（LRCX）、Alphabet（GOOGL）、劳氏（LOW）、Bloom Energy（BE）、Hut 8（HUT）和 GE Vernova（GEV）加入其高信心买入股票名单。总体而言，该行对金融服务、工业和可选消费股票「超配」。&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/MarsBit2022/status/2127375025430986980</guid>
       <pubDate>Mon, 30 Nov 2026 12:11:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>原来孙哥当年真的能救 FTX，可惜只差了10分钟 文章回顾FTX崩溃最后一周的关键时刻，指</title>
-      <link>https://x.com/MarsBit2022/status/2127372068824170943</link>
-      <description>&lt;p&gt;原来孙哥当年真的能救 FTX，可惜只差了10分钟&lt;br/&gt;&lt;br/&gt;文章回顾FTX崩溃最后一周的关键时刻，指出孙宇晨曾于破产申请前10分钟提出以FTX Ventures投资组合为抵押提供40亿美元流动性援助，但因SBF已签署任命新CEO的文件而无法撤回，最终FTX进入破产程序；同时反思FTX早期对AI企业的投资价值及行业人才资金向AI转移的趋势。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261129095809519275.html?lang=zh-CN&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;原来孙哥当年真的能救 FTX，可惜只差了10分钟&lt;br/&gt;&lt;br/&gt;文章回顾FTX崩溃最后一周的关键时刻，指出孙宇晨曾于破产申请前10分钟提出以FTX Ventures投资组合为抵押提供40亿美元流动性援助，但因SBF已签署任命新CEO的文件而无法撤回，最终FTX进入破产程序；同时反思FTX早期对AI企业的投资价值及行业人才资金向AI转移的趋势。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261129095809519275.html?lang=zh-CN&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2127372068824170943</guid>
-      <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
