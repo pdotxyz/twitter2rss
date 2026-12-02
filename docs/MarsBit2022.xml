@@ -6,7 +6,15 @@
     <description>Posts from x.com/MarsBit2022</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 01 Dec 2026 20:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>RSA加密危险了？计算机大佬爆料：O/A在密码学领域取得重大突破 文章围绕OpenAI与Anthr</title>
+      <link>https://x.com/MarsBit2022/status/2127915650530390087</link>
+      <description>&lt;p&gt;RSA加密危险了？计算机大佬爆料：O/A在密码学领域取得重大突破&lt;br/&gt;&lt;br/&gt;文章围绕OpenAI与Anthropic等AI公司在数学与密码学领域的突破性进展展开，重点讨论其可能对RSA公钥加密体系构成的威胁。核心依据是Scott Aaronson等权威学者对AI攻克大整数分解、VP≠VNP等难题的震惊反应，以及AI或已在理论上实现多项式时间破解RSA的传闻。尽管当前尚无实际攻击证据，但该趋势引发对现代互联网安全根基的深度忧虑。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261130084147538779.html?lang=zh-CN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;RSA加密危险了？计算机大佬爆料：O/A在密码学领域取得重大突破&lt;br/&gt;&lt;br/&gt;文章围绕OpenAI与Anthropic等AI公司在数学与密码学领域的突破性进展展开，重点讨论其可能对RSA公钥加密体系构成的威胁。核心依据是Scott Aaronson等权威学者对AI攻克大整数分解、VP≠VNP等难题的震惊反应，以及AI或已在理论上实现多项式时间破解RSA的传闻。尽管当前尚无实际攻击证据，但该趋势引发对现代互联网安全根基的深度忧虑。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261130084147538779.html?lang=zh-CN&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2127915650530390087</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>3.4万亿美元，人类商业史上最大并购，进入倒计时 马斯克旗下SpaceX与特斯拉正推进全股</title>
       <link>https://x.com/MarsBit2022/status/2127855252649181446</link>
@@ -158,14 +166,6 @@
       <content:encoded>&lt;p&gt;⚡邓煜：AI 不能替人决定数学好奇什么&lt;br/&gt;&lt;br/&gt;数学家邓煜在播客《张小珺｜商业访谈录》中谈及人工智能与数学研究。他表示，自己并不反对 AI，并积极使用 AI 开展数学研究，反对的是个别公司的某些行为。邓煜认为，面对 AI 带来的变化，数学界的问题定义、评判标准和教育都会发生变化，但数学研究仍应以人为中心。邓煜表示，数学问题应源于人的好奇心，AI 可以帮助证明问题，但不能替人决定好奇的是什么。他还称自己对 AI 数学研究感兴趣，计划研究 AI 的数学基础。谈及 Anthropic 数学家 Levent Alpöge 与 Claude 合作寻找黎曼猜想证明一事，邓煜表示，在出现人类可读版本前不会发表评论。&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/MarsBit2022/status/2127316106553749865</guid>
       <pubDate>Mon, 30 Nov 2026 08:17:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>Hyperliquid为何被香港证监会警示？影响到底有多大？ 香港证监会于11月18日将Hyperliq</title>
-      <link>https://x.com/MarsBit2022/status/2127311670523703312</link>
-      <description>&lt;p&gt;Hyperliquid为何被香港证监会警示？影响到底有多大？&lt;br/&gt;&lt;br/&gt;香港证监会于11月18日将Hyperliquid列入可疑虚拟资产交易平台名单，指其未获发牌，涉嫌在港营运、声称在港营运及向香港公众积极推广服务；但未披露具体违规行为、未指控欺诈、未限制网站访问，警示性质聚焦无牌活动嫌疑，实际影响需视后续监管动作及平台响应而定。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261128230906764699.html?lang=zh-CN&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Hyperliquid为何被香港证监会警示？影响到底有多大？&lt;br/&gt;&lt;br/&gt;香港证监会于11月18日将Hyperliquid列入可疑虚拟资产交易平台名单，指其未获发牌，涉嫌在港营运、声称在港营运及向香港公众积极推广服务；但未披露具体违规行为、未指控欺诈、未限制网站访问，警示性质聚焦无牌活动嫌疑，实际影响需视后续监管动作及平台响应而定。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261128230906764699.html?lang=zh-CN&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2127311670523703312</guid>
-      <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

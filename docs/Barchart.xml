@@ -6,7 +6,17 @@
     <description>Posts from x.com/Barchart</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 01 Dec 2026 21:36:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 23:33:18 +0000</lastBuildDate>
+    <item>
+      <title>突发新闻🚨：沃伦·巴菲特去世，享年 96 岁</title>
+      <link>https://x.com/Barchart/status/2127908933134356825</link>
+      <description>&lt;p&gt;突发新闻🚨：沃伦·巴菲特去世，享年 96 岁&lt;/p&gt;&lt;p&gt;BREAKING NEWS 🚨: Warren Buffett has passed away at the age of 96&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYfZ5VAXkAA000w.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;突发新闻🚨：沃伦·巴菲特去世，享年 96 岁&lt;/p&gt;&lt;p&gt;BREAKING NEWS 🚨: Warren Buffett has passed away at the age of 96&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYfZ5VAXkAA000w.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/Barchart/status/2127908933134356825</guid>
+      <pubDate>Tue, 01 Dec 2026 23:33:18 +0000</pubDate>
+    </item>
     <item>
       <title>SABCOR 指数于 12 月 14 日推出。在此之前，创始会员只需一次性支付 649 美元即可获得</title>
       <link>https://x.com/Barchart/status/2127879514122244422</link>
@@ -178,16 +188,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYZy74DXYAA8c1S.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/Barchart/status/2127514249299669334</guid>
       <pubDate>Mon, 30 Nov 2026 21:24:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>Young Americans should NOT buy a home but instead rent, and invest the extra cas</title>
-      <link>https://x.com/Barchart/status/2127509919980982330</link>
-      <description>&lt;p&gt;Young Americans should NOT buy a home but instead rent, and invest the extra cash in stocks, says Big Short Investor Steve Eisman&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYZu_4BWEAAna0U.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Young Americans should NOT buy a home but instead rent, and invest the extra cash in stocks, says Big Short Investor Steve Eisman&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYZu_4BWEAAna0U.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/Barchart/status/2127509919980982330</guid>
-      <pubDate>Mon, 30 Nov 2026 21:07:46 +0000</pubDate>
     </item>
   </channel>
 </rss>

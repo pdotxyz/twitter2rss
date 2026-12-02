@@ -6,7 +6,15 @@
     <description>Posts from x.com/lidangzzz</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 01 Dec 2026 22:58:39 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 23:59:30 +0000</lastBuildDate>
+    <item>
+      <title>巴菲特老爷子逝世</title>
+      <link>https://x.com/lidangzzz/status/2127915523770028501</link>
+      <description>&lt;p&gt;巴菲特老爷子逝世&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;巴菲特老爷子逝世&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2127915523770028501</guid>
+      <pubDate>Tue, 01 Dec 2026 23:59:30 +0000</pubDate>
+    </item>
     <item>
       <title>这是关于郭德纲和马志明最大的阴谋论，这种东西你们他妈也信？ 马志明暗中拜了陶湘九</title>
       <link>https://x.com/lidangzzz/status/2127900212282757318</link>
@@ -186,14 +194,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/plantegg/status/2127369802721173668"&gt;@plantegg&lt;/a&gt;&lt;/p&gt;&lt;p&gt;如果得了流感，现在还不知道用 玛巴洛沙韦片，也就是速福达的，基本可以断定判断能力、信息获取能力极差&lt;br/&gt;&lt;br/&gt;200块一盒，一盒一粒，一粒见效&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYXUDJZaAAAsyL2.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/lidangzzz/status/2127490356195324385</guid>
       <pubDate>Mon, 30 Nov 2026 19:50:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>看了无数AI听床师传播彻底破解RSA。 你说证明黎曼猜想我完全认同，黎曼猜想需要新的数</title>
-      <link>https://x.com/lidangzzz/status/2127465086063145400</link>
-      <description>&lt;p&gt;看了无数AI听床师传播彻底破解RSA。&lt;br/&gt;&lt;br/&gt;你说证明黎曼猜想我完全认同，黎曼猜想需要新的数学工具，在有限空间搜索到这个数学工具，正是Agent+lean4 formal proof和verification最适合的路径。&lt;br/&gt;&lt;br/&gt;但是RSA这东西原理非常简单，从第一性原理出发，我完全想不到这么简单牢固的东西能从哪个角度彻底攻击破解掉。&lt;br/&gt;&lt;br/&gt;所以我一句不评价，这东西如果能破解掉，要么彻底违反基础因果定律，要么是用某个特殊手法增加几个数量级的成功概率能碰撞出某个弱化的特定的RSA方法。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;看了无数AI听床师传播彻底破解RSA。&lt;br/&gt;&lt;br/&gt;你说证明黎曼猜想我完全认同，黎曼猜想需要新的数学工具，在有限空间搜索到这个数学工具，正是Agent+lean4 formal proof和verification最适合的路径。&lt;br/&gt;&lt;br/&gt;但是RSA这东西原理非常简单，从第一性原理出发，我完全想不到这么简单牢固的东西能从哪个角度彻底攻击破解掉。&lt;br/&gt;&lt;br/&gt;所以我一句不评价，这东西如果能破解掉，要么彻底违反基础因果定律，要么是用某个特殊手法增加几个数量级的成功概率能碰撞出某个弱化的特定的RSA方法。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2127465086063145400</guid>
-      <pubDate>Mon, 30 Nov 2026 18:09:37 +0000</pubDate>
     </item>
   </channel>
 </rss>

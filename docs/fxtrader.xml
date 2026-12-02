@@ -6,7 +6,23 @@
     <description>Posts from x.com/fxtrader</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 01 Dec 2026 16:17:18 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 23:48:31 +0000</lastBuildDate>
+    <item>
+      <title>传奇落幕。“股神”沃伦·巴菲特于今日安详辞世，享年96岁。 巴菲特有很多名言，其中一句</title>
+      <link>https://x.com/fxtrader/status/2127912759597936783</link>
+      <description>&lt;p&gt;传奇落幕。“股神”沃伦·巴菲特于今日安详辞世，享年96岁。&lt;br/&gt;&lt;br/&gt;巴菲特有很多名言，其中一句是：“只有当潮水退去时，你才会知道谁一直在裸泳”和“别人恐惧时贪婪，别人贪婪时恐惧。”&lt;br/&gt;&lt;br/&gt;巴菲特在去年11月感恩节的公开信中表示，自己将“逐渐淡出公众视野”，不再在股东大会上发言，也不会再撰写年度股东报告。但自己仍然每周五天都会出现在公司总部。“当平衡感、视力、听力和记忆力都在持续下降时，你就知道岁月不饶人了。”&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYfX3jgaoAAHwBR.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYfY28PbMAAwBFj.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYfY5wdakAEy1M_.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYfY8JrbkAAJLLw.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;传奇落幕。“股神”沃伦·巴菲特于今日安详辞世，享年96岁。&lt;br/&gt;&lt;br/&gt;巴菲特有很多名言，其中一句是：“只有当潮水退去时，你才会知道谁一直在裸泳”和“别人恐惧时贪婪，别人贪婪时恐惧。”&lt;br/&gt;&lt;br/&gt;巴菲特在去年11月感恩节的公开信中表示，自己将“逐渐淡出公众视野”，不再在股东大会上发言，也不会再撰写年度股东报告。但自己仍然每周五天都会出现在公司总部。“当平衡感、视力、听力和记忆力都在持续下降时，你就知道岁月不饶人了。”&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYfX3jgaoAAHwBR.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYfY28PbMAAwBFj.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYfY5wdakAEy1M_.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYfY8JrbkAAJLLw.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fxtrader/status/2127912759597936783</guid>
+      <pubDate>Tue, 01 Dec 2026 23:48:31 +0000</pubDate>
+    </item>
     <item>
       <title>广电总局部署微短剧专项治理 切实解决低俗化等问题 12月1日，国家广播电视总局召开微</title>
       <link>https://x.com/fxtrader/status/2127799208090767482</link>
@@ -178,20 +194,6 @@
       <content:encoded>&lt;p&gt;英伟达在以色列20万块GPU的规模，从国家级AI基建中仅次于沙特，属于第一梯队。去年英伟达宣布的，向美国与英国等项目提供12万块GPU，只能排第三。&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fxtrader/status/2127573066847039509</guid>
       <pubDate>Tue, 01 Dec 2026 01:18:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>密码学专家小组CIRG发布声明称，Anthropic近期发现了一种针对特定结构化格问题的量子</title>
-      <link>https://x.com/fxtrader/status/2127559686568419553</link>
-      <description>&lt;p&gt;密码学专家小组CIRG发布声明称，Anthropic近期发现了一种针对特定结构化格问题的量子准多项式时间攻击算法，涉及部分Ring-LWE和Module-LWE问题。相关问题是NIST后量子密码标准ML-KEM和ML-DSA的数学基础。不过，该算法目前需要远超实际可行范围的计算资源，尚不足以攻破现行NIST标准，也未发现针对主流格密码体系的经典攻击或针对非结构化格密码体系的量子攻击取得进展。&lt;br/&gt;&lt;br/&gt;此次发现主要影响的是对结构化格密码长期安全性的理论评估，未来攻击算法仍可能进一步优化。&lt;br/&gt;&lt;br/&gt;CIRG建议继续推进后量子密码迁移，提高密码安全等级，并推动采用不同数学基础的混合加密方案。CIRG同时呼吁AI实验室加强与密码学界的合作披露。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYab_fRakAA-890.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYacCQKbAAAPwy-.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYacP7QbYAANhtS.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;密码学专家小组CIRG发布声明称，Anthropic近期发现了一种针对特定结构化格问题的量子准多项式时间攻击算法，涉及部分Ring-LWE和Module-LWE问题。相关问题是NIST后量子密码标准ML-KEM和ML-DSA的数学基础。不过，该算法目前需要远超实际可行范围的计算资源，尚不足以攻破现行NIST标准，也未发现针对主流格密码体系的经典攻击或针对非结构化格密码体系的量子攻击取得进展。&lt;br/&gt;&lt;br/&gt;此次发现主要影响的是对结构化格密码长期安全性的理论评估，未来攻击算法仍可能进一步优化。&lt;br/&gt;&lt;br/&gt;CIRG建议继续推进后量子密码迁移，提高密码安全等级，并推动采用不同数学基础的混合加密方案。CIRG同时呼吁AI实验室加强与密码学界的合作披露。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYab_fRakAA-890.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYacCQKbAAAPwy-.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYacP7QbYAANhtS.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fxtrader/status/2127559686568419553</guid>
-      <pubDate>Tue, 01 Dec 2026 00:25:32 +0000</pubDate>
     </item>
   </channel>
 </rss>
