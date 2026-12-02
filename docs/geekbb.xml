@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 02 Dec 2026 12:51:43 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 14:27:42 +0000</lastBuildDate>
+    <item>
+      <title>Zen Folders 是开源的 macOS 原生文件管理器，底层用 Rust 搭配 GPUI，看起来像 Windo</title>
+      <link>https://x.com/geekbb/status/2128134015102459911</link>
+      <description>&lt;p&gt;Zen Folders 是开源的 macOS 原生文件管理器，底层用 Rust 搭配 GPUI，看起来像 Windows 风格的文件管理器，补上 Finder 里缺的可输入地址栏、双栏分屏和 F2/F5/F6 这套键位。&lt;br/&gt;&lt;br/&gt;https://github.com/SanketHiremath/zen_folders&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYimIuIaAAASIbC.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Zen Folders 是开源的 macOS 原生文件管理器，底层用 Rust 搭配 GPUI，看起来像 Windows 风格的文件管理器，补上 Finder 里缺的可输入地址栏、双栏分屏和 F2/F5/F6 这套键位。&lt;br/&gt;&lt;br/&gt;https://github.com/SanketHiremath/zen_folders&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYimIuIaAAASIbC.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2128134015102459911</guid>
+      <pubDate>Wed, 02 Dec 2026 14:27:42 +0000</pubDate>
+    </item>
     <item>
       <title>终于找到 OMP 合规使用 Antigravity 方法，大家祝福我吧： 请帮我下载最新版 OMP 执行</title>
       <link>https://x.com/geekbb/status/2128109859484651628</link>
@@ -212,14 +222,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYXwisSbUAAco10.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2127372388669288459</guid>
       <pubDate>Mon, 30 Nov 2026 12:01:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>以前我听说，买入标普 500 指数，你就拥有美国最强大的 500 家企业，就是让苹果、微软</title>
-      <link>https://x.com/geekbb/status/2127352732285833478</link>
-      <description>&lt;p&gt;以前我听说，买入标普 500 指数，你就拥有美国最强大的 500 家企业，就是让苹果、微软、亚马逊、谷歌这群地球上最聪明的头脑给你打工，躺平就能跑赢 95% 的人。&lt;br/&gt;&lt;br/&gt;最近谷歌一系列的骚操作，我开始动摇了，就这水平，真的是人类智商天花板？看来是我太天真了&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;以前我听说，买入标普 500 指数，你就拥有美国最强大的 500 家企业，就是让苹果、微软、亚马逊、谷歌这群地球上最聪明的头脑给你打工，躺平就能跑赢 95% 的人。&lt;br/&gt;&lt;br/&gt;最近谷歌一系列的骚操作，我开始动摇了，就这水平，真的是人类智商天花板？看来是我太天真了&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2127352732285833478</guid>
-      <pubDate>Mon, 30 Nov 2026 10:43:10 +0000</pubDate>
     </item>
   </channel>
 </rss>
