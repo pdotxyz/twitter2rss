@@ -6,7 +6,15 @@
     <description>Posts from x.com/turingou</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 02 Dec 2026 15:34:11 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 18:27:50 +0000</lastBuildDate>
+    <item>
+      <title>Github CI 又大规模故障了。。。</title>
+      <link>https://x.com/turingou/status/2128194444512084161</link>
+      <description>&lt;p&gt;Github CI 又大规模故障了。。。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Github CI 又大规模故障了。。。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/turingou/status/2128194444512084161</guid>
+      <pubDate>Wed, 02 Dec 2026 18:27:50 +0000</pubDate>
+    </item>
     <item>
       <title>今天终于彻底删除了我在本地电脑的代码仓库和东京服务器的代码仓库，彻底将软件开发这</title>
       <link>https://x.com/turingou/status/2128150744285196386</link>
@@ -58,16 +66,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/yetone/status/2127710199784042728"&gt;@yetone&lt;/a&gt;&lt;/p&gt;&lt;p&gt;突然想到支持空间音频的 AirPods 里本来就藏着运动传感器，能实时感应耳机怎么转动、哪一面朝上。于是干脆给红木筊杯做了个 AirPods 姿态数字孪生。&lt;br/&gt;&lt;br/&gt;TestFlight 公开测试：https://testflight.apple.com/join/f73ZD4yb&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2127710167399829504/img/dzAWXLURDMQuW3Tl.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/turingou/status/2127749735859749030</guid>
       <pubDate>Tue, 01 Dec 2026 13:00:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>很高兴今天和大家正式介绍 Tuwa 1.0 版本！ Tuwa 这个产品自从今年年初发布以来，深受</title>
-      <link>https://x.com/turingou/status/2127700258042052635</link>
-      <description>&lt;p&gt;很高兴今天和大家正式介绍 Tuwa 1.0 版本！&lt;br/&gt;&lt;br/&gt;Tuwa 这个产品自从今年年初发布以来，深受广大用户的喜爱，意想不到的是，除了亚洲用户之外，有很多来自欧美的海外朋友在旅行当中非常喜欢这个电话产品。&lt;br/&gt;&lt;br/&gt;最初它其实只是一个很简单的想法：让完全不会使用 AI 产品、甚至无法使用智能手机的人们，都可以通过转接电话来使用自己的母语，在全世界各处旅行的时候拨打电话畅通无阻。&lt;br/&gt;&lt;br/&gt;随着几个月的迭代，1.0 版本已经变得相当成熟。它现在具有一个内置的个人助理，可以帮助你解决大部分打电话的需求；更重要的是，它支持市面上所有的个人助理产品，比如说 Muse、Grok bot 和其他所有 Agent。这些 Agent 拥有我们生活当中的记忆和上下文，你可以让它们主动帮你使用 tuwa 来进行拨号，App 自带了克隆语音的功能，所有拨出的电话都会听起来非常像你，而且随着对方说话的声音，它的情感也会自然地进行转折和起伏。&lt;br/&gt;&lt;br/&gt;除此之外，我还开发了 Tuwa device。通过在 Mac 上安装这个插件，它可以识别出你 Wi-Fi 当中的所有电话号码，并自动使用你的电话拨出电话，或者在你不想接电话的时候自动帮你接听。&lt;br/&gt;&lt;br/&gt;从今天开始，我们提供了：&lt;br/&gt;• Apple 商店的正式 App 版本&lt;br/&gt;• 官方 Play 应用市场的安卓版本&lt;br/&gt;• 面向中国大陆用户的 APK 安装包&lt;br/&gt;&lt;br/&gt;Tuwa 1.0 版本不带任何订阅套餐，所有的计费都按照实际的通话时间收取，用多少充多少，已经注册的付费用户也可以分享自己的邀请码给朋友，这样会额外获得 10 分钟的通话时间。&lt;br/&gt;&lt;br/&gt;欢迎大家下载使用！&lt;br/&gt;&lt;br/&gt;官网: http://tuwa.ai &lt;br/&gt;下载: https://tuwa.ai/download&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2127697281034211328/img/8n1N7SZLyHGULR2g.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;很高兴今天和大家正式介绍 Tuwa 1.0 版本！&lt;br/&gt;&lt;br/&gt;Tuwa 这个产品自从今年年初发布以来，深受广大用户的喜爱，意想不到的是，除了亚洲用户之外，有很多来自欧美的海外朋友在旅行当中非常喜欢这个电话产品。&lt;br/&gt;&lt;br/&gt;最初它其实只是一个很简单的想法：让完全不会使用 AI 产品、甚至无法使用智能手机的人们，都可以通过转接电话来使用自己的母语，在全世界各处旅行的时候拨打电话畅通无阻。&lt;br/&gt;&lt;br/&gt;随着几个月的迭代，1.0 版本已经变得相当成熟。它现在具有一个内置的个人助理，可以帮助你解决大部分打电话的需求；更重要的是，它支持市面上所有的个人助理产品，比如说 Muse、Grok bot 和其他所有 Agent。这些 Agent 拥有我们生活当中的记忆和上下文，你可以让它们主动帮你使用 tuwa 来进行拨号，App 自带了克隆语音的功能，所有拨出的电话都会听起来非常像你，而且随着对方说话的声音，它的情感也会自然地进行转折和起伏。&lt;br/&gt;&lt;br/&gt;除此之外，我还开发了 Tuwa device。通过在 Mac 上安装这个插件，它可以识别出你 Wi-Fi 当中的所有电话号码，并自动使用你的电话拨出电话，或者在你不想接电话的时候自动帮你接听。&lt;br/&gt;&lt;br/&gt;从今天开始，我们提供了：&lt;br/&gt;• Apple 商店的正式 App 版本&lt;br/&gt;• 官方 Play 应用市场的安卓版本&lt;br/&gt;• 面向中国大陆用户的 APK 安装包&lt;br/&gt;&lt;br/&gt;Tuwa 1.0 版本不带任何订阅套餐，所有的计费都按照实际的通话时间收取，用多少充多少，已经注册的付费用户也可以分享自己的邀请码给朋友，这样会额外获得 10 分钟的通话时间。&lt;br/&gt;&lt;br/&gt;欢迎大家下载使用！&lt;br/&gt;&lt;br/&gt;官网: http://tuwa.ai &lt;br/&gt;下载: https://tuwa.ai/download&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2127697281034211328/img/8n1N7SZLyHGULR2g.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/turingou/status/2127700258042052635</guid>
-      <pubDate>Tue, 01 Dec 2026 09:44:06 +0000</pubDate>
     </item>
     <item>
       <title>hayabuild 审核被拒绝了三次，我真是不懂了，最新一次竟然是因为我在 app 写的是 iOS </title>
@@ -186,18 +184,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYJYXdQaYAA3PkI.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/turingou/status/2126359145523876342</guid>
       <pubDate>Fri, 27 Nov 2026 16:55:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>银座单向街来东京家里拍了一部很长的个人纪录片，目前先剪了这四集，后面拍完还会继续</title>
-      <link>https://x.com/turingou/status/2126274857742860379</link>
-      <description>&lt;p&gt;银座单向街来东京家里拍了一部很长的个人纪录片，目前先剪了这四集，后面拍完还会继续更新。大家可以按自己感兴趣的来看。&lt;br/&gt;&lt;br/&gt;① 郭宇的故事｜留守儿童，孤独少年，和那些地狱般的时光&lt;br/&gt;讲的是我在江西矿山的童年：父母去深圳打工，我由外公外婆带大；后来父亲遭遇高压触电，母亲独自撑起这个家。&lt;br/&gt;X：&lt;br/&gt;YouTube：https://youtu.be/3cgBV3WkjIg&lt;br/&gt;&lt;br/&gt;② 郭宇的故事｜失恋造就工程师；大二入职支付宝&lt;br/&gt;初中转到深圳之后，第一次觉得像换了一个世界。高中一次失恋后办了「图灵社」读书会，为了把讨论搬到线上开始自学写代码，后来大二拿到支付宝的 offer。&lt;br/&gt;X：https://x.com/OwspaceGinza828/status/2120878196023529846&lt;br/&gt;YouTube：https://youtu.be/vx5A6vN0UiY&lt;br/&gt;&lt;br/&gt;③ 郭宇的故事｜在字节跳动是怎么工作的？28岁退休，为什么又回到了AI战场？&lt;br/&gt;又一次失恋后离开支付宝，去北京加入图虫，后来被今日头条收购，在字节跳动待了六年半，28岁选择退休。也讲了来日本的经过，以及 ChatGPT 出来之后，我作为一个「悲观的科技主义者」，为什么还是选择参与。&lt;br/&gt;X：https://x.com/OwspaceGinza828/status/2123036064269107590&lt;br/&gt;YouTube：https://youtu.be/icpkRA0MC4Q&lt;br/&gt;&lt;br/&gt;④ 郭宇的故事｜青年退休后；AI的召唤｜数字孪生与永生&lt;br/&gt;退休后开车走遍日本，旅行、泡温泉、做木工；后来又重新开始工作，几乎每天都在和 AI 一起做产品。这一集还谈到灵魂伴侣、数字孪生，以及人和人的关系会怎么变。&lt;br/&gt;X：https://x.com/OwspaceGinza828/status/2125556749512094124&lt;br/&gt;YouTube：https://youtu.be/BFPMF0GlU_Y&lt;br/&gt;&lt;br/&gt;挑感兴趣的看就好。 https://x.com/OwspaceGinza828/status/2117613234756984942&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYILtWiaoAAOki4.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/OwspaceGinza828/status/2117613234756984942"&gt;@OwspaceGinza828&lt;/a&gt;&lt;/p&gt;&lt;p&gt;.@turingou 在银座单向街书店做了一系列AI分享的郭宇，以前的人生轨迹是怎样的？&lt;br/&gt;曾是留守儿童？少年遭遇地狱一般的时光？如何孤注一掷于编程？从支付宝到字节跳动，再到28岁退休，那些重大的人生抉择是怎么做出的？&lt;br/&gt;我们来到郭宇在东京的家，请他讲述了自己的人生故事https://youtu.be/3cgBV3WkjIg?is=MsDMEWqln66Y4jvI&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;银座单向街来东京家里拍了一部很长的个人纪录片，目前先剪了这四集，后面拍完还会继续更新。大家可以按自己感兴趣的来看。&lt;br/&gt;&lt;br/&gt;① 郭宇的故事｜留守儿童，孤独少年，和那些地狱般的时光&lt;br/&gt;讲的是我在江西矿山的童年：父母去深圳打工，我由外公外婆带大；后来父亲遭遇高压触电，母亲独自撑起这个家。&lt;br/&gt;X：&lt;br/&gt;YouTube：https://youtu.be/3cgBV3WkjIg&lt;br/&gt;&lt;br/&gt;② 郭宇的故事｜失恋造就工程师；大二入职支付宝&lt;br/&gt;初中转到深圳之后，第一次觉得像换了一个世界。高中一次失恋后办了「图灵社」读书会，为了把讨论搬到线上开始自学写代码，后来大二拿到支付宝的 offer。&lt;br/&gt;X：https://x.com/OwspaceGinza828/status/2120878196023529846&lt;br/&gt;YouTube：https://youtu.be/vx5A6vN0UiY&lt;br/&gt;&lt;br/&gt;③ 郭宇的故事｜在字节跳动是怎么工作的？28岁退休，为什么又回到了AI战场？&lt;br/&gt;又一次失恋后离开支付宝，去北京加入图虫，后来被今日头条收购，在字节跳动待了六年半，28岁选择退休。也讲了来日本的经过，以及 ChatGPT 出来之后，我作为一个「悲观的科技主义者」，为什么还是选择参与。&lt;br/&gt;X：https://x.com/OwspaceGinza828/status/2123036064269107590&lt;br/&gt;YouTube：https://youtu.be/icpkRA0MC4Q&lt;br/&gt;&lt;br/&gt;④ 郭宇的故事｜青年退休后；AI的召唤｜数字孪生与永生&lt;br/&gt;退休后开车走遍日本，旅行、泡温泉、做木工；后来又重新开始工作，几乎每天都在和 AI 一起做产品。这一集还谈到灵魂伴侣、数字孪生，以及人和人的关系会怎么变。&lt;br/&gt;X：https://x.com/OwspaceGinza828/status/2125556749512094124&lt;br/&gt;YouTube：https://youtu.be/BFPMF0GlU_Y&lt;br/&gt;&lt;br/&gt;挑感兴趣的看就好。 https://x.com/OwspaceGinza828/status/2117613234756984942&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYILtWiaoAAOki4.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/OwspaceGinza828/status/2117613234756984942"&gt;@OwspaceGinza828&lt;/a&gt;&lt;/p&gt;&lt;p&gt;.@turingou 在银座单向街书店做了一系列AI分享的郭宇，以前的人生轨迹是怎样的？&lt;br/&gt;曾是留守儿童？少年遭遇地狱一般的时光？如何孤注一掷于编程？从支付宝到字节跳动，再到28岁退休，那些重大的人生抉择是怎么做出的？&lt;br/&gt;我们来到郭宇在东京的家，请他讲述了自己的人生故事https://youtu.be/3cgBV3WkjIg?is=MsDMEWqln66Y4jvI&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/turingou/status/2126274857742860379</guid>
-      <pubDate>Fri, 27 Nov 2026 11:20:05 +0000</pubDate>
     </item>
   </channel>
 </rss>
