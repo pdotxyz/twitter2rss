@@ -6,7 +6,15 @@
     <description>Posts from x.com/MarsBit2022</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 02 Dec 2026 16:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 20:00:00 +0000</lastBuildDate>
+    <item>
+      <title>业绩涨、估值跌：美股半导体回撤37%后，伯恩斯坦测算五大抗跌标的 伯恩斯坦报告指出，</title>
+      <link>https://x.com/MarsBit2022/status/2128217640267292725</link>
+      <description>&lt;p&gt;业绩涨、估值跌：美股半导体回撤37%后，伯恩斯坦测算五大抗跌标的&lt;br/&gt;&lt;br/&gt;伯恩斯坦报告指出，美股半导体板块在2026年经历大幅回调（费城半导体指数自6月高点下跌37%），尽管盈利预期强劲上修，但估值倍数腰斩，形成‘业绩涨、估值跌’背离；通过营收压力测试筛选出英伟达、博通、恩智浦、应用材料和泛林集团五大抗跌标的，强调其在30%营收下修情景下仍具估值安全边际。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261201120118917602.html?lang=zh-CN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;业绩涨、估值跌：美股半导体回撤37%后，伯恩斯坦测算五大抗跌标的&lt;br/&gt;&lt;br/&gt;伯恩斯坦报告指出，美股半导体板块在2026年经历大幅回调（费城半导体指数自6月高点下跌37%），尽管盈利预期强劲上修，但估值倍数腰斩，形成‘业绩涨、估值跌’背离；通过营收压力测试筛选出英伟达、博通、恩智浦、应用材料和泛林集团五大抗跌标的，强调其在30%营收下修情景下仍具估值安全边际。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261201120118917602.html?lang=zh-CN&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2128217640267292725</guid>
+      <pubDate>Wed, 02 Dec 2026 20:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>一大批程序员，正在被AI挤下牌桌 AI正深度冲击程序员职业生态，大幅替代编码工作（部</title>
       <link>https://x.com/MarsBit2022/status/2128157242554044607</link>
@@ -158,14 +166,6 @@
       <content:encoded>&lt;p&gt;国会听证会和英伟达GTC大会在“同一天”，黄仁勋下周如何亮相？&lt;br/&gt;&lt;br/&gt;英伟达CEO黄仁勋在复职后遭遇日程冲突：12月1日需出席众议院三委员会闭门质询，12月3日作为唯一证人出席参议院银行委员会公开听证会，与其原定主持的GTC华盛顿大会撞期；公司被迫由高管代讲主题演讲。听证会聚焦AI出口管制、公司治理及政府干预，同时面临司法部、SEC等多重调查；GTC转向强调AI基础设施、物理AI与开放模型，力推Vera Rubin平台及DSX POD等新品；资本市场则担忧AI资本支出回报率及供应链扰动，东南亚出口受限已波及亚洲半导体产业链。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261129140610338633.html?lang=zh-CN&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/MarsBit2022/status/2127432465929343344</guid>
       <pubDate>Mon, 30 Nov 2026 16:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>⚡观点：比特币不受量子计算传闻影响，其抗量子签名方案采用更保守的哈希方案 11 月 3</title>
-      <link>https://x.com/MarsBit2022/status/2127426195134501047</link>
-      <description>&lt;p&gt;⚡观点：比特币不受量子计算传闻影响，其抗量子签名方案采用更保守的哈希方案&lt;br/&gt;&lt;br/&gt;11 月 30 日，Blockstream 联合创始人 Adam Back 表示，比特币持有者无需担忧近期的量子计算相关传闻。他指出，比特币并不使用 NIST 基于格（lattice）的 ML-DSA 算法（即便该算法受到所谓泄露的标题党论文影响）；量子计算机目前仍处于实验阶段。此外，比特币的抗量子（PQ）签名提案采用的是更保守的、基于哈希的 SLH-DSA 方案，并针对比特币进行了优化，即 SHRINCS。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;⚡观点：比特币不受量子计算传闻影响，其抗量子签名方案采用更保守的哈希方案&lt;br/&gt;&lt;br/&gt;11 月 30 日，Blockstream 联合创始人 Adam Back 表示，比特币持有者无需担忧近期的量子计算相关传闻。他指出，比特币并不使用 NIST 基于格（lattice）的 ML-DSA 算法（即便该算法受到所谓泄露的标题党论文影响）；量子计算机目前仍处于实验阶段。此外，比特币的抗量子（PQ）签名提案采用的是更保守的、基于哈希的 SLH-DSA 方案，并针对比特币进行了优化，即 SHRINCS。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2127426195134501047</guid>
-      <pubDate>Mon, 30 Nov 2026 15:35:05 +0000</pubDate>
     </item>
   </channel>
 </rss>
