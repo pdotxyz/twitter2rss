@@ -6,7 +6,15 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 02 Dec 2026 04:31:19 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 08:26:04 +0000</lastBuildDate>
+    <item>
+      <title>我们这个时代的偶像：沃伦巴菲特、查理芒格、马斯克、乔布斯、黄仁勋……</title>
+      <link>https://x.com/geekbb/status/2128043008188948741</link>
+      <description>&lt;p&gt;我们这个时代的偶像：沃伦巴菲特、查理芒格、马斯克、乔布斯、黄仁勋……&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;我们这个时代的偶像：沃伦巴菲特、查理芒格、马斯克、乔布斯、黄仁勋……&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2128043008188948741</guid>
+      <pubDate>Wed, 02 Dec 2026 08:26:04 +0000</pubDate>
+    </item>
     <item>
       <title>我还真有一个 Chromecast 的遥控板，玩玩～ Remote Buddy 遥控搭子，用蓝牙遥控器代替</title>
       <link>https://x.com/geekbb/status/2127983929110172058</link>
@@ -204,16 +212,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/elonmusk/status/2127095392907248028"&gt;@elonmusk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@franzbruckhoff 我从一些人那里听到过这个&lt;/p&gt;&lt;p&gt;@franzbruckhoff I’ve heard this from a few people&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2127225303588278504</guid>
       <pubDate>Mon, 30 Nov 2026 02:16:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>马哥下场了，这事儿真玩砸啦，这下谷歌的高管、董事、股东们都看到你们这帮家伙怎么办</title>
-      <link>https://x.com/geekbb/status/2127185663695134723</link>
-      <description>&lt;p&gt;马哥下场了，这事儿真玩砸啦，这下谷歌的高管、董事、股东们都看到你们这帮家伙怎么办事的了。&lt;br/&gt;&lt;br/&gt;不过话说回来，虽然新用户无法享受黑五优惠，谷歌对老用户还是真不错滴，不像我们的一些电信运营商，完全就是老用户与狗不得享受优惠，给新用户的优惠都上天了。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/elonmusk/status/2127100782973702443"&gt;@elonmusk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;如果人们因为谷歌账户随机被暂停而无法购买食物，那就是四级火灾！&lt;/p&gt;&lt;p&gt;If people can’t buy food, because their Google account randomly got suspended, it’s a four-alarm fire!&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;马哥下场了，这事儿真玩砸啦，这下谷歌的高管、董事、股东们都看到你们这帮家伙怎么办事的了。&lt;br/&gt;&lt;br/&gt;不过话说回来，虽然新用户无法享受黑五优惠，谷歌对老用户还是真不错滴，不像我们的一些电信运营商，完全就是老用户与狗不得享受优惠，给新用户的优惠都上天了。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/elonmusk/status/2127100782973702443"&gt;@elonmusk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;如果人们因为谷歌账户随机被暂停而无法购买食物，那就是四级火灾！&lt;/p&gt;&lt;p&gt;If people can’t buy food, because their Google account randomly got suspended, it’s a four-alarm fire!&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2127185663695134723</guid>
-      <pubDate>Sun, 29 Nov 2026 23:39:18 +0000</pubDate>
     </item>
   </channel>
 </rss>

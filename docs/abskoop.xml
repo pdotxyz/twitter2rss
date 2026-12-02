@@ -6,7 +6,17 @@
     <description>Posts from x.com/abskoop</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 01 Dec 2026 17:49:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 07:22:02 +0000</lastBuildDate>
+    <item>
+      <title>Learn Buffett：一个用 Claude Code 构建的巴菲特股东信中文知识库。 收录了 1956—202</title>
+      <link>https://x.com/abskoop/status/2128026893928837208</link>
+      <description>&lt;p&gt;Learn Buffett：一个用 Claude Code 构建的巴菲特股东信中文知识库。&lt;br/&gt;&lt;br/&gt;收录了 1956—2026 年的 102 篇文献、49 个投资概念、61 家公司档案和 7 位关键人物，支持内容搜索、双向链接、交互式知识图谱和 AI 问答。&lt;br/&gt;&lt;br/&gt;类似 Obsidian 的知识管理方式，点击护城河、内在价值、可口可乐等概念或公司，就能查阅巴菲特在不同年份股东信中的相关论述。&lt;br/&gt;&lt;br/&gt;由开发者使用 Claude Code 调动 5 个 Agent 并行处理，花了两天时间完成 81 封信件的翻译、整理及网站上线。&lt;br/&gt;&lt;br/&gt;网页版免费阅读。&lt;br/&gt;&lt;br/&gt;👉 https://www.ahhhhfs.com/80103/&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYhEILiawAEF_39.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Learn Buffett：一个用 Claude Code 构建的巴菲特股东信中文知识库。&lt;br/&gt;&lt;br/&gt;收录了 1956—2026 年的 102 篇文献、49 个投资概念、61 家公司档案和 7 位关键人物，支持内容搜索、双向链接、交互式知识图谱和 AI 问答。&lt;br/&gt;&lt;br/&gt;类似 Obsidian 的知识管理方式，点击护城河、内在价值、可口可乐等概念或公司，就能查阅巴菲特在不同年份股东信中的相关论述。&lt;br/&gt;&lt;br/&gt;由开发者使用 Claude Code 调动 5 个 Agent 并行处理，花了两天时间完成 81 封信件的翻译、整理及网站上线。&lt;br/&gt;&lt;br/&gt;网页版免费阅读。&lt;br/&gt;&lt;br/&gt;👉 https://www.ahhhhfs.com/80103/&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYhEILiawAEF_39.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/abskoop/status/2128026893928837208</guid>
+      <pubDate>Wed, 02 Dec 2026 07:22:02 +0000</pubDate>
+    </item>
     <item>
       <title>小米yu7 GT 竟然还涨价了😶‍🌫️看不懂了</title>
       <link>https://x.com/abskoop/status/2127822284249563347</link>
@@ -196,16 +206,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2126635091569082369/img/vLll05jDppBtyrAF.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/abskoop/status/2126877298146353156</guid>
       <pubDate>Sun, 29 Nov 2026 03:13:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>Google 这个Gemini 远程云电脑的配置 咋样 Intel Xeon 6985P-C，2 核 2 线程的处理器 </title>
-      <link>https://x.com/abskoop/status/2126348794220716037</link>
-      <description>&lt;p&gt;Google 这个Gemini 远程云电脑的配置 咋样&lt;br/&gt;&lt;br/&gt;Intel Xeon 6985P-C，2 核 2 线程的处理器&lt;br/&gt;&lt;br/&gt;8GB 内存 49GB 硬盘，无独立 GPU纯 CPU 🤠&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYJN-DaaEAAF4yV.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Google 这个Gemini 远程云电脑的配置 咋样&lt;br/&gt;&lt;br/&gt;Intel Xeon 6985P-C，2 核 2 线程的处理器&lt;br/&gt;&lt;br/&gt;8GB 内存 49GB 硬盘，无独立 GPU纯 CPU 🤠&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYJN-DaaEAAF4yV.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/abskoop/status/2126348794220716037</guid>
-      <pubDate>Fri, 27 Nov 2026 16:13:52 +0000</pubDate>
     </item>
   </channel>
 </rss>
