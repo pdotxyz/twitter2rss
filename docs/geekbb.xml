@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 02 Dec 2026 14:27:42 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 15:35:53 +0000</lastBuildDate>
+    <item>
+      <title>这是把 Deepseek V5 发布了吗</title>
+      <link>https://x.com/geekbb/status/2128151173958082847</link>
+      <description>&lt;p&gt;这是把 Deepseek V5 发布了吗&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/jasontitus/status/2127879844629500070"&gt;@jasontitus&lt;/a&gt;&lt;/p&gt;&lt;p&gt;向 Inkling 学习，我在 Deepseek v4.1 1017 中添加了一个 132 MB 循环适配器，使其更智能、更快&lt;br/&gt;&lt;br/&gt;循环DeepSeek-V4.1-Flash的8个中间层：&lt;br/&gt;• +9.1% LiveCodeBench（最难时 +23.1%）&lt;br/&gt;• &amp;lt;think&amp;gt; 标记减少 27%（答案速度加快约 9%）&lt;br/&gt;• 1.75 位 Mac：25% -&amp;gt; 100% 已解决&lt;/p&gt;&lt;p&gt;Learning from Inkling, I added a 132 MB loop adapter to Deepseek v4.1 1017 making it smarter and faster&lt;br/&gt;&lt;br/&gt;Looping 8 middle layers of DeepSeek-V4.1-Flash:&lt;br/&gt;• +9.1% LiveCodeBench (+23.1% on hardest)&lt;br/&gt;• 27% fewer &amp;lt;think&amp;gt; tokens (~9% faster answers)&lt;br/&gt;• 1.75-bit Mac: 25% -&amp;gt; 100% solved&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYe_XMaaAAAg6zr.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;这是把 Deepseek V5 发布了吗&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/jasontitus/status/2127879844629500070"&gt;@jasontitus&lt;/a&gt;&lt;/p&gt;&lt;p&gt;向 Inkling 学习，我在 Deepseek v4.1 1017 中添加了一个 132 MB 循环适配器，使其更智能、更快&lt;br/&gt;&lt;br/&gt;循环DeepSeek-V4.1-Flash的8个中间层：&lt;br/&gt;• +9.1% LiveCodeBench（最难时 +23.1%）&lt;br/&gt;• &amp;lt;think&amp;gt; 标记减少 27%（答案速度加快约 9%）&lt;br/&gt;• 1.75 位 Mac：25% -&amp;gt; 100% 已解决&lt;/p&gt;&lt;p&gt;Learning from Inkling, I added a 132 MB loop adapter to Deepseek v4.1 1017 making it smarter and faster&lt;br/&gt;&lt;br/&gt;Looping 8 middle layers of DeepSeek-V4.1-Flash:&lt;br/&gt;• +9.1% LiveCodeBench (+23.1% on hardest)&lt;br/&gt;• 27% fewer &amp;lt;think&amp;gt; tokens (~9% faster answers)&lt;br/&gt;• 1.75-bit Mac: 25% -&amp;gt; 100% solved&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYe_XMaaAAAg6zr.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2128151173958082847</guid>
+      <pubDate>Wed, 02 Dec 2026 15:35:53 +0000</pubDate>
+    </item>
     <item>
       <title>Zen Folders 是开源的 macOS 原生文件管理器，底层用 Rust 搭配 GPUI，看起来像 Windo</title>
       <link>https://x.com/geekbb/status/2128134015102459911</link>
@@ -212,16 +222,6 @@
       <content:encoded>&lt;p&gt;我们中国有句古话：不要看他说什么，而要看他做什么。&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2127417435779391642</guid>
       <pubDate>Mon, 30 Nov 2026 15:00:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>最好用的 macOS、Windows 和 Linux 的轻量级、高性能 Docker 平替方案 kiri 更新到 V0</title>
-      <link>https://x.com/geekbb/status/2127372388669288459</link>
-      <description>&lt;p&gt;最好用的 macOS、Windows 和 Linux 的轻量级、高性能 Docker 平替方案 kiri 更新到 V0.3 了。&lt;br/&gt;&lt;br/&gt;- 内置自研构建引擎 Kiri Forge，本地有基础镜像时，首次构建最高快 23×、改单文件重建最高快 19×、无改动最高快 39×&lt;br/&gt;- 可在 Settings → Storage 迁移数据目录，并用 kiri storage reclaim 清理磁盘空间。&lt;br/&gt;- 新增 4 个实用命令：kiri doctor（环境检查）、kiri engine（引擎控制）、kiri scan（镜像扫描）、kiri registry（镜像源配置）。&lt;br/&gt;- Compose 与 USB 转正：脱离 Beta，内置 Docker Compose v5.8.0，新增 Linux 托盘图标，支持 42 种语言。&lt;br/&gt;&lt;br/&gt;https://github.com/libracoder/kiri/releases/tag/v0.3.0&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYXwisSbUAAco10.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;最好用的 macOS、Windows 和 Linux 的轻量级、高性能 Docker 平替方案 kiri 更新到 V0.3 了。&lt;br/&gt;&lt;br/&gt;- 内置自研构建引擎 Kiri Forge，本地有基础镜像时，首次构建最高快 23×、改单文件重建最高快 19×、无改动最高快 39×&lt;br/&gt;- 可在 Settings → Storage 迁移数据目录，并用 kiri storage reclaim 清理磁盘空间。&lt;br/&gt;- 新增 4 个实用命令：kiri doctor（环境检查）、kiri engine（引擎控制）、kiri scan（镜像扫描）、kiri registry（镜像源配置）。&lt;br/&gt;- Compose 与 USB 转正：脱离 Beta，内置 Docker Compose v5.8.0，新增 Linux 托盘图标，支持 42 种语言。&lt;br/&gt;&lt;br/&gt;https://github.com/libracoder/kiri/releases/tag/v0.3.0&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYXwisSbUAAco10.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2127372388669288459</guid>
-      <pubDate>Mon, 30 Nov 2026 12:01:16 +0000</pubDate>
     </item>
   </channel>
 </rss>

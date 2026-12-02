@@ -6,7 +6,15 @@
     <description>Posts from x.com/MarsBit2022</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 02 Dec 2026 14:01:34 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 16:00:00 +0000</lastBuildDate>
+    <item>
+      <title>一大批程序员，正在被AI挤下牌桌 AI正深度冲击程序员职业生态，大幅替代编码工作（部</title>
+      <link>https://x.com/MarsBit2022/status/2128157242554044607</link>
+      <description>&lt;p&gt;一大批程序员，正在被AI挤下牌桌&lt;br/&gt;&lt;br/&gt;AI正深度冲击程序员职业生态，大幅替代编码工作（部分受访者称达80%），推动角色从代码生产者转向AI管理者与审核员；企业加速要求AI协作能力，催生转型潮，程序员流向AI产品经理、跨境电商、教培及AI内容创作等领域；同时AI使用成本高昂，Token消耗巨大，降本增效效果存疑。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261201122008015735.html?lang=zh-CN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;一大批程序员，正在被AI挤下牌桌&lt;br/&gt;&lt;br/&gt;AI正深度冲击程序员职业生态，大幅替代编码工作（部分受访者称达80%），推动角色从代码生产者转向AI管理者与审核员；企业加速要求AI协作能力，催生转型潮，程序员流向AI产品经理、跨境电商、教培及AI内容创作等领域；同时AI使用成本高昂，Token消耗巨大，降本增效效果存疑。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261201122008015735.html?lang=zh-CN&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2128157242554044607</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>⚡Justin Sun：AI交易顶峰已过，「低垂果实」已被基本摘完 12 月 2 日，针对 AI 泡沫</title>
       <link>https://x.com/MarsBit2022/status/2128127439486538177</link>
@@ -158,14 +166,6 @@
       <content:encoded>&lt;p&gt;⚡观点：比特币不受量子计算传闻影响，其抗量子签名方案采用更保守的哈希方案&lt;br/&gt;&lt;br/&gt;11 月 30 日，Blockstream 联合创始人 Adam Back 表示，比特币持有者无需担忧近期的量子计算相关传闻。他指出，比特币并不使用 NIST 基于格（lattice）的 ML-DSA 算法（即便该算法受到所谓泄露的标题党论文影响）；量子计算机目前仍处于实验阶段。此外，比特币的抗量子（PQ）签名提案采用的是更保守的、基于哈希的 SLH-DSA 方案，并针对比特币进行了优化，即 SHRINCS。&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/MarsBit2022/status/2127426195134501047</guid>
       <pubDate>Mon, 30 Nov 2026 15:35:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>⚡Tom Lee：AI加剧网络安全担忧，有助于推动资产上链进程 11 月 30 日，Bitmine 董事</title>
-      <link>https://x.com/MarsBit2022/status/2127397171171676411</link>
-      <description>&lt;p&gt;⚡Tom Lee：AI加剧网络安全担忧，有助于推动资产上链进程&lt;br/&gt;&lt;br/&gt;11 月 30 日，Bitmine 董事长 Thomas「Tom」Lee 在最新的公告中表示： 「过去几周，鉴于代理式 AI 和前沿模型带来的安全和加密漏洞利用不断升级，金融机构和组织的安全性受到质疑。甚至有人担心广泛使用的 2048 位 RSA 已被破解。埃隆·马斯克甚至公开表示『我从几个人那里听说过这一点』，这加剧了人们对该说法可能正确的担忧。在我看来，这将加速金融机构和资产管理公司迁移至更安全的交易结算层的努力。因此，我认为这将加快资产代币化和向区块链结算轨道迁移的进程。」&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;⚡Tom Lee：AI加剧网络安全担忧，有助于推动资产上链进程&lt;br/&gt;&lt;br/&gt;11 月 30 日，Bitmine 董事长 Thomas「Tom」Lee 在最新的公告中表示： 「过去几周，鉴于代理式 AI 和前沿模型带来的安全和加密漏洞利用不断升级，金融机构和组织的安全性受到质疑。甚至有人担心广泛使用的 2048 位 RSA 已被破解。埃隆·马斯克甚至公开表示『我从几个人那里听说过这一点』，这加剧了人们对该说法可能正确的担忧。在我看来，这将加速金融机构和资产管理公司迁移至更安全的交易结算层的努力。因此，我认为这将加快资产代币化和向区块链结算轨道迁移的进程。」&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2127397171171676411</guid>
-      <pubDate>Mon, 30 Nov 2026 13:39:45 +0000</pubDate>
     </item>
   </channel>
 </rss>

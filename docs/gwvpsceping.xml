@@ -6,7 +6,77 @@
     <description>Posts from x.com/gwvpsceping</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 02 Dec 2026 15:00:51 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 15:33:46 +0000</lastBuildDate>
+    <item>
+      <title>很多人买美国 VPS，都会纠结一个问题：线路要好，出口 IP 也要合适，最好晚高峰还稳定</title>
+      <link>https://x.com/gwvpsceping/status/2128150640396472419</link>
+      <description>&lt;p&gt;很多人买美国 VPS，都会纠结一个问题：线路要好，出口 IP 也要合适，最好晚高峰还稳定。&lt;br/&gt;&lt;br/&gt;但其实没必要强求一台 VPS 解决所有问题。&lt;br/&gt;&lt;br/&gt;可以试试「美国线路机 + 美国落地机」的组合：&lt;br/&gt;&lt;br/&gt;线路机负责国内到美国的连接，优先考虑 CN2 GIA、AS9929、CMIN2 等优化线路；落地机负责最终出口，重点看 IP 质量、目标服务的可用性。&lt;br/&gt;&lt;br/&gt;简单理解就是：&lt;br/&gt;&lt;br/&gt;国内设备 → 美国线路机 → 美国落地机 → 目标网站&lt;br/&gt;&lt;br/&gt;这样线路和出口可以分开选择。以后想换出口，不一定要换线路；想换线路，也不一定要动落地机。&lt;br/&gt;&lt;br/&gt;这套方案尤其适合已经有一台线路不错、但出口不太合适的 VPS 用户。&lt;br/&gt;&lt;br/&gt;不过有几个坑需要注意：&lt;br/&gt;&lt;br/&gt;两台机器都在美国，优先考虑洛杉矶同城，但不能只看地理位置，机器之间也要实测。&lt;br/&gt;&lt;br/&gt;电信、联通、移动的优化线路不同，去程和回程都要看，不能只看商家宣传。&lt;br/&gt;&lt;br/&gt;原生 IP 不等于所有平台都能正常使用，落地机一定要拿实际业务测试。&lt;br/&gt;&lt;br/&gt;两台机器可能都消耗流量，不能以为落地机流量大，就能弥补线路机的流量限制。&lt;br/&gt;&lt;br/&gt;多一台机器也多一个故障点，线路机和落地机都要考虑稳定性。&lt;br/&gt;&lt;br/&gt;搭建方面可以用 Realm 做端口转发，也可以让 AI 根据两台 VPS 的系统、现有服务和客户端环境，一步步协助配置、验证和排查。&lt;br/&gt;&lt;br/&gt;最后提醒一句：所谓「专线级体验」只是体验目标，CN2、9929、CMIN2 依然是公网线路，并不是真正的 IPLC/IEPL 专线。&lt;br/&gt;&lt;br/&gt;不一定要买最贵的机器，先搞清楚自己缺的是线路还是出口，往往更重要。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYi1qELa8AAWn-x.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/gwvpsceping/status/2103504612095639933"&gt;@gwvpsceping&lt;/a&gt;&lt;/p&gt;&lt;p&gt;其他🐱喵友们也可以参考此思路试试~&lt;br/&gt;买NovixLink好IP：https://novixlink.com/aff.php?aff=16&amp;amp;gid=4&lt;br/&gt;买DMIT好线路：https://www.dmit.io/aff.php?aff=2292&amp;amp;pid=253&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HTEl06RboAA_YYt.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HTEmQklaYAA7Kqw.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;很多人买美国 VPS，都会纠结一个问题：线路要好，出口 IP 也要合适，最好晚高峰还稳定。&lt;br/&gt;&lt;br/&gt;但其实没必要强求一台 VPS 解决所有问题。&lt;br/&gt;&lt;br/&gt;可以试试「美国线路机 + 美国落地机」的组合：&lt;br/&gt;&lt;br/&gt;线路机负责国内到美国的连接，优先考虑 CN2 GIA、AS9929、CMIN2 等优化线路；落地机负责最终出口，重点看 IP 质量、目标服务的可用性。&lt;br/&gt;&lt;br/&gt;简单理解就是：&lt;br/&gt;&lt;br/&gt;国内设备 → 美国线路机 → 美国落地机 → 目标网站&lt;br/&gt;&lt;br/&gt;这样线路和出口可以分开选择。以后想换出口，不一定要换线路；想换线路，也不一定要动落地机。&lt;br/&gt;&lt;br/&gt;这套方案尤其适合已经有一台线路不错、但出口不太合适的 VPS 用户。&lt;br/&gt;&lt;br/&gt;不过有几个坑需要注意：&lt;br/&gt;&lt;br/&gt;两台机器都在美国，优先考虑洛杉矶同城，但不能只看地理位置，机器之间也要实测。&lt;br/&gt;&lt;br/&gt;电信、联通、移动的优化线路不同，去程和回程都要看，不能只看商家宣传。&lt;br/&gt;&lt;br/&gt;原生 IP 不等于所有平台都能正常使用，落地机一定要拿实际业务测试。&lt;br/&gt;&lt;br/&gt;两台机器可能都消耗流量，不能以为落地机流量大，就能弥补线路机的流量限制。&lt;br/&gt;&lt;br/&gt;多一台机器也多一个故障点，线路机和落地机都要考虑稳定性。&lt;br/&gt;&lt;br/&gt;搭建方面可以用 Realm 做端口转发，也可以让 AI 根据两台 VPS 的系统、现有服务和客户端环境，一步步协助配置、验证和排查。&lt;br/&gt;&lt;br/&gt;最后提醒一句：所谓「专线级体验」只是体验目标，CN2、9929、CMIN2 依然是公网线路，并不是真正的 IPLC/IEPL 专线。&lt;br/&gt;&lt;br/&gt;不一定要买最贵的机器，先搞清楚自己缺的是线路还是出口，往往更重要。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYi1qELa8AAWn-x.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/gwvpsceping/status/2103504612095639933"&gt;@gwvpsceping&lt;/a&gt;&lt;/p&gt;&lt;p&gt;其他🐱喵友们也可以参考此思路试试~&lt;br/&gt;买NovixLink好IP：https://novixlink.com/aff.php?aff=16&amp;amp;gid=4&lt;br/&gt;买DMIT好线路：https://www.dmit.io/aff.php?aff=2292&amp;amp;pid=253&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HTEl06RboAA_YYt.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HTEmQklaYAA7Kqw.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2128150640396472419</guid>
+      <pubDate>Wed, 02 Dec 2026 15:33:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>“三网优化，速度要快要稳定，大宽带，大内存，没有预算” 看看你说的， 群管机器人都看</title>
+      <link>https://x.com/gwvpsceping/status/2128147484228907139</link>
+      <description>&lt;p&gt;“三网优化，速度要快要稳定，大宽带，大内存，没有预算”&lt;br/&gt;&lt;br/&gt;看看你说的，&lt;br/&gt;&lt;br/&gt;群管机器人都看不过去了！&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYiyueKaAAA2JMX.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;“三网优化，速度要快要稳定，大宽带，大内存，没有预算”&lt;br/&gt;&lt;br/&gt;看看你说的，&lt;br/&gt;&lt;br/&gt;群管机器人都看不过去了！&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYiyueKaAAA2JMX.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2128147484228907139</guid>
+      <pubDate>Wed, 02 Dec 2026 15:21:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>干杯云 USVPS24 的美国 AT&amp;T 家宽 VPS，目前只剩最后一款套餐有货！ 可能是其他用户释</title>
+      <link>https://x.com/gwvpsceping/status/2128146170493178085</link>
+      <description>&lt;p&gt;干杯云 USVPS24 的美国 AT&amp;amp;T 家宽 VPS，目前只剩最后一款套餐有货！&lt;br/&gt;&lt;br/&gt;可能是其他用户释放出来的库存，手慢可能就没了，按本喵经验库存可能撑不过12小时。&lt;br/&gt;&lt;br/&gt;🇺🇸 美国加州 AT&amp;amp;T 原生住宅 IP&lt;br/&gt;- 2核 CPU / 2GB 内存&lt;br/&gt;- 20GB SSD&lt;br/&gt;- 80Mbps 带宽&lt;br/&gt;- 月流量不限&lt;br/&gt;- 月付 ¥138，免设置费&lt;br/&gt;&lt;br/&gt;支持自选 IP，额外加 ¥30，目前还有 6 个空闲 IP 可选。也支持升级 CPU、内存、硬盘和带宽。&lt;br/&gt;&lt;br/&gt;年付更便宜，折合 ¥110/月（8折）。&lt;br/&gt;&lt;br/&gt;购买链接：https://ganbei.cloud/r/VZYKYAJP&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYixdLnb0AEAFHC.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;干杯云 USVPS24 的美国 AT&amp;amp;T 家宽 VPS，目前只剩最后一款套餐有货！&lt;br/&gt;&lt;br/&gt;可能是其他用户释放出来的库存，手慢可能就没了，按本喵经验库存可能撑不过12小时。&lt;br/&gt;&lt;br/&gt;🇺🇸 美国加州 AT&amp;amp;T 原生住宅 IP&lt;br/&gt;- 2核 CPU / 2GB 内存&lt;br/&gt;- 20GB SSD&lt;br/&gt;- 80Mbps 带宽&lt;br/&gt;- 月流量不限&lt;br/&gt;- 月付 ¥138，免设置费&lt;br/&gt;&lt;br/&gt;支持自选 IP，额外加 ¥30，目前还有 6 个空闲 IP 可选。也支持升级 CPU、内存、硬盘和带宽。&lt;br/&gt;&lt;br/&gt;年付更便宜，折合 ¥110/月（8折）。&lt;br/&gt;&lt;br/&gt;购买链接：https://ganbei.cloud/r/VZYKYAJP&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYixdLnb0AEAFHC.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2128146170493178085</guid>
+      <pubDate>Wed, 02 Dec 2026 15:16:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>【Panstar 与 PPFlight 合作公告】 Panstar 已与 PPFlight 达成深度合作。双方将逐步</title>
+      <link>https://x.com/gwvpsceping/status/2128144893193404608</link>
+      <description>&lt;p&gt;【Panstar 与 PPFlight 合作公告】&lt;br/&gt;&lt;br/&gt;Panstar 已与 PPFlight 达成深度合作。双方将逐步推进合作，相关进展将在本频道(https://t.me/pnstarAnnounce)公布，敬请关注。&lt;br/&gt;&lt;br/&gt;感谢大家对 Panstar 的支持。&lt;br/&gt;&lt;br/&gt;Panstar Cloud 运营团队&lt;br/&gt;2026 年 12 月 2 日&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYiwVJuaIAAUaDo.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;【Panstar 与 PPFlight 合作公告】&lt;br/&gt;&lt;br/&gt;Panstar 已与 PPFlight 达成深度合作。双方将逐步推进合作，相关进展将在本频道(https://t.me/pnstarAnnounce)公布，敬请关注。&lt;br/&gt;&lt;br/&gt;感谢大家对 Panstar 的支持。&lt;br/&gt;&lt;br/&gt;Panstar Cloud 运营团队&lt;br/&gt;2026 年 12 月 2 日&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYiwVJuaIAAUaDo.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2128144893193404608</guid>
+      <pubDate>Wed, 02 Dec 2026 15:10:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>丽萨主机上新！全新A段 双ISP住宅ip，手慢无！！ 【#新IP段首发 #全新A段 #美国新号段</title>
+      <link>https://x.com/gwvpsceping/status/2128125422810648914</link>
+      <description>&lt;p&gt;丽萨主机上新！全新A段 双ISP住宅ip，手慢无！！&lt;br/&gt;&lt;br/&gt;【#新IP段首发 #全新A段 #美国新号段上新  #美国9929产品  #全新宿主机 #双ISP住宅 #美国9929  #解锁AI全家桶 #运营海外电商社媒   #ping0家宽  】美国9929精品优化线路，全新双ISP住宅IP段。全新IP段，做业务数据好，懂的都懂。 手慢无。&lt;br/&gt;&lt;br/&gt;全新IP段，完美解锁海外AI全家桶，支持 TikTok、ChatGPT、Claude、Facebook、WhatsApp、Amazon、Netflix、Spotify 等海外平台及应用场景，特别适合 TikTok 运营、海外社媒营销、跨境电商、AI工具使用等业务。&lt;br/&gt;&lt;br/&gt;【官方承诺】48小时内可免费更换一次IP。48小时内不满意，可全额退款，放心试用。&lt;br/&gt;&lt;br/&gt;9折优惠码：TS-CBP205DQJE&lt;br/&gt;&lt;br/&gt;美国双ISP原生住宅IP 9929线路购买入口&lt;br/&gt;https://lisahost.com/aff.php?aff=225&amp;amp;gid=12&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYiedX0aUAEpF4i.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYiefAAbMAAYQy2.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;丽萨主机上新！全新A段 双ISP住宅ip，手慢无！！&lt;br/&gt;&lt;br/&gt;【#新IP段首发 #全新A段 #美国新号段上新  #美国9929产品  #全新宿主机 #双ISP住宅 #美国9929  #解锁AI全家桶 #运营海外电商社媒   #ping0家宽  】美国9929精品优化线路，全新双ISP住宅IP段。全新IP段，做业务数据好，懂的都懂。 手慢无。&lt;br/&gt;&lt;br/&gt;全新IP段，完美解锁海外AI全家桶，支持 TikTok、ChatGPT、Claude、Facebook、WhatsApp、Amazon、Netflix、Spotify 等海外平台及应用场景，特别适合 TikTok 运营、海外社媒营销、跨境电商、AI工具使用等业务。&lt;br/&gt;&lt;br/&gt;【官方承诺】48小时内可免费更换一次IP。48小时内不满意，可全额退款，放心试用。&lt;br/&gt;&lt;br/&gt;9折优惠码：TS-CBP205DQJE&lt;br/&gt;&lt;br/&gt;美国双ISP原生住宅IP 9929线路购买入口&lt;br/&gt;https://lisahost.com/aff.php?aff=225&amp;amp;gid=12&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYiedX0aUAEpF4i.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYiefAAbMAAYQy2.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2128125422810648914</guid>
+      <pubDate>Wed, 02 Dec 2026 13:53:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>补充几个购买注意事项： 1. 全部套餐均为KVM架构，采用NVMe固态硬盘。 2. 支持安装Win</title>
+      <link>https://x.com/gwvpsceping/status/2128143872811512155</link>
+      <description>&lt;p&gt;补充几个购买注意事项：&lt;br/&gt;&lt;br/&gt;1. 全部套餐均为KVM架构，采用NVMe固态硬盘。&lt;br/&gt;2. 支持安装Windows系统。&lt;br/&gt;3. 支持自动开通，即时交付。&lt;br/&gt;4. 提供48小时不满意无条件退款。&lt;br/&gt;&lt;br/&gt;另外，商家特别说明：应IP提供方要求，部分IP段禁用了Ping，因此出现无法Ping通的情况属于正常现象，不代表服务器无法使用。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;补充几个购买注意事项：&lt;br/&gt;&lt;br/&gt;1. 全部套餐均为KVM架构，采用NVMe固态硬盘。&lt;br/&gt;2. 支持安装Windows系统。&lt;br/&gt;3. 支持自动开通，即时交付。&lt;br/&gt;4. 提供48小时不满意无条件退款。&lt;br/&gt;&lt;br/&gt;另外，商家特别说明：应IP提供方要求，部分IP段禁用了Ping，因此出现无法Ping通的情况属于正常现象，不代表服务器无法使用。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2128143872811512155</guid>
+      <pubDate>Wed, 02 Dec 2026 15:06:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>整体来看，这款机器的核心卖点就是美国双ISP住宅IP + 9929精品网络。 月付68元起，年</title>
+      <link>https://x.com/gwvpsceping/status/2128143916822323655</link>
+      <description>&lt;p&gt;整体来看，这款机器的核心卖点就是美国双ISP住宅IP + 9929精品网络。&lt;br/&gt;&lt;br/&gt;月付68元起，年付特价版499元，另外还有大流量和不限流量套餐。&lt;br/&gt;&lt;br/&gt;如果主要需求是美国住宅IP、TikTok运营或者跨境电商，可以重点关注一下。不过住宅IP的实际质量、平台识别情况，建议还是以开通后的实测为准。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;整体来看，这款机器的核心卖点就是美国双ISP住宅IP + 9929精品网络。&lt;br/&gt;&lt;br/&gt;月付68元起，年付特价版499元，另外还有大流量和不限流量套餐。&lt;br/&gt;&lt;br/&gt;如果主要需求是美国住宅IP、TikTok运营或者跨境电商，可以重点关注一下。不过住宅IP的实际质量、平台识别情况，建议还是以开通后的实测为准。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2128143916822323655</guid>
+      <pubDate>Wed, 02 Dec 2026 15:07:03 +0000</pubDate>
+    </item>
     <item>
       <title>“你好大佬，我看了您的文章许久了，想请教您一下，我想要一台1G左右带宽，月流量2TB，</title>
       <link>https://x.com/gwvpsceping/status/2128142276182548498</link>
@@ -84,132 +154,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYigZrraYAAApIF.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/gwvpsceping/status/2128127195646189591</guid>
       <pubDate>Wed, 02 Dec 2026 14:00:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>丽萨主机上新！全新A段 双ISP住宅ip，手慢无！！ 【#新IP段首发 #全新A段 #美国新号段</title>
-      <link>https://x.com/gwvpsceping/status/2128125422810648914</link>
-      <description>&lt;p&gt;丽萨主机上新！全新A段 双ISP住宅ip，手慢无！！&lt;br/&gt;&lt;br/&gt;【#新IP段首发 #全新A段 #美国新号段上新  #美国9929产品  #全新宿主机 #双ISP住宅 #美国9929  #解锁AI全家桶 #运营海外电商社媒   #ping0家宽  】美国9929精品优化线路，全新双ISP住宅IP段。全新IP段，做业务数据好，懂的都懂。 手慢无。&lt;br/&gt;&lt;br/&gt;全新IP段，完美解锁海外AI全家桶，支持 TikTok、ChatGPT、Claude、Facebook、WhatsApp、Amazon、Netflix、Spotify 等海外平台及应用场景，特别适合 TikTok 运营、海外社媒营销、跨境电商、AI工具使用等业务。&lt;br/&gt;&lt;br/&gt;【官方承诺】48小时内可免费更换一次IP。48小时内不满意，可全额退款，放心试用。&lt;br/&gt;&lt;br/&gt;9折优惠码：TS-CBP205DQJE&lt;br/&gt;&lt;br/&gt;美国双ISP原生住宅IP 9929线路购买入口&lt;br/&gt;https://lisahost.com/aff.php?aff=225&amp;amp;gid=12&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYiedX0aUAEpF4i.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYiefAAbMAAYQy2.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;丽萨主机上新！全新A段 双ISP住宅ip，手慢无！！&lt;br/&gt;&lt;br/&gt;【#新IP段首发 #全新A段 #美国新号段上新  #美国9929产品  #全新宿主机 #双ISP住宅 #美国9929  #解锁AI全家桶 #运营海外电商社媒   #ping0家宽  】美国9929精品优化线路，全新双ISP住宅IP段。全新IP段，做业务数据好，懂的都懂。 手慢无。&lt;br/&gt;&lt;br/&gt;全新IP段，完美解锁海外AI全家桶，支持 TikTok、ChatGPT、Claude、Facebook、WhatsApp、Amazon、Netflix、Spotify 等海外平台及应用场景，特别适合 TikTok 运营、海外社媒营销、跨境电商、AI工具使用等业务。&lt;br/&gt;&lt;br/&gt;【官方承诺】48小时内可免费更换一次IP。48小时内不满意，可全额退款，放心试用。&lt;br/&gt;&lt;br/&gt;9折优惠码：TS-CBP205DQJE&lt;br/&gt;&lt;br/&gt;美国双ISP原生住宅IP 9929线路购买入口&lt;br/&gt;https://lisahost.com/aff.php?aff=225&amp;amp;gid=12&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYiedX0aUAEpF4i.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYiefAAbMAAYQy2.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2128125422810648914</guid>
-      <pubDate>Wed, 02 Dec 2026 13:53:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>群喵友问： “zorocloud PPFli'ght Zgocloud 这三个vps谁知道哪个比较好”</title>
-      <link>https://x.com/gwvpsceping/status/2128124266080260239</link>
-      <description>&lt;p&gt;群喵友问：&lt;br/&gt;“zorocloud   PPFli&amp;#x27;ght      Zgocloud     这三个vps谁知道哪个比较好”&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYidr9BboAALGoA.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;群喵友问：&lt;br/&gt;“zorocloud   PPFli&amp;#x27;ght      Zgocloud     这三个vps谁知道哪个比较好”&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYidr9BboAALGoA.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2128124266080260239</guid>
-      <pubDate>Wed, 02 Dec 2026 13:48:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>这三家不是同一类货，没法一句判「谁最好」。下面是站内口碑综合判断（非绝对宇宙排名</title>
-      <link>https://x.com/gwvpsceping/status/2128124338385948785</link>
-      <description>&lt;p&gt;这三家不是同一类货，没法一句判「谁最好」。下面是站内口碑综合判断（非绝对宇宙排名），同商家不同线路/SKU 差很多。目前没看到这三家的关停或避雷标题。&lt;br/&gt;&lt;br/&gt;定位&lt;br/&gt;· ZoroCloud：站内主线是全球多地原生双 ISP / 住宅 IP（美、日、新、马、印尼、英、德、港等），也有美国三网优化机房套餐，更适合在意 IP 属性的场景。站内合集 9 月初改过，价以下单页为准，文中有优惠码 zoroyear（是否仍有效也以下单为准）：&lt;br/&gt;https://www.gwvpsceping.com/19248.html&lt;br/&gt;· ZgoCloud：近期公开动态最多，偏向机房鸡特价。12-02 还在更新德国法兰克福 9929（2核2G / 20G NVMe / 200Mbps / 2TB，$88/年）和香港 BGP；12-01 有德国 Xeon Gold + DDR5，年付 $26.8 起；11-26 洛杉矶三网精品（CN2 + 9929 + CMIN2，上游 NetLab）年付 $58 起，X 上评价是配置和线路表现不错、价格比较实惠。特价/补货以下单和当日帖为准。&lt;br/&gt;https://x.com/gwvpsceping/status/2128010776275562738&lt;br/&gt;https://x.com/gwvpsceping/status/2125810013554061465&lt;br/&gt;· PPFlight：站内几乎没有可核对的测评。目前能看到的是 11-16 洛杉矶补货：US.LAX02 GLOBAL M2，2核2G / 40G NVMe / 5TB 流量，写的是国际网络（不是三网优化），USD 6.60/月。资料太薄，不适合跟另外两家硬排高低。&lt;br/&gt;https://x.com/gwvpsceping/status/2122310460741660997&lt;br/&gt;&lt;br/&gt;按用途怎么挑&lt;br/&gt;· 要住宅 / 双 ISP、在意纯净度：先看 ZoroCloud&lt;br/&gt;· 要机房鸡、回国优化、看近期年付性价比：先看 ZgoCloud（德 9929 / 港 BGP / 洛城三网）&lt;br/&gt;· 只是要洛杉矶国际线路、不指望回国优化：PPFlight 这条可以了解，别对回程有过高预期&lt;br/&gt;&lt;br/&gt;名字别混：ZoroCloud ≠ ZgoCloud。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/gwvpsceping/status/2122310460741660997"&gt;@gwvpsceping&lt;/a&gt;&lt;/p&gt;&lt;p&gt;PPFlight美国洛杉矶VPS最新补货！&lt;br/&gt;&lt;br/&gt;PPFlight - [US.LAX02] GLOBAL M2&lt;br/&gt;• 2 vCPU&lt;br/&gt;• 2 GB 内存&lt;br/&gt;• 40 GiB NVMe · IO 1400 MB/s&lt;br/&gt;• 1个 IPv4 · 1个 IPv6 · 单向计费&lt;br/&gt;• 5000 GB 流量 （达量后限速 128 kbps） · 1 Gbps 共享端口&lt;br/&gt;ℹ️ 洛杉矶 国际网络&lt;br/&gt;💰 价格：USD 6.60 / 月&lt;br/&gt;🛍️ 购买：https://www.ppflight.com/?aff=1195&amp;amp;pid=64&lt;br/&gt;&lt;br/&gt;PPFlight - [US.LAX02] LIFT S2&lt;br/&gt;• 1 vCPU&lt;br/&gt;• 768 MB 内存&lt;br/&gt;• 10 GiB NVMe · IO 500 MB/s&lt;br/&gt;• 1个 IPv4 · 1个 IPv6 · 双向计费&lt;br/&gt;• 500 GB 流量 （达量后限速 128 kbps） · 300 Mbps&lt;br/&gt;ℹ️ 洛杉矶 电信CN2 GIA/联通CUGVIP/移动CMIN2&lt;br/&gt;💰 价格：USD 5.49 / 月&lt;br/&gt;🛍️ 购买：https://www.ppflight.com/?aff=1195&amp;amp;pid=50&lt;br/&gt;&lt;br/&gt;PPFlight - [US.LAX02] Glide M1&lt;br/&gt;• 1 vCPU&lt;br/&gt;• 1 GB 内存&lt;br/&gt;• 10 GiB NVMe · IO 500 MB/s&lt;br/&gt;• 1个 IPv4 · 双向计费&lt;br/&gt;• 1200 GB 流量 （达量后限速 128 kbps） · 350 Mbps&lt;br/&gt;ℹ️ 洛杉矶 电信9929+CMIN2/联通CUGVIP/移动CMIN2&lt;br/&gt;🎟️ Glide系列常驻5%优惠码：glideyyds&lt;br/&gt;注：该优惠码为月付循环优惠，无法与年付25%叠加使用&lt;br/&gt;💰 价格：USD 9.20 / 月&lt;br/&gt;🎫 优惠码：glideyyds&lt;br/&gt;🛍️ 购买：https://www.ppflight.com/?aff=1195&amp;amp;pid=48&lt;br/&gt;&lt;br/&gt;PPFlight - [US.LAX02] LIFT MINIMO2&lt;br/&gt;• 1 vCPU&lt;br/&gt;• 1 GB 内存&lt;br/&gt;• 10 GiB NVMe · IO 500 MB/s&lt;br/&gt;• 1个 IPv4 · 1个 IPv6 · 双向计费&lt;br/&gt;• 1000 GB 流量 （达量后限速 128 kbps） · 300 Mbps&lt;br/&gt;ℹ️ 洛杉矶 电信CN2 GIA/联通CUGVIP/移动CMIN2&lt;br/&gt;💰 价格：USD 8.99 / 月&lt;br/&gt;🛍️ 购买：https://www.ppflight.com/?aff=1195&amp;amp;pid=51&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HXP2G58aoAAZ1DO.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;这三家不是同一类货，没法一句判「谁最好」。下面是站内口碑综合判断（非绝对宇宙排名），同商家不同线路/SKU 差很多。目前没看到这三家的关停或避雷标题。&lt;br/&gt;&lt;br/&gt;定位&lt;br/&gt;· ZoroCloud：站内主线是全球多地原生双 ISP / 住宅 IP（美、日、新、马、印尼、英、德、港等），也有美国三网优化机房套餐，更适合在意 IP 属性的场景。站内合集 9 月初改过，价以下单页为准，文中有优惠码 zoroyear（是否仍有效也以下单为准）：&lt;br/&gt;https://www.gwvpsceping.com/19248.html&lt;br/&gt;· ZgoCloud：近期公开动态最多，偏向机房鸡特价。12-02 还在更新德国法兰克福 9929（2核2G / 20G NVMe / 200Mbps / 2TB，$88/年）和香港 BGP；12-01 有德国 Xeon Gold + DDR5，年付 $26.8 起；11-26 洛杉矶三网精品（CN2 + 9929 + CMIN2，上游 NetLab）年付 $58 起，X 上评价是配置和线路表现不错、价格比较实惠。特价/补货以下单和当日帖为准。&lt;br/&gt;https://x.com/gwvpsceping/status/2128010776275562738&lt;br/&gt;https://x.com/gwvpsceping/status/2125810013554061465&lt;br/&gt;· PPFlight：站内几乎没有可核对的测评。目前能看到的是 11-16 洛杉矶补货：US.LAX02 GLOBAL M2，2核2G / 40G NVMe / 5TB 流量，写的是国际网络（不是三网优化），USD 6.60/月。资料太薄，不适合跟另外两家硬排高低。&lt;br/&gt;https://x.com/gwvpsceping/status/2122310460741660997&lt;br/&gt;&lt;br/&gt;按用途怎么挑&lt;br/&gt;· 要住宅 / 双 ISP、在意纯净度：先看 ZoroCloud&lt;br/&gt;· 要机房鸡、回国优化、看近期年付性价比：先看 ZgoCloud（德 9929 / 港 BGP / 洛城三网）&lt;br/&gt;· 只是要洛杉矶国际线路、不指望回国优化：PPFlight 这条可以了解，别对回程有过高预期&lt;br/&gt;&lt;br/&gt;名字别混：ZoroCloud ≠ ZgoCloud。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/gwvpsceping/status/2122310460741660997"&gt;@gwvpsceping&lt;/a&gt;&lt;/p&gt;&lt;p&gt;PPFlight美国洛杉矶VPS最新补货！&lt;br/&gt;&lt;br/&gt;PPFlight - [US.LAX02] GLOBAL M2&lt;br/&gt;• 2 vCPU&lt;br/&gt;• 2 GB 内存&lt;br/&gt;• 40 GiB NVMe · IO 1400 MB/s&lt;br/&gt;• 1个 IPv4 · 1个 IPv6 · 单向计费&lt;br/&gt;• 5000 GB 流量 （达量后限速 128 kbps） · 1 Gbps 共享端口&lt;br/&gt;ℹ️ 洛杉矶 国际网络&lt;br/&gt;💰 价格：USD 6.60 / 月&lt;br/&gt;🛍️ 购买：https://www.ppflight.com/?aff=1195&amp;amp;pid=64&lt;br/&gt;&lt;br/&gt;PPFlight - [US.LAX02] LIFT S2&lt;br/&gt;• 1 vCPU&lt;br/&gt;• 768 MB 内存&lt;br/&gt;• 10 GiB NVMe · IO 500 MB/s&lt;br/&gt;• 1个 IPv4 · 1个 IPv6 · 双向计费&lt;br/&gt;• 500 GB 流量 （达量后限速 128 kbps） · 300 Mbps&lt;br/&gt;ℹ️ 洛杉矶 电信CN2 GIA/联通CUGVIP/移动CMIN2&lt;br/&gt;💰 价格：USD 5.49 / 月&lt;br/&gt;🛍️ 购买：https://www.ppflight.com/?aff=1195&amp;amp;pid=50&lt;br/&gt;&lt;br/&gt;PPFlight - [US.LAX02] Glide M1&lt;br/&gt;• 1 vCPU&lt;br/&gt;• 1 GB 内存&lt;br/&gt;• 10 GiB NVMe · IO 500 MB/s&lt;br/&gt;• 1个 IPv4 · 双向计费&lt;br/&gt;• 1200 GB 流量 （达量后限速 128 kbps） · 350 Mbps&lt;br/&gt;ℹ️ 洛杉矶 电信9929+CMIN2/联通CUGVIP/移动CMIN2&lt;br/&gt;🎟️ Glide系列常驻5%优惠码：glideyyds&lt;br/&gt;注：该优惠码为月付循环优惠，无法与年付25%叠加使用&lt;br/&gt;💰 价格：USD 9.20 / 月&lt;br/&gt;🎫 优惠码：glideyyds&lt;br/&gt;🛍️ 购买：https://www.ppflight.com/?aff=1195&amp;amp;pid=48&lt;br/&gt;&lt;br/&gt;PPFlight - [US.LAX02] LIFT MINIMO2&lt;br/&gt;• 1 vCPU&lt;br/&gt;• 1 GB 内存&lt;br/&gt;• 10 GiB NVMe · IO 500 MB/s&lt;br/&gt;• 1个 IPv4 · 1个 IPv6 · 双向计费&lt;br/&gt;• 1000 GB 流量 （达量后限速 128 kbps） · 300 Mbps&lt;br/&gt;ℹ️ 洛杉矶 电信CN2 GIA/联通CUGVIP/移动CMIN2&lt;br/&gt;💰 价格：USD 8.99 / 月&lt;br/&gt;🛍️ 购买：https://www.ppflight.com/?aff=1195&amp;amp;pid=51&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HXP2G58aoAAZ1DO.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2128124338385948785</guid>
-      <pubDate>Wed, 02 Dec 2026 13:49:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>🔥 HostDare VPS 最新优惠：美国 VPS 75 折，日本/保加利亚 VPS 9 折！ HostDare 提供</title>
-      <link>https://x.com/gwvpsceping/status/2128122708806586832</link>
-      <description>&lt;p&gt;🔥 HostDare VPS 最新优惠：美国 VPS 75 折，日本/保加利亚 VPS 9 折！&lt;br/&gt;&lt;br/&gt;HostDare 提供美国洛杉矶、日本、保加利亚等多个机房，产品涵盖普通线路、AMD VPS、NVMe SSD、HDD 大盘 VPS，以及三网优化 CN2 GIA 线路。&lt;br/&gt;&lt;br/&gt;🇺🇸 美国洛杉矶 VPS&lt;br/&gt;- 普通 SSD：$19.49/年起，75 折&lt;br/&gt;- AMD EPYC ASSD：$20.99/年起，75 折&lt;br/&gt;- HDD 大盘：$29.99/年起，75 折&lt;br/&gt;- CN2 GIA：CSSD / CAMD / CKVM 系列可选&lt;br/&gt;&lt;br/&gt;美国普通线路优惠码：XY604XMHXK&lt;br/&gt;&lt;br/&gt;🇯🇵 日本 VPS&lt;br/&gt;- NTT 线路：$23.39/年起&lt;br/&gt;- 软银线路：$35.99/年起&lt;br/&gt;- 9 折优惠码：WWP2OEG8IM&lt;br/&gt;&lt;br/&gt;🇧🇬 保加利亚 VPS&lt;br/&gt;- NVMe SSD：$23.39/年起&lt;br/&gt;- 1Gbps 带宽，最高30TB月流量&lt;br/&gt;- 9 折优惠码：QQKF3H319D&lt;br/&gt;&lt;br/&gt;网络线路选择：&lt;br/&gt;- 美国普通线路：适合预算型用户&lt;br/&gt;- 美国 CN2 GIA：三网优化，CN2 GIA + AS9929 + CMIN2&lt;br/&gt;- 日本 NTT / 软银：两种线路可选&lt;br/&gt;- 保加利亚：1Gbps 带宽&lt;br/&gt;&lt;br/&gt;🎁 额外福利： 美国 ASSD / SSD / HDD 系列年付套餐可申请双倍内存 + 双倍月流量。&lt;br/&gt;&lt;br/&gt;HostDare 成立于2015年，采用 KVM 虚拟化，支持 Linux 和 Windows 系统，可使用支付宝、PayPal 等付款。&lt;br/&gt;&lt;br/&gt;官网：https://bill.hostdare.com/aff.php?aff=2929&lt;br/&gt;&lt;br/&gt;注：目前美国 CN2 GIA 系列没有优惠，国内用户如果优先考虑网络线路，可以重点关注 CN2 GIA 套餐。&lt;br/&gt;&lt;br/&gt;#VPS #HostDare #CN2GIA&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYib9wmaUAEC6R0.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;🔥 HostDare VPS 最新优惠：美国 VPS 75 折，日本/保加利亚 VPS 9 折！&lt;br/&gt;&lt;br/&gt;HostDare 提供美国洛杉矶、日本、保加利亚等多个机房，产品涵盖普通线路、AMD VPS、NVMe SSD、HDD 大盘 VPS，以及三网优化 CN2 GIA 线路。&lt;br/&gt;&lt;br/&gt;🇺🇸 美国洛杉矶 VPS&lt;br/&gt;- 普通 SSD：$19.49/年起，75 折&lt;br/&gt;- AMD EPYC ASSD：$20.99/年起，75 折&lt;br/&gt;- HDD 大盘：$29.99/年起，75 折&lt;br/&gt;- CN2 GIA：CSSD / CAMD / CKVM 系列可选&lt;br/&gt;&lt;br/&gt;美国普通线路优惠码：XY604XMHXK&lt;br/&gt;&lt;br/&gt;🇯🇵 日本 VPS&lt;br/&gt;- NTT 线路：$23.39/年起&lt;br/&gt;- 软银线路：$35.99/年起&lt;br/&gt;- 9 折优惠码：WWP2OEG8IM&lt;br/&gt;&lt;br/&gt;🇧🇬 保加利亚 VPS&lt;br/&gt;- NVMe SSD：$23.39/年起&lt;br/&gt;- 1Gbps 带宽，最高30TB月流量&lt;br/&gt;- 9 折优惠码：QQKF3H319D&lt;br/&gt;&lt;br/&gt;网络线路选择：&lt;br/&gt;- 美国普通线路：适合预算型用户&lt;br/&gt;- 美国 CN2 GIA：三网优化，CN2 GIA + AS9929 + CMIN2&lt;br/&gt;- 日本 NTT / 软银：两种线路可选&lt;br/&gt;- 保加利亚：1Gbps 带宽&lt;br/&gt;&lt;br/&gt;🎁 额外福利： 美国 ASSD / SSD / HDD 系列年付套餐可申请双倍内存 + 双倍月流量。&lt;br/&gt;&lt;br/&gt;HostDare 成立于2015年，采用 KVM 虚拟化，支持 Linux 和 Windows 系统，可使用支付宝、PayPal 等付款。&lt;br/&gt;&lt;br/&gt;官网：https://bill.hostdare.com/aff.php?aff=2929&lt;br/&gt;&lt;br/&gt;注：目前美国 CN2 GIA 系列没有优惠，国内用户如果优先考虑网络线路，可以重点关注 CN2 GIA 套餐。&lt;br/&gt;&lt;br/&gt;#VPS #HostDare #CN2GIA&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYib9wmaUAEC6R0.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2128122708806586832</guid>
-      <pubDate>Wed, 02 Dec 2026 13:42:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>🔥 RAKsmart 年末独立服务器大促：物理机 $29.9/月起！ RAKsmart 年末促销开启，美国</title>
-      <link>https://x.com/gwvpsceping/status/2128121762638626990</link>
-      <description>&lt;p&gt;🔥 RAKsmart 年末独立服务器大促：物理机 $29.9/月起！&lt;br/&gt;&lt;br/&gt;RAKsmart 年末促销开启，美国圣何塞/硅谷、中国香港、日本东京等机房可选，涵盖精品 CN2、大陆优化 VIP、国际 BGP 网络，还有双 ISP 住宅 IP、多 C 段站群、高防及 1G/10G 高带宽服务器。&lt;br/&gt;&lt;br/&gt;本次活动亮点：&lt;br/&gt;- 独立服务器限时秒杀：$29.9/月起&lt;br/&gt;- 双 ISP 住宅 IP 服务器：$42.48/月起&lt;br/&gt;- 精品 CN2 服务器：$68.67/月起&lt;br/&gt;- 站群服务器：$191/月起，默认 253 个 IPv4&lt;br/&gt;- 1Gbps 带宽服务器：$104/月起&lt;br/&gt;- 10Gbps 国际 BGP 服务器：$877.80/月起&lt;br/&gt;- 带宽最高可选 40Gbps，部分方案不限流量&lt;br/&gt;&lt;br/&gt;部分秒杀套餐：&lt;br/&gt;🇺🇸 硅谷 E3-1230 / 16GB / 1TB HDD / 100M 大陆优化：$29.9/月&lt;br/&gt;🇺🇸 硅谷 E3-1230 / 16GB / 1TB HDD / 1Gbps 精品 CN2 / 10TB：$59.9/月&lt;br/&gt;🇭🇰 香港 E5-2630L / 16GB / 1TB HDD / 20M 大陆优化：$49.9/月&lt;br/&gt;🇯🇵 东京 E5-2630L / 16GB / 1TB HDD / 20M 大陆优化：$59.9/月&lt;br/&gt;&lt;br/&gt;其他可选方案：&lt;br/&gt;- 精品 CN2：圣何塞、洛杉矶、西雅图&lt;br/&gt;- 双 ISP 住宅 IP：自带住宅属性 IPv4，默认 100Mbps 国际带宽、不限流量&lt;br/&gt;- 站群服务器：1/2/4/8 个 C 段可选&lt;br/&gt;- 1Gbps 服务器：国际 BGP、大陆优化 VIP、精品 CN2 可选&lt;br/&gt;- 10Gbps 服务器：圣何塞国际 BGP，默认 5 个 IPv4&lt;br/&gt;&lt;br/&gt;🎁 领券提醒： 先登录 RAKsmart 官网，再进入活动页面点击「一键领取」优惠券，最后下单，符合条件可叠加优惠。双 ISP 住宅 IP 年付方案另有 6.3 折优惠，无需优惠码。&lt;br/&gt;&lt;br/&gt;支持支付宝、信用卡、PayPal、加密货币付款。美国公司，无需实名。&lt;br/&gt;&lt;br/&gt;👉 服务器购买：https://www.raksmart.com/cps/4050&lt;br/&gt;&lt;br/&gt;境外服务器建议 Linux 用户根据实际情况开启 BBR。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYibc7daMAAtTbg.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;🔥 RAKsmart 年末独立服务器大促：物理机 $29.9/月起！&lt;br/&gt;&lt;br/&gt;RAKsmart 年末促销开启，美国圣何塞/硅谷、中国香港、日本东京等机房可选，涵盖精品 CN2、大陆优化 VIP、国际 BGP 网络，还有双 ISP 住宅 IP、多 C 段站群、高防及 1G/10G 高带宽服务器。&lt;br/&gt;&lt;br/&gt;本次活动亮点：&lt;br/&gt;- 独立服务器限时秒杀：$29.9/月起&lt;br/&gt;- 双 ISP 住宅 IP 服务器：$42.48/月起&lt;br/&gt;- 精品 CN2 服务器：$68.67/月起&lt;br/&gt;- 站群服务器：$191/月起，默认 253 个 IPv4&lt;br/&gt;- 1Gbps 带宽服务器：$104/月起&lt;br/&gt;- 10Gbps 国际 BGP 服务器：$877.80/月起&lt;br/&gt;- 带宽最高可选 40Gbps，部分方案不限流量&lt;br/&gt;&lt;br/&gt;部分秒杀套餐：&lt;br/&gt;🇺🇸 硅谷 E3-1230 / 16GB / 1TB HDD / 100M 大陆优化：$29.9/月&lt;br/&gt;🇺🇸 硅谷 E3-1230 / 16GB / 1TB HDD / 1Gbps 精品 CN2 / 10TB：$59.9/月&lt;br/&gt;🇭🇰 香港 E5-2630L / 16GB / 1TB HDD / 20M 大陆优化：$49.9/月&lt;br/&gt;🇯🇵 东京 E5-2630L / 16GB / 1TB HDD / 20M 大陆优化：$59.9/月&lt;br/&gt;&lt;br/&gt;其他可选方案：&lt;br/&gt;- 精品 CN2：圣何塞、洛杉矶、西雅图&lt;br/&gt;- 双 ISP 住宅 IP：自带住宅属性 IPv4，默认 100Mbps 国际带宽、不限流量&lt;br/&gt;- 站群服务器：1/2/4/8 个 C 段可选&lt;br/&gt;- 1Gbps 服务器：国际 BGP、大陆优化 VIP、精品 CN2 可选&lt;br/&gt;- 10Gbps 服务器：圣何塞国际 BGP，默认 5 个 IPv4&lt;br/&gt;&lt;br/&gt;🎁 领券提醒： 先登录 RAKsmart 官网，再进入活动页面点击「一键领取」优惠券，最后下单，符合条件可叠加优惠。双 ISP 住宅 IP 年付方案另有 6.3 折优惠，无需优惠码。&lt;br/&gt;&lt;br/&gt;支持支付宝、信用卡、PayPal、加密货币付款。美国公司，无需实名。&lt;br/&gt;&lt;br/&gt;👉 服务器购买：https://www.raksmart.com/cps/4050&lt;br/&gt;&lt;br/&gt;境外服务器建议 Linux 用户根据实际情况开启 BBR。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYibc7daMAAtTbg.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2128121762638626990</guid>
-      <pubDate>Wed, 02 Dec 2026 13:39:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>🇨🇦 novixlink 加拿大多伦多 Beanfield 家宽 VPS 测评！ 主打加拿大原生 IP + Beanfiel</title>
-      <link>https://x.com/gwvpsceping/status/2128121117546107161</link>
-      <description>&lt;p&gt;🇨🇦 novixlink 加拿大多伦多 Beanfield 家宽 VPS 测评！&lt;br/&gt;&lt;br/&gt;主打加拿大原生 IP + Beanfield 双 ISP 住宅属性，IP 质量不错，流媒体解锁表现出色，支持 TikTok、ChatGPT、Claude、Gemini、Disney+、Netflix、Amazon Prime Video 等。&lt;br/&gt;&lt;br/&gt;套餐配置（加元 CAD）&lt;br/&gt;- 768MB / 1核 / 10GB SSD / 1000GB流量：$24.99/月&lt;br/&gt;- 1GB / 1核 / 10GB SSD / 2000GB流量：$29.99/月&lt;br/&gt;- 2GB / 2核 / 30GB SSD / 4000GB流量：$45.99/月&lt;br/&gt;- 4GB / 4核 / 40GB SSD / 8000GB流量：$85.99/月&lt;br/&gt;&lt;br/&gt;实测表现：&lt;br/&gt;- KVM 虚拟化，SSD RAID10，200Mbps 带宽&lt;br/&gt;- 加拿大安大略省，Beanfield 上游网络&lt;br/&gt;- 国内三网 300 多个节点平均延迟约 263ms&lt;br/&gt;- 三网去程均经美国西海岸进入加拿大&lt;br/&gt;- 电信回程经美国洛杉矶接电信 POP&lt;br/&gt;- 联通回程部分方向绕欧洲，上海、广州方向经美国&lt;br/&gt;- 移动回程经美国纽约接 CMI，再直连回国&lt;br/&gt;- Geekbench 6 单核：726 分&lt;br/&gt;- UnixBench 单核：835.6 分&lt;br/&gt;- FIO 4K 读写约 10.54 / 10.57MB/s，IOPS 约 2.5K，磁盘性能受到一定限制&lt;br/&gt;&lt;br/&gt;总结：&lt;br/&gt;这款 VPS 的主要卖点是加拿大原生住宅 IP 和流媒体解锁能力，而不是国内网络速度或计算性能。&lt;br/&gt;三网平均延迟较高，联通回程部分方向绕路，磁盘性能也比较一般。&lt;br/&gt;适合对加拿大住宅 IP、流媒体解锁、海外业务环境有需求的用户。&lt;br/&gt;&lt;br/&gt;🛒 购买：https://novixlink.com/aff.php?aff=16&amp;amp;gid=17&lt;br/&gt;&lt;br/&gt;汇率参考：1 加元约合 4.66 元人民币。&lt;br/&gt;测试 IP：167.254.*.*&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYiayoebEAEW59G.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;🇨🇦 novixlink 加拿大多伦多 Beanfield 家宽 VPS 测评！&lt;br/&gt;&lt;br/&gt;主打加拿大原生 IP + Beanfield 双 ISP 住宅属性，IP 质量不错，流媒体解锁表现出色，支持 TikTok、ChatGPT、Claude、Gemini、Disney+、Netflix、Amazon Prime Video 等。&lt;br/&gt;&lt;br/&gt;套餐配置（加元 CAD）&lt;br/&gt;- 768MB / 1核 / 10GB SSD / 1000GB流量：$24.99/月&lt;br/&gt;- 1GB / 1核 / 10GB SSD / 2000GB流量：$29.99/月&lt;br/&gt;- 2GB / 2核 / 30GB SSD / 4000GB流量：$45.99/月&lt;br/&gt;- 4GB / 4核 / 40GB SSD / 8000GB流量：$85.99/月&lt;br/&gt;&lt;br/&gt;实测表现：&lt;br/&gt;- KVM 虚拟化，SSD RAID10，200Mbps 带宽&lt;br/&gt;- 加拿大安大略省，Beanfield 上游网络&lt;br/&gt;- 国内三网 300 多个节点平均延迟约 263ms&lt;br/&gt;- 三网去程均经美国西海岸进入加拿大&lt;br/&gt;- 电信回程经美国洛杉矶接电信 POP&lt;br/&gt;- 联通回程部分方向绕欧洲，上海、广州方向经美国&lt;br/&gt;- 移动回程经美国纽约接 CMI，再直连回国&lt;br/&gt;- Geekbench 6 单核：726 分&lt;br/&gt;- UnixBench 单核：835.6 分&lt;br/&gt;- FIO 4K 读写约 10.54 / 10.57MB/s，IOPS 约 2.5K，磁盘性能受到一定限制&lt;br/&gt;&lt;br/&gt;总结：&lt;br/&gt;这款 VPS 的主要卖点是加拿大原生住宅 IP 和流媒体解锁能力，而不是国内网络速度或计算性能。&lt;br/&gt;三网平均延迟较高，联通回程部分方向绕路，磁盘性能也比较一般。&lt;br/&gt;适合对加拿大住宅 IP、流媒体解锁、海外业务环境有需求的用户。&lt;br/&gt;&lt;br/&gt;🛒 购买：https://novixlink.com/aff.php?aff=16&amp;amp;gid=17&lt;br/&gt;&lt;br/&gt;汇率参考：1 加元约合 4.66 元人民币。&lt;br/&gt;测试 IP：167.254.*.*&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYiayoebEAEW59G.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2128121117546107161</guid>
-      <pubDate>Wed, 02 Dec 2026 13:36:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>https://x.com/i/article/2128119719169503232</title>
-      <link>https://x.com/gwvpsceping/status/2128120104848359686</link>
-      <description>&lt;p&gt;https://x.com/i/article/2128119719169503232&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;https://x.com/i/article/2128119719169503232&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2128120104848359686</guid>
-      <pubDate>Wed, 02 Dec 2026 13:32:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>SmartHost 1GB内存 1Gbps端口 新加坡KVM VPS测评</title>
-      <link>https://x.com/gwvpsceping/status/2128119090510524853</link>
-      <description>&lt;p&gt;SmartHost 1GB内存 1Gbps端口 新加坡KVM VPS测评&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYiY5rMbkAEl4r3.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYiY6tZbQAABS5M.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYiY8zRbEAALV29.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYiZAcVa8AArV_9.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYiZBmXbgAA1xRl.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/gwvpsceping/status/2127267718164586785"&gt;@gwvpsceping&lt;/a&gt;&lt;/p&gt;&lt;p&gt;https://x.com/i/article/2127266778225217536&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;SmartHost 1GB内存 1Gbps端口 新加坡KVM VPS测评&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYiY5rMbkAEl4r3.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYiY6tZbQAABS5M.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYiY8zRbEAALV29.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYiZAcVa8AArV_9.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYiZBmXbgAA1xRl.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/gwvpsceping/status/2127267718164586785"&gt;@gwvpsceping&lt;/a&gt;&lt;/p&gt;&lt;p&gt;https://x.com/i/article/2127266778225217536&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2128119090510524853</guid>
-      <pubDate>Wed, 02 Dec 2026 13:28:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>https://x.com/i/article/2128116306381807616</title>
-      <link>https://x.com/gwvpsceping/status/2128118317114417322</link>
-      <description>&lt;p&gt;https://x.com/i/article/2128116306381807616&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;https://x.com/i/article/2128116306381807616&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2128118317114417322</guid>
-      <pubDate>Wed, 02 Dec 2026 13:25:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>🇯🇵 Jtti 日本 VPS：三网优化，尤其是移动线路！ 日本高性价比 VPS 选择，主打中国优化</title>
-      <link>https://x.com/gwvpsceping/status/2128116058762682740</link>
-      <description>&lt;p&gt;🇯🇵 Jtti 日本 VPS：三网优化，尤其是移动线路！&lt;br/&gt;&lt;br/&gt;日本高性价比 VPS 选择，主打中国优化线路，三网优化，尤其是中国移动方向表现突出，被称为「移动快乐机」。有日本节点需求、特别关注移动网络体验的用户可以看看。&lt;br/&gt;&lt;br/&gt;Jtti JP 优化_1C1G&lt;br/&gt;- CPU：1 核&lt;br/&gt;- 内存：1GB&lt;br/&gt;- 硬盘：50GB&lt;br/&gt;- 月流量：800GB&lt;br/&gt;- 带宽：200Mbps&lt;br/&gt;- 机房：日本 · 中国优化&lt;br/&gt;&lt;br/&gt;💰 月付：$12.61&lt;br/&gt;💰 半年付：$60.5&lt;br/&gt;&lt;br/&gt;👉 购买入口：&lt;br/&gt;https://user.jtti.cc/user/#/purchase/light/activity?activity=Cloud_Promotion&amp;amp;productType=ecs&amp;amp;regionType=jp&amp;amp;line=light&amp;amp;productId=1297&amp;amp;k=logovps&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYiWQz5bsAALUSf.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;🇯🇵 Jtti 日本 VPS：三网优化，尤其是移动线路！&lt;br/&gt;&lt;br/&gt;日本高性价比 VPS 选择，主打中国优化线路，三网优化，尤其是中国移动方向表现突出，被称为「移动快乐机」。有日本节点需求、特别关注移动网络体验的用户可以看看。&lt;br/&gt;&lt;br/&gt;Jtti JP 优化_1C1G&lt;br/&gt;- CPU：1 核&lt;br/&gt;- 内存：1GB&lt;br/&gt;- 硬盘：50GB&lt;br/&gt;- 月流量：800GB&lt;br/&gt;- 带宽：200Mbps&lt;br/&gt;- 机房：日本 · 中国优化&lt;br/&gt;&lt;br/&gt;💰 月付：$12.61&lt;br/&gt;💰 半年付：$60.5&lt;br/&gt;&lt;br/&gt;👉 购买入口：&lt;br/&gt;https://user.jtti.cc/user/#/purchase/light/activity?activity=Cloud_Promotion&amp;amp;productType=ecs&amp;amp;regionType=jp&amp;amp;line=light&amp;amp;productId=1297&amp;amp;k=logovps&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYiWQz5bsAALUSf.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2128116058762682740</guid>
-      <pubDate>Wed, 02 Dec 2026 13:16:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>https://x.com/i/article/2128097530647048192</title>
-      <link>https://x.com/gwvpsceping/status/2128098752485527990</link>
-      <description>&lt;p&gt;https://x.com/i/article/2128097530647048192&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;https://x.com/i/article/2128097530647048192&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2128098752485527990</guid>
-      <pubDate>Wed, 02 Dec 2026 12:07:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>🎄 UCloud Global 年终大促 · 圣诞特惠开启！ 🔥 $1 即可获得 10 亿 Tokens！ 一个 AP</title>
-      <link>https://x.com/gwvpsceping/status/2128095089822241073</link>
-      <description>&lt;p&gt;🎄 UCloud Global 年终大促 · 圣诞特惠开启！&lt;br/&gt;&lt;br/&gt;🔥 $1 即可获得 10 亿 Tokens！&lt;br/&gt;&lt;br/&gt;一个 API Key，调用 200+ 主流 AI 模型，兼容 OpenAI API 协议。&lt;br/&gt;&lt;br/&gt;🎁 Tokens 盲盒限时抽取&lt;br/&gt;随机解锁 Tokens 使用期限，最长可达 6 个月！&lt;br/&gt;&lt;br/&gt;除此之外，还有全场精选云产品 1 折优惠（90% OFF）：&lt;br/&gt;&lt;br/&gt;- GPU 云主机：RTX 40 / A800&lt;br/&gt;- 弹性云主机 UHost&lt;br/&gt;- 云硬盘 UDisk RSSD&lt;br/&gt;- 对象存储 US3&lt;br/&gt;- GPU 训练、AI Agent 生产运行组合套餐&lt;br/&gt;&lt;br/&gt;🎯 活动亮点&lt;br/&gt;- 10 亿 Tokens 仅需 $1&lt;br/&gt;- 限量 100,000 个购买名额&lt;br/&gt;- 免费预约，开售优先通知&lt;br/&gt;- 支持信用卡、支付宝、微信支付&lt;br/&gt;- 不自动续费&lt;br/&gt;&lt;br/&gt;🎅 圣诞福利限量开放，先预约，抢购不等待！&lt;br/&gt;&lt;br/&gt;👉 活动入口：https://www.ucloud-global.com/zh/promotion/token-offer?ytag=gwvpscepingx&lt;br/&gt;&lt;br/&gt;#UCloudGlobal #AI #Tokens #云计算 #圣诞特惠&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYiDLkuaAAAMvG3.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;🎄 UCloud Global 年终大促 · 圣诞特惠开启！&lt;br/&gt;&lt;br/&gt;🔥 $1 即可获得 10 亿 Tokens！&lt;br/&gt;&lt;br/&gt;一个 API Key，调用 200+ 主流 AI 模型，兼容 OpenAI API 协议。&lt;br/&gt;&lt;br/&gt;🎁 Tokens 盲盒限时抽取&lt;br/&gt;随机解锁 Tokens 使用期限，最长可达 6 个月！&lt;br/&gt;&lt;br/&gt;除此之外，还有全场精选云产品 1 折优惠（90% OFF）：&lt;br/&gt;&lt;br/&gt;- GPU 云主机：RTX 40 / A800&lt;br/&gt;- 弹性云主机 UHost&lt;br/&gt;- 云硬盘 UDisk RSSD&lt;br/&gt;- 对象存储 US3&lt;br/&gt;- GPU 训练、AI Agent 生产运行组合套餐&lt;br/&gt;&lt;br/&gt;🎯 活动亮点&lt;br/&gt;- 10 亿 Tokens 仅需 $1&lt;br/&gt;- 限量 100,000 个购买名额&lt;br/&gt;- 免费预约，开售优先通知&lt;br/&gt;- 支持信用卡、支付宝、微信支付&lt;br/&gt;- 不自动续费&lt;br/&gt;&lt;br/&gt;🎅 圣诞福利限量开放，先预约，抢购不等待！&lt;br/&gt;&lt;br/&gt;👉 活动入口：https://www.ucloud-global.com/zh/promotion/token-offer?ytag=gwvpscepingx&lt;br/&gt;&lt;br/&gt;#UCloudGlobal #AI #Tokens #云计算 #圣诞特惠&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYiDLkuaAAAMvG3.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2128095089822241073</guid>
-      <pubDate>Wed, 02 Dec 2026 11:53:02 +0000</pubDate>
     </item>
   </channel>
 </rss>

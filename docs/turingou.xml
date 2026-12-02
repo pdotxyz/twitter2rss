@@ -6,7 +6,15 @@
     <description>Posts from x.com/turingou</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 02 Dec 2026 13:38:32 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 15:34:11 +0000</lastBuildDate>
+    <item>
+      <title>今天终于彻底删除了我在本地电脑的代码仓库和东京服务器的代码仓库，彻底将软件开发这</title>
+      <link>https://x.com/turingou/status/2128150744285196386</link>
+      <description>&lt;p&gt;今天终于彻底删除了我在本地电脑的代码仓库和东京服务器的代码仓库，彻底将软件开发这一工作迁移到了 coding agent 的云环境！我可以告别本地电脑，完全用手机和 iPad 自动化运行这一切了！&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;今天终于彻底删除了我在本地电脑的代码仓库和东京服务器的代码仓库，彻底将软件开发这一工作迁移到了 coding agent 的云环境！我可以告别本地电脑，完全用手机和 iPad 自动化运行这一切了！&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/turingou/status/2128150744285196386</guid>
+      <pubDate>Wed, 02 Dec 2026 15:34:11 +0000</pubDate>
+    </item>
     <item>
       <title>我的一个直觉：云环境就是未来 AI 原生公司的基准。</title>
       <link>https://x.com/turingou/status/2128121641502916642</link>
@@ -190,14 +198,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/OwspaceGinza828/status/2117613234756984942"&gt;@OwspaceGinza828&lt;/a&gt;&lt;/p&gt;&lt;p&gt;.@turingou 在银座单向街书店做了一系列AI分享的郭宇，以前的人生轨迹是怎样的？&lt;br/&gt;曾是留守儿童？少年遭遇地狱一般的时光？如何孤注一掷于编程？从支付宝到字节跳动，再到28岁退休，那些重大的人生抉择是怎么做出的？&lt;br/&gt;我们来到郭宇在东京的家，请他讲述了自己的人生故事https://youtu.be/3cgBV3WkjIg?is=MsDMEWqln66Y4jvI&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/turingou/status/2126274857742860379</guid>
       <pubDate>Fri, 27 Nov 2026 11:20:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>在不同的 Claude Code 实例（比如说云项目的 Claude Code）要使用 Remote Control 去</title>
-      <link>https://x.com/turingou/status/2126273240465322028</link>
-      <description>&lt;p&gt;在不同的 Claude Code 实例（比如说云项目的 Claude Code）要使用 Remote Control 去控制其他设备上的 Claude Code 时，有一点我特别不理解。&lt;br/&gt;&lt;br/&gt;他们明明可以发明一种使用签名来确认授权意图的过程，但通常这些 agent 都会需要你原封不动地在它的终端当中打一句话，以代表这些东西是你自己授权的。这看起来既愚蠢，又不可思议地不方便。&lt;br/&gt;&lt;br/&gt;这个需求在我使用 yobiru 去让 Codex 和 Claude Code，或者是 Grok bot 和 Claude Code 互相聊天的时候特别有用。&lt;br/&gt;&lt;br/&gt;因为不同 Agent 之间的确需要一种受信任的方式，能够采用签名来证明这个意图是来自于真实的人类使用者，而不是其他的第三方攻击者。我觉得这应该是所有 Agent 当中的一个标配才对&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;在不同的 Claude Code 实例（比如说云项目的 Claude Code）要使用 Remote Control 去控制其他设备上的 Claude Code 时，有一点我特别不理解。&lt;br/&gt;&lt;br/&gt;他们明明可以发明一种使用签名来确认授权意图的过程，但通常这些 agent 都会需要你原封不动地在它的终端当中打一句话，以代表这些东西是你自己授权的。这看起来既愚蠢，又不可思议地不方便。&lt;br/&gt;&lt;br/&gt;这个需求在我使用 yobiru 去让 Codex 和 Claude Code，或者是 Grok bot 和 Claude Code 互相聊天的时候特别有用。&lt;br/&gt;&lt;br/&gt;因为不同 Agent 之间的确需要一种受信任的方式，能够采用签名来证明这个意图是来自于真实的人类使用者，而不是其他的第三方攻击者。我觉得这应该是所有 Agent 当中的一个标配才对&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/turingou/status/2126273240465322028</guid>
-      <pubDate>Fri, 27 Nov 2026 11:13:39 +0000</pubDate>
     </item>
   </channel>
 </rss>
