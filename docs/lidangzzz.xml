@@ -6,7 +6,23 @@
     <description>Posts from x.com/lidangzzz</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 02 Dec 2026 01:02:17 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 02:09:32 +0000</lastBuildDate>
+    <item>
+      <title>我太喜欢她了，完完全全留声机时代的声音</title>
+      <link>https://x.com/lidangzzz/status/2127948247771807914</link>
+      <description>&lt;p&gt;我太喜欢她了，完完全全留声机时代的声音&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2127948177571495936/img/zg9bxCGZ_-KdwOo7.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2127948177579929600/img/QrCxgDIFoGCEwoL3.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2127948177575710720/img/Jy-OnjWMOHUrK1kP.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2127948177613406208/img/PnEVoMpJl0RiG6LS.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;我太喜欢她了，完完全全留声机时代的声音&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2127948177571495936/img/zg9bxCGZ_-KdwOo7.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2127948177579929600/img/QrCxgDIFoGCEwoL3.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2127948177575710720/img/Jy-OnjWMOHUrK1kP.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2127948177613406208/img/PnEVoMpJl0RiG6LS.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2127948247771807914</guid>
+      <pubDate>Wed, 02 Dec 2026 02:09:32 +0000</pubDate>
+    </item>
     <item>
       <title>我为什么劝所有300~600分的人学电子，做PLC和嵌入式？ 我发现绝大多数人的核心问题，</title>
       <link>https://x.com/lidangzzz/status/2127931325466202287</link>
@@ -180,16 +196,6 @@
       <content:encoded>&lt;p&gt;就AI听床师们反复复读“破解RSA”这件事，我的观点很简单：&lt;br/&gt;&lt;br/&gt;一个conjecture/hypnosis数学猜想被证明/证伪，是一个复杂但可预测的事情，我今年讲了一整年，搜索空间巨大，可能需要非常复杂的方法和路径推断出来，同时验证非常简单（lean4），&lt;br/&gt;&lt;br/&gt;虽然人脑子证不出来，但是人脑子知道局限性在于自己的智力、算力、能力、知识储备，没办法构建足够复杂且路径正确的证明工具，&lt;br/&gt;&lt;br/&gt;如果用agent辅助搜索证明，用lean4去验证，那么就彻底解决了人脑子的瓶颈，那么这个猜想是迟早会被证明或者证伪的，这是一定会发生的。&lt;br/&gt;&lt;br/&gt;但是一个加密算法被彻底破解，这是一个几乎不可能的事情，&lt;br/&gt;&lt;br/&gt;原因很简单，人脑子虽然笨，但是知道一个已经成熟的cryptography学术领域共识的加密算法，是一个heavily proof-based方法，绝大多数的情况是可以被证明是安全的，沿着现有的数学体系，就能保证一个算法的安全性，&lt;br/&gt;&lt;br/&gt;哪怕算法不是100%不可攻破的，至少现有的proof-based theory完备数学证明可以导出一个加密算法被攻破的概率是极低的，这是已经有数学工具的结果，&lt;br/&gt;&lt;br/&gt;就是说，我的人脑子再笨，但我也要相信现有的数学体系，现有数学体系已经证明它的安全性的尺度，那么就不会被破解，&lt;br/&gt;&lt;br/&gt;还有一种概率，就是构建一些方法去碰撞一些加密算法的结果，可能会以较大概率（提升几个数量级）去搞到一个可以爆破的方法，&lt;br/&gt;&lt;br/&gt;这种方法过去一直存在，但一般构造条件非常苛刻，对于绝大多数的场景也不适用，而且一旦出现了这种现象，大批大批的码农也会连夜敲代码研究换掉现有算法。&lt;br/&gt;&lt;br/&gt;就这么简单的一个事情，绝大多数高考600分以下智力二等残废的这些民办三本文科AI听床师们是不懂的，他们只想不断在推特上反复传播扩散“这次世界真的完蛋了，全倒闭了”这种观点。&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/lidangzzz/status/2127515126345724053</guid>
       <pubDate>Mon, 30 Nov 2026 21:28:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>X上的人足够多，光谱足够巨大复杂，信息壁垒非常严重，每个圈子都不想看其他圈子的内</title>
-      <link>https://x.com/lidangzzz/status/2127511548549554487</link>
-      <description>&lt;p&gt;X上的人足够多，光谱足够巨大复杂，信息壁垒非常严重，每个圈子都不想看其他圈子的内容，越魔怔越隔离，比如粉红、反贼、辱A、辱B、AI听床、web3、皇汉、川粉、精日、中南海听床、民运、反台的、反疫苗的，&lt;br/&gt;&lt;br/&gt;threads上价值观非常趋同，就是从X逃离出来的本国母语日子人，给人一种早期twitter的感觉。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/strrlthedev/status/2127482888773910659"&gt;@strrlthedev&lt;/a&gt;&lt;/p&gt;&lt;p&gt;貌似 Threads 上面比 X 上活人多多了… 是个不错的地方&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;X上的人足够多，光谱足够巨大复杂，信息壁垒非常严重，每个圈子都不想看其他圈子的内容，越魔怔越隔离，比如粉红、反贼、辱A、辱B、AI听床、web3、皇汉、川粉、精日、中南海听床、民运、反台的、反疫苗的，&lt;br/&gt;&lt;br/&gt;threads上价值观非常趋同，就是从X逃离出来的本国母语日子人，给人一种早期twitter的感觉。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/strrlthedev/status/2127482888773910659"&gt;@strrlthedev&lt;/a&gt;&lt;/p&gt;&lt;p&gt;貌似 Threads 上面比 X 上活人多多了… 是个不错的地方&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2127511548549554487</guid>
-      <pubDate>Mon, 30 Nov 2026 21:14:15 +0000</pubDate>
     </item>
   </channel>
 </rss>

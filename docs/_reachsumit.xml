@@ -6,7 +6,119 @@
     <description>Posts from x.com/_reachsumit</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 01 Dec 2026 01:39:21 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 02:27:03 +0000</lastBuildDate>
+    <item>
+      <title>是什么让基于解码器的句子嵌入变得强大？重新思考句子嵌入的编码器和解码器架构 发现</title>
+      <link>https://x.com/_reachsumit/status/2127952656253833338</link>
+      <description>&lt;p&gt;是什么让基于解码器的句子嵌入变得强大？重新思考句子嵌入的编码器和解码器架构&lt;br/&gt;&lt;br/&gt;发现解码器在句子嵌入中的优势主要来自预训练，而不是架构。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.41554&lt;br/&gt;👨🏽‍💻 https://github.com/iamtatsuki05/MIREI&lt;/p&gt;&lt;p&gt;What Makes Decoder-Based Sentence Embeddings Strong? Rethinking Encoder and Decoder Architectures for Sentence Embeddings&lt;br/&gt;&lt;br/&gt;Finds decoders&amp;#x27; edge in sentence embeddings mostly comes from pre-training, not architecture.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.41554&lt;br/&gt;👨🏽‍💻 https://github.com/iamtatsuki05/MIREI&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;是什么让基于解码器的句子嵌入变得强大？重新思考句子嵌入的编码器和解码器架构&lt;br/&gt;&lt;br/&gt;发现解码器在句子嵌入中的优势主要来自预训练，而不是架构。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.41554&lt;br/&gt;👨🏽‍💻 https://github.com/iamtatsuki05/MIREI&lt;/p&gt;&lt;p&gt;What Makes Decoder-Based Sentence Embeddings Strong? Rethinking Encoder and Decoder Architectures for Sentence Embeddings&lt;br/&gt;&lt;br/&gt;Finds decoders&amp;#x27; edge in sentence embeddings mostly comes from pre-training, not architecture.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.41554&lt;br/&gt;👨🏽‍💻 https://github.com/iamtatsuki05/MIREI&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2127952656253833338</guid>
+      <pubDate>Wed, 02 Dec 2026 02:27:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>如何利用重塑代理搜索：训练无状态大型推理模型以进行状态搜索 蚂蚁集团推出了 H-Sear</title>
+      <link>https://x.com/_reachsumit/status/2127952545251565997</link>
+      <description>&lt;p&gt;如何利用重塑代理搜索：训练无状态大型推理模型以进行状态搜索&lt;br/&gt;&lt;br/&gt;蚂蚁集团推出了 H-Search，它将搜索状态保持在一个工具中，并通过自蒸馏进行训练，让 27B 模型接近更大的模型。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.39796&lt;/p&gt;&lt;p&gt;How Harnesses Reshape Agentic Search: Training Stateless Large Reasoning Models for Stateful Search&lt;br/&gt;&lt;br/&gt;Ant Group presents H-Search, which keeps search state in a harness and trains with self-distillation, letting a 27B model approach much larger ones.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.39796&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;如何利用重塑代理搜索：训练无状态大型推理模型以进行状态搜索&lt;br/&gt;&lt;br/&gt;蚂蚁集团推出了 H-Search，它将搜索状态保持在一个工具中，并通过自蒸馏进行训练，让 27B 模型接近更大的模型。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.39796&lt;/p&gt;&lt;p&gt;How Harnesses Reshape Agentic Search: Training Stateless Large Reasoning Models for Stateful Search&lt;br/&gt;&lt;br/&gt;Ant Group presents H-Search, which keeps search state in a harness and trains with self-distillation, letting a 27B model approach much larger ones.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.39796&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2127952545251565997</guid>
+      <pubDate>Wed, 02 Dec 2026 02:26:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>TAR：搜索高效多模态代理的工具属性正则化 腾讯提出了训练时间惩罚，阻止多模式代理进</title>
+      <link>https://x.com/_reachsumit/status/2127952355643855181</link>
+      <description>&lt;p&gt;TAR：搜索高效多模态代理的工具属性正则化&lt;br/&gt;&lt;br/&gt;腾讯提出了训练时间惩罚，阻止多模式代理进行对最终答案几乎没有支持的搜索调用，并且没有额外的推理成本。&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2611.40947&lt;/p&gt;&lt;p&gt;TAR: Tool-Attributed Regularization for Search-Efficient Multimodal Agents&lt;br/&gt;&lt;br/&gt;Tencent presents a training-time penalty that discourages multimodal agents from making search calls that add little support to their final answer, with no extra inference cost.&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2611.40947&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;TAR：搜索高效多模态代理的工具属性正则化&lt;br/&gt;&lt;br/&gt;腾讯提出了训练时间惩罚，阻止多模式代理进行对最终答案几乎没有支持的搜索调用，并且没有额外的推理成本。&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2611.40947&lt;/p&gt;&lt;p&gt;TAR: Tool-Attributed Regularization for Search-Efficient Multimodal Agents&lt;br/&gt;&lt;br/&gt;Tencent presents a training-time penalty that discourages multimodal agents from making search calls that add little support to their final answer, with no extra inference cost.&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2611.40947&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2127952355643855181</guid>
+      <pubDate>Wed, 02 Dec 2026 02:25:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>Clipstral：图像、视频和多语言文本嵌入器 @umt841 等人。 Mistral AI 发布了一种 1.2</title>
+      <link>https://x.com/_reachsumit/status/2127952110323163546</link>
+      <description>&lt;p&gt;Clipstral：图像、视频和多语言文本嵌入器&lt;br/&gt;&lt;br/&gt;@umt841 等人。 Mistral AI 发布了一种 1.2B 开放权重模型，可将任意长度的图像、视频和多语言文本嵌入到一个共享空间中&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2611.40240&lt;br/&gt;👨🏽‍💻https://github.com/mistralai/mistral-multimodal-embed&lt;br/&gt;🤗https://huggingface.co/mistralai/mistral-multimodal-embed-1B&lt;/p&gt;&lt;p&gt;Clipstral: Image, Video, and Multilingual Text Embedder&lt;br/&gt;&lt;br/&gt;@umt841 et al. at Mistral AI releass a 1.2B open-weight model that embeds images, videos &amp;amp; multilingual text of any length into one shared space&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2611.40240&lt;br/&gt;👨🏽‍💻https://github.com/mistralai/mistral-multimodal-embed&lt;br/&gt;🤗https://huggingface.co/mistralai/mistral-multimodal-embed-1B&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Clipstral：图像、视频和多语言文本嵌入器&lt;br/&gt;&lt;br/&gt;@umt841 等人。 Mistral AI 发布了一种 1.2B 开放权重模型，可将任意长度的图像、视频和多语言文本嵌入到一个共享空间中&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2611.40240&lt;br/&gt;👨🏽‍💻https://github.com/mistralai/mistral-multimodal-embed&lt;br/&gt;🤗https://huggingface.co/mistralai/mistral-multimodal-embed-1B&lt;/p&gt;&lt;p&gt;Clipstral: Image, Video, and Multilingual Text Embedder&lt;br/&gt;&lt;br/&gt;@umt841 et al. at Mistral AI releass a 1.2B open-weight model that embeds images, videos &amp;amp; multilingual text of any length into one shared space&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2611.40240&lt;br/&gt;👨🏽‍💻https://github.com/mistralai/mistral-multimodal-embed&lt;br/&gt;🤗https://huggingface.co/mistralai/mistral-multimodal-embed-1B&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2127952110323163546</guid>
+      <pubDate>Wed, 02 Dec 2026 02:24:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>OmniPreRank：预排名的渐进式计算重用作为迈向统一排名的一步 阿里巴巴提出了一种预排</title>
+      <link>https://x.com/_reachsumit/status/2127951823223079317</link>
+      <description>&lt;p&gt;OmniPreRank：预排名的渐进式计算重用作为迈向统一排名的一步&lt;br/&gt;&lt;br/&gt;阿里巴巴提出了一种预排名模型，该模型可以对所有早期层的候选者进行评分，然后重用缓存的状态，仅对那些通过过滤的候选者进行更深入的分析。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.40289&lt;/p&gt;&lt;p&gt;OmniPreRank: Progressive Computation Reuse for Pre-Ranking as a Step towards Unified Ranking&lt;br/&gt;&lt;br/&gt;Alibaba presents a pre-ranking model that scores all candidates with early layers, then reuses cached states to go deeper only on those that pass filtering.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.40289&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;OmniPreRank：预排名的渐进式计算重用作为迈向统一排名的一步&lt;br/&gt;&lt;br/&gt;阿里巴巴提出了一种预排名模型，该模型可以对所有早期层的候选者进行评分，然后重用缓存的状态，仅对那些通过过滤的候选者进行更深入的分析。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.40289&lt;/p&gt;&lt;p&gt;OmniPreRank: Progressive Computation Reuse for Pre-Ranking as a Step towards Unified Ranking&lt;br/&gt;&lt;br/&gt;Alibaba presents a pre-ranking model that scores all candidates with early layers, then reuses cached states to go deeper only on those that pass filtering.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.40289&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2127951823223079317</guid>
+      <pubDate>Wed, 02 Dec 2026 02:23:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>位置编码对于基于语义 ID 的生成推荐重要吗？ 用两种无参数注意偏差替换主干的位置编</title>
+      <link>https://x.com/_reachsumit/status/2127951674656584051</link>
+      <description>&lt;p&gt;位置编码对于基于语义 ID 的生成推荐重要吗？&lt;br/&gt;&lt;br/&gt;用两种无参数注意偏差替换主干的位置编码，一种用于交互顺序，一种用于残差级别。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.40349&lt;br/&gt;👨🏽‍💻 https://github.com/KevinC2015/SimPos&lt;/p&gt;&lt;p&gt;Does Positional Encoding Matter for Semantic ID-based Generative Recommendation?&lt;br/&gt;&lt;br/&gt;Replaces the backbone&amp;#x27;s positional encoding with two parameter-free attention biases, one for interaction order and one for residual level.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.40349&lt;br/&gt;👨🏽‍💻 https://github.com/KevinC2015/SimPos&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;位置编码对于基于语义 ID 的生成推荐重要吗？&lt;br/&gt;&lt;br/&gt;用两种无参数注意偏差替换主干的位置编码，一种用于交互顺序，一种用于残差级别。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.40349&lt;br/&gt;👨🏽‍💻 https://github.com/KevinC2015/SimPos&lt;/p&gt;&lt;p&gt;Does Positional Encoding Matter for Semantic ID-based Generative Recommendation?&lt;br/&gt;&lt;br/&gt;Replaces the backbone&amp;#x27;s positional encoding with two parameter-free attention biases, one for interaction order and one for residual level.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.40349&lt;br/&gt;👨🏽‍💻 https://github.com/KevinC2015/SimPos&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2127951674656584051</guid>
+      <pubDate>Wed, 02 Dec 2026 02:23:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>CC-RankMixer：以视图为中心的每个代币 FFN 的行业排名训练 从共享中心加上每个视图偏</title>
+      <link>https://x.com/_reachsumit/status/2127951574215651436</link>
+      <description>&lt;p&gt;CC-RankMixer：以视图为中心的每个代币 FFN 的行业排名训练&lt;br/&gt;&lt;br/&gt;从共享中心加上每个视图偏移量训练 RankMixer 的每个令牌 FFN，然后将它们折叠成独立的 FFN，因此服务成本保持不变。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.40710&lt;/p&gt;&lt;p&gt;CC-RankMixer: View-Centered Training of Per-Token FFNs for Industrial Ranking&lt;br/&gt;&lt;br/&gt;Trains RankMixer&amp;#x27;s per-token FFNs from a shared center plus per-view offsets, then folds them into independent FFNs, so serving cost is unchanged.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.40710&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;CC-RankMixer：以视图为中心的每个代币 FFN 的行业排名训练&lt;br/&gt;&lt;br/&gt;从共享中心加上每个视图偏移量训练 RankMixer 的每个令牌 FFN，然后将它们折叠成独立的 FFN，因此服务成本保持不变。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.40710&lt;/p&gt;&lt;p&gt;CC-RankMixer: View-Centered Training of Per-Token FFNs for Industrial Ranking&lt;br/&gt;&lt;br/&gt;Trains RankMixer&amp;#x27;s per-token FFNs from a shared center plus per-view offsets, then folds them into independent FFNs, so serving cost is unchanged.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.40710&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2127951574215651436</guid>
+      <pubDate>Wed, 02 Dec 2026 02:22:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>Omni-SID：通过语义标记化保留跨模态检索以进行生成推荐 提出了一种语义 ID 分词器，</title>
+      <link>https://x.com/_reachsumit/status/2127951461892145550</link>
+      <description>&lt;p&gt;Omni-SID：通过语义标记化保留跨模态检索以进行生成推荐&lt;br/&gt;&lt;br/&gt;提出了一种语义 ID 分词器，可在量化下保留跨模式检索，因此一个代码集可用于检索、生成和排序。&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2611.40810&lt;/p&gt;&lt;p&gt;Omni-SID: Preserving Cross-Modal Retrieval Through Semantic Tokenization for Generative Recommendation&lt;br/&gt;&lt;br/&gt;Proposes a semantic ID tokenizer that preserves cross-modal retrieval under quantization, so one code set serves retrieval, generation, and ranking.&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2611.40810&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Omni-SID：通过语义标记化保留跨模态检索以进行生成推荐&lt;br/&gt;&lt;br/&gt;提出了一种语义 ID 分词器，可在量化下保留跨模式检索，因此一个代码集可用于检索、生成和排序。&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2611.40810&lt;/p&gt;&lt;p&gt;Omni-SID: Preserving Cross-Modal Retrieval Through Semantic Tokenization for Generative Recommendation&lt;br/&gt;&lt;br/&gt;Proposes a semantic ID tokenizer that preserves cross-modal retrieval under quantization, so one code set serves retrieval, generation, and ranking.&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2611.40810&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2127951461892145550</guid>
+      <pubDate>Wed, 02 Dec 2026 02:22:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>生成推荐中基于密码本的语义 ID：启用接口，出现瓶颈 回顾语义 ID 的五个反复出现的弱</title>
+      <link>https://x.com/_reachsumit/status/2127951273513394488</link>
+      <description>&lt;p&gt;生成推荐中基于密码本的语义 ID：启用接口，出现瓶颈&lt;br/&gt;&lt;br/&gt;回顾语义 ID 的五个反复出现的弱点，并表明具有完全交叉熵损失的 SASRec 通常胜过 SID 方法。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.40864&lt;br/&gt;👨🏽‍💻 https://github.com/dalibra/sid-generative-recsys&lt;/p&gt;&lt;p&gt;Codebook-Based Semantic IDs in Generative Recommendation: Enabling Interface, Emerging Bottleneck&lt;br/&gt;&lt;br/&gt;Reviews five recurring weak points of semantic IDs and shows SASRec with full cross-entropy loss often beats SID methods.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.40864&lt;br/&gt;👨🏽‍💻 https://github.com/dalibra/sid-generative-recsys&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;生成推荐中基于密码本的语义 ID：启用接口，出现瓶颈&lt;br/&gt;&lt;br/&gt;回顾语义 ID 的五个反复出现的弱点，并表明具有完全交叉熵损失的 SASRec 通常胜过 SID 方法。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.40864&lt;br/&gt;👨🏽‍💻 https://github.com/dalibra/sid-generative-recsys&lt;/p&gt;&lt;p&gt;Codebook-Based Semantic IDs in Generative Recommendation: Enabling Interface, Emerging Bottleneck&lt;br/&gt;&lt;br/&gt;Reviews five recurring weak points of semantic IDs and shows SASRec with full cross-entropy loss often beats SID methods.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.40864&lt;br/&gt;👨🏽‍💻 https://github.com/dalibra/sid-generative-recsys&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2127951273513394488</guid>
+      <pubDate>Wed, 02 Dec 2026 02:21:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>Jev-GR：使用决策 LLM 进行生成推荐的自回归语义 ID 预测 使用来自决策 LLM 的适配器</title>
+      <link>https://x.com/_reachsumit/status/2127951167485596103</link>
+      <description>&lt;p&gt;Jev-GR：使用决策 LLM 进行生成推荐的自回归语义 ID 预测&lt;br/&gt;&lt;br/&gt;使用来自决策 LLM 的适配器预测语义 ID，对来自一个用户状态的有效下一个代码进行排名，并对步骤中的损失进行平均。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.41084&lt;/p&gt;&lt;p&gt;Jev-GR: Autoregressive Semantic ID Prediction with a Decision LLM for Generative Recommendation&lt;br/&gt;&lt;br/&gt;Predicts semantic IDs with an adapter from a decision LLM, ranking valid next codes from one user state and averaging loss over steps.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.41084&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Jev-GR：使用决策 LLM 进行生成推荐的自回归语义 ID 预测&lt;br/&gt;&lt;br/&gt;使用来自决策 LLM 的适配器预测语义 ID，对来自一个用户状态的有效下一个代码进行排名，并对步骤中的损失进行平均。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.41084&lt;/p&gt;&lt;p&gt;Jev-GR: Autoregressive Semantic ID Prediction with a Decision LLM for Generative Recommendation&lt;br/&gt;&lt;br/&gt;Predicts semantic IDs with an adapter from a decision LLM, ranking valid next codes from one user state and averaging loss over steps.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.41084&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2127951167485596103</guid>
+      <pubDate>Wed, 02 Dec 2026 02:21:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ledger：近似最近邻搜索的学习预算分配 在向量搜索查询之间分割固定的计算预算，减少</title>
+      <link>https://x.com/_reachsumit/status/2127950918427808172</link>
+      <description>&lt;p&gt;Ledger：近似最近邻搜索的学习预算分配&lt;br/&gt;&lt;br/&gt;在向量搜索查询之间分割固定的计算预算，减少在简单查询上的支出，增加在困难查询上的支出，以最大限度地提高总召回率，同时保证分配质量。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.41192&lt;/p&gt;&lt;p&gt;Ledger: Learned Budget Allocation For Approximate Nearest Neighbor Search&lt;br/&gt;&lt;br/&gt;Splits a fixed compute budget across vector search queries, spending less on easy ones and more on hard ones to maximize total recall, with guarantees on the allocation quality.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.41192&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Ledger：近似最近邻搜索的学习预算分配&lt;br/&gt;&lt;br/&gt;在向量搜索查询之间分割固定的计算预算，减少在简单查询上的支出，增加在困难查询上的支出，以最大限度地提高总召回率，同时保证分配质量。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.41192&lt;/p&gt;&lt;p&gt;Ledger: Learned Budget Allocation For Approximate Nearest Neighbor Search&lt;br/&gt;&lt;br/&gt;Splits a fixed compute budget across vector search queries, spending less on easy ones and more on hard ones to maximize total recall, with guarantees on the allocation quality.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.41192&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2127950918427808172</guid>
+      <pubDate>Wed, 02 Dec 2026 02:20:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>HeadMem：将法学硕士的检索头变成紧凑的内存以供以后的问题使用 仅将 LLM 检索头的压</title>
+      <link>https://x.com/_reachsumit/status/2127950772524789819</link>
+      <description>&lt;p&gt;HeadMem：将法学硕士的检索头变成紧凑的内存以供以后的问题使用&lt;br/&gt;&lt;br/&gt;仅将 LLM 检索头的压缩密钥保留为小内存，为以后的问题找到证据，无需训练、额外的检索器或完整的 KV 缓存。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.41395&lt;/p&gt;&lt;p&gt;HeadMem: Turning an LLM&amp;#x27;s Retrieval Heads into a Compact Memory for Later Question&lt;br/&gt;&lt;br/&gt;Keeps only compressed keys of an LLM&amp;#x27;s retrieval heads as a small memory that finds evidence for later questions, with no training, extra retriever or full KV cache.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.41395&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;HeadMem：将法学硕士的检索头变成紧凑的内存以供以后的问题使用&lt;br/&gt;&lt;br/&gt;仅将 LLM 检索头的压缩密钥保留为小内存，为以后的问题找到证据，无需训练、额外的检索器或完整的 KV 缓存。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.41395&lt;/p&gt;&lt;p&gt;HeadMem: Turning an LLM&amp;#x27;s Retrieval Heads into a Compact Memory for Later Question&lt;br/&gt;&lt;br/&gt;Keeps only compressed keys of an LLM&amp;#x27;s retrieval heads as a small memory that finds evidence for later questions, with no training, extra retriever or full KV cache.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.41395&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2127950772524789819</guid>
+      <pubDate>Wed, 02 Dec 2026 02:19:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>LAMP：用于生成推荐的语义 ID 的语言对齐多意图并行解码 引入单通道生成推荐器，可在</title>
+      <link>https://x.com/_reachsumit/status/2127950657818972356</link>
+      <description>&lt;p&gt;LAMP：用于生成推荐的语义 ID 的语言对齐多意图并行解码&lt;br/&gt;&lt;br/&gt;引入单通道生成推荐器，可在多个学习的用户意图下对每个项目的完整语义 ID 进行评分。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.41409&lt;/p&gt;&lt;p&gt;LAMP: Language-Aligned Multi-Intent Parallel Decoding of Semantic IDs for Generative Recommendation&lt;br/&gt;&lt;br/&gt;Introduces a single-pass generative recommender that scores each item&amp;#x27;s complete semantic ID under multiple learned user intents.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.41409&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;LAMP：用于生成推荐的语义 ID 的语言对齐多意图并行解码&lt;br/&gt;&lt;br/&gt;引入单通道生成推荐器，可在多个学习的用户意图下对每个项目的完整语义 ID 进行评分。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.41409&lt;/p&gt;&lt;p&gt;LAMP: Language-Aligned Multi-Intent Parallel Decoding of Semantic IDs for Generative Recommendation&lt;br/&gt;&lt;br/&gt;Introduces a single-pass generative recommender that scores each item&amp;#x27;s complete semantic ID under multiple learned user intents.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.41409&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2127950657818972356</guid>
+      <pubDate>Wed, 02 Dec 2026 02:19:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>MExAS：测量详尽的代理搜索 @davidzhangsan 等人。提出在大型语料库中查找每个相关文</title>
+      <link>https://x.com/_reachsumit/status/2127950493804847135</link>
+      <description>&lt;p&gt;MExAS：测量详尽的代理搜索&lt;br/&gt;&lt;br/&gt;@davidzhangsan 等人。提出在大型语料库中查找每个相关文档的基准。所有测试的代理均达不到要求。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.41869&lt;br/&gt;🤗 https://huggingface.co/datasets/CogComp/MExAS&lt;/p&gt;&lt;p&gt;MExAS: Measuring Exhaustive Agentic Search&lt;br/&gt;&lt;br/&gt;@davidzhangsan et al. present a benchmark for finding every relevant document in a large corpus. All tested agents fall short.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.41869&lt;br/&gt;🤗 https://huggingface.co/datasets/CogComp/MExAS&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;MExAS：测量详尽的代理搜索&lt;br/&gt;&lt;br/&gt;@davidzhangsan 等人。提出在大型语料库中查找每个相关文档的基准。所有测试的代理均达不到要求。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.41869&lt;br/&gt;🤗 https://huggingface.co/datasets/CogComp/MExAS&lt;/p&gt;&lt;p&gt;MExAS: Measuring Exhaustive Agentic Search&lt;br/&gt;&lt;br/&gt;@davidzhangsan et al. present a benchmark for finding every relevant document in a large corpus. All tested agents fall short.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.41869&lt;br/&gt;🤗 https://huggingface.co/datasets/CogComp/MExAS&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2127950493804847135</guid>
+      <pubDate>Wed, 02 Dec 2026 02:18:27 +0000</pubDate>
+    </item>
     <item>
       <title>RT: @hackernews 精选：我们的团队通过将网络搜索从模型 API 中取出并在共享 MCP 网关后面</title>
       <link>https://x.com/AIatDoorDash/status/2127565171736650128</link>
@@ -56,134 +168,6 @@
       <content:encoded>&lt;p&gt;花岗岩嵌入 Vision R2&lt;br/&gt;&lt;br/&gt;IBM 发布了一种紧凑的 748M 参数多语言模型，用于快速视觉文档检索，无需 OCR 或布局分析，在一次前向传递中生成单向量和多向量嵌入。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.35217&lt;br/&gt;🤗 https://huggingface.co/collections/ibm-granite&lt;/p&gt;&lt;p&gt;Granite Embedding Vision R2&lt;br/&gt;&lt;br/&gt;IBM releases a compact 748M-parameter multilingual model for fast visual document retrieval without OCR or layout analysis, producing single- and multi-vector embeddings in one forward pass.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.35217&lt;br/&gt;🤗 https://huggingface.co/collections/ibm-granite&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/_reachsumit/status/2127577319418270063</guid>
       <pubDate>Tue, 01 Dec 2026 01:35:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>UniCoRn：统一压缩和重新排序的基准 Cohere 引入了用于 RAG 中联合重新排名和上下文压</title>
-      <link>https://x.com/_reachsumit/status/2127577117017915618</link>
-      <description>&lt;p&gt;UniCoRn：统一压缩和重新排序的基准&lt;br/&gt;&lt;br/&gt;Cohere 引入了用于 RAG 中联合重新排名和上下文压缩的三层基准，涵盖受控故障模式测试和实时搜索代理。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.35302&lt;br/&gt;👨🏽‍💻 https://github.com/byunsj/unicorn-benchmark&lt;/p&gt;&lt;p&gt;UniCoRn: A Benchmark for Unified Compression and Reranking&lt;br/&gt;&lt;br/&gt;Cohere introduces a three-tier benchmark for joint reranking and context compression in RAG, spanning controlled failure-mode tests to live search agents.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.35302&lt;br/&gt;👨🏽‍💻 https://github.com/byunsj/unicorn-benchmark&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;UniCoRn：统一压缩和重新排序的基准&lt;br/&gt;&lt;br/&gt;Cohere 引入了用于 RAG 中联合重新排名和上下文压缩的三层基准，涵盖受控故障模式测试和实时搜索代理。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.35302&lt;br/&gt;👨🏽‍💻 https://github.com/byunsj/unicorn-benchmark&lt;/p&gt;&lt;p&gt;UniCoRn: A Benchmark for Unified Compression and Reranking&lt;br/&gt;&lt;br/&gt;Cohere introduces a three-tier benchmark for joint reranking and context compression in RAG, spanning controlled failure-mode tests to live search agents.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.35302&lt;br/&gt;👨🏽‍💻 https://github.com/byunsj/unicorn-benchmark&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2127577117017915618</guid>
-      <pubDate>Tue, 01 Dec 2026 01:34:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>DuoFormer：工业多任务推荐的并行共享和特定任务建模 阿里巴巴推出了多任务推荐器，从</title>
-      <link>https://x.com/_reachsumit/status/2127576991784452310</link>
-      <description>&lt;p&gt;DuoFormer：工业多任务推荐的并行共享和特定任务建模&lt;br/&gt;&lt;br/&gt;阿里巴巴推出了多任务推荐器，从一开始就对每个任务进行共享特征学习建模，而不是仅在共享编码器之后进行建模。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.35395&lt;/p&gt;&lt;p&gt;DuoFormer: Parallel Shared and Task-Specific Modeling for Industrial Multi-Task Recommendation&lt;br/&gt;&lt;br/&gt;Alibaba introduces a multi-task recommender that models each task alongside shared feature learning from the start, instead of only after a shared encoder.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.35395&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;DuoFormer：工业多任务推荐的并行共享和特定任务建模&lt;br/&gt;&lt;br/&gt;阿里巴巴推出了多任务推荐器，从一开始就对每个任务进行共享特征学习建模，而不是仅在共享编码器之后进行建模。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.35395&lt;/p&gt;&lt;p&gt;DuoFormer: Parallel Shared and Task-Specific Modeling for Industrial Multi-Task Recommendation&lt;br/&gt;&lt;br/&gt;Alibaba introduces a multi-task recommender that models each task alongside shared feature learning from the start, instead of only after a shared encoder.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.35395&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2127576991784452310</guid>
-      <pubDate>Tue, 01 Dec 2026 01:34:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>超越事后理由：改进基于 LLM 的推荐的推理 SFT 快手使用盲答理由、更好的过滤以及更多</title>
-      <link>https://x.com/_reachsumit/status/2127576889002971337</link>
-      <description>&lt;p&gt;超越事后理由：改进基于 LLM 的推荐的推理 SFT&lt;br/&gt;&lt;br/&gt;快手使用盲答理由、更好的过滤以及更多地关注目标项目来改进 LLM 推荐器的推理。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.36031&lt;br/&gt;👨🏽‍💻 https://github.com/aboluo2003/R-2-SFT&lt;/p&gt;&lt;p&gt;Beyond Post-hoc Rationales: Improving Reasoning SFT for LLM-based Recommendation&lt;br/&gt;&lt;br/&gt;Kuaishou improves reasoning in LLM recommenders using answer-blind rationales, better filtering, and more focus on the target item.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.36031&lt;br/&gt;👨🏽‍💻 https://github.com/aboluo2003/R-2-SFT&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;超越事后理由：改进基于 LLM 的推荐的推理 SFT&lt;br/&gt;&lt;br/&gt;快手使用盲答理由、更好的过滤以及更多地关注目标项目来改进 LLM 推荐器的推理。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.36031&lt;br/&gt;👨🏽‍💻 https://github.com/aboluo2003/R-2-SFT&lt;/p&gt;&lt;p&gt;Beyond Post-hoc Rationales: Improving Reasoning SFT for LLM-based Recommendation&lt;br/&gt;&lt;br/&gt;Kuaishou improves reasoning in LLM recommenders using answer-blind rationales, better filtering, and more focus on the target item.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.36031&lt;br/&gt;👨🏽‍💻 https://github.com/aboluo2003/R-2-SFT&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2127576889002971337</guid>
-      <pubDate>Tue, 01 Dec 2026 01:33:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>InfiniSearch：从法学硕士规模的语料库中检索超越词汇匹配的内容 引入了 LLM 规模训练</title>
-      <link>https://x.com/_reachsumit/status/2127576785240101336</link>
-      <description>&lt;p&gt;InfiniSearch：从法学硕士规模的语料库中检索超越词汇匹配的内容&lt;br/&gt;&lt;br/&gt;引入了 LLM 规模训练数据的第一阶段检索器，该检索器使用 LLM 关键字扩展来缓解后缀数组搜索的精确匹配限制。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.36106&lt;br/&gt;👨🏽‍💻 https://github.com/MattesR/InfiniSearch&lt;/p&gt;&lt;p&gt;InfiniSearch: Retrieval from LLM-Scale Corpora Beyond Lexical Matching&lt;br/&gt;&lt;br/&gt;Introduces a first-stage retriever for LLM-scale training data that uses LLM keyword expansion to ease the exact-match limits of suffix array search.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.36106&lt;br/&gt;👨🏽‍💻 https://github.com/MattesR/InfiniSearch&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;InfiniSearch：从法学硕士规模的语料库中检索超越词汇匹配的内容&lt;br/&gt;&lt;br/&gt;引入了 LLM 规模训练数据的第一阶段检索器，该检索器使用 LLM 关键字扩展来缓解后缀数组搜索的精确匹配限制。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.36106&lt;br/&gt;👨🏽‍💻 https://github.com/MattesR/InfiniSearch&lt;/p&gt;&lt;p&gt;InfiniSearch: Retrieval from LLM-Scale Corpora Beyond Lexical Matching&lt;br/&gt;&lt;br/&gt;Introduces a first-stage retriever for LLM-scale training data that uses LLM keyword expansion to ease the exact-match limits of suffix array search.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.36106&lt;br/&gt;👨🏽‍💻 https://github.com/MattesR/InfiniSearch&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2127576785240101336</guid>
-      <pubDate>Tue, 01 Dec 2026 01:33:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>WeightRec：利用 LLM 指导的权重编辑改进顺序推荐器 引入了一种方法，其中 LLM 代理诊</title>
-      <link>https://x.com/_reachsumit/status/2127576597062648278</link>
-      <description>&lt;p&gt;WeightRec：利用 LLM 指导的权重编辑改进顺序推荐器&lt;br/&gt;&lt;br/&gt;引入了一种方法，其中 LLM 代理诊断经过训练的顺序推荐器并直接编辑其权重，仅保留有助于以后用户交互的编辑。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.36398&lt;/p&gt;&lt;p&gt;WeightRec: Evolving Sequential Recommenders with LLM-Guided Weight Edits&lt;br/&gt;&lt;br/&gt;Introduces a method where an LLM agent diagnoses a trained sequential recommender and edits its weights directly, keeping only edits that help on later user interactions.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.36398&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;WeightRec：利用 LLM 指导的权重编辑改进顺序推荐器&lt;br/&gt;&lt;br/&gt;引入了一种方法，其中 LLM 代理诊断经过训练的顺序推荐器并直接编辑其权重，仅保留有助于以后用户交互的编辑。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.36398&lt;/p&gt;&lt;p&gt;WeightRec: Evolving Sequential Recommenders with LLM-Guided Weight Edits&lt;br/&gt;&lt;br/&gt;Introduces a method where an LLM agent diagnoses a trained sequential recommender and edits its weights directly, keeping only edits that help on later user interactions.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.36398&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2127576597062648278</guid>
-      <pubDate>Tue, 01 Dec 2026 01:32:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>委托或付费：LLM 代理使用决策模型导航知识图 引入知识图 QA 代理，其中 LLM 计划和更</title>
-      <link>https://x.com/_reachsumit/status/2127576486496604598</link>
-      <description>&lt;p&gt;委托或付费：LLM 代理使用决策模型导航知识图&lt;br/&gt;&lt;br/&gt;引入知识图 QA 代理，其中 LLM 计划和更便宜的决策模型读取搜索结果，将强大基线的准确性与更少的 LLM 令牌相匹配。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.37204&lt;/p&gt;&lt;p&gt;Delegate or Pay: LLM Agents Navigating Knowledge Graphs with Decision Models&lt;br/&gt;&lt;br/&gt;Introduces a knowledge graph QA agent where an LLM plans and a cheaper decision model reads search results, matching a strong baseline&amp;#x27;s accuracy with fewer LLM tokens.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.37204&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;委托或付费：LLM 代理使用决策模型导航知识图&lt;br/&gt;&lt;br/&gt;引入知识图 QA 代理，其中 LLM 计划和更便宜的决策模型读取搜索结果，将强大基线的准确性与更少的 LLM 令牌相匹配。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.37204&lt;/p&gt;&lt;p&gt;Delegate or Pay: LLM Agents Navigating Knowledge Graphs with Decision Models&lt;br/&gt;&lt;br/&gt;Introduces a knowledge graph QA agent where an LLM plans and a cheaper decision model reads search results, matching a strong baseline&amp;#x27;s accuracy with fewer LLM tokens.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.37204&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2127576486496604598</guid>
-      <pubDate>Tue, 01 Dec 2026 01:32:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>Jev 和领先的重排序模型的比较再现性研究 @sadjadeb 等人。对 Jev 进行重新排名基准，</title>
-      <link>https://x.com/_reachsumit/status/2127576365595857201</link>
-      <description>&lt;p&gt;Jev 和领先的重排序模型的比较再现性研究&lt;br/&gt;&lt;br/&gt;@sadjadeb 等人。对 Jev 进行重新排名基准，发现其分级模式在许多数据集上可与 GPT-4o-mini 相媲美，同时速度更快、成本更低。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.37664&lt;br/&gt;👨🏽‍💻 https://github.com/alirezamirrokni/JevRerank&lt;/p&gt;&lt;p&gt;A Comparative Reproducibility Study of Jev and Leading Reranking Models&lt;br/&gt;&lt;br/&gt;@sadjadeb et al. benchmark Jev for reranking, finding that its graded mode rivals GPT-4o-mini on many datasets while being faster and cheaper.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.37664&lt;br/&gt;👨🏽‍💻 https://github.com/alirezamirrokni/JevRerank&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Jev 和领先的重排序模型的比较再现性研究&lt;br/&gt;&lt;br/&gt;@sadjadeb 等人。对 Jev 进行重新排名基准，发现其分级模式在许多数据集上可与 GPT-4o-mini 相媲美，同时速度更快、成本更低。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.37664&lt;br/&gt;👨🏽‍💻 https://github.com/alirezamirrokni/JevRerank&lt;/p&gt;&lt;p&gt;A Comparative Reproducibility Study of Jev and Leading Reranking Models&lt;br/&gt;&lt;br/&gt;@sadjadeb et al. benchmark Jev for reranking, finding that its graded mode rivals GPT-4o-mini on many datasets while being faster and cheaper.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.37664&lt;br/&gt;👨🏽‍💻 https://github.com/alirezamirrokni/JevRerank&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2127576365595857201</guid>
-      <pubDate>Tue, 01 Dec 2026 01:31:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>单次通过获取检索增强生成中文档评估的收益 发现对检索到的文档进行的一项法学硕士评</title>
-      <link>https://x.com/_reachsumit/status/2127576015614648516</link>
-      <description>&lt;p&gt;单次通过获取检索增强生成中文档评估的收益&lt;br/&gt;&lt;br/&gt;发现对检索到的文档进行的一项法学硕士评分反映了 RAG 中评估的价值。重复判断或额外的角色会增加呼叫但没有可靠的收益。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.37839&lt;/p&gt;&lt;p&gt;A Single Pass Captures the Gain of Document Assessment in Retrieval-Augmented Generation&lt;br/&gt;&lt;br/&gt;Finds that one LLM scoring pass over retrieved documents captures the value of assessment in RAG. Repeat judgments or extra roles add calls but no reliable gain.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.37839&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;单次通过获取检索增强生成中文档评估的收益&lt;br/&gt;&lt;br/&gt;发现对检索到的文档进行的一项法学硕士评分反映了 RAG 中评估的价值。重复判断或额外的角色会增加呼叫但没有可靠的收益。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.37839&lt;/p&gt;&lt;p&gt;A Single Pass Captures the Gain of Document Assessment in Retrieval-Augmented Generation&lt;br/&gt;&lt;br/&gt;Finds that one LLM scoring pass over retrieved documents captures the value of assessment in RAG. Repeat judgments or extra roles add calls but no reliable gain.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.37839&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2127576015614648516</guid>
-      <pubDate>Tue, 01 Dec 2026 01:30:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>RT: 我今天分享“indago-embed-small-preview”的初步评估。它是一个 1B 参数、SOTA、上下文</title>
-      <link>https://x.com/n0riskn0r3ward/status/2125341725032087578</link>
-      <description>&lt;p&gt;我今天分享“indago-embed-small-preview”的初步评估。它是一个 1B 参数、SOTA、上下文、量化感知嵌入模型。&lt;br/&gt;&lt;br/&gt;在过去的三周里，我用自己的钱在消费级 GPU 上自行训练了它。&lt;/p&gt;&lt;p&gt;I&amp;#x27;m sharing preliminary evals of `indago-embed-small-preview` today. It&amp;#x27;s a 1B parameter, SOTA, contextual, quantization aware embedding model.&lt;br/&gt;&lt;br/&gt;I trained it by myself, with my own money, on consumer GPUs over the last three weeks.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HX6yzBOWIAA1Yek.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HX6y0G-XYAA0l4X.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HX6y1Y3WgAAH1mh.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HX64KY8WAAEbJFC.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HX64LqqW0AA0NJq.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HX64Tq_XgAAPa8H.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HX64VS7WgAEPjfL.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HX66VPMXAAALU1S.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;我今天分享“indago-embed-small-preview”的初步评估。它是一个 1B 参数、SOTA、上下文、量化感知嵌入模型。&lt;br/&gt;&lt;br/&gt;在过去的三周里，我用自己的钱在消费级 GPU 上自行训练了它。&lt;/p&gt;&lt;p&gt;I&amp;#x27;m sharing preliminary evals of `indago-embed-small-preview` today. It&amp;#x27;s a 1B parameter, SOTA, contextual, quantization aware embedding model.&lt;br/&gt;&lt;br/&gt;I trained it by myself, with my own money, on consumer GPUs over the last three weeks.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HX6yzBOWIAA1Yek.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HX6y0G-XYAA0l4X.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HX6y1Y3WgAAH1mh.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HX64KY8WAAEbJFC.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HX64LqqW0AA0NJq.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HX64Tq_XgAAPa8H.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HX64VS7WgAEPjfL.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HX66VPMXAAALU1S.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/n0riskn0r3ward/status/2125341725032087578</guid>
-      <pubDate>Tue, 24 Nov 2026 21:32:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>当重新排名者一起工作时：无需联合训练即可更好更快地重新排名 研究单独训练的重新排</title>
-      <link>https://x.com/_reachsumit/status/2125844769322795165</link>
-      <description>&lt;p&gt;当重新排名者一起工作时：无需联合训练即可更好更快地重新排名&lt;br/&gt;&lt;br/&gt;研究单独训练的重新排名器的 RAG 级联，发现添加轻量级第一阶段评分器可以提高准确性和速度，尽管增益因设置而异。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.33844&lt;/p&gt;&lt;p&gt;When Rerankers Work Together: Better and Faster Reranking without Joint Training&lt;br/&gt;&lt;br/&gt;Studies RAG cascades of separately trained rerankers and finds that adding a lightweight first-stage scorer can improve accuracy and speed, though gains vary by setup.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.33844&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;当重新排名者一起工作时：无需联合训练即可更好更快地重新排名&lt;br/&gt;&lt;br/&gt;研究单独训练的重新排名器的 RAG 级联，发现添加轻量级第一阶段评分器可以提高准确性和速度，尽管增益因设置而异。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.33844&lt;/p&gt;&lt;p&gt;When Rerankers Work Together: Better and Faster Reranking without Joint Training&lt;br/&gt;&lt;br/&gt;Studies RAG cascades of separately trained rerankers and finds that adding a lightweight first-stage scorer can improve accuracy and speed, though gains vary by setup.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.33844&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2125844769322795165</guid>
-      <pubDate>Thu, 26 Nov 2026 06:51:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>OneQuery：用于多语言电子商务查询理解的统一序列到结构生成 阿里巴巴为 AliExpress </title>
-      <link>https://x.com/_reachsumit/status/2125844652213583929</link>
-      <description>&lt;p&gt;OneQuery：用于多语言电子商务查询理解的统一序列到结构生成&lt;br/&gt;&lt;br/&gt;阿里巴巴为 AliExpress 搜索提供了一个 LLM 框架，可以在单个输出中处理语言 ID、拼写更正、翻译和查询标记。&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2611.33653&lt;/p&gt;&lt;p&gt;OneQuery: Unified Sequence-to-Structure Generation for Multilingual E-commerce Query Understanding&lt;br/&gt;&lt;br/&gt;Alibaba presents an LLM framework for AliExpress search that handles language ID, spelling correction, translation, and query tagging in a single output.&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2611.33653&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;OneQuery：用于多语言电子商务查询理解的统一序列到结构生成&lt;br/&gt;&lt;br/&gt;阿里巴巴为 AliExpress 搜索提供了一个 LLM 框架，可以在单个输出中处理语言 ID、拼写更正、翻译和查询标记。&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2611.33653&lt;/p&gt;&lt;p&gt;OneQuery: Unified Sequence-to-Structure Generation for Multilingual E-commerce Query Understanding&lt;br/&gt;&lt;br/&gt;Alibaba presents an LLM framework for AliExpress search that handles language ID, spelling correction, translation, and query tagging in a single output.&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2611.33653&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2125844652213583929</guid>
-      <pubDate>Thu, 26 Nov 2026 06:50:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>ConTra：通过前缀生成进行有效上下文检索的训练框架 使用 RL 来训练小型法学硕士，为</title>
-      <link>https://x.com/_reachsumit/status/2125844517475791211</link>
-      <description>&lt;p&gt;ConTra：通过前缀生成进行有效上下文检索的训练框架&lt;br/&gt;&lt;br/&gt;使用 RL 来训练小型法学硕士，为块添加简短的上下文，奖励检索和重新排名质量、事实支持和简洁性。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.34366&lt;br/&gt;👨🏽‍💻 https://github.com/SStan1/ConTra&lt;/p&gt;&lt;p&gt;ConTra: A Training Framework for Effective Contextual Retrieval via Prefix Generation&lt;br/&gt;&lt;br/&gt;Uses RL to train small LLMs that add short context to chunks, rewarding retrieval and reranking quality, factual support, and brevity.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.34366&lt;br/&gt;👨🏽‍💻 https://github.com/SStan1/ConTra&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;ConTra：通过前缀生成进行有效上下文检索的训练框架&lt;br/&gt;&lt;br/&gt;使用 RL 来训练小型法学硕士，为块添加简短的上下文，奖励检索和重新排名质量、事实支持和简洁性。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.34366&lt;br/&gt;👨🏽‍💻 https://github.com/SStan1/ConTra&lt;/p&gt;&lt;p&gt;ConTra: A Training Framework for Effective Contextual Retrieval via Prefix Generation&lt;br/&gt;&lt;br/&gt;Uses RL to train small LLMs that add short context to chunks, rewarding retrieval and reranking quality, factual support, and brevity.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.34366&lt;br/&gt;👨🏽‍💻 https://github.com/SStan1/ConTra&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2125844517475791211</guid>
-      <pubDate>Thu, 26 Nov 2026 06:50:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>代理系统需要多次运行评估：已部署企业 RAG 系统中检索和响应可变性的研究 Adobe 发现</title>
-      <link>https://x.com/_reachsumit/status/2125665528119509415</link>
-      <description>&lt;p&gt;代理系统需要多次运行评估：已部署企业 RAG 系统中检索和响应可变性的研究&lt;br/&gt;&lt;br/&gt;Adobe 发现单次运行测试可以隐藏代理 RAG 中的可靠性问题，重复运行在检索时最常出现分歧。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.31266&lt;/p&gt;&lt;p&gt;Agentic Systems Need Multi-Run Evaluation: A Study of Retrieval and Response Variability in a Deployed Enterprise RAG System&lt;br/&gt;&lt;br/&gt;Adobe finds single-run tests can hide reliability issues in agentic RAG, with repeated runs diverging most often at retrieval.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.31266&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;代理系统需要多次运行评估：已部署企业 RAG 系统中检索和响应可变性的研究&lt;br/&gt;&lt;br/&gt;Adobe 发现单次运行测试可以隐藏代理 RAG 中的可靠性问题，重复运行在检索时最常出现分歧。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.31266&lt;/p&gt;&lt;p&gt;Agentic Systems Need Multi-Run Evaluation: A Study of Retrieval and Response Variability in a Deployed Enterprise RAG System&lt;br/&gt;&lt;br/&gt;Adobe finds single-run tests can hide reliability issues in agentic RAG, with repeated runs diverging most often at retrieval.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.31266&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2125665528119509415</guid>
-      <pubDate>Wed, 25 Nov 2026 18:58:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>ModernELECTRA：用于分类和嵌入的紧凑型编码器的带有边界窗口重建的替换令牌检测 @bio</title>
-      <link>https://x.com/_reachsumit/status/2125665433269535041</link>
-      <description>&lt;p&gt;ModernELECTRA：用于分类和嵌入的紧凑型编码器的带有边界窗口重建的替换令牌检测&lt;br/&gt;&lt;br/&gt;@bioMikeee 等人。向 ELECTRA 添加令牌重建，以构建可分类和嵌入的小型编码器。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.31495&lt;br/&gt;🤗 https://huggingface.co/knowledgator/EdgeCoder-31M&lt;/p&gt;&lt;p&gt;ModernELECTRA: Replaced-Token Detection with Boundary-Window Reconstruction for Compact Encoders that Classify and Embed&lt;br/&gt;&lt;br/&gt;@bioMikeee et al. add token reconstruction to ELECTRA to build small encoders that classify and embed.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.31495&lt;br/&gt;🤗 https://huggingface.co/knowledgator/EdgeCoder-31M&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;ModernELECTRA：用于分类和嵌入的紧凑型编码器的带有边界窗口重建的替换令牌检测&lt;br/&gt;&lt;br/&gt;@bioMikeee 等人。向 ELECTRA 添加令牌重建，以构建可分类和嵌入的小型编码器。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.31495&lt;br/&gt;🤗 https://huggingface.co/knowledgator/EdgeCoder-31M&lt;/p&gt;&lt;p&gt;ModernELECTRA: Replaced-Token Detection with Boundary-Window Reconstruction for Compact Encoders that Classify and Embed&lt;br/&gt;&lt;br/&gt;@bioMikeee et al. add token reconstruction to ELECTRA to build small encoders that classify and embed.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.31495&lt;br/&gt;🤗 https://huggingface.co/knowledgator/EdgeCoder-31M&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2125665433269535041</guid>
-      <pubDate>Wed, 25 Nov 2026 18:58:26 +0000</pubDate>
     </item>
   </channel>
 </rss>
