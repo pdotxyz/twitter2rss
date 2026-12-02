@@ -49,3 +49,4 @@ TheLancet
 bmj_latest
 JAMA_current
 treg_ai
+hackernews
