@@ -6,7 +6,17 @@
     <description>Posts from x.com/turingou</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 02 Dec 2026 18:27:50 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 22:20:07 +0000</lastBuildDate>
+    <item>
+      <title>折合在东京安装一台 Powerwall 只要十几万日元？？一户建真好啊！</title>
+      <link>https://x.com/turingou/status/2128252900266922211</link>
+      <description>&lt;p&gt;折合在东京安装一台 Powerwall 只要十几万日元？？一户建真好啊！&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/teslajapan/status/2128039167749693777"&gt;@teslajapan&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Powerwall 3、東京都 DR補助金の対象に🗼&lt;br/&gt;1台設置なら154万円、2台設置なら298万円の補助金を取得可能に。&lt;br/&gt;&lt;br/&gt;*Powerwall 3は、東京都「令和8年度 家庭における蓄電池導入促進事業」のDR実証対象機器となりました。適用要件や手続等の詳細はお客様ご自身にてご確認いただく必要がございますが、設置を担当したテスラ認定販売施工会社がサポート可能な場合があります。ご希望の場合は、設置相談をお申込みいただき、認定販売施工会社へご相談ください。&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYhLLPxbcAAOs4q.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;折合在东京安装一台 Powerwall 只要十几万日元？？一户建真好啊！&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/teslajapan/status/2128039167749693777"&gt;@teslajapan&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Powerwall 3、東京都 DR補助金の対象に🗼&lt;br/&gt;1台設置なら154万円、2台設置なら298万円の補助金を取得可能に。&lt;br/&gt;&lt;br/&gt;*Powerwall 3は、東京都「令和8年度 家庭における蓄電池導入促進事業」のDR実証対象機器となりました。適用要件や手続等の詳細はお客様ご自身にてご確認いただく必要がございますが、設置を担当したテスラ認定販売施工会社がサポート可能な場合があります。ご希望の場合は、設置相談をお申込みいただき、認定販売施工会社へご相談ください。&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYhLLPxbcAAOs4q.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/turingou/status/2128252900266922211</guid>
+      <pubDate>Wed, 02 Dec 2026 22:20:07 +0000</pubDate>
+    </item>
     <item>
       <title>Github CI 又大规模故障了。。。</title>
       <link>https://x.com/turingou/status/2128194444512084161</link>
@@ -170,20 +180,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYJckLwaEAAa5qb.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/turingou/status/2126363763494568102</guid>
       <pubDate>Fri, 27 Nov 2026 17:13:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>这两天，我已经把我公司改造成了一个基于 wanman 的强化学习反馈循环的组织，简单来讲</title>
-      <link>https://x.com/turingou/status/2126359145523876342</link>
-      <description>&lt;p&gt;这两天，我已经把我公司改造成了一个基于 wanman 的强化学习反馈循环的组织，简单来讲，他会去发动探索者，寻找现实当中存在的各种需求，然后建立关系和销售渠道，在灵感库当中寻找点子，并且实际做出产品。我要做的唯一事情，就是在 agent 当中批准，Agent 会给我发一封邮件，然后我打开公司的网站，用 Passkey 登录批准。&lt;br/&gt;&lt;br/&gt;批准完之后，从网站的服务端密钥、iOS/Android 应用创建、构建、测试与生产环境部署、CI/CD，直到自动化提交内部外部 TestFlight 和正式商店审核，全部流程都是自动化的。&lt;br/&gt;&lt;br/&gt;一个全新的 App，从年初需要一到两周不断在聊天中研发，到一个月份前的一天研发，到现在 30 分钟之内就可以完成所有工作！图中就是我新做的一个 App，用来通过一个垂直的个人助理，管理我云端 Agent 环境中所有的浏览器，确保他们可以同步所有的登录状态，使用我的出口 IP，并且能够在我的观察下自动化操作。&lt;br/&gt;&lt;br/&gt;借助于这套全自动工作体系，我相信在明年我应该可以成功发布远不止 300 个应用和网站。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYJYXdGbgAAtIWX.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYJYXdMbIAAXDFP.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYJYXdQaYAA3PkI.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;这两天，我已经把我公司改造成了一个基于 wanman 的强化学习反馈循环的组织，简单来讲，他会去发动探索者，寻找现实当中存在的各种需求，然后建立关系和销售渠道，在灵感库当中寻找点子，并且实际做出产品。我要做的唯一事情，就是在 agent 当中批准，Agent 会给我发一封邮件，然后我打开公司的网站，用 Passkey 登录批准。&lt;br/&gt;&lt;br/&gt;批准完之后，从网站的服务端密钥、iOS/Android 应用创建、构建、测试与生产环境部署、CI/CD，直到自动化提交内部外部 TestFlight 和正式商店审核，全部流程都是自动化的。&lt;br/&gt;&lt;br/&gt;一个全新的 App，从年初需要一到两周不断在聊天中研发，到一个月份前的一天研发，到现在 30 分钟之内就可以完成所有工作！图中就是我新做的一个 App，用来通过一个垂直的个人助理，管理我云端 Agent 环境中所有的浏览器，确保他们可以同步所有的登录状态，使用我的出口 IP，并且能够在我的观察下自动化操作。&lt;br/&gt;&lt;br/&gt;借助于这套全自动工作体系，我相信在明年我应该可以成功发布远不止 300 个应用和网站。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYJYXdGbgAAtIWX.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYJYXdMbIAAXDFP.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYJYXdQaYAA3PkI.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/turingou/status/2126359145523876342</guid>
-      <pubDate>Fri, 27 Nov 2026 16:55:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
