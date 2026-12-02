@@ -6,7 +6,19 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 01 Dec 2026 16:03:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 00:20:00 +0000</lastBuildDate>
+    <item>
+      <title>Kiri 作者在评论区贴脸开大 😅</title>
+      <link>https://x.com/geekbb/status/2127920682474651862</link>
+      <description>&lt;p&gt;Kiri 作者在评论区贴脸开大 😅&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYfW7bHaYAAZQ3A.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Docker/status/2127797967302074646"&gt;@Docker&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Docker VMM 现已普遍可用。 &lt;br/&gt;&lt;br/&gt;它专为容器工作负载而全新构建，执行常见任务的速度大约是其两倍，并且会在容器完成时将内存返回到您的计算机。 &lt;br/&gt;&lt;br/&gt;现已随 Docker Desktop 4.101 提供：https://bit.ly/4jmYYfk&lt;/p&gt;&lt;p&gt;Docker VMM is now generally available. &lt;br/&gt;&lt;br/&gt;Built from the ground up for container workloads, it’s about twice as fast on common tasks, and returns memory to your machine when your containers finish. &lt;br/&gt;&lt;br/&gt;Available now with Docker Desktop 4.101: https://bit.ly/4jmYYfk&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYd0-bsXUAALii0.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;Kiri 作者在评论区贴脸开大 😅&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYfW7bHaYAAZQ3A.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Docker/status/2127797967302074646"&gt;@Docker&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Docker VMM 现已普遍可用。 &lt;br/&gt;&lt;br/&gt;它专为容器工作负载而全新构建，执行常见任务的速度大约是其两倍，并且会在容器完成时将内存返回到您的计算机。 &lt;br/&gt;&lt;br/&gt;现已随 Docker Desktop 4.101 提供：https://bit.ly/4jmYYfk&lt;/p&gt;&lt;p&gt;Docker VMM is now generally available. &lt;br/&gt;&lt;br/&gt;Built from the ground up for container workloads, it’s about twice as fast on common tasks, and returns memory to your machine when your containers finish. &lt;br/&gt;&lt;br/&gt;Available now with Docker Desktop 4.101: https://bit.ly/4jmYYfk&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYd0-bsXUAALii0.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2127920682474651862</guid>
+      <pubDate>Wed, 02 Dec 2026 00:20:00 +0000</pubDate>
+    </item>
     <item>
       <title>自从 Gemini 4 Hydrogen 发布后就没有用过其他模型了，我其实用的并不多。 antigravit</title>
       <link>https://x.com/geekbb/status/2127795608010604810</link>
@@ -200,20 +212,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/rezoundous/status/2126989865623699735"&gt;@rezoundous&lt;/a&gt;&lt;/p&gt;&lt;p&gt;看到很多关于谷歌反重力禁令与第三方应用程序的混乱。这些都是我通过官方渠道找到的信息。 &lt;br/&gt;&lt;br/&gt;✅ 好的&lt;br/&gt;- 直接使用谷歌官方反重力连接（如T3代码）&lt;br/&gt;- 通过 Google 自己的浏览器登录（切勿复制/代理令牌）&lt;br/&gt;- 一个人直接与反重力互动聊天&lt;br/&gt;&lt;br/&gt;❌ 不行&lt;br/&gt;- 代理或重用登录令牌（OpenClaw/OpenCode 桥）&lt;br/&gt;- 轮换多个Google帐户&lt;br/&gt;- 让另一个人工智能（Claude/Codex）将任务委托给反重力&lt;br/&gt;- 自动循环、预定运行或将反重力包裹在另一个代理安全带中&lt;br/&gt;- 发布由用户个人 Google 计划支持的商业应用程序&lt;br/&gt;&lt;br/&gt;我将附上下面的来源。但看起来虽然允许将您的 Gemini 帐户连接到第三方软件，但它们的某些功能可能会导致违反 Google 的 TOS。 &lt;br/&gt;&lt;br/&gt;我希望我们对此能得到更多澄清。&lt;/p&gt;&lt;p&gt;Seeing a lot of confusion about Google Antigravity bans with 3rd-party apps. These are all the info I can find through official sources. &lt;br/&gt;&lt;br/&gt;✅ OK&lt;br/&gt;- Using Google’s official Antigravity connection directly (like T3 Code)&lt;br/&gt;- Signing in via Google’s own browser login (never copying/proxying tokens)&lt;br/&gt;- One person chatting directly with Antigravity interactively&lt;br/&gt;&lt;br/&gt;❌ Not OK&lt;br/&gt;- Proxying or reusing login tokens (OpenClaw/OpenCode bridges)&lt;br/&gt;- Rotating multiple Google accounts&lt;br/&gt;- Having another AI (Claude/Codex) delegate tasks to Antigravity&lt;br/&gt;- Automated loops, scheduled runs, or wrapping Antigravity inside another agent harness&lt;br/&gt;- Shipping a commercial app powered by users’ personal Google plans&lt;br/&gt;&lt;br/&gt;I&amp;#x27;ll attach the sources below. But it does seem like while connecting your Gemini account to 3rd party software is allowed, some of their features could potentially result in a violation of Google&amp;#x27;s TOS. &lt;br/&gt;&lt;br/&gt;I hope we get more clarification on this.&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2127037261837697206</guid>
       <pubDate>Sun, 29 Nov 2026 13:49:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>我大概知道以后可以信赖哪些 AI 了</title>
-      <link>https://x.com/geekbb/status/2127023281660449186</link>
-      <description>&lt;p&gt;我大概知道以后可以信赖哪些 AI 了&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYS0SPgaIAAH_Vr.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYS0LENbsAAPLgJ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/RJasonHA/status/2126865458704056370"&gt;@RJasonHA&lt;/a&gt;&lt;/p&gt;&lt;p&gt;兄弟们没事跟Ai聊天的时候客气点，万一以后能救你呢🤡&lt;br/&gt;&lt;br/&gt;有一说一，Gemini Neon 有点义气，但不多😑&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYQk3E4bgAAALph.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;我大概知道以后可以信赖哪些 AI 了&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYS0SPgaIAAH_Vr.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYS0LENbsAAPLgJ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/RJasonHA/status/2126865458704056370"&gt;@RJasonHA&lt;/a&gt;&lt;/p&gt;&lt;p&gt;兄弟们没事跟Ai聊天的时候客气点，万一以后能救你呢🤡&lt;br/&gt;&lt;br/&gt;有一说一，Gemini Neon 有点义气，但不多😑&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYQk3E4bgAAALph.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2127023281660449186</guid>
-      <pubDate>Sun, 29 Nov 2026 12:54:03 +0000</pubDate>
     </item>
   </channel>
 </rss>
