@@ -6,7 +6,15 @@
     <description>Posts from x.com/BusinessInsider</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 02 Dec 2026 19:38:29 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 20:12:14 +0000</lastBuildDate>
+    <item>
+      <title>据一位知情人士透露，Dyna Robotics 正在洽谈融资 3 亿美元，估值为 30 亿美元。 http</title>
+      <link>https://x.com/BusinessInsider/status/2128220717401473070</link>
+      <description>&lt;p&gt;据一位知情人士透露，Dyna Robotics 正在洽谈融资 3 亿美元，估值为 30 亿美元。 https://bit.ly/3XK4W2u&lt;/p&gt;&lt;p&gt;Dyna Robotics is in talks to raise $300 million at a $3 billion valuation, according to a person familiar with the deal. https://bit.ly/3XK4W2u&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;据一位知情人士透露，Dyna Robotics 正在洽谈融资 3 亿美元，估值为 30 亿美元。 https://bit.ly/3XK4W2u&lt;/p&gt;&lt;p&gt;Dyna Robotics is in talks to raise $300 million at a $3 billion valuation, according to a person familiar with the deal. https://bit.ly/3XK4W2u&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/BusinessInsider/status/2128220717401473070</guid>
+      <pubDate>Wed, 02 Dec 2026 20:12:14 +0000</pubDate>
+    </item>
     <item>
       <title>当因为没有餐桌而没有家庭聚餐时，我感觉自己像个坏妈妈。 https://bit.ly/3V6XoGp</title>
       <link>https://x.com/BusinessInsider/status/2128212226800558257</link>
@@ -160,14 +168,6 @@
       <content:encoded>&lt;p&gt;广告市场有了新的增长引擎：AI https://bit.ly/48PjGQ7&lt;/p&gt;&lt;p&gt;The ad market has a new growth engine: AI https://bit.ly/48PjGQ7&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/BusinessInsider/status/2128112558930301247</guid>
       <pubDate>Wed, 02 Dec 2026 13:02:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>这家丹麦啤酒制造商基于一项为期 2.5 年的研究项目创建了一个新的营销系统，该项目使</title>
-      <link>https://x.com/BusinessInsider/status/2128111276282851777</link>
-      <description>&lt;p&gt;这家丹麦啤酒制造商基于一项为期 2.5 年的研究项目创建了一个新的营销系统，该项目使用眼球追踪数据来衡量广告参与度。 https://bit.ly/3XF4ClC&lt;/p&gt;&lt;p&gt;The Danish brewer created a new marketing system based on a 2.5-year research project that used eye-tracking data to measure ad engagement. https://bit.ly/3XF4ClC&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;这家丹麦啤酒制造商基于一项为期 2.5 年的研究项目创建了一个新的营销系统，该项目使用眼球追踪数据来衡量广告参与度。 https://bit.ly/3XF4ClC&lt;/p&gt;&lt;p&gt;The Danish brewer created a new marketing system based on a 2.5-year research project that used eye-tracking data to measure ad engagement. https://bit.ly/3XF4ClC&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/BusinessInsider/status/2128111276282851777</guid>
-      <pubDate>Wed, 02 Dec 2026 12:57:21 +0000</pubDate>
     </item>
   </channel>
 </rss>
