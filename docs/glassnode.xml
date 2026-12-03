@@ -6,7 +6,17 @@
     <description>Posts from x.com/glassnode</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 03 Dec 2026 15:09:47 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 19:46:45 +0000</lastBuildDate>
+    <item>
+      <title>鲸鱼正在用硬币淹没交易所。 过去 24 小时是 2023 年以来交易所 BTC 鲸鱼存款最多的日</title>
+      <link>https://x.com/glassnode/status/2128576693837394002</link>
+      <description>&lt;p&gt;鲸鱼正在用硬币淹没交易所。&lt;br/&gt;&lt;br/&gt;过去 24 小时是 2023 年以来交易所 BTC 鲸鱼存款最多的日子。&lt;br/&gt;&lt;br/&gt;当今天早些时候价格反弹时，另一波存款涌入交易所。随后比特币再次走低。&lt;/p&gt;&lt;p&gt;Whales are flooding exchanges with coins.&lt;br/&gt;&lt;br/&gt;The last 24 hours rank among the biggest days of $BTC whale deposits to exchanges since 2023.&lt;br/&gt;&lt;br/&gt;When price bounced earlier today, another wave of deposits hit exchanges. BTC then moved lower again.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYo4ZhSW4AA1aTv.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;鲸鱼正在用硬币淹没交易所。&lt;br/&gt;&lt;br/&gt;过去 24 小时是 2023 年以来交易所 BTC 鲸鱼存款最多的日子。&lt;br/&gt;&lt;br/&gt;当今天早些时候价格反弹时，另一波存款涌入交易所。随后比特币再次走低。&lt;/p&gt;&lt;p&gt;Whales are flooding exchanges with coins.&lt;br/&gt;&lt;br/&gt;The last 24 hours rank among the biggest days of $BTC whale deposits to exchanges since 2023.&lt;br/&gt;&lt;br/&gt;When price bounced earlier today, another wave of deposits hit exchanges. BTC then moved lower again.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYo4ZhSW4AA1aTv.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/glassnode/status/2128576693837394002</guid>
+      <pubDate>Thu, 03 Dec 2026 19:46:45 +0000</pubDate>
+    </item>
     <item>
       <title>大额比特币：今日本地买单已成交。 今天早上，55,000 美元和 53,000 美元的买入墙被取</title>
       <link>https://x.com/glassnode/status/2128506993048539190</link>
@@ -200,16 +210,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYDqtJwW4AAeTN-.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/n3ocortex/status/2125957673145491540</guid>
       <pubDate>Thu, 26 Nov 2026 14:19:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>人工智能实验室破解公钥密码学的传言使比特币：本机密钥暴露成为焦点。 712 万个 BTC </title>
-      <link>https://x.com/glassnode/status/2125957872651743288</link>
-      <description>&lt;p&gt;人工智能实验室破解公钥密码学的传言使比特币：本机密钥暴露成为焦点。&lt;br/&gt;&lt;br/&gt;712 万个 BTC 现在存放在其公钥已在链上可见的地址上。&lt;br/&gt;&lt;br/&gt;余额处于历史新高，自 2023 年底以来几乎不间断地与价格一起攀升。&lt;/p&gt;&lt;p&gt;Rumors of AI labs cracking public-key cryptography have put bitcoin:native key exposure in focus.&lt;br/&gt;&lt;br/&gt;7.12M BTC now rests on addresses whose public keys are already visible on-chain.&lt;br/&gt;&lt;br/&gt;The balance sits at a record high, climbing almost uninterrupted since late 2023 alongside price.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYDolKhXMAANxq4.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;人工智能实验室破解公钥密码学的传言使比特币：本机密钥暴露成为焦点。&lt;br/&gt;&lt;br/&gt;712 万个 BTC 现在存放在其公钥已在链上可见的地址上。&lt;br/&gt;&lt;br/&gt;余额处于历史新高，自 2023 年底以来几乎不间断地与价格一起攀升。&lt;/p&gt;&lt;p&gt;Rumors of AI labs cracking public-key cryptography have put bitcoin:native key exposure in focus.&lt;br/&gt;&lt;br/&gt;7.12M BTC now rests on addresses whose public keys are already visible on-chain.&lt;br/&gt;&lt;br/&gt;The balance sits at a record high, climbing almost uninterrupted since late 2023 alongside price.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYDolKhXMAANxq4.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/glassnode/status/2125957872651743288</guid>
-      <pubDate>Thu, 26 Nov 2026 14:20:29 +0000</pubDate>
     </item>
   </channel>
 </rss>
