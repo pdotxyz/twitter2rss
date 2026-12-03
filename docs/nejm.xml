@@ -6,7 +6,17 @@
     <description>Posts from x.com/nejm</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 03 Dec 2026 14:00:24 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 15:00:29 +0000</lastBuildDate>
+    <item>
+      <title>一项新的互动功能描述了一名 77 岁的男性，他向急诊室报告了 2 周的劳力性进行性呼吸</title>
+      <link>https://x.com/NEJM/status/2128504651930628192</link>
+      <description>&lt;p&gt;一项新的互动功能描述了一名 77 岁的男性，他向急诊室报告了 2 周的劳力性进行性呼吸困难、平躺困难、干咳和疲劳病史。测试您的诊断和治疗技能：https://nej.md/4jnKmwe&lt;/p&gt;&lt;p&gt;A new interactive feature describes a 77-year-old man who presented to the ED with a 2-week history of progressive dyspnea on exertion, difficulty lying flat, nonproductive cough, and fatigue. Test your diagnostic and therapeutic skills: https://nej.md/4jnKmwe&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYn3s4lWgAAVJDA.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;一项新的互动功能描述了一名 77 岁的男性，他向急诊室报告了 2 周的劳力性进行性呼吸困难、平躺困难、干咳和疲劳病史。测试您的诊断和治疗技能：https://nej.md/4jnKmwe&lt;/p&gt;&lt;p&gt;A new interactive feature describes a 77-year-old man who presented to the ED with a 2-week history of progressive dyspnea on exertion, difficulty lying flat, nonproductive cough, and fatigue. Test your diagnostic and therapeutic skills: https://nej.md/4jnKmwe&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYn3s4lWgAAVJDA.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/NEJM/status/2128504651930628192</guid>
+      <pubDate>Thu, 03 Dec 2026 15:00:29 +0000</pubDate>
+    </item>
     <item>
       <title>2026 年 12 月 3 日发行的 NEJM 新增内容： 心脏骤停期间的院前生命支持（OnScene 研</title>
       <link>https://x.com/NEJM/status/2128489530395083256</link>
@@ -186,16 +196,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYeMCmzXMAAKtC7.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/NEJM/status/2127823328584888617</guid>
       <pubDate>Tue, 01 Dec 2026 17:53:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>Images in Clinical Medicine: Acute Inflammatory Edema https://nej.md/4fLKIvo #De</title>
-      <link>https://x.com/NEJM/status/2127810052224373155</link>
-      <description>&lt;p&gt;Images in Clinical Medicine: Acute Inflammatory Edema https://nej.md/4fLKIvo &lt;br/&gt;&lt;br/&gt;#Dermatology #EmergencyMedicine&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYd_9tFXEAA4DU3.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Images in Clinical Medicine: Acute Inflammatory Edema https://nej.md/4fLKIvo &lt;br/&gt;&lt;br/&gt;#Dermatology #EmergencyMedicine&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYd_9tFXEAA4DU3.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/NEJM/status/2127810052224373155</guid>
-      <pubDate>Tue, 01 Dec 2026 17:00:23 +0000</pubDate>
     </item>
   </channel>
 </rss>
