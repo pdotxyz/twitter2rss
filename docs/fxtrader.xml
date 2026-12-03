@@ -6,7 +6,43 @@
     <description>Posts from x.com/fxtrader</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 03 Dec 2026 14:07:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 15:56:17 +0000</lastBuildDate>
+    <item>
+      <title>《DeepSeek AI 系统性风险管理政策摘要》： 一、深度求索坚持开源权重路线，不将开放</title>
+      <link>https://x.com/fxtrader/status/2128518694871749032</link>
+      <description>&lt;p&gt;《DeepSeek AI 系统性风险管理政策摘要》：&lt;br/&gt;一、深度求索坚持开源权重路线，不将开放本身视为风险。&lt;br/&gt;二、建立一套针对前沿AI模型的全生命周期风险管理制度，重点解决模型能力增强后可能带来的网络攻击、生物化学滥用、恶意操纵以及AI自主行为失控等问题。&lt;br/&gt;三、 关于失控问题，关注模型是否：抵抗人类对其目标的修改；通过欺骗隐藏自身行为；自主创建或改进其他AI系统；在人类无法可靠干预的情况下持续行动。&lt;br/&gt;四、开始正式采用前沿AI实验室的风险分级治理模式。将模型分为L1、L2、L3三个风险等级：L1低于现有开源最强模型；L2达到开源最强水平；L3达到前沿模型水平。L3必须进行红线分析，原则上不得开放模型权重，除非能够证明剩余风险与安全红线之间存在充分的安全裕度，并记录相关证据和推理。L2及以上模型的开源权重发布必须获得人工智能科技伦理委员会批准。&lt;br/&gt;五、DeepSeek承认，开源模型被下载后，用户可以绕过服务端安全护栏。&lt;br/&gt;六、设计三层安全机制——1.模型内生安全：通过预训练数据过滤、监督微调、强化学习等方式，让模型本身具备安全行为倾向。2.外部安全护栏：在DeepSeek运营的网页及API服务中增加额外的安全检测和过滤。网络安保：3.保护模型权重、训练数据、评测结果、红队测试发现、安全分类器及内部工具，防止未授权访问和泄漏。&lt;br/&gt;七、已经设立人工智能科技伦理委员会，至少由7人组成。负责评测的团队必须与负责发布的团队相互独立。如果评测结果不达标，必须推迟发布并进行调整。对于L2及以上模型的开源权重发布，委员会必须批准。&lt;br/&gt;八、AI自主智能体（Agent）已经成为风险管理重点。不再只评估模型能否回答问题，而是将代码执行、浏览器访问、工具调用、多轮任务及长期自主行动纳入测试。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoAvF7aEAAFOJd.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoAv9CbkAAsNed.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoAxW_bEAA7RqX.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoAyaubkAEQ-Pb.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoAzLPbcAArgip.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoA0VxbUAA1ZrD.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoA1n-aoAAIMRJ.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoA2jIaQAA2sde.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoA3aka8AAbrvI.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoA4eAacAAYmEf.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoA50va0AACtC6.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoA65daIAA8vde.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoA77vbMAAx4jo.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoA83_aIAAyoQu.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;《DeepSeek AI 系统性风险管理政策摘要》：&lt;br/&gt;一、深度求索坚持开源权重路线，不将开放本身视为风险。&lt;br/&gt;二、建立一套针对前沿AI模型的全生命周期风险管理制度，重点解决模型能力增强后可能带来的网络攻击、生物化学滥用、恶意操纵以及AI自主行为失控等问题。&lt;br/&gt;三、 关于失控问题，关注模型是否：抵抗人类对其目标的修改；通过欺骗隐藏自身行为；自主创建或改进其他AI系统；在人类无法可靠干预的情况下持续行动。&lt;br/&gt;四、开始正式采用前沿AI实验室的风险分级治理模式。将模型分为L1、L2、L3三个风险等级：L1低于现有开源最强模型；L2达到开源最强水平；L3达到前沿模型水平。L3必须进行红线分析，原则上不得开放模型权重，除非能够证明剩余风险与安全红线之间存在充分的安全裕度，并记录相关证据和推理。L2及以上模型的开源权重发布必须获得人工智能科技伦理委员会批准。&lt;br/&gt;五、DeepSeek承认，开源模型被下载后，用户可以绕过服务端安全护栏。&lt;br/&gt;六、设计三层安全机制——1.模型内生安全：通过预训练数据过滤、监督微调、强化学习等方式，让模型本身具备安全行为倾向。2.外部安全护栏：在DeepSeek运营的网页及API服务中增加额外的安全检测和过滤。网络安保：3.保护模型权重、训练数据、评测结果、红队测试发现、安全分类器及内部工具，防止未授权访问和泄漏。&lt;br/&gt;七、已经设立人工智能科技伦理委员会，至少由7人组成。负责评测的团队必须与负责发布的团队相互独立。如果评测结果不达标，必须推迟发布并进行调整。对于L2及以上模型的开源权重发布，委员会必须批准。&lt;br/&gt;八、AI自主智能体（Agent）已经成为风险管理重点。不再只评估模型能否回答问题，而是将代码执行、浏览器访问、工具调用、多轮任务及长期自主行动纳入测试。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoAvF7aEAAFOJd.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoAv9CbkAAsNed.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoAxW_bEAA7RqX.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoAyaubkAEQ-Pb.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoAzLPbcAArgip.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoA0VxbUAA1ZrD.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoA1n-aoAAIMRJ.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoA2jIaQAA2sde.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoA3aka8AAbrvI.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoA4eAacAAYmEf.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoA50va0AACtC6.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoA65daIAA8vde.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoA77vbMAAx4jo.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoA83_aIAAyoQu.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fxtrader/status/2128518694871749032</guid>
+      <pubDate>Thu, 03 Dec 2026 15:56:17 +0000</pubDate>
+    </item>
     <item>
       <title>#行情 Quantum X Labs $QXL 美股盘前大涨270%。公司声称在IBM真实量子处理器上完成了</title>
       <link>https://x.com/fxtrader/status/2128491192723898675</link>
@@ -148,26 +184,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/fxtrader/status/2127978816543006967"&gt;@fxtrader&lt;/a&gt;&lt;/p&gt;&lt;p&gt;黄仁勋12小时听证会的核心问题（整理自各参会议员事后口述）&lt;br/&gt;一、关于黄乐（Alice Huang）问题：&lt;br/&gt;黄仁勋承认与其有多次性关系，并表示他向公司隐瞒了这件事。否认知道黄乐的丈夫是康伟，称从未见过此人，也不知道她有丈夫。（民主党众议员Ro Khanna议员对此表示难以置信）&lt;br/&gt;&lt;br/&gt;黄仁勋承认多次把手机和电脑留在与黄乐同一房间无人看管的情况下，但声称不相信她从中获取了敏感信息，也不认为自己与她的对话会损害美国国家安全。&lt;br/&gt;&lt;br/&gt;对Megaspeed是否将芯片转运至中国、自己对相关情况的知情程度等问题，大量回答“不知道/不记得”。&lt;br/&gt;&lt;br/&gt;不知道是否有Blackwell等先进芯片流入中国，并否认自己、英伟达或董事会知情。（John Moolenaar称他对中国共产党和中国国家安全法律“非常天真”，把自己置于可能被勒索的境地，并认为他关于Megaspeed的说法不可信）&lt;br/&gt;&lt;br/&gt;二、关于特朗普政府与白宫相关问题&lt;br/&gt;黄仁勋确认副总统万斯曾亲自致电英伟达董事会，推动他复职。&lt;br/&gt;&lt;br/&gt;关于向特朗普白宫宴会厅项目的捐款，黄仁勋表示不是特朗普本人直接要求，而是“白宫有人”提出，且时间点正好是政府审查芯片出口政策期间。坚称两者无关，并称捐款是因为“热爱美国”。（议员Gregory Meeks等人认为这存在“利益冲突或偏袒的外观”）。&lt;br/&gt;&lt;br/&gt;黄仁勋承认与特朗普有定期互动，但称不是朋友；还承认删除了一些与特朗普的消息，但表示以后会保留。&lt;br/&gt;&lt;br/&gt;否认感觉特朗普或其他内阁成员以股东身份与他沟通。&lt;br/&gt;&lt;br/&gt;三、其他&lt;br/&gt;黄仁勋将部分责任推给英伟达首席法律顾问Tim Teter（明天问询重点之一）。&lt;br/&gt;&lt;br/&gt;黄仁勋重申支持出口管制，但也表示如果美国法律允许，他愿意向中国出售Blackwell芯片。&lt;br/&gt;&lt;br/&gt;英伟达事后声明表示黄仁勋出席是公司对透明度和与政府开放沟通的承诺，并将继续合作（包括与明年新国会）。&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYgY3MMaAAALVbz.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYgZPZEaMAAx3-c.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYgZTGEaEAAXZZw.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYgZYKnagAAzVZf.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYgZcDLbAAAvScs.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fxtrader/status/2128125330154209413</guid>
       <pubDate>Wed, 02 Dec 2026 13:53:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>由于美国新的限制措施威胁到腾讯、阿里巴巴和字节跳动的算力来源，三巨头正在将2027年</title>
-      <link>https://x.com/fxtrader/status/2128067965056905711</link>
-      <description>&lt;p&gt;由于美国新的限制措施威胁到腾讯、阿里巴巴和字节跳动的算力来源，三巨头正在将2027年用于英伟达的部分预算转向国内替代方案。&lt;br/&gt;&lt;br/&gt;路透社引述消息人士称，腾讯正考虑将高达一半的英伟达芯片及相关硬件租赁和采购预算转移到国内供应商。如果腾讯完全失去英伟达芯片的供应，大部分支出也将转向国内市场。腾讯可能会加大对燧原科技的投资。预计华为将在2027年继续保持腾讯最大国内芯片供应商的地位。&lt;br/&gt;&lt;br/&gt;字节跳动计划增加对自主研发AI芯片的投入，同时继续从长期供应商华为和寒武纪采购芯片。&lt;br/&gt;&lt;br/&gt;目前各公司仍在等待美国如何执行新规的消息，因此尚未确切判断重新分配多少支出。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYhp7TabgAArFGt.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;由于美国新的限制措施威胁到腾讯、阿里巴巴和字节跳动的算力来源，三巨头正在将2027年用于英伟达的部分预算转向国内替代方案。&lt;br/&gt;&lt;br/&gt;路透社引述消息人士称，腾讯正考虑将高达一半的英伟达芯片及相关硬件租赁和采购预算转移到国内供应商。如果腾讯完全失去英伟达芯片的供应，大部分支出也将转向国内市场。腾讯可能会加大对燧原科技的投资。预计华为将在2027年继续保持腾讯最大国内芯片供应商的地位。&lt;br/&gt;&lt;br/&gt;字节跳动计划增加对自主研发AI芯片的投入，同时继续从长期供应商华为和寒武纪采购芯片。&lt;br/&gt;&lt;br/&gt;目前各公司仍在等待美国如何执行新规的消息，因此尚未确切判断重新分配多少支出。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYhp7TabgAArFGt.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fxtrader/status/2128067965056905711</guid>
-      <pubDate>Wed, 02 Dec 2026 10:05:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>赛力斯今日公布产销快报显示，11月销售汽车27017辆，同比下降53.51%。此前10月销量为2</title>
-      <link>https://x.com/fxtrader/status/2128057945313468521</link>
-      <description>&lt;p&gt;赛力斯今日公布产销快报显示，11月销售汽车27017辆，同比下降53.51%。此前10月销量为27037辆，同比下降50.29%。&lt;br/&gt;&lt;br/&gt;10月和11月合计卖出5.41万辆车，不及去年11月一个月的5.81万辆。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYhgO_obEAAYNWy.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;赛力斯今日公布产销快报显示，11月销售汽车27017辆，同比下降53.51%。此前10月销量为27037辆，同比下降50.29%。&lt;br/&gt;&lt;br/&gt;10月和11月合计卖出5.41万辆车，不及去年11月一个月的5.81万辆。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYhgO_obEAAYNWy.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fxtrader/status/2128057945313468521</guid>
-      <pubDate>Wed, 02 Dec 2026 09:25:26 +0000</pubDate>
     </item>
   </channel>
 </rss>
