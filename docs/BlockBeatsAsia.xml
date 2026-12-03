@@ -6,7 +6,27 @@
     <description>Posts from x.com/BlockBeatsAsia</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 03 Dec 2026 10:00:13 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 12:00:02 +0000</lastBuildDate>
+    <item>
+      <title>有必要再转发一次今天的这段视频。 马斯克说「你的比特币是安全的（暂时）」，那么这</title>
+      <link>https://x.com/BlockBeatsAsia/status/2128459239404556346</link>
+      <description>&lt;p&gt;有必要再转发一次今天的这段视频。&lt;br/&gt;&lt;br/&gt;马斯克说「你的比特币是安全的（暂时）」，那么这个「暂时」究竟还有多久？&lt;br/&gt;&lt;br/&gt;@MARA 基金会负责人 Isabel Foxen Duke 与 @FireblocksHQ 研究副总裁 Michael Gutkin 在采访中讨论了几个关键问题：&lt;br/&gt;&lt;br/&gt;- 量子计算距离真正威胁比特币还有多远？&lt;br/&gt;- 比特币现有的抗量子技术方案进展如何？&lt;br/&gt;- 中本聪沉睡多年的比特币是否应该被冻结？&lt;br/&gt;- 抗量子升级会不会引发比特币社区分叉？&lt;br/&gt;- Anthropic 的密码学研究究竟意味着什么？&lt;br/&gt;&lt;br/&gt;截至目前，仍没有公开证据表明比特币的签名算法已被攻破。但技术升级、资产迁移与社区共识，都需要时间。&lt;br/&gt;&lt;br/&gt;与其在各种「谜语人」式的消息中反复恐慌，不如花 3 分钟听听真正研究比特币抗量子技术的人怎么说。👇&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/BlockBeatsAsia/status/2128377418125803677"&gt;@BlockBeatsAsia&lt;/a&gt;&lt;/p&gt;&lt;p&gt;马斯克 @elonmusk 最新回应：「你的比特币是安全的（暂时）。😂」&lt;br/&gt;&lt;br/&gt;就在今天早些时候，马斯克还转发了美国国家安全局（NSA）关于加速向后量子密码标准迁移的通告，并警告称，旧有加密协议已不再安全。&lt;br/&gt;&lt;br/&gt;那么，量子计算究竟距离威胁比特币还有多远？如果有一天比特币的签名算法被破解，中本聪沉睡多年的比特币又该怎么办？&lt;br/&gt;&lt;br/&gt;12 月 2 日，@MARA 基金会负责人 Isabel Foxen Duke 与数字资产基础设施巨头 @FireblocksHQ 研究副总裁 Michael Gutkin 在接受 The Block 采访时，深入讨论了比特币的抗量子之路。&lt;br/&gt;&lt;br/&gt;几个值得关注的核心观点：&lt;br/&gt;&lt;br/&gt;· 抗量子方案已经出现。 Fireblocks 发布了一种无需软分叉的抗量子交易优化方案，将此前约 60 美元的交易成本降至约 3 美元，并通过 MARA 的私有交易通道 Slipstream 完成主网测试，但目前仍处于研究阶段。&lt;br/&gt;&lt;br/&gt;· 中本聪的比特币怎么办？ 即使比特币完成抗量子升级，那些长期休眠、无人主动迁移的 BTC 仍可能面临风险。是否应该锁定或冻结这些资产？BIP-361 提案涉及的相关讨论，可能引发新一轮社区治理及分叉争议。&lt;br/&gt;&lt;br/&gt;· 留给比特币的时间有多少？ 比特币此前的 SegWit 和 Taproot 升级分别经历了约两年和四年。而比协议升级更耗时的，可能是全球用户将资产迁移至新的抗量子地址。&lt;br/&gt;&lt;br/&gt;· Anthropic 的研究意味着什么？ 此次 AI 发现的量子算法针对的是后量子密码标准所使用的格密码，目前远不具备实际攻击能力，与比特币现有的椭圆曲线签名算法并非一回事。&lt;br/&gt;&lt;br/&gt;目前没有证据表明比特币的签名算法已被攻破。但抗量子升级不仅是一道技术难题，更是一场涉及资产所有权、社区共识和全球用户迁移的治理考验。&lt;br/&gt;&lt;br/&gt;马斯克这句话里，最值得关注的或许不是「安全」，而是括号里的「暂时」。&lt;br/&gt;&lt;br/&gt;以下为两位嘉宾关于比特币量子安全问题的 3 分钟访谈精华。&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2128377145806508032/img/9YproQLtKG-9A243.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;有必要再转发一次今天的这段视频。&lt;br/&gt;&lt;br/&gt;马斯克说「你的比特币是安全的（暂时）」，那么这个「暂时」究竟还有多久？&lt;br/&gt;&lt;br/&gt;@MARA 基金会负责人 Isabel Foxen Duke 与 @FireblocksHQ 研究副总裁 Michael Gutkin 在采访中讨论了几个关键问题：&lt;br/&gt;&lt;br/&gt;- 量子计算距离真正威胁比特币还有多远？&lt;br/&gt;- 比特币现有的抗量子技术方案进展如何？&lt;br/&gt;- 中本聪沉睡多年的比特币是否应该被冻结？&lt;br/&gt;- 抗量子升级会不会引发比特币社区分叉？&lt;br/&gt;- Anthropic 的密码学研究究竟意味着什么？&lt;br/&gt;&lt;br/&gt;截至目前，仍没有公开证据表明比特币的签名算法已被攻破。但技术升级、资产迁移与社区共识，都需要时间。&lt;br/&gt;&lt;br/&gt;与其在各种「谜语人」式的消息中反复恐慌，不如花 3 分钟听听真正研究比特币抗量子技术的人怎么说。👇&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/BlockBeatsAsia/status/2128377418125803677"&gt;@BlockBeatsAsia&lt;/a&gt;&lt;/p&gt;&lt;p&gt;马斯克 @elonmusk 最新回应：「你的比特币是安全的（暂时）。😂」&lt;br/&gt;&lt;br/&gt;就在今天早些时候，马斯克还转发了美国国家安全局（NSA）关于加速向后量子密码标准迁移的通告，并警告称，旧有加密协议已不再安全。&lt;br/&gt;&lt;br/&gt;那么，量子计算究竟距离威胁比特币还有多远？如果有一天比特币的签名算法被破解，中本聪沉睡多年的比特币又该怎么办？&lt;br/&gt;&lt;br/&gt;12 月 2 日，@MARA 基金会负责人 Isabel Foxen Duke 与数字资产基础设施巨头 @FireblocksHQ 研究副总裁 Michael Gutkin 在接受 The Block 采访时，深入讨论了比特币的抗量子之路。&lt;br/&gt;&lt;br/&gt;几个值得关注的核心观点：&lt;br/&gt;&lt;br/&gt;· 抗量子方案已经出现。 Fireblocks 发布了一种无需软分叉的抗量子交易优化方案，将此前约 60 美元的交易成本降至约 3 美元，并通过 MARA 的私有交易通道 Slipstream 完成主网测试，但目前仍处于研究阶段。&lt;br/&gt;&lt;br/&gt;· 中本聪的比特币怎么办？ 即使比特币完成抗量子升级，那些长期休眠、无人主动迁移的 BTC 仍可能面临风险。是否应该锁定或冻结这些资产？BIP-361 提案涉及的相关讨论，可能引发新一轮社区治理及分叉争议。&lt;br/&gt;&lt;br/&gt;· 留给比特币的时间有多少？ 比特币此前的 SegWit 和 Taproot 升级分别经历了约两年和四年。而比协议升级更耗时的，可能是全球用户将资产迁移至新的抗量子地址。&lt;br/&gt;&lt;br/&gt;· Anthropic 的研究意味着什么？ 此次 AI 发现的量子算法针对的是后量子密码标准所使用的格密码，目前远不具备实际攻击能力，与比特币现有的椭圆曲线签名算法并非一回事。&lt;br/&gt;&lt;br/&gt;目前没有证据表明比特币的签名算法已被攻破。但抗量子升级不仅是一道技术难题，更是一场涉及资产所有权、社区共识和全球用户迁移的治理考验。&lt;br/&gt;&lt;br/&gt;马斯克这句话里，最值得关注的或许不是「安全」，而是括号里的「暂时」。&lt;br/&gt;&lt;br/&gt;以下为两位嘉宾关于比特币量子安全问题的 3 分钟访谈精华。&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2128377145806508032/img/9YproQLtKG-9A243.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2128459239404556346</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>今天比特币的暴跌，可能是一场被过度放大的 FUD。 NDV 创始合伙人 @Jhy256 认为，NSA </title>
+      <link>https://x.com/BlockBeatsAsia/status/2128445854436782231</link>
+      <description>&lt;p&gt;今天比特币的暴跌，可能是一场被过度放大的 FUD。&lt;br/&gt;&lt;br/&gt;NDV 创始合伙人 @Jhy256 认为，NSA 已明确表示目前不存在迫在眉睫的广泛威胁，而沉睡近 17 年的比特币地址集体异动，也可能并非 OG 巨鲸清仓跑路，而是将资产从公钥暴露的旧地址迁往更安全的新地址。&lt;br/&gt;&lt;br/&gt;慢雾创始人余弦 @evilcos 则认为，真正值得警惕的信号，是中本聪那约 100 万枚公钥已暴露的 BTC 是否出现异动。&lt;br/&gt;&lt;br/&gt;目前，密码学被攻破的证据还没看到，但恐慌、流动性抽离和杠杆清算已经真实发生。&lt;br/&gt;&lt;br/&gt;FUD 可能是暂时的，市场受到的伤害却需要时间修复。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/evilcos/status/2128434855608566164"&gt;@evilcos&lt;/a&gt;&lt;/p&gt;&lt;p&gt;是不是真 Q-Day，比特币是不是真要崩，只需看一个关键指标：&lt;br/&gt;&lt;br/&gt;中本聪那些在 P2PK 下公钥暴露的 100 多万枚比特币是否有异动，哪怕只异动 1 聪，那比特币也会崩。否则都是恐慌先行。&lt;br/&gt;&lt;br/&gt;该吃吃，该喝喝。即使 Q-Day 来了，相信人类的韧性。&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;今天比特币的暴跌，可能是一场被过度放大的 FUD。&lt;br/&gt;&lt;br/&gt;NDV 创始合伙人 @Jhy256 认为，NSA 已明确表示目前不存在迫在眉睫的广泛威胁，而沉睡近 17 年的比特币地址集体异动，也可能并非 OG 巨鲸清仓跑路，而是将资产从公钥暴露的旧地址迁往更安全的新地址。&lt;br/&gt;&lt;br/&gt;慢雾创始人余弦 @evilcos 则认为，真正值得警惕的信号，是中本聪那约 100 万枚公钥已暴露的 BTC 是否出现异动。&lt;br/&gt;&lt;br/&gt;目前，密码学被攻破的证据还没看到，但恐慌、流动性抽离和杠杆清算已经真实发生。&lt;br/&gt;&lt;br/&gt;FUD 可能是暂时的，市场受到的伤害却需要时间修复。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/evilcos/status/2128434855608566164"&gt;@evilcos&lt;/a&gt;&lt;/p&gt;&lt;p&gt;是不是真 Q-Day，比特币是不是真要崩，只需看一个关键指标：&lt;br/&gt;&lt;br/&gt;中本聪那些在 P2PK 下公钥暴露的 100 多万枚比特币是否有异动，哪怕只异动 1 聪，那比特币也会崩。否则都是恐慌先行。&lt;br/&gt;&lt;br/&gt;该吃吃，该喝喝。即使 Q-Day 来了，相信人类的韧性。&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2128445854436782231</guid>
+      <pubDate>Thu, 03 Dec 2026 11:06:50 +0000</pubDate>
+    </item>
     <item>
       <title>比特币杀疯了，短时跌破 5.3 万美元，近 1 小时下跌 6.14%，24 小时累计下跌 11%。 过</title>
       <link>https://x.com/BlockBeatsAsia/status/2128429087857516817</link>
@@ -190,30 +210,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYg4XZva8AAMAe9.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2128013324772425871</guid>
       <pubDate>Wed, 02 Dec 2026 06:28:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>Gate 暂停 LIT 充值，导致其与 @bitget 的现货价差扩大至 14.47%。看似暴利的套利机会</title>
-      <link>https://x.com/BlockBeatsAsia/status/2127995184927662381</link>
-      <description>&lt;p&gt;Gate 暂停 LIT 充值，导致其与 @bitget 的现货价差扩大至 14.47%。看似暴利的套利机会，实际能赚多少？&lt;br/&gt;&lt;br/&gt;我们拆解了两家平台的盘口深度，算了一笔账：&lt;br/&gt;&lt;br/&gt;- 单边交易约 1 万美元：实际价差收窄至 9.63%，扣除手续费后净差额约 913 USDT；\&lt;br/&gt;- 单边交易扩大至 2 万美元：净差额仅增至 916 USDT，资金翻倍，收益只多了 3 美元；\&lt;br/&gt;- 考虑 Gate 的 5% 市价单滑点保护，单笔交易可兑现的净差额进一步降至约 672 USDT。&lt;br/&gt;&lt;br/&gt;更关键的是，@Gate 预计 12 月 7 日才恢复 ethereum:0x232ce3bd40fcd6f80f3d55a522d03f25df784ee2 充值。没有现货底仓的交易者，还需承担借币成本、利率波动及充值恢复时间不确定等风险。&lt;br/&gt;&lt;br/&gt;14.47% 的价差背后，是流动性割裂、盘口深度不足和资金周转受限。&lt;br/&gt;&lt;br/&gt;看得见的价差，不等于吃得到的利润。所谓「无风险套利」，远没有看起来那么简单。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYgmiVabMAAw-cw.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Gate 暂停 LIT 充值，导致其与 @bitget 的现货价差扩大至 14.47%。看似暴利的套利机会，实际能赚多少？&lt;br/&gt;&lt;br/&gt;我们拆解了两家平台的盘口深度，算了一笔账：&lt;br/&gt;&lt;br/&gt;- 单边交易约 1 万美元：实际价差收窄至 9.63%，扣除手续费后净差额约 913 USDT；\&lt;br/&gt;- 单边交易扩大至 2 万美元：净差额仅增至 916 USDT，资金翻倍，收益只多了 3 美元；\&lt;br/&gt;- 考虑 Gate 的 5% 市价单滑点保护，单笔交易可兑现的净差额进一步降至约 672 USDT。&lt;br/&gt;&lt;br/&gt;更关键的是，@Gate 预计 12 月 7 日才恢复 ethereum:0x232ce3bd40fcd6f80f3d55a522d03f25df784ee2 充值。没有现货底仓的交易者，还需承担借币成本、利率波动及充值恢复时间不确定等风险。&lt;br/&gt;&lt;br/&gt;14.47% 的价差背后，是流动性割裂、盘口深度不足和资金周转受限。&lt;br/&gt;&lt;br/&gt;看得见的价差，不等于吃得到的利润。所谓「无风险套利」，远没有看起来那么简单。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYgmiVabMAAw-cw.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2127995184927662381</guid>
-      <pubDate>Wed, 02 Dec 2026 05:16:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>贝莱德 @BlackRock 发布 2027 年全球投资展望：AI 投资的重心正在从「谁在卖铲子」转</title>
-      <link>https://x.com/BlockBeatsAsia/status/2127979345734254881</link>
-      <description>&lt;p&gt;贝莱德 @BlackRock 发布 2027 年全球投资展望：AI 投资的重心正在从「谁在卖铲子」转向「谁能用 AI 赚到钱」。&lt;br/&gt;&lt;br/&gt;过去一年，七家云巨头 2025—2030 年累计资本开支预期从约 2 万亿美元飙升至近 6 万亿美元。但巨额算力投入最终能否转化为企业利润，才是下一阶段的投资关键。&lt;br/&gt;&lt;br/&gt;贝莱德从标普 500 中筛选出 26 家披露 AI 带来实质收益的企业。自 2022 年底以来，这些企业的营业利润率、自由现金流利润率及投入资本回报率均有所改善。&lt;br/&gt;&lt;br/&gt;对于 2027 年，贝莱德给出三大配置方向：&lt;br/&gt;&lt;br/&gt;· 超配美股，聚焦能够将 AI 转化为实际盈利的企业；&lt;br/&gt;· 看好短期美债，挖掘高质量信贷及新兴市场债券机会；&lt;br/&gt;· 动态调整资产配置，保留流动性。&lt;br/&gt;&lt;br/&gt;宏观方面，贝莱德预计美国经济增速将放缓至约 2%，10 年期美债收益率可能维持在 5% 以上。&lt;br/&gt;&lt;br/&gt;AI 的上半场比拼算力，下半场或将比拼盈利能力。&lt;br/&gt;&lt;br/&gt;六张图读懂贝莱德 2027 年全球投资展望，从 AI 算力账单、企业利润，到全球资产配置。👇&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYgZPPUacAASImg.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYgZPufbUAA2Kec.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYgZQL5bQAAexUG.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;贝莱德 @BlackRock 发布 2027 年全球投资展望：AI 投资的重心正在从「谁在卖铲子」转向「谁能用 AI 赚到钱」。&lt;br/&gt;&lt;br/&gt;过去一年，七家云巨头 2025—2030 年累计资本开支预期从约 2 万亿美元飙升至近 6 万亿美元。但巨额算力投入最终能否转化为企业利润，才是下一阶段的投资关键。&lt;br/&gt;&lt;br/&gt;贝莱德从标普 500 中筛选出 26 家披露 AI 带来实质收益的企业。自 2022 年底以来，这些企业的营业利润率、自由现金流利润率及投入资本回报率均有所改善。&lt;br/&gt;&lt;br/&gt;对于 2027 年，贝莱德给出三大配置方向：&lt;br/&gt;&lt;br/&gt;· 超配美股，聚焦能够将 AI 转化为实际盈利的企业；&lt;br/&gt;· 看好短期美债，挖掘高质量信贷及新兴市场债券机会；&lt;br/&gt;· 动态调整资产配置，保留流动性。&lt;br/&gt;&lt;br/&gt;宏观方面，贝莱德预计美国经济增速将放缓至约 2%，10 年期美债收益率可能维持在 5% 以上。&lt;br/&gt;&lt;br/&gt;AI 的上半场比拼算力，下半场或将比拼盈利能力。&lt;br/&gt;&lt;br/&gt;六张图读懂贝莱德 2027 年全球投资展望，从 AI 算力账单、企业利润，到全球资产配置。👇&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYgZPPUacAASImg.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYgZPufbUAA2Kec.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYgZQL5bQAAexUG.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2127979345734254881</guid>
-      <pubDate>Wed, 02 Dec 2026 04:13:06 +0000</pubDate>
     </item>
   </channel>
 </rss>
