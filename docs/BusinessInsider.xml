@@ -6,7 +6,15 @@
     <description>Posts from x.com/BusinessInsider</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 03 Dec 2026 11:58:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 13:12:05 +0000</lastBuildDate>
+    <item>
+      <title>“许多忙碌的家庭很乐意花钱寻求帮助，但直到有人主动提出才知道它的存在。” https://b</title>
+      <link>https://x.com/BusinessInsider/status/2128477374236835849</link>
+      <description>&lt;p&gt;“许多忙碌的家庭很乐意花钱寻求帮助，但直到有人主动提出才知道它的存在。” https://bit.ly/4B5xkKN&lt;/p&gt;&lt;p&gt;&amp;quot;Many busy families would gladly pay for help but don&amp;#x27;t know it exists until someone offers.&amp;quot; https://bit.ly/4B5xkKN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;“许多忙碌的家庭很乐意花钱寻求帮助，但直到有人主动提出才知道它的存在。” https://bit.ly/4B5xkKN&lt;/p&gt;&lt;p&gt;&amp;quot;Many busy families would gladly pay for help but don&amp;#x27;t know it exists until someone offers.&amp;quot; https://bit.ly/4B5xkKN&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/BusinessInsider/status/2128477374236835849</guid>
+      <pubDate>Thu, 03 Dec 2026 13:12:05 +0000</pubDate>
+    </item>
     <item>
       <title>对人工智能重大突破的担忧正在打击比特币和其他加密货币。 https://bit.ly/4jyuI15</title>
       <link>https://x.com/BusinessInsider/status/2128458727913054285</link>
@@ -158,14 +166,6 @@
       <content:encoded>&lt;p&gt;据一位知情人士透露，Dyna Robotics 正在洽谈融资 3 亿美元，估值为 30 亿美元。 https://bit.ly/3XK4W2u&lt;/p&gt;&lt;p&gt;Dyna Robotics is in talks to raise $300 million at a $3 billion valuation, according to a person familiar with the deal. https://bit.ly/3XK4W2u&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/BusinessInsider/status/2128220717401473070</guid>
       <pubDate>Wed, 02 Dec 2026 20:12:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>当因为没有餐桌而没有家庭聚餐时，我感觉自己像个坏妈妈。 https://bit.ly/3V6XoGp</title>
-      <link>https://x.com/BusinessInsider/status/2128212226800558257</link>
-      <description>&lt;p&gt;当因为没有餐桌而没有家庭聚餐时，我感觉自己像个坏妈妈。 https://bit.ly/3V6XoGp&lt;/p&gt;&lt;p&gt;I feel like a bad mom when there are no family dinners because there&amp;#x27;s no dining room table. https://bit.ly/3V6XoGp&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;当因为没有餐桌而没有家庭聚餐时，我感觉自己像个坏妈妈。 https://bit.ly/3V6XoGp&lt;/p&gt;&lt;p&gt;I feel like a bad mom when there are no family dinners because there&amp;#x27;s no dining room table. https://bit.ly/3V6XoGp&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/BusinessInsider/status/2128212226800558257</guid>
-      <pubDate>Wed, 02 Dec 2026 19:38:29 +0000</pubDate>
     </item>
   </channel>
 </rss>

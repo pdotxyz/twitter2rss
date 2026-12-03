@@ -6,7 +6,15 @@
     <description>Posts from x.com/cperruna</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 03 Dec 2026 11:48:13 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 13:43:51 +0000</lastBuildDate>
+    <item>
+      <title>比特币能否升级到后量子安全？ 是的，通过向后兼容的软分叉。 “​SHA-256 挖掘已经安全</title>
+      <link>https://x.com/cperruna/status/2128485368575979804</link>
+      <description>&lt;p&gt;比特币能否升级到后量子安全？ &lt;br/&gt;&lt;br/&gt;是的，通过向后兼容的软分叉。&lt;br/&gt;&lt;br/&gt;“​SHA-256 挖掘已经安全；只有椭圆曲线签名需要替换（通过 BIP-360 和 SHRINCS 等紧凑方案）。”&lt;br/&gt;&lt;br/&gt;数学存在，但真正的瓶颈是去中心化共识和手动钱包迁移。&lt;/p&gt;&lt;p&gt;Can Bitcoin upgrade to post-quantum security? &lt;br/&gt;&lt;br/&gt;Yes, via a backward-compatible soft fork.&lt;br/&gt;&lt;br/&gt;&amp;quot;​SHA-256 mining is already safe; only elliptic curve signatures need replacing (via compact schemes like BIP-360 &amp;amp; SHRINCS).&amp;quot;&lt;br/&gt;&lt;br/&gt;​The math exists but the real bottleneck is decentralized consensus and manual wallet migration.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;比特币能否升级到后量子安全？ &lt;br/&gt;&lt;br/&gt;是的，通过向后兼容的软分叉。&lt;br/&gt;&lt;br/&gt;“​SHA-256 挖掘已经安全；只有椭圆曲线签名需要替换（通过 BIP-360 和 SHRINCS 等紧凑方案）。”&lt;br/&gt;&lt;br/&gt;数学存在，但真正的瓶颈是去中心化共识和手动钱包迁移。&lt;/p&gt;&lt;p&gt;Can Bitcoin upgrade to post-quantum security? &lt;br/&gt;&lt;br/&gt;Yes, via a backward-compatible soft fork.&lt;br/&gt;&lt;br/&gt;&amp;quot;​SHA-256 mining is already safe; only elliptic curve signatures need replacing (via compact schemes like BIP-360 &amp;amp; SHRINCS).&amp;quot;&lt;br/&gt;&lt;br/&gt;​The math exists but the real bottleneck is decentralized consensus and manual wallet migration.&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/cperruna/status/2128485368575979804</guid>
+      <pubDate>Thu, 03 Dec 2026 13:43:51 +0000</pubDate>
+    </item>
     <item>
       <title>RT: 是的，我们需要将密码系统升级到后量子密码学（这里没什么新鲜事）。 是的，我们需要</title>
       <link>https://x.com/cameron/status/2128456268406780230</link>
@@ -174,16 +182,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/cperruna/status/1906519636964720669"&gt;@cperruna&lt;/a&gt;&lt;/p&gt;&lt;p&gt;现金是一种头寸，所以不要忘记这一点。&lt;/p&gt;&lt;p&gt;Cash is a position so don&amp;#x27;t forget that.&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/cperruna/status/2125363373621870615</guid>
       <pubDate>Tue, 24 Nov 2026 22:58:10 +0000</pubDate>
-    </item>
-    <item>
-      <title>最近对 NH-NL 宽度的比较，可追溯到 2021 年底</title>
-      <link>https://x.com/cperruna/status/2125362448421044463</link>
-      <description>&lt;p&gt;最近对 NH-NL 宽度的比较，可追溯到 2021 年底&lt;/p&gt;&lt;p&gt;A recent comparison of the NH-NL breadth, dating back to late 2021&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HX7N0BmWYAACrEr.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;最近对 NH-NL 宽度的比较，可追溯到 2021 年底&lt;/p&gt;&lt;p&gt;A recent comparison of the NH-NL breadth, dating back to late 2021&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HX7N0BmWYAACrEr.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/cperruna/status/2125362448421044463</guid>
-      <pubDate>Tue, 24 Nov 2026 22:54:29 +0000</pubDate>
     </item>
   </channel>
 </rss>

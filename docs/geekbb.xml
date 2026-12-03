@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 03 Dec 2026 12:18:49 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 13:23:46 +0000</lastBuildDate>
+    <item>
+      <title>AI 素养 🤔 开头说 请，最后我都会说 谢谢 算吗</title>
+      <link>https://x.com/geekbb/status/2128480314892951799</link>
+      <description>&lt;p&gt;AI 素养 🤔 开头说 请，最后我都会说 谢谢 算吗&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYnhZ2iawAAiTc_.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;AI 素养 🤔 开头说 请，最后我都会说 谢谢 算吗&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYnhZ2iawAAiTc_.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2128480314892951799</guid>
+      <pubDate>Thu, 03 Dec 2026 13:23:46 +0000</pubDate>
+    </item>
     <item>
       <title>自己架台服务器，把三个视频站变成无追踪的私人片库。 跨站整合 YouTube、NicoNico 和</title>
       <link>https://x.com/geekbb/status/2128463966771040579</link>
@@ -196,16 +206,6 @@
       <content:encoded>&lt;p&gt;Antigravity 服务条款更新后，允许开发者从其他框架调用 AGY 框架，那么到目前为止，有没有任何一家&amp;quot;其他框架&amp;quot;站出来说，我调用 Antigravity 100% 不会被封号，你们来用我吧。&lt;br/&gt;&lt;br/&gt;这就很说明了问题，还是那句话，别看他说什么，而看他做什么，净扯犊子。&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2127742377909796965</guid>
       <pubDate>Tue, 01 Dec 2026 12:31:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>Antigravity 切换自己的 Google 账号会被封吗？</title>
-      <link>https://x.com/geekbb/status/2127723139119657342</link>
-      <description>&lt;p&gt;Antigravity 切换自己的 Google 账号会被封吗？&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYcw5jKbUAAJSRF.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Antigravity 切换自己的 Google 账号会被封吗？&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYcw5jKbUAAJSRF.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2127723139119657342</guid>
-      <pubDate>Tue, 01 Dec 2026 11:15:02 +0000</pubDate>
     </item>
   </channel>
 </rss>
