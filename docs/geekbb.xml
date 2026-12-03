@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 03 Dec 2026 02:27:03 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 04:23:15 +0000</lastBuildDate>
+    <item>
+      <title>用 Rust 把 PNG、JPEG、WebP、BMP、GIF 这些位图转成干净、可编辑的 SVG 矢量图，保证</title>
+      <link>https://x.com/geekbb/status/2128344286890799246</link>
+      <description>&lt;p&gt;用 Rust 把 PNG、JPEG、WebP、BMP、GIF 这些位图转成干净、可编辑的 SVG 矢量图，保证同一张图和同一组参数每次跑出完全一致的结果。&lt;br/&gt;&lt;br/&gt;https://github.com/dqev/rustorizer&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYllxMZbQAA8eid.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;用 Rust 把 PNG、JPEG、WebP、BMP、GIF 这些位图转成干净、可编辑的 SVG 矢量图，保证同一张图和同一组参数每次跑出完全一致的结果。&lt;br/&gt;&lt;br/&gt;https://github.com/dqev/rustorizer&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYllxMZbQAA8eid.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2128344286890799246</guid>
+      <pubDate>Thu, 03 Dec 2026 04:23:15 +0000</pubDate>
+    </item>
     <item>
       <title>我去~开眼界了，这是谷歌的官号吧，无法想象，还在说这些陈芝麻烂谷子的事。</title>
       <link>https://x.com/geekbb/status/2128315043351867631</link>
@@ -198,18 +208,6 @@
       <content:encoded>&lt;p&gt;事情发展到现在，Google 给我一种想玩又不太玩得起的感觉。&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2127558797883498732</guid>
       <pubDate>Tue, 01 Dec 2026 00:22:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>这什么怪癖，Google 已深深沉迷于他们的艺术里无法自拔。 “我们听到了你们的声音，但</title>
-      <link>https://x.com/geekbb/status/2127543428108132785</link>
-      <description>&lt;p&gt;这什么怪癖，Google 已深深沉迷于他们的艺术里无法自拔。&lt;br/&gt;&lt;br/&gt;“我们听到了你们的声音，但第三方工具登录您的 Antigravity 账户照样不行，当然，我们乐意看到这个社区中的创新和突破界限……”&lt;br/&gt;&lt;br/&gt;一眼鉴定为当年闭路电视转世，交一份基础包年费，就一台电视能看，一机一费，家里买了第二台电视想看，必须去营业厅报装副机。&lt;br/&gt;&lt;br/&gt;想象一下电信师傅拉好宽带进门，跟你说：只能插一台电脑使用，不允许开 WiFi，多机同时上网也免谈。&lt;br/&gt;&lt;br/&gt;这么大个公司，格局就不能打开一点吗🤌&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYaKwoubIAAkpi2.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/antigravity/status/2027435365275967591"&gt;@antigravity&lt;/a&gt;&lt;/p&gt;&lt;p&gt;致建设者：我们听到了你们的声音。我们欢迎最近因使用第三方工具而限制 Google 反重力帐户的所有人。展望未来，我们将为用户提供明确的步骤来恢复其帐户（如果帐户受到限制）。&lt;br/&gt;&lt;br/&gt;为了维护 Antigravity 的完整性并确保为每个人提供良好的用户体验，在 Antigravity 登录中使用第三方工具仍然违反我们的条款。我们喜欢看到这个社区的创新和突破，Antigravity 团队非常专注于构建加速产品开发所需的东西。&lt;br/&gt;&lt;br/&gt;迫不及待地想看看你建造了什么！&lt;/p&gt;&lt;p&gt;To the builders: we heard you. We&amp;#x27;re welcoming back everyone who recently had their Google Antigravity accounts restricted for use of third-party tools. Moving forward, we’ll have clear steps for users to restore  their account if it’s restricted.&lt;br/&gt;&lt;br/&gt;To maintain the integrity of Antigravity and ensure a great user experience for everyone, using third-party tools with your Antigravity login remains against our terms. We love seeing innovation and boundary-pushing in this community, and the Antigravity team is hyper-focused on building what you need to accelerate product development.&lt;br/&gt;&lt;br/&gt;Can’t wait to see what you build!&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;这什么怪癖，Google 已深深沉迷于他们的艺术里无法自拔。&lt;br/&gt;&lt;br/&gt;“我们听到了你们的声音，但第三方工具登录您的 Antigravity 账户照样不行，当然，我们乐意看到这个社区中的创新和突破界限……”&lt;br/&gt;&lt;br/&gt;一眼鉴定为当年闭路电视转世，交一份基础包年费，就一台电视能看，一机一费，家里买了第二台电视想看，必须去营业厅报装副机。&lt;br/&gt;&lt;br/&gt;想象一下电信师傅拉好宽带进门，跟你说：只能插一台电脑使用，不允许开 WiFi，多机同时上网也免谈。&lt;br/&gt;&lt;br/&gt;这么大个公司，格局就不能打开一点吗🤌&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYaKwoubIAAkpi2.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/antigravity/status/2027435365275967591"&gt;@antigravity&lt;/a&gt;&lt;/p&gt;&lt;p&gt;致建设者：我们听到了你们的声音。我们欢迎最近因使用第三方工具而限制 Google 反重力帐户的所有人。展望未来，我们将为用户提供明确的步骤来恢复其帐户（如果帐户受到限制）。&lt;br/&gt;&lt;br/&gt;为了维护 Antigravity 的完整性并确保为每个人提供良好的用户体验，在 Antigravity 登录中使用第三方工具仍然违反我们的条款。我们喜欢看到这个社区的创新和突破，Antigravity 团队非常专注于构建加速产品开发所需的东西。&lt;br/&gt;&lt;br/&gt;迫不及待地想看看你建造了什么！&lt;/p&gt;&lt;p&gt;To the builders: we heard you. We&amp;#x27;re welcoming back everyone who recently had their Google Antigravity accounts restricted for use of third-party tools. Moving forward, we’ll have clear steps for users to restore  their account if it’s restricted.&lt;br/&gt;&lt;br/&gt;To maintain the integrity of Antigravity and ensure a great user experience for everyone, using third-party tools with your Antigravity login remains against our terms. We love seeing innovation and boundary-pushing in this community, and the Antigravity team is hyper-focused on building what you need to accelerate product development.&lt;br/&gt;&lt;br/&gt;Can’t wait to see what you build!&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2127543428108132785</guid>
-      <pubDate>Mon, 30 Nov 2026 23:20:55 +0000</pubDate>
     </item>
   </channel>
 </rss>

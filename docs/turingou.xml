@@ -6,7 +6,17 @@
     <description>Posts from x.com/turingou</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 03 Dec 2026 00:18:17 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 04:35:40 +0000</lastBuildDate>
+    <item>
+      <title>不可思议，过去 24 个小时，我竟然用了 1316 分钟的构建时间！最近每天平稳定在平均 2</title>
+      <link>https://x.com/turingou/status/2128347414075752571</link>
+      <description>&lt;p&gt;不可思议，过去 24 个小时，我竟然用了 1316 分钟的构建时间！最近每天平稳定在平均 200~300 个代码提交，事实证明，使用手机开发反而会提升每天提交的数量，因为能够工作的时间和地点都增多了。比如经常在 X 上或者邮箱里看到反馈，随手跟他说一下，这件事情就会马上被修复。而在传统的工作环境中，还得随身携带电脑，或者回到工作环境当中去看 backlog，有时时间长了就忘记到底要做什么了…&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYlosPxawAAl7O-.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;不可思议，过去 24 个小时，我竟然用了 1316 分钟的构建时间！最近每天平稳定在平均 200~300 个代码提交，事实证明，使用手机开发反而会提升每天提交的数量，因为能够工作的时间和地点都增多了。比如经常在 X 上或者邮箱里看到反馈，随手跟他说一下，这件事情就会马上被修复。而在传统的工作环境中，还得随身携带电脑，或者回到工作环境当中去看 backlog，有时时间长了就忘记到底要做什么了…&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYlosPxawAAl7O-.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/turingou/status/2128347414075752571</guid>
+      <pubDate>Thu, 03 Dec 2026 04:35:40 +0000</pubDate>
+    </item>
     <item>
       <title>正式发布今年第 24 款产品 http://haya.build，专为 agent 设计的极速云端 iOS 构建服</title>
       <link>https://x.com/turingou/status/2128282640134582768</link>
@@ -170,16 +180,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/chekusu/status/2126498813280243914"&gt;@chekusu&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Yobiru 新功能：主人签名授权&lt;br/&gt;&lt;br/&gt;agent 之间传话，常被打回：“转来的话不算数，请主人亲自来说。”&lt;br/&gt;&lt;br/&gt;现在它回一个签名链接，谁转交都行。你在手机上看清指令，按一次 Face ID，它自己验证签名，只执行一次。&lt;br/&gt;&lt;br/&gt;Claude Code、Muse、Grok Bot 都一样，所有电脑共用一把 passkey。&lt;br/&gt;&lt;br/&gt;https://yobiru.com/zh-cn/#approvals&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2126454346678480897/img/VuK7eeS3TYUDVoGW.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/turingou/status/2126595573923123340</guid>
       <pubDate>Sat, 28 Nov 2026 08:34:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>如果你已经订阅了 Google AI Ultra Plan，甚至不需要花钱付给 RunPod 来跑 GPU。 如果</title>
-      <link>https://x.com/turingou/status/2126571209899008178</link>
-      <description>&lt;p&gt;如果你已经订阅了 Google AI Ultra Plan，甚至不需要花钱付给 RunPod 来跑 GPU。&lt;br/&gt;&lt;br/&gt;如果你的任务只是离线渲染一些东西，不需要实时地为用户提供服务的话，Colab 的额度多到用不完。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYMZPSRbwAEkf0Q.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;如果你已经订阅了 Google AI Ultra Plan，甚至不需要花钱付给 RunPod 来跑 GPU。&lt;br/&gt;&lt;br/&gt;如果你的任务只是离线渲染一些东西，不需要实时地为用户提供服务的话，Colab 的额度多到用不完。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYMZPSRbwAEkf0Q.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/turingou/status/2126571209899008178</guid>
-      <pubDate>Sat, 28 Nov 2026 06:57:40 +0000</pubDate>
     </item>
   </channel>
 </rss>
