@@ -50,3 +50,6 @@ bmj_latest
 JAMA_current
 treg_ai
 hackernews
+EPSGUID
+Handre
+InvestingVisual
