@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 03 Dec 2026 10:51:24 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 12:18:49 +0000</lastBuildDate>
+    <item>
+      <title>自己架台服务器，把三个视频站变成无追踪的私人片库。 跨站整合 YouTube、NicoNico 和</title>
+      <link>https://x.com/geekbb/status/2128463966771040579</link>
+      <description>&lt;p&gt;自己架台服务器，把三个视频站变成无追踪的私人片库。&lt;br/&gt;&lt;br/&gt;跨站整合 YouTube、NicoNico 和 BiliBili，内置 MSE/SABR 播放、SponsorBlock、DeArrow 与 S3 下载存储&lt;br/&gt;&lt;br/&gt;https://github.com/TypeType-Video/TypeType&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYnSgsIaEAAbDRq.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;自己架台服务器，把三个视频站变成无追踪的私人片库。&lt;br/&gt;&lt;br/&gt;跨站整合 YouTube、NicoNico 和 BiliBili，内置 MSE/SABR 播放、SponsorBlock、DeArrow 与 S3 下载存储&lt;br/&gt;&lt;br/&gt;https://github.com/TypeType-Video/TypeType&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYnSgsIaEAAbDRq.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2128463966771040579</guid>
+      <pubDate>Thu, 03 Dec 2026 12:18:49 +0000</pubDate>
+    </item>
     <item>
       <title>中日人民友好</title>
       <link>https://x.com/geekbb/status/2128441968795767107</link>
@@ -196,16 +206,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYcw5jKbUAAJSRF.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2127723139119657342</guid>
       <pubDate>Tue, 01 Dec 2026 11:15:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>部署在自有 Cloudflare 账号上的多域名 Webmail Agent 邮箱。 基于 Workers、R2、Dura</title>
-      <link>https://x.com/geekbb/status/2127671792693059978</link>
-      <description>&lt;p&gt;部署在自有 Cloudflare 账号上的多域名 Webmail Agent 邮箱。&lt;br/&gt;&lt;br/&gt;基于 Workers、R2、Durable Objects 与 Vectorize 构建，内置 73 个 MCP 工具、CLI、TS/Python SDK 及人工发送审批机制。&lt;br/&gt;&lt;br/&gt;5 美元那个套餐应该够了&lt;br/&gt;&lt;br/&gt;https://github.com/cloudmail-hq/cloudmail&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYb01cTbEAAm3XP.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;部署在自有 Cloudflare 账号上的多域名 Webmail Agent 邮箱。&lt;br/&gt;&lt;br/&gt;基于 Workers、R2、Durable Objects 与 Vectorize 构建，内置 73 个 MCP 工具、CLI、TS/Python SDK 及人工发送审批机制。&lt;br/&gt;&lt;br/&gt;5 美元那个套餐应该够了&lt;br/&gt;&lt;br/&gt;https://github.com/cloudmail-hq/cloudmail&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYb01cTbEAAm3XP.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2127671792693059978</guid>
-      <pubDate>Tue, 01 Dec 2026 07:51:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
