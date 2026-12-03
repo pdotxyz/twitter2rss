@@ -6,7 +6,29 @@
     <description>Posts from x.com/BlockBeatsAsia</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 03 Dec 2026 05:44:58 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:34:54 +0000</lastBuildDate>
+    <item>
+      <title>马斯克 @elonmusk 最新回应：「你的比特币是安全的（暂时）。😂」 就在今天早些时候，</title>
+      <link>https://x.com/BlockBeatsAsia/status/2128377418125803677</link>
+      <description>&lt;p&gt;马斯克 @elonmusk 最新回应：「你的比特币是安全的（暂时）。😂」&lt;br/&gt;&lt;br/&gt;就在今天早些时候，马斯克还转发了美国国家安全局（NSA）关于加速向后量子密码标准迁移的通告，并警告称，旧有加密协议已不再安全。&lt;br/&gt;&lt;br/&gt;那么，量子计算究竟距离威胁比特币还有多远？如果有一天比特币的签名算法被破解，中本聪沉睡多年的比特币又该怎么办？&lt;br/&gt;&lt;br/&gt;12 月 2 日，@MARA 基金会负责人 Isabel Foxen Duke 与数字资产基础设施巨头 @FireblocksHQ 研究副总裁 Michael Gutkin 在接受 The Block 采访时，深入讨论了比特币的抗量子之路。&lt;br/&gt;&lt;br/&gt;几个值得关注的核心观点：&lt;br/&gt;&lt;br/&gt;· 抗量子方案已经出现。 Fireblocks 发布了一种无需软分叉的抗量子交易优化方案，将此前约 60 美元的交易成本降至约 3 美元，并通过 MARA 的私有交易通道 Slipstream 完成主网测试，但目前仍处于研究阶段。&lt;br/&gt;&lt;br/&gt;· 中本聪的比特币怎么办？ 即使比特币完成抗量子升级，那些长期休眠、无人主动迁移的 BTC 仍可能面临风险。是否应该锁定或冻结这些资产？BIP-361 提案涉及的相关讨论，可能引发新一轮社区治理及分叉争议。&lt;br/&gt;&lt;br/&gt;· 留给比特币的时间有多少？ 比特币此前的 SegWit 和 Taproot 升级分别经历了约两年和四年。而比协议升级更耗时的，可能是全球用户将资产迁移至新的抗量子地址。&lt;br/&gt;&lt;br/&gt;· Anthropic 的研究意味着什么？ 此次 AI 发现的量子算法针对的是后量子密码标准所使用的格密码，目前远不具备实际攻击能力，与比特币现有的椭圆曲线签名算法并非一回事。&lt;br/&gt;&lt;br/&gt;目前没有证据表明比特币的签名算法已被攻破。但抗量子升级不仅是一道技术难题，更是一场涉及资产所有权、社区共识和全球用户迁移的治理考验。&lt;br/&gt;&lt;br/&gt;马斯克这句话里，最值得关注的或许不是「安全」，而是括号里的「暂时」。&lt;br/&gt;&lt;br/&gt;以下为两位嘉宾关于比特币量子安全问题的 3 分钟访谈精华。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2128377145806508032/img/9YproQLtKG-9A243.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/elonmusk/status/2128373091260633307"&gt;@elonmusk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;你的btc是安全的（目前）😂&lt;/p&gt;&lt;p&gt;Ur btc is safe (for now) 😂&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;马斯克 @elonmusk 最新回应：「你的比特币是安全的（暂时）。😂」&lt;br/&gt;&lt;br/&gt;就在今天早些时候，马斯克还转发了美国国家安全局（NSA）关于加速向后量子密码标准迁移的通告，并警告称，旧有加密协议已不再安全。&lt;br/&gt;&lt;br/&gt;那么，量子计算究竟距离威胁比特币还有多远？如果有一天比特币的签名算法被破解，中本聪沉睡多年的比特币又该怎么办？&lt;br/&gt;&lt;br/&gt;12 月 2 日，@MARA 基金会负责人 Isabel Foxen Duke 与数字资产基础设施巨头 @FireblocksHQ 研究副总裁 Michael Gutkin 在接受 The Block 采访时，深入讨论了比特币的抗量子之路。&lt;br/&gt;&lt;br/&gt;几个值得关注的核心观点：&lt;br/&gt;&lt;br/&gt;· 抗量子方案已经出现。 Fireblocks 发布了一种无需软分叉的抗量子交易优化方案，将此前约 60 美元的交易成本降至约 3 美元，并通过 MARA 的私有交易通道 Slipstream 完成主网测试，但目前仍处于研究阶段。&lt;br/&gt;&lt;br/&gt;· 中本聪的比特币怎么办？ 即使比特币完成抗量子升级，那些长期休眠、无人主动迁移的 BTC 仍可能面临风险。是否应该锁定或冻结这些资产？BIP-361 提案涉及的相关讨论，可能引发新一轮社区治理及分叉争议。&lt;br/&gt;&lt;br/&gt;· 留给比特币的时间有多少？ 比特币此前的 SegWit 和 Taproot 升级分别经历了约两年和四年。而比协议升级更耗时的，可能是全球用户将资产迁移至新的抗量子地址。&lt;br/&gt;&lt;br/&gt;· Anthropic 的研究意味着什么？ 此次 AI 发现的量子算法针对的是后量子密码标准所使用的格密码，目前远不具备实际攻击能力，与比特币现有的椭圆曲线签名算法并非一回事。&lt;br/&gt;&lt;br/&gt;目前没有证据表明比特币的签名算法已被攻破。但抗量子升级不仅是一道技术难题，更是一场涉及资产所有权、社区共识和全球用户迁移的治理考验。&lt;br/&gt;&lt;br/&gt;马斯克这句话里，最值得关注的或许不是「安全」，而是括号里的「暂时」。&lt;br/&gt;&lt;br/&gt;以下为两位嘉宾关于比特币量子安全问题的 3 分钟访谈精华。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2128377145806508032/img/9YproQLtKG-9A243.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/elonmusk/status/2128373091260633307"&gt;@elonmusk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;你的btc是安全的（目前）😂&lt;/p&gt;&lt;p&gt;Ur btc is safe (for now) 😂&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2128377418125803677</guid>
+      <pubDate>Thu, 03 Dec 2026 06:34:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>比特币跌破 5.7 万美元，预测市场已经开始押注 5.5 万美元了。 据 @HTX_Global 行情数</title>
+      <link>https://x.com/BlockBeatsAsia/status/2128370307023167807</link>
+      <description>&lt;p&gt;比特币跌破 5.7 万美元，预测市场已经开始押注 5.5 万美元了。&lt;br/&gt;&lt;br/&gt;据 @HTX_Global 行情数据， $BTC 暂报 56,989 美元，日内跌幅达 3.3%。&lt;br/&gt;&lt;br/&gt;据 @poly_beats 监测，Polymarket 上 BTC 跌至 5.5 万美元的预测概率在短短两小时内飙升 20 个百分点，至 78%。三名提前押注下跌的账户合计浮盈约 11 万美元。&lt;br/&gt;&lt;br/&gt;其中，交易员 @Cyclewin 早在该市场概率仅为 10.3% 时便投入 1.49 万美元，目前该笔押注的浮盈率已超过 600%。&lt;br/&gt;&lt;br/&gt;与此同时，市场正在押注美联储下周加息，美国比特币现货 ETF 已连续 10 个交易日净流出，11 月累计净流出约 62 亿美元，创上市以来单月最高纪录。&lt;br/&gt;&lt;br/&gt;宏观流动性承压、机构资金持续撤离、预测市场看跌情绪升温。&lt;br/&gt;&lt;br/&gt;前几天市场还在讨论 6 万美元是不是底，现在距离 5.5 万美元只剩约 3.5% 的跌幅。&lt;br/&gt;&lt;br/&gt;这轮熊市，你认为 BTC 最终会在哪里见底？&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYl9gfbbwAgOLgR.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;比特币跌破 5.7 万美元，预测市场已经开始押注 5.5 万美元了。&lt;br/&gt;&lt;br/&gt;据 @HTX_Global 行情数据， $BTC 暂报 56,989 美元，日内跌幅达 3.3%。&lt;br/&gt;&lt;br/&gt;据 @poly_beats 监测，Polymarket 上 BTC 跌至 5.5 万美元的预测概率在短短两小时内飙升 20 个百分点，至 78%。三名提前押注下跌的账户合计浮盈约 11 万美元。&lt;br/&gt;&lt;br/&gt;其中，交易员 @Cyclewin 早在该市场概率仅为 10.3% 时便投入 1.49 万美元，目前该笔押注的浮盈率已超过 600%。&lt;br/&gt;&lt;br/&gt;与此同时，市场正在押注美联储下周加息，美国比特币现货 ETF 已连续 10 个交易日净流出，11 月累计净流出约 62 亿美元，创上市以来单月最高纪录。&lt;br/&gt;&lt;br/&gt;宏观流动性承压、机构资金持续撤离、预测市场看跌情绪升温。&lt;br/&gt;&lt;br/&gt;前几天市场还在讨论 6 万美元是不是底，现在距离 5.5 万美元只剩约 3.5% 的跌幅。&lt;br/&gt;&lt;br/&gt;这轮熊市，你认为 BTC 最终会在哪里见底？&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYl9gfbbwAgOLgR.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2128370307023167807</guid>
+      <pubDate>Thu, 03 Dec 2026 06:06:39 +0000</pubDate>
+    </item>
     <item>
       <title>马斯克 @elonmusk 再次发出密码学安全警告：「升级你的加密系统非常重要，旧有协议已</title>
       <link>https://x.com/BlockBeatsAsia/status/2128364852293124320</link>
@@ -190,26 +212,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/BlockBeatsAsia/status/2127924775142162694"&gt;@BlockBeatsAsia&lt;/a&gt;&lt;/p&gt;&lt;p&gt;「股神」巴菲特逝世，享年 96 岁，一个投资时代正式落幕。&lt;br/&gt;&lt;br/&gt;据伯克希尔·哈撒韦公司公告，沃伦·巴菲特于当地时间 12 月 1 日安详离世。&lt;br/&gt;&lt;br/&gt;从 11 岁买入人生第一只股票，到执掌伯克希尔数十年，再到积累约 1600 亿美元的个人财富，巴菲特用一生诠释了价值投资、复利与长期主义的力量。&lt;br/&gt;&lt;br/&gt;从铁路、石油、银行、保险到消费和科技，巴菲特的投资生涯几乎贯穿了美国现代经济的发展史。&lt;br/&gt;&lt;br/&gt;如今，全球资本正加速涌向人工智能、算力和数字资产，新的财富秩序正在形成。&lt;br/&gt;&lt;br/&gt;一代人有一代人的财富叙事，但投资的底层逻辑从未改变。无论技术如何迭代，耐心、理性与对风险的敬畏，依然是穿越周期的关键。&lt;br/&gt;&lt;br/&gt;2023 年 11 月 28 日，查理·芒格离世。&lt;br/&gt;2026 年 12 月 1 日，沃伦·巴菲特离世。&lt;br/&gt;&lt;br/&gt;相隔三年，投资史上最著名的一对搭档先后谢幕。&lt;br/&gt;&lt;br/&gt;此后，奥马哈仍会举办股东大会，可口可乐和喜诗糖果也依然会出现在会场，但再也看不到两位老人坐在台上谈论投资与人生了。&lt;br/&gt;&lt;br/&gt;R.I.P. Warren Buffett 🕯️&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYfoS54agAAbqGL.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2127926677506568278</guid>
       <pubDate>Wed, 02 Dec 2026 00:43:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>「股神」巴菲特逝世，享年 96 岁，一个投资时代正式落幕。 据伯克希尔·哈撒韦公司公告</title>
-      <link>https://x.com/BlockBeatsAsia/status/2127924775142162694</link>
-      <description>&lt;p&gt;「股神」巴菲特逝世，享年 96 岁，一个投资时代正式落幕。&lt;br/&gt;&lt;br/&gt;据伯克希尔·哈撒韦公司公告，沃伦·巴菲特于当地时间 12 月 1 日安详离世。&lt;br/&gt;&lt;br/&gt;从 11 岁买入人生第一只股票，到执掌伯克希尔数十年，再到积累约 1600 亿美元的个人财富，巴菲特用一生诠释了价值投资、复利与长期主义的力量。&lt;br/&gt;&lt;br/&gt;从铁路、石油、银行、保险到消费和科技，巴菲特的投资生涯几乎贯穿了美国现代经济的发展史。&lt;br/&gt;&lt;br/&gt;如今，全球资本正加速涌向人工智能、算力和数字资产，新的财富秩序正在形成。&lt;br/&gt;&lt;br/&gt;一代人有一代人的财富叙事，但投资的底层逻辑从未改变。无论技术如何迭代，耐心、理性与对风险的敬畏，依然是穿越周期的关键。&lt;br/&gt;&lt;br/&gt;2023 年 11 月 28 日，查理·芒格离世。&lt;br/&gt;2026 年 12 月 1 日，沃伦·巴菲特离世。&lt;br/&gt;&lt;br/&gt;相隔三年，投资史上最著名的一对搭档先后谢幕。&lt;br/&gt;&lt;br/&gt;此后，奥马哈仍会举办股东大会，可口可乐和喜诗糖果也依然会出现在会场，但再也看不到两位老人坐在台上谈论投资与人生了。&lt;br/&gt;&lt;br/&gt;R.I.P. Warren Buffett 🕯️&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYfoS54agAAbqGL.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;「股神」巴菲特逝世，享年 96 岁，一个投资时代正式落幕。&lt;br/&gt;&lt;br/&gt;据伯克希尔·哈撒韦公司公告，沃伦·巴菲特于当地时间 12 月 1 日安详离世。&lt;br/&gt;&lt;br/&gt;从 11 岁买入人生第一只股票，到执掌伯克希尔数十年，再到积累约 1600 亿美元的个人财富，巴菲特用一生诠释了价值投资、复利与长期主义的力量。&lt;br/&gt;&lt;br/&gt;从铁路、石油、银行、保险到消费和科技，巴菲特的投资生涯几乎贯穿了美国现代经济的发展史。&lt;br/&gt;&lt;br/&gt;如今，全球资本正加速涌向人工智能、算力和数字资产，新的财富秩序正在形成。&lt;br/&gt;&lt;br/&gt;一代人有一代人的财富叙事，但投资的底层逻辑从未改变。无论技术如何迭代，耐心、理性与对风险的敬畏，依然是穿越周期的关键。&lt;br/&gt;&lt;br/&gt;2023 年 11 月 28 日，查理·芒格离世。&lt;br/&gt;2026 年 12 月 1 日，沃伦·巴菲特离世。&lt;br/&gt;&lt;br/&gt;相隔三年，投资史上最著名的一对搭档先后谢幕。&lt;br/&gt;&lt;br/&gt;此后，奥马哈仍会举办股东大会，可口可乐和喜诗糖果也依然会出现在会场，但再也看不到两位老人坐在台上谈论投资与人生了。&lt;br/&gt;&lt;br/&gt;R.I.P. Warren Buffett 🕯️&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYfoS54agAAbqGL.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2127924775142162694</guid>
-      <pubDate>Wed, 02 Dec 2026 00:36:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>从救黄仁勋到入股英伟达，特朗普正在下一盘更大的棋。 而此前精准押注黄仁勋复职、单</title>
-      <link>https://x.com/BlockBeatsAsia/status/2127749570218315881</link>
-      <description>&lt;p&gt;从救黄仁勋到入股英伟达，特朗普正在下一盘更大的棋。&lt;br/&gt;&lt;br/&gt;而此前精准押注黄仁勋复职、单笔回报近 20 倍的神秘账户，已经提前下注。&lt;br/&gt;&lt;br/&gt;据 @Semafor 最新报道，特朗普 @realDonaldTrump 正认真考虑由美国政府收购英伟达 $NVDA 股权，多位白宫高级官员和顾问表示，这一想法应当受到认真对待。不过，特朗普尚未就此与英伟达进行沟通。&lt;br/&gt;&lt;br/&gt;值得注意的是，据 @poly_beats 监测，Polymarket 上一名于 11 月 16 日注册的账户，曾在黄仁勋卸任后逆势押注其复职，仅用 6800 美元便收回约 10.94 万美元，净赚超 10 万美元。&lt;br/&gt;&lt;br/&gt;而早在 11 月 28 日，该账户便开始分批押注美国政府年内入股英伟达，目前已投入约 2700 美元，建仓均价为 23.4¢。此外，该账户还押注特朗普赦免黄仁勋，以及英伟达年底成为全球市值最大的公司。&lt;br/&gt;&lt;br/&gt;美国政府直接入股战略科技企业并非没有先例。2025 年，美国政府利用芯片法案补贴换取英特尔 9.9% 的股权。但与英特尔不同，英伟达并不缺钱，也没有同类待发放补贴，政府将以何种方式、何种价格取得股权，仍是未知数。&lt;br/&gt;&lt;br/&gt;更值得关注的是潜在的利益冲突：美国政府一边决定英伟达能向中国出售什么芯片，一边又可能成为英伟达的股东。&lt;br/&gt;&lt;br/&gt;从芯片出口收入分成，到介入 CEO 人事变动，再到考虑直接持股，特朗普政府正在重新定义白宫与硅谷的关系。&lt;br/&gt;&lt;br/&gt;如果交易最终落地，美国政府将不再只是全球 AI 算力产业的监管者，也将成为这场 AI 财富盛宴的直接参与者。&lt;br/&gt;&lt;br/&gt;黄仁勋将于 12 月 3 日出席美国参议院公开听证会。而那个曾精准押注黄仁勋复职的神秘账户，这一次还能押中吗？&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYctaxvbkAAXHaq.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;从救黄仁勋到入股英伟达，特朗普正在下一盘更大的棋。&lt;br/&gt;&lt;br/&gt;而此前精准押注黄仁勋复职、单笔回报近 20 倍的神秘账户，已经提前下注。&lt;br/&gt;&lt;br/&gt;据 @Semafor 最新报道，特朗普 @realDonaldTrump 正认真考虑由美国政府收购英伟达 $NVDA 股权，多位白宫高级官员和顾问表示，这一想法应当受到认真对待。不过，特朗普尚未就此与英伟达进行沟通。&lt;br/&gt;&lt;br/&gt;值得注意的是，据 @poly_beats 监测，Polymarket 上一名于 11 月 16 日注册的账户，曾在黄仁勋卸任后逆势押注其复职，仅用 6800 美元便收回约 10.94 万美元，净赚超 10 万美元。&lt;br/&gt;&lt;br/&gt;而早在 11 月 28 日，该账户便开始分批押注美国政府年内入股英伟达，目前已投入约 2700 美元，建仓均价为 23.4¢。此外，该账户还押注特朗普赦免黄仁勋，以及英伟达年底成为全球市值最大的公司。&lt;br/&gt;&lt;br/&gt;美国政府直接入股战略科技企业并非没有先例。2025 年，美国政府利用芯片法案补贴换取英特尔 9.9% 的股权。但与英特尔不同，英伟达并不缺钱，也没有同类待发放补贴，政府将以何种方式、何种价格取得股权，仍是未知数。&lt;br/&gt;&lt;br/&gt;更值得关注的是潜在的利益冲突：美国政府一边决定英伟达能向中国出售什么芯片，一边又可能成为英伟达的股东。&lt;br/&gt;&lt;br/&gt;从芯片出口收入分成，到介入 CEO 人事变动，再到考虑直接持股，特朗普政府正在重新定义白宫与硅谷的关系。&lt;br/&gt;&lt;br/&gt;如果交易最终落地，美国政府将不再只是全球 AI 算力产业的监管者，也将成为这场 AI 财富盛宴的直接参与者。&lt;br/&gt;&lt;br/&gt;黄仁勋将于 12 月 3 日出席美国参议院公开听证会。而那个曾精准押注黄仁勋复职的神秘账户，这一次还能押中吗？&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYctaxvbkAAXHaq.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2127749570218315881</guid>
-      <pubDate>Tue, 01 Dec 2026 13:00:03 +0000</pubDate>
     </item>
   </channel>
 </rss>

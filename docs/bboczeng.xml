@@ -6,7 +6,69 @@
     <description>Posts from x.com/bboczeng</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 03 Dec 2026 04:57:01 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:59:49 +0000</lastBuildDate>
+    <item>
+      <title>RT: RSA加密都被攻破了，这样看来，日本全国所有银行和政府网站沦陷，估计也就是一个星期</title>
+      <link>https://x.com/bboczeng/status/2128383688169677060</link>
+      <description>&lt;p&gt;RSA加密都被攻破了，这样看来，日本全国所有银行和政府网站沦陷，估计也就是一个星期的事&lt;br/&gt;&lt;br/&gt;日本其实是一个“伪现代化”国家，表面上全盘西化，其实内核守旧、保守、腐朽的很&lt;br/&gt;&lt;br/&gt;都30多年了，这个国家的科技似乎还停留在1990年代，对现代互联网技术的科技进展显得一无所知&lt;br/&gt;&lt;br/&gt;比如他们交水电费还要去便利店，你就不能网上支付吗？&lt;br/&gt;&lt;br/&gt;比如他们去银行开户转账还要带个人印章，你不知道电子签名和加密吗？&lt;br/&gt;&lt;br/&gt;这些技术明明可以改，但日本人——准确地说是政府和企业部门的管理者们，却不断用各种理由推脱，说什么要照顾老人，照顾上一代人&lt;br/&gt;&lt;br/&gt;不好意思，我们的爷爷奶奶都开始刷抖音了，我并不觉得老年人接受新技术有什么问题&lt;br/&gt;&lt;br/&gt;表面上是照顾老人，实际上是为了维护自己的权威，以及彻头彻尾的“懒政”&lt;br/&gt;&lt;br/&gt;在AI大爆发时代，这个国家不仅所有人的个人信息资料都会被拖库，&lt;br/&gt;&lt;br/&gt;这个国家漏洞百出的移民政策，恐怕也即将要被彻底掀翻了&lt;br/&gt;&lt;br/&gt;抗议、埋怨、把怒火发泄到一个把人推下地铁的外国极端分子有什么用呢？&lt;br/&gt;&lt;br/&gt;问题难道不是为什么要设这么多语言学校，给他们长期签证， 并且只能吸引低端劳动力来日本吗？&lt;br/&gt;&lt;br/&gt;为什么日本的工资收入长期无法增长，企业毫无创新，人浮于事人人上班摸鱼，还在坚持Excel考勤&lt;br/&gt;&lt;br/&gt;美国的移民们创造了这个国家最因为为傲，最先进的技术，成为美国经济增长的动力，包括英伟达，SpaceX，特斯拉和大语言模型。&lt;br/&gt;&lt;br/&gt;日本的移民呢？为什么日本只能吸引到越南菲律宾中国的低收入人口？&lt;br/&gt;&lt;br/&gt;被美国人征服之后的日本人内心里，难道没有一点数吗？&lt;br/&gt;&lt;br/&gt;表面上认可美国人的武力和秩序，内心还是抗拒西方文明的进步，学不到他们所有的优势，是这样的吧？&lt;br/&gt;&lt;br/&gt;请日本人正面回答这个问题&lt;br/&gt;&lt;br/&gt;你们这样拧巴和拘谨，经济上沦陷衰退，科技上毫无前途，移民问题沦为反智，政治上被保守右派绑架的国家，&lt;br/&gt;&lt;br/&gt;还有救吗？&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;RSA加密都被攻破了，这样看来，日本全国所有银行和政府网站沦陷，估计也就是一个星期的事&lt;br/&gt;&lt;br/&gt;日本其实是一个“伪现代化”国家，表面上全盘西化，其实内核守旧、保守、腐朽的很&lt;br/&gt;&lt;br/&gt;都30多年了，这个国家的科技似乎还停留在1990年代，对现代互联网技术的科技进展显得一无所知&lt;br/&gt;&lt;br/&gt;比如他们交水电费还要去便利店，你就不能网上支付吗？&lt;br/&gt;&lt;br/&gt;比如他们去银行开户转账还要带个人印章，你不知道电子签名和加密吗？&lt;br/&gt;&lt;br/&gt;这些技术明明可以改，但日本人——准确地说是政府和企业部门的管理者们，却不断用各种理由推脱，说什么要照顾老人，照顾上一代人&lt;br/&gt;&lt;br/&gt;不好意思，我们的爷爷奶奶都开始刷抖音了，我并不觉得老年人接受新技术有什么问题&lt;br/&gt;&lt;br/&gt;表面上是照顾老人，实际上是为了维护自己的权威，以及彻头彻尾的“懒政”&lt;br/&gt;&lt;br/&gt;在AI大爆发时代，这个国家不仅所有人的个人信息资料都会被拖库，&lt;br/&gt;&lt;br/&gt;这个国家漏洞百出的移民政策，恐怕也即将要被彻底掀翻了&lt;br/&gt;&lt;br/&gt;抗议、埋怨、把怒火发泄到一个把人推下地铁的外国极端分子有什么用呢？&lt;br/&gt;&lt;br/&gt;问题难道不是为什么要设这么多语言学校，给他们长期签证， 并且只能吸引低端劳动力来日本吗？&lt;br/&gt;&lt;br/&gt;为什么日本的工资收入长期无法增长，企业毫无创新，人浮于事人人上班摸鱼，还在坚持Excel考勤&lt;br/&gt;&lt;br/&gt;美国的移民们创造了这个国家最因为为傲，最先进的技术，成为美国经济增长的动力，包括英伟达，SpaceX，特斯拉和大语言模型。&lt;br/&gt;&lt;br/&gt;日本的移民呢？为什么日本只能吸引到越南菲律宾中国的低收入人口？&lt;br/&gt;&lt;br/&gt;被美国人征服之后的日本人内心里，难道没有一点数吗？&lt;br/&gt;&lt;br/&gt;表面上认可美国人的武力和秩序，内心还是抗拒西方文明的进步，学不到他们所有的优势，是这样的吧？&lt;br/&gt;&lt;br/&gt;请日本人正面回答这个问题&lt;br/&gt;&lt;br/&gt;你们这样拧巴和拘谨，经济上沦陷衰退，科技上毫无前途，移民问题沦为反智，政治上被保守右派绑架的国家，&lt;br/&gt;&lt;br/&gt;还有救吗？&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2128383688169677060</guid>
+      <pubDate>Thu, 03 Dec 2026 06:59:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>VIX 暴跌近50%，创下最快跌幅纪录 芝加哥期权交易所波动率指数（VIX）在11月20日收盘</title>
+      <link>https://x.com/bboczeng/status/2128376394858274884</link>
+      <description>&lt;p&gt;VIX 暴跌近50%，创下最快跌幅纪录&lt;br/&gt;&lt;br/&gt;芝加哥期权交易所波动率指数（VIX）在11月20日收盘于36附近，随后经历了一轮股市抛售与反弹，在期权持仓格局转变的背景下，到12月2日已跌破19。&lt;br/&gt;&lt;br/&gt;这是数十年来仅有的第二次此类跌幅，并出现了自2016年以来从未有过的连续五个交易日下跌；UVXY 等相关波动率 ETF 跌幅超过40%。&lt;br/&gt;&lt;br/&gt;历史数据显示，在类似的暴跌之后，标普500指数在随后几个月的涨幅通常高于平均水平，不过也有交易员指出，市场上仍有人押注短期走弱，市场风险依然存在。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;VIX 暴跌近50%，创下最快跌幅纪录&lt;br/&gt;&lt;br/&gt;芝加哥期权交易所波动率指数（VIX）在11月20日收盘于36附近，随后经历了一轮股市抛售与反弹，在期权持仓格局转变的背景下，到12月2日已跌破19。&lt;br/&gt;&lt;br/&gt;这是数十年来仅有的第二次此类跌幅，并出现了自2016年以来从未有过的连续五个交易日下跌；UVXY 等相关波动率 ETF 跌幅超过40%。&lt;br/&gt;&lt;br/&gt;历史数据显示，在类似的暴跌之后，标普500指数在随后几个月的涨幅通常高于平均水平，不过也有交易员指出，市场上仍有人押注短期走弱，市场风险依然存在。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2128376394858274884</guid>
+      <pubDate>Thu, 03 Dec 2026 06:30:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>美股是V形恢复了 但比特币却正式，继续进入技术性熊市 特朗普到底想保谁，能保谁 其实</title>
+      <link>https://x.com/bboczeng/status/2128376255917830150</link>
+      <description>&lt;p&gt;美股是V形恢复了&lt;br/&gt;&lt;br/&gt;但比特币却正式，继续进入技术性熊市&lt;br/&gt;&lt;br/&gt;特朗普到底想保谁，能保谁&lt;br/&gt;&lt;br/&gt;其实已经不言自明了&lt;br/&gt;&lt;br/&gt;还不跑吗？&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYmCvG9aYAAtoF4.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;美股是V形恢复了&lt;br/&gt;&lt;br/&gt;但比特币却正式，继续进入技术性熊市&lt;br/&gt;&lt;br/&gt;特朗普到底想保谁，能保谁&lt;br/&gt;&lt;br/&gt;其实已经不言自明了&lt;br/&gt;&lt;br/&gt;还不跑吗？&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYmCvG9aYAAtoF4.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2128376255917830150</guid>
+      <pubDate>Thu, 03 Dec 2026 06:30:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>IREN 股东批准股份回购方案，股价正处于回升之中 在11月24日的年度股东大会上，IREN L</title>
+      <link>https://x.com/bboczeng/status/2128373248329241022</link>
+      <description>&lt;p&gt;IREN 股东批准股份回购方案，股价正处于回升之中&lt;br/&gt;&lt;br/&gt;在11月24日的年度股东大会上，IREN Limited 股东以压倒性多数批准了预付远期和有上限的看涨期权（capped call）交易，涉及股份最多可达1.644亿股，接近当前总股本的39%，用于对冲可转换票据并限制未来的股权稀释。这家澳大利亚 AI 基础设施公司目前股价约为16.23美元，较2026年早些时候超过67美元的峰值已大幅回落；&lt;br/&gt;&lt;br/&gt;12月1日提交给美国证券交易委员会（SEC）的文件公布后，股价出现反弹，一位投资者提到，其持有的27,000股的账面亏损已从69%收窄至57%。&lt;br/&gt;&lt;br/&gt;在客户预付款覆盖大部分 GPU 成本，以及微软大额合同等交易的支撑下，这些批准意味着公司正在摆脱依靠增发股票融资的路径，不过质疑者指出，在时间表和资金方面仍存在执行风险。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;IREN 股东批准股份回购方案，股价正处于回升之中&lt;br/&gt;&lt;br/&gt;在11月24日的年度股东大会上，IREN Limited 股东以压倒性多数批准了预付远期和有上限的看涨期权（capped call）交易，涉及股份最多可达1.644亿股，接近当前总股本的39%，用于对冲可转换票据并限制未来的股权稀释。这家澳大利亚 AI 基础设施公司目前股价约为16.23美元，较2026年早些时候超过67美元的峰值已大幅回落；&lt;br/&gt;&lt;br/&gt;12月1日提交给美国证券交易委员会（SEC）的文件公布后，股价出现反弹，一位投资者提到，其持有的27,000股的账面亏损已从69%收窄至57%。&lt;br/&gt;&lt;br/&gt;在客户预付款覆盖大部分 GPU 成本，以及微软大额合同等交易的支撑下，这些批准意味着公司正在摆脱依靠增发股票融资的路径，不过质疑者指出，在时间表和资金方面仍存在执行风险。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2128373248329241022</guid>
+      <pubDate>Thu, 03 Dec 2026 06:18:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>Salesforce 股价下跌10%，尽管第三季度财报大幅超预期 公司公布营收116.3亿美元，高于</title>
+      <link>https://x.com/bboczeng/status/2128373038307844383</link>
+      <description>&lt;p&gt;Salesforce 股价下跌10%，尽管第三季度财报大幅超预期&lt;br/&gt;&lt;br/&gt;公司公布营收116.3亿美元，高于预期的114.6亿美元；调整后每股收益为4.14美元，远超预期的3.45美元。订阅收入达111亿美元，同比增长14%；&lt;br/&gt;&lt;br/&gt;当前剩余履约义务（cRPO）增至336亿美元。但第四季度营收指引为121.4亿至122.9亿美元，低于市场一致预期的123.4亿美元，令市场对 Agentforce 等产品能否带动 AI 收入增长产生疑虑。&lt;br/&gt;&lt;br/&gt;投资者将此与 Snowflake 因指引乐观而股价上涨相对照，凸显出前景展望如今已主导科技公司财报后的市场反应。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Salesforce 股价下跌10%，尽管第三季度财报大幅超预期&lt;br/&gt;&lt;br/&gt;公司公布营收116.3亿美元，高于预期的114.6亿美元；调整后每股收益为4.14美元，远超预期的3.45美元。订阅收入达111亿美元，同比增长14%；&lt;br/&gt;&lt;br/&gt;当前剩余履约义务（cRPO）增至336亿美元。但第四季度营收指引为121.4亿至122.9亿美元，低于市场一致预期的123.4亿美元，令市场对 Agentforce 等产品能否带动 AI 收入增长产生疑虑。&lt;br/&gt;&lt;br/&gt;投资者将此与 Snowflake 因指引乐观而股价上涨相对照，凸显出前景展望如今已主导科技公司财报后的市场反应。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2128373038307844383</guid>
+      <pubDate>Thu, 03 Dec 2026 06:17:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>在被问及 AI 是否已经破解了用于保护互联网安全的 RSA-2048 加密时，CloudFlare CEO表</title>
+      <link>https://x.com/bboczeng/status/2128372407954223522</link>
+      <description>&lt;p&gt;在被问及 AI 是否已经破解了用于保护互联网安全的 RSA-2048 加密时，CloudFlare CEO表示：&lt;br/&gt;&lt;br/&gt;&amp;quot;比这更糟。&amp;quot;&lt;br/&gt;&lt;br/&gt;&amp;quot;你可以假定，所有使用 RSA 或椭圆曲线密码学(Elliptic Curve Cryptography)的东西都已经不安全了。&amp;quot;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYl_bEGaUAA9RaV.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;在被问及 AI 是否已经破解了用于保护互联网安全的 RSA-2048 加密时，CloudFlare CEO表示：&lt;br/&gt;&lt;br/&gt;&amp;quot;比这更糟。&amp;quot;&lt;br/&gt;&lt;br/&gt;&amp;quot;你可以假定，所有使用 RSA 或椭圆曲线密码学(Elliptic Curve Cryptography)的东西都已经不安全了。&amp;quot;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYl_bEGaUAA9RaV.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2128372407954223522</guid>
+      <pubDate>Thu, 03 Dec 2026 06:14:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>Anthropic联手Amazon，谷歌，苹果，微软等各大公司发表声明 RSA+椭圆加密被破解了 人</title>
+      <link>https://x.com/bboczeng/status/2128371953493057886</link>
+      <description>&lt;p&gt;Anthropic联手Amazon，谷歌，苹果，微软等各大公司发表声明&lt;br/&gt;&lt;br/&gt;RSA+椭圆加密被破解了&lt;br/&gt;&lt;br/&gt;人类科技进入奇点&lt;br/&gt;&lt;br/&gt;这次的Simulation马上要结束了&lt;br/&gt;&lt;br/&gt;大家好好抓紧机会，&lt;br/&gt;&lt;br/&gt;享受属于自己的，最后时刻吧&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/TaoRay/status/2128368471839044044"&gt;@TaoRay&lt;/a&gt;&lt;/p&gt;&lt;p&gt;比特币发生了什么？突然急跳水？我虽然不炒币，但是我非常关注其流动性指标和金丝雀的意义。&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;Anthropic联手Amazon，谷歌，苹果，微软等各大公司发表声明&lt;br/&gt;&lt;br/&gt;RSA+椭圆加密被破解了&lt;br/&gt;&lt;br/&gt;人类科技进入奇点&lt;br/&gt;&lt;br/&gt;这次的Simulation马上要结束了&lt;br/&gt;&lt;br/&gt;大家好好抓紧机会，&lt;br/&gt;&lt;br/&gt;享受属于自己的，最后时刻吧&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/TaoRay/status/2128368471839044044"&gt;@TaoRay&lt;/a&gt;&lt;/p&gt;&lt;p&gt;比特币发生了什么？突然急跳水？我虽然不炒币，但是我非常关注其流动性指标和金丝雀的意义。&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2128371953493057886</guid>
+      <pubDate>Thu, 03 Dec 2026 06:13:11 +0000</pubDate>
+    </item>
     <item>
       <title>特朗普为了在任上再捞一笔 真的疯了</title>
       <link>https://x.com/bboczeng/status/2128352784714281067</link>
@@ -36,72 +98,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/ooxxjp/status/2128078755411497339"&gt;@ooxxjp&lt;/a&gt;&lt;/p&gt;&lt;p&gt;這個玉川集團真是把人礦玩明白了，除了語言學校還做研修生（現代黑奴）輸送生意😂&lt;br/&gt;&lt;br/&gt;玉川集團主體是株式会社タマガワ（株式會社玉川），法人番号6010501018690，代表董事長：玉川蓓，上一任董事長（現任會長）：玉川守。&lt;br/&gt;&lt;br/&gt;語言學校業務：玉川國際學院、玉川國際學院文化部、常陸学院、佐原学園。四所學校取得了入管局的認定，但並非日本文部科學省認定的日本語教育機構。&lt;br/&gt;玉川國際學院本校學生中國66人，越南53人。（2022）&lt;br/&gt;文化部學生中國76人，尼泊爾45人，斯里蘭卡13人。（2026）&lt;br/&gt;張雨軒就讀的是本校還是文化部不確定～&lt;br/&gt;&lt;br/&gt;研修生業務：新日本異業種事業協同組合（從海外給日本企業輸送廉價勞動力的機構，被送過來的人在合同期內不能離開日本，中國越南尼泊爾研修生比較多，因為工資低，大多從事農業，工廠流水線這類工作，被調侃為現代黑奴），法人番号5010505002477。&lt;br/&gt;&lt;br/&gt;學校所在那棟大樓，玉川國際大廈（東京都台東区浅草橋5-15-10），註冊了7家公司：&lt;br/&gt;株式会社タマガワ（株式會社玉川）&lt;br/&gt;株式会社玉川国際学院&lt;br/&gt;株式会社玉国（佐原学園運營商）&lt;br/&gt;新日本異業種事業協同組合（負責輸送研修生）&lt;br/&gt;株式会社ロードプラン&lt;br/&gt;アロープラン株式会社&lt;br/&gt;国際土地開発&lt;br/&gt;&lt;br/&gt;把學生教室，老師辦公室，全部用來當公司的註冊地址，所有公司共用一個地址，一個傳真號碼。原本玉川國際學院計劃在2029年以前拿到文部科學省認定的日本語教育機構，現在看來優良校都保不住了，目前正在緊急修改官網中，估計是要把這些信息撤掉，玉川蓓大小姐對不住了😂&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYhvjyta0AAPK6P.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYhvkCxbkAAyZN9.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYhvl2bbwAEW3MH.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYhvmVLbgAA2Zg2.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYhvm4FbIAAWJzJ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/bboczeng/status/2128259295510933652</guid>
       <pubDate>Wed, 02 Dec 2026 22:45:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>越来越多的GB300订单被取消 这是好事？ 😅😅😅</title>
-      <link>https://x.com/bboczeng/status/2128254823955038620</link>
-      <description>&lt;p&gt;越来越多的GB300订单被取消&lt;br/&gt;&lt;br/&gt;这是好事？&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/gpujack/status/2128209301575516313"&gt;@gpujack&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我们在 @GPUMart 仍然收到大量已取消的 B300/GB300 订单。到目前为止库存约为 20 亿美元。 &lt;br/&gt;&lt;br/&gt;这些订单均将于现在至 2027 年第一季度期间交付。 &lt;br/&gt;&lt;br/&gt;我认为我们很快就会看到一波被取消的数据中心（又名取消数据中心）涌入市场。过去 24 小时内出现了一些 MW。 &lt;br/&gt;&lt;br/&gt;GPU Mart 正在积极为美国客户匹配废弃的 GPU 和废弃的托管服务器。 &lt;br/&gt;&lt;br/&gt;假期期间我将继续管理美国 AI Infra 孤儿院。&lt;/p&gt;&lt;p&gt;we&amp;#x27;re still getting a lot of cancelled B300/GB300 orders at @GPUMart. Around $2B in inventory so far. &lt;br/&gt;&lt;br/&gt;these orders were all to be delivered between now and Q1 2027. &lt;br/&gt;&lt;br/&gt;I think we&amp;#x27;ll see a wave of cancelled data centers aka cancel-colo hit the market soon. A few MWs have popped up in the last 24hrs. &lt;br/&gt;&lt;br/&gt;GPU Mart is actively matching abandoned GPUs w/ abandoned colo for US-based clients. &lt;br/&gt;&lt;br/&gt;I&amp;#x27;ll continue running the United States of AI Infra Orphanage through the holidays.&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;越来越多的GB300订单被取消&lt;br/&gt;&lt;br/&gt;这是好事？&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/gpujack/status/2128209301575516313"&gt;@gpujack&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我们在 @GPUMart 仍然收到大量已取消的 B300/GB300 订单。到目前为止库存约为 20 亿美元。 &lt;br/&gt;&lt;br/&gt;这些订单均将于现在至 2027 年第一季度期间交付。 &lt;br/&gt;&lt;br/&gt;我认为我们很快就会看到一波被取消的数据中心（又名取消数据中心）涌入市场。过去 24 小时内出现了一些 MW。 &lt;br/&gt;&lt;br/&gt;GPU Mart 正在积极为美国客户匹配废弃的 GPU 和废弃的托管服务器。 &lt;br/&gt;&lt;br/&gt;假期期间我将继续管理美国 AI Infra 孤儿院。&lt;/p&gt;&lt;p&gt;we&amp;#x27;re still getting a lot of cancelled B300/GB300 orders at @GPUMart. Around $2B in inventory so far. &lt;br/&gt;&lt;br/&gt;these orders were all to be delivered between now and Q1 2027. &lt;br/&gt;&lt;br/&gt;I think we&amp;#x27;ll see a wave of cancelled data centers aka cancel-colo hit the market soon. A few MWs have popped up in the last 24hrs. &lt;br/&gt;&lt;br/&gt;GPU Mart is actively matching abandoned GPUs w/ abandoned colo for US-based clients. &lt;br/&gt;&lt;br/&gt;I&amp;#x27;ll continue running the United States of AI Infra Orphanage through the holidays.&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2128254823955038620</guid>
-      <pubDate>Wed, 02 Dec 2026 22:27:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>继亚马逊之后，各大公司都开始推出自己的芯片，并且至少在一项关键指标上超越英伟达 </title>
-      <link>https://x.com/bboczeng/status/2128239056211611803</link>
-      <description>&lt;p&gt;继亚马逊之后，各大公司都开始推出自己的芯片，并且至少在一项关键指标上超越英伟达&lt;br/&gt;&lt;br/&gt;这意味着，缺乏芯片设计经验的中国未来可能会成为英伟达GPU的最大甚至唯一买家&lt;br/&gt;&lt;br/&gt;我也理解黄仁勋为何如此焦虑了&lt;br/&gt;&lt;br/&gt;英伟达不倒，AI不会好啊&lt;br/&gt;&lt;br/&gt;太贵了！&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/liquidtrading/status/2128184975942201355"&gt;@liquidtrading&lt;/a&gt;&lt;/p&gt;&lt;p&gt;最新消息：谷歌 ($GOOGL) 展示了其 Ironwood TPU，每芯片每秒可处理 4,997 个令牌，从而加剧了与 Nvidia ($NVDA) 和 Cerebras ($CBRS) 的竞争。&lt;br/&gt;&lt;br/&gt;早期的基准测试显示，Ironwood 的性价比比 Nvidia 的 B200 和 B300 高出 50%。&lt;/p&gt;&lt;p&gt;JUST IN: Google ($GOOGL) is showcasing its Ironwood TPU hitting 4,997 tokens per second per chip, stepping up competition with Nvidia ($NVDA) and Cerebras ($CBRS).&lt;br/&gt;&lt;br/&gt;Earlier benchmarks showed Ironwood with up to 50% better performance per dollar than Nvidia&amp;#x27;s B200 and B300.&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYjU53zWYAA6_N0.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;继亚马逊之后，各大公司都开始推出自己的芯片，并且至少在一项关键指标上超越英伟达&lt;br/&gt;&lt;br/&gt;这意味着，缺乏芯片设计经验的中国未来可能会成为英伟达GPU的最大甚至唯一买家&lt;br/&gt;&lt;br/&gt;我也理解黄仁勋为何如此焦虑了&lt;br/&gt;&lt;br/&gt;英伟达不倒，AI不会好啊&lt;br/&gt;&lt;br/&gt;太贵了！&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/liquidtrading/status/2128184975942201355"&gt;@liquidtrading&lt;/a&gt;&lt;/p&gt;&lt;p&gt;最新消息：谷歌 ($GOOGL) 展示了其 Ironwood TPU，每芯片每秒可处理 4,997 个令牌，从而加剧了与 Nvidia ($NVDA) 和 Cerebras ($CBRS) 的竞争。&lt;br/&gt;&lt;br/&gt;早期的基准测试显示，Ironwood 的性价比比 Nvidia 的 B200 和 B300 高出 50%。&lt;/p&gt;&lt;p&gt;JUST IN: Google ($GOOGL) is showcasing its Ironwood TPU hitting 4,997 tokens per second per chip, stepping up competition with Nvidia ($NVDA) and Cerebras ($CBRS).&lt;br/&gt;&lt;br/&gt;Earlier benchmarks showed Ironwood with up to 50% better performance per dollar than Nvidia&amp;#x27;s B200 and B300.&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYjU53zWYAA6_N0.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2128239056211611803</guid>
-      <pubDate>Wed, 02 Dec 2026 21:25:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>据 Axios 报道，参议员伯尼·桑德斯（Bernie Sanders）将于周三在参议院发言，宣布人工</title>
-      <link>https://x.com/bboczeng/status/2128231094642422055</link>
-      <description>&lt;p&gt;据 Axios 报道，参议员伯尼·桑德斯（Bernie Sanders）将于周三在参议院发言，宣布人工智能构成国家紧急状态。&lt;br/&gt;&lt;br/&gt;他将呼吁立即暂停发展先进 AI，永久禁止超级智能，并设立内阁级别的人工智能部（Department of AI）。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;据 Axios 报道，参议员伯尼·桑德斯（Bernie Sanders）将于周三在参议院发言，宣布人工智能构成国家紧急状态。&lt;br/&gt;&lt;br/&gt;他将呼吁立即暂停发展先进 AI，永久禁止超级智能，并设立内阁级别的人工智能部（Department of AI）。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2128231094642422055</guid>
-      <pubDate>Wed, 02 Dec 2026 20:53:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>据Citadel Securities，11月股市的大幅抛售可能为年末上涨行情铺平了道路：投资者仓位</title>
-      <link>https://x.com/bboczeng/status/2128221868742303950</link>
-      <description>&lt;p&gt;据Citadel Securities，11月股市的大幅抛售可能为年末上涨行情铺平了道路：投资者仓位已大幅削减，波动率状况正在改善，散户和企业的买盘需求持续存在，这些因素共同为美股营造了更为有利的环境。&lt;br/&gt;&lt;br/&gt;系统化基金在11月波动期间削减了敞口，之后有望成为一股重要的买盘来源。&lt;br/&gt;&lt;br/&gt;Citadel Securities的商品交易顾问（CTA）模型显示，其美股仓位在11月20日降至2025年4月8日以来的最看空水平，三天后便产生了135亿美元的买盘。此后，CTA已回补约181亿美元的头寸，不过整体仓位仍处于过去一年的第10百分位。&lt;br/&gt;&lt;br/&gt;波动率控制策略可能带来进一步的需求。Citadel Securities的10%波动率目标模型已于10月15日将股票配置比例从96%降至35%，但预计即便市场持平，到12月4日也将升至38%。&lt;br/&gt;&lt;br/&gt;散户投资者整体仍保持看多，即便在跌幅最为剧烈的时候，期权交易也偏向看涨期权。与此同时，据Citadel数据，今年以来美国企业已授权创纪录的1.65万亿美元股票回购。&lt;br/&gt;&lt;br/&gt;季节性因素是另一个潜在利好。标普500指数在10月和11月均下跌，这一走势自1943年以来已出现10次，而12月每次都收涨，平均涨幅为4%。&lt;br/&gt;&lt;br/&gt;标普500指数近期已出现反弹，不过纳斯达克100指数仍较10月初的高点低约12%。标普500指数较峰值低5.5%。&lt;br/&gt;“这些因素可能成为年底前股票需求的又一重要来源，”&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;据Citadel Securities，11月股市的大幅抛售可能为年末上涨行情铺平了道路：投资者仓位已大幅削减，波动率状况正在改善，散户和企业的买盘需求持续存在，这些因素共同为美股营造了更为有利的环境。&lt;br/&gt;&lt;br/&gt;系统化基金在11月波动期间削减了敞口，之后有望成为一股重要的买盘来源。&lt;br/&gt;&lt;br/&gt;Citadel Securities的商品交易顾问（CTA）模型显示，其美股仓位在11月20日降至2025年4月8日以来的最看空水平，三天后便产生了135亿美元的买盘。此后，CTA已回补约181亿美元的头寸，不过整体仓位仍处于过去一年的第10百分位。&lt;br/&gt;&lt;br/&gt;波动率控制策略可能带来进一步的需求。Citadel Securities的10%波动率目标模型已于10月15日将股票配置比例从96%降至35%，但预计即便市场持平，到12月4日也将升至38%。&lt;br/&gt;&lt;br/&gt;散户投资者整体仍保持看多，即便在跌幅最为剧烈的时候，期权交易也偏向看涨期权。与此同时，据Citadel数据，今年以来美国企业已授权创纪录的1.65万亿美元股票回购。&lt;br/&gt;&lt;br/&gt;季节性因素是另一个潜在利好。标普500指数在10月和11月均下跌，这一走势自1943年以来已出现10次，而12月每次都收涨，平均涨幅为4%。&lt;br/&gt;&lt;br/&gt;标普500指数近期已出现反弹，不过纳斯达克100指数仍较10月初的高点低约12%。标普500指数较峰值低5.5%。&lt;br/&gt;“这些因素可能成为年底前股票需求的又一重要来源，”&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2128221868742303950</guid>
-      <pubDate>Wed, 02 Dec 2026 20:16:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>这算什么，有本事去中南海，天安门广场游行 看看咱们党的坦克，压不压外国人！ 🥲🥲🥲</title>
-      <link>https://x.com/bboczeng/status/2128220526414086474</link>
-      <description>&lt;p&gt;这算什么，有本事去中南海，天安门广场游行&lt;br/&gt;&lt;br/&gt;看看咱们党的坦克，压不压外国人！&lt;br/&gt;&lt;br/&gt;🥲🥲🥲&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/DongBeiYuZaiLXF/status/2128129960586223864"&gt;@DongBeiYuZaiLXF&lt;/a&gt;&lt;/p&gt;&lt;p&gt;事儿越来越大了，现在日本人跑到中国大使馆门口抗议去了。&lt;br/&gt;&lt;br/&gt;我都觉得是去对地方了。因为你到入管去闹事的话，极大概率会伤害无辜，尤其是其他外国人的利益。&lt;br/&gt;&lt;br/&gt;直接奔着中国政府去吧，从源头上把隐患堵住。&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2128054180883632128/img/g9itu5VUvmS2Pxh2.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;这算什么，有本事去中南海，天安门广场游行&lt;br/&gt;&lt;br/&gt;看看咱们党的坦克，压不压外国人！&lt;br/&gt;&lt;br/&gt;🥲🥲🥲&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/DongBeiYuZaiLXF/status/2128129960586223864"&gt;@DongBeiYuZaiLXF&lt;/a&gt;&lt;/p&gt;&lt;p&gt;事儿越来越大了，现在日本人跑到中国大使馆门口抗议去了。&lt;br/&gt;&lt;br/&gt;我都觉得是去对地方了。因为你到入管去闹事的话，极大概率会伤害无辜，尤其是其他外国人的利益。&lt;br/&gt;&lt;br/&gt;直接奔着中国政府去吧，从源头上把隐患堵住。&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2128054180883632128/img/g9itu5VUvmS2Pxh2.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2128220526414086474</guid>
-      <pubDate>Wed, 02 Dec 2026 20:11:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>我突然感觉日本可能要大范围取缔语言学校了 中国底层好不容易找到的一条，走进文明国</title>
-      <link>https://x.com/bboczeng/status/2128216762877710348</link>
-      <description>&lt;p&gt;我突然感觉日本可能要大范围取缔语言学校了&lt;br/&gt;&lt;br/&gt;中国底层好不容易找到的一条，走进文明国度的上岸途径&lt;br/&gt;&lt;br/&gt;将被彻底掐断&lt;br/&gt;&lt;br/&gt;完蛋了，这下子只能留在国内，继续给总书记添麻烦了&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Ryoko_starmoon/status/2127609766348272000"&gt;@Ryoko_starmoon&lt;/a&gt;&lt;/p&gt;&lt;p&gt;有些话可能日本人不爱听，但是贵国的语言学校和留学签证制度，配合共产党的严刑峻法，本身就是更容易筛选出前科犯和精神病，堪比上世纪被卡斯特罗送到佛罗里达的古巴黑帮，以至于中国人在日本被「同胞」加害的概率比在国内都高，但凡入境前查下无犯罪记录证明和社会征信都不至于涌入这么多社会渣滓。&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;我突然感觉日本可能要大范围取缔语言学校了&lt;br/&gt;&lt;br/&gt;中国底层好不容易找到的一条，走进文明国度的上岸途径&lt;br/&gt;&lt;br/&gt;将被彻底掐断&lt;br/&gt;&lt;br/&gt;完蛋了，这下子只能留在国内，继续给总书记添麻烦了&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Ryoko_starmoon/status/2127609766348272000"&gt;@Ryoko_starmoon&lt;/a&gt;&lt;/p&gt;&lt;p&gt;有些话可能日本人不爱听，但是贵国的语言学校和留学签证制度，配合共产党的严刑峻法，本身就是更容易筛选出前科犯和精神病，堪比上世纪被卡斯特罗送到佛罗里达的古巴黑帮，以至于中国人在日本被「同胞」加害的概率比在国内都高，但凡入境前查下无犯罪记录证明和社会征信都不至于涌入这么多社会渣滓。&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2128216762877710348</guid>
-      <pubDate>Wed, 02 Dec 2026 19:56:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>RT: 对于我们这种大盘定投党来说，美股未来一个月的涨涨跌跌，事实上都已经和我无关 除非</title>
-      <link>https://x.com/bboczeng/status/2128035886634037589</link>
-      <description>&lt;p&gt;对于我们这种大盘定投党来说，美股未来一个月的涨涨跌跌，事实上都已经和我无关&lt;br/&gt;&lt;br/&gt;除非他再次进入击球区（baseline I，II或者III）&lt;br/&gt;&lt;br/&gt;否则，放在SGOV里的钱就继续领利息，每个月月初卖一点用来定投&lt;br/&gt;&lt;br/&gt;之所以买个月月初卖一点，是因为要拿到下个月1号，上个月的持仓才能有资格除息&lt;br/&gt;&lt;br/&gt;比如，今天（12/1）我卖掉了用于整个12个月的5x voo定投量，现已到账，接来20个交易日老老实实定投就好&lt;br/&gt;&lt;br/&gt;如果27年美股再次暴跌进入击球区，我就一次性卖掉SGOV抄底，不等这点利息了&lt;br/&gt;&lt;br/&gt;当然，这些是无法预计的，但要时刻做好准备&lt;br/&gt;&lt;br/&gt;总而言之：&lt;br/&gt;&lt;br/&gt;1） 我对美股未来几年的平均回报率依然是bearish的，&lt;br/&gt;&lt;br/&gt;2）我不认为半导体这些个股能回到前高&lt;br/&gt;&lt;br/&gt;3）但我鼓励你们去赌博。亏光觉悟之后，定投戒赌群的大门，永远向你敞开&lt;br/&gt;&lt;br/&gt;谢谢大家&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/nakanakanakamcd/status/2127887411711717837"&gt;@nakanakanakamcd&lt;/a&gt;&lt;/p&gt;&lt;p&gt;友情提示短期内美股的回调将要开始，我不知道会跌几天但是美元指数走强且美债10年期再次接近5.1%将会使短期强劲反弹的美股开始有回调的脆弱性&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYfGUdAaIAEKy0n.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYfGUc7aoAEFM6z.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;对于我们这种大盘定投党来说，美股未来一个月的涨涨跌跌，事实上都已经和我无关&lt;br/&gt;&lt;br/&gt;除非他再次进入击球区（baseline I，II或者III）&lt;br/&gt;&lt;br/&gt;否则，放在SGOV里的钱就继续领利息，每个月月初卖一点用来定投&lt;br/&gt;&lt;br/&gt;之所以买个月月初卖一点，是因为要拿到下个月1号，上个月的持仓才能有资格除息&lt;br/&gt;&lt;br/&gt;比如，今天（12/1）我卖掉了用于整个12个月的5x voo定投量，现已到账，接来20个交易日老老实实定投就好&lt;br/&gt;&lt;br/&gt;如果27年美股再次暴跌进入击球区，我就一次性卖掉SGOV抄底，不等这点利息了&lt;br/&gt;&lt;br/&gt;当然，这些是无法预计的，但要时刻做好准备&lt;br/&gt;&lt;br/&gt;总而言之：&lt;br/&gt;&lt;br/&gt;1） 我对美股未来几年的平均回报率依然是bearish的，&lt;br/&gt;&lt;br/&gt;2）我不认为半导体这些个股能回到前高&lt;br/&gt;&lt;br/&gt;3）但我鼓励你们去赌博。亏光觉悟之后，定投戒赌群的大门，永远向你敞开&lt;br/&gt;&lt;br/&gt;谢谢大家&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/nakanakanakamcd/status/2127887411711717837"&gt;@nakanakanakamcd&lt;/a&gt;&lt;/p&gt;&lt;p&gt;友情提示短期内美股的回调将要开始，我不知道会跌几天但是美元指数走强且美债10年期再次接近5.1%将会使短期强劲反弹的美股开始有回调的脆弱性&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYfGUdAaIAEKy0n.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYfGUc7aoAEFM6z.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2128035886634037589</guid>
-      <pubDate>Wed, 02 Dec 2026 07:57:47 +0000</pubDate>
     </item>
   </channel>
 </rss>

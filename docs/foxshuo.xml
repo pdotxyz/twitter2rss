@@ -6,7 +6,17 @@
     <description>Posts from x.com/foxshuo</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 03 Dec 2026 02:06:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:57:00 +0000</lastBuildDate>
+    <item>
+      <title>豆姐还是你豆姐……</title>
+      <link>https://x.com/foxshuo/status/2128382978741186672</link>
+      <description>&lt;p&gt;豆姐还是你豆姐……&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYje8upbQAA2bmY.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;豆姐还是你豆姐……&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYje8upbQAA2bmY.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/foxshuo/status/2128382978741186672</guid>
+      <pubDate>Thu, 03 Dec 2026 06:57:00 +0000</pubDate>
+    </item>
     <item>
       <title>巴西凭什么欺负中国企业？</title>
       <link>https://x.com/foxshuo/status/2128309746230870350</link>
@@ -196,16 +206,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HXf0JmcaUAAjNB6.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/foxshuo/status/2123599710519009455</guid>
       <pubDate>Fri, 20 Nov 2026 02:10:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>AI实在是太好用啦~</title>
-      <link>https://x.com/foxshuo/status/2123433585634127925</link>
-      <description>&lt;p&gt;AI实在是太好用啦~&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2123433537437360128/img/BeIg-O337OEyop6x.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;AI实在是太好用啦~&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2123433537437360128/img/BeIg-O337OEyop6x.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/foxshuo/status/2123433585634127925</guid>
-      <pubDate>Thu, 19 Nov 2026 15:09:52 +0000</pubDate>
     </item>
   </channel>
 </rss>

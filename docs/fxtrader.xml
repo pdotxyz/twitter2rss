@@ -6,7 +6,17 @@
     <description>Posts from x.com/fxtrader</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 03 Dec 2026 04:00:52 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:19:46 +0000</lastBuildDate>
+    <item>
+      <title>中共中央军委：大力选拔任用对党忠诚表里如一干部。 “持续纯正选人用人政治生态，大力</title>
+      <link>https://x.com/fxtrader/status/2128373609899213022</link>
+      <description>&lt;p&gt;中共中央军委：大力选拔任用对党忠诚表里如一干部。&lt;br/&gt;&lt;br/&gt;“持续纯正选人用人政治生态，大力选拔任用对党忠诚、表里如一、担当尽责、实绩突出、清正廉洁的干部，为强军事业发展提供坚强组织保证”。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYmAWrxaIAAHwaf.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;中共中央军委：大力选拔任用对党忠诚表里如一干部。&lt;br/&gt;&lt;br/&gt;“持续纯正选人用人政治生态，大力选拔任用对党忠诚、表里如一、担当尽责、实绩突出、清正廉洁的干部，为强军事业发展提供坚强组织保证”。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYmAWrxaIAAHwaf.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fxtrader/status/2128373609899213022</guid>
+      <pubDate>Thu, 03 Dec 2026 06:19:46 +0000</pubDate>
+    </item>
     <item>
       <title>在分别对黄仁勋与英伟达首席法律顾问Teter连续两天的问询后，众议院外交事务委员会主</title>
       <link>https://x.com/fxtrader/status/2128338653105832041</link>
@@ -168,30 +178,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYgZcDLbAAAvScs.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fxtrader/status/2127978816543006967</guid>
       <pubDate>Wed, 02 Dec 2026 04:11:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>亚马逊最新发布开源权重大模型Ergo，自称登顶美国开源模型榜。对标中国的Kimi，主打快</title>
-      <link>https://x.com/fxtrader/status/2127957273863712801</link>
-      <description>&lt;p&gt;亚马逊最新发布开源权重大模型Ergo，自称登顶美国开源模型榜。对标中国的Kimi，主打快和便宜，专攻代码与智能体任务。采用混合专家架构，总参数1.1万亿，每个token只激活550亿。上下文窗口100万token，单次最多输出128K token。目前仅支持文本。&lt;br/&gt;&lt;br/&gt;亚马逊称Ergo在自己报告的7项编程基准上，都是美国开源模型第一，在所有开源模型里排第一或第二。&lt;br/&gt;&lt;br/&gt;更值得关注的是亚马逊的技术方向，通过将自家Trainium3芯片与专门用于Token生成阶段的SRAM芯片结合，减少推理过程中的数据访问瓶颈。&lt;br/&gt;&lt;br/&gt;在Amazon Bedrock上跑在Trainium3芯片上，输出速度超过每秒400 token，官方说是同类模型的两倍以上；Turbo模式可达每秒2200 token。&lt;br/&gt;&lt;br/&gt;不过，亚马逊也承认Ergo的短板，第一次尝试的准确率不如最强的闭源模型，建议让智能体自己测试和验证改动。而且当前版本专攻编程，通用知识和科学推理的分数相对偏低。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYgD2hUbIAE78oA.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYgFGSwbsAAJCjI.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYgFMaCbMAAsbGM.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYgFSmcbQAAjK1C.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;亚马逊最新发布开源权重大模型Ergo，自称登顶美国开源模型榜。对标中国的Kimi，主打快和便宜，专攻代码与智能体任务。采用混合专家架构，总参数1.1万亿，每个token只激活550亿。上下文窗口100万token，单次最多输出128K token。目前仅支持文本。&lt;br/&gt;&lt;br/&gt;亚马逊称Ergo在自己报告的7项编程基准上，都是美国开源模型第一，在所有开源模型里排第一或第二。&lt;br/&gt;&lt;br/&gt;更值得关注的是亚马逊的技术方向，通过将自家Trainium3芯片与专门用于Token生成阶段的SRAM芯片结合，减少推理过程中的数据访问瓶颈。&lt;br/&gt;&lt;br/&gt;在Amazon Bedrock上跑在Trainium3芯片上，输出速度超过每秒400 token，官方说是同类模型的两倍以上；Turbo模式可达每秒2200 token。&lt;br/&gt;&lt;br/&gt;不过，亚马逊也承认Ergo的短板，第一次尝试的准确率不如最强的闭源模型，建议让智能体自己测试和验证改动。而且当前版本专攻编程，通用知识和科学推理的分数相对偏低。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYgD2hUbIAE78oA.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYgFGSwbsAAJCjI.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYgFMaCbMAAsbGM.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYgFSmcbQAAjK1C.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fxtrader/status/2127957273863712801</guid>
-      <pubDate>Wed, 02 Dec 2026 02:45:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>#观察 Ergo在亚马逊自研的Trainium3上运行，用低价走量，相当于是给AWS的AI云业务和自</title>
-      <link>https://x.com/fxtrader/status/2127958711796924518</link>
-      <description>&lt;p&gt;#观察 Ergo在亚马逊自研的Trainium3上运行，用低价走量，相当于是给AWS的AI云业务和自研芯片做一次展示。&lt;br/&gt;目前美国市场需要一家可信赖的美国企业提供有竞争力的开放权重模型，这使得Ergo也被赋予了地缘政治战略的色彩。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;#观察 Ergo在亚马逊自研的Trainium3上运行，用低价走量，相当于是给AWS的AI云业务和自研芯片做一次展示。&lt;br/&gt;目前美国市场需要一家可信赖的美国企业提供有竞争力的开放权重模型，这使得Ergo也被赋予了地缘政治战略的色彩。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fxtrader/status/2127958711796924518</guid>
-      <pubDate>Wed, 02 Dec 2026 02:51:07 +0000</pubDate>
     </item>
   </channel>
 </rss>
