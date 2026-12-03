@@ -6,7 +6,27 @@
     <description>Posts from x.com/dharmatrade</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 30 Nov 2026 19:47:39 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 07:28:12 +0000</lastBuildDate>
+    <item>
+      <title>舍瓦纳 一种 Lisp Machine 风格的桌面，位于一个主机窗口内，完全用 Chez Scheme 编写</title>
+      <link>https://x.com/dharmatrade/status/2117868308418769362</link>
+      <description>&lt;p&gt;舍瓦纳&lt;br/&gt;&lt;br/&gt;一种 Lisp Machine 风格的桌面，位于一个主机窗口内，完全用 Chez Scheme 编写。&lt;br/&gt;&lt;br/&gt;通过@PavelUvarov&lt;/p&gt;&lt;p&gt;Schevana&lt;br/&gt;&lt;br/&gt;A Lisp Machine-style desktop that lives inside one host window and is written entirely in Chez Scheme.&lt;br/&gt;&lt;br/&gt;By @PavelUvarov&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2117865287735529472/img/IufSHsy88-o1m19X.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;舍瓦纳&lt;br/&gt;&lt;br/&gt;一种 Lisp Machine 风格的桌面，位于一个主机窗口内，完全用 Chez Scheme 编写。&lt;br/&gt;&lt;br/&gt;通过@PavelUvarov&lt;/p&gt;&lt;p&gt;Schevana&lt;br/&gt;&lt;br/&gt;A Lisp Machine-style desktop that lives inside one host window and is written entirely in Chez Scheme.&lt;br/&gt;&lt;br/&gt;By @PavelUvarov&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2117865287735529472/img/IufSHsy88-o1m19X.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/dharmatrade/status/2117868308418769362</guid>
+      <pubDate>Wed, 04 Nov 2026 06:35:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>@PavelUvarov https://x.com/full_duplex/status/2128358899669680498</title>
+      <link>https://x.com/dharmatrade/status/2128390831585579042</link>
+      <description>&lt;p&gt;@PavelUvarov https://x.com/full_duplex/status/2128358899669680498&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/full_duplex/status/2128358899669680498"&gt;@full_duplex&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@PavelUvarov Schevana 也跑，非常敏捷！&lt;/p&gt;&lt;p&gt;@PavelUvarov Schevana runs too, pretty snappy!&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYly0JGbIAAOGYh.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;@PavelUvarov https://x.com/full_duplex/status/2128358899669680498&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/full_duplex/status/2128358899669680498"&gt;@full_duplex&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@PavelUvarov Schevana 也跑，非常敏捷！&lt;/p&gt;&lt;p&gt;@PavelUvarov Schevana runs too, pretty snappy!&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYly0JGbIAAOGYh.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/dharmatrade/status/2128390831585579042</guid>
+      <pubDate>Thu, 03 Dec 2026 07:28:12 +0000</pubDate>
+    </item>
     <item>
       <title>OxSero 希望解决无家可归问题。 我喜欢这个主意。 但是， 无家可归是精神疾病和成瘾的</title>
       <link>https://x.com/dharmatrade/status/2127487978679493022</link>
@@ -24,16 +44,6 @@
       <content:encoded>&lt;p&gt;@0xSero 理论上可以给每个人一个家吗？是的。&lt;br/&gt;&lt;br/&gt;但导致无家可归的破碎感仍然存在。&lt;/p&gt;&lt;p&gt;Can @0xSero in theory give everyone a home? Yes.&lt;br/&gt;&lt;br/&gt;But the brokenness that led to the homelessness will still be there.&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/dharmatrade/status/2127489754975666319</guid>
       <pubDate>Mon, 30 Nov 2026 19:47:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>舍瓦纳 一种 Lisp Machine 风格的桌面，位于一个主机窗口内，完全用 Chez Scheme 编写</title>
-      <link>https://x.com/dharmatrade/status/2117868308418769362</link>
-      <description>&lt;p&gt;舍瓦纳&lt;br/&gt;&lt;br/&gt;一种 Lisp Machine 风格的桌面，位于一个主机窗口内，完全用 Chez Scheme 编写。&lt;br/&gt;&lt;br/&gt;通过@PavelUvarov&lt;/p&gt;&lt;p&gt;Schevana&lt;br/&gt;&lt;br/&gt;A Lisp Machine-style desktop that lives inside one host window and is written entirely in Chez Scheme.&lt;br/&gt;&lt;br/&gt;By @PavelUvarov&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2117865287735529472/img/IufSHsy88-o1m19X.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;舍瓦纳&lt;br/&gt;&lt;br/&gt;一种 Lisp Machine 风格的桌面，位于一个主机窗口内，完全用 Chez Scheme 编写。&lt;br/&gt;&lt;br/&gt;通过@PavelUvarov&lt;/p&gt;&lt;p&gt;Schevana&lt;br/&gt;&lt;br/&gt;A Lisp Machine-style desktop that lives inside one host window and is written entirely in Chez Scheme.&lt;br/&gt;&lt;br/&gt;By @PavelUvarov&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2117865287735529472/img/IufSHsy88-o1m19X.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/dharmatrade/status/2117868308418769362</guid>
-      <pubDate>Wed, 04 Nov 2026 06:35:27 +0000</pubDate>
     </item>
     <item>
       <title>@PavelUvarov Schevana V2</title>
@@ -216,14 +226,6 @@
       <content:encoded>&lt;p&gt;抄送：@ShriramKMurthi &lt;br/&gt;&lt;br/&gt;来自在 Chez Scheme 中编写类似 Emacs 的人。&lt;/p&gt;&lt;p&gt;CC: @ShriramKMurthi &lt;br/&gt;&lt;br/&gt;From the guy who wrote the Emacs-like in Chez Scheme.&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/dharmatrade/status/2117869215856333042</guid>
       <pubDate>Wed, 04 Nov 2026 06:39:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>如果您喜欢在 YouTube 上观看： https://youtu.be/fn5itw2Yk-4</title>
-      <link>https://x.com/dharmatrade/status/2117868548869816715</link>
-      <description>&lt;p&gt;如果您喜欢在 YouTube 上观看：&lt;br/&gt;&lt;br/&gt;https://youtu.be/fn5itw2Yk-4&lt;/p&gt;&lt;p&gt;If you prefer to watch on YouTube:&lt;br/&gt;&lt;br/&gt;https://youtu.be/fn5itw2Yk-4&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;如果您喜欢在 YouTube 上观看：&lt;br/&gt;&lt;br/&gt;https://youtu.be/fn5itw2Yk-4&lt;/p&gt;&lt;p&gt;If you prefer to watch on YouTube:&lt;br/&gt;&lt;br/&gt;https://youtu.be/fn5itw2Yk-4&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/dharmatrade/status/2117868548869816715</guid>
-      <pubDate>Wed, 04 Nov 2026 06:36:24 +0000</pubDate>
     </item>
   </channel>
 </rss>

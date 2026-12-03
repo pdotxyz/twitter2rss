@@ -6,7 +6,47 @@
     <description>Posts from x.com/_reachsumit</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 02 Dec 2026 17:19:08 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:54:12 +0000</lastBuildDate>
+    <item>
+      <title>ColPiPNN：提升基于分区的图构建以实现可扩展的多向量检索 引入用于 ColBERT 式检索的</title>
+      <link>https://x.com/_reachsumit/status/2128382275016626618</link>
+      <description>&lt;p&gt;ColPiPNN：提升基于分区的图构建以实现可扩展的多向量检索&lt;br/&gt;&lt;br/&gt;引入用于 ColBERT 式检索的图形索引，该索引通过对相似的标记进行分组来快速构建，并使用紧凑的代码进行高效搜索。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.02602&lt;/p&gt;&lt;p&gt;ColPiPNN: Lifting Partition-Based Graph Construction for Scalable Multi-Vector Retrieval&lt;br/&gt;&lt;br/&gt;Introduce a graph index for ColBERT-style retrieval that builds quickly by grouping similar tokens and searches efficiently with compact codes.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.02602&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;ColPiPNN：提升基于分区的图构建以实现可扩展的多向量检索&lt;br/&gt;&lt;br/&gt;引入用于 ColBERT 式检索的图形索引，该索引通过对相似的标记进行分组来快速构建，并使用紧凑的代码进行高效搜索。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.02602&lt;/p&gt;&lt;p&gt;ColPiPNN: Lifting Partition-Based Graph Construction for Scalable Multi-Vector Retrieval&lt;br/&gt;&lt;br/&gt;Introduce a graph index for ColBERT-style retrieval that builds quickly by grouping similar tokens and searches efficiently with compact codes.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.02602&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2128382275016626618</guid>
+      <pubDate>Thu, 03 Dec 2026 06:54:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>Nemotron 3.5 嵌入和重新排序：开放最先进的多模式和多语言检索模型 @ybabakhin 等人</title>
+      <link>https://x.com/_reachsumit/status/2128382187808620886</link>
+      <description>&lt;p&gt;Nemotron 3.5 嵌入和重新排序：开放最先进的多模式和多语言检索模型&lt;br/&gt;&lt;br/&gt;@ybabakhin 等人。 NVIDIA 发布了重用 Nemotron 3 文本索引的 1B 和 8B 嵌入和重新排序模型。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.02850&lt;br/&gt;🤗 https://huggingface.co/collections/nvidia/nemotron-35-retriever&lt;/p&gt;&lt;p&gt;Nemotron 3.5 Embed and Rerank: Open State-of-the-Art Models for Multimodal and Multilingual Retrieval&lt;br/&gt;&lt;br/&gt;@ybabakhin et al. at NVIDIA release 1B and 8B embedding and reranking models that reuse Nemotron 3 text indexes.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.02850&lt;br/&gt;🤗 https://huggingface.co/collections/nvidia/nemotron-35-retriever&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Nemotron 3.5 嵌入和重新排序：开放最先进的多模式和多语言检索模型&lt;br/&gt;&lt;br/&gt;@ybabakhin 等人。 NVIDIA 发布了重用 Nemotron 3 文本索引的 1B 和 8B 嵌入和重新排序模型。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.02850&lt;br/&gt;🤗 https://huggingface.co/collections/nvidia/nemotron-35-retriever&lt;/p&gt;&lt;p&gt;Nemotron 3.5 Embed and Rerank: Open State-of-the-Art Models for Multimodal and Multilingual Retrieval&lt;br/&gt;&lt;br/&gt;@ybabakhin et al. at NVIDIA release 1B and 8B embedding and reranking models that reuse Nemotron 3 text indexes.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.02850&lt;br/&gt;🤗 https://huggingface.co/collections/nvidia/nemotron-35-retriever&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2128382187808620886</guid>
+      <pubDate>Thu, 03 Dec 2026 06:53:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>用于生成推荐的分层条件转换记忆 为生成推荐器添加查找内存，以便它们可以在项目内部</title>
+      <link>https://x.com/_reachsumit/status/2128381946946609354</link>
+      <description>&lt;p&gt;用于生成推荐的分层条件转换记忆&lt;br/&gt;&lt;br/&gt;为生成推荐器添加查找内存，以便它们可以在项目内部和项目之间重用重复出现的语义 ID 模式，并使用上下文来决定对它们的依赖程度。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.03251&lt;/p&gt;&lt;p&gt;Hierarchical Conditional Transition Memory for Generative Recommendation&lt;br/&gt;&lt;br/&gt;Adds lookup memory to generative recommenders so they can reuse recurring Semantic-ID patterns within and across items, using context to decide how much to rely on them.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.03251&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;用于生成推荐的分层条件转换记忆&lt;br/&gt;&lt;br/&gt;为生成推荐器添加查找内存，以便它们可以在项目内部和项目之间重用重复出现的语义 ID 模式，并使用上下文来决定对它们的依赖程度。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.03251&lt;/p&gt;&lt;p&gt;Hierarchical Conditional Transition Memory for Generative Recommendation&lt;br/&gt;&lt;br/&gt;Adds lookup memory to generative recommenders so they can reuse recurring Semantic-ID patterns within and across items, using context to decide how much to rely on them.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.03251&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2128381946946609354</guid>
+      <pubDate>Thu, 03 Dec 2026 06:52:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>通过法学硕士的强化偶然指导改进顺序推荐 使用 LLM 推断的意图使顺序推荐器更加偶然，</title>
+      <link>https://x.com/_reachsumit/status/2128381834207932448</link>
+      <description>&lt;p&gt;通过法学硕士的强化偶然指导改进顺序推荐&lt;br/&gt;&lt;br/&gt;使用 LLM 推断的意图使顺序推荐器更加偶然，在服务时无需 LLM。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.03849&lt;br/&gt;👨🏽‍💻 https://github.com/hongxicui111-eng/RESELL&lt;/p&gt;&lt;p&gt;Improving Sequential Recommendation through Reinforced Serendipitous Guidance from LLMs&lt;br/&gt;&lt;br/&gt;Uses LLM-inferred intents to make sequential recommenders more serendipitous, with no LLM at serving time.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.03849&lt;br/&gt;👨🏽‍💻 https://github.com/hongxicui111-eng/RESELL&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;通过法学硕士的强化偶然指导改进顺序推荐&lt;br/&gt;&lt;br/&gt;使用 LLM 推断的意图使顺序推荐器更加偶然，在服务时无需 LLM。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.03849&lt;br/&gt;👨🏽‍💻 https://github.com/hongxicui111-eng/RESELL&lt;/p&gt;&lt;p&gt;Improving Sequential Recommendation through Reinforced Serendipitous Guidance from LLMs&lt;br/&gt;&lt;br/&gt;Uses LLM-inferred intents to make sequential recommenders more serendipitous, with no LLM at serving time.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.03849&lt;br/&gt;👨🏽‍💻 https://github.com/hongxicui111-eng/RESELL&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2128381834207932448</guid>
+      <pubDate>Thu, 03 Dec 2026 06:52:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>FlashRetrieve：使用 GPU 加速的超快、高吞吐量稀疏检索 @马卡瓦尼等人。提出了一个 G</title>
+      <link>https://x.com/_reachsumit/status/2128381651654939062</link>
+      <description>&lt;p&gt;FlashRetrieve：使用 GPU 加速的超快、高吞吐量稀疏检索&lt;br/&gt;&lt;br/&gt;@马卡瓦尼等人。提出了一个 GPU 引擎，用于通过修剪进行精确稀疏检索，在 MS MARCO 上运行 BM25 比基线快 14 倍。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04332&lt;br/&gt;👨🏽‍💻 https://github.com/seanmacavaney/flash-retr&lt;/p&gt;&lt;p&gt;FlashRetrieve: Ultrafast and High-Throughput Sparse Retrieval using GPU Acceleration&lt;br/&gt;&lt;br/&gt;@macavaney et al. present a GPU engine for exact sparse retrieval with pruning, running BM25 on MS MARCO 14× faster than the baseline.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04332&lt;br/&gt;👨🏽‍💻 https://github.com/seanmacavaney/flash-retr&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;FlashRetrieve：使用 GPU 加速的超快、高吞吐量稀疏检索&lt;br/&gt;&lt;br/&gt;@马卡瓦尼等人。提出了一个 GPU 引擎，用于通过修剪进行精确稀疏检索，在 MS MARCO 上运行 BM25 比基线快 14 倍。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04332&lt;br/&gt;👨🏽‍💻 https://github.com/seanmacavaney/flash-retr&lt;/p&gt;&lt;p&gt;FlashRetrieve: Ultrafast and High-Throughput Sparse Retrieval using GPU Acceleration&lt;br/&gt;&lt;br/&gt;@macavaney et al. present a GPU engine for exact sparse retrieval with pruning, running BM25 on MS MARCO 14× faster than the baseline.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04332&lt;br/&gt;👨🏽‍💻 https://github.com/seanmacavaney/flash-retr&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2128381651654939062</guid>
+      <pubDate>Thu, 03 Dec 2026 06:51:43 +0000</pubDate>
+    </item>
     <item>
       <title>AutoEmbed：编码代理可以训练文本嵌入模型吗？ @AdnanElAssadi 等人。提出一个基准，</title>
       <link>https://x.com/_reachsumit/status/2128177155779817691</link>
@@ -126,46 +166,6 @@
       <content:encoded>&lt;p&gt;OmniPreRank：预排名的渐进式计算重用作为迈向统一排名的一步&lt;br/&gt;&lt;br/&gt;阿里巴巴提出了一种预排名模型，该模型可以对所有早期层的候选者进行评分，然后重用缓存的状态，仅对那些通过过滤的候选者进行更深入的分析。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.40289&lt;/p&gt;&lt;p&gt;OmniPreRank: Progressive Computation Reuse for Pre-Ranking as a Step towards Unified Ranking&lt;br/&gt;&lt;br/&gt;Alibaba presents a pre-ranking model that scores all candidates with early layers, then reuses cached states to go deeper only on those that pass filtering.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.40289&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/_reachsumit/status/2127951823223079317</guid>
       <pubDate>Wed, 02 Dec 2026 02:23:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>位置编码对于基于语义 ID 的生成推荐重要吗？ 用两种无参数注意偏差替换主干的位置编</title>
-      <link>https://x.com/_reachsumit/status/2127951674656584051</link>
-      <description>&lt;p&gt;位置编码对于基于语义 ID 的生成推荐重要吗？&lt;br/&gt;&lt;br/&gt;用两种无参数注意偏差替换主干的位置编码，一种用于交互顺序，一种用于残差级别。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.40349&lt;br/&gt;👨🏽‍💻 https://github.com/KevinC2015/SimPos&lt;/p&gt;&lt;p&gt;Does Positional Encoding Matter for Semantic ID-based Generative Recommendation?&lt;br/&gt;&lt;br/&gt;Replaces the backbone&amp;#x27;s positional encoding with two parameter-free attention biases, one for interaction order and one for residual level.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.40349&lt;br/&gt;👨🏽‍💻 https://github.com/KevinC2015/SimPos&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;位置编码对于基于语义 ID 的生成推荐重要吗？&lt;br/&gt;&lt;br/&gt;用两种无参数注意偏差替换主干的位置编码，一种用于交互顺序，一种用于残差级别。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.40349&lt;br/&gt;👨🏽‍💻 https://github.com/KevinC2015/SimPos&lt;/p&gt;&lt;p&gt;Does Positional Encoding Matter for Semantic ID-based Generative Recommendation?&lt;br/&gt;&lt;br/&gt;Replaces the backbone&amp;#x27;s positional encoding with two parameter-free attention biases, one for interaction order and one for residual level.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.40349&lt;br/&gt;👨🏽‍💻 https://github.com/KevinC2015/SimPos&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2127951674656584051</guid>
-      <pubDate>Wed, 02 Dec 2026 02:23:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>CC-RankMixer：以视图为中心的每个代币 FFN 的行业排名训练 从共享中心加上每个视图偏</title>
-      <link>https://x.com/_reachsumit/status/2127951574215651436</link>
-      <description>&lt;p&gt;CC-RankMixer：以视图为中心的每个代币 FFN 的行业排名训练&lt;br/&gt;&lt;br/&gt;从共享中心加上每个视图偏移量训练 RankMixer 的每个令牌 FFN，然后将它们折叠成独立的 FFN，因此服务成本保持不变。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.40710&lt;/p&gt;&lt;p&gt;CC-RankMixer: View-Centered Training of Per-Token FFNs for Industrial Ranking&lt;br/&gt;&lt;br/&gt;Trains RankMixer&amp;#x27;s per-token FFNs from a shared center plus per-view offsets, then folds them into independent FFNs, so serving cost is unchanged.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.40710&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;CC-RankMixer：以视图为中心的每个代币 FFN 的行业排名训练&lt;br/&gt;&lt;br/&gt;从共享中心加上每个视图偏移量训练 RankMixer 的每个令牌 FFN，然后将它们折叠成独立的 FFN，因此服务成本保持不变。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.40710&lt;/p&gt;&lt;p&gt;CC-RankMixer: View-Centered Training of Per-Token FFNs for Industrial Ranking&lt;br/&gt;&lt;br/&gt;Trains RankMixer&amp;#x27;s per-token FFNs from a shared center plus per-view offsets, then folds them into independent FFNs, so serving cost is unchanged.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.40710&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2127951574215651436</guid>
-      <pubDate>Wed, 02 Dec 2026 02:22:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>Omni-SID：通过语义标记化保留跨模态检索以进行生成推荐 提出了一种语义 ID 分词器，</title>
-      <link>https://x.com/_reachsumit/status/2127951461892145550</link>
-      <description>&lt;p&gt;Omni-SID：通过语义标记化保留跨模态检索以进行生成推荐&lt;br/&gt;&lt;br/&gt;提出了一种语义 ID 分词器，可在量化下保留跨模式检索，因此一个代码集可用于检索、生成和排序。&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2611.40810&lt;/p&gt;&lt;p&gt;Omni-SID: Preserving Cross-Modal Retrieval Through Semantic Tokenization for Generative Recommendation&lt;br/&gt;&lt;br/&gt;Proposes a semantic ID tokenizer that preserves cross-modal retrieval under quantization, so one code set serves retrieval, generation, and ranking.&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2611.40810&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Omni-SID：通过语义标记化保留跨模态检索以进行生成推荐&lt;br/&gt;&lt;br/&gt;提出了一种语义 ID 分词器，可在量化下保留跨模式检索，因此一个代码集可用于检索、生成和排序。&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2611.40810&lt;/p&gt;&lt;p&gt;Omni-SID: Preserving Cross-Modal Retrieval Through Semantic Tokenization for Generative Recommendation&lt;br/&gt;&lt;br/&gt;Proposes a semantic ID tokenizer that preserves cross-modal retrieval under quantization, so one code set serves retrieval, generation, and ranking.&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2611.40810&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2127951461892145550</guid>
-      <pubDate>Wed, 02 Dec 2026 02:22:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>生成推荐中基于密码本的语义 ID：启用接口，出现瓶颈 回顾语义 ID 的五个反复出现的弱</title>
-      <link>https://x.com/_reachsumit/status/2127951273513394488</link>
-      <description>&lt;p&gt;生成推荐中基于密码本的语义 ID：启用接口，出现瓶颈&lt;br/&gt;&lt;br/&gt;回顾语义 ID 的五个反复出现的弱点，并表明具有完全交叉熵损失的 SASRec 通常胜过 SID 方法。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.40864&lt;br/&gt;👨🏽‍💻 https://github.com/dalibra/sid-generative-recsys&lt;/p&gt;&lt;p&gt;Codebook-Based Semantic IDs in Generative Recommendation: Enabling Interface, Emerging Bottleneck&lt;br/&gt;&lt;br/&gt;Reviews five recurring weak points of semantic IDs and shows SASRec with full cross-entropy loss often beats SID methods.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.40864&lt;br/&gt;👨🏽‍💻 https://github.com/dalibra/sid-generative-recsys&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;生成推荐中基于密码本的语义 ID：启用接口，出现瓶颈&lt;br/&gt;&lt;br/&gt;回顾语义 ID 的五个反复出现的弱点，并表明具有完全交叉熵损失的 SASRec 通常胜过 SID 方法。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.40864&lt;br/&gt;👨🏽‍💻 https://github.com/dalibra/sid-generative-recsys&lt;/p&gt;&lt;p&gt;Codebook-Based Semantic IDs in Generative Recommendation: Enabling Interface, Emerging Bottleneck&lt;br/&gt;&lt;br/&gt;Reviews five recurring weak points of semantic IDs and shows SASRec with full cross-entropy loss often beats SID methods.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.40864&lt;br/&gt;👨🏽‍💻 https://github.com/dalibra/sid-generative-recsys&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2127951273513394488</guid>
-      <pubDate>Wed, 02 Dec 2026 02:21:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>Jev-GR：使用决策 LLM 进行生成推荐的自回归语义 ID 预测 使用来自决策 LLM 的适配器</title>
-      <link>https://x.com/_reachsumit/status/2127951167485596103</link>
-      <description>&lt;p&gt;Jev-GR：使用决策 LLM 进行生成推荐的自回归语义 ID 预测&lt;br/&gt;&lt;br/&gt;使用来自决策 LLM 的适配器预测语义 ID，对来自一个用户状态的有效下一个代码进行排名，并对步骤中的损失进行平均。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.41084&lt;/p&gt;&lt;p&gt;Jev-GR: Autoregressive Semantic ID Prediction with a Decision LLM for Generative Recommendation&lt;br/&gt;&lt;br/&gt;Predicts semantic IDs with an adapter from a decision LLM, ranking valid next codes from one user state and averaging loss over steps.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.41084&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Jev-GR：使用决策 LLM 进行生成推荐的自回归语义 ID 预测&lt;br/&gt;&lt;br/&gt;使用来自决策 LLM 的适配器预测语义 ID，对来自一个用户状态的有效下一个代码进行排名，并对步骤中的损失进行平均。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.41084&lt;/p&gt;&lt;p&gt;Jev-GR: Autoregressive Semantic ID Prediction with a Decision LLM for Generative Recommendation&lt;br/&gt;&lt;br/&gt;Predicts semantic IDs with an adapter from a decision LLM, ranking valid next codes from one user state and averaging loss over steps.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.41084&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2127951167485596103</guid>
-      <pubDate>Wed, 02 Dec 2026 02:21:08 +0000</pubDate>
     </item>
   </channel>
 </rss>

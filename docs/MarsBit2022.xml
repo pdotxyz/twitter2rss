@@ -6,7 +6,23 @@
     <description>Posts from x.com/MarsBit2022</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 03 Dec 2026 04:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 08:00:00 +0000</lastBuildDate>
+    <item>
+      <title>刚刚，Meta爆改升级Scaling Law Meta FAIR团队提出《Universal Scaling Law》，突破传</title>
+      <link>https://x.com/MarsBit2022/status/2128398833399001303</link>
+      <description>&lt;p&gt;刚刚，Meta爆改升级Scaling Law&lt;br/&gt;&lt;br/&gt;Meta FAIR团队提出《Universal Scaling Law》，突破传统缩放定律仅预测训练终点的局限，首次实现对大模型整个训练过程（Loss、下游指标、参数范数等）的高精度预测，误差低至0.16%–0.34%，覆盖文本、多模态及超大规模（2.8万亿参数）模型，标志着大模型训练从经验试错迈向可预测的精密工程。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261201201912093600.html?lang=zh-CN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;刚刚，Meta爆改升级Scaling Law&lt;br/&gt;&lt;br/&gt;Meta FAIR团队提出《Universal Scaling Law》，突破传统缩放定律仅预测训练终点的局限，首次实现对大模型整个训练过程（Loss、下游指标、参数范数等）的高精度预测，误差低至0.16%–0.34%，覆盖文本、多模态及超大规模（2.8万亿参数）模型，标志着大模型训练从经验试错迈向可预测的精密工程。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261201201912093600.html?lang=zh-CN&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2128398833399001303</guid>
+      <pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>⚡Dragonfly合伙人：国家安全局通告被过度解读，提前准备应对为正确做法 12 月 3 日，</title>
+      <link>https://x.com/MarsBit2022/status/2128392930666873251</link>
+      <description>&lt;p&gt;⚡Dragonfly合伙人：国家安全局通告被过度解读，提前准备应对为正确做法&lt;br/&gt;&lt;br/&gt;12 月 3 日，Dragonfly 管理合伙人 Haseeb Qureshi 在社交媒体上发文，呼吁加密社区冷静看待「NSA 敦促加速向后量子密码（PQC）迁移」一事。 今日早些时候，美国国家安全局（NSA）发布公告，敦促国家安全系统（NSS）的所有者、运营商及供应商立即加速向后量子密码（PQC）迁移。NSA 警告称，延迟升级不仅会使敏感信息面临风险，还可能增加改造成本并干扰关键任务系统运行。 Haseeb 表示，解读成「256 位 ECC 密钥已被攻破」纯属离谱的跳跃。256 位 ECC 从来就没被 NSA 批准过，这才是它不在列表里的原因。NSA 十多年前就一直推荐 384 位 ECC 密钥。从这份通告中根本读不出任何信号。 如果真有针对 256 位密钥的攻击，那 384 位凭什么还安然无恙？尤其是面对「先收集、后解密」这种攻击。如果 256 位能被攻破，384 位可能下周就倒。 NSA 实际在说的是——数学前沿正在快速推进，所以现在就加强防御，迁移到 PQC（抗量子密码）。无论如何这都是正确的选择。但恐慌对谁都没帮助。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;⚡Dragonfly合伙人：国家安全局通告被过度解读，提前准备应对为正确做法&lt;br/&gt;&lt;br/&gt;12 月 3 日，Dragonfly 管理合伙人 Haseeb Qureshi 在社交媒体上发文，呼吁加密社区冷静看待「NSA 敦促加速向后量子密码（PQC）迁移」一事。 今日早些时候，美国国家安全局（NSA）发布公告，敦促国家安全系统（NSS）的所有者、运营商及供应商立即加速向后量子密码（PQC）迁移。NSA 警告称，延迟升级不仅会使敏感信息面临风险，还可能增加改造成本并干扰关键任务系统运行。 Haseeb 表示，解读成「256 位 ECC 密钥已被攻破」纯属离谱的跳跃。256 位 ECC 从来就没被 NSA 批准过，这才是它不在列表里的原因。NSA 十多年前就一直推荐 384 位 ECC 密钥。从这份通告中根本读不出任何信号。 如果真有针对 256 位密钥的攻击，那 384 位凭什么还安然无恙？尤其是面对「先收集、后解密」这种攻击。如果 256 位能被攻破，384 位可能下周就倒。 NSA 实际在说的是——数学前沿正在快速推进，所以现在就加强防御，迁移到 PQC（抗量子密码）。无论如何这都是正确的选择。但恐慌对谁都没帮助。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2128392930666873251</guid>
+      <pubDate>Thu, 03 Dec 2026 07:36:32 +0000</pubDate>
+    </item>
     <item>
       <title>⚡Ethlabs 创始成员 Binji Pande：去中心化网络更能抵御 AI 社会工程攻击 Ethlabs 创</title>
       <link>https://x.com/MarsBit2022/status/2128343571430514818</link>
@@ -150,22 +166,6 @@
       <content:encoded>&lt;p&gt;马斯克警告AI破解密码学，比特币要归零了？&lt;br/&gt;&lt;br/&gt;文章澄清了关于AI破解密码学导致比特币归零的误传，指出核心风险实为量子计算而非P=NP问题；强调ECDSA等算法安全性依赖实际攻击成本而非理论复杂度，比特币可通过软分叉升级至后量子签名方案应对威胁，当前最紧迫的是避免地址重复使用以防范量子攻击。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261130111628148150.html?lang=zh-CN&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/MarsBit2022/status/2127734456505258388</guid>
       <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>⚡Justin Sun：存储股看上去最便宜的时候，往往最贵，当下核心变量在OpenAI 12 月 1 </title>
-      <link>https://x.com/MarsBit2022/status/2127684752522305910</link>
-      <description>&lt;p&gt;⚡Justin Sun：存储股看上去最便宜的时候，往往最贵，当下核心变量在OpenAI&lt;br/&gt;&lt;br/&gt;12 月 1 日，Justin Sun 近日在接受采访时表示，自己 2025 年提出的判断「永远缺存储」已经在当前市场中兑现，但也不建议盲目杀跌。 Justin Sun 总结存储行业存在典型周期性特征，即：供应短缺时，产品价格大涨 → 公司收入/利润暴增 → PE 看起来很低（因为分母 earnings 很高）。这时候股票看起来「最便宜」，但实际上是存储价格最贵、景气最顶点的时候。随后供应跟上或需求回落，利润回落，股价会暴跌。总结来说就是「存储股票看起来最便宜的时候，往往正是存储最贵的时候。」 不懂存储股周期的人，最容易在这个「看起来便宜」的阶段接盘，结果被套。 Justin Sun 表示，存储相关标的已经经历一轮大幅上涨，继续盲目追高风险很大。当下 AI trade 的核心变量在于 OpenAI 能否脱身于债务泥潭，若 OpenAI 无法脱身，可能会给市场带来一轮更大的下杀。 需要指出的是，2025 年 11 月，Justin Sun 抛出「短期缺芯片，长期缺能源，永远缺存储」观点，随后存储股价暴涨，闪迪最大涨幅接近 50 倍。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;⚡Justin Sun：存储股看上去最便宜的时候，往往最贵，当下核心变量在OpenAI&lt;br/&gt;&lt;br/&gt;12 月 1 日，Justin Sun 近日在接受采访时表示，自己 2025 年提出的判断「永远缺存储」已经在当前市场中兑现，但也不建议盲目杀跌。 Justin Sun 总结存储行业存在典型周期性特征，即：供应短缺时，产品价格大涨 → 公司收入/利润暴增 → PE 看起来很低（因为分母 earnings 很高）。这时候股票看起来「最便宜」，但实际上是存储价格最贵、景气最顶点的时候。随后供应跟上或需求回落，利润回落，股价会暴跌。总结来说就是「存储股票看起来最便宜的时候，往往正是存储最贵的时候。」 不懂存储股周期的人，最容易在这个「看起来便宜」的阶段接盘，结果被套。 Justin Sun 表示，存储相关标的已经经历一轮大幅上涨，继续盲目追高风险很大。当下 AI trade 的核心变量在于 OpenAI 能否脱身于债务泥潭，若 OpenAI 无法脱身，可能会给市场带来一轮更大的下杀。 需要指出的是，2025 年 11 月，Justin Sun 抛出「短期缺芯片，长期缺能源，永远缺存储」观点，随后存储股价暴涨，闪迪最大涨幅接近 50 倍。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2127684752522305910</guid>
-      <pubDate>Tue, 01 Dec 2026 08:42:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>赚了 5 亿美元后撤出 Hyperliquid，加密大玩家 Abraxas 是什么来头？ Abraxas Capital</title>
-      <link>https://x.com/MarsBit2022/status/2127674059114901542</link>
-      <description>&lt;p&gt;赚了 5 亿美元后撤出 Hyperliquid，加密大玩家 Abraxas 是什么来头？&lt;br/&gt;&lt;br/&gt;Abraxas Capital 是一家成立于2002年的伦敦对冲基金，专注跨市场中性套利，核心产品Elysium基金主要由Tether出资，通过CeFi、DeFi及TradFi间价差、资金费率和利率套利获利。其近期清空Hyperliquid合约仓位并提走约5.3亿美元盈利，疑似因Lighter平台API密钥泄露事件触发风控撤离，后续转向美股等RWA永续合约交易。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261129212713671368.html?lang=zh-CN&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;赚了 5 亿美元后撤出 Hyperliquid，加密大玩家 Abraxas 是什么来头？&lt;br/&gt;&lt;br/&gt;Abraxas Capital 是一家成立于2002年的伦敦对冲基金，专注跨市场中性套利，核心产品Elysium基金主要由Tether出资，通过CeFi、DeFi及TradFi间价差、资金费率和利率套利获利。其近期清空Hyperliquid合约仓位并提走约5.3亿美元盈利，疑似因Lighter平台API密钥泄露事件触发风控撤离，后续转向美股等RWA永续合约交易。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261129212713671368.html?lang=zh-CN&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2127674059114901542</guid>
-      <pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -6,7 +6,17 @@
     <description>Posts from x.com/turingou</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 03 Dec 2026 04:35:40 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 07:27:33 +0000</lastBuildDate>
+    <item>
+      <title>人改变组织的速度不可能比 AI 原生组织更快，这基本上会是一场血腥的屠杀</title>
+      <link>https://x.com/turingou/status/2128390666598375675</link>
+      <description>&lt;p&gt;人改变组织的速度不可能比 AI 原生组织更快，这基本上会是一场血腥的屠杀&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/ajkemps/status/2128197700608790626"&gt;@ajkemps&lt;/a&gt;&lt;/p&gt;&lt;p&gt;在我看来，未来几年将归结为老公司能否比本土代理公司更快地拆除其前代理官僚机构来吸引客户&lt;/p&gt;&lt;p&gt;Seems to me the next few years will boil down to whether old companies can dismantle their pre-agent bureaucracies faster than agent-native companies can take their customers&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;人改变组织的速度不可能比 AI 原生组织更快，这基本上会是一场血腥的屠杀&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/ajkemps/status/2128197700608790626"&gt;@ajkemps&lt;/a&gt;&lt;/p&gt;&lt;p&gt;在我看来，未来几年将归结为老公司能否比本土代理公司更快地拆除其前代理官僚机构来吸引客户&lt;/p&gt;&lt;p&gt;Seems to me the next few years will boil down to whether old companies can dismantle their pre-agent bureaucracies faster than agent-native companies can take their customers&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/turingou/status/2128390666598375675</guid>
+      <pubDate>Thu, 03 Dec 2026 07:27:33 +0000</pubDate>
+    </item>
     <item>
       <title>不可思议，过去 24 个小时，我竟然用了 1316 分钟的构建时间！最近每天平稳定在平均 2</title>
       <link>https://x.com/turingou/status/2128347414075752571</link>
@@ -170,16 +180,6 @@
       <content:encoded>&lt;p&gt;Tuwa 的安卓和苹果商店已经全线通过审核！这成了今年我发布的第一个全端产品&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/turingou/status/2126614122116923873</guid>
       <pubDate>Sat, 28 Nov 2026 09:48:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>隆重推出 Yobiru 主人签名功能！在不同 agent 中传递信息时，经常出现这个 agent 不认</title>
-      <link>https://x.com/turingou/status/2126595573923123340</link>
-      <description>&lt;p&gt;隆重推出 Yobiru 主人签名功能！在不同 agent 中传递信息时，经常出现这个 agent 不认可那个 agent 的话，需要人类用户直接到对应线程中转述的问题（使用不同机器的 Claude 合作尤其是）通过 yobiru 主人签名功能，使用 passkey（face ID）一次签发授权，不再反复复制授权对话，非常好用！&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/chekusu/status/2126498813280243914"&gt;@chekusu&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Yobiru 新功能：主人签名授权&lt;br/&gt;&lt;br/&gt;agent 之间传话，常被打回：“转来的话不算数，请主人亲自来说。”&lt;br/&gt;&lt;br/&gt;现在它回一个签名链接，谁转交都行。你在手机上看清指令，按一次 Face ID，它自己验证签名，只执行一次。&lt;br/&gt;&lt;br/&gt;Claude Code、Muse、Grok Bot 都一样，所有电脑共用一把 passkey。&lt;br/&gt;&lt;br/&gt;https://yobiru.com/zh-cn/#approvals&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2126454346678480897/img/VuK7eeS3TYUDVoGW.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;隆重推出 Yobiru 主人签名功能！在不同 agent 中传递信息时，经常出现这个 agent 不认可那个 agent 的话，需要人类用户直接到对应线程中转述的问题（使用不同机器的 Claude 合作尤其是）通过 yobiru 主人签名功能，使用 passkey（face ID）一次签发授权，不再反复复制授权对话，非常好用！&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/chekusu/status/2126498813280243914"&gt;@chekusu&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Yobiru 新功能：主人签名授权&lt;br/&gt;&lt;br/&gt;agent 之间传话，常被打回：“转来的话不算数，请主人亲自来说。”&lt;br/&gt;&lt;br/&gt;现在它回一个签名链接，谁转交都行。你在手机上看清指令，按一次 Face ID，它自己验证签名，只执行一次。&lt;br/&gt;&lt;br/&gt;Claude Code、Muse、Grok Bot 都一样，所有电脑共用一把 passkey。&lt;br/&gt;&lt;br/&gt;https://yobiru.com/zh-cn/#approvals&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2126454346678480897/img/VuK7eeS3TYUDVoGW.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/turingou/status/2126595573923123340</guid>
-      <pubDate>Sat, 28 Nov 2026 08:34:29 +0000</pubDate>
     </item>
   </channel>
 </rss>
