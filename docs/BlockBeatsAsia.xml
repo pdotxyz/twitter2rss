@@ -6,7 +6,27 @@
     <description>Posts from x.com/BlockBeatsAsia</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 03 Dec 2026 07:57:04 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 10:00:13 +0000</lastBuildDate>
+    <item>
+      <title>比特币杀疯了，短时跌破 5.3 万美元，近 1 小时下跌 6.14%，24 小时累计下跌 11%。 过</title>
+      <link>https://x.com/BlockBeatsAsia/status/2128429087857516817</link>
+      <description>&lt;p&gt;比特币杀疯了，短时跌破 5.3 万美元，近 1 小时下跌 6.14%，24 小时累计下跌 11%。&lt;br/&gt;&lt;br/&gt;过去 1 小时全网爆仓 9.5 亿美元，其中多单爆仓 9.14 亿美元，占比超 96%。过去 24 小时全网爆仓达 17.55 亿美元，超 20.8 万人被爆仓。&lt;br/&gt;&lt;br/&gt;最大单笔爆仓发生在 @HyperliquidX 的 BTC 合约市场，价值高达 4211 万美元。&lt;br/&gt;&lt;br/&gt;据 @TradingBeatsX 数据，过去 24 小时，Hyperliquid 平台清算规模达 1.74 亿美元：&lt;br/&gt;&lt;br/&gt;· BTC：1.213 亿美元&lt;br/&gt;· ETH：1566 万美元&lt;br/&gt;· ZEC：925 万美元&lt;br/&gt;· NEAR：608 万美元&lt;br/&gt;· SOL：408 万美元&lt;br/&gt;· HYPE：273 万美元&lt;br/&gt;&lt;br/&gt;从上午的密码学风波，到下午远古矿工地址接连异动，再到如今的大规模清算，比特币短短数小时内从 5.9 万美元上方一路跌破 5.3 万美元。&lt;br/&gt;&lt;br/&gt;密码学危机尚未得到证实，市场的清算危机却已经实实在在地发生了。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYmy1rZaYAARol2.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;比特币杀疯了，短时跌破 5.3 万美元，近 1 小时下跌 6.14%，24 小时累计下跌 11%。&lt;br/&gt;&lt;br/&gt;过去 1 小时全网爆仓 9.5 亿美元，其中多单爆仓 9.14 亿美元，占比超 96%。过去 24 小时全网爆仓达 17.55 亿美元，超 20.8 万人被爆仓。&lt;br/&gt;&lt;br/&gt;最大单笔爆仓发生在 @HyperliquidX 的 BTC 合约市场，价值高达 4211 万美元。&lt;br/&gt;&lt;br/&gt;据 @TradingBeatsX 数据，过去 24 小时，Hyperliquid 平台清算规模达 1.74 亿美元：&lt;br/&gt;&lt;br/&gt;· BTC：1.213 亿美元&lt;br/&gt;· ETH：1566 万美元&lt;br/&gt;· ZEC：925 万美元&lt;br/&gt;· NEAR：608 万美元&lt;br/&gt;· SOL：408 万美元&lt;br/&gt;· HYPE：273 万美元&lt;br/&gt;&lt;br/&gt;从上午的密码学风波，到下午远古矿工地址接连异动，再到如今的大规模清算，比特币短短数小时内从 5.9 万美元上方一路跌破 5.3 万美元。&lt;br/&gt;&lt;br/&gt;密码学危机尚未得到证实，市场的清算危机却已经实实在在地发生了。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYmy1rZaYAARol2.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2128429087857516817</guid>
+      <pubDate>Thu, 03 Dec 2026 10:00:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>休眠十几年的比特币，为什么偏偏在今天动了？ 我们顺着链上记录数了一遍：截至北京时</title>
+      <link>https://x.com/BlockBeatsAsia/status/2128420047089438989</link>
+      <description>&lt;p&gt;休眠十几年的比特币，为什么偏偏在今天动了？&lt;br/&gt;&lt;br/&gt;我们顺着链上记录数了一遍：截至北京时间 17:03，16 笔在 2009 年底至 2010 年初挖出的区块奖励陆续转出，每笔 50 BTC，合计 800 BTC。另有一笔 2016 年收到的近 800 BTC 也在今天首次转出。17 个老地址，合计移动约 1,600 BTC。&lt;br/&gt;&lt;br/&gt;一个值得注意的细节是那 16 笔矿工奖励的去向。早期的 P2PK 挖矿输出把公钥直接写在链上，这次它们全部转到了新的 bc1q 地址。&lt;br/&gt;&lt;br/&gt;把老币迁到尚未公开支出脚本的新地址，可以减少公钥长期暴露带来的潜在风险。在八家科技公司联署呼吁加快后量子密码迁移的当天，这给老矿工集中动币提供了一种合理解释。&lt;br/&gt;&lt;br/&gt;持有人尚未公开说明动机。链上能看到币搬去了哪里，目前还没有证据表明这约 1,600 BTC 已经卖出。👇&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYmqblQbkAA9HIV.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;休眠十几年的比特币，为什么偏偏在今天动了？&lt;br/&gt;&lt;br/&gt;我们顺着链上记录数了一遍：截至北京时间 17:03，16 笔在 2009 年底至 2010 年初挖出的区块奖励陆续转出，每笔 50 BTC，合计 800 BTC。另有一笔 2016 年收到的近 800 BTC 也在今天首次转出。17 个老地址，合计移动约 1,600 BTC。&lt;br/&gt;&lt;br/&gt;一个值得注意的细节是那 16 笔矿工奖励的去向。早期的 P2PK 挖矿输出把公钥直接写在链上，这次它们全部转到了新的 bc1q 地址。&lt;br/&gt;&lt;br/&gt;把老币迁到尚未公开支出脚本的新地址，可以减少公钥长期暴露带来的潜在风险。在八家科技公司联署呼吁加快后量子密码迁移的当天，这给老矿工集中动币提供了一种合理解释。&lt;br/&gt;&lt;br/&gt;持有人尚未公开说明动机。链上能看到币搬去了哪里，目前还没有证据表明这约 1,600 BTC 已经卖出。👇&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYmqblQbkAA9HIV.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2128420047089438989</guid>
+      <pubDate>Thu, 03 Dec 2026 09:24:18 +0000</pubDate>
+    </item>
     <item>
       <title>我们复盘了一下今天这场「密码学风波」，把八家科技公司联署、各方表态、远古地址异动</title>
       <link>https://x.com/BlockBeatsAsia/status/2128398095960654000</link>
@@ -194,26 +214,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYgZQL5bQAAexUG.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2127979345734254881</guid>
       <pubDate>Wed, 02 Dec 2026 04:13:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>如果你一生只看一场巴菲特的演讲，请看 1998 年这一场。 28 年前，68 岁的巴菲特来到</title>
-      <link>https://x.com/BlockBeatsAsia/status/2127962483004756109</link>
-      <description>&lt;p&gt;如果你一生只看一场巴菲特的演讲，请看 1998 年这一场。&lt;br/&gt;&lt;br/&gt;28 年前，68 岁的巴菲特来到佛罗里达大学商学院，面对台下的年轻学生，在一场近 90 分钟的演讲中，系统地阐述了自己的投资哲学与人生智慧。&lt;br/&gt;&lt;br/&gt;从能力圈、商业护城河、长期主义，到杠杆、风险控制、个人品格与人生选择。&lt;br/&gt;&lt;br/&gt;彼时，亚洲金融危机余波未平，长期资本管理公司濒临崩溃，互联网泡沫正在酝酿。&lt;br/&gt;&lt;br/&gt;28 年后，市场的主角从互联网变成了人工智能和加密货币，但人性的贪婪与恐惧、财富的复利与风险，从未改变。&lt;br/&gt;&lt;br/&gt;我们将这场被无数投资者奉为经典的演讲，浓缩成了 3 分钟。&lt;br/&gt;&lt;br/&gt;值得每一位投资者反复观看。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2127961885639311360/img/JI3NaMLkQBSnarS3.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;如果你一生只看一场巴菲特的演讲，请看 1998 年这一场。&lt;br/&gt;&lt;br/&gt;28 年前，68 岁的巴菲特来到佛罗里达大学商学院，面对台下的年轻学生，在一场近 90 分钟的演讲中，系统地阐述了自己的投资哲学与人生智慧。&lt;br/&gt;&lt;br/&gt;从能力圈、商业护城河、长期主义，到杠杆、风险控制、个人品格与人生选择。&lt;br/&gt;&lt;br/&gt;彼时，亚洲金融危机余波未平，长期资本管理公司濒临崩溃，互联网泡沫正在酝酿。&lt;br/&gt;&lt;br/&gt;28 年后，市场的主角从互联网变成了人工智能和加密货币，但人性的贪婪与恐惧、财富的复利与风险，从未改变。&lt;br/&gt;&lt;br/&gt;我们将这场被无数投资者奉为经典的演讲，浓缩成了 3 分钟。&lt;br/&gt;&lt;br/&gt;值得每一位投资者反复观看。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2127961885639311360/img/JI3NaMLkQBSnarS3.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2127962483004756109</guid>
-      <pubDate>Wed, 02 Dec 2026 03:06:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>黄仁勋 @JensenHuang 结束长达 12 小时的国会闭门问询，特朗普再次公开为其辩护，而调</title>
-      <link>https://x.com/BlockBeatsAsia/status/2127958989011103922</link>
-      <description>&lt;p&gt;黄仁勋 @JensenHuang 结束长达 12 小时的国会闭门问询，特朗普再次公开为其辩护，而调查范围正在扩大至美国商务部。&lt;br/&gt;&lt;br/&gt;据美联社、路透社等媒体报道：&lt;br/&gt;&lt;br/&gt;· 黄仁勋多次表示对相关事项并不知情，部分议员对其回答不满；&lt;br/&gt;· 黄仁勋认为允许 Blackwell 芯片进入中国是件好事；&lt;br/&gt;· 特朗普称黄仁勋的书面陈述非常坦诚，若没有发现问题，就应该让他回去工作；&lt;br/&gt;· 美国商务部长卢特尼克原定于 12 月 10 日出席听证会，目前已不愿出席，参议院银行委员会计划发出传票；&lt;br/&gt;· 美国政府此前批准向中国企业出售超过 85 万枚英伟达及 AMD 芯片的审批情况亦受到国会关注。&lt;br/&gt;&lt;br/&gt;这场始于黄仁勋个人风波的调查，正在演变为对美国芯片出口管制及审批机制的全面追问。&lt;br/&gt;&lt;br/&gt;北京时间 12 月 3 日晚 23:00，黄仁勋将迎来更关键的一场公开听证会。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYgHTKcaoAAxFiE.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;黄仁勋 @JensenHuang 结束长达 12 小时的国会闭门问询，特朗普再次公开为其辩护，而调查范围正在扩大至美国商务部。&lt;br/&gt;&lt;br/&gt;据美联社、路透社等媒体报道：&lt;br/&gt;&lt;br/&gt;· 黄仁勋多次表示对相关事项并不知情，部分议员对其回答不满；&lt;br/&gt;· 黄仁勋认为允许 Blackwell 芯片进入中国是件好事；&lt;br/&gt;· 特朗普称黄仁勋的书面陈述非常坦诚，若没有发现问题，就应该让他回去工作；&lt;br/&gt;· 美国商务部长卢特尼克原定于 12 月 10 日出席听证会，目前已不愿出席，参议院银行委员会计划发出传票；&lt;br/&gt;· 美国政府此前批准向中国企业出售超过 85 万枚英伟达及 AMD 芯片的审批情况亦受到国会关注。&lt;br/&gt;&lt;br/&gt;这场始于黄仁勋个人风波的调查，正在演变为对美国芯片出口管制及审批机制的全面追问。&lt;br/&gt;&lt;br/&gt;北京时间 12 月 3 日晚 23:00，黄仁勋将迎来更关键的一场公开听证会。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYgHTKcaoAAxFiE.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2127958989011103922</guid>
-      <pubDate>Wed, 02 Dec 2026 02:52:13 +0000</pubDate>
     </item>
   </channel>
 </rss>
