@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 02 Dec 2026 23:21:17 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 02:27:03 +0000</lastBuildDate>
+    <item>
+      <title>我去~开眼界了，这是谷歌的官号吧，无法想象，还在说这些陈芝麻烂谷子的事。</title>
+      <link>https://x.com/geekbb/status/2128315043351867631</link>
+      <description>&lt;p&gt;我去~开眼界了，这是谷歌的官号吧，无法想象，还在说这些陈芝麻烂谷子的事。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/NewsFromGoogle/status/2127632815038886123"&gt;@NewsFromGoogle&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@ush1c @Google 你好，Ushi，我们与负责设备退货的团队进行了核实，您是对的 - 我们的记录显示您于 2024 年 5 月 8 日退回了两台笔记本电脑。我们犯了一个错误，我们深表歉意。&lt;/p&gt;&lt;p&gt;@ush1c @Google Hi Ushi, we checked with the team that oversees equipment returns, and you&amp;#x27;re right — our records show you returned both your laptops on 5/08/2024. We made a mistake and we apologize.&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;我去~开眼界了，这是谷歌的官号吧，无法想象，还在说这些陈芝麻烂谷子的事。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/NewsFromGoogle/status/2127632815038886123"&gt;@NewsFromGoogle&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@ush1c @Google 你好，Ushi，我们与负责设备退货的团队进行了核实，您是对的 - 我们的记录显示您于 2024 年 5 月 8 日退回了两台笔记本电脑。我们犯了一个错误，我们深表歉意。&lt;/p&gt;&lt;p&gt;@ush1c @Google Hi Ushi, we checked with the team that oversees equipment returns, and you&amp;#x27;re right — our records show you returned both your laptops on 5/08/2024. We made a mistake and we apologize.&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2128315043351867631</guid>
+      <pubDate>Thu, 03 Dec 2026 02:27:03 +0000</pubDate>
+    </item>
     <item>
       <title>好吧，Hermes 的审美真是一言难尽</title>
       <link>https://x.com/geekbb/status/2128268293190582404</link>
@@ -200,16 +210,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/antigravity/status/2027435365275967591"&gt;@antigravity&lt;/a&gt;&lt;/p&gt;&lt;p&gt;致建设者：我们听到了你们的声音。我们欢迎最近因使用第三方工具而限制 Google 反重力帐户的所有人。展望未来，我们将为用户提供明确的步骤来恢复其帐户（如果帐户受到限制）。&lt;br/&gt;&lt;br/&gt;为了维护 Antigravity 的完整性并确保为每个人提供良好的用户体验，在 Antigravity 登录中使用第三方工具仍然违反我们的条款。我们喜欢看到这个社区的创新和突破，Antigravity 团队非常专注于构建加速产品开发所需的东西。&lt;br/&gt;&lt;br/&gt;迫不及待地想看看你建造了什么！&lt;/p&gt;&lt;p&gt;To the builders: we heard you. We&amp;#x27;re welcoming back everyone who recently had their Google Antigravity accounts restricted for use of third-party tools. Moving forward, we’ll have clear steps for users to restore  their account if it’s restricted.&lt;br/&gt;&lt;br/&gt;To maintain the integrity of Antigravity and ensure a great user experience for everyone, using third-party tools with your Antigravity login remains against our terms. We love seeing innovation and boundary-pushing in this community, and the Antigravity team is hyper-focused on building what you need to accelerate product development.&lt;br/&gt;&lt;br/&gt;Can’t wait to see what you build!&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2127543428108132785</guid>
       <pubDate>Mon, 30 Nov 2026 23:20:55 +0000</pubDate>
-    </item>
-    <item>
-      <title>好有创意，把程序坞变成你的 AI 油量表。 不用挨个切进五六个 AI 客户端或网页后台翻</title>
-      <link>https://x.com/geekbb/status/2127428920282841289</link>
-      <description>&lt;p&gt;好有创意，把程序坞变成你的 AI 油量表。&lt;br/&gt;&lt;br/&gt;不用挨个切进五六个 AI 客户端或网页后台翻用量，把剩余额度和重置倒计时直接挂在 macOS 程序坞和菜单栏上。&lt;br/&gt;&lt;br/&gt;https://github.com/HazelKahlil/AgentGauge&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYYlC86asAEqm3I.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;好有创意，把程序坞变成你的 AI 油量表。&lt;br/&gt;&lt;br/&gt;不用挨个切进五六个 AI 客户端或网页后台翻用量，把剩余额度和重置倒计时直接挂在 macOS 程序坞和菜单栏上。&lt;br/&gt;&lt;br/&gt;https://github.com/HazelKahlil/AgentGauge&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYYlC86asAEqm3I.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2127428920282841289</guid>
-      <pubDate>Mon, 30 Nov 2026 15:45:54 +0000</pubDate>
     </item>
   </channel>
 </rss>
