@@ -6,7 +6,15 @@
     <description>Posts from x.com/WatcherGuru</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 04 Dec 2026 00:36:35 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 01:23:39 +0000</lastBuildDate>
+    <item>
+      <title>最新动态：Anthropic $ANT 将于 12 月 21 日加入纳斯达克 100 指数。</title>
+      <link>https://x.com/WatcherGuru/status/2128661475787239497</link>
+      <description>&lt;p&gt;最新动态：Anthropic $ANT 将于 12 月 21 日加入纳斯达克 100 指数。&lt;/p&gt;&lt;p&gt;JUST IN: Anthropic $ANT to join Nasdaq 100 on December 21st.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;最新动态：Anthropic $ANT 将于 12 月 21 日加入纳斯达克 100 指数。&lt;/p&gt;&lt;p&gt;JUST IN: Anthropic $ANT to join Nasdaq 100 on December 21st.&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/WatcherGuru/status/2128661475787239497</guid>
+      <pubDate>Fri, 04 Dec 2026 01:23:39 +0000</pubDate>
+    </item>
     <item>
       <title>刚刚：🇺🇸 美国政府最近撤销了 Nvidia $NVDA 首席执行官 Jensen Huang 的安全许可。</title>
       <link>https://x.com/WatcherGuru/status/2128649632376852906</link>
@@ -178,18 +186,6 @@
       <content:encoded>&lt;p&gt;最新消息：Coinbase $COIN 宣布“红色代码”，以加速针对量子计算威胁的加密保护。&lt;/p&gt;&lt;p&gt;JUST IN: Coinbase $COIN declares &amp;quot;Code Red&amp;quot; to accelerate cryptography protections against quantum computing threats.&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/WatcherGuru/status/2128554988569788762</guid>
       <pubDate>Thu, 03 Dec 2026 18:20:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>刚刚：🇺🇸🇮🇷 黄仁勋表示 Nvidia $NVDA 将调查其芯片如何最终流入伊朗。</title>
-      <link>https://x.com/WatcherGuru/status/2128552041442402466</link>
-      <description>&lt;p&gt;刚刚：🇺🇸🇮🇷 黄仁勋表示 Nvidia $NVDA 将调查其芯片如何最终流入伊朗。&lt;/p&gt;&lt;p&gt;JUST IN: 🇺🇸🇮🇷 Jensen Huang says Nvidia $NVDA will investigate how its chips ended up in Iran.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoizPuWoAAmo84.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoizPsWoAAyyeJ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;刚刚：🇺🇸🇮🇷 黄仁勋表示 Nvidia $NVDA 将调查其芯片如何最终流入伊朗。&lt;/p&gt;&lt;p&gt;JUST IN: 🇺🇸🇮🇷 Jensen Huang says Nvidia $NVDA will investigate how its chips ended up in Iran.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoizPuWoAAmo84.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoizPsWoAAyyeJ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/WatcherGuru/status/2128552041442402466</guid>
-      <pubDate>Thu, 03 Dec 2026 18:08:47 +0000</pubDate>
     </item>
   </channel>
 </rss>

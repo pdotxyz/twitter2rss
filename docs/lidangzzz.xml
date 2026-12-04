@@ -6,7 +6,17 @@
     <description>Posts from x.com/lidangzzz</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 03 Dec 2026 23:56:57 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 01:31:03 +0000</lastBuildDate>
+    <item>
+      <title>Media post</title>
+      <link>https://x.com/lidangzzz/status/2128663339756572975</link>
+      <description>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYqIBsaWYAAz3Cr.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYqIBsaWYAAz3Cr.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2128663339756572975</guid>
+      <pubDate>Fri, 04 Dec 2026 01:31:03 +0000</pubDate>
+    </item>
     <item>
       <title>RT: 这是我们将发布的一系列博客中的第一篇： 为什么基准测试经常偏离您的体验，以及为什</title>
       <link>https://x.com/xdotli/status/2128639659278479540</link>
@@ -170,16 +180,6 @@
       <content:encoded>&lt;p&gt;巴菲特这辈子最后悔的三件事：&lt;br/&gt;1. 没有投资茅台和两桶油；&lt;br/&gt;2. 没有赶上宇树科技、科大讯飞、商汤的IPO；&lt;br/&gt;3. 没有机会投资北京、上海、深圳、杭州的房地产。&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/lidangzzz/status/2128045315743735893</guid>
       <pubDate>Wed, 02 Dec 2026 08:35:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>以前京剧戏迷看谭富英每个人掏3块钱现大洋的时候，豫剧一整场演出门票之和还不到1块钱</title>
-      <link>https://x.com/lidangzzz/status/2128043721044242626</link>
-      <description>&lt;p&gt;以前京剧戏迷看谭富英每个人掏3块钱现大洋的时候，豫剧一整场演出门票之和还不到1块钱。&lt;br/&gt;&lt;br/&gt;现在更牛逼了，1万块钱雇十个人现场吹啦弹唱，一个村子几千人围观看耍猴，&lt;br/&gt;&lt;br/&gt;北京天津京剧票价已经涨到每张票200~500块钱，1000人大剧院直接卖满，就这还周周爆满。&lt;br/&gt;&lt;br/&gt;豫剧是最典型的穷逼乐，观众们除了掏钱以外， 在他们心中豫剧可以在任何角度上吊打京剧。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Popefromheaven/status/2128042608945721817"&gt;@Popefromheaven&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@lidangzzz 山河四省最爱看豫剧了&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;以前京剧戏迷看谭富英每个人掏3块钱现大洋的时候，豫剧一整场演出门票之和还不到1块钱。&lt;br/&gt;&lt;br/&gt;现在更牛逼了，1万块钱雇十个人现场吹啦弹唱，一个村子几千人围观看耍猴，&lt;br/&gt;&lt;br/&gt;北京天津京剧票价已经涨到每张票200~500块钱，1000人大剧院直接卖满，就这还周周爆满。&lt;br/&gt;&lt;br/&gt;豫剧是最典型的穷逼乐，观众们除了掏钱以外， 在他们心中豫剧可以在任何角度上吊打京剧。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Popefromheaven/status/2128042608945721817"&gt;@Popefromheaven&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@lidangzzz 山河四省最爱看豫剧了&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2128043721044242626</guid>
-      <pubDate>Wed, 02 Dec 2026 08:28:54 +0000</pubDate>
     </item>
   </channel>
 </rss>

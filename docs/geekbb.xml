@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 03 Dec 2026 13:23:46 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 01:59:22 +0000</lastBuildDate>
+    <item>
+      <title>Antigravity 更新到 V2.38.0，终于有了官方上下文与配额指示器，在外观界面 - 高级设</title>
+      <link>https://x.com/geekbb/status/2128670463949980150</link>
+      <description>&lt;p&gt;Antigravity 更新到 V2.38.0，终于有了官方上下文与配额指示器，在外观界面 - 高级设置 - 对话布局 里面开启。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYqN5JkaYAI1RrI.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Antigravity 更新到 V2.38.0，终于有了官方上下文与配额指示器，在外观界面 - 高级设置 - 对话布局 里面开启。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYqN5JkaYAI1RrI.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2128670463949980150</guid>
+      <pubDate>Fri, 04 Dec 2026 01:59:22 +0000</pubDate>
+    </item>
     <item>
       <title>AI 素养 🤔 开头说 请，最后我都会说 谢谢 算吗</title>
       <link>https://x.com/geekbb/status/2128480314892951799</link>
@@ -198,14 +208,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYdyA1dbsAAcPVF.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2127795608010604810</guid>
       <pubDate>Tue, 01 Dec 2026 16:03:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Antigravity 服务条款更新后，允许开发者从其他框架调用 AGY 框架，那么到目前为止，</title>
-      <link>https://x.com/geekbb/status/2127742377909796965</link>
-      <description>&lt;p&gt;Antigravity 服务条款更新后，允许开发者从其他框架调用 AGY 框架，那么到目前为止，有没有任何一家&amp;quot;其他框架&amp;quot;站出来说，我调用 Antigravity 100% 不会被封号，你们来用我吧。&lt;br/&gt;&lt;br/&gt;这就很说明了问题，还是那句话，别看他说什么，而看他做什么，净扯犊子。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Antigravity 服务条款更新后，允许开发者从其他框架调用 AGY 框架，那么到目前为止，有没有任何一家&amp;quot;其他框架&amp;quot;站出来说，我调用 Antigravity 100% 不会被封号，你们来用我吧。&lt;br/&gt;&lt;br/&gt;这就很说明了问题，还是那句话，别看他说什么，而看他做什么，净扯犊子。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2127742377909796965</guid>
-      <pubDate>Tue, 01 Dec 2026 12:31:29 +0000</pubDate>
     </item>
   </channel>
 </rss>
