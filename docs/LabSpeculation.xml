@@ -6,7 +6,17 @@
     <description>Posts from x.com/LabSpeculation</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 04 Dec 2026 12:46:18 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 13:04:44 +0000</lastBuildDate>
+    <item>
+      <title>这份文件值得看，量子会不会破解比特币，这两天两边吵的数都出自谷歌 3 月那份 57 页</title>
+      <link>https://x.com/LabSpeculation/status/2128837912548782247</link>
+      <description>&lt;p&gt;这份文件值得看，量子会不会破解比特币，这两天两边吵的数都出自谷歌 3 月那份 57 页的白皮书，我读完。&lt;br/&gt;&lt;br/&gt;现在三分之一的比特币公钥已经露在链上，都在传的 2029 年原文里根本没有🤔&lt;br/&gt;&lt;br/&gt;公钥露在链上为什么危险，因为够大的量子计算机能拿公钥反推出私钥，私钥到手币就能转走。&lt;br/&gt;&lt;br/&gt;白皮书算的是，约 690 万枚比特币的公钥已经露出来了。&lt;br/&gt;&lt;br/&gt;这里面最老的那批地址有 170 万枚，中本聪那约 100 万枚就在里面。&lt;br/&gt;&lt;br/&gt;币安，Robinhood，Bitfinex 的大地址也被点名了，因为同一个地址反复用，省手续费。&lt;br/&gt;&lt;br/&gt;那要多大的量子计算机，白皮书算的是不到 50 万个物理量子比特，也就是硬件上真造出来的那种，比以前的估计少了约 20 倍，但全文没写哪一年能造出来。&lt;br/&gt;&lt;br/&gt;还有一个传得很广的 9 分钟 41%，意思是你转账等确认的那几分钟，有 41% 的机会被量子计算机抢走，前提是那种速度快的量子计算机，网络也不堵。&lt;br/&gt;&lt;br/&gt;这周币价跟着跌，起因是 12 月 2 日美国国安局，网络安全局和白宫网络总监办公室发了一份联合声明，我去 CISA 官网看了原文，通篇没提比特币和加密货币，还写了眼下不构成广泛的威胁。&lt;br/&gt;&lt;br/&gt;真到那天，社区要决定没人动的币怎么办，不管它，到期作废，还是限速慢慢放，白皮书自己写了，不管会让币价波动，作废会伤币价，到现在也没共识。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYsmNLVbgAECGsw.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;这份文件值得看，量子会不会破解比特币，这两天两边吵的数都出自谷歌 3 月那份 57 页的白皮书，我读完。&lt;br/&gt;&lt;br/&gt;现在三分之一的比特币公钥已经露在链上，都在传的 2029 年原文里根本没有🤔&lt;br/&gt;&lt;br/&gt;公钥露在链上为什么危险，因为够大的量子计算机能拿公钥反推出私钥，私钥到手币就能转走。&lt;br/&gt;&lt;br/&gt;白皮书算的是，约 690 万枚比特币的公钥已经露出来了。&lt;br/&gt;&lt;br/&gt;这里面最老的那批地址有 170 万枚，中本聪那约 100 万枚就在里面。&lt;br/&gt;&lt;br/&gt;币安，Robinhood，Bitfinex 的大地址也被点名了，因为同一个地址反复用，省手续费。&lt;br/&gt;&lt;br/&gt;那要多大的量子计算机，白皮书算的是不到 50 万个物理量子比特，也就是硬件上真造出来的那种，比以前的估计少了约 20 倍，但全文没写哪一年能造出来。&lt;br/&gt;&lt;br/&gt;还有一个传得很广的 9 分钟 41%，意思是你转账等确认的那几分钟，有 41% 的机会被量子计算机抢走，前提是那种速度快的量子计算机，网络也不堵。&lt;br/&gt;&lt;br/&gt;这周币价跟着跌，起因是 12 月 2 日美国国安局，网络安全局和白宫网络总监办公室发了一份联合声明，我去 CISA 官网看了原文，通篇没提比特币和加密货币，还写了眼下不构成广泛的威胁。&lt;br/&gt;&lt;br/&gt;真到那天，社区要决定没人动的币怎么办，不管它，到期作废，还是限速慢慢放，白皮书自己写了，不管会让币价波动，作废会伤币价，到现在也没共识。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYsmNLVbgAECGsw.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/LabSpeculation/status/2128837912548782247</guid>
+      <pubDate>Fri, 04 Dec 2026 13:04:44 +0000</pubDate>
+    </item>
     <item>
       <title>太反常识了，抛硬币决定做多还是做空，我拿比特币从头抛了 1000 遍，1000 遍全都赚钱</title>
       <link>https://x.com/LabSpeculation/status/2128833271471669527</link>
@@ -194,16 +204,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYb9A2UbQAAK2nF.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/okxchinese/status/2127666987149238508</guid>
       <pubDate>Tue, 01 Dec 2026 07:31:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>这是金融怪杰里的大佬自己挂的均线系统，我拿比特币回测了 9 年，两次熊市全被躲开🧐 </title>
-      <link>https://x.com/LabSpeculation/status/2127578206345850944</link>
-      <description>&lt;p&gt;这是金融怪杰里的大佬自己挂的均线系统，我拿比特币回测了 9 年，两次熊市全被躲开🧐&lt;br/&gt;&lt;br/&gt;Ed Seykota 是金融怪杰第一批采访的交易员，70 年代就在用电脑跑交易系统，这套规则是他自己写在 seykota上的。&lt;br/&gt;&lt;br/&gt;就两条线，15 日指数均线当快线，150 日指数均线当慢线。&lt;br/&gt;&lt;br/&gt;快线往上穿慢线就买，往下穿就全卖，只做多，也没有别的止损。&lt;br/&gt;&lt;br/&gt;它每次买多少要看行情，比特币晃得厉害就少买，所以 2020 年 5 月那笔只用了四成仓。&lt;br/&gt;&lt;br/&gt;那笔在 8977 买，一直拿到 2021 年 5 月 37440 才卖，价格涨了 317%，账户涨了 127%。&lt;br/&gt;&lt;br/&gt;它出场慢，从 6.36 万的高点吐回去四成多才走。&lt;br/&gt;&lt;br/&gt;2018 年到现在一共 17 笔，只赢了 7 笔，平均一年赚 19%，一直拿着是 18%，赚的差不多，好处是 2018 和 2022 两个熊市它基本都躲开了。&lt;br/&gt;&lt;br/&gt;他自己在标普上公布的结果是 23 年 3.3 倍，他说这套是教人搭系统的例子，别加杠杆做。&lt;br/&gt;&lt;br/&gt;现在快线 62788，慢线 73650，比特币得回到 7.4 万上面站一个月左右才会再买，他会买多少怎么算和那一笔交易都在图里。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYatGURakAApSHE.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;这是金融怪杰里的大佬自己挂的均线系统，我拿比特币回测了 9 年，两次熊市全被躲开🧐&lt;br/&gt;&lt;br/&gt;Ed Seykota 是金融怪杰第一批采访的交易员，70 年代就在用电脑跑交易系统，这套规则是他自己写在 seykota上的。&lt;br/&gt;&lt;br/&gt;就两条线，15 日指数均线当快线，150 日指数均线当慢线。&lt;br/&gt;&lt;br/&gt;快线往上穿慢线就买，往下穿就全卖，只做多，也没有别的止损。&lt;br/&gt;&lt;br/&gt;它每次买多少要看行情，比特币晃得厉害就少买，所以 2020 年 5 月那笔只用了四成仓。&lt;br/&gt;&lt;br/&gt;那笔在 8977 买，一直拿到 2021 年 5 月 37440 才卖，价格涨了 317%，账户涨了 127%。&lt;br/&gt;&lt;br/&gt;它出场慢，从 6.36 万的高点吐回去四成多才走。&lt;br/&gt;&lt;br/&gt;2018 年到现在一共 17 笔，只赢了 7 笔，平均一年赚 19%，一直拿着是 18%，赚的差不多，好处是 2018 和 2022 两个熊市它基本都躲开了。&lt;br/&gt;&lt;br/&gt;他自己在标普上公布的结果是 23 年 3.3 倍，他说这套是教人搭系统的例子，别加杠杆做。&lt;br/&gt;&lt;br/&gt;现在快线 62788，慢线 73650，比特币得回到 7.4 万上面站一个月左右才会再买，他会买多少怎么算和那一笔交易都在图里。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYatGURakAApSHE.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/LabSpeculation/status/2127578206345850944</guid>
-      <pubDate>Tue, 01 Dec 2026 01:39:07 +0000</pubDate>
     </item>
   </channel>
 </rss>
