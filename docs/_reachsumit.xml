@@ -6,7 +6,55 @@
     <description>Posts from x.com/_reachsumit</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 03 Dec 2026 06:54:12 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 06:34:29 +0000</lastBuildDate>
+    <item>
+      <title>多模态检索中测试时推理的错觉 发现测试时推理对多模态检索几乎没有什么帮助，因为简</title>
+      <link>https://x.com/_reachsumit/status/2128739701695844614</link>
+      <description>&lt;p&gt;多模态检索中测试时推理的错觉&lt;br/&gt;&lt;br/&gt;发现测试时推理对多模态检索几乎没有什么帮助，因为简单地居中嵌入会缩小其增益，而来自小型视觉语言模型的短文本会以更便宜的方式击败它。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04601&lt;/p&gt;&lt;p&gt;The Illusion of Test-Time Reasoning in Multimodal Retrieval&lt;br/&gt;&lt;br/&gt;Finds that test-time reasoning adds little to multimodal retrieval, as simply centering embeddings shrinks its gains and short text from a small vision-language model beats it more cheaply.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04601&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;多模态检索中测试时推理的错觉&lt;br/&gt;&lt;br/&gt;发现测试时推理对多模态检索几乎没有什么帮助，因为简单地居中嵌入会缩小其增益，而来自小型视觉语言模型的短文本会以更便宜的方式击败它。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04601&lt;/p&gt;&lt;p&gt;The Illusion of Test-Time Reasoning in Multimodal Retrieval&lt;br/&gt;&lt;br/&gt;Finds that test-time reasoning adds little to multimodal retrieval, as simply centering embeddings shrinks its gains and short text from a small vision-language model beats it more cheaply.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04601&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2128739701695844614</guid>
+      <pubDate>Fri, 04 Dec 2026 06:34:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>RoBlock：通过嵌入缓解崩溃来广泛和深入地扩展推荐系统 提出了一种可堆叠的构建块，随</title>
+      <link>https://x.com/_reachsumit/status/2128739599002608119</link>
+      <description>&lt;p&gt;RoBlock：通过嵌入缓解崩溃来广泛和深入地扩展推荐系统&lt;br/&gt;&lt;br/&gt;提出了一种可堆叠的构建块，随着推荐模型变得更宽更深，可以减少嵌入崩溃。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04890&lt;br/&gt;👨🏽‍💻 https://github.com/vasile-paskardlgm/RoBlock&lt;/p&gt;&lt;p&gt;RoBlock: Wide and Deep Scaling of Recommender Systems via Embedding Collapse Mitigation&lt;br/&gt;&lt;br/&gt;Proposes a stackable building block that reduces embedding collapse as recommender models grow wider and deeper.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04890&lt;br/&gt;👨🏽‍💻 https://github.com/vasile-paskardlgm/RoBlock&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;RoBlock：通过嵌入缓解崩溃来广泛和深入地扩展推荐系统&lt;br/&gt;&lt;br/&gt;提出了一种可堆叠的构建块，随着推荐模型变得更宽更深，可以减少嵌入崩溃。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04890&lt;br/&gt;👨🏽‍💻 https://github.com/vasile-paskardlgm/RoBlock&lt;/p&gt;&lt;p&gt;RoBlock: Wide and Deep Scaling of Recommender Systems via Embedding Collapse Mitigation&lt;br/&gt;&lt;br/&gt;Proposes a stackable building block that reduces embedding collapse as recommender models grow wider and deeper.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04890&lt;br/&gt;👨🏽‍💻 https://github.com/vasile-paskardlgm/RoBlock&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2128739599002608119</guid>
+      <pubDate>Fri, 04 Dec 2026 06:34:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>用于行业推荐的高效业务可控自回归重排序 Shopee 提出了一个逐项重新排名框架，可根据</title>
+      <link>https://x.com/_reachsumit/status/2128739424758546881</link>
+      <description>&lt;p&gt;用于行业推荐的高效业务可控自回归重排序&lt;br/&gt;&lt;br/&gt;Shopee 提出了一个逐项重新排名框架，可根据业务规则调整分数，并使用更精简的 Transformer 设计来降低服务成本。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04447&lt;/p&gt;&lt;p&gt;Efficient Business-Controllable Autoregressive Re-ranking for Industrial Recommendation&lt;br/&gt;&lt;br/&gt;Shopee presents an item-by-item re-ranking framework that keeps scores adjustable for business rules and uses a leaner Transformer design to cut serving costs.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04447&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;用于行业推荐的高效业务可控自回归重排序&lt;br/&gt;&lt;br/&gt;Shopee 提出了一个逐项重新排名框架，可根据业务规则调整分数，并使用更精简的 Transformer 设计来降低服务成本。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04447&lt;/p&gt;&lt;p&gt;Efficient Business-Controllable Autoregressive Re-ranking for Industrial Recommendation&lt;br/&gt;&lt;br/&gt;Shopee presents an item-by-item re-ranking framework that keeps scores adjustable for business rules and uses a leaner Transformer design to cut serving costs.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04447&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2128739424758546881</guid>
+      <pubDate>Fri, 04 Dec 2026 06:33:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>MARS：在 CPU 和 SSD 上进行细粒度过滤的多向量检索 引入了用于 ColBERT 式搜索的 CPU</title>
+      <link>https://x.com/_reachsumit/status/2128739293900505327</link>
+      <description>&lt;p&gt;MARS：在 CPU 和 SSD 上进行细粒度过滤的多向量检索&lt;br/&gt;&lt;br/&gt;引入了用于 ColBERT 式搜索的 CPU 引擎，该引擎可以从 SSD 提供整个索引，具有更快的评分、相似的文档存储在一起以及仅根据需要读取额外的位。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04573&lt;/p&gt;&lt;p&gt;MARS: Multi-Vector Retrieval with Fine-Grained Filtering on CPUs and SSDs&lt;br/&gt;&lt;br/&gt;Introduces a CPU engine for ColBERT-style search that can serve its whole index from SSD, with faster scoring, similar docs stored together, and extra bits read only as needed.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04573&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;MARS：在 CPU 和 SSD 上进行细粒度过滤的多向量检索&lt;br/&gt;&lt;br/&gt;引入了用于 ColBERT 式搜索的 CPU 引擎，该引擎可以从 SSD 提供整个索引，具有更快的评分、相似的文档存储在一起以及仅根据需要读取额外的位。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04573&lt;/p&gt;&lt;p&gt;MARS: Multi-Vector Retrieval with Fine-Grained Filtering on CPUs and SSDs&lt;br/&gt;&lt;br/&gt;Introduces a CPU engine for ColBERT-style search that can serve its whole index from SSD, with faster scoring, similar docs stored together, and extra bits read only as needed.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04573&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2128739293900505327</guid>
+      <pubDate>Fri, 04 Dec 2026 06:32:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>定向上游学习：为冻结推荐器引导辅助模型 Meta 提出了一种无需重新训练排名器即可改进</title>
+      <link>https://x.com/_reachsumit/status/2128739168264257907</link>
+      <description>&lt;p&gt;定向上游学习：为冻结推荐器引导辅助模型&lt;br/&gt;&lt;br/&gt;Meta 提出了一种无需重新训练排名器即可改进推荐器的方法，通过调整单独的辅助模型来补充它，同时保留该模型已经知道的内容。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04678&lt;/p&gt;&lt;p&gt;Directed Upstream Learning: Steering Auxiliary Models for Frozen Recommenders&lt;br/&gt;&lt;br/&gt;Meta presents a way to improve recommenders without retraining the ranker, by tuning a separate helper model to complement it while preserving what that model already knows.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04678&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;定向上游学习：为冻结推荐器引导辅助模型&lt;br/&gt;&lt;br/&gt;Meta 提出了一种无需重新训练排名器即可改进推荐器的方法，通过调整单独的辅助模型来补充它，同时保留该模型已经知道的内容。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04678&lt;/p&gt;&lt;p&gt;Directed Upstream Learning: Steering Auxiliary Models for Frozen Recommenders&lt;br/&gt;&lt;br/&gt;Meta presents a way to improve recommenders without retraining the ranker, by tuning a separate helper model to complement it while preserving what that model already knows.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04678&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2128739168264257907</guid>
+      <pubDate>Fri, 04 Dec 2026 06:32:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>超越后期融合：多模态生成推荐的相互批评和可撤销解码 快手推出了一个轻量级插件，其</title>
+      <link>https://x.com/_reachsumit/status/2128739021237243961</link>
+      <description>&lt;p&gt;超越后期融合：多模态生成推荐的相互批评和可撤销解码&lt;br/&gt;&lt;br/&gt;快手推出了一个轻量级插件，其中文本和图像预测可以相互检查，并从第一个可能的错误中重做项目 ID。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04884&lt;/p&gt;&lt;p&gt;Beyond Late Fusion: Reciprocal Critique and Revocable Decoding for Multimodal Generative Recommendation&lt;br/&gt;&lt;br/&gt;Kuaishou introduces a lightweight add-on where text and image predictions check each other and redo item IDs from the first likely mistake.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04884&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;超越后期融合：多模态生成推荐的相互批评和可撤销解码&lt;br/&gt;&lt;br/&gt;快手推出了一个轻量级插件，其中文本和图像预测可以相互检查，并从第一个可能的错误中重做项目 ID。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04884&lt;/p&gt;&lt;p&gt;Beyond Late Fusion: Reciprocal Critique and Revocable Decoding for Multimodal Generative Recommendation&lt;br/&gt;&lt;br/&gt;Kuaishou introduces a lightweight add-on where text and image predictions check each other and redo item IDs from the first likely mistake.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04884&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2128739021237243961</guid>
+      <pubDate>Fri, 04 Dec 2026 06:31:47 +0000</pubDate>
+    </item>
     <item>
       <title>ColPiPNN：提升基于分区的图构建以实现可扩展的多向量检索 引入用于 ColBERT 式检索的</title>
       <link>https://x.com/_reachsumit/status/2128382275016626618</link>
@@ -118,54 +166,6 @@
       <content:encoded>&lt;p&gt;通过强化学习和循环中的生产搜索引擎提供个性化查询建议&lt;br/&gt;&lt;br/&gt;Roblox 使用 RL 来训练一个小型 LLM，以根据游戏历史记录提出查询建议，奖励那些搜索结果显示用户后来玩的游戏的人。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.02013&lt;/p&gt;&lt;p&gt;Personalized Query Suggestion via Reinforcement Learning with a Production Search Engine in the Loop&lt;br/&gt;&lt;br/&gt;Roblox uses RL to train a small LLM to suggest queries from play history, rewarding those whose search results surface games users later play.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.02013&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/_reachsumit/status/2128175917776384339</guid>
       <pubDate>Wed, 02 Dec 2026 17:14:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>OpenEmbed：一系列具有开放数据、代码和权重的前沿多模态嵌入模型 @YanqingLiu83931 </title>
-      <link>https://x.com/_reachsumit/status/2128175813073960975</link>
-      <description>&lt;p&gt;OpenEmbed：一系列具有开放数据、代码和权重的前沿多模态嵌入模型&lt;br/&gt;&lt;br/&gt;@YanqingLiu83931 等人。引入用于文本、图像和文档检索的 0.8B–9B 模型，并具有完全开放的后期训练。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.02432&lt;br/&gt;👨🏽‍💻 https://github.com/UCSC-VLAA/OpenEmbed&lt;/p&gt;&lt;p&gt;OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights&lt;br/&gt;&lt;br/&gt;@YanqingLiu83931 et al. introduce 0.8B–9B models for text, image, and document retrieval with fully open post-training.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.02432&lt;br/&gt;👨🏽‍💻 https://github.com/UCSC-VLAA/OpenEmbed&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;OpenEmbed：一系列具有开放数据、代码和权重的前沿多模态嵌入模型&lt;br/&gt;&lt;br/&gt;@YanqingLiu83931 等人。引入用于文本、图像和文档检索的 0.8B–9B 模型，并具有完全开放的后期训练。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.02432&lt;br/&gt;👨🏽‍💻 https://github.com/UCSC-VLAA/OpenEmbed&lt;/p&gt;&lt;p&gt;OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights&lt;br/&gt;&lt;br/&gt;@YanqingLiu83931 et al. introduce 0.8B–9B models for text, image, and document retrieval with fully open post-training.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.02432&lt;br/&gt;👨🏽‍💻 https://github.com/UCSC-VLAA/OpenEmbed&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2128175813073960975</guid>
-      <pubDate>Wed, 02 Dec 2026 17:13:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>是什么让基于解码器的句子嵌入变得强大？重新思考句子嵌入的编码器和解码器架构 发现</title>
-      <link>https://x.com/_reachsumit/status/2127952656253833338</link>
-      <description>&lt;p&gt;是什么让基于解码器的句子嵌入变得强大？重新思考句子嵌入的编码器和解码器架构&lt;br/&gt;&lt;br/&gt;发现解码器在句子嵌入中的优势主要来自预训练，而不是架构。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.41554&lt;br/&gt;👨🏽‍💻 https://github.com/iamtatsuki05/MIREI&lt;/p&gt;&lt;p&gt;What Makes Decoder-Based Sentence Embeddings Strong? Rethinking Encoder and Decoder Architectures for Sentence Embeddings&lt;br/&gt;&lt;br/&gt;Finds decoders&amp;#x27; edge in sentence embeddings mostly comes from pre-training, not architecture.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.41554&lt;br/&gt;👨🏽‍💻 https://github.com/iamtatsuki05/MIREI&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;是什么让基于解码器的句子嵌入变得强大？重新思考句子嵌入的编码器和解码器架构&lt;br/&gt;&lt;br/&gt;发现解码器在句子嵌入中的优势主要来自预训练，而不是架构。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.41554&lt;br/&gt;👨🏽‍💻 https://github.com/iamtatsuki05/MIREI&lt;/p&gt;&lt;p&gt;What Makes Decoder-Based Sentence Embeddings Strong? Rethinking Encoder and Decoder Architectures for Sentence Embeddings&lt;br/&gt;&lt;br/&gt;Finds decoders&amp;#x27; edge in sentence embeddings mostly comes from pre-training, not architecture.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.41554&lt;br/&gt;👨🏽‍💻 https://github.com/iamtatsuki05/MIREI&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2127952656253833338</guid>
-      <pubDate>Wed, 02 Dec 2026 02:27:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>如何利用重塑代理搜索：训练无状态大型推理模型以进行状态搜索 蚂蚁集团推出了 H-Sear</title>
-      <link>https://x.com/_reachsumit/status/2127952545251565997</link>
-      <description>&lt;p&gt;如何利用重塑代理搜索：训练无状态大型推理模型以进行状态搜索&lt;br/&gt;&lt;br/&gt;蚂蚁集团推出了 H-Search，它将搜索状态保持在一个工具中，并通过自蒸馏进行训练，让 27B 模型接近更大的模型。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.39796&lt;/p&gt;&lt;p&gt;How Harnesses Reshape Agentic Search: Training Stateless Large Reasoning Models for Stateful Search&lt;br/&gt;&lt;br/&gt;Ant Group presents H-Search, which keeps search state in a harness and trains with self-distillation, letting a 27B model approach much larger ones.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.39796&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;如何利用重塑代理搜索：训练无状态大型推理模型以进行状态搜索&lt;br/&gt;&lt;br/&gt;蚂蚁集团推出了 H-Search，它将搜索状态保持在一个工具中，并通过自蒸馏进行训练，让 27B 模型接近更大的模型。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.39796&lt;/p&gt;&lt;p&gt;How Harnesses Reshape Agentic Search: Training Stateless Large Reasoning Models for Stateful Search&lt;br/&gt;&lt;br/&gt;Ant Group presents H-Search, which keeps search state in a harness and trains with self-distillation, letting a 27B model approach much larger ones.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.39796&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2127952545251565997</guid>
-      <pubDate>Wed, 02 Dec 2026 02:26:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>TAR：搜索高效多模态代理的工具属性正则化 腾讯提出了训练时间惩罚，阻止多模式代理进</title>
-      <link>https://x.com/_reachsumit/status/2127952355643855181</link>
-      <description>&lt;p&gt;TAR：搜索高效多模态代理的工具属性正则化&lt;br/&gt;&lt;br/&gt;腾讯提出了训练时间惩罚，阻止多模式代理进行对最终答案几乎没有支持的搜索调用，并且没有额外的推理成本。&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2611.40947&lt;/p&gt;&lt;p&gt;TAR: Tool-Attributed Regularization for Search-Efficient Multimodal Agents&lt;br/&gt;&lt;br/&gt;Tencent presents a training-time penalty that discourages multimodal agents from making search calls that add little support to their final answer, with no extra inference cost.&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2611.40947&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;TAR：搜索高效多模态代理的工具属性正则化&lt;br/&gt;&lt;br/&gt;腾讯提出了训练时间惩罚，阻止多模式代理进行对最终答案几乎没有支持的搜索调用，并且没有额外的推理成本。&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2611.40947&lt;/p&gt;&lt;p&gt;TAR: Tool-Attributed Regularization for Search-Efficient Multimodal Agents&lt;br/&gt;&lt;br/&gt;Tencent presents a training-time penalty that discourages multimodal agents from making search calls that add little support to their final answer, with no extra inference cost.&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2611.40947&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2127952355643855181</guid>
-      <pubDate>Wed, 02 Dec 2026 02:25:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>Clipstral：图像、视频和多语言文本嵌入器 @umt841 等人。 Mistral AI 发布了一种 1.2</title>
-      <link>https://x.com/_reachsumit/status/2127952110323163546</link>
-      <description>&lt;p&gt;Clipstral：图像、视频和多语言文本嵌入器&lt;br/&gt;&lt;br/&gt;@umt841 等人。 Mistral AI 发布了一种 1.2B 开放权重模型，可将任意长度的图像、视频和多语言文本嵌入到一个共享空间中&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2611.40240&lt;br/&gt;👨🏽‍💻https://github.com/mistralai/mistral-multimodal-embed&lt;br/&gt;🤗https://huggingface.co/mistralai/mistral-multimodal-embed-1B&lt;/p&gt;&lt;p&gt;Clipstral: Image, Video, and Multilingual Text Embedder&lt;br/&gt;&lt;br/&gt;@umt841 et al. at Mistral AI releass a 1.2B open-weight model that embeds images, videos &amp;amp; multilingual text of any length into one shared space&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2611.40240&lt;br/&gt;👨🏽‍💻https://github.com/mistralai/mistral-multimodal-embed&lt;br/&gt;🤗https://huggingface.co/mistralai/mistral-multimodal-embed-1B&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Clipstral：图像、视频和多语言文本嵌入器&lt;br/&gt;&lt;br/&gt;@umt841 等人。 Mistral AI 发布了一种 1.2B 开放权重模型，可将任意长度的图像、视频和多语言文本嵌入到一个共享空间中&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2611.40240&lt;br/&gt;👨🏽‍💻https://github.com/mistralai/mistral-multimodal-embed&lt;br/&gt;🤗https://huggingface.co/mistralai/mistral-multimodal-embed-1B&lt;/p&gt;&lt;p&gt;Clipstral: Image, Video, and Multilingual Text Embedder&lt;br/&gt;&lt;br/&gt;@umt841 et al. at Mistral AI releass a 1.2B open-weight model that embeds images, videos &amp;amp; multilingual text of any length into one shared space&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2611.40240&lt;br/&gt;👨🏽‍💻https://github.com/mistralai/mistral-multimodal-embed&lt;br/&gt;🤗https://huggingface.co/mistralai/mistral-multimodal-embed-1B&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2127952110323163546</guid>
-      <pubDate>Wed, 02 Dec 2026 02:24:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>OmniPreRank：预排名的渐进式计算重用作为迈向统一排名的一步 阿里巴巴提出了一种预排</title>
-      <link>https://x.com/_reachsumit/status/2127951823223079317</link>
-      <description>&lt;p&gt;OmniPreRank：预排名的渐进式计算重用作为迈向统一排名的一步&lt;br/&gt;&lt;br/&gt;阿里巴巴提出了一种预排名模型，该模型可以对所有早期层的候选者进行评分，然后重用缓存的状态，仅对那些通过过滤的候选者进行更深入的分析。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.40289&lt;/p&gt;&lt;p&gt;OmniPreRank: Progressive Computation Reuse for Pre-Ranking as a Step towards Unified Ranking&lt;br/&gt;&lt;br/&gt;Alibaba presents a pre-ranking model that scores all candidates with early layers, then reuses cached states to go deeper only on those that pass filtering.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.40289&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;OmniPreRank：预排名的渐进式计算重用作为迈向统一排名的一步&lt;br/&gt;&lt;br/&gt;阿里巴巴提出了一种预排名模型，该模型可以对所有早期层的候选者进行评分，然后重用缓存的状态，仅对那些通过过滤的候选者进行更深入的分析。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.40289&lt;/p&gt;&lt;p&gt;OmniPreRank: Progressive Computation Reuse for Pre-Ranking as a Step towards Unified Ranking&lt;br/&gt;&lt;br/&gt;Alibaba presents a pre-ranking model that scores all candidates with early layers, then reuses cached states to go deeper only on those that pass filtering.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2611.40289&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2127951823223079317</guid>
-      <pubDate>Wed, 02 Dec 2026 02:23:44 +0000</pubDate>
     </item>
   </channel>
 </rss>

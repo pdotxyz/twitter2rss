@@ -6,7 +6,15 @@
     <description>Posts from x.com/fxtrader</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 04 Dec 2026 06:45:14 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 07:46:38 +0000</lastBuildDate>
+    <item>
+      <title>消息称台积电将首次公开其1.4nm工艺的核心技术 业内人士透露，台积电将在本月于旧金山</title>
+      <link>https://x.com/fxtrader/status/2128757858330444006</link>
+      <description>&lt;p&gt;消息称台积电将首次公开其1.4nm工艺的核心技术&lt;br/&gt;业内人士透露，台积电将在本月于旧金山举行的IEEE国际电子器件会议(IEDM) 2026上首次亮相其A14 CMOS NanoFlex Pro平台。1.4nm工艺的量产计划于2028年进行，台积电此次公布详细技术规格的时间比预期要早。据悉，此次发布的核心内容是面积缩小和效率提升。台积电称，其A14工艺将SRAM位单元面积缩小至0.017平方微米(μm²)以下，实现了全球最小的SRAM尺寸。与N2相比，A14工艺的速度提升了10%至15%，功耗降低了25%至30%，芯片密度提升了约20%。（ETNews）&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;消息称台积电将首次公开其1.4nm工艺的核心技术&lt;br/&gt;业内人士透露，台积电将在本月于旧金山举行的IEEE国际电子器件会议(IEDM) 2026上首次亮相其A14 CMOS NanoFlex Pro平台。1.4nm工艺的量产计划于2028年进行，台积电此次公布详细技术规格的时间比预期要早。据悉，此次发布的核心内容是面积缩小和效率提升。台积电称，其A14工艺将SRAM位单元面积缩小至0.017平方微米(μm²)以下，实现了全球最小的SRAM尺寸。与N2相比，A14工艺的速度提升了10%至15%，功耗降低了25%至30%，芯片密度提升了约20%。（ETNews）&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fxtrader/status/2128757858330444006</guid>
+      <pubDate>Fri, 04 Dec 2026 07:46:38 +0000</pubDate>
+    </item>
     <item>
       <title>#行情 A股午后跌幅加深，创业板指跌超4%，深证成指跌近3%，上证综指跌1.5%，全市场超</title>
       <link>https://x.com/fxtrader/status/2128727437165162640</link>
@@ -180,16 +188,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoA83_aIAAyoQu.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fxtrader/status/2128518694871749032</guid>
       <pubDate>Thu, 03 Dec 2026 15:56:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>#行情 Quantum X Labs $QXL 美股盘前大涨270%。公司声称在IBM真实量子处理器上完成了</title>
-      <link>https://x.com/fxtrader/status/2128491192723898675</link>
-      <description>&lt;p&gt;#行情 Quantum X Labs $QXL  美股盘前大涨270%。公司声称在IBM真实量子处理器上完成了加密图像恢复实验，并在IonQ的量子硬件噪声模型上完成了模拟验证；称其方案具有基于量子态物理性质的信息论安全特征。&lt;br/&gt;&lt;br/&gt;该公司的“Qatacomb”技术旨在应对日益严峻的“先窃取、后解密”（Harvest Now, Decrypt Later，攻击者现在截获、保存加密数据，等待未来量子计算能力成熟后再进行解密）攻击威胁，其研究团队通过数学方法精确测算出了可被加密的相位编码量子信息的相同副本数量。公司认为，这一发现有望实现更高效、更安全的量子通信架构，并已就该技术提交了美国专利申请。&lt;br/&gt;&lt;br/&gt;🗒️不过IBM真实硬件测试与IonQ模拟测试不是同一性质的实验。Quantum X Labs声称已为未来在IonQ Forte真实量子计算机上执行Qatacomb做好准备，但仍取决于能否获得所需的硬件访问权限。因此，截至目前，IonQ真实硬件上的实验尚未完成。&lt;br/&gt;另外，使用IBM处理器不代表IBM参与了Qatacomb的研发或认可了其安全性。公司新闻稿也明确表示，提及IBM商标不代表IBM与其存在关联或背书。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYnpnLlaYAA_0nY.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;#行情 Quantum X Labs $QXL  美股盘前大涨270%。公司声称在IBM真实量子处理器上完成了加密图像恢复实验，并在IonQ的量子硬件噪声模型上完成了模拟验证；称其方案具有基于量子态物理性质的信息论安全特征。&lt;br/&gt;&lt;br/&gt;该公司的“Qatacomb”技术旨在应对日益严峻的“先窃取、后解密”（Harvest Now, Decrypt Later，攻击者现在截获、保存加密数据，等待未来量子计算能力成熟后再进行解密）攻击威胁，其研究团队通过数学方法精确测算出了可被加密的相位编码量子信息的相同副本数量。公司认为，这一发现有望实现更高效、更安全的量子通信架构，并已就该技术提交了美国专利申请。&lt;br/&gt;&lt;br/&gt;🗒️不过IBM真实硬件测试与IonQ模拟测试不是同一性质的实验。Quantum X Labs声称已为未来在IonQ Forte真实量子计算机上执行Qatacomb做好准备，但仍取决于能否获得所需的硬件访问权限。因此，截至目前，IonQ真实硬件上的实验尚未完成。&lt;br/&gt;另外，使用IBM处理器不代表IBM参与了Qatacomb的研发或认可了其安全性。公司新闻稿也明确表示，提及IBM商标不代表IBM与其存在关联或背书。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYnpnLlaYAA_0nY.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fxtrader/status/2128491192723898675</guid>
-      <pubDate>Thu, 03 Dec 2026 14:07:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

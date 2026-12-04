@@ -6,7 +6,37 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 04 Dec 2026 01:59:22 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 06:20:55 +0000</lastBuildDate>
+    <item>
+      <title>沉浸在自己的升级艺术里，Antigravity 每次更新隆重的一逼，结果一看就两三个功能更新</title>
+      <link>https://x.com/geekbb/status/2128736289004585006</link>
+      <description>&lt;p&gt;沉浸在自己的升级艺术里，Antigravity 每次更新隆重的一逼，结果一看就两三个功能更新，大厂都是这样的吗。🤣&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/ckbrox13/status/2128706850552262676"&gt;@ckbrox13&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Antigravity v2.38 发布了一些不错的生活质量更新和节日新主题❄️&lt;br/&gt;&lt;br/&gt;在这里找到完整的变更日志：https://antigravity.google/docs/changelog?tab=hub&lt;/p&gt;&lt;p&gt;Antigravity v2.38 dropped with some nice quality of life updates and a festive new theme ❄️&lt;br/&gt;&lt;br/&gt;Find the full change log here: https://antigravity.google/docs/changelog?tab=hub&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYqvkVKaYAAUH1H.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;沉浸在自己的升级艺术里，Antigravity 每次更新隆重的一逼，结果一看就两三个功能更新，大厂都是这样的吗。🤣&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/ckbrox13/status/2128706850552262676"&gt;@ckbrox13&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Antigravity v2.38 发布了一些不错的生活质量更新和节日新主题❄️&lt;br/&gt;&lt;br/&gt;在这里找到完整的变更日志：https://antigravity.google/docs/changelog?tab=hub&lt;/p&gt;&lt;p&gt;Antigravity v2.38 dropped with some nice quality of life updates and a festive new theme ❄️&lt;br/&gt;&lt;br/&gt;Find the full change log here: https://antigravity.google/docs/changelog?tab=hub&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYqvkVKaYAAUH1H.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2128736289004585006</guid>
+      <pubDate>Fri, 04 Dec 2026 06:20:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>Media post</title>
+      <link>https://x.com/geekbb/status/2128723863592919175</link>
+      <description>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYq_DMdbcAAhPVo.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYq_DMdbcAAhPVo.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2128723863592919175</guid>
+      <pubDate>Fri, 04 Dec 2026 05:31:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>给 Herdr 加上鼠标侧键和键盘前进后退功能，按一下就能切回之前用过的 Agent、终端窗</title>
+      <link>https://x.com/geekbb/status/2128696830980677763</link>
+      <description>&lt;p&gt;给 Herdr 加上鼠标侧键和键盘前进后退功能，按一下就能切回之前用过的 Agent、终端窗格、标签页、工作区以及 Files/Changes 侧栏。&lt;br/&gt;&lt;br/&gt;https://github.com/dawidope/herdr-nav-history&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYqmPL9aAAAMROK.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;给 Herdr 加上鼠标侧键和键盘前进后退功能，按一下就能切回之前用过的 Agent、终端窗格、标签页、工作区以及 Files/Changes 侧栏。&lt;br/&gt;&lt;br/&gt;https://github.com/dawidope/herdr-nav-history&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYqmPL9aAAAMROK.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2128696830980677763</guid>
+      <pubDate>Fri, 04 Dec 2026 03:44:08 +0000</pubDate>
+    </item>
     <item>
       <title>Antigravity 更新到 V2.38.0，终于有了官方上下文与配额指示器，在外观界面 - 高级设</title>
       <link>https://x.com/geekbb/status/2128670463949980150</link>
@@ -176,38 +206,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYgdshUaEAEpe15.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2127983929110172058</guid>
       <pubDate>Wed, 02 Dec 2026 04:31:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>好了，我知道了，Antigravity 不支持 OMP，有位勇士试出来了。</title>
-      <link>https://x.com/geekbb/status/2127937543542861985</link>
-      <description>&lt;p&gt;好了，我知道了，Antigravity 不支持 OMP，有位勇士试出来了。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/mattmireles/status/2127825743296278552"&gt;@mattmireles&lt;/a&gt;&lt;/p&gt;&lt;p&gt;上周我要求 Gemini 4 Neon（通过 Antigravity）将 Google 的 Antigravity CLI 集成到 OMP（Oh My Pi）中，它打破了 Google 的 TOS。&lt;br/&gt;&lt;br/&gt;幸运的是，我在我的帐户被禁止之前修复了它。因为推特上的强烈抗议。 &lt;br/&gt;&lt;br/&gt;@OfficialLoganK @_mohansolo 请给你的律师一巴掌，别再搞砸了。你们创造了一个令人难以置信的产品，其服务条款完全落后。让人们像其他人一样以他们想要的方式使用您令人难以置信的产品。&lt;/p&gt;&lt;p&gt;I asked Gemini 4 Neon (via Antigravity) to integrate Google’s Antigravity CLI into OMP (Oh My Pi) last week and it broke Google’s TOS.&lt;br/&gt;&lt;br/&gt;Fortunately, I fixed it before my account was banned. Because of the Twitter outcry. &lt;br/&gt;&lt;br/&gt;@OfficialLoganK @_mohansolo please bitch slap your lawyers and stop fucking this up. You built an incredible product with an utterly retarded TOS. Let people use your incredible product they way they want, just like everyone else.&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;好了，我知道了，Antigravity 不支持 OMP，有位勇士试出来了。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/mattmireles/status/2127825743296278552"&gt;@mattmireles&lt;/a&gt;&lt;/p&gt;&lt;p&gt;上周我要求 Gemini 4 Neon（通过 Antigravity）将 Google 的 Antigravity CLI 集成到 OMP（Oh My Pi）中，它打破了 Google 的 TOS。&lt;br/&gt;&lt;br/&gt;幸运的是，我在我的帐户被禁止之前修复了它。因为推特上的强烈抗议。 &lt;br/&gt;&lt;br/&gt;@OfficialLoganK @_mohansolo 请给你的律师一巴掌，别再搞砸了。你们创造了一个令人难以置信的产品，其服务条款完全落后。让人们像其他人一样以他们想要的方式使用您令人难以置信的产品。&lt;/p&gt;&lt;p&gt;I asked Gemini 4 Neon (via Antigravity) to integrate Google’s Antigravity CLI into OMP (Oh My Pi) last week and it broke Google’s TOS.&lt;br/&gt;&lt;br/&gt;Fortunately, I fixed it before my account was banned. Because of the Twitter outcry. &lt;br/&gt;&lt;br/&gt;@OfficialLoganK @_mohansolo please bitch slap your lawyers and stop fucking this up. You built an incredible product with an utterly retarded TOS. Let people use your incredible product they way they want, just like everyone else.&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2127937543542861985</guid>
-      <pubDate>Wed, 02 Dec 2026 01:27:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Kiri 作者在评论区贴脸开大 😅</title>
-      <link>https://x.com/geekbb/status/2127920682474651862</link>
-      <description>&lt;p&gt;Kiri 作者在评论区贴脸开大 😅&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYfW7bHaYAAZQ3A.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Docker/status/2127797967302074646"&gt;@Docker&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Docker VMM 现已普遍可用。 &lt;br/&gt;&lt;br/&gt;它专为容器工作负载而全新构建，执行常见任务的速度大约是其两倍，并且会在容器完成时将内存返回到您的计算机。 &lt;br/&gt;&lt;br/&gt;现已随 Docker Desktop 4.101 提供：https://bit.ly/4jmYYfk&lt;/p&gt;&lt;p&gt;Docker VMM is now generally available. &lt;br/&gt;&lt;br/&gt;Built from the ground up for container workloads, it’s about twice as fast on common tasks, and returns memory to your machine when your containers finish. &lt;br/&gt;&lt;br/&gt;Available now with Docker Desktop 4.101: https://bit.ly/4jmYYfk&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYd0-bsXUAALii0.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;Kiri 作者在评论区贴脸开大 😅&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYfW7bHaYAAZQ3A.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Docker/status/2127797967302074646"&gt;@Docker&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Docker VMM 现已普遍可用。 &lt;br/&gt;&lt;br/&gt;它专为容器工作负载而全新构建，执行常见任务的速度大约是其两倍，并且会在容器完成时将内存返回到您的计算机。 &lt;br/&gt;&lt;br/&gt;现已随 Docker Desktop 4.101 提供：https://bit.ly/4jmYYfk&lt;/p&gt;&lt;p&gt;Docker VMM is now generally available. &lt;br/&gt;&lt;br/&gt;Built from the ground up for container workloads, it’s about twice as fast on common tasks, and returns memory to your machine when your containers finish. &lt;br/&gt;&lt;br/&gt;Available now with Docker Desktop 4.101: https://bit.ly/4jmYYfk&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYd0-bsXUAALii0.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2127920682474651862</guid>
-      <pubDate>Wed, 02 Dec 2026 00:20:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>自从 Gemini 4 Hydrogen 发布后就没有用过其他模型了，我其实用的并不多。 antigravit</title>
-      <link>https://x.com/geekbb/status/2127795608010604810</link>
-      <description>&lt;p&gt;自从 Gemini 4 Hydrogen 发布后就没有用过其他模型了，我其实用的并不多。&lt;br/&gt;&lt;br/&gt;antigravity-codex-theme 这个插件更新 V1.5.0 增加了用量分析，看起来还挺方便，目前我只敢开 中文界面汉化、模型额度（侧边栏）、用量与分析，供大家参考。&lt;br/&gt;&lt;br/&gt;https://github.com/nkjDSLcvanv/antigravity-codex-theme&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYdyA1dbsAAcPVF.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;自从 Gemini 4 Hydrogen 发布后就没有用过其他模型了，我其实用的并不多。&lt;br/&gt;&lt;br/&gt;antigravity-codex-theme 这个插件更新 V1.5.0 增加了用量分析，看起来还挺方便，目前我只敢开 中文界面汉化、模型额度（侧边栏）、用量与分析，供大家参考。&lt;br/&gt;&lt;br/&gt;https://github.com/nkjDSLcvanv/antigravity-codex-theme&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYdyA1dbsAAcPVF.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2127795608010604810</guid>
-      <pubDate>Tue, 01 Dec 2026 16:03:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
