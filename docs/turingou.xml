@@ -6,7 +6,15 @@
     <description>Posts from x.com/turingou</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 03 Dec 2026 14:18:47 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 04:59:15 +0000</lastBuildDate>
+    <item>
+      <title>Claude Code 最近开始大量开放云项目的测试权限，我的好几个 Claude Code 账号都收到</title>
+      <link>https://x.com/turingou/status/2128715735266697479</link>
+      <description>&lt;p&gt;Claude Code 最近开始大量开放云项目的测试权限，我的好几个 Claude Code 账号都收到了云项目的批准&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Claude Code 最近开始大量开放云项目的测试权限，我的好几个 Claude Code 账号都收到了云项目的批准&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/turingou/status/2128715735266697479</guid>
+      <pubDate>Fri, 04 Dec 2026 04:59:15 +0000</pubDate>
+    </item>
     <item>
       <title>我心目中未来的 AI Native 组织结构：推理和计算（开发云环境）位于各大 SOTA 模型 ha</title>
       <link>https://x.com/turingou/status/2128494158100992206</link>
@@ -172,14 +180,6 @@
       <content:encoded>&lt;p&gt;长此以往，我怀疑人类还是否可能再拥有 insight，语言的空间一但采用自动化的实验逼近，最终我们将坠入无人得以理解的空洞，对普通人来说，这种空洞无异于经文或赞美诗。&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/turingou/status/2126619895454650614</guid>
       <pubDate>Sat, 28 Nov 2026 10:11:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>行动永远先于结果。不管喜欢与否，现在已经不是一个古法手工打磨的时代。我们设计实验</title>
-      <link>https://x.com/turingou/status/2126617457322565694</link>
-      <description>&lt;p&gt;行动永远先于结果。不管喜欢与否，现在已经不是一个古法手工打磨的时代。我们设计实验，等待结果，而非使用先验态度当结果尚未发生时评判它。反过来，在生活上我们却应当尽可能反其道而行之，因为实验越是理性，浪漫主义的真实生活却是珍贵，AI 时代毫无疑问是 ADHD 患者的黄金时代。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;行动永远先于结果。不管喜欢与否，现在已经不是一个古法手工打磨的时代。我们设计实验，等待结果，而非使用先验态度当结果尚未发生时评判它。反过来，在生活上我们却应当尽可能反其道而行之，因为实验越是理性，浪漫主义的真实生活却是珍贵，AI 时代毫无疑问是 ADHD 患者的黄金时代。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/turingou/status/2126617457322565694</guid>
-      <pubDate>Sat, 28 Nov 2026 10:01:27 +0000</pubDate>
     </item>
   </channel>
 </rss>

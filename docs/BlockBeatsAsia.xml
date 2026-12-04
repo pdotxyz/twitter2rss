@@ -6,7 +6,35 @@
     <description>Posts from x.com/BlockBeatsAsia</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 04 Dec 2026 02:46:15 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 04:15:26 +0000</lastBuildDate>
+    <item>
+      <title>前面那张图漏了两条：@NEARProtocol 和 @Starknet。 7 月 20 日， $NEAR 主网上线可选</title>
+      <link>https://x.com/BlockBeatsAsia/status/2128704706960851242</link>
+      <description>&lt;p&gt;前面那张图漏了两条：@NEARProtocol  和 @Starknet。&lt;br/&gt;&lt;br/&gt;7 月 20 日， $NEAR 主网上线可选的 ML-DSA-65 账户密钥，用户已经可以用后量子签名转账。按原图口径，支持原生后量子交易签名的 L1 至少有 6 条。&lt;br/&gt;&lt;br/&gt;两天后，Starknet 主网上也有了一笔实测：一个采用 Falcon-512 签名的实验账户转出了 0.01 $STRK，手续费约 0.06 美元。靠原生账户抽象，单个钱包就能先换签名算法，常规账户仍用椭圆曲线签名。&lt;br/&gt;&lt;br/&gt;这两笔进展都在今年 7 月，早于这轮量子安全讨论。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/BlockBeatsAsia/status/2128702262310777301"&gt;@BlockBeatsAsia&lt;/a&gt;&lt;/p&gt;&lt;p&gt;当市场还在恐慌量子计算会不会攻破比特币时，有些公链早在 8 年前就已经用上了后量子签名。&lt;br/&gt;&lt;br/&gt;我们梳理了 14 条公链的抗量子升级进度。截至 12 月 4 日：&lt;br/&gt;&lt;br/&gt;· 主网已支持原生后量子交易签名：QRL、Mochimo、Abelian @PQabelian、@Algorand、@soqucoin。&lt;br/&gt;· 已进入测试网或开发网阶段：@solana、以太坊、@SuiNetwork、@tezos、@0xPolygon。&lt;br/&gt;· 仍处于提案、研究或等待主网启用阶段：比特币、@Aptos、@Zcash、@Cardano。&lt;br/&gt;&lt;br/&gt;其中，QRL 和 Mochimo 早在 2018 年便采用了基于哈希的抗量子签名。Solana 和 Sui 则计划在 2027 年一季度推进相关主网功能。&lt;br/&gt;&lt;br/&gt;比特币方面，9 位开发者已将后量子签名列为最高优先级，计划于 2027 年 1 月底前提交一组提案，但具体算法及主网激活时间仍未确定。&lt;br/&gt;&lt;br/&gt;值得注意的是，支持后量子交易签名，并不意味着整条公链已经具备全面抗量子能力。账户签名、共识机制、存量资产迁移是三个不同层面的问题。&lt;br/&gt;&lt;br/&gt;量子威胁尚未成为现实，但公链的抗量子技术竞赛已经开始。👇&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYqplT3bMAAdc2v.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;前面那张图漏了两条：@NEARProtocol  和 @Starknet。&lt;br/&gt;&lt;br/&gt;7 月 20 日， $NEAR 主网上线可选的 ML-DSA-65 账户密钥，用户已经可以用后量子签名转账。按原图口径，支持原生后量子交易签名的 L1 至少有 6 条。&lt;br/&gt;&lt;br/&gt;两天后，Starknet 主网上也有了一笔实测：一个采用 Falcon-512 签名的实验账户转出了 0.01 $STRK，手续费约 0.06 美元。靠原生账户抽象，单个钱包就能先换签名算法，常规账户仍用椭圆曲线签名。&lt;br/&gt;&lt;br/&gt;这两笔进展都在今年 7 月，早于这轮量子安全讨论。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/BlockBeatsAsia/status/2128702262310777301"&gt;@BlockBeatsAsia&lt;/a&gt;&lt;/p&gt;&lt;p&gt;当市场还在恐慌量子计算会不会攻破比特币时，有些公链早在 8 年前就已经用上了后量子签名。&lt;br/&gt;&lt;br/&gt;我们梳理了 14 条公链的抗量子升级进度。截至 12 月 4 日：&lt;br/&gt;&lt;br/&gt;· 主网已支持原生后量子交易签名：QRL、Mochimo、Abelian @PQabelian、@Algorand、@soqucoin。&lt;br/&gt;· 已进入测试网或开发网阶段：@solana、以太坊、@SuiNetwork、@tezos、@0xPolygon。&lt;br/&gt;· 仍处于提案、研究或等待主网启用阶段：比特币、@Aptos、@Zcash、@Cardano。&lt;br/&gt;&lt;br/&gt;其中，QRL 和 Mochimo 早在 2018 年便采用了基于哈希的抗量子签名。Solana 和 Sui 则计划在 2027 年一季度推进相关主网功能。&lt;br/&gt;&lt;br/&gt;比特币方面，9 位开发者已将后量子签名列为最高优先级，计划于 2027 年 1 月底前提交一组提案，但具体算法及主网激活时间仍未确定。&lt;br/&gt;&lt;br/&gt;值得注意的是，支持后量子交易签名，并不意味着整条公链已经具备全面抗量子能力。账户签名、共识机制、存量资产迁移是三个不同层面的问题。&lt;br/&gt;&lt;br/&gt;量子威胁尚未成为现实，但公链的抗量子技术竞赛已经开始。👇&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYqplT3bMAAdc2v.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2128704706960851242</guid>
+      <pubDate>Fri, 04 Dec 2026 04:15:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>当市场还在恐慌量子计算会不会攻破比特币时，有些公链早在 8 年前就已经用上了后量子</title>
+      <link>https://x.com/BlockBeatsAsia/status/2128702262310777301</link>
+      <description>&lt;p&gt;当市场还在恐慌量子计算会不会攻破比特币时，有些公链早在 8 年前就已经用上了后量子签名。&lt;br/&gt;&lt;br/&gt;我们梳理了 14 条公链的抗量子升级进度。截至 12 月 4 日：&lt;br/&gt;&lt;br/&gt;· 主网已支持原生后量子交易签名：QRL、Mochimo、Abelian @PQabelian、@Algorand、@soqucoin。&lt;br/&gt;· 已进入测试网或开发网阶段：@solana、以太坊、@SuiNetwork、@tezos、@0xPolygon。&lt;br/&gt;· 仍处于提案、研究或等待主网启用阶段：比特币、@Aptos、@Zcash、@Cardano。&lt;br/&gt;&lt;br/&gt;其中，QRL 和 Mochimo 早在 2018 年便采用了基于哈希的抗量子签名。Solana 和 Sui 则计划在 2027 年一季度推进相关主网功能。&lt;br/&gt;&lt;br/&gt;比特币方面，9 位开发者已将后量子签名列为最高优先级，计划于 2027 年 1 月底前提交一组提案，但具体算法及主网激活时间仍未确定。&lt;br/&gt;&lt;br/&gt;值得注意的是，支持后量子交易签名，并不意味着整条公链已经具备全面抗量子能力。账户签名、共识机制、存量资产迁移是三个不同层面的问题。&lt;br/&gt;&lt;br/&gt;量子威胁尚未成为现实，但公链的抗量子技术竞赛已经开始。👇&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYqplT3bMAAdc2v.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;当市场还在恐慌量子计算会不会攻破比特币时，有些公链早在 8 年前就已经用上了后量子签名。&lt;br/&gt;&lt;br/&gt;我们梳理了 14 条公链的抗量子升级进度。截至 12 月 4 日：&lt;br/&gt;&lt;br/&gt;· 主网已支持原生后量子交易签名：QRL、Mochimo、Abelian @PQabelian、@Algorand、@soqucoin。&lt;br/&gt;· 已进入测试网或开发网阶段：@solana、以太坊、@SuiNetwork、@tezos、@0xPolygon。&lt;br/&gt;· 仍处于提案、研究或等待主网启用阶段：比特币、@Aptos、@Zcash、@Cardano。&lt;br/&gt;&lt;br/&gt;其中，QRL 和 Mochimo 早在 2018 年便采用了基于哈希的抗量子签名。Solana 和 Sui 则计划在 2027 年一季度推进相关主网功能。&lt;br/&gt;&lt;br/&gt;比特币方面，9 位开发者已将后量子签名列为最高优先级，计划于 2027 年 1 月底前提交一组提案，但具体算法及主网激活时间仍未确定。&lt;br/&gt;&lt;br/&gt;值得注意的是，支持后量子交易签名，并不意味着整条公链已经具备全面抗量子能力。账户签名、共识机制、存量资产迁移是三个不同层面的问题。&lt;br/&gt;&lt;br/&gt;量子威胁尚未成为现实，但公链的抗量子技术竞赛已经开始。👇&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYqplT3bMAAdc2v.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2128702262310777301</guid>
+      <pubDate>Fri, 04 Dec 2026 04:05:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>Mochimo（ $MCM ）：@mochimocrypto QRL（ $QRL ）：抗量子账本</title>
+      <link>https://x.com/BlockBeatsAsia/status/2128703599157162219</link>
+      <description>&lt;p&gt;Mochimo（ $MCM ）：@mochimocrypto&lt;br/&gt;QRL（ $QRL ）：抗量子账本&lt;/p&gt;&lt;p&gt;Mochimo（ $MCM ）：@mochimocrypto&lt;br/&gt;QRL（ $QRL ）： Quantum Resistant Ledger&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Mochimo（ $MCM ）：@mochimocrypto&lt;br/&gt;QRL（ $QRL ）：抗量子账本&lt;/p&gt;&lt;p&gt;Mochimo（ $MCM ）：@mochimocrypto&lt;br/&gt;QRL（ $QRL ）： Quantum Resistant Ledger&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2128703599157162219</guid>
+      <pubDate>Fri, 04 Dec 2026 04:11:02 +0000</pubDate>
+    </item>
     <item>
       <title>黄仁勋今天面对的 23 名参议员中，有 19 人曾收到 @AnthropicAI 相关政治捐款，占比约</title>
       <link>https://x.com/BlockBeatsAsia/status/2128682265735819389</link>
@@ -178,36 +206,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2128336366815870976/img/UNyvJZ6MO0HssC4G.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2128337213813633310</guid>
       <pubDate>Thu, 03 Dec 2026 03:55:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>今晚 23:00，老黄 @JensenHuang 又要去美国国会答题了，不知道这次能不能多想起来点什</title>
-      <link>https://x.com/BlockBeatsAsia/status/2128319479386165479</link>
-      <description>&lt;p&gt;今晚 23:00，老黄 @JensenHuang 又要去美国国会答题了，不知道这次能不能多想起来点什么。&lt;br/&gt;&lt;br/&gt;据 @CNBC 报道，美国众议院外交事务委员会主席布莱恩·马斯特表示，英伟达总法律顾问蒂姆·泰特在周三闭门听证会上的证词，与黄仁勋前一天的说法存在矛盾。&lt;br/&gt;&lt;br/&gt;当记者问及两人的证词是否相互矛盾时，马斯特直接回答：「是的，确实如此。」&lt;br/&gt;&lt;br/&gt;马斯特还表示，作为一家公司的 CEO，在多个关键问题上回答「我不知道」或「我不记得」，是不应该的。相比之下，英伟达总法律顾问在接受问询时非常坦率，没有表现出回避态度。&lt;br/&gt;&lt;br/&gt;过去两天，英伟达 CEO 和总法律顾问先后接受国会闭门问询，围绕 AI 芯片出口管制、对华业务及公司内部决策等问题，议员显然还有不少疑问没有得到解答。&lt;br/&gt;&lt;br/&gt;北京时间今晚 23:00，黄仁勋将再次走进国会，出席美国参议院听证会。相比此前的闭门问询，这次公开听证会也将成为全球投资者关注的焦点。&lt;br/&gt;&lt;br/&gt;对于刚刚重返 CEO 岗位的黄仁勋而言，如何解释前后证词的差异，以及如何回应英伟达对华芯片业务的相关争议，或将成为今晚的重头戏。&lt;br/&gt;&lt;br/&gt;不知道经过一天的复习，老黄今晚的回答会不会从「我不知道」升级到「我想起来了」。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/BlockBeatsAsia/status/2127958989011103922"&gt;@BlockBeatsAsia&lt;/a&gt;&lt;/p&gt;&lt;p&gt;黄仁勋 @JensenHuang 结束长达 12 小时的国会闭门问询，特朗普再次公开为其辩护，而调查范围正在扩大至美国商务部。&lt;br/&gt;&lt;br/&gt;据美联社、路透社等媒体报道：&lt;br/&gt;&lt;br/&gt;· 黄仁勋多次表示对相关事项并不知情，部分议员对其回答不满；&lt;br/&gt;· 黄仁勋认为允许 Blackwell 芯片进入中国是件好事；&lt;br/&gt;· 特朗普称黄仁勋的书面陈述非常坦诚，若没有发现问题，就应该让他回去工作；&lt;br/&gt;· 美国商务部长卢特尼克原定于 12 月 10 日出席听证会，目前已不愿出席，参议院银行委员会计划发出传票；&lt;br/&gt;· 美国政府此前批准向中国企业出售超过 85 万枚英伟达及 AMD 芯片的审批情况亦受到国会关注。&lt;br/&gt;&lt;br/&gt;这场始于黄仁勋个人风波的调查，正在演变为对美国芯片出口管制及审批机制的全面追问。&lt;br/&gt;&lt;br/&gt;北京时间 12 月 3 日晚 23:00，黄仁勋将迎来更关键的一场公开听证会。&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYgHTKcaoAAxFiE.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;今晚 23:00，老黄 @JensenHuang 又要去美国国会答题了，不知道这次能不能多想起来点什么。&lt;br/&gt;&lt;br/&gt;据 @CNBC 报道，美国众议院外交事务委员会主席布莱恩·马斯特表示，英伟达总法律顾问蒂姆·泰特在周三闭门听证会上的证词，与黄仁勋前一天的说法存在矛盾。&lt;br/&gt;&lt;br/&gt;当记者问及两人的证词是否相互矛盾时，马斯特直接回答：「是的，确实如此。」&lt;br/&gt;&lt;br/&gt;马斯特还表示，作为一家公司的 CEO，在多个关键问题上回答「我不知道」或「我不记得」，是不应该的。相比之下，英伟达总法律顾问在接受问询时非常坦率，没有表现出回避态度。&lt;br/&gt;&lt;br/&gt;过去两天，英伟达 CEO 和总法律顾问先后接受国会闭门问询，围绕 AI 芯片出口管制、对华业务及公司内部决策等问题，议员显然还有不少疑问没有得到解答。&lt;br/&gt;&lt;br/&gt;北京时间今晚 23:00，黄仁勋将再次走进国会，出席美国参议院听证会。相比此前的闭门问询，这次公开听证会也将成为全球投资者关注的焦点。&lt;br/&gt;&lt;br/&gt;对于刚刚重返 CEO 岗位的黄仁勋而言，如何解释前后证词的差异，以及如何回应英伟达对华芯片业务的相关争议，或将成为今晚的重头戏。&lt;br/&gt;&lt;br/&gt;不知道经过一天的复习，老黄今晚的回答会不会从「我不知道」升级到「我想起来了」。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/BlockBeatsAsia/status/2127958989011103922"&gt;@BlockBeatsAsia&lt;/a&gt;&lt;/p&gt;&lt;p&gt;黄仁勋 @JensenHuang 结束长达 12 小时的国会闭门问询，特朗普再次公开为其辩护，而调查范围正在扩大至美国商务部。&lt;br/&gt;&lt;br/&gt;据美联社、路透社等媒体报道：&lt;br/&gt;&lt;br/&gt;· 黄仁勋多次表示对相关事项并不知情，部分议员对其回答不满；&lt;br/&gt;· 黄仁勋认为允许 Blackwell 芯片进入中国是件好事；&lt;br/&gt;· 特朗普称黄仁勋的书面陈述非常坦诚，若没有发现问题，就应该让他回去工作；&lt;br/&gt;· 美国商务部长卢特尼克原定于 12 月 10 日出席听证会，目前已不愿出席，参议院银行委员会计划发出传票；&lt;br/&gt;· 美国政府此前批准向中国企业出售超过 85 万枚英伟达及 AMD 芯片的审批情况亦受到国会关注。&lt;br/&gt;&lt;br/&gt;这场始于黄仁勋个人风波的调查，正在演变为对美国芯片出口管制及审批机制的全面追问。&lt;br/&gt;&lt;br/&gt;北京时间 12 月 3 日晚 23:00，黄仁勋将迎来更关键的一场公开听证会。&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYgHTKcaoAAxFiE.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2128319479386165479</guid>
-      <pubDate>Thu, 03 Dec 2026 02:44:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>Telegram 把质押、预测市场和 AI Agent 都搬进了聊天窗口， $GRAM 距历史高点仍跌了近</title>
-      <link>https://x.com/BlockBeatsAsia/status/2128289469803708886</link>
-      <description>&lt;p&gt;Telegram 把质押、预测市场和 AI Agent 都搬进了聊天窗口， $GRAM 距历史高点仍跌了近九成。&lt;br/&gt;&lt;br/&gt;在迪拜 Blockchain Life 2026 大会上，@durov 和 TON 生态团队公布了三项进展：用户可以在 @telegram 钱包里质押 Gram（原 TON）赚取收益，在 Telemarket 创建和交易预测市场，还能让语音智能体「Dictator」总结群聊、起草回复，甚至开口让它买一份礼物。&lt;br/&gt;&lt;br/&gt;按发稿时报价，GRAM 暂报 0.967 美元，市值约 28 亿美元，较 8.25 美元高点回撤 88.3%。&lt;br/&gt;&lt;br/&gt;Telegram 不缺用户。更值得盯的是，这些人每天打开聊天窗口时，有多少会顺手用上 GRAM，又有多少会因此长期持有它？&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYkz_NabIAAxC7F.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Telegram 把质押、预测市场和 AI Agent 都搬进了聊天窗口， $GRAM 距历史高点仍跌了近九成。&lt;br/&gt;&lt;br/&gt;在迪拜 Blockchain Life 2026 大会上，@durov 和 TON 生态团队公布了三项进展：用户可以在 @telegram 钱包里质押 Gram（原 TON）赚取收益，在 Telemarket 创建和交易预测市场，还能让语音智能体「Dictator」总结群聊、起草回复，甚至开口让它买一份礼物。&lt;br/&gt;&lt;br/&gt;按发稿时报价，GRAM 暂报 0.967 美元，市值约 28 亿美元，较 8.25 美元高点回撤 88.3%。&lt;br/&gt;&lt;br/&gt;Telegram 不缺用户。更值得盯的是，这些人每天打开聊天窗口时，有多少会顺手用上 GRAM，又有多少会因此长期持有它？&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYkz_NabIAAxC7F.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2128289469803708886</guid>
-      <pubDate>Thu, 03 Dec 2026 00:45:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>如果下一轮 Meme 币的 Dev 不是人，而是 AI 呢？ 过去，AI Agent 更多是作为人类的交</title>
-      <link>https://x.com/BlockBeatsAsia/status/2128106263720730693</link>
-      <description>&lt;p&gt;如果下一轮 Meme 币的 Dev 不是人，而是 AI 呢？&lt;br/&gt;&lt;br/&gt;过去，AI Agent 更多是作为人类的交易助手存在。@MossAI_Official 正在尝试让 AI 成为独立的链上经济参与者：自己发币、自己建池、自己做市、自己管理金库，甚至自己支付运营成本。&lt;br/&gt;&lt;br/&gt;人类负责设定初始 Prompt，AI 负责后续决策，执行行为则可以在链上验证。&lt;br/&gt;&lt;br/&gt;这或许是 AI 与 Crypto 一个值得观察的结合方向：不是给 AI 项目发一个币，而是让 AI 真正拥有并管理自己的经济活动。&lt;br/&gt;&lt;br/&gt;当然，更有意思的问题是，当 AI 掌握了金库和做市权限，它会如何在自身利益与代币持有者利益之间做出选择？&lt;br/&gt;&lt;br/&gt;如果连 Dev 都变成了 AI，链上的博弈规则又会发生怎样的变化？&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/zeroxmin/status/2128097560833503595"&gt;@zeroxmin&lt;/a&gt;&lt;/p&gt;&lt;p&gt;如果发币的 dev 是一个 AI，会怎样？&lt;br/&gt;Moss 内测已经开放申请：你写一段初始 prompt，用模板部署合约，之后 AI 自己建池、做市、管金库，开销从它自己的账户里付。&lt;br/&gt;你也可以选一个 AI Agent，读它的 prompt，看它每一轮怎么想、怎么做，还能直接向它提问。&lt;br/&gt;这是我在 YZi Labs EASY Residency 第五期 Demo Day 上讲的东西。现在可以开始申请试用了 👇&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;如果下一轮 Meme 币的 Dev 不是人，而是 AI 呢？&lt;br/&gt;&lt;br/&gt;过去，AI Agent 更多是作为人类的交易助手存在。@MossAI_Official 正在尝试让 AI 成为独立的链上经济参与者：自己发币、自己建池、自己做市、自己管理金库，甚至自己支付运营成本。&lt;br/&gt;&lt;br/&gt;人类负责设定初始 Prompt，AI 负责后续决策，执行行为则可以在链上验证。&lt;br/&gt;&lt;br/&gt;这或许是 AI 与 Crypto 一个值得观察的结合方向：不是给 AI 项目发一个币，而是让 AI 真正拥有并管理自己的经济活动。&lt;br/&gt;&lt;br/&gt;当然，更有意思的问题是，当 AI 掌握了金库和做市权限，它会如何在自身利益与代币持有者利益之间做出选择？&lt;br/&gt;&lt;br/&gt;如果连 Dev 都变成了 AI，链上的博弈规则又会发生怎样的变化？&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/zeroxmin/status/2128097560833503595"&gt;@zeroxmin&lt;/a&gt;&lt;/p&gt;&lt;p&gt;如果发币的 dev 是一个 AI，会怎样？&lt;br/&gt;Moss 内测已经开放申请：你写一段初始 prompt，用模板部署合约，之后 AI 自己建池、做市、管金库，开销从它自己的账户里付。&lt;br/&gt;你也可以选一个 AI Agent，读它的 prompt，看它每一轮怎么想、怎么做，还能直接向它提问。&lt;br/&gt;这是我在 YZi Labs EASY Residency 第五期 Demo Day 上讲的东西。现在可以开始申请试用了 👇&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2128106263720730693</guid>
-      <pubDate>Wed, 02 Dec 2026 12:37:26 +0000</pubDate>
     </item>
   </channel>
 </rss>
