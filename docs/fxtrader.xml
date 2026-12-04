@@ -6,7 +6,15 @@
     <description>Posts from x.com/fxtrader</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 04 Dec 2026 07:46:38 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 09:07:06 +0000</lastBuildDate>
+    <item>
+      <title>#行情 美股盘前，明星科技股普跌，英伟达跌超4%，Anthropic跌超3%，存储芯片股集体走</title>
+      <link>https://x.com/fxtrader/status/2128778108425941466</link>
+      <description>&lt;p&gt;#行情 美股盘前，明星科技股普跌，英伟达跌超4%，Anthropic跌超3%，存储芯片股集体走低，SK海力士跌超6%，闪迪跌超5%。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;#行情 美股盘前，明星科技股普跌，英伟达跌超4%，Anthropic跌超3%，存储芯片股集体走低，SK海力士跌超6%，闪迪跌超5%。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fxtrader/status/2128778108425941466</guid>
+      <pubDate>Fri, 04 Dec 2026 09:07:06 +0000</pubDate>
+    </item>
     <item>
       <title>消息称台积电将首次公开其1.4nm工艺的核心技术 业内人士透露，台积电将在本月于旧金山</title>
       <link>https://x.com/fxtrader/status/2128757858330444006</link>
@@ -152,42 +160,6 @@
       <content:encoded>&lt;p&gt;民主党参议员沃纳：你今天上午的发言中，有一点让我印象深刻，你删去了几天前在众议院作证时发言中的一句话，即“英伟达遵守了所有美国出口管制规定”。你今天没有提到这一点。你现在是否愿意承认英伟达违反了这些法律？  &lt;br/&gt;&lt;br/&gt;黄仁勋：不，参议员。  &lt;br/&gt;&lt;br/&gt;沃纳：那为什么要删掉那句话？  &lt;br/&gt;&lt;br/&gt;黄仁勋：因为我有两次机会作开场陈述，我觉得这是一个补充更多内容的好机会&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fxtrader/status/2128522981332885959</guid>
       <pubDate>Thu, 03 Dec 2026 16:13:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>《DeepSeek AI 系统性风险管理政策摘要》： 一、深度求索坚持开源权重路线，不将开放</title>
-      <link>https://x.com/fxtrader/status/2128518694871749032</link>
-      <description>&lt;p&gt;《DeepSeek AI 系统性风险管理政策摘要》：&lt;br/&gt;一、深度求索坚持开源权重路线，不将开放本身视为风险。&lt;br/&gt;二、建立一套针对前沿AI模型的全生命周期风险管理制度，重点解决模型能力增强后可能带来的网络攻击、生物化学滥用、恶意操纵以及AI自主行为失控等问题。&lt;br/&gt;三、 关于失控问题，关注模型是否：抵抗人类对其目标的修改；通过欺骗隐藏自身行为；自主创建或改进其他AI系统；在人类无法可靠干预的情况下持续行动。&lt;br/&gt;四、开始正式采用前沿AI实验室的风险分级治理模式。将模型分为L1、L2、L3三个风险等级：L1低于现有开源最强模型；L2达到开源最强水平；L3达到前沿模型水平。L3必须进行红线分析，原则上不得开放模型权重，除非能够证明剩余风险与安全红线之间存在充分的安全裕度，并记录相关证据和推理。L2及以上模型的开源权重发布必须获得人工智能科技伦理委员会批准。&lt;br/&gt;五、DeepSeek承认，开源模型被下载后，用户可以绕过服务端安全护栏。&lt;br/&gt;六、设计三层安全机制——1.模型内生安全：通过预训练数据过滤、监督微调、强化学习等方式，让模型本身具备安全行为倾向。2.外部安全护栏：在DeepSeek运营的网页及API服务中增加额外的安全检测和过滤。网络安保：3.保护模型权重、训练数据、评测结果、红队测试发现、安全分类器及内部工具，防止未授权访问和泄漏。&lt;br/&gt;七、已经设立人工智能科技伦理委员会，至少由7人组成。负责评测的团队必须与负责发布的团队相互独立。如果评测结果不达标，必须推迟发布并进行调整。对于L2及以上模型的开源权重发布，委员会必须批准。&lt;br/&gt;八、AI自主智能体（Agent）已经成为风险管理重点。不再只评估模型能否回答问题，而是将代码执行、浏览器访问、工具调用、多轮任务及长期自主行动纳入测试。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoAvF7aEAAFOJd.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoAv9CbkAAsNed.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoAxW_bEAA7RqX.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoAyaubkAEQ-Pb.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoAzLPbcAArgip.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoA0VxbUAA1ZrD.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoA1n-aoAAIMRJ.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoA2jIaQAA2sde.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoA3aka8AAbrvI.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoA4eAacAAYmEf.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoA50va0AACtC6.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoA65daIAA8vde.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoA77vbMAAx4jo.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoA83_aIAAyoQu.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;《DeepSeek AI 系统性风险管理政策摘要》：&lt;br/&gt;一、深度求索坚持开源权重路线，不将开放本身视为风险。&lt;br/&gt;二、建立一套针对前沿AI模型的全生命周期风险管理制度，重点解决模型能力增强后可能带来的网络攻击、生物化学滥用、恶意操纵以及AI自主行为失控等问题。&lt;br/&gt;三、 关于失控问题，关注模型是否：抵抗人类对其目标的修改；通过欺骗隐藏自身行为；自主创建或改进其他AI系统；在人类无法可靠干预的情况下持续行动。&lt;br/&gt;四、开始正式采用前沿AI实验室的风险分级治理模式。将模型分为L1、L2、L3三个风险等级：L1低于现有开源最强模型；L2达到开源最强水平；L3达到前沿模型水平。L3必须进行红线分析，原则上不得开放模型权重，除非能够证明剩余风险与安全红线之间存在充分的安全裕度，并记录相关证据和推理。L2及以上模型的开源权重发布必须获得人工智能科技伦理委员会批准。&lt;br/&gt;五、DeepSeek承认，开源模型被下载后，用户可以绕过服务端安全护栏。&lt;br/&gt;六、设计三层安全机制——1.模型内生安全：通过预训练数据过滤、监督微调、强化学习等方式，让模型本身具备安全行为倾向。2.外部安全护栏：在DeepSeek运营的网页及API服务中增加额外的安全检测和过滤。网络安保：3.保护模型权重、训练数据、评测结果、红队测试发现、安全分类器及内部工具，防止未授权访问和泄漏。&lt;br/&gt;七、已经设立人工智能科技伦理委员会，至少由7人组成。负责评测的团队必须与负责发布的团队相互独立。如果评测结果不达标，必须推迟发布并进行调整。对于L2及以上模型的开源权重发布，委员会必须批准。&lt;br/&gt;八、AI自主智能体（Agent）已经成为风险管理重点。不再只评估模型能否回答问题，而是将代码执行、浏览器访问、工具调用、多轮任务及长期自主行动纳入测试。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoAvF7aEAAFOJd.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoAv9CbkAAsNed.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoAxW_bEAA7RqX.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoAyaubkAEQ-Pb.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoAzLPbcAArgip.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoA0VxbUAA1ZrD.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoA1n-aoAAIMRJ.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoA2jIaQAA2sde.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoA3aka8AAbrvI.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoA4eAacAAYmEf.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoA50va0AACtC6.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoA65daIAA8vde.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoA77vbMAAx4jo.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYoA83_aIAAyoQu.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fxtrader/status/2128518694871749032</guid>
-      <pubDate>Thu, 03 Dec 2026 15:56:17 +0000</pubDate>
     </item>
   </channel>
 </rss>

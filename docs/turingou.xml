@@ -6,7 +6,17 @@
     <description>Posts from x.com/turingou</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 04 Dec 2026 04:59:15 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 09:42:43 +0000</lastBuildDate>
+    <item>
+      <title>这个思路很有意思！</title>
+      <link>https://x.com/turingou/status/2128787071439651006</link>
+      <description>&lt;p&gt;这个思路很有意思！&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/tokufxug/status/2128667849308983457"&gt;@tokufxug&lt;/a&gt;&lt;/p&gt;&lt;p&gt;3D Gaussian Splatting（3DGS）を物理演算で変形！「Deformable Gaussians」&lt;br/&gt;&lt;br/&gt;🔹約68万個の3D Gaussianを約21万個のMPM粒子で駆動&lt;br/&gt;🔹Newtonの独自ソルバーで物体の変形を計算&lt;br/&gt;🔹RTX 5090搭載ノートPCで4K・60fps出力を実現&lt;br/&gt;&lt;br/&gt;開発：Scott Dempsey氏&lt;br/&gt;情報元はリプ欄。&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2128667794736910336/img/pBZAheifgBpF_n4n.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;这个思路很有意思！&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/tokufxug/status/2128667849308983457"&gt;@tokufxug&lt;/a&gt;&lt;/p&gt;&lt;p&gt;3D Gaussian Splatting（3DGS）を物理演算で変形！「Deformable Gaussians」&lt;br/&gt;&lt;br/&gt;🔹約68万個の3D Gaussianを約21万個のMPM粒子で駆動&lt;br/&gt;🔹Newtonの独自ソルバーで物体の変形を計算&lt;br/&gt;🔹RTX 5090搭載ノートPCで4K・60fps出力を実現&lt;br/&gt;&lt;br/&gt;開発：Scott Dempsey氏&lt;br/&gt;情報元はリプ欄。&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2128667794736910336/img/pBZAheifgBpF_n4n.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/turingou/status/2128787071439651006</guid>
+      <pubDate>Fri, 04 Dec 2026 09:42:43 +0000</pubDate>
+    </item>
     <item>
       <title>Claude Code 最近开始大量开放云项目的测试权限，我的好几个 Claude Code 账号都收到</title>
       <link>https://x.com/turingou/status/2128715735266697479</link>
@@ -172,14 +182,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYRZUqgaIAA838C.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/turingou/status/2126923237485613140</guid>
       <pubDate>Sun, 29 Nov 2026 06:16:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>长此以往，我怀疑人类还是否可能再拥有 insight，语言的空间一但采用自动化的实验逼近</title>
-      <link>https://x.com/turingou/status/2126619895454650614</link>
-      <description>&lt;p&gt;长此以往，我怀疑人类还是否可能再拥有 insight，语言的空间一但采用自动化的实验逼近，最终我们将坠入无人得以理解的空洞，对普通人来说，这种空洞无异于经文或赞美诗。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;长此以往，我怀疑人类还是否可能再拥有 insight，语言的空间一但采用自动化的实验逼近，最终我们将坠入无人得以理解的空洞，对普通人来说，这种空洞无异于经文或赞美诗。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/turingou/status/2126619895454650614</guid>
-      <pubDate>Sat, 28 Nov 2026 10:11:08 +0000</pubDate>
     </item>
   </channel>
 </rss>
