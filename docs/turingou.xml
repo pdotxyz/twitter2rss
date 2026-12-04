@@ -6,7 +6,15 @@
     <description>Posts from x.com/turingou</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 04 Dec 2026 09:42:43 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 11:52:18 +0000</lastBuildDate>
+    <item>
+      <title>现在 AI 写代码的速度实在是太快了。今天下午到晚上，我不得已真正地考虑全面从 GitHu</title>
+      <link>https://x.com/turingou/status/2128819683143164341</link>
+      <description>&lt;p&gt;现在 AI 写代码的速度实在是太快了。今天下午到晚上，我不得已真正地考虑全面从 GitHub 切换到全新的方案，让 Claude Code 研究了一些专门为 Agent 设计、用来做版本管理（主要是替代 PR）的 Git。结论是没有一个非常成熟的方案，大家目前有没有正在做类似的事情的？&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;现在 AI 写代码的速度实在是太快了。今天下午到晚上，我不得已真正地考虑全面从 GitHub 切换到全新的方案，让 Claude Code 研究了一些专门为 Agent 设计、用来做版本管理（主要是替代 PR）的 Git。结论是没有一个非常成熟的方案，大家目前有没有正在做类似的事情的？&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/turingou/status/2128819683143164341</guid>
+      <pubDate>Fri, 04 Dec 2026 11:52:18 +0000</pubDate>
+    </item>
     <item>
       <title>这个思路很有意思！</title>
       <link>https://x.com/turingou/status/2128787071439651006</link>
@@ -172,16 +180,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/madawei2699/status/2126693299285262340"&gt;@madawei2699&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我的16g+256g M4 macmini也每时每刻处于爆掉的状态，一旦antigravity，codex并行开搞，不是磁盘爆就是内存爆，几乎每天都需要让deepseek来快速清理磁盘和内存😂哪怕有agent云环境某些也需要在本地才能搞，试了下 @AmpCode 感觉理论上应该能解决这个问题，如果模型能支持 gemini 订阅就好了&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/turingou/status/2126929581181657495</guid>
       <pubDate>Sun, 29 Nov 2026 06:41:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>如果你已经订阅了 Google AI Ultra Plan，它甚至还附赠一台 VPS，它账户每月赠送的 GC</title>
-      <link>https://x.com/turingou/status/2126923237485613140</link>
-      <description>&lt;p&gt;如果你已经订阅了 Google AI Ultra Plan，它甚至还附赠一台 VPS，它账户每月赠送的 GCP 额度，可以开一台台湾（亚洲最便宜 GCP）2 核 4 GB（e2-medium）型号 VPS 而无需额外花钱，从东京 ping 过去只有 50-60ms，对大陆的朋友来说，甚至可以用它搭建梯子。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYRZUqgaIAA838C.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;如果你已经订阅了 Google AI Ultra Plan，它甚至还附赠一台 VPS，它账户每月赠送的 GCP 额度，可以开一台台湾（亚洲最便宜 GCP）2 核 4 GB（e2-medium）型号 VPS 而无需额外花钱，从东京 ping 过去只有 50-60ms，对大陆的朋友来说，甚至可以用它搭建梯子。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYRZUqgaIAA838C.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/turingou/status/2126923237485613140</guid>
-      <pubDate>Sun, 29 Nov 2026 06:16:30 +0000</pubDate>
     </item>
   </channel>
 </rss>

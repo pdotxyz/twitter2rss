@@ -6,7 +6,15 @@
     <description>Posts from x.com/MarsBit2022</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 04 Dec 2026 09:37:27 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <item>
+      <title>比特币跌穿 51,000 美元后，业界大佬对后市怎么看？ 比特币跌破51,000美元引发市场剧</title>
+      <link>https://x.com/MarsBit2022/status/2128821620081041423</link>
+      <description>&lt;p&gt;比特币跌穿 51,000 美元后，业界大佬对后市怎么看？&lt;br/&gt;&lt;br/&gt;比特币跌破51,000美元引发市场剧烈反应，业界观点分化为看空、观望与看多三类：看空者聚焦量子计算威胁、MSTR现金流风险及技术升级滞后；观望者强调需待抗量子升级方案落地；看多者认为此次危机倒逼开发加速，历史放量规律和开发者承诺构成底部信号。后市走势取决于托管机构迁移进度与核心团队2027年1月底前的抗量子提案。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261204115548229052.html?lang=zh-CN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;比特币跌穿 51,000 美元后，业界大佬对后市怎么看？&lt;br/&gt;&lt;br/&gt;比特币跌破51,000美元引发市场剧烈反应，业界观点分化为看空、观望与看多三类：看空者聚焦量子计算威胁、MSTR现金流风险及技术升级滞后；观望者强调需待抗量子升级方案落地；看多者认为此次危机倒逼开发加速，历史放量规律和开发者承诺构成底部信号。后市走势取决于托管机构迁移进度与核心团队2027年1月底前的抗量子提案。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261204115548229052.html?lang=zh-CN&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2128821620081041423</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>⚡HTX DeepThink：比特币进入关键探底阶段，美联储明年利率指引成后市重点 HTX DeepTh</title>
       <link>https://x.com/MarsBit2022/status/2128785745293046089</link>
@@ -158,14 +166,6 @@
       <content:encoded>&lt;p&gt;⚡Dragonfly合伙人：国家安全局通告被过度解读，提前准备应对为正确做法&lt;br/&gt;&lt;br/&gt;12 月 3 日，Dragonfly 管理合伙人 Haseeb Qureshi 在社交媒体上发文，呼吁加密社区冷静看待「NSA 敦促加速向后量子密码（PQC）迁移」一事。 今日早些时候，美国国家安全局（NSA）发布公告，敦促国家安全系统（NSS）的所有者、运营商及供应商立即加速向后量子密码（PQC）迁移。NSA 警告称，延迟升级不仅会使敏感信息面临风险，还可能增加改造成本并干扰关键任务系统运行。 Haseeb 表示，解读成「256 位 ECC 密钥已被攻破」纯属离谱的跳跃。256 位 ECC 从来就没被 NSA 批准过，这才是它不在列表里的原因。NSA 十多年前就一直推荐 384 位 ECC 密钥。从这份通告中根本读不出任何信号。 如果真有针对 256 位密钥的攻击，那 384 位凭什么还安然无恙？尤其是面对「先收集、后解密」这种攻击。如果 256 位能被攻破，384 位可能下周就倒。 NSA 实际在说的是——数学前沿正在快速推进，所以现在就加强防御，迁移到 PQC（抗量子密码）。无论如何这都是正确的选择。但恐慌对谁都没帮助。&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/MarsBit2022/status/2128392930666873251</guid>
       <pubDate>Thu, 03 Dec 2026 07:36:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>⚡Ethlabs 创始成员 Binji Pande：去中心化网络更能抵御 AI 社会工程攻击 Ethlabs 创</title>
-      <link>https://x.com/MarsBit2022/status/2128343571430514818</link>
-      <description>&lt;p&gt;⚡Ethlabs 创始成员 Binji Pande：去中心化网络更能抵御 AI 社会工程攻击&lt;br/&gt;&lt;br/&gt;Ethlabs 创始成员 Binji Pande 表示，人工智能带来的威胁可能不只在于代码遭到攻击，也包括人员遭到攻击。他称，多数黑客事件源于关键人员遭受社会工程攻击。Binji Pande 表示，由团队通过权限按钮控制、可即时修改的中心化链，其成员也可能遭受社会工程攻击或勒索；没有首席执行官或小团体能够即时修改网络的去中心化系统，在代码可靠的前提下会更安全。他将“去中心化与抗量子 AI”置于“中心化与抗量子 AI”之上。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;⚡Ethlabs 创始成员 Binji Pande：去中心化网络更能抵御 AI 社会工程攻击&lt;br/&gt;&lt;br/&gt;Ethlabs 创始成员 Binji Pande 表示，人工智能带来的威胁可能不只在于代码遭到攻击，也包括人员遭到攻击。他称，多数黑客事件源于关键人员遭受社会工程攻击。Binji Pande 表示，由团队通过权限按钮控制、可即时修改的中心化链，其成员也可能遭受社会工程攻击或勒索；没有首席执行官或小团体能够即时修改网络的去中心化系统，在代码可靠的前提下会更安全。他将“去中心化与抗量子 AI”置于“中心化与抗量子 AI”之上。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2128343571430514818</guid>
-      <pubDate>Thu, 03 Dec 2026 04:20:24 +0000</pubDate>
     </item>
   </channel>
 </rss>
