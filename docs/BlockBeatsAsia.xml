@@ -6,7 +6,27 @@
     <description>Posts from x.com/BlockBeatsAsia</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 04 Dec 2026 04:15:26 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 05:42:53 +0000</lastBuildDate>
+    <item>
+      <title>量子恐慌开始反噬 @Cloudflare 了？ 昨天，Cloudflare CEO Matthew Prince @eastdakot</title>
+      <link>https://x.com/BlockBeatsAsia/status/2128726717431009376</link>
+      <description>&lt;p&gt;量子恐慌开始反噬 @Cloudflare 了？&lt;br/&gt;&lt;br/&gt;昨天，Cloudflare CEO Matthew Prince @eastdakota 在被问及 AI 是否已经破解 RSA-2048 时，留下了一句「还有比这更糟的事」，随后删除回复，至今没有给出具体解释。&lt;br/&gt;&lt;br/&gt;今天，加密行业开始出现抵制 Cloudflare 的呼声，@Gemini 已着手评估将服务迁移至亚马逊 CloudFront。&lt;br/&gt;&lt;br/&gt;Gemini 的两位创始人，一个追问真相，一个准备搬家。Tyler @tyler 要求公开简报来源及完整信息，Cameron @cameron 则表示，虽然迁移需要付出不少工程成本，但他认为值得。&lt;br/&gt;&lt;br/&gt;有意思的是，亚马逊也是昨天八家科技公司联合声明的签署方之一，同样呼吁加速向后量子密码迁移。&lt;br/&gt;&lt;br/&gt;加密行业反感的并不是抗量子升级，而是一边暗示灾难即将发生，一边又不给出任何可供验证的具体证据。&lt;br/&gt;&lt;br/&gt;昨天是市场为恐慌买单，今天轮到 Cloudflare 为自己的沟通方式付出代价了。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/cameron/status/2128694638877741058"&gt;@cameron&lt;/a&gt;&lt;/p&gt;&lt;p&gt;亚马逊CloudFront。 @Gemini 团队今天早上开始研究从 Cloudflare 中删除和转移的情况。这不是一项微不足道的工程工作，但在我看来是非常值得的。当供应商首席执行官像这样崩溃并表现出如此糟糕的判断力时，我们真的别无选择。另外，我们已经使用 AWS 做了很多工作，因此这将有助于简化事情。&lt;/p&gt;&lt;p&gt;Amazon CloudFront. The @Gemini team started looking into the lift and shift away from Cloudflare this morning. It&amp;#x27;s not a trivial amount of engineering work, but IMO well worth it. When a vendor CEO crashes out like this and demonstrates such poor judgement, we really have no choice. Plus, we already do a lot with AWS as it is so this will help simplify things.&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;量子恐慌开始反噬 @Cloudflare 了？&lt;br/&gt;&lt;br/&gt;昨天，Cloudflare CEO Matthew Prince @eastdakota 在被问及 AI 是否已经破解 RSA-2048 时，留下了一句「还有比这更糟的事」，随后删除回复，至今没有给出具体解释。&lt;br/&gt;&lt;br/&gt;今天，加密行业开始出现抵制 Cloudflare 的呼声，@Gemini 已着手评估将服务迁移至亚马逊 CloudFront。&lt;br/&gt;&lt;br/&gt;Gemini 的两位创始人，一个追问真相，一个准备搬家。Tyler @tyler 要求公开简报来源及完整信息，Cameron @cameron 则表示，虽然迁移需要付出不少工程成本，但他认为值得。&lt;br/&gt;&lt;br/&gt;有意思的是，亚马逊也是昨天八家科技公司联合声明的签署方之一，同样呼吁加速向后量子密码迁移。&lt;br/&gt;&lt;br/&gt;加密行业反感的并不是抗量子升级，而是一边暗示灾难即将发生，一边又不给出任何可供验证的具体证据。&lt;br/&gt;&lt;br/&gt;昨天是市场为恐慌买单，今天轮到 Cloudflare 为自己的沟通方式付出代价了。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/cameron/status/2128694638877741058"&gt;@cameron&lt;/a&gt;&lt;/p&gt;&lt;p&gt;亚马逊CloudFront。 @Gemini 团队今天早上开始研究从 Cloudflare 中删除和转移的情况。这不是一项微不足道的工程工作，但在我看来是非常值得的。当供应商首席执行官像这样崩溃并表现出如此糟糕的判断力时，我们真的别无选择。另外，我们已经使用 AWS 做了很多工作，因此这将有助于简化事情。&lt;/p&gt;&lt;p&gt;Amazon CloudFront. The @Gemini team started looking into the lift and shift away from Cloudflare this morning. It&amp;#x27;s not a trivial amount of engineering work, but IMO well worth it. When a vendor CEO crashes out like this and demonstrates such poor judgement, we really have no choice. Plus, we already do a lot with AWS as it is so this will help simplify things.&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2128726717431009376</guid>
+      <pubDate>Fri, 04 Dec 2026 05:42:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>用峰值算力只有英伟达 GB300 约八分之一的国产芯片，跑出了约 3 倍的推理吞吐。 @Mini</title>
+      <link>https://x.com/BlockBeatsAsia/status/2128718727831331220</link>
+      <description>&lt;p&gt;用峰值算力只有英伟达 GB300 约八分之一的国产芯片，跑出了约 3 倍的推理吞吐。&lt;br/&gt;&lt;br/&gt;@MiniMax_AI M4 最值得关注的，或许不是它在跑分榜上超过了谁，而是它正在挑战过去五年 AI 行业最根深蒂固的叙事：没有最先进的芯片，就做不出最前沿的模型。&lt;br/&gt;&lt;br/&gt;我们仔细研究了 M4 的技术文档，也把一个涉及 3D 渲染、复杂交互、长程规划的完整网站交给它开发。一次生成，没有任何人工调整和多轮打磨，最终效果超出了我们的预期。&lt;br/&gt;&lt;br/&gt;一家只有约 500 名员工、ARR 超过 8 亿美元的中国 AI 公司，正在通过架构创新、推理效率和分布式训练，尝试改写算力与智能之间的关系。&lt;br/&gt;&lt;br/&gt;过去，美国 AI 的故事是用更多算力换取更多智能；而 MiniMax 正在讲另一个故事：通过降低单位智能成本，抬高智能的上限。&lt;br/&gt;&lt;br/&gt;人类历史上许多了不起的创造，都发生在条件尚不具备的时候。&lt;br/&gt;&lt;br/&gt;示拿地没有石头，却曾经有过一座通天的塔。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/BeatingOfficial/status/2128691741427712327"&gt;@BeatingOfficial&lt;/a&gt;&lt;/p&gt;&lt;p&gt;https://x.com/i/article/2128688050599575552&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;用峰值算力只有英伟达 GB300 约八分之一的国产芯片，跑出了约 3 倍的推理吞吐。&lt;br/&gt;&lt;br/&gt;@MiniMax_AI M4 最值得关注的，或许不是它在跑分榜上超过了谁，而是它正在挑战过去五年 AI 行业最根深蒂固的叙事：没有最先进的芯片，就做不出最前沿的模型。&lt;br/&gt;&lt;br/&gt;我们仔细研究了 M4 的技术文档，也把一个涉及 3D 渲染、复杂交互、长程规划的完整网站交给它开发。一次生成，没有任何人工调整和多轮打磨，最终效果超出了我们的预期。&lt;br/&gt;&lt;br/&gt;一家只有约 500 名员工、ARR 超过 8 亿美元的中国 AI 公司，正在通过架构创新、推理效率和分布式训练，尝试改写算力与智能之间的关系。&lt;br/&gt;&lt;br/&gt;过去，美国 AI 的故事是用更多算力换取更多智能；而 MiniMax 正在讲另一个故事：通过降低单位智能成本，抬高智能的上限。&lt;br/&gt;&lt;br/&gt;人类历史上许多了不起的创造，都发生在条件尚不具备的时候。&lt;br/&gt;&lt;br/&gt;示拿地没有石头，却曾经有过一座通天的塔。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/BeatingOfficial/status/2128691741427712327"&gt;@BeatingOfficial&lt;/a&gt;&lt;/p&gt;&lt;p&gt;https://x.com/i/article/2128688050599575552&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2128718727831331220</guid>
+      <pubDate>Fri, 04 Dec 2026 05:11:09 +0000</pubDate>
+    </item>
     <item>
       <title>前面那张图漏了两条：@NEARProtocol 和 @Starknet。 7 月 20 日， $NEAR 主网上线可选</title>
       <link>https://x.com/BlockBeatsAsia/status/2128704706960851242</link>
@@ -116,16 +136,6 @@
       <pubDate>Thu, 03 Dec 2026 09:24:18 +0000</pubDate>
     </item>
     <item>
-      <title>反转了！被传「巨亏退网」的 Hyperliquid 巨鲸 Loracle @mycn18x ，实际上仍净赚约 1.</title>
-      <link>https://x.com/BlockBeatsAsia/status/2128416449404485760</link>
-      <description>&lt;p&gt;反转了！被传「巨亏退网」的 Hyperliquid 巨鲸 Loracle @mycn18x ，实际上仍净赚约 1.28 亿美元。&lt;br/&gt;&lt;br/&gt;据 @TradingBeatsX 对其 16 个公开关联地址的全链追踪，Loracle 的真实收益账本为：&lt;br/&gt;&lt;br/&gt;- HyperCore 现货及生态收益：+1.256 亿美元；&lt;br/&gt;- HyperEVM 跨链及质押收益：+5116 万美元；&lt;br/&gt;- 永续合约累计净亏：-4843 万美元；&lt;br/&gt;- 综合账面净收益：+1.283 亿美元。&lt;br/&gt;&lt;br/&gt;2023 年 10 月，Loracle 首笔可见入金仅为 2000 USDC，随后深度参与 Hyperliquid 早期生态，在创世日获配 234.57 万枚 $HYPE。&lt;br/&gt;&lt;br/&gt;2025 年 HYPE 主升浪期间，其核心地址死拿 334.9 万枚 HYPE，一枚未卖，短短 60 天账面增值 8531 万美元。此后累计分批卖出 297.47 万枚 HYPE，均价 49.02 美元，成交额达 1.458 亿美元。&lt;br/&gt;&lt;br/&gt;尽管两轮 HYPE 空单亏损 6317 万美元，BTC 多单亏损 2377 万美元，但现货及生态收益足以覆盖合约亏损。&lt;br/&gt;&lt;br/&gt;目前，Loracle 仍持有价值约 3853 万美元的 BTC 空仓，建仓均价 59,179 美元。&lt;br/&gt;&lt;br/&gt;这也是链上巨鲸追踪中容易被忽略的一点：合约亏损榜不等于财富亏损榜，单看一个账户的 PnL，可能连故事的一半都没看到。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/TradingBeatsX/status/2128382151032991933"&gt;@TradingBeatsX&lt;/a&gt;&lt;/p&gt;&lt;p&gt;巨亏 9400 万美元后，Hyperliquid 巨鲸 Loracle @mycn18x 改名了，但并没有退出市场。&lt;br/&gt;&lt;br/&gt;其过去数月的主要亏损包括：&lt;br/&gt;&lt;br/&gt;· 两次做空 HYPE，合计亏损超 6500 万美元；&lt;br/&gt;· 做多 BTC，持仓 53 天亏损 2377 万美元；&lt;br/&gt;· XMR 合约交易亏损约 860 万美元。&lt;br/&gt;&lt;br/&gt;作为 $HYPE 最大空投接收者之一，Loracle 巅峰时期曾质押 494.8 万枚 HYPE，价值高达 3.85 亿美元。&lt;br/&gt;&lt;br/&gt;目前，其 0xefe4 开头地址仍持有价值 3893 万美元的 BTC 空仓，杠杆高达 18 倍。&lt;br/&gt;&lt;br/&gt;社交账号可以改名，但链上仓位不会消失。&lt;br/&gt;&lt;br/&gt;这一次，他能翻盘吗？&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYmII-LaoAAVSZG.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;反转了！被传「巨亏退网」的 Hyperliquid 巨鲸 Loracle @mycn18x ，实际上仍净赚约 1.28 亿美元。&lt;br/&gt;&lt;br/&gt;据 @TradingBeatsX 对其 16 个公开关联地址的全链追踪，Loracle 的真实收益账本为：&lt;br/&gt;&lt;br/&gt;- HyperCore 现货及生态收益：+1.256 亿美元；&lt;br/&gt;- HyperEVM 跨链及质押收益：+5116 万美元；&lt;br/&gt;- 永续合约累计净亏：-4843 万美元；&lt;br/&gt;- 综合账面净收益：+1.283 亿美元。&lt;br/&gt;&lt;br/&gt;2023 年 10 月，Loracle 首笔可见入金仅为 2000 USDC，随后深度参与 Hyperliquid 早期生态，在创世日获配 234.57 万枚 $HYPE。&lt;br/&gt;&lt;br/&gt;2025 年 HYPE 主升浪期间，其核心地址死拿 334.9 万枚 HYPE，一枚未卖，短短 60 天账面增值 8531 万美元。此后累计分批卖出 297.47 万枚 HYPE，均价 49.02 美元，成交额达 1.458 亿美元。&lt;br/&gt;&lt;br/&gt;尽管两轮 HYPE 空单亏损 6317 万美元，BTC 多单亏损 2377 万美元，但现货及生态收益足以覆盖合约亏损。&lt;br/&gt;&lt;br/&gt;目前，Loracle 仍持有价值约 3853 万美元的 BTC 空仓，建仓均价 59,179 美元。&lt;br/&gt;&lt;br/&gt;这也是链上巨鲸追踪中容易被忽略的一点：合约亏损榜不等于财富亏损榜，单看一个账户的 PnL，可能连故事的一半都没看到。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/TradingBeatsX/status/2128382151032991933"&gt;@TradingBeatsX&lt;/a&gt;&lt;/p&gt;&lt;p&gt;巨亏 9400 万美元后，Hyperliquid 巨鲸 Loracle @mycn18x 改名了，但并没有退出市场。&lt;br/&gt;&lt;br/&gt;其过去数月的主要亏损包括：&lt;br/&gt;&lt;br/&gt;· 两次做空 HYPE，合计亏损超 6500 万美元；&lt;br/&gt;· 做多 BTC，持仓 53 天亏损 2377 万美元；&lt;br/&gt;· XMR 合约交易亏损约 860 万美元。&lt;br/&gt;&lt;br/&gt;作为 $HYPE 最大空投接收者之一，Loracle 巅峰时期曾质押 494.8 万枚 HYPE，价值高达 3.85 亿美元。&lt;br/&gt;&lt;br/&gt;目前，其 0xefe4 开头地址仍持有价值 3893 万美元的 BTC 空仓，杠杆高达 18 倍。&lt;br/&gt;&lt;br/&gt;社交账号可以改名，但链上仓位不会消失。&lt;br/&gt;&lt;br/&gt;这一次，他能翻盘吗？&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYmII-LaoAAVSZG.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2128416449404485760</guid>
-      <pubDate>Thu, 03 Dec 2026 09:10:00 +0000</pubDate>
-    </item>
-    <item>
       <title>我们复盘了一下今天这场「密码学风波」，把八家科技公司联署、各方表态、远古地址异动</title>
       <link>https://x.com/BlockBeatsAsia/status/2128398095960654000</link>
       <description>&lt;p&gt;我们复盘了一下今天这场「密码学风波」，把八家科技公司联署、各方表态、远古地址异动等 20 个关键事件，全部标在了 BTC 的 1 分钟价格走势上。&lt;br/&gt;&lt;br/&gt;短短四个多小时，究竟发生了什么？（以下均为北京时间）&lt;br/&gt;&lt;br/&gt;从科技巨头联署，到远古地址苏醒，再到马斯克反复表态，市场在恐慌与安抚之间来回拉扯。&lt;br/&gt;&lt;br/&gt;四个多小时过去了，比特币从 5.9 万美元上方跌破 5.6 万美元，市场却依然没有等到比特币现有签名算法已被攻破的公开证据。&lt;br/&gt;&lt;br/&gt;技术风险当然需要严肃对待，但市场哪经得起这么来来回回、反反复复地折腾。&lt;br/&gt;&lt;br/&gt;完整事件时间轴见下图。👇&lt;/p&gt;
@@ -196,16 +206,6 @@
       <content:encoded>&lt;p&gt;https://x.com/i/article/2128343032928018432&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2128344660259258506</guid>
       <pubDate>Thu, 03 Dec 2026 04:24:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>黄仁勋 @JensenHuang 突然现身 GTC 大会，这次没有穿标志性的黑色皮衣。 在结束超过 1</title>
-      <link>https://x.com/BlockBeatsAsia/status/2128337213813633310</link>
-      <description>&lt;p&gt;黄仁勋 @JensenHuang 突然现身 GTC 大会，这次没有穿标志性的黑色皮衣。&lt;br/&gt;&lt;br/&gt;在结束超过 11 小时的美国国会闭门质询后，黄仁勋现身英伟达在华盛顿举行的 GTC @NVIDIAGTC 大会，现场响起热烈的欢呼与掌声。&lt;br/&gt;&lt;br/&gt;黄仁勋在台上自嘲此前离开英伟达近两周的经历，向员工致歉，并幽默地称赞团队在自己离开期间取得的成果，包括太空数据中心、AI 工厂等领域的新进展。&lt;br/&gt;&lt;br/&gt;在经历近期一系列风波后，黄仁勋此次公开亮相也释放了三个重要信号：&lt;br/&gt;&lt;br/&gt;- 英伟达需要加强与美国政府的合作，在华盛顿投入更多时间，并更加重视国家安全；&lt;br/&gt;- 坚持开放 AI 模型的发展路线，让更多企业和个人参与 AI 技术创新；&lt;br/&gt;- 在加速 AI 技术发展的同时，必须更加重视 AI 安全问题。&lt;br/&gt;&lt;br/&gt;从此前强调全球化与技术创新，到如今更加重视政府合作与国家安全，黄仁勋的公开发言也折射出英伟达面临的经营环境变化。&lt;br/&gt;&lt;br/&gt;不过，老黄的华盛顿之行还没有结束。北京时间今晚 23:00，他还将出席美国参议院公开听证会。&lt;br/&gt;&lt;br/&gt;一边是 GTC 舞台上的掌声，一边是国会听证会上的追问。&lt;br/&gt;&lt;br/&gt;对于刚刚重返英伟达的黄仁勋而言，如何在技术、商业与政治之间寻找平衡，或许是比研发下一代 AI 芯片更加棘手的问题。&lt;br/&gt;&lt;br/&gt;以下为黄仁勋此次 GTC 现场发言的 3 分钟精华。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2128336366815870976/img/UNyvJZ6MO0HssC4G.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;黄仁勋 @JensenHuang 突然现身 GTC 大会，这次没有穿标志性的黑色皮衣。&lt;br/&gt;&lt;br/&gt;在结束超过 11 小时的美国国会闭门质询后，黄仁勋现身英伟达在华盛顿举行的 GTC @NVIDIAGTC 大会，现场响起热烈的欢呼与掌声。&lt;br/&gt;&lt;br/&gt;黄仁勋在台上自嘲此前离开英伟达近两周的经历，向员工致歉，并幽默地称赞团队在自己离开期间取得的成果，包括太空数据中心、AI 工厂等领域的新进展。&lt;br/&gt;&lt;br/&gt;在经历近期一系列风波后，黄仁勋此次公开亮相也释放了三个重要信号：&lt;br/&gt;&lt;br/&gt;- 英伟达需要加强与美国政府的合作，在华盛顿投入更多时间，并更加重视国家安全；&lt;br/&gt;- 坚持开放 AI 模型的发展路线，让更多企业和个人参与 AI 技术创新；&lt;br/&gt;- 在加速 AI 技术发展的同时，必须更加重视 AI 安全问题。&lt;br/&gt;&lt;br/&gt;从此前强调全球化与技术创新，到如今更加重视政府合作与国家安全，黄仁勋的公开发言也折射出英伟达面临的经营环境变化。&lt;br/&gt;&lt;br/&gt;不过，老黄的华盛顿之行还没有结束。北京时间今晚 23:00，他还将出席美国参议院公开听证会。&lt;br/&gt;&lt;br/&gt;一边是 GTC 舞台上的掌声，一边是国会听证会上的追问。&lt;br/&gt;&lt;br/&gt;对于刚刚重返英伟达的黄仁勋而言，如何在技术、商业与政治之间寻找平衡，或许是比研发下一代 AI 芯片更加棘手的问题。&lt;br/&gt;&lt;br/&gt;以下为黄仁勋此次 GTC 现场发言的 3 分钟精华。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2128336366815870976/img/UNyvJZ6MO0HssC4G.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2128337213813633310</guid>
-      <pubDate>Thu, 03 Dec 2026 03:55:09 +0000</pubDate>
     </item>
   </channel>
 </rss>
