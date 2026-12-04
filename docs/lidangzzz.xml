@@ -6,7 +6,23 @@
     <description>Posts from x.com/lidangzzz</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 04 Dec 2026 09:41:59 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 10:28:26 +0000</lastBuildDate>
+    <item>
+      <title>有没有密码学的朋友讲一讲， 我个人理解啊，按照这个速度，是不是近20年来这批流行晃</title>
+      <link>https://x.com/lidangzzz/status/2128798578214662253</link>
+      <description>&lt;p&gt;有没有密码学的朋友讲一讲，&lt;br/&gt;&lt;br/&gt;我个人理解啊，按照这个速度，是不是近20年来这批流行晃眼的constructive cryptography的产出工作会先被找机会提高碰撞概率，一个个逐步破解，反而RSA这种机制会最终获得更长久？&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;有没有密码学的朋友讲一讲，&lt;br/&gt;&lt;br/&gt;我个人理解啊，按照这个速度，是不是近20年来这批流行晃眼的constructive cryptography的产出工作会先被找机会提高碰撞概率，一个个逐步破解，反而RSA这种机制会最终获得更长久？&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2128798578214662253</guid>
+      <pubDate>Fri, 04 Dec 2026 10:28:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>Rust Elastic Build https://github.com/RSI-Labs/Rust-Elastic-Build 感谢这个AI Age</title>
+      <link>https://x.com/lidangzzz/status/2128797204244836573</link>
+      <description>&lt;p&gt;Rust Elastic Build https://github.com/RSI-Labs/Rust-Elastic-Build 感谢这个AI Agent时代的真正活爹，专门给AI Agent设计的building system，这东西编译rust的原则是：&lt;br/&gt;&lt;br/&gt;1. 增量编译，保存cache（跟sccache和bazel一样）；&lt;br/&gt;2. repo删除dependency或者package后，主动计数，主动删除。&lt;br/&gt;&lt;br/&gt;省我1TB硬盘，直接他妈当场爽死。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Rust Elastic Build https://github.com/RSI-Labs/Rust-Elastic-Build 感谢这个AI Agent时代的真正活爹，专门给AI Agent设计的building system，这东西编译rust的原则是：&lt;br/&gt;&lt;br/&gt;1. 增量编译，保存cache（跟sccache和bazel一样）；&lt;br/&gt;2. repo删除dependency或者package后，主动计数，主动删除。&lt;br/&gt;&lt;br/&gt;省我1TB硬盘，直接他妈当场爽死。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2128797204244836573</guid>
+      <pubDate>Fri, 04 Dec 2026 10:22:59 +0000</pubDate>
+    </item>
     <item>
       <title>解答世间万物（不要用蓝牙耳机） https://x.com/i/spaces/1zkrAQnaOjanmj</title>
       <link>https://x.com/lidangzzz/status/2128786888102481982</link>
@@ -172,24 +188,6 @@
       <content:encoded>&lt;p&gt;能不能让厉娜给金正恩当媳妇，让李雪主跟许飞一块儿唱歌和吃鸡爪子？&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/lidangzzz/status/2128313113426415825</guid>
       <pubDate>Thu, 03 Dec 2026 02:19:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>毛泽东当年为什么不直接定都湖南湘潭？</title>
-      <link>https://x.com/lidangzzz/status/2128308119939719342</link>
-      <description>&lt;p&gt;毛泽东当年为什么不直接定都湖南湘潭？&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;毛泽东当年为什么不直接定都湖南湘潭？&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2128308119939719342</guid>
-      <pubDate>Thu, 03 Dec 2026 01:59:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>RT: 截至12月2日凌晨，42岁华人移民 梁杰才 Liang Jie Chai 在纽约地铁站遭暴力袭击已过去</title>
-      <link>https://x.com/jichunsheng/status/2128071978141569130</link>
-      <description>&lt;p&gt;截至12月2日凌晨，42岁华人移民 梁杰才 Liang Jie Chai 在纽约地铁站遭暴力袭击已过去近一周。以下是截至目前各大左派主流媒体对此事件的报道情况：&lt;br/&gt;&lt;br/&gt;The New York Times（纽约时报）: 有&lt;br/&gt;CNN：无&lt;br/&gt;The Washington Post（华盛顿邮报）：无&lt;br/&gt;AP（美联社）：无&lt;br/&gt;Reuters（路透社）：无&lt;br/&gt;NBC News（全国版）：无&lt;br/&gt;ABC News（全国版）：无&lt;br/&gt;CBS News（全国版）：无&lt;br/&gt;USA Today（今日美国）：无&lt;br/&gt;CNN：无&lt;br/&gt;MS NOW（原MSNBC）：无&lt;br/&gt;Politico：无&lt;br/&gt;BBC（英国广播公司）：无。&lt;br/&gt;&lt;br/&gt;另外，截至目前，纽约市长 Mamdani 对 Chai 在地铁站遭青少年暴力袭击、陷入瘫痪甚至疑似脑死亡一事，仍无任何表态。（尽管其 X 账号的帖文下已有大量网友质问并抨击他的沉默）&lt;br/&gt;&lt;br/&gt;形成鲜明对比的是，15岁的黑人少年 Omari Harrell 在纽约少年拘留中心死亡后，Mamdani 迅速发表声明，表达沉痛哀悼，向其家属致以慰问，并下令展开独立调查。&lt;br/&gt;&lt;br/&gt;Omari Harrell 涉嫌参与三起抢劫案，其中两起涉及持枪抢劫。11月18日，他在实施一起抢劫案数小时后，于街头遭人刺伤。住院治疗后被警方逮捕，随后被送入少年拘留中心，并于11月28日死亡。其被刺伤的具体原因及最终死因仍未确定。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYhrnHLWYAAnyVI.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;截至12月2日凌晨，42岁华人移民 梁杰才 Liang Jie Chai 在纽约地铁站遭暴力袭击已过去近一周。以下是截至目前各大左派主流媒体对此事件的报道情况：&lt;br/&gt;&lt;br/&gt;The New York Times（纽约时报）: 有&lt;br/&gt;CNN：无&lt;br/&gt;The Washington Post（华盛顿邮报）：无&lt;br/&gt;AP（美联社）：无&lt;br/&gt;Reuters（路透社）：无&lt;br/&gt;NBC News（全国版）：无&lt;br/&gt;ABC News（全国版）：无&lt;br/&gt;CBS News（全国版）：无&lt;br/&gt;USA Today（今日美国）：无&lt;br/&gt;CNN：无&lt;br/&gt;MS NOW（原MSNBC）：无&lt;br/&gt;Politico：无&lt;br/&gt;BBC（英国广播公司）：无。&lt;br/&gt;&lt;br/&gt;另外，截至目前，纽约市长 Mamdani 对 Chai 在地铁站遭青少年暴力袭击、陷入瘫痪甚至疑似脑死亡一事，仍无任何表态。（尽管其 X 账号的帖文下已有大量网友质问并抨击他的沉默）&lt;br/&gt;&lt;br/&gt;形成鲜明对比的是，15岁的黑人少年 Omari Harrell 在纽约少年拘留中心死亡后，Mamdani 迅速发表声明，表达沉痛哀悼，向其家属致以慰问，并下令展开独立调查。&lt;br/&gt;&lt;br/&gt;Omari Harrell 涉嫌参与三起抢劫案，其中两起涉及持枪抢劫。11月18日，他在实施一起抢劫案数小时后，于街头遭人刺伤。住院治疗后被警方逮捕，随后被送入少年拘留中心，并于11月28日死亡。其被刺伤的具体原因及最终死因仍未确定。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYhrnHLWYAAnyVI.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/jichunsheng/status/2128071978141569130</guid>
-      <pubDate>Wed, 02 Dec 2026 10:21:11 +0000</pubDate>
     </item>
   </channel>
 </rss>
