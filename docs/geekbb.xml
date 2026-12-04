@@ -6,7 +6,19 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 04 Dec 2026 12:18:33 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 15:32:02 +0000</lastBuildDate>
+    <item>
+      <title>真好看，是我喜欢的那种简洁，我的 OpenWrt 主题又要换了🤭</title>
+      <link>https://x.com/geekbb/status/2128874982013079974</link>
+      <description>&lt;p&gt;真好看，是我喜欢的那种简洁，我的 OpenWrt 主题又要换了🤭&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYtIPoiagAADtPM.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/xiaojingshe/status/2128873153955045883"&gt;@xiaojingshe&lt;/a&gt;&lt;/p&gt;&lt;p&gt;昨天刚把 MaoFan 这个 OpenWrt 主题开源，没想到一天时间就收获了 140 颗星，还有好几位朋友在群里和 GitHub 直接提建议、发 PR。刚才把 v1.1.0 正式发出来了 🎉&lt;br/&gt;&lt;br/&gt;这次更新基本都是跟着大家真实用下来的反馈改的，强迫症犯了一个温度显示改了好几版🥺&lt;br/&gt;&lt;br/&gt;🔧 核心更新：&lt;br/&gt;1. 适配多 WAN 聚合和分线查看，也支持旁路由单臂 LAN 上联（特别感谢 GitHub 上提 PR 帮忙一起完善的朋友）&lt;br/&gt;2. 左下角新加了快捷设置弹窗，可以在线切顶部或左侧导航栏、温度双列或纵向对齐、监控接口和登录壁纸&lt;br/&gt;3. 解除对 bootstrap 主题的依赖，修复不少宽带环境 IPv6 读不到以及 OpenWrt 25.12 系统日志 404 的问题&lt;br/&gt;4. 内存和存储统一成已用/总计，流量图高位速率留白和温度对齐也按群友建议反复微调到位了&lt;br/&gt;&lt;br/&gt;已经装过 v1.0.0 的直接跑一遍一键脚本就能无损升级，欢迎体验～&lt;br/&gt;&lt;br/&gt;项目地址：https://github.com/huladabang/luci-theme-maofan&lt;br/&gt;&lt;br/&gt;#OpenWrt #ImmortalWrt #路由器 #家庭网络 #开源项目&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYtFzqBaAAAqyt1.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYtF-I_a8AA9fXD.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYtGI03bsAAzi1k.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYtGeHGa0AAY0iT.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;真好看，是我喜欢的那种简洁，我的 OpenWrt 主题又要换了🤭&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYtIPoiagAADtPM.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/xiaojingshe/status/2128873153955045883"&gt;@xiaojingshe&lt;/a&gt;&lt;/p&gt;&lt;p&gt;昨天刚把 MaoFan 这个 OpenWrt 主题开源，没想到一天时间就收获了 140 颗星，还有好几位朋友在群里和 GitHub 直接提建议、发 PR。刚才把 v1.1.0 正式发出来了 🎉&lt;br/&gt;&lt;br/&gt;这次更新基本都是跟着大家真实用下来的反馈改的，强迫症犯了一个温度显示改了好几版🥺&lt;br/&gt;&lt;br/&gt;🔧 核心更新：&lt;br/&gt;1. 适配多 WAN 聚合和分线查看，也支持旁路由单臂 LAN 上联（特别感谢 GitHub 上提 PR 帮忙一起完善的朋友）&lt;br/&gt;2. 左下角新加了快捷设置弹窗，可以在线切顶部或左侧导航栏、温度双列或纵向对齐、监控接口和登录壁纸&lt;br/&gt;3. 解除对 bootstrap 主题的依赖，修复不少宽带环境 IPv6 读不到以及 OpenWrt 25.12 系统日志 404 的问题&lt;br/&gt;4. 内存和存储统一成已用/总计，流量图高位速率留白和温度对齐也按群友建议反复微调到位了&lt;br/&gt;&lt;br/&gt;已经装过 v1.0.0 的直接跑一遍一键脚本就能无损升级，欢迎体验～&lt;br/&gt;&lt;br/&gt;项目地址：https://github.com/huladabang/luci-theme-maofan&lt;br/&gt;&lt;br/&gt;#OpenWrt #ImmortalWrt #路由器 #家庭网络 #开源项目&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYtFzqBaAAAqyt1.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYtF-I_a8AA9fXD.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYtGI03bsAAzi1k.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYtGeHGa0AAY0iT.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2128874982013079974</guid>
+      <pubDate>Fri, 04 Dec 2026 15:32:02 +0000</pubDate>
+    </item>
     <item>
       <title>家里的 HP 800 G4 DM 出问题了，一直重启，感觉像是电压不稳，交给 Gemini 4 Neon 分</title>
       <link>https://x.com/geekbb/status/2128826289692008839</link>
@@ -198,14 +210,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/lluiseriksson/status/2127850067088269428"&gt;@lluiseriksson&lt;/a&gt;&lt;/p&gt;&lt;p&gt;刚刚在发射前获得了 Gemini 4 Helium 的使用权！现在针对 Hydrogen 和 Neon 运行一些速度和编码/精益 4 基准测试——线程中的第一印象。&lt;br/&gt;&lt;br/&gt;还无法手动选择 Gemini 4 Helium，但系统会自动路由到它来评估我最新的数学论文！&lt;/p&gt;&lt;p&gt;Just got access to Gemini 4 Helium before launch! Running a few speed and coding/Lean 4 benchmarks against Hydrogen and Neon right now—first impressions in the thread.&lt;br/&gt;&lt;br/&gt;Can’t select Gemini 4 Helium manually yet, but the system automatically routed to it to evaluate my latest math paper!&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYej8ydW8AA0KzQ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2128071062277787766</guid>
       <pubDate>Wed, 02 Dec 2026 10:17:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>我们这个时代的偶像：沃伦巴菲特、查理芒格、马斯克、乔布斯、黄仁勋……</title>
-      <link>https://x.com/geekbb/status/2128043008188948741</link>
-      <description>&lt;p&gt;我们这个时代的偶像：沃伦巴菲特、查理芒格、马斯克、乔布斯、黄仁勋……&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;我们这个时代的偶像：沃伦巴菲特、查理芒格、马斯克、乔布斯、黄仁勋……&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2128043008188948741</guid>
-      <pubDate>Wed, 02 Dec 2026 08:26:04 +0000</pubDate>
     </item>
   </channel>
 </rss>

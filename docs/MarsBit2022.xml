@@ -6,7 +6,15 @@
     <description>Posts from x.com/MarsBit2022</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 04 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 16:00:00 +0000</lastBuildDate>
+    <item>
+      <title>「12.3」后量子吹哨日：BTC 重挫 13%，一图速览各方观点 八家科技巨头联署呼吁加速后</title>
+      <link>https://x.com/MarsBit2022/status/2128882018176082125</link>
+      <description>&lt;p&gt;「12.3」后量子吹哨日：BTC 重挫 13%，一图速览各方观点&lt;br/&gt;&lt;br/&gt;八家科技巨头联署呼吁加速后量子密码迁移，引发市场剧烈震荡，比特币单日重挫13%，最低跌至50995美元，创28个月新低；各方观点聚焦于后量子密码迁移紧迫性及跨生态安全协作可能。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261203212309509214.html?lang=zh-CN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;「12.3」后量子吹哨日：BTC 重挫 13%，一图速览各方观点&lt;br/&gt;&lt;br/&gt;八家科技巨头联署呼吁加速后量子密码迁移，引发市场剧烈震荡，比特币单日重挫13%，最低跌至50995美元，创28个月新低；各方观点聚焦于后量子密码迁移紧迫性及跨生态安全协作可能。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261203212309509214.html?lang=zh-CN&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2128882018176082125</guid>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>比特币跌穿 51,000 美元后，业界大佬对后市怎么看？ 比特币跌破51,000美元引发市场剧</title>
       <link>https://x.com/MarsBit2022/status/2128821620081041423</link>
@@ -158,14 +166,6 @@
       <content:encoded>&lt;p&gt;刚刚，Meta爆改升级Scaling Law&lt;br/&gt;&lt;br/&gt;Meta FAIR团队提出《Universal Scaling Law》，突破传统缩放定律仅预测训练终点的局限，首次实现对大模型整个训练过程（Loss、下游指标、参数范数等）的高精度预测，误差低至0.16%–0.34%，覆盖文本、多模态及超大规模（2.8万亿参数）模型，标志着大模型训练从经验试错迈向可预测的精密工程。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261201201912093600.html?lang=zh-CN&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/MarsBit2022/status/2128398833399001303</guid>
       <pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>⚡Dragonfly合伙人：国家安全局通告被过度解读，提前准备应对为正确做法 12 月 3 日，</title>
-      <link>https://x.com/MarsBit2022/status/2128392930666873251</link>
-      <description>&lt;p&gt;⚡Dragonfly合伙人：国家安全局通告被过度解读，提前准备应对为正确做法&lt;br/&gt;&lt;br/&gt;12 月 3 日，Dragonfly 管理合伙人 Haseeb Qureshi 在社交媒体上发文，呼吁加密社区冷静看待「NSA 敦促加速向后量子密码（PQC）迁移」一事。 今日早些时候，美国国家安全局（NSA）发布公告，敦促国家安全系统（NSS）的所有者、运营商及供应商立即加速向后量子密码（PQC）迁移。NSA 警告称，延迟升级不仅会使敏感信息面临风险，还可能增加改造成本并干扰关键任务系统运行。 Haseeb 表示，解读成「256 位 ECC 密钥已被攻破」纯属离谱的跳跃。256 位 ECC 从来就没被 NSA 批准过，这才是它不在列表里的原因。NSA 十多年前就一直推荐 384 位 ECC 密钥。从这份通告中根本读不出任何信号。 如果真有针对 256 位密钥的攻击，那 384 位凭什么还安然无恙？尤其是面对「先收集、后解密」这种攻击。如果 256 位能被攻破，384 位可能下周就倒。 NSA 实际在说的是——数学前沿正在快速推进，所以现在就加强防御，迁移到 PQC（抗量子密码）。无论如何这都是正确的选择。但恐慌对谁都没帮助。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;⚡Dragonfly合伙人：国家安全局通告被过度解读，提前准备应对为正确做法&lt;br/&gt;&lt;br/&gt;12 月 3 日，Dragonfly 管理合伙人 Haseeb Qureshi 在社交媒体上发文，呼吁加密社区冷静看待「NSA 敦促加速向后量子密码（PQC）迁移」一事。 今日早些时候，美国国家安全局（NSA）发布公告，敦促国家安全系统（NSS）的所有者、运营商及供应商立即加速向后量子密码（PQC）迁移。NSA 警告称，延迟升级不仅会使敏感信息面临风险，还可能增加改造成本并干扰关键任务系统运行。 Haseeb 表示，解读成「256 位 ECC 密钥已被攻破」纯属离谱的跳跃。256 位 ECC 从来就没被 NSA 批准过，这才是它不在列表里的原因。NSA 十多年前就一直推荐 384 位 ECC 密钥。从这份通告中根本读不出任何信号。 如果真有针对 256 位密钥的攻击，那 384 位凭什么还安然无恙？尤其是面对「先收集、后解密」这种攻击。如果 256 位能被攻破，384 位可能下周就倒。 NSA 实际在说的是——数学前沿正在快速推进，所以现在就加强防御，迁移到 PQC（抗量子密码）。无论如何这都是正确的选择。但恐慌对谁都没帮助。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2128392930666873251</guid>
-      <pubDate>Thu, 03 Dec 2026 07:36:32 +0000</pubDate>
     </item>
   </channel>
 </rss>
