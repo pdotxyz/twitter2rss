@@ -6,7 +6,15 @@
     <description>Posts from x.com/MarsBit2022</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 04 Dec 2026 16:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 20:00:00 +0000</lastBuildDate>
+    <item>
+      <title>BTC创下FTX崩盘以来单日最大跌幅，远古巨鲸集体逃亡 受美国八家科技公司联合呼吁加速</title>
+      <link>https://x.com/MarsBit2022/status/2128942416287932826</link>
+      <description>&lt;p&gt;BTC创下FTX崩盘以来单日最大跌幅，远古巨鲸集体逃亡&lt;br/&gt;&lt;br/&gt;受美国八家科技公司联合呼吁加速采用后量子密码学影响，BTC单日暴跌超13%，创FTX崩盘以来最大跌幅；远古比特币巨鲸地址（2009–2010年）集体异动，转移数万枚BTC，主因或为防御性迁移以规避量子计算对暴露公钥地址的潜在威胁；同期ZEC、STRK等抗量子叙事代币逆势大涨。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261204111209508741.html?lang=zh-CN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;BTC创下FTX崩盘以来单日最大跌幅，远古巨鲸集体逃亡&lt;br/&gt;&lt;br/&gt;受美国八家科技公司联合呼吁加速采用后量子密码学影响，BTC单日暴跌超13%，创FTX崩盘以来最大跌幅；远古比特币巨鲸地址（2009–2010年）集体异动，转移数万枚BTC，主因或为防御性迁移以规避量子计算对暴露公钥地址的潜在威胁；同期ZEC、STRK等抗量子叙事代币逆势大涨。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261204111209508741.html?lang=zh-CN&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2128942416287932826</guid>
+      <pubDate>Fri, 04 Dec 2026 20:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>「12.3」后量子吹哨日：BTC 重挫 13%，一图速览各方观点 八家科技巨头联署呼吁加速后</title>
       <link>https://x.com/MarsBit2022/status/2128882018176082125</link>
@@ -158,14 +166,6 @@
       <content:encoded>&lt;p&gt;⚡伯克利教授发文痛批「量子威胁论」：将理论研究渲染成崩盘危机，市场应理性对待恐慌传播&lt;br/&gt;&lt;br/&gt;12 月 3 日，近几日，「AI 算力将破解 RSA 加密」、「量子计算将冲击比特币与全球互联网安全体系」的传言在加密社区持续发酵，引发市场 FUD。传闻源于理论计算机科学家 Scott Aaronson 此前暗示 AI 实验室掌握密码学领域「重磅成果」，随后 X 平台出现「某 AI 公司破解 2048 位 RSA」的说法，部分媒体及马斯克等人进一步转发，令量子威胁一度成为加密市场热议话题。 对此，UC 伯克利大学电子工程与计算机科学教授 Ben Recht 专门发布题为《Cryptopocalypse》的文章，批评这轮讨论是「围绕 AI 公司破解加密技术的不负责任谣言传播」。他认为，AI 公司、加密货币从业者、末日论者和部分理论计算机科学家，共同将一项工程上没有现实攻击能力的理论研究，渲染成了加密体系即将崩溃的危机。 Recht 指出，Anthropic 随后公布的所谓「重磅成果」，实质上是一项针对特定候选后量子密码方案的理论量子算法。该算法属于「galactic quasipolynomial-time」范畴，意味着其所需计算资源大到超过宇宙中原子数量级，同时还依赖可实际运行的大型量子计算机。Recht 强调，该结果没有破解 RSA，也不意味着比特币、银行账户或现有互联网加密系统已遭到现实威胁。 文章还回顾了 Peter Shor 在 1994 年提出的量子算法：理论上，足够强大的量子计算机能够高效解决大整数分解和离散对数问题，从而威胁 RSA 等公钥密码体系。但 Recht 认为，32 年过去后，实用量子计算机仍远未出现，现有设备也没有展示出对现实密码系统构成威胁的能力。因此，他反对将一篇理论密码学论文直接外推为「加密末日」。 Recht 还将批评重点指向 Anthropic 的传播方式。他称，Anthropic 员工此前曾在 MIT 一场会议上向密码学家及加密圈人士预告相关「爆炸性」结果，却没有立即公开论文，客观上为市场传言留下了发酵空间。在他看来，这种做法与公司长期强调的安全和风险治理形象存在冲突，也反映出其沟通策略失当。 文章最后以强烈措辞总结称，真正值得警惕的并非这几篇密码学理论论文本身，而是 AI 公司利用「神秘重磅成果」叙事、市场与社交媒体迅速放大、再由加密市场承接恐慌的传播机制。&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/MarsBit2022/status/2128421210208051352</guid>
       <pubDate>Thu, 03 Dec 2026 09:28:55 +0000</pubDate>
-    </item>
-    <item>
-      <title>刚刚，Meta爆改升级Scaling Law Meta FAIR团队提出《Universal Scaling Law》，突破传</title>
-      <link>https://x.com/MarsBit2022/status/2128398833399001303</link>
-      <description>&lt;p&gt;刚刚，Meta爆改升级Scaling Law&lt;br/&gt;&lt;br/&gt;Meta FAIR团队提出《Universal Scaling Law》，突破传统缩放定律仅预测训练终点的局限，首次实现对大模型整个训练过程（Loss、下游指标、参数范数等）的高精度预测，误差低至0.16%–0.34%，覆盖文本、多模态及超大规模（2.8万亿参数）模型，标志着大模型训练从经验试错迈向可预测的精密工程。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261201201912093600.html?lang=zh-CN&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;刚刚，Meta爆改升级Scaling Law&lt;br/&gt;&lt;br/&gt;Meta FAIR团队提出《Universal Scaling Law》，突破传统缩放定律仅预测训练终点的局限，首次实现对大模型整个训练过程（Loss、下游指标、参数范数等）的高精度预测，误差低至0.16%–0.34%，覆盖文本、多模态及超大规模（2.8万亿参数）模型，标志着大模型训练从经验试错迈向可预测的精密工程。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261201201912093600.html?lang=zh-CN&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2128398833399001303</guid>
-      <pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
