@@ -6,7 +6,15 @@
     <description>Posts from x.com/MarsBit2022</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 05 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 16:00:00 +0000</lastBuildDate>
+    <item>
+      <title>⽐特币死不了，但再也回不去辉煌了 文章分析比特币近期暴跌原因，指出AI技术进展引发</title>
+      <link>https://x.com/MarsBit2022/status/2129244406171775168</link>
+      <description>&lt;p&gt;⽐特币死不了，但再也回不去辉煌了&lt;br/&gt;&lt;br/&gt;文章分析比特币近期暴跌原因，指出AI技术进展引发市场对加密算法安全性的担忧，虽实际算法未被破解，但信心崩塌导致价格腰斩；核心论点是比特币不会归零，但因开发团队在AI时代反应迟缓、傲慢守旧、内耗严重，已无法重回12.6万美元历史高点，其辉煌时代终结。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261205141410200363.html?lang=zh-CN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;⽐特币死不了，但再也回不去辉煌了&lt;br/&gt;&lt;br/&gt;文章分析比特币近期暴跌原因，指出AI技术进展引发市场对加密算法安全性的担忧，虽实际算法未被破解，但信心崩塌导致价格腰斩；核心论点是比特币不会归零，但因开发团队在AI时代反应迟缓、傲慢守旧、内耗严重，已无法重回12.6万美元历史高点，其辉煌时代终结。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261205141410200363.html?lang=zh-CN&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2129244406171775168</guid>
+      <pubDate>Sat, 05 Dec 2026 16:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>社区争论焦点：中本聪的币，烧掉还是留着？ 比特币因远古地址异动与后量子签名升级预</title>
       <link>https://x.com/MarsBit2022/status/2129184007997080007</link>
@@ -158,14 +166,6 @@
       <content:encoded>&lt;p&gt;加密市场越来越像2019年了&lt;br/&gt;&lt;br/&gt;文章对比2019年与当前数字资产市场环境，指出表面低迷下实际基础设施、DeFi规模、稳定币、代币化现实资产及机构采用已取得实质性进展；同时以WLFI信贷危机为例，揭示行业在抵押品估值、错向风险等传统金融问题上的重复失误，并强调区块链提升透明度的价值不等于替代专业风控；最后通过欧洲央行接纳链上证券为抵押品，凸显技术正从概念验证迈向主流金融融合。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261203114023154156.html?lang=zh-CN&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/MarsBit2022/status/2128580028447485990</guid>
       <pubDate>Thu, 03 Dec 2026 20:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>八大科技巨头联合声明，密码学天塌了？BTC先跌5% 八大科技巨头联合支持美国政府加速向</title>
-      <link>https://x.com/MarsBit2022/status/2128519629689815143</link>
-      <description>&lt;p&gt;八大科技巨头联合声明，密码学天塌了？BTC先跌5%&lt;br/&gt;&lt;br/&gt;八大科技巨头联合支持美国政府加速向NIST后量子密码（PQC）标准迁移，响应AI公司在格密码学领域的理论进展；尽管引发加密市场短期恐慌性抛售，但专家一致强调该进展不构成对现有比特币等区块链椭圆曲线签名体系的即时威胁，核心影响是推动长期密码基础设施升级而非颠覆当前安全模型。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261203144038285275.html?lang=zh-CN&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;八大科技巨头联合声明，密码学天塌了？BTC先跌5%&lt;br/&gt;&lt;br/&gt;八大科技巨头联合支持美国政府加速向NIST后量子密码（PQC）标准迁移，响应AI公司在格密码学领域的理论进展；尽管引发加密市场短期恐慌性抛售，但专家一致强调该进展不构成对现有比特币等区块链椭圆曲线签名体系的即时威胁，核心影响是推动长期密码基础设施升级而非颠覆当前安全模型。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261203144038285275.html?lang=zh-CN&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2128519629689815143</guid>
-      <pubDate>Thu, 03 Dec 2026 16:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 05 Dec 2026 07:51:41 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 15:30:24 +0000</lastBuildDate>
+    <item>
+      <title>Windows 10/11 电脑也能用自带的 Intel、MediaTek 或 Realtek 无线网卡原生收发 AirDr</title>
+      <link>https://x.com/geekbb/status/2129236957134045547</link>
+      <description>&lt;p&gt;Windows 10/11 电脑也能用自带的 Intel、MediaTek 或 Realtek 无线网卡原生收发 AirDrop。&lt;br/&gt;&lt;br/&gt;Intel AX201 实测双向 53 MB/s，单卡并发兼顾 AirDrop 与 Wi-Fi 上网，打通苹果、安卓互传、Quick Share、华为分享与 LocalSend 五套协议。&lt;br/&gt;&lt;br/&gt;https://github.com/zheznanohana/nekodrop&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYyRjqTbYAAjUJP.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Windows 10/11 电脑也能用自带的 Intel、MediaTek 或 Realtek 无线网卡原生收发 AirDrop。&lt;br/&gt;&lt;br/&gt;Intel AX201 实测双向 53 MB/s，单卡并发兼顾 AirDrop 与 Wi-Fi 上网，打通苹果、安卓互传、Quick Share、华为分享与 LocalSend 五套协议。&lt;br/&gt;&lt;br/&gt;https://github.com/zheznanohana/nekodrop&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYyRjqTbYAAjUJP.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2129236957134045547</guid>
+      <pubDate>Sat, 05 Dec 2026 15:30:24 +0000</pubDate>
+    </item>
     <item>
       <title>闲来无事，让 Gemini 4 Neon 在 PVE 里开了一台 256MB 的独立 Debian LXC 跑 Tailscal</title>
       <link>https://x.com/geekbb/status/2129121515799187802</link>
@@ -200,16 +210,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/NewsFromGoogle/status/2127632815038886123"&gt;@NewsFromGoogle&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@ush1c @Google 你好，Ushi，我们与负责设备退货的团队进行了核实，您是对的 - 我们的记录显示您于 2024 年 5 月 8 日退回了两台笔记本电脑。我们犯了一个错误，我们深表歉意。&lt;/p&gt;&lt;p&gt;@ush1c @Google Hi Ushi, we checked with the team that oversees equipment returns, and you&amp;#x27;re right — our records show you returned both your laptops on 5/08/2024. We made a mistake and we apologize.&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2128315043351867631</guid>
       <pubDate>Thu, 03 Dec 2026 02:27:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>好吧，Hermes 的审美真是一言难尽</title>
-      <link>https://x.com/geekbb/status/2128268293190582404</link>
-      <description>&lt;p&gt;好吧，Hermes 的审美真是一言难尽&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYkgrEtakAA77Ps.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;好吧，Hermes 的审美真是一言难尽&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYkgrEtakAA77Ps.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2128268293190582404</guid>
-      <pubDate>Wed, 02 Dec 2026 23:21:17 +0000</pubDate>
     </item>
   </channel>
 </rss>
