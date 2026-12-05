@@ -6,7 +6,17 @@
     <description>Posts from x.com/lidangzzz</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 05 Dec 2026 12:35:36 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 17:55:58 +0000</lastBuildDate>
+    <item>
+      <title>总结：有攻破某些常用算法的威胁，已经让大家做好所有防备了，没有其他威胁，也不再挖</title>
+      <link>https://x.com/lidangzzz/status/2129273590017360248</link>
+      <description>&lt;p&gt;总结：有攻破某些常用算法的威胁，已经让大家做好所有防备了，没有其他威胁，也不再挖掘新威胁了&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/AnthropicAI/status/2129264898932899987"&gt;@AnthropicAI&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Anthropic 和 OpenAI 关于密码学最新进展的联合声明 https://www.anthropic.com/news/joint-statement-cryptography&lt;/p&gt;&lt;p&gt;Joint statement from Anthropic and OpenAI on recent advances in cryptography https://www.anthropic.com/news/joint-statement-cryptography&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;总结：有攻破某些常用算法的威胁，已经让大家做好所有防备了，没有其他威胁，也不再挖掘新威胁了&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/AnthropicAI/status/2129264898932899987"&gt;@AnthropicAI&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Anthropic 和 OpenAI 关于密码学最新进展的联合声明 https://www.anthropic.com/news/joint-statement-cryptography&lt;/p&gt;&lt;p&gt;Joint statement from Anthropic and OpenAI on recent advances in cryptography https://www.anthropic.com/news/joint-statement-cryptography&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2129273590017360248</guid>
+      <pubDate>Sat, 05 Dec 2026 17:55:58 +0000</pubDate>
+    </item>
     <item>
       <title>好奇你们的twitter上的收入到底有多少？评论区来说一说（反正我是0，别问，问就是0）</title>
       <link>https://x.com/lidangzzz/status/2129192965645947177</link>
@@ -180,14 +190,6 @@
       <content:encoded>&lt;p&gt;陈全国能否挺过这一关？&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/lidangzzz/status/2128940428716380331</guid>
       <pubDate>Fri, 04 Dec 2026 19:52:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>解答世间万物（不要用蓝牙耳机） https://x.com/i/spaces/1VNXPABRpRnAJl</title>
-      <link>https://x.com/lidangzzz/status/2128895934247670255</link>
-      <description>&lt;p&gt;解答世间万物（不要用蓝牙耳机） https://x.com/i/spaces/1VNXPABRpRnAJl&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;解答世间万物（不要用蓝牙耳机） https://x.com/i/spaces/1VNXPABRpRnAJl&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2128895934247670255</guid>
-      <pubDate>Fri, 04 Dec 2026 16:55:18 +0000</pubDate>
     </item>
   </channel>
 </rss>
