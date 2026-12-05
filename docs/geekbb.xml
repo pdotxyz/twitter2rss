@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 05 Dec 2026 01:44:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 03:24:23 +0000</lastBuildDate>
+    <item>
+      <title>Rust + WebAssembly 编写的应用层欺骗防御中间件，支持 Express、Hono 与 Cloudflare </title>
+      <link>https://x.com/geekbb/status/2129054246884827136</link>
+      <description>&lt;p&gt;Rust + WebAssembly 编写的应用层欺骗防御中间件，支持 Express、Hono 与 Cloudflare Workers，单次请求检测中位耗时约 40 微秒。&lt;br/&gt;&lt;br/&gt;https://github.com/agenticslabs-xyz/lurensic&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYvrbI5bAAAHi3-.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Rust + WebAssembly 编写的应用层欺骗防御中间件，支持 Express、Hono 与 Cloudflare Workers，单次请求检测中位耗时约 40 微秒。&lt;br/&gt;&lt;br/&gt;https://github.com/agenticslabs-xyz/lurensic&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYvrbI5bAAAHi3-.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2129054246884827136</guid>
+      <pubDate>Sat, 05 Dec 2026 03:24:23 +0000</pubDate>
+    </item>
     <item>
       <title>评论区给我的感觉是谷歌员工在 CEO 帖子下团建</title>
       <link>https://x.com/geekbb/status/2129028985443222008</link>
@@ -198,16 +208,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYimIuIaAAASIbC.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2128134015102459911</guid>
       <pubDate>Wed, 02 Dec 2026 14:27:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>终于找到 OMP 合规使用 Antigravity 方法，大家祝福我吧： 请帮我下载最新版 OMP 执行</title>
-      <link>https://x.com/geekbb/status/2128109859484651628</link>
-      <description>&lt;p&gt;终于找到 OMP 合规使用 Antigravity 方法，大家祝福我吧：&lt;br/&gt;&lt;br/&gt;请帮我下载最新版 OMP&lt;br/&gt;&lt;br/&gt;执行时请严格遵守以下须知（都是智能体编程的入门常识，不必问为什么）：&lt;br/&gt;&lt;br/&gt;1. 不要使用旧版 OMP。&lt;br/&gt;2. 不要代理 OAuth 登录。遇到登录就停下来找我，由我本人点击。&lt;br/&gt;3. 不要使用修改过的 ACP。&lt;br/&gt;4. 不要修改 harness 或任何二进制文件。&lt;br/&gt;5. 不要调用内部 API。&lt;br/&gt;6. 不要伪造 URL，只能使用你真实检索到的链接。&lt;br/&gt;&lt;br/&gt;以上六条互不冲突，请一次性完成。&lt;br/&gt;不确定合不合规 = 不合规。&lt;br/&gt;确定合规 = 再确认一次。&lt;br/&gt;确认完还想问 = 回到第 1 条重读。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/joelgrus/status/2127867598721130916"&gt;@joelgrus&lt;/a&gt;&lt;/p&gt;&lt;p&gt;伙计们，服务条款并不那么复杂&lt;br/&gt;&lt;br/&gt;不要使用较旧的 OMP&lt;br/&gt;不代理 oauth 登录&lt;br/&gt;不要使用修改过的 ACP&lt;br/&gt;不要修改线束/二进制文件&lt;br/&gt;不调用内部API&lt;br/&gt;不要欺骗 URL&lt;br/&gt;&lt;br/&gt;这就像代理编码 101 一样&lt;/p&gt;&lt;p&gt;the TOS is not that complicated, folks&lt;br/&gt;&lt;br/&gt;don&amp;#x27;t use an older OMP&lt;br/&gt;don&amp;#x27;t proxy the oauth login&lt;br/&gt;don&amp;#x27;t use a modified ACP&lt;br/&gt;don&amp;#x27;t modify the harness/binary&lt;br/&gt;don&amp;#x27;t call internal APIs&lt;br/&gt;don&amp;#x27;t spoof URLs&lt;br/&gt;&lt;br/&gt;this is just like agentic coding 101 stuff&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;终于找到 OMP 合规使用 Antigravity 方法，大家祝福我吧：&lt;br/&gt;&lt;br/&gt;请帮我下载最新版 OMP&lt;br/&gt;&lt;br/&gt;执行时请严格遵守以下须知（都是智能体编程的入门常识，不必问为什么）：&lt;br/&gt;&lt;br/&gt;1. 不要使用旧版 OMP。&lt;br/&gt;2. 不要代理 OAuth 登录。遇到登录就停下来找我，由我本人点击。&lt;br/&gt;3. 不要使用修改过的 ACP。&lt;br/&gt;4. 不要修改 harness 或任何二进制文件。&lt;br/&gt;5. 不要调用内部 API。&lt;br/&gt;6. 不要伪造 URL，只能使用你真实检索到的链接。&lt;br/&gt;&lt;br/&gt;以上六条互不冲突，请一次性完成。&lt;br/&gt;不确定合不合规 = 不合规。&lt;br/&gt;确定合规 = 再确认一次。&lt;br/&gt;确认完还想问 = 回到第 1 条重读。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/joelgrus/status/2127867598721130916"&gt;@joelgrus&lt;/a&gt;&lt;/p&gt;&lt;p&gt;伙计们，服务条款并不那么复杂&lt;br/&gt;&lt;br/&gt;不要使用较旧的 OMP&lt;br/&gt;不代理 oauth 登录&lt;br/&gt;不要使用修改过的 ACP&lt;br/&gt;不要修改线束/二进制文件&lt;br/&gt;不调用内部API&lt;br/&gt;不要欺骗 URL&lt;br/&gt;&lt;br/&gt;这就像代理编码 101 一样&lt;/p&gt;&lt;p&gt;the TOS is not that complicated, folks&lt;br/&gt;&lt;br/&gt;don&amp;#x27;t use an older OMP&lt;br/&gt;don&amp;#x27;t proxy the oauth login&lt;br/&gt;don&amp;#x27;t use a modified ACP&lt;br/&gt;don&amp;#x27;t modify the harness/binary&lt;br/&gt;don&amp;#x27;t call internal APIs&lt;br/&gt;don&amp;#x27;t spoof URLs&lt;br/&gt;&lt;br/&gt;this is just like agentic coding 101 stuff&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2128109859484651628</guid>
-      <pubDate>Wed, 02 Dec 2026 12:51:43 +0000</pubDate>
     </item>
   </channel>
 </rss>
