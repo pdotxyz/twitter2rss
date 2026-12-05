@@ -6,7 +6,15 @@
     <description>Posts from x.com/MarsBit2022</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 04 Dec 2026 20:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>伯恩斯坦研报解读：量子焦虑未破比特币周期，2027 年仍看 15万美元 伯恩斯坦研报指出</title>
+      <link>https://x.com/MarsBit2022/status/2129002814034895061</link>
+      <description>&lt;p&gt;伯恩斯坦研报解读：量子焦虑未破比特币周期，2027 年仍看 15万美元&lt;br/&gt;&lt;br/&gt;伯恩斯坦研报指出，当前量子计算尚无法攻破比特币ECDSA签名，但后量子密码迁移已成紧迫任务；比特币四年减半周期依然有效，2026年回调主因ETF资金流出与监管及技术恐慌，预计2027年价格升至15万美元；维持Strategy（http://MSTR.US）‘跑赢大盘’评级及350美元目标价。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261204125708541992.html?lang=zh-CN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;伯恩斯坦研报解读：量子焦虑未破比特币周期，2027 年仍看 15万美元&lt;br/&gt;&lt;br/&gt;伯恩斯坦研报指出，当前量子计算尚无法攻破比特币ECDSA签名，但后量子密码迁移已成紧迫任务；比特币四年减半周期依然有效，2026年回调主因ETF资金流出与监管及技术恐慌，预计2027年价格升至15万美元；维持Strategy（http://MSTR.US）‘跑赢大盘’评级及350美元目标价。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261204125708541992.html?lang=zh-CN&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2129002814034895061</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>BTC创下FTX崩盘以来单日最大跌幅，远古巨鲸集体逃亡 受美国八家科技公司联合呼吁加速</title>
       <link>https://x.com/MarsBit2022/status/2128942416287932826</link>
@@ -158,14 +166,6 @@
       <content:encoded>&lt;p&gt;⚡前ARK Invest加密业务负责人：区块链若能率先加固，AI威胁或会倒逼传统金融世界全面迁移到区块链上&lt;br/&gt;&lt;br/&gt;12 月 3 日，前 ARK Invest 加密业务负责人 Chris Burniske 发文指出，面对即将到来的安全与技术转型（即近期备受关注的 AI 漏洞挖掘与后量子密码学挑战），传统金融（TradFi）历史遗留的「补丁式」代码体系将比具前瞻性的区块链网络面临更大困难；他认为，若区块链能率先完成安全加固，这些 AI 带来的安全威胁最终可能迫使整个金融世界全面转向区块链基础设施。&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/MarsBit2022/status/2128426578933915856</guid>
       <pubDate>Thu, 03 Dec 2026 09:50:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>⚡伯克利教授发文痛批「量子威胁论」：将理论研究渲染成崩盘危机，市场应理性对待恐慌</title>
-      <link>https://x.com/MarsBit2022/status/2128421210208051352</link>
-      <description>&lt;p&gt;⚡伯克利教授发文痛批「量子威胁论」：将理论研究渲染成崩盘危机，市场应理性对待恐慌传播&lt;br/&gt;&lt;br/&gt;12 月 3 日，近几日，「AI 算力将破解 RSA 加密」、「量子计算将冲击比特币与全球互联网安全体系」的传言在加密社区持续发酵，引发市场 FUD。传闻源于理论计算机科学家 Scott Aaronson 此前暗示 AI 实验室掌握密码学领域「重磅成果」，随后 X 平台出现「某 AI 公司破解 2048 位 RSA」的说法，部分媒体及马斯克等人进一步转发，令量子威胁一度成为加密市场热议话题。 对此，UC 伯克利大学电子工程与计算机科学教授 Ben Recht 专门发布题为《Cryptopocalypse》的文章，批评这轮讨论是「围绕 AI 公司破解加密技术的不负责任谣言传播」。他认为，AI 公司、加密货币从业者、末日论者和部分理论计算机科学家，共同将一项工程上没有现实攻击能力的理论研究，渲染成了加密体系即将崩溃的危机。 Recht 指出，Anthropic 随后公布的所谓「重磅成果」，实质上是一项针对特定候选后量子密码方案的理论量子算法。该算法属于「galactic quasipolynomial-time」范畴，意味着其所需计算资源大到超过宇宙中原子数量级，同时还依赖可实际运行的大型量子计算机。Recht 强调，该结果没有破解 RSA，也不意味着比特币、银行账户或现有互联网加密系统已遭到现实威胁。 文章还回顾了 Peter Shor 在 1994 年提出的量子算法：理论上，足够强大的量子计算机能够高效解决大整数分解和离散对数问题，从而威胁 RSA 等公钥密码体系。但 Recht 认为，32 年过去后，实用量子计算机仍远未出现，现有设备也没有展示出对现实密码系统构成威胁的能力。因此，他反对将一篇理论密码学论文直接外推为「加密末日」。 Recht 还将批评重点指向 Anthropic 的传播方式。他称，Anthropic 员工此前曾在 MIT 一场会议上向密码学家及加密圈人士预告相关「爆炸性」结果，却没有立即公开论文，客观上为市场传言留下了发酵空间。在他看来，这种做法与公司长期强调的安全和风险治理形象存在冲突，也反映出其沟通策略失当。 文章最后以强烈措辞总结称，真正值得警惕的并非这几篇密码学理论论文本身，而是 AI 公司利用「神秘重磅成果」叙事、市场与社交媒体迅速放大、再由加密市场承接恐慌的传播机制。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;⚡伯克利教授发文痛批「量子威胁论」：将理论研究渲染成崩盘危机，市场应理性对待恐慌传播&lt;br/&gt;&lt;br/&gt;12 月 3 日，近几日，「AI 算力将破解 RSA 加密」、「量子计算将冲击比特币与全球互联网安全体系」的传言在加密社区持续发酵，引发市场 FUD。传闻源于理论计算机科学家 Scott Aaronson 此前暗示 AI 实验室掌握密码学领域「重磅成果」，随后 X 平台出现「某 AI 公司破解 2048 位 RSA」的说法，部分媒体及马斯克等人进一步转发，令量子威胁一度成为加密市场热议话题。 对此，UC 伯克利大学电子工程与计算机科学教授 Ben Recht 专门发布题为《Cryptopocalypse》的文章，批评这轮讨论是「围绕 AI 公司破解加密技术的不负责任谣言传播」。他认为，AI 公司、加密货币从业者、末日论者和部分理论计算机科学家，共同将一项工程上没有现实攻击能力的理论研究，渲染成了加密体系即将崩溃的危机。 Recht 指出，Anthropic 随后公布的所谓「重磅成果」，实质上是一项针对特定候选后量子密码方案的理论量子算法。该算法属于「galactic quasipolynomial-time」范畴，意味着其所需计算资源大到超过宇宙中原子数量级，同时还依赖可实际运行的大型量子计算机。Recht 强调，该结果没有破解 RSA，也不意味着比特币、银行账户或现有互联网加密系统已遭到现实威胁。 文章还回顾了 Peter Shor 在 1994 年提出的量子算法：理论上，足够强大的量子计算机能够高效解决大整数分解和离散对数问题，从而威胁 RSA 等公钥密码体系。但 Recht 认为，32 年过去后，实用量子计算机仍远未出现，现有设备也没有展示出对现实密码系统构成威胁的能力。因此，他反对将一篇理论密码学论文直接外推为「加密末日」。 Recht 还将批评重点指向 Anthropic 的传播方式。他称，Anthropic 员工此前曾在 MIT 一场会议上向密码学家及加密圈人士预告相关「爆炸性」结果，却没有立即公开论文，客观上为市场传言留下了发酵空间。在他看来，这种做法与公司长期强调的安全和风险治理形象存在冲突，也反映出其沟通策略失当。 文章最后以强烈措辞总结称，真正值得警惕的并非这几篇密码学理论论文本身，而是 AI 公司利用「神秘重磅成果」叙事、市场与社交媒体迅速放大、再由加密市场承接恐慌的传播机制。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2128421210208051352</guid>
-      <pubDate>Thu, 03 Dec 2026 09:28:55 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -6,7 +6,25 @@
     <description>Posts from x.com/dharmatrade</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 03 Dec 2026 07:28:12 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 22:37:40 +0000</lastBuildDate>
+    <item>
+      <title>使用精益解决简单的大学物理运动学练习。 我正在使用 Equarium，一个用于求解方程组的</title>
+      <link>https://x.com/dharmatrade/status/2128981141000688121</link>
+      <description>&lt;p&gt;使用精益解决简单的大学物理运动学练习。&lt;br/&gt;&lt;br/&gt;我正在使用 Equarium，一个用于求解方程组的库。&lt;br/&gt;&lt;br/&gt;Equarium 建立在 SymLean 之上，SymLean 是@Robertljg 的 Lean 计算机代数库&lt;/p&gt;&lt;p&gt;Solving a simple college physics kinematics exercise with Lean.&lt;br/&gt;&lt;br/&gt;I&amp;#x27;m using Equarium, a library for solving systems of equations.&lt;br/&gt;&lt;br/&gt;Equarium is built on SymLean, a computer algebra library for Lean by @Robertljg&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2128979378562592768/img/FqXt69fYZUuJ0-Gq.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;使用精益解决简单的大学物理运动学练习。&lt;br/&gt;&lt;br/&gt;我正在使用 Equarium，一个用于求解方程组的库。&lt;br/&gt;&lt;br/&gt;Equarium 建立在 SymLean 之上，SymLean 是@Robertljg 的 Lean 计算机代数库&lt;/p&gt;&lt;p&gt;Solving a simple college physics kinematics exercise with Lean.&lt;br/&gt;&lt;br/&gt;I&amp;#x27;m using Equarium, a library for solving systems of equations.&lt;br/&gt;&lt;br/&gt;Equarium is built on SymLean, a computer algebra library for Lean by @Robertljg&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2128979378562592768/img/FqXt69fYZUuJ0-Gq.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/dharmatrade/status/2128981141000688121</guid>
+      <pubDate>Fri, 04 Dec 2026 22:33:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>github 上的 equarium.lean： https://github.com/dharmatech/equarium.lean 符号精简</title>
+      <link>https://x.com/dharmatrade/status/2128982094491910358</link>
+      <description>&lt;p&gt;github 上的 equarium.lean：&lt;br/&gt;&lt;br/&gt;https://github.com/dharmatech/equarium.lean&lt;br/&gt;&lt;br/&gt;符号精简：&lt;br/&gt;&lt;br/&gt;https://github.com/lean-dojo/SymLean&lt;/p&gt;&lt;p&gt;equarium.lean on github:&lt;br/&gt;&lt;br/&gt;https://github.com/dharmatech/equarium.lean&lt;br/&gt;&lt;br/&gt;SymLean:&lt;br/&gt;&lt;br/&gt;https://github.com/lean-dojo/SymLean&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;github 上的 equarium.lean：&lt;br/&gt;&lt;br/&gt;https://github.com/dharmatech/equarium.lean&lt;br/&gt;&lt;br/&gt;符号精简：&lt;br/&gt;&lt;br/&gt;https://github.com/lean-dojo/SymLean&lt;/p&gt;&lt;p&gt;equarium.lean on github:&lt;br/&gt;&lt;br/&gt;https://github.com/dharmatech/equarium.lean&lt;br/&gt;&lt;br/&gt;SymLean:&lt;br/&gt;&lt;br/&gt;https://github.com/lean-dojo/SymLean&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/dharmatrade/status/2128982094491910358</guid>
+      <pubDate>Fri, 04 Dec 2026 22:37:40 +0000</pubDate>
+    </item>
     <item>
       <title>舍瓦纳 一种 Lisp Machine 风格的桌面，位于一个主机窗口内，完全用 Chez Scheme 编写</title>
       <link>https://x.com/dharmatrade/status/2117868308418769362</link>
@@ -210,22 +228,6 @@
       <content:encoded>&lt;p&gt;CC: @xah_lee&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/dharmatrade/status/2117869354620698632</guid>
       <pubDate>Wed, 04 Nov 2026 06:39:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>CC: @usereditable</title>
-      <link>https://x.com/dharmatrade/status/2117869283531497849</link>
-      <description>&lt;p&gt;CC: @usereditable&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;CC: @usereditable&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/dharmatrade/status/2117869283531497849</guid>
-      <pubDate>Wed, 04 Nov 2026 06:39:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>抄送：@ShriramKMurthi 来自在 Chez Scheme 中编写类似 Emacs 的人。</title>
-      <link>https://x.com/dharmatrade/status/2117869215856333042</link>
-      <description>&lt;p&gt;抄送：@ShriramKMurthi &lt;br/&gt;&lt;br/&gt;来自在 Chez Scheme 中编写类似 Emacs 的人。&lt;/p&gt;&lt;p&gt;CC: @ShriramKMurthi &lt;br/&gt;&lt;br/&gt;From the guy who wrote the Emacs-like in Chez Scheme.&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;抄送：@ShriramKMurthi &lt;br/&gt;&lt;br/&gt;来自在 Chez Scheme 中编写类似 Emacs 的人。&lt;/p&gt;&lt;p&gt;CC: @ShriramKMurthi &lt;br/&gt;&lt;br/&gt;From the guy who wrote the Emacs-like in Chez Scheme.&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/dharmatrade/status/2117869215856333042</guid>
-      <pubDate>Wed, 04 Nov 2026 06:39:03 +0000</pubDate>
     </item>
   </channel>
 </rss>

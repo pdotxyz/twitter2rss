@@ -6,7 +6,15 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 04 Dec 2026 15:32:02 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 15:42:24 +0000</lastBuildDate>
+    <item>
+      <title>RT: Tailscale v1.106 在 WireGuard 握手中添加了后量子密钥交换。当两台设备都使用 v1.10</title>
+      <link>https://x.com/Tailscale/status/2128877589162823685</link>
+      <description>&lt;p&gt;Tailscale v1.106 在 WireGuard 握手中添加了后量子密钥交换。当两台设备都使用 v1.106 或更高版本时，它们使用混合握手来帮助保护当前的流量免遭未来解密。&lt;br/&gt;&lt;br/&gt;它的工作原理如下：&lt;br/&gt;&lt;br/&gt;https://buff.ly/IyonPV0&lt;/p&gt;&lt;p&gt;Tailscale v1.106 adds post-quantum key exchange to WireGuard handshakes. When both devices are on v1.106 or later, they use a hybrid handshake to help protect today’s traffic from future decryption.&lt;br/&gt;&lt;br/&gt;Here’s how it works:&lt;br/&gt;&lt;br/&gt;https://buff.ly/IyonPV0&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Tailscale v1.106 在 WireGuard 握手中添加了后量子密钥交换。当两台设备都使用 v1.106 或更高版本时，它们使用混合握手来帮助保护当前的流量免遭未来解密。&lt;br/&gt;&lt;br/&gt;它的工作原理如下：&lt;br/&gt;&lt;br/&gt;https://buff.ly/IyonPV0&lt;/p&gt;&lt;p&gt;Tailscale v1.106 adds post-quantum key exchange to WireGuard handshakes. When both devices are on v1.106 or later, they use a hybrid handshake to help protect today’s traffic from future decryption.&lt;br/&gt;&lt;br/&gt;Here’s how it works:&lt;br/&gt;&lt;br/&gt;https://buff.ly/IyonPV0&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/Tailscale/status/2128877589162823685</guid>
+      <pubDate>Fri, 04 Dec 2026 15:42:24 +0000</pubDate>
+    </item>
     <item>
       <title>真好看，是我喜欢的那种简洁，我的 OpenWrt 主题又要换了🤭</title>
       <link>https://x.com/geekbb/status/2128874982013079974</link>
@@ -200,16 +208,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2128087302329229312/img/OWhv-tjZq_G_XL_b.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2128088106591289417</guid>
       <pubDate>Wed, 02 Dec 2026 11:25:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>估计 Gemini 4 Helium 只有 27B 😅</title>
-      <link>https://x.com/geekbb/status/2128071062277787766</link>
-      <description>&lt;p&gt;估计 Gemini 4 Helium 只有 27B 😅&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/lluiseriksson/status/2127850067088269428"&gt;@lluiseriksson&lt;/a&gt;&lt;/p&gt;&lt;p&gt;刚刚在发射前获得了 Gemini 4 Helium 的使用权！现在针对 Hydrogen 和 Neon 运行一些速度和编码/精益 4 基准测试——线程中的第一印象。&lt;br/&gt;&lt;br/&gt;还无法手动选择 Gemini 4 Helium，但系统会自动路由到它来评估我最新的数学论文！&lt;/p&gt;&lt;p&gt;Just got access to Gemini 4 Helium before launch! Running a few speed and coding/Lean 4 benchmarks against Hydrogen and Neon right now—first impressions in the thread.&lt;br/&gt;&lt;br/&gt;Can’t select Gemini 4 Helium manually yet, but the system automatically routed to it to evaluate my latest math paper!&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYej8ydW8AA0KzQ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;估计 Gemini 4 Helium 只有 27B 😅&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/lluiseriksson/status/2127850067088269428"&gt;@lluiseriksson&lt;/a&gt;&lt;/p&gt;&lt;p&gt;刚刚在发射前获得了 Gemini 4 Helium 的使用权！现在针对 Hydrogen 和 Neon 运行一些速度和编码/精益 4 基准测试——线程中的第一印象。&lt;br/&gt;&lt;br/&gt;还无法手动选择 Gemini 4 Helium，但系统会自动路由到它来评估我最新的数学论文！&lt;/p&gt;&lt;p&gt;Just got access to Gemini 4 Helium before launch! Running a few speed and coding/Lean 4 benchmarks against Hydrogen and Neon right now—first impressions in the thread.&lt;br/&gt;&lt;br/&gt;Can’t select Gemini 4 Helium manually yet, but the system automatically routed to it to evaluate my latest math paper!&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYej8ydW8AA0KzQ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2128071062277787766</guid>
-      <pubDate>Wed, 02 Dec 2026 10:17:33 +0000</pubDate>
     </item>
   </channel>
 </rss>
