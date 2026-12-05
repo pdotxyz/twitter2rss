@@ -6,7 +6,15 @@
     <description>Posts from x.com/Handre</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 05 Dec 2026 19:28:36 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 20:28:07 +0000</lastBuildDate>
+    <item>
+      <title>我讨厌电影《星际穿越》。</title>
+      <link>https://x.com/Handre/status/2129311878216065067</link>
+      <description>&lt;p&gt;我讨厌电影《星际穿越》。&lt;/p&gt;&lt;p&gt;I hated the movie Interstellar.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;我讨厌电影《星际穿越》。&lt;/p&gt;&lt;p&gt;I hated the movie Interstellar.&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/Handre/status/2129311878216065067</guid>
+      <pubDate>Sat, 05 Dec 2026 20:28:07 +0000</pubDate>
+    </item>
     <item>
       <title>在线赌博已成为南非的一场国家危机。</title>
       <link>https://x.com/Handre/status/2129296903326122141</link>
@@ -190,16 +198,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HS_dYkiXIAAOdpk.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/Handre/status/2103158015293800877</guid>
       <pubDate>Thu, 24 Sep 2026 16:22:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>长期以来，男性在护理领域的代表性不足，现在是我们为了社会正义等而为此做点什么的时</title>
-      <link>https://x.com/Handre/status/2128749102242676955</link>
-      <description>&lt;p&gt;长期以来，男性在护理领域的代表性不足，现在是我们为了社会正义等而为此做点什么的时候了。&lt;br/&gt;&lt;br/&gt;这就是为什么今天我宣布成立盖洛德·福克男护士研究所。&lt;/p&gt;&lt;p&gt;Males are chronically underrepresented in nursing, and it&amp;#x27;s time we do something about it, for social justice and such.&lt;br/&gt;&lt;br/&gt;That is why today I am announcing the Gaylord Focker Institute for male nurses.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYrVuxQXsAAZqYx.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;长期以来，男性在护理领域的代表性不足，现在是我们为了社会正义等而为此做点什么的时候了。&lt;br/&gt;&lt;br/&gt;这就是为什么今天我宣布成立盖洛德·福克男护士研究所。&lt;/p&gt;&lt;p&gt;Males are chronically underrepresented in nursing, and it&amp;#x27;s time we do something about it, for social justice and such.&lt;br/&gt;&lt;br/&gt;That is why today I am announcing the Gaylord Focker Institute for male nurses.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYrVuxQXsAAZqYx.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/Handre/status/2128749102242676955</guid>
-      <pubDate>Fri, 04 Dec 2026 07:11:50 +0000</pubDate>
     </item>
   </channel>
 </rss>
