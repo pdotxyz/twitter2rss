@@ -6,7 +6,19 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 05 Dec 2026 03:24:23 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 05:11:12 +0000</lastBuildDate>
+    <item>
+      <title>Google Al 半个月的用量，如果没有 Google Al Pro 订阅，换算成纯 Gemini API Key 调</title>
+      <link>https://x.com/geekbb/status/2129081128934121667</link>
+      <description>&lt;p&gt;Google Al 半个月的用量，如果没有 Google Al Pro 订阅，换算成纯 Gemini API Key 调用计算的话，我一个月要花 1200！没有缓存的话一个月可能要花 5000 😅&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYwD5LMbcAAAwYL.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYwD6H-a4AAFcMp.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Google Al 半个月的用量，如果没有 Google Al Pro 订阅，换算成纯 Gemini API Key 调用计算的话，我一个月要花 1200！没有缓存的话一个月可能要花 5000 😅&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYwD5LMbcAAAwYL.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYwD6H-a4AAFcMp.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2129081128934121667</guid>
+      <pubDate>Sat, 05 Dec 2026 05:11:12 +0000</pubDate>
+    </item>
     <item>
       <title>Rust + WebAssembly 编写的应用层欺骗防御中间件，支持 Express、Hono 与 Cloudflare </title>
       <link>https://x.com/geekbb/status/2129054246884827136</link>
@@ -198,16 +210,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/jasontitus/status/2127879844629500070"&gt;@jasontitus&lt;/a&gt;&lt;/p&gt;&lt;p&gt;向 Inkling 学习，我在 Deepseek v4.1 1017 中添加了一个 132 MB 循环适配器，使其更智能、更快&lt;br/&gt;&lt;br/&gt;循环DeepSeek-V4.1-Flash的8个中间层：&lt;br/&gt;• +9.1% LiveCodeBench（最难时 +23.1%）&lt;br/&gt;• &amp;lt;think&amp;gt; 标记减少 27%（答案速度加快约 9%）&lt;br/&gt;• 1.75 位 Mac：25% -&amp;gt; 100% 已解决&lt;/p&gt;&lt;p&gt;Learning from Inkling, I added a 132 MB loop adapter to Deepseek v4.1 1017 making it smarter and faster&lt;br/&gt;&lt;br/&gt;Looping 8 middle layers of DeepSeek-V4.1-Flash:&lt;br/&gt;• +9.1% LiveCodeBench (+23.1% on hardest)&lt;br/&gt;• 27% fewer &amp;lt;think&amp;gt; tokens (~9% faster answers)&lt;br/&gt;• 1.75-bit Mac: 25% -&amp;gt; 100% solved&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYe_XMaaAAAg6zr.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2128151173958082847</guid>
       <pubDate>Wed, 02 Dec 2026 15:35:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>Zen Folders 是开源的 macOS 原生文件管理器，底层用 Rust 搭配 GPUI，看起来像 Windo</title>
-      <link>https://x.com/geekbb/status/2128134015102459911</link>
-      <description>&lt;p&gt;Zen Folders 是开源的 macOS 原生文件管理器，底层用 Rust 搭配 GPUI，看起来像 Windows 风格的文件管理器，补上 Finder 里缺的可输入地址栏、双栏分屏和 F2/F5/F6 这套键位。&lt;br/&gt;&lt;br/&gt;https://github.com/SanketHiremath/zen_folders&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYimIuIaAAASIbC.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Zen Folders 是开源的 macOS 原生文件管理器，底层用 Rust 搭配 GPUI，看起来像 Windows 风格的文件管理器，补上 Finder 里缺的可输入地址栏、双栏分屏和 F2/F5/F6 这套键位。&lt;br/&gt;&lt;br/&gt;https://github.com/SanketHiremath/zen_folders&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYimIuIaAAASIbC.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2128134015102459911</guid>
-      <pubDate>Wed, 02 Dec 2026 14:27:42 +0000</pubDate>
     </item>
   </channel>
 </rss>
