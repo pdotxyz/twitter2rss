@@ -6,7 +6,15 @@
     <description>Posts from x.com/turingou</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 05 Dec 2026 08:49:50 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 09:16:13 +0000</lastBuildDate>
+    <item>
+      <title>怀有崇高的目标往往遭致不幸的结果，而纯粹的娱乐性目标却总能到达崇高的目的。</title>
+      <link>https://x.com/turingou/status/2129142790470988222</link>
+      <description>&lt;p&gt;怀有崇高的目标往往遭致不幸的结果，而纯粹的娱乐性目标却总能到达崇高的目的。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;怀有崇高的目标往往遭致不幸的结果，而纯粹的娱乐性目标却总能到达崇高的目的。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/turingou/status/2129142790470988222</guid>
+      <pubDate>Sat, 05 Dec 2026 09:16:13 +0000</pubDate>
+    </item>
     <item>
       <title>AI 原生公司正在迅速成长！</title>
       <link>https://x.com/turingou/status/2129136150652866629</link>
@@ -178,14 +186,6 @@
       <content:encoded>&lt;p&gt;我的一个直觉：云环境就是未来 AI 原生公司的基准。&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/turingou/status/2128121641502916642</guid>
       <pubDate>Wed, 02 Dec 2026 13:38:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>wow！runpod 今天开始有空闲的 B300 可以租用了</title>
-      <link>https://x.com/turingou/status/2128087991977680982</link>
-      <description>&lt;p&gt;wow！runpod 今天开始有空闲的 B300 可以租用了&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;wow！runpod 今天开始有空闲的 B300 可以租用了&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/turingou/status/2128087991977680982</guid>
-      <pubDate>Wed, 02 Dec 2026 11:24:49 +0000</pubDate>
     </item>
   </channel>
 </rss>

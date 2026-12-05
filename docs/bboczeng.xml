@@ -6,7 +6,77 @@
     <description>Posts from x.com/bboczeng</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 05 Dec 2026 07:54:59 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 10:03:01 +0000</lastBuildDate>
+    <item>
+      <title>我之前也说了，随着RSI的临近，算法效率呈几何级数提升（2年33倍），对算力的需求反而</title>
+      <link>https://x.com/bboczeng/status/2129154567292236265</link>
+      <description>&lt;p&gt;我之前也说了，随着RSI的临近，算法效率呈几何级数提升（2年33倍），对算力的需求反而是越来越小了&lt;br/&gt;&lt;br/&gt;我们未来可能进入这么一个宇宙：&lt;br/&gt;&lt;br/&gt;模型公司吞下所有SaaS，市值第一；但硬件价格崩盘，股价归零&lt;br/&gt;&lt;br/&gt;硬件公司是AI发展必不可少的功臣，但随着AI的成熟，开始自己设计算法和硬件&lt;br/&gt;&lt;br/&gt;再大的功臣也会被一脚踹开&lt;br/&gt;&lt;br/&gt;这其实符合人类历史上每一次科技革命&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/dummerspast39/status/2128935977196683367"&gt;@dummerspast39&lt;/a&gt;&lt;/p&gt;&lt;p&gt;销售计算机的日子不好过。 Anthropic 的首席科学家刚刚写道，每个人都高估了他们的模型所需的计算量。今年大多数 Claude 模型（包括前沿模型）的训练量都比人们想象的要少，他说实验室无需进行更大的训练就能保持领先地位&lt;br/&gt;&lt;br/&gt;    这一下降是在 Nvidia 股价下跌 9% 且 GPU 租赁价格首次下跌的当天发生的。而 OpenAI，这个把一切都押在计算上的实验室，却未能实现其收入目标&lt;/p&gt;&lt;p&gt;bad day to be selling compute. Anthropic&amp;#x27;s chief scientist just wrote that everyone overestimated how much compute their models needed. most Claude models this year, the frontier ones included, were trained with less than people assumed and he says a lab can stay on top without bigger training runs&lt;br/&gt;&lt;br/&gt;    this drops on the day Nvidia is down 9% and GPU rental prices fell for the first time. and OpenAI, the lab that bet everything on compute, is missing its revenue target&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYt_-w7XwAE1n6m.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYt__JdXwAAph1k.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;我之前也说了，随着RSI的临近，算法效率呈几何级数提升（2年33倍），对算力的需求反而是越来越小了&lt;br/&gt;&lt;br/&gt;我们未来可能进入这么一个宇宙：&lt;br/&gt;&lt;br/&gt;模型公司吞下所有SaaS，市值第一；但硬件价格崩盘，股价归零&lt;br/&gt;&lt;br/&gt;硬件公司是AI发展必不可少的功臣，但随着AI的成熟，开始自己设计算法和硬件&lt;br/&gt;&lt;br/&gt;再大的功臣也会被一脚踹开&lt;br/&gt;&lt;br/&gt;这其实符合人类历史上每一次科技革命&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/dummerspast39/status/2128935977196683367"&gt;@dummerspast39&lt;/a&gt;&lt;/p&gt;&lt;p&gt;销售计算机的日子不好过。 Anthropic 的首席科学家刚刚写道，每个人都高估了他们的模型所需的计算量。今年大多数 Claude 模型（包括前沿模型）的训练量都比人们想象的要少，他说实验室无需进行更大的训练就能保持领先地位&lt;br/&gt;&lt;br/&gt;    这一下降是在 Nvidia 股价下跌 9% 且 GPU 租赁价格首次下跌的当天发生的。而 OpenAI，这个把一切都押在计算上的实验室，却未能实现其收入目标&lt;/p&gt;&lt;p&gt;bad day to be selling compute. Anthropic&amp;#x27;s chief scientist just wrote that everyone overestimated how much compute their models needed. most Claude models this year, the frontier ones included, were trained with less than people assumed and he says a lab can stay on top without bigger training runs&lt;br/&gt;&lt;br/&gt;    this drops on the day Nvidia is down 9% and GPU rental prices fell for the first time. and OpenAI, the lab that bet everything on compute, is missing its revenue target&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYt_-w7XwAE1n6m.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYt__JdXwAAph1k.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2129154567292236265</guid>
+      <pubDate>Sat, 05 Dec 2026 10:03:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>这是不可能的，因为预训练只训练 1 个 epoch</title>
+      <link>https://x.com/bboczeng/status/2129153200343466361</link>
+      <description>&lt;p&gt;这是不可能的，因为预训练只训练 1 个 epoch&lt;/p&gt;&lt;p&gt;It’s not possible because pretrain only train for 1 epoch&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/JerryZcn/status/2129035017838117368"&gt;@JerryZcn&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@cooperleong22 或者你只是过度拟合数据&lt;/p&gt;&lt;p&gt;@cooperleong22 or you are just overfitting the data&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;这是不可能的，因为预训练只训练 1 个 epoch&lt;/p&gt;&lt;p&gt;It’s not possible because pretrain only train for 1 epoch&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/JerryZcn/status/2129035017838117368"&gt;@JerryZcn&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@cooperleong22 或者你只是过度拟合数据&lt;/p&gt;&lt;p&gt;@cooperleong22 or you are just overfitting the data&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2129153200343466361</guid>
+      <pubDate>Sat, 05 Dec 2026 09:57:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>是的，Anthropic大概率已经完全实现了RSI 这也是为什么他能领衔带领本轮AI强势反弹的</title>
+      <link>https://x.com/bboczeng/status/2129153073339830480</link>
+      <description>&lt;p&gt;是的，Anthropic大概率已经完全实现了RSI&lt;br/&gt;&lt;br/&gt;这也是为什么他能领衔带领本轮AI强势反弹的原因&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/cooperleong22/status/2128942851979653175"&gt;@cooperleong22&lt;/a&gt;&lt;/p&gt;&lt;p&gt;从这个图就能很直观看到rsi的力量了...pretrain loss这种这么难降的东西还能加速下降真是哈人啊&lt;br/&gt;&lt;br/&gt;pretrain loss越低，后训练起点越高，改善预训练能力越强，pretrain loss 更低&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;是的，Anthropic大概率已经完全实现了RSI&lt;br/&gt;&lt;br/&gt;这也是为什么他能领衔带领本轮AI强势反弹的原因&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/cooperleong22/status/2128942851979653175"&gt;@cooperleong22&lt;/a&gt;&lt;/p&gt;&lt;p&gt;从这个图就能很直观看到rsi的力量了...pretrain loss这种这么难降的东西还能加速下降真是哈人啊&lt;br/&gt;&lt;br/&gt;pretrain loss越低，后训练起点越高，改善预训练能力越强，pretrain loss 更低&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2129153073339830480</guid>
+      <pubDate>Sat, 05 Dec 2026 09:57:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>今年以来，标普500指数仅周一就累计上涨16.2%，而其余四个交易日合计下跌6.7%。 这里</title>
+      <link>https://x.com/bboczeng/status/2129151795608080526</link>
+      <description>&lt;p&gt;今年以来，标普500指数仅周一就累计上涨16.2%，而其余四个交易日合计下跌6.7%。&lt;br/&gt;&lt;br/&gt;这里至少有90%的贡献，来自特朗普周日夜盘Taco&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/EddyElfenbein/status/2128868123717898579"&gt;@EddyElfenbein&lt;/a&gt;&lt;/p&gt;&lt;p&gt;今年，标准普尔 500 指数仅在周一就上涨了 16.2%，而其他四天加起来则为 -6.7%。&lt;/p&gt;&lt;p&gt;This year, the S&amp;amp;P 500 is +16.2% on Mondays alone, and -6.7% on the other four days combined.&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;今年以来，标普500指数仅周一就累计上涨16.2%，而其余四个交易日合计下跌6.7%。&lt;br/&gt;&lt;br/&gt;这里至少有90%的贡献，来自特朗普周日夜盘Taco&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/EddyElfenbein/status/2128868123717898579"&gt;@EddyElfenbein&lt;/a&gt;&lt;/p&gt;&lt;p&gt;今年，标准普尔 500 指数仅在周一就上涨了 16.2%，而其他四天加起来则为 -6.7%。&lt;/p&gt;&lt;p&gt;This year, the S&amp;amp;P 500 is +16.2% on Mondays alone, and -6.7% on the other four days combined.&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2129151795608080526</guid>
+      <pubDate>Sat, 05 Dec 2026 09:52:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>啊？Anthropic AI的预训练损失已经突破香农压缩极限，马上接近到0了？ 😅😅😅</title>
+      <link>https://x.com/bboczeng/status/2129128764823183369</link>
+      <description>&lt;p&gt;啊？Anthropic AI的预训练损失已经突破香农压缩极限，马上接近到0了？&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/AnthropicAI/status/2128932614069444731"&gt;@AnthropicAI&lt;/a&gt;&lt;/p&gt;&lt;p&gt;OpenAI 的 @merettm 最近分享了他们模型的预训练损失趋势。现在，我们的首席科学官贾里德·卡普兰 (Jared Kaplan) 正在分享我们的想法。&lt;br/&gt;&lt;br/&gt;Jared 还讨论了损失作为衡量前沿速度的指标的优点和缺点：https://www.anthropic.com/research/measuring-capability-pacing-frontier&lt;/p&gt;&lt;p&gt;OpenAI’s @merettm recently shared the pretraining loss trend for their models. Now our Chief Science Officer, Jared Kaplan, is sharing ours.&lt;br/&gt;&lt;br/&gt;Jared also discusses the advantages and drawbacks of loss as a measure for pacing the frontier: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYt8flGa8AAaHvI.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;啊？Anthropic AI的预训练损失已经突破香农压缩极限，马上接近到0了？&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/AnthropicAI/status/2128932614069444731"&gt;@AnthropicAI&lt;/a&gt;&lt;/p&gt;&lt;p&gt;OpenAI 的 @merettm 最近分享了他们模型的预训练损失趋势。现在，我们的首席科学官贾里德·卡普兰 (Jared Kaplan) 正在分享我们的想法。&lt;br/&gt;&lt;br/&gt;Jared 还讨论了损失作为衡量前沿速度的指标的优点和缺点：https://www.anthropic.com/research/measuring-capability-pacing-frontier&lt;/p&gt;&lt;p&gt;OpenAI’s @merettm recently shared the pretraining loss trend for their models. Now our Chief Science Officer, Jared Kaplan, is sharing ours.&lt;br/&gt;&lt;br/&gt;Jared also discusses the advantages and drawbacks of loss as a measure for pacing the frontier: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYt8flGa8AAaHvI.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2129128764823183369</guid>
+      <pubDate>Sat, 05 Dec 2026 08:20:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>谷歌因为坚持自研TPU， OpenAI剩余履义务坏账的风险 反而是最小的 😳😳😳</title>
+      <link>https://x.com/bboczeng/status/2129128492055105581</link>
+      <description>&lt;p&gt;谷歌因为坚持自研TPU，&lt;br/&gt;&lt;br/&gt;OpenAI剩余履义务坏账的风险&lt;br/&gt;&lt;br/&gt;反而是最小的&lt;br/&gt;&lt;br/&gt;😳😳😳&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/oguzerkan/status/2128792993368805460"&gt;@oguzerkan&lt;/a&gt;&lt;/p&gt;&lt;p&gt;仅 OpenAI 一项就占超大规模待办事项总量的 31%。&lt;br/&gt;&lt;br/&gt;如果 OpenAI 因某种原因失败，为其保留的所有容量都必须由 Anthropic 吸收。&lt;br/&gt;&lt;br/&gt;对增量计算需求的预期将会崩溃，价格也会崩溃。&lt;br/&gt;&lt;br/&gt;新云的启示录场景。&lt;/p&gt;&lt;p&gt;OpenAI alone makes up 31% of the total hyperscaler backlog.&lt;br/&gt;&lt;br/&gt;If OpenAI somehow fails, all the capacity reserved for it will have to be absorbed by Anthropic.&lt;br/&gt;&lt;br/&gt;Expectations for incremental compute demand will collapse, and so’ll the prices.&lt;br/&gt;&lt;br/&gt;Apocalypse scenario for neoclouds.&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYr98NeWkAErprL.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;谷歌因为坚持自研TPU，&lt;br/&gt;&lt;br/&gt;OpenAI剩余履义务坏账的风险&lt;br/&gt;&lt;br/&gt;反而是最小的&lt;br/&gt;&lt;br/&gt;😳😳😳&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/oguzerkan/status/2128792993368805460"&gt;@oguzerkan&lt;/a&gt;&lt;/p&gt;&lt;p&gt;仅 OpenAI 一项就占超大规模待办事项总量的 31%。&lt;br/&gt;&lt;br/&gt;如果 OpenAI 因某种原因失败，为其保留的所有容量都必须由 Anthropic 吸收。&lt;br/&gt;&lt;br/&gt;对增量计算需求的预期将会崩溃，价格也会崩溃。&lt;br/&gt;&lt;br/&gt;新云的启示录场景。&lt;/p&gt;&lt;p&gt;OpenAI alone makes up 31% of the total hyperscaler backlog.&lt;br/&gt;&lt;br/&gt;If OpenAI somehow fails, all the capacity reserved for it will have to be absorbed by Anthropic.&lt;br/&gt;&lt;br/&gt;Expectations for incremental compute demand will collapse, and so’ll the prices.&lt;br/&gt;&lt;br/&gt;Apocalypse scenario for neoclouds.&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYr98NeWkAErprL.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2129128492055105581</guid>
+      <pubDate>Sat, 05 Dec 2026 08:19:24 +0000</pubDate>
+    </item>
+    <item>
+      <title>如果安全基础动摇，比特币将失去在资产配置中上桌的资格 因为合规要求，ETF会面临大批</title>
+      <link>https://x.com/bboczeng/status/2129127220463669278</link>
+      <description>&lt;p&gt;如果安全基础动摇，比特币将失去在资产配置中上桌的资格&lt;br/&gt;&lt;br/&gt;因为合规要求，ETF会面临大批赎回和清算&lt;br/&gt;&lt;br/&gt;未来还有更大跌幅&lt;br/&gt;&lt;br/&gt;交易所，或者赌博市场，&lt;br/&gt;&lt;br/&gt;才是加密货币的最终形态&lt;br/&gt;&lt;br/&gt;也是加密货币平行于所谓“法币银行体系”的唯一价值&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/i/status/2129124668372054275"&gt;@&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;如果安全基础动摇，比特币将失去在资产配置中上桌的资格&lt;br/&gt;&lt;br/&gt;因为合规要求，ETF会面临大批赎回和清算&lt;br/&gt;&lt;br/&gt;未来还有更大跌幅&lt;br/&gt;&lt;br/&gt;交易所，或者赌博市场，&lt;br/&gt;&lt;br/&gt;才是加密货币的最终形态&lt;br/&gt;&lt;br/&gt;也是加密货币平行于所谓“法币银行体系”的唯一价值&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/i/status/2129124668372054275"&gt;@&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2129127220463669278</guid>
+      <pubDate>Sat, 05 Dec 2026 08:14:21 +0000</pubDate>
+    </item>
     <item>
       <title>最新的叙事是：英伟达（$NVDA）是下一个安然，整场AI革命都建立在会计幻象之上。 24小</title>
       <link>https://x.com/bboczeng/status/2129122347827552579</link>
@@ -36,72 +106,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/bboczeng/status/2128862945346236914"&gt;@bboczeng&lt;/a&gt;&lt;/p&gt;&lt;p&gt;据报道，英伟达（$NVDA）预计将推迟提交原定于今日截止的10-Q季度报告&lt;br/&gt;&lt;br/&gt;中国的灰色交易彻底做不下去了？&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/bboczeng/status/2129103584314933378</guid>
       <pubDate>Sat, 05 Dec 2026 06:40:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>地狱笑话：最近发生了两件事 中国人在日本地铁打日本人 但在美国地铁被美国人打 日本</title>
-      <link>https://x.com/bboczeng/status/2129090994381758861</link>
-      <description>&lt;p&gt;地狱笑话：最近发生了两件事&lt;br/&gt;&lt;br/&gt;中国人在日本地铁打日本人&lt;br/&gt;&lt;br/&gt;但在美国地铁被美国人打&lt;br/&gt;&lt;br/&gt;日本和美国的地位，这下子是高下立判了&lt;br/&gt;&lt;br/&gt;😭😭😭&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYwLQ5nacAAbVRL.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYwLu89awAAi5w6.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;地狱笑话：最近发生了两件事&lt;br/&gt;&lt;br/&gt;中国人在日本地铁打日本人&lt;br/&gt;&lt;br/&gt;但在美国地铁被美国人打&lt;br/&gt;&lt;br/&gt;日本和美国的地位，这下子是高下立判了&lt;br/&gt;&lt;br/&gt;😭😭😭&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYwLQ5nacAAbVRL.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYwLu89awAAi5w6.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2129090994381758861</guid>
-      <pubDate>Sat, 05 Dec 2026 05:50:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>比特币这次是真的结束了？？ 怎么一路跌破4万8了 我不信！！ 就这样，全完了 Game Ove</title>
-      <link>https://x.com/bboczeng/status/2128939688153239929</link>
-      <description>&lt;p&gt;比特币这次是真的结束了？？&lt;br/&gt;&lt;br/&gt;怎么一路跌破4万8了&lt;br/&gt;&lt;br/&gt;我不信！！&lt;br/&gt;&lt;br/&gt;就这样，全完了&lt;br/&gt;&lt;br/&gt;Game Over？&lt;br/&gt;&lt;br/&gt;😭😭😭&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;比特币这次是真的结束了？？&lt;br/&gt;&lt;br/&gt;怎么一路跌破4万8了&lt;br/&gt;&lt;br/&gt;我不信！！&lt;br/&gt;&lt;br/&gt;就这样，全完了&lt;br/&gt;&lt;br/&gt;Game Over？&lt;br/&gt;&lt;br/&gt;😭😭😭&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2128939688153239929</guid>
-      <pubDate>Fri, 04 Dec 2026 19:49:10 +0000</pubDate>
-    </item>
-    <item>
-      <title>最低跌破4万3</title>
-      <link>https://x.com/bboczeng/status/2129089889270710339</link>
-      <description>&lt;p&gt;最低跌破4万3&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;最低跌破4万3&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2129089889270710339</guid>
-      <pubDate>Sat, 05 Dec 2026 05:46:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>语言学校原来已经臭名昭著了 日本政府为什么要推出这么一个毫无门槛，还给长期签证的</title>
-      <link>https://x.com/bboczeng/status/2128937747704676533</link>
-      <description>&lt;p&gt;语言学校原来已经臭名昭著了&lt;br/&gt;&lt;br/&gt;日本政府为什么要推出这么一个毫无门槛，还给长期签证的东西？&lt;br/&gt;&lt;br/&gt;谢谢大家&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYuBcqoakAAutIR.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;语言学校原来已经臭名昭著了&lt;br/&gt;&lt;br/&gt;日本政府为什么要推出这么一个毫无门槛，还给长期签证的东西？&lt;br/&gt;&lt;br/&gt;谢谢大家&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYuBcqoakAAutIR.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2128937747704676533</guid>
-      <pubDate>Fri, 04 Dec 2026 19:41:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>好的，下次我也买，然后来日本旅游 看我走在街上会有多少日本女人跪下来舔我 谢谢 😡</title>
-      <link>https://x.com/bboczeng/status/2128832774195048702</link>
-      <description>&lt;p&gt;好的，下次我也买，然后来日本旅游&lt;br/&gt;&lt;br/&gt;看我走在街上会有多少日本女人跪下来舔我&lt;br/&gt;&lt;br/&gt;谢谢&lt;br/&gt;&lt;br/&gt;😡😡😡&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/nytchinese/status/2128805512829686061"&gt;@nytchinese&lt;/a&gt;&lt;/p&gt;&lt;p&gt;黄仁勋的棉质夹克是Dior的款式，零售价约为3000美元。另一件外套看起来极像Loro Piana的旅行者野战夹克，基础羊绒款售价为6850美元。（黄仁勋的夹克似乎还带有内衬。）&lt;br/&gt;因此，尽管这些选择看似谦逊低调，但它们依然传递出排他性、财富、人脉以及身处精英圈层的身份。&lt;br/&gt;https://cn.nytimes.com/style/20261204/jensen-huang-congress-jackets/?utm_source=tw-nytimeschinese&amp;amp;utm_medium=social&amp;amp;utm_campaign=cur&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;好的，下次我也买，然后来日本旅游&lt;br/&gt;&lt;br/&gt;看我走在街上会有多少日本女人跪下来舔我&lt;br/&gt;&lt;br/&gt;谢谢&lt;br/&gt;&lt;br/&gt;😡😡😡&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/nytchinese/status/2128805512829686061"&gt;@nytchinese&lt;/a&gt;&lt;/p&gt;&lt;p&gt;黄仁勋的棉质夹克是Dior的款式，零售价约为3000美元。另一件外套看起来极像Loro Piana的旅行者野战夹克，基础羊绒款售价为6850美元。（黄仁勋的夹克似乎还带有内衬。）&lt;br/&gt;因此，尽管这些选择看似谦逊低调，但它们依然传递出排他性、财富、人脉以及身处精英圈层的身份。&lt;br/&gt;https://cn.nytimes.com/style/20261204/jensen-huang-congress-jackets/?utm_source=tw-nytimeschinese&amp;amp;utm_medium=social&amp;amp;utm_campaign=cur&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2128832774195048702</guid>
-      <pubDate>Fri, 04 Dec 2026 12:44:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>我错了，这条本来是讽刺黄仁勋的 但对女性不尊重 我删了</title>
-      <link>https://x.com/bboczeng/status/2128924007307297063</link>
-      <description>&lt;p&gt;我错了，这条本来是讽刺黄仁勋的&lt;br/&gt;&lt;br/&gt;但对女性不尊重&lt;br/&gt;&lt;br/&gt;我删了&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;我错了，这条本来是讽刺黄仁勋的&lt;br/&gt;&lt;br/&gt;但对女性不尊重&lt;br/&gt;&lt;br/&gt;我删了&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2128924007307297063</guid>
-      <pubDate>Fri, 04 Dec 2026 18:46:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>比特币跌破 5 万美元，为 2024 年以来首次。 😅😅😅</title>
-      <link>https://x.com/bboczeng/status/2128923893251645652</link>
-      <description>&lt;p&gt;比特币跌破 5 万美元，为 2024 年以来首次。&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/bboczeng/status/2128789347889717627"&gt;@bboczeng&lt;/a&gt;&lt;/p&gt;&lt;p&gt;比特币跌至50,074美元的低位，目前近一个月已下跌34%。&lt;br/&gt;&lt;br/&gt;这是破位了啊，非常不妙！&lt;br/&gt;&lt;br/&gt;🥲🥲🥲&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;比特币跌破 5 万美元，为 2024 年以来首次。&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/bboczeng/status/2128789347889717627"&gt;@bboczeng&lt;/a&gt;&lt;/p&gt;&lt;p&gt;比特币跌至50,074美元的低位，目前近一个月已下跌34%。&lt;br/&gt;&lt;br/&gt;这是破位了啊，非常不妙！&lt;br/&gt;&lt;br/&gt;🥲🥲🥲&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2128923893251645652</guid>
-      <pubDate>Fri, 04 Dec 2026 18:46:24 +0000</pubDate>
     </item>
   </channel>
 </rss>
