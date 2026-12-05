@@ -6,7 +6,17 @@
     <description>Posts from x.com/fingraph66</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 05 Dec 2026 14:00:02 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 14:36:00 +0000</lastBuildDate>
+    <item>
+      <title>Media post</title>
+      <link>https://x.com/fingraph66/status/2129223265696809039</link>
+      <description>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYx3pkzbgAAH0XI.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYx3pkzbgAAH0XI.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fingraph66/status/2129223265696809039</guid>
+      <pubDate>Sat, 05 Dec 2026 14:36:00 +0000</pubDate>
+    </item>
     <item>
       <title>Media post</title>
       <link>https://x.com/fingraph66/status/2129214216112594951</link>
@@ -198,16 +208,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYtLo8FboAAzyO-.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fingraph66/status/2128953740040233031</guid>
       <pubDate>Fri, 04 Dec 2026 20:45:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>新加坡两年期隔夜指数掉期（OIS）利率报1.81%，而同期美国两年期掉期利率报4.72%，新</title>
-      <link>https://x.com/fingraph66/status/2128938388585627845</link>
-      <description>&lt;p&gt;新加坡两年期隔夜指数掉期（OIS）利率报1.81%，而同期美国两年期掉期利率报4.72%，新美两年期掉期利差扩大至-291个基点，创2020年有记录以来最阔。不过华侨银行、野村证券与马来亚银行一致预计该利差即将收窄：一方面新加坡经济强劲（政府上月年内第三次上调今年GDP预期至约6%），推动本土银行贷存比10月升至70.1%（2024年2月来新高）并收紧新元流动性；另一方面市场已充分定价美联储加息路径。&lt;br/&gt;来源：Bloomberg&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYtLZ5nboAEpGXj.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;新加坡两年期隔夜指数掉期（OIS）利率报1.81%，而同期美国两年期掉期利率报4.72%，新美两年期掉期利差扩大至-291个基点，创2020年有记录以来最阔。不过华侨银行、野村证券与马来亚银行一致预计该利差即将收窄：一方面新加坡经济强劲（政府上月年内第三次上调今年GDP预期至约6%），推动本土银行贷存比10月升至70.1%（2024年2月来新高）并收紧新元流动性；另一方面市场已充分定价美联储加息路径。&lt;br/&gt;来源：Bloomberg&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYtLZ5nboAEpGXj.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fingraph66/status/2128938388585627845</guid>
-      <pubDate>Fri, 04 Dec 2026 19:44:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
