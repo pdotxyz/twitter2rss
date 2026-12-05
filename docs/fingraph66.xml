@@ -6,7 +6,17 @@
     <description>Posts from x.com/fingraph66</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 05 Dec 2026 00:48:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 01:49:00 +0000</lastBuildDate>
+    <item>
+      <title>Media post</title>
+      <link>https://x.com/fingraph66/status/2129030243704799736</link>
+      <description>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYtMjnfaEAAZI5Y.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYtMjnfaEAAZI5Y.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fingraph66/status/2129030243704799736</guid>
+      <pubDate>Sat, 05 Dec 2026 01:49:00 +0000</pubDate>
+    </item>
     <item>
       <title>美国“制造业工资溢价”对普通蓝领而言早已成为历史——自1990年代初以来，制造业整体工资</title>
       <link>https://x.com/fingraph66/status/2129014892627632134</link>
@@ -198,16 +208,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYtJzq7b0AApd77.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fingraph66/status/2128876410463035878</guid>
       <pubDate>Fri, 04 Dec 2026 15:37:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>彭博经济研究追踪俄语媒体、普京及克里姆林宫高级官员与官媒表态发现，俄罗斯针对乌克</title>
-      <link>https://x.com/fingraph66/status/2128871447636414840</link>
-      <description>&lt;p&gt;彭博经济研究追踪俄语媒体、普京及克里姆林宫高级官员与官媒表态发现，俄罗斯针对乌克兰、欧洲及西方的公开核威胁言论同比激增2.4倍，上月出现频率创下2022年9月以来的最高纪录。值得注意的是，近期核威慑言论的发声主体已从最高层扩展至克宫评论员、低级别官员及国家媒体，表明核话语正常态化嵌入俄方日常信息战体系，预计随着俄军在战场推进受阻，此类强硬表态还将继续升温。&lt;br/&gt;来源：Bloomberg&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYs3olxbIAAFEHb.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;彭博经济研究追踪俄语媒体、普京及克里姆林宫高级官员与官媒表态发现，俄罗斯针对乌克兰、欧洲及西方的公开核威胁言论同比激增2.4倍，上月出现频率创下2022年9月以来的最高纪录。值得注意的是，近期核威慑言论的发声主体已从最高层扩展至克宫评论员、低级别官员及国家媒体，表明核话语正常态化嵌入俄方日常信息战体系，预计随着俄军在战场推进受阻，此类强硬表态还将继续升温。&lt;br/&gt;来源：Bloomberg&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYs3olxbIAAFEHb.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fingraph66/status/2128871447636414840</guid>
-      <pubDate>Fri, 04 Dec 2026 15:18:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
