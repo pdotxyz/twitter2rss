@@ -6,7 +6,15 @@
     <description>Posts from x.com/MarsBit2022</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 05 Dec 2026 09:23:55 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <item>
+      <title>社区争论焦点：中本聪的币，烧掉还是留着？ 比特币因远古地址异动与后量子签名升级预</title>
+      <link>https://x.com/MarsBit2022/status/2129184007997080007</link>
+      <description>&lt;p&gt;社区争论焦点：中本聪的币，烧掉还是留着？&lt;br/&gt;&lt;br/&gt;比特币因远古地址异动与后量子签名升级预期引发社区激辩：一方主张烧毁中本聪约110万枚未动用比特币以消除量子攻击风险；另一方坚持财产权不可侵犯，认为强制销毁违背去中心化本质。争议核心在于如何平衡技术安全与协议不可篡改性，目前尚无共识，相关提案仍处草案阶段。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261204230611870461.html?lang=zh-CN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;社区争论焦点：中本聪的币，烧掉还是留着？&lt;br/&gt;&lt;br/&gt;比特币因远古地址异动与后量子签名升级预期引发社区激辩：一方主张烧毁中本聪约110万枚未动用比特币以消除量子攻击风险；另一方坚持财产权不可侵犯，认为强制销毁违背去中心化本质。争议核心在于如何平衡技术安全与协议不可篡改性，目前尚无共识，相关提案仍处草案阶段。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261204230611870461.html?lang=zh-CN&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2129184007997080007</guid>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>⚡David Bailey：不确定性解决前BTC仍将走低，问题明确后解决方案有望迅速落地 12 月 </title>
       <link>https://x.com/MarsBit2022/status/2129144729136927169</link>
@@ -158,14 +166,6 @@
       <content:encoded>&lt;p&gt;八大科技巨头联合声明，密码学天塌了？BTC先跌5%&lt;br/&gt;&lt;br/&gt;八大科技巨头联合支持美国政府加速向NIST后量子密码（PQC）标准迁移，响应AI公司在格密码学领域的理论进展；尽管引发加密市场短期恐慌性抛售，但专家一致强调该进展不构成对现有比特币等区块链椭圆曲线签名体系的即时威胁，核心影响是推动长期密码基础设施升级而非颠覆当前安全模型。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261203144038285275.html?lang=zh-CN&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/MarsBit2022/status/2128519629689815143</guid>
       <pubDate>Thu, 03 Dec 2026 16:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>⚡孙宇晨：市场对 AI 密码学进展反应过度，现有密码学工具足以保障未来三年加密基础设</title>
-      <link>https://x.com/MarsBit2022/status/2128507759620669764</link>
-      <description>&lt;p&gt;⚡孙宇晨：市场对 AI 密码学进展反应过度，现有密码学工具足以保障未来三年加密基础设施安全&lt;br/&gt;&lt;br/&gt;孙宇晨发文表示，市场对 AI 在密码学领域的最新进展反应过度。AI 是出色的研究工具，但并非“让水变油的魔法”。 他认为，现有密码学工具足以确保未来三年内加密基础设施的安全。此后，加密行业也将负责任地应对，成为最快采用新密码学、完成系统升级的技术社区之一，速度远超绝大多数金融机构和银行。 他同时呼吁，AI 密码学研究成果应以负责任的方式披露，明确受影响的算法、时间线及影响程度，并像处理软件漏洞一样及时发布新版本，让用户能够更新升级。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;⚡孙宇晨：市场对 AI 密码学进展反应过度，现有密码学工具足以保障未来三年加密基础设施安全&lt;br/&gt;&lt;br/&gt;孙宇晨发文表示，市场对 AI 在密码学领域的最新进展反应过度。AI 是出色的研究工具，但并非“让水变油的魔法”。 他认为，现有密码学工具足以确保未来三年内加密基础设施的安全。此后，加密行业也将负责任地应对，成为最快采用新密码学、完成系统升级的技术社区之一，速度远超绝大多数金融机构和银行。 他同时呼吁，AI 密码学研究成果应以负责任的方式披露，明确受影响的算法、时间线及影响程度，并像处理软件漏洞一样及时发布新版本，让用户能够更新升级。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2128507759620669764</guid>
-      <pubDate>Thu, 03 Dec 2026 15:12:50 +0000</pubDate>
     </item>
   </channel>
 </rss>
