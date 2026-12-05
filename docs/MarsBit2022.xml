@@ -6,7 +6,15 @@
     <description>Posts from x.com/MarsBit2022</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 02:58:34 +0000</lastBuildDate>
+    <item>
+      <title>⚡观点：破解单个比特币密钥需要约2⁸⁵次运算，中本聪持仓分散于2.2万个密钥中 12 月 5</title>
+      <link>https://x.com/MarsBit2022/status/2129047753544355891</link>
+      <description>&lt;p&gt;⚡观点：破解单个比特币密钥需要约2⁸⁵次运算，中本聪持仓分散于2.2万个密钥中&lt;br/&gt;&lt;br/&gt;12 月 5 日，CryptoQuant 创始人 Ki Young Ju 发文表示，即使椭圆曲线密码学（ECC）确实能够被破解，也不意味着攻击者可以立即窃取比特币。按照每个密钥需要执行约 2⁸⁵次运算的估算，即使使用全球最快的超级计算机，也需要数百年才能完成破解。 他还指出，中本聪的比特币分散在约 22,000 个密钥中，每个密钥对应约 50 枚 BTC。攻击者不太可能为了获取单个密钥对应的 50 枚 BTC，投入如此庞大的计算资源。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;⚡观点：破解单个比特币密钥需要约2⁸⁵次运算，中本聪持仓分散于2.2万个密钥中&lt;br/&gt;&lt;br/&gt;12 月 5 日，CryptoQuant 创始人 Ki Young Ju 发文表示，即使椭圆曲线密码学（ECC）确实能够被破解，也不意味着攻击者可以立即窃取比特币。按照每个密钥需要执行约 2⁸⁵次运算的估算，即使使用全球最快的超级计算机，也需要数百年才能完成破解。 他还指出，中本聪的比特币分散在约 22,000 个密钥中，每个密钥对应约 50 枚 BTC。攻击者不太可能为了获取单个密钥对应的 50 枚 BTC，投入如此庞大的计算资源。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2129047753544355891</guid>
+      <pubDate>Sat, 05 Dec 2026 02:58:34 +0000</pubDate>
+    </item>
     <item>
       <title>伯恩斯坦研报解读：量子焦虑未破比特币周期，2027 年仍看 15万美元 伯恩斯坦研报指出</title>
       <link>https://x.com/MarsBit2022/status/2129002814034895061</link>
@@ -158,14 +166,6 @@
       <content:encoded>&lt;p&gt;⚡观点：比特币本次暴跌明显为市场过度FUD，OG地址异动或仅为防御性迁移&lt;br/&gt;&lt;br/&gt;12 月 3 日，NDV 创始合伙人 Jason Huang 在社交媒体上发文表示，今日导致比特币暴跌出熊市新低的导火索消息「NSA 及 8 大 AI 巨头呼吁加速迁移到后量子密码标准」的新闻被过度解读了，而 NSA 在原文中的描述更为中肯——「目前并没有迫在眉睫的广泛威胁」。 Jason Huang 补充表示，另一个促成暴跌的导火索，是「多个远古地址被监测到集体转移比特币」，这一数据被社区理解为「远古巨鲸在清仓跑路」，其实同样存在扩大成分。 Jason Huang 解释称：「2009 至 2010 年比特币区块奖励为 50 BTC，早期普遍使用 P2PK 地址，公钥直接明文上链。即使长期不动，黑客、AI 或未来量子计算机也能直接看到公钥，相当于把钥匙齿形贴在门外，留给对手无限时间推算私钥。 而目前比特币地址以 bc1q 开头、且从未转出过的 SegWit 地址则采用「公钥哈希」（SHA-256+RIPEMD-160），链上只暴露哈希，原始公钥被隐藏。哈希抗 AI 和抗量子能力远强于椭圆曲线；只要不复用地址，即使椭圆曲线被攻破，攻击者也拿不到公钥。转账时公钥也只在内存池短暂暴露约 10 分钟，当前技术下几乎不可能攻破。 因此，这批 17 年前的远古地址扎堆异动，不能 100% 排除套现，但更大概率是早期持币人被新闻提醒后做防御性搬家：将比特币从「公钥裸奔」的 P2PK 老地址，挪进「公钥被哈希罩住」的新地址。」 Jason Huang 预计，密码学迁移将是未来几年的行业工程题，这批 17 年前的老币主动换地址，长期看反而是将最容易被攻击的旧敞口提前排了雷。恐慌情绪虽然是暂时的，可情绪引发的观望、流动性抽离和强制清算，会实实在在滞留在资金面上。高利率窗口没过去、场内浮躁杠杆没彻底洗清之前，盘面大概率还会难受一阵，不太容易一根针就立刻反转。&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/MarsBit2022/status/2128441096275652851</guid>
       <pubDate>Thu, 03 Dec 2026 10:47:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>⚡前ARK Invest加密业务负责人：区块链若能率先加固，AI威胁或会倒逼传统金融世界全面</title>
-      <link>https://x.com/MarsBit2022/status/2128426578933915856</link>
-      <description>&lt;p&gt;⚡前ARK Invest加密业务负责人：区块链若能率先加固，AI威胁或会倒逼传统金融世界全面迁移到区块链上&lt;br/&gt;&lt;br/&gt;12 月 3 日，前 ARK Invest 加密业务负责人 Chris Burniske 发文指出，面对即将到来的安全与技术转型（即近期备受关注的 AI 漏洞挖掘与后量子密码学挑战），传统金融（TradFi）历史遗留的「补丁式」代码体系将比具前瞻性的区块链网络面临更大困难；他认为，若区块链能率先完成安全加固，这些 AI 带来的安全威胁最终可能迫使整个金融世界全面转向区块链基础设施。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;⚡前ARK Invest加密业务负责人：区块链若能率先加固，AI威胁或会倒逼传统金融世界全面迁移到区块链上&lt;br/&gt;&lt;br/&gt;12 月 3 日，前 ARK Invest 加密业务负责人 Chris Burniske 发文指出，面对即将到来的安全与技术转型（即近期备受关注的 AI 漏洞挖掘与后量子密码学挑战），传统金融（TradFi）历史遗留的「补丁式」代码体系将比具前瞻性的区块链网络面临更大困难；他认为，若区块链能率先完成安全加固，这些 AI 带来的安全威胁最终可能迫使整个金融世界全面转向区块链基础设施。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2128426578933915856</guid>
-      <pubDate>Thu, 03 Dec 2026 09:50:15 +0000</pubDate>
     </item>
   </channel>
 </rss>

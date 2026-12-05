@@ -6,7 +6,15 @@
     <description>Posts from x.com/fxtrader</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 04 Dec 2026 23:16:45 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 02:29:20 +0000</lastBuildDate>
+    <item>
+      <title>据OpenAI周四发给员工的备忘录，OpenAI正将战略重心从扩大用户规模转向短期营收增长，</title>
+      <link>https://x.com/fxtrader/status/2129040394319261989</link>
+      <description>&lt;p&gt;据OpenAI周四发给员工的备忘录，OpenAI正将战略重心从扩大用户规模转向短期营收增长，为预计明年进行的IPO做准备。公司将以“折现营收”（Time-discounted revenue）作为核心指标，要求员工评估各项项目对营收的贡献。不过，OpenAI目前尚未达到今年第四季度的营收目标，正努力在激烈的AI竞争中提振销售势头。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;据OpenAI周四发给员工的备忘录，OpenAI正将战略重心从扩大用户规模转向短期营收增长，为预计明年进行的IPO做准备。公司将以“折现营收”（Time-discounted revenue）作为核心指标，要求员工评估各项项目对营收的贡献。不过，OpenAI目前尚未达到今年第四季度的营收目标，正努力在激烈的AI竞争中提振销售势头。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fxtrader/status/2129040394319261989</guid>
+      <pubDate>Sat, 05 Dec 2026 02:29:20 +0000</pubDate>
+    </item>
     <item>
       <title>英伟达向SEC披露：董事会就潜在利益冲突调查黄仁勋，并承认高管关系申报及财务报告内</title>
       <link>https://x.com/fxtrader/status/2128991928587067814</link>
@@ -142,16 +150,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/fxtrader/status/2128686323947184305"&gt;@fxtrader&lt;/a&gt;&lt;/p&gt;&lt;p&gt;#行情 韩国首尔综指跌超1%，此前一度涨超3%。MSCI亚太指数抹去稍早0.8%的涨幅。&lt;br/&gt;&lt;br/&gt;纳斯达克100指数期货下跌1%，此前有报道称OpenAI营收未达目标。&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fxtrader/status/2128728499439718751</guid>
       <pubDate>Fri, 04 Dec 2026 05:49:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>#行情 韩国交易所对韩国创业板指（KOSDAQ）暂停程序化交易5分钟，因跌幅触及5%。</title>
-      <link>https://x.com/fxtrader/status/2128724193978339440</link>
-      <description>&lt;p&gt;#行情 韩国交易所对韩国创业板指（KOSDAQ）暂停程序化交易5分钟，因跌幅触及5%。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/fxtrader/status/2128686323947184305"&gt;@fxtrader&lt;/a&gt;&lt;/p&gt;&lt;p&gt;#行情 韩国首尔综指跌超1%，此前一度涨超3%。MSCI亚太指数抹去稍早0.8%的涨幅。&lt;br/&gt;&lt;br/&gt;纳斯达克100指数期货下跌1%，此前有报道称OpenAI营收未达目标。&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;#行情 韩国交易所对韩国创业板指（KOSDAQ）暂停程序化交易5分钟，因跌幅触及5%。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/fxtrader/status/2128686323947184305"&gt;@fxtrader&lt;/a&gt;&lt;/p&gt;&lt;p&gt;#行情 韩国首尔综指跌超1%，此前一度涨超3%。MSCI亚太指数抹去稍早0.8%的涨幅。&lt;br/&gt;&lt;br/&gt;纳斯达克100指数期货下跌1%，此前有报道称OpenAI营收未达目标。&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fxtrader/status/2128724193978339440</guid>
-      <pubDate>Fri, 04 Dec 2026 05:32:52 +0000</pubDate>
     </item>
   </channel>
 </rss>

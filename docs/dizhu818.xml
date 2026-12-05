@@ -6,7 +6,15 @@
     <description>Posts from x.com/dizhu818</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 04 Dec 2026 23:30:09 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 02:13:29 +0000</lastBuildDate>
+    <item>
+      <title>BTC 今天早上跌到了 42000，你觉得这次下跌到底部了吗？@grok</title>
+      <link>https://x.com/dizhu818/status/2129036405267738810</link>
+      <description>&lt;p&gt;BTC 今天早上跌到了 42000，你觉得这次下跌到底部了吗？@grok&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;BTC 今天早上跌到了 42000，你觉得这次下跌到底部了吗？@grok&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/dizhu818/status/2129036405267738810</guid>
+      <pubDate>Sat, 05 Dec 2026 02:13:29 +0000</pubDate>
+    </item>
     <item>
       <title>是的，不用怀疑，你没看错，BTC 刚刚跌到了 41689，24 小时跌幅达到了 20%多</title>
       <link>https://x.com/dizhu818/status/2128995301763711048</link>
@@ -202,16 +210,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYl1Asta0AAmA8i.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/dizhu818/status/2128365126407589895</guid>
       <pubDate>Thu, 03 Dec 2026 05:46:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>ETF数据出炉，贝莱德终于净流入了 昨天 bitcoin:native 净流入3187枚，1.9亿美元 ETH</title>
-      <link>https://x.com/dizhu818/status/2128364366814962019</link>
-      <description>&lt;p&gt;ETF数据出炉，贝莱德终于净流入了&lt;br/&gt;&lt;br/&gt;昨天 bitcoin:native 净流入3187枚，1.9亿美元&lt;br/&gt;&lt;br/&gt;ETH净流出4931枚，820万美元&lt;br/&gt;&lt;br/&gt;总算是结束了连续十几天的大额净流出，ETH的净流入也不算多，只有几千枚，也可以忽略不计&lt;br/&gt;&lt;br/&gt;但是今天BTC还在延续大跌，还需要观察这一波结束净流出能否延续，现货止住流血的话，那当前的宽幅震荡还可以定性为合约市场的清算。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYl3EwmbwAAaGOT.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;ETF数据出炉，贝莱德终于净流入了&lt;br/&gt;&lt;br/&gt;昨天 bitcoin:native 净流入3187枚，1.9亿美元&lt;br/&gt;&lt;br/&gt;ETH净流出4931枚，820万美元&lt;br/&gt;&lt;br/&gt;总算是结束了连续十几天的大额净流出，ETH的净流入也不算多，只有几千枚，也可以忽略不计&lt;br/&gt;&lt;br/&gt;但是今天BTC还在延续大跌，还需要观察这一波结束净流出能否延续，现货止住流血的话，那当前的宽幅震荡还可以定性为合约市场的清算。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYl3EwmbwAAaGOT.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/dizhu818/status/2128364366814962019</guid>
-      <pubDate>Thu, 03 Dec 2026 05:43:02 +0000</pubDate>
     </item>
   </channel>
 </rss>
