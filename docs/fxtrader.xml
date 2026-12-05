@@ -6,7 +6,17 @@
     <description>Posts from x.com/fxtrader</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 05 Dec 2026 02:29:20 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 13:05:51 +0000</lastBuildDate>
+    <item>
+      <title>#行情 比特币抛售持续，逼近41000美元。</title>
+      <link>https://x.com/fxtrader/status/2129200580002521430</link>
+      <description>&lt;p&gt;#行情 比特币抛售持续，逼近41000美元。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYxwVDIaUAEtnbc.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;#行情 比特币抛售持续，逼近41000美元。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYxwVDIaUAEtnbc.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fxtrader/status/2129200580002521430</guid>
+      <pubDate>Sat, 05 Dec 2026 13:05:51 +0000</pubDate>
+    </item>
     <item>
       <title>据OpenAI周四发给员工的备忘录，OpenAI正将战略重心从扩大用户规模转向短期营收增长，</title>
       <link>https://x.com/fxtrader/status/2129040394319261989</link>
@@ -140,16 +150,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYrI4Jgb0AAnaFc.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fxtrader/status/2128734652668248120</guid>
       <pubDate>Fri, 04 Dec 2026 06:14:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>https://x.com/fxtrader/status/2128686323947184305?s=20</title>
-      <link>https://x.com/fxtrader/status/2128728499439718751</link>
-      <description>&lt;p&gt;https://x.com/fxtrader/status/2128686323947184305?s=20&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/fxtrader/status/2128686323947184305"&gt;@fxtrader&lt;/a&gt;&lt;/p&gt;&lt;p&gt;#行情 韩国首尔综指跌超1%，此前一度涨超3%。MSCI亚太指数抹去稍早0.8%的涨幅。&lt;br/&gt;&lt;br/&gt;纳斯达克100指数期货下跌1%，此前有报道称OpenAI营收未达目标。&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;https://x.com/fxtrader/status/2128686323947184305?s=20&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/fxtrader/status/2128686323947184305"&gt;@fxtrader&lt;/a&gt;&lt;/p&gt;&lt;p&gt;#行情 韩国首尔综指跌超1%，此前一度涨超3%。MSCI亚太指数抹去稍早0.8%的涨幅。&lt;br/&gt;&lt;br/&gt;纳斯达克100指数期货下跌1%，此前有报道称OpenAI营收未达目标。&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fxtrader/status/2128728499439718751</guid>
-      <pubDate>Fri, 04 Dec 2026 05:49:58 +0000</pubDate>
     </item>
   </channel>
 </rss>

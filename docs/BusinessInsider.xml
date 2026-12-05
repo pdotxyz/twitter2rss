@@ -6,7 +6,15 @@
     <description>Posts from x.com/BusinessInsider</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 05 Dec 2026 12:57:53 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 13:38:01 +0000</lastBuildDate>
+    <item>
+      <title>“我一生中最大的好处就是与沃伦一起度过不受打扰的时光。” https://bit.ly/4jnbbBY</title>
+      <link>https://x.com/BusinessInsider/status/2129208676816663008</link>
+      <description>&lt;p&gt;“我一生中最大的好处就是与沃伦一起度过不受打扰的时光。” https://bit.ly/4jnbbBY&lt;/p&gt;&lt;p&gt;&amp;quot;The greatest perk of my life has been having uninterrupted time with Warren.&amp;quot; https://bit.ly/4jnbbBY&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;“我一生中最大的好处就是与沃伦一起度过不受打扰的时光。” https://bit.ly/4jnbbBY&lt;/p&gt;&lt;p&gt;&amp;quot;The greatest perk of my life has been having uninterrupted time with Warren.&amp;quot; https://bit.ly/4jnbbBY&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/BusinessInsider/status/2129208676816663008</guid>
+      <pubDate>Sat, 05 Dec 2026 13:38:01 +0000</pubDate>
+    </item>
     <item>
       <title>“这些天，在我问自己是否想要老板的工作之前，我会先尝试问一个不同的问题：我希望我</title>
       <link>https://x.com/BusinessInsider/status/2129198574579655113</link>
@@ -158,14 +166,6 @@
       <content:encoded>&lt;p&gt;高盛分析师表示，人工智能数据中心的建设应该会持续到 2028 年，从而提振芯片和其他硬件产品。 https://bit.ly/4A0m7Kw&lt;/p&gt;&lt;p&gt;Goldman analysts said that the AI data center buildout should extend through 2028, boosting chips and other hardware names. https://bit.ly/4A0m7Kw&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/BusinessInsider/status/2128929157069386082</guid>
       <pubDate>Fri, 04 Dec 2026 19:07:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>消费习惯的改变可能导致某些行业失业。 https://bit.ly/4fynVU3</title>
-      <link>https://x.com/BusinessInsider/status/2128927952922378751</link>
-      <description>&lt;p&gt;消费习惯的改变可能导致某些行业失业。 https://bit.ly/4fynVU3&lt;/p&gt;&lt;p&gt;Changes in spending habits could be contributing to job losses in some sectors. https://bit.ly/4fynVU3&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;消费习惯的改变可能导致某些行业失业。 https://bit.ly/4fynVU3&lt;/p&gt;&lt;p&gt;Changes in spending habits could be contributing to job losses in some sectors. https://bit.ly/4fynVU3&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/BusinessInsider/status/2128927952922378751</guid>
-      <pubDate>Fri, 04 Dec 2026 19:02:32 +0000</pubDate>
     </item>
   </channel>
 </rss>
