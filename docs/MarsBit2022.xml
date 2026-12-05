@@ -6,7 +6,15 @@
     <description>Posts from x.com/MarsBit2022</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 05 Dec 2026 04:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 08:00:00 +0000</lastBuildDate>
+    <item>
+      <title>睁眼新大雷，比特币跌至42000美元，又是AI攻破密码学传言 比特币24小时暴跌14.6%至451</title>
+      <link>https://x.com/MarsBit2022/status/2129123609960702396</link>
+      <description>&lt;p&gt;睁眼新大雷，比特币跌至42000美元，又是AI攻破密码学传言&lt;br/&gt;&lt;br/&gt;比特币24小时暴跌14.6%至45195美元，全网爆仓36.27亿美元，主因是市场误传OpenAI相关人士证明P=BQP理论，暗示传统密码学（如椭圆曲线加密）可能被普通计算机快速破解，引发恐慌；但OpenAI科学家已辟谣称消息为假，NSA仅提示需升级抗量子加密，未证实具体突破。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261205081609852805.html?lang=zh-CN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;睁眼新大雷，比特币跌至42000美元，又是AI攻破密码学传言&lt;br/&gt;&lt;br/&gt;比特币24小时暴跌14.6%至45195美元，全网爆仓36.27亿美元，主因是市场误传OpenAI相关人士证明P=BQP理论，暗示传统密码学（如椭圆曲线加密）可能被普通计算机快速破解，引发恐慌；但OpenAI科学家已辟谣称消息为假，NSA仅提示需升级抗量子加密，未证实具体突破。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261205081609852805.html?lang=zh-CN&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2129123609960702396</guid>
+      <pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>大白话解析：暴击BTC的“P=BQP”，为何极难证明 文章解析了‘P=BQP’被误传为已证明所引发</title>
       <link>https://x.com/MarsBit2022/status/2129063211899204013</link>
@@ -158,14 +166,6 @@
       <content:encoded>&lt;p&gt;比特币的量子危机是恐慌还是倒计时？&lt;br/&gt;&lt;br/&gt;八家科技巨头联署支持美国后量子密码迁移政策，引发市场对比特币椭圆曲线签名安全性的恐慌性抛售与误读；文章指出当前并无实际攻击证据，官方评估称威胁‘非立即且广泛’，风险本质是未来量子计算或AI辅助密码分析对secp256k1算法的长期挑战，而非即时破解，核心矛盾在于迁移的工程紧迫性与协议升级的审慎性之间的张力。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261203155709733744.html?lang=zh-CN&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/MarsBit2022/status/2128459232261681325</guid>
       <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>⚡观点：黄金是当前最佳AI、量子计算及通胀风险对冲资产 12 月 3 日，Capriole 基金创</title>
-      <link>https://x.com/MarsBit2022/status/2128454093429690464</link>
-      <description>&lt;p&gt;⚡观点：黄金是当前最佳AI、量子计算及通胀风险对冲资产&lt;br/&gt;&lt;br/&gt;12 月 3 日，Capriole 基金创始人 Charles Edwards 发文表示，黄金是目前全球最好的 AI、量子计算及通胀风险对冲资产，因为黄金无法被黑客攻击，而实验室合成黄金及小行星采矿在未来 5 年内不具备经济可行性。他将当前的黄金比作 2020 年尚未面临量子威胁时的比特币。 对于量子计算，Edwards 表示，该板块在经历一年的惨烈熊市后，终于开始出现起色，但仍需观察能否持续。他依然认为，量子计算是目前全球最被低估的技术，不过投资时机至关重要。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;⚡观点：黄金是当前最佳AI、量子计算及通胀风险对冲资产&lt;br/&gt;&lt;br/&gt;12 月 3 日，Capriole 基金创始人 Charles Edwards 发文表示，黄金是目前全球最好的 AI、量子计算及通胀风险对冲资产，因为黄金无法被黑客攻击，而实验室合成黄金及小行星采矿在未来 5 年内不具备经济可行性。他将当前的黄金比作 2020 年尚未面临量子威胁时的比特币。 对于量子计算，Edwards 表示，该板块在经历一年的惨烈熊市后，终于开始出现起色，但仍需观察能否持续。他依然认为，量子计算是目前全球最被低估的技术，不过投资时机至关重要。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2128454093429690464</guid>
-      <pubDate>Thu, 03 Dec 2026 11:39:35 +0000</pubDate>
     </item>
   </channel>
 </rss>

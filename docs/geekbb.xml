@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 05 Dec 2026 05:11:12 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 07:51:41 +0000</lastBuildDate>
+    <item>
+      <title>闲来无事，让 Gemini 4 Neon 在 PVE 里开了一台 256MB 的独立 Debian LXC 跑 Tailscal</title>
+      <link>https://x.com/geekbb/status/2129121515799187802</link>
+      <description>&lt;p&gt;闲来无事，让 Gemini 4 Neon 在 PVE 里开了一台 256MB 的独立 Debian LXC 跑 Tailscale 子网路由，OpenWrt 单 IP 放行 UDP，彻底告别 FRP 打洞，这应该是全屋无公网 IP 内网穿透最优解了吧。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYwnsCwboAAaq35.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;闲来无事，让 Gemini 4 Neon 在 PVE 里开了一台 256MB 的独立 Debian LXC 跑 Tailscale 子网路由，OpenWrt 单 IP 放行 UDP，彻底告别 FRP 打洞，这应该是全屋无公网 IP 内网穿透最优解了吧。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYwnsCwboAAaq35.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2129121515799187802</guid>
+      <pubDate>Sat, 05 Dec 2026 07:51:41 +0000</pubDate>
+    </item>
     <item>
       <title>Google Al 半个月的用量，如果没有 Google Al Pro 订阅，换算成纯 Gemini API Key 调</title>
       <link>https://x.com/geekbb/status/2129081128934121667</link>
@@ -200,16 +210,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYkgrEtakAA77Ps.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2128268293190582404</guid>
       <pubDate>Wed, 02 Dec 2026 23:21:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>这是把 Deepseek V5 发布了吗</title>
-      <link>https://x.com/geekbb/status/2128151173958082847</link>
-      <description>&lt;p&gt;这是把 Deepseek V5 发布了吗&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/jasontitus/status/2127879844629500070"&gt;@jasontitus&lt;/a&gt;&lt;/p&gt;&lt;p&gt;向 Inkling 学习，我在 Deepseek v4.1 1017 中添加了一个 132 MB 循环适配器，使其更智能、更快&lt;br/&gt;&lt;br/&gt;循环DeepSeek-V4.1-Flash的8个中间层：&lt;br/&gt;• +9.1% LiveCodeBench（最难时 +23.1%）&lt;br/&gt;• &amp;lt;think&amp;gt; 标记减少 27%（答案速度加快约 9%）&lt;br/&gt;• 1.75 位 Mac：25% -&amp;gt; 100% 已解决&lt;/p&gt;&lt;p&gt;Learning from Inkling, I added a 132 MB loop adapter to Deepseek v4.1 1017 making it smarter and faster&lt;br/&gt;&lt;br/&gt;Looping 8 middle layers of DeepSeek-V4.1-Flash:&lt;br/&gt;• +9.1% LiveCodeBench (+23.1% on hardest)&lt;br/&gt;• 27% fewer &amp;lt;think&amp;gt; tokens (~9% faster answers)&lt;br/&gt;• 1.75-bit Mac: 25% -&amp;gt; 100% solved&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYe_XMaaAAAg6zr.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;这是把 Deepseek V5 发布了吗&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/jasontitus/status/2127879844629500070"&gt;@jasontitus&lt;/a&gt;&lt;/p&gt;&lt;p&gt;向 Inkling 学习，我在 Deepseek v4.1 1017 中添加了一个 132 MB 循环适配器，使其更智能、更快&lt;br/&gt;&lt;br/&gt;循环DeepSeek-V4.1-Flash的8个中间层：&lt;br/&gt;• +9.1% LiveCodeBench（最难时 +23.1%）&lt;br/&gt;• &amp;lt;think&amp;gt; 标记减少 27%（答案速度加快约 9%）&lt;br/&gt;• 1.75 位 Mac：25% -&amp;gt; 100% 已解决&lt;/p&gt;&lt;p&gt;Learning from Inkling, I added a 132 MB loop adapter to Deepseek v4.1 1017 making it smarter and faster&lt;br/&gt;&lt;br/&gt;Looping 8 middle layers of DeepSeek-V4.1-Flash:&lt;br/&gt;• +9.1% LiveCodeBench (+23.1% on hardest)&lt;br/&gt;• 27% fewer &amp;lt;think&amp;gt; tokens (~9% faster answers)&lt;br/&gt;• 1.75-bit Mac: 25% -&amp;gt; 100% solved&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYe_XMaaAAAg6zr.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2128151173958082847</guid>
-      <pubDate>Wed, 02 Dec 2026 15:35:53 +0000</pubDate>
     </item>
   </channel>
 </rss>
