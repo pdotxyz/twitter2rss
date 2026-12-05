@@ -6,7 +6,17 @@
     <description>Posts from x.com/xzzzjpl</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 05 Dec 2026 04:24:56 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 22:54:45 +0000</lastBuildDate>
+    <item>
+      <title>这篇文章写得很全面，值得大家看一看。</title>
+      <link>https://x.com/xzzzjpl/status/2129348782127206542</link>
+      <description>&lt;p&gt;这篇文章写得很全面，值得大家看一看。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/LenardReads/status/2129237809923789112"&gt;@LenardReads&lt;/a&gt;&lt;/p&gt;&lt;p&gt;https://x.com/i/article/2129233365572161536&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;这篇文章写得很全面，值得大家看一看。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/LenardReads/status/2129237809923789112"&gt;@LenardReads&lt;/a&gt;&lt;/p&gt;&lt;p&gt;https://x.com/i/article/2129233365572161536&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/xzzzjpl/status/2129348782127206542</guid>
+      <pubDate>Sat, 05 Dec 2026 22:54:45 +0000</pubDate>
+    </item>
     <item>
       <title>老鲁穿越了！</title>
       <link>https://x.com/xzzzjpl/status/2129069485131002202</link>
@@ -188,16 +198,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/zaobaosg/status/2127910905123938491"&gt;@zaobaosg&lt;/a&gt;&lt;/p&gt;&lt;p&gt;股神巴菲特去世，享年96岁。路透社报道，伯克希尔哈撒韦公司（Berkshire Hathaway）星期二（12月1日）证实巴菲特的死讯。 https://zb.sg/yggUF&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYfbr-7WIAAn9bz.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/xzzzjpl/status/2127915438264963365</guid>
       <pubDate>Tue, 01 Dec 2026 23:59:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>这届中纪委真牛，原来的中纪委是逮着退休的市委书记兼省政协副主席使劲锤，这届中纪委</title>
-      <link>https://x.com/xzzzjpl/status/2127692787495878936</link>
-      <description>&lt;p&gt;这届中纪委真牛，原来的中纪委是逮着退休的市委书记兼省政协副主席使劲锤，这届中纪委是逮着退休的省委书记使劲锤。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYcVUEnasAAoBzA.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;这届中纪委真牛，原来的中纪委是逮着退休的市委书记兼省政协副主席使劲锤，这届中纪委是逮着退休的省委书记使劲锤。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYcVUEnasAAoBzA.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/xzzzjpl/status/2127692787495878936</guid>
-      <pubDate>Tue, 01 Dec 2026 09:14:25 +0000</pubDate>
     </item>
   </channel>
 </rss>
