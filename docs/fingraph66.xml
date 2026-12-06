@@ -6,7 +6,17 @@
     <description>Posts from x.com/fingraph66</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 06 Dec 2026 00:00:01 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 00:26:00 +0000</lastBuildDate>
+    <item>
+      <title>Media post</title>
+      <link>https://x.com/fingraph66/status/2129371743923974536</link>
+      <description>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYyQ2XubUAAtqmB.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYyQ2XubUAAtqmB.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fingraph66/status/2129371743923974536</guid>
+      <pubDate>Sun, 06 Dec 2026 00:26:00 +0000</pubDate>
+    </item>
     <item>
       <title>牛津经济研究院指出，美国核心通胀正面临两股力量拉锯，其中AI热潮推高存储芯片等商品</title>
       <link>https://x.com/fingraph66/status/2129365205150773715</link>
@@ -196,16 +206,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYx20N-bEAAHvln.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fingraph66/status/2129207375081111754</guid>
       <pubDate>Sat, 05 Dec 2026 13:32:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>牛津经济研究院对2026年初以来美国10年期国债收益率累计变动进行因子拆解发现，市场普</title>
-      <link>https://x.com/fingraph66/status/2129188285138473395</link>
-      <description>&lt;p&gt;牛津经济研究院对2026年初以来美国10年期国债收益率累计变动进行因子拆解发现，市场普遍渲染的财政赤字担忧并非今年国债收益率上涨的主导原因，原因占比最大的是“预期实际短端利率路径”（反映AI基建热潮推升增长与政策利率预期），其次是通胀预期上升与实际期限溢价走高，通胀风险溢价仅占微末。来源：法国外贸银行&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYwg8DKacAAwgtd.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;牛津经济研究院对2026年初以来美国10年期国债收益率累计变动进行因子拆解发现，市场普遍渲染的财政赤字担忧并非今年国债收益率上涨的主导原因，原因占比最大的是“预期实际短端利率路径”（反映AI基建热潮推升增长与政策利率预期），其次是通胀预期上升与实际期限溢价走高，通胀风险溢价仅占微末。来源：法国外贸银行&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYwg8DKacAAwgtd.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fingraph66/status/2129188285138473395</guid>
-      <pubDate>Sat, 05 Dec 2026 12:17:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
