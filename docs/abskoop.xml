@@ -6,7 +6,17 @@
     <description>Posts from x.com/abskoop</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 05 Dec 2026 06:50:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 18:16:07 +0000</lastBuildDate>
+    <item>
+      <title>iOS 27.3 beta 微信菜单🤡</title>
+      <link>https://x.com/abskoop/status/2129641047785689313</link>
+      <description>&lt;p&gt;iOS 27.3 beta 微信菜单🤡&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY4BPfBbMAAk-rd.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;iOS 27.3 beta 微信菜单🤡&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY4BPfBbMAAk-rd.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/abskoop/status/2129641047785689313</guid>
+      <pubDate>Sun, 06 Dec 2026 18:16:07 +0000</pubDate>
+    </item>
     <item>
       <title>Claude和ChatGPT 、Gemini 差这么多的吗🥲</title>
       <link>https://x.com/abskoop/status/2129105992730460417</link>
@@ -206,16 +216,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYd4NkIacAAegjS.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/abskoop/status/2127801861570965903</guid>
       <pubDate>Tue, 01 Dec 2026 16:27:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>哈哈哈 我竟然看完了 说话一针见血</title>
-      <link>https://x.com/abskoop/status/2127780258875113594</link>
-      <description>&lt;p&gt;哈哈哈 我竟然看完了 说话一针见血&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2127764087232933888/img/7CqIyp1L8m8i5ZXs.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;哈哈哈 我竟然看完了 说话一针见血&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2127764087232933888/img/7CqIyp1L8m8i5ZXs.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/abskoop/status/2127780258875113594</guid>
-      <pubDate>Tue, 01 Dec 2026 15:02:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
