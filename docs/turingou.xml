@@ -6,7 +6,17 @@
     <description>Posts from x.com/turingou</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 06 Dec 2026 09:36:59 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 11:43:33 +0000</lastBuildDate>
+    <item>
+      <title>最终一切都会是数字模拟的，在现在的世界当中，如果它不是模拟的：第一，可能是它在数</title>
+      <link>https://x.com/turingou/status/2129542254486507925</link>
+      <description>&lt;p&gt;最终一切都会是数字模拟的，在现在的世界当中，如果它不是模拟的：第一，可能是它在数学意义上不成立。第二，可能是它在工程意义上太复杂，以至于成本太大。但是，两个维度的智慧都在由 AI 帮助我们逼近。最终一切都会成为数字模拟，甚至我们自己本身。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2129542237323436032/img/0I9YEsED6sgQJj2r.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;最终一切都会是数字模拟的，在现在的世界当中，如果它不是模拟的：第一，可能是它在数学意义上不成立。第二，可能是它在工程意义上太复杂，以至于成本太大。但是，两个维度的智慧都在由 AI 帮助我们逼近。最终一切都会成为数字模拟，甚至我们自己本身。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2129542237323436032/img/0I9YEsED6sgQJj2r.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/turingou/status/2129542254486507925</guid>
+      <pubDate>Sun, 06 Dec 2026 11:43:33 +0000</pubDate>
+    </item>
     <item>
       <title>昨天吃完晚饭回来看 Netflix 伊藤润二的《涡卷》，结果看着看着睡着了，整整睡了十几</title>
       <link>https://x.com/turingou/status/2129510405563376112</link>
@@ -178,14 +188,6 @@
       <content:encoded>&lt;p&gt;Github CI 又大规模故障了。。。&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/turingou/status/2128194444512084161</guid>
       <pubDate>Wed, 02 Dec 2026 18:27:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>今天终于彻底删除了我在本地电脑的代码仓库和东京服务器的代码仓库，彻底将软件开发这</title>
-      <link>https://x.com/turingou/status/2128150744285196386</link>
-      <description>&lt;p&gt;今天终于彻底删除了我在本地电脑的代码仓库和东京服务器的代码仓库，彻底将软件开发这一工作迁移到了 coding agent 的云环境！我可以告别本地电脑，完全用手机和 iPad 自动化运行这一切了！&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;今天终于彻底删除了我在本地电脑的代码仓库和东京服务器的代码仓库，彻底将软件开发这一工作迁移到了 coding agent 的云环境！我可以告别本地电脑，完全用手机和 iPad 自动化运行这一切了！&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/turingou/status/2128150744285196386</guid>
-      <pubDate>Wed, 02 Dec 2026 15:34:11 +0000</pubDate>
     </item>
   </channel>
 </rss>
