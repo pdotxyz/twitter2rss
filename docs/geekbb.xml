@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 06 Dec 2026 01:23:36 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 02:47:00 +0000</lastBuildDate>
+    <item>
+      <title>我绷不住了</title>
+      <link>https://x.com/geekbb/status/2129407227643716066</link>
+      <description>&lt;p&gt;我绷不住了&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2129384921383002112/img/F74k3W6t6UGjoZp9.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;我绷不住了&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2129384921383002112/img/F74k3W6t6UGjoZp9.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2129407227643716066</guid>
+      <pubDate>Sun, 06 Dec 2026 02:47:00 +0000</pubDate>
+    </item>
     <item>
       <title>虽然 Antigravity 有很多问题，但人类还是迷失在一次次重置当中……</title>
       <link>https://x.com/geekbb/status/2129386239195509113</link>
@@ -210,16 +220,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/AnthropicAI/status/2128328091781226844"&gt;@AnthropicAI&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 和 Oracle 关于向后量子密码学过渡的联合声明：&lt;br/&gt;&lt;br/&gt;我们强烈支持美国政府发布的指导意见，敦促各组织转向美国国家标准与技术研究院 (NIST) 后量子密码学 (PQC) 标准中的算法，并尽快加速迁移。我们正在努力支持组织和政府在互联网上实施这一变革。&lt;br/&gt;&lt;br/&gt;https://www.anthropic.com/news/joint-statement-post-quantum-cryptography&lt;/p&gt;&lt;p&gt;Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography:&lt;br/&gt;&lt;br/&gt;We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet.&lt;br/&gt;&lt;br/&gt;https://www.anthropic.com/news/joint-statement-post-quantum-cryptography&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2128361839591621036</guid>
       <pubDate>Thu, 03 Dec 2026 05:33:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>RT: Jumpro - 原生 macOS 快捷导航菜单工具，用来集中管理常用的文件、文件夹、应用和网页</title>
-      <link>https://x.com/jaywcjlove/status/2128320507825340611</link>
-      <description>&lt;p&gt;Jumpro - 原生 macOS 快捷导航菜单工具，用来集中管理常用的文件、文件夹、应用和网页链接，让你随时快速打开它们。&lt;br/&gt;&lt;br/&gt;👉 https://github.com/jaywcjlove/jumpro&lt;br/&gt;&lt;br/&gt;简单来说：把经常访问的东西放进一个菜单，需要时按快捷键就能打开，不用再去 Finder 或桌面寻找。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYlPk1EbMAAjFy5.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Jumpro - 原生 macOS 快捷导航菜单工具，用来集中管理常用的文件、文件夹、应用和网页链接，让你随时快速打开它们。&lt;br/&gt;&lt;br/&gt;👉 https://github.com/jaywcjlove/jumpro&lt;br/&gt;&lt;br/&gt;简单来说：把经常访问的东西放进一个菜单，需要时按快捷键就能打开，不用再去 Finder 或桌面寻找。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYlPk1EbMAAjFy5.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/jaywcjlove/status/2128320507825340611</guid>
-      <pubDate>Thu, 03 Dec 2026 02:48:46 +0000</pubDate>
     </item>
   </channel>
 </rss>
