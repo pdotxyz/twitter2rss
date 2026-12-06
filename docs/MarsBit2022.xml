@@ -6,7 +6,15 @@
     <description>Posts from x.com/MarsBit2022</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 06 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 04:00:00 +0000</lastBuildDate>
+    <item>
+      <title>屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了 中国开发者Misa Zhu历时8年独立开发开源项</title>
+      <link>https://x.com/MarsBit2022/status/2129425599743832463</link>
+      <description>&lt;p&gt;屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了&lt;br/&gt;&lt;br/&gt;中国开发者Misa Zhu历时8年独立开发开源项目EwokOS及KUDA框架，实现对英伟达、高通、博通GPU的底层驱动支持与CUDA API级兼容，性能超越英伟达官方TensorRT，在边缘AI设备上展现极低内存占用与高推理效率，挑战封闭AI软件生态。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261205111618030591.html?lang=zh-CN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了&lt;br/&gt;&lt;br/&gt;中国开发者Misa Zhu历时8年独立开发开源项目EwokOS及KUDA框架，实现对英伟达、高通、博通GPU的底层驱动支持与CUDA API级兼容，性能超越英伟达官方TensorRT，在边缘AI设备上展现极低内存占用与高推理效率，挑战封闭AI软件生态。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261205111618030591.html?lang=zh-CN&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2129425599743832463</guid>
+      <pubDate>Sun, 06 Dec 2026 04:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>比特币“跌倒”，AI 和黄金“吃饱” 受美国国家安全局及科技巨头联合发布抗量子加密迁移警</title>
       <link>https://x.com/MarsBit2022/status/2129365201879548349</link>
@@ -158,14 +166,6 @@
       <content:encoded>&lt;p&gt;⚡火币HTX首席分析师Cloud：市场抛压有所减轻，但增量资金不足制约行情反转&lt;br/&gt;&lt;br/&gt;12月4日，火币HTX首席分析师Cloud表示，从历史周期来看，2018年和2022年比特币熊市最大回撤幅度分别约为85%和78%，而本轮比特币自126,000美元高点回落至50,855美元，累计跌幅约60%，尚未触及历史熊市回撤极值，仍存在进一步下探的可能。但78%至85%的回撤属于极端情形，不宜简单线性外推，作为本轮熊市的底部判断依据。&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/MarsBit2022/status/2128675690187010104</guid>
       <pubDate>Fri, 04 Dec 2026 02:20:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>⚡Lyn Alden：聪明人常推演恐怖情景，忽视现实摩擦 宏观分析师、《Broken Money》作者</title>
-      <link>https://x.com/MarsBit2022/status/2128659552203944221</link>
-      <description>&lt;p&gt;⚡Lyn Alden：聪明人常推演恐怖情景，忽视现实摩擦&lt;br/&gt;&lt;br/&gt;宏观分析师、《Broken Money》作者、比特币风险投资机构 Ego Death Capital 普通合伙人 Lyn Alden，在 X 上回复 Mike Ippolito 关于是否应销毁中本聪所持比特币的提问。Mike Ippolito 询问是否存在不销毁这些比特币的有力论证，并表示自己理解相关犹豫，但若不做此事，比特币似乎将以 100% 的确定性归零。Lyn Alden 随后概括称，聪明人经常把自己推演进恐怖情景，并基于这些想法采取行动，却没有充分考虑现实世界中的摩擦与响应机制。在同一串回复中，Lyn Alden 提出不冻结中本聪比特币的论证。她称中本聪的比特币约占网络的 5%，并追问，若市场理解这些比特币被成本极高的量子计算机盗取后出售，出售约占网络 5% 的比特币是否就会使比特币以 100% 的确定性归零。她还称，这些比特币并非集中在单一地址，而是分散在多个挖矿地址中，攻击全部地址需要大量量子计算工作，几乎是另一种工作量证明，并非免费获取。她同时追问被取走的比特币是否会被快速换成法币、攻击者是否愿意这样做、交易所是否允许大规模出售，并提及 Bitfinex 被盗事件中巨额比特币难以实际花费的情形。她还表示，若早期量子计算采用者是公开的大型公司，其身份可以被识别。Lyn Alden 还表示，冻结比特币会树立麻烦的先例。她称，为比特币增加后量子签名属于个人主义做法，可为仍在使用网络的用户提供保护自身比特币的选项；但为了价格而冻结比特币则属于集体主义，并代表一项治理决定。她同时提出，除中本聪的比特币外还存在其他沉寂比特币，量子计算何时能够取得这些比特币、届时网络规模会有多大，也需要纳入考量。她称，若大型公司建造成本极高的量子计算机，并开始从不会迁移到后量子地址的沉寂地址中取走比特币，这更像是一段临时的二次工作量证明时期。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;⚡Lyn Alden：聪明人常推演恐怖情景，忽视现实摩擦&lt;br/&gt;&lt;br/&gt;宏观分析师、《Broken Money》作者、比特币风险投资机构 Ego Death Capital 普通合伙人 Lyn Alden，在 X 上回复 Mike Ippolito 关于是否应销毁中本聪所持比特币的提问。Mike Ippolito 询问是否存在不销毁这些比特币的有力论证，并表示自己理解相关犹豫，但若不做此事，比特币似乎将以 100% 的确定性归零。Lyn Alden 随后概括称，聪明人经常把自己推演进恐怖情景，并基于这些想法采取行动，却没有充分考虑现实世界中的摩擦与响应机制。在同一串回复中，Lyn Alden 提出不冻结中本聪比特币的论证。她称中本聪的比特币约占网络的 5%，并追问，若市场理解这些比特币被成本极高的量子计算机盗取后出售，出售约占网络 5% 的比特币是否就会使比特币以 100% 的确定性归零。她还称，这些比特币并非集中在单一地址，而是分散在多个挖矿地址中，攻击全部地址需要大量量子计算工作，几乎是另一种工作量证明，并非免费获取。她同时追问被取走的比特币是否会被快速换成法币、攻击者是否愿意这样做、交易所是否允许大规模出售，并提及 Bitfinex 被盗事件中巨额比特币难以实际花费的情形。她还表示，若早期量子计算采用者是公开的大型公司，其身份可以被识别。Lyn Alden 还表示，冻结比特币会树立麻烦的先例。她称，为比特币增加后量子签名属于个人主义做法，可为仍在使用网络的用户提供保护自身比特币的选项；但为了价格而冻结比特币则属于集体主义，并代表一项治理决定。她同时提出，除中本聪的比特币外还存在其他沉寂比特币，量子计算何时能够取得这些比特币、届时网络规模会有多大，也需要纳入考量。她称，若大型公司建造成本极高的量子计算机，并开始从不会迁移到后量子地址的沉寂地址中取走比特币，这更像是一段临时的二次工作量证明时期。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2128659552203944221</guid>
-      <pubDate>Fri, 04 Dec 2026 01:16:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

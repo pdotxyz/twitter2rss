@@ -6,16 +6,16 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 06 Dec 2026 02:47:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 03:31:04 +0000</lastBuildDate>
     <item>
-      <title>我绷不住了</title>
-      <link>https://x.com/geekbb/status/2129407227643716066</link>
-      <description>&lt;p&gt;我绷不住了&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2129384921383002112/img/F74k3W6t6UGjoZp9.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;我绷不住了&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2129384921383002112/img/F74k3W6t6UGjoZp9.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2129407227643716066</guid>
-      <pubDate>Sun, 06 Dec 2026 02:47:00 +0000</pubDate>
+      <title>为不愿学习 Vim 键位的终端用户提供开箱即用、支持完整鼠标操作的轻量级终端代码编辑</title>
+      <link>https://x.com/geekbb/status/2129418316813054316</link>
+      <description>&lt;p&gt;为不愿学习 Vim 键位的终端用户提供开箱即用、支持完整鼠标操作的轻量级终端代码编辑器。&lt;br/&gt;&lt;br/&gt;https://github.com/haris-rancevas/tie&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/tweet_video_thumb/HY02jXhaUAA7P2U.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;为不愿学习 Vim 键位的终端用户提供开箱即用、支持完整鼠标操作的轻量级终端代码编辑器。&lt;br/&gt;&lt;br/&gt;https://github.com/haris-rancevas/tie&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/tweet_video_thumb/HY02jXhaUAA7P2U.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2129418316813054316</guid>
+      <pubDate>Sun, 06 Dec 2026 03:31:04 +0000</pubDate>
     </item>
     <item>
       <title>虽然 Antigravity 有很多问题，但人类还是迷失在一次次重置当中……</title>

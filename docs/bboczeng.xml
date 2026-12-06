@@ -6,7 +6,119 @@
     <description>Posts from x.com/bboczeng</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 06 Dec 2026 03:01:03 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 04:00:51 +0000</lastBuildDate>
+    <item>
+      <title>这不就是循环贷吗 怎么没人报道？ 仅仅是我都“报道”过很多次了 老黄背后的flywheel，</title>
+      <link>https://x.com/bboczeng/status/2129425812889964617</link>
+      <description>&lt;p&gt;这不就是循环贷吗&lt;br/&gt;&lt;br/&gt;怎么没人报道？&lt;br/&gt;&lt;br/&gt;仅仅是我都“报道”过很多次了&lt;br/&gt;&lt;br/&gt;老黄背后的flywheel，开源模型，东南亚数据中心和中国客户之间的关系&lt;br/&gt;&lt;br/&gt;你指的是“国内新闻”是吧，&lt;br/&gt;&lt;br/&gt;那算了&lt;br/&gt;&lt;br/&gt;涉嫌自证其罪的敏感话题，故意不说罢了&lt;br/&gt;&lt;br/&gt;他们面对黄仁勋的听证会还在喊冤呢&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/jay30494/status/2129195029206020353"&gt;@jay30494&lt;/a&gt;&lt;/p&gt;&lt;p&gt;4日的下跌，有一件国内新闻没报道的事情。&lt;br/&gt;&lt;br/&gt;一个链条。&lt;br/&gt;&lt;br/&gt;引爆点是&amp;quot;数据中心托管退订潮&amp;quot;，最早在2026年12月3日被公开披露，并在12月4日随着OpenAI营收利空发酵而进一步显现。&lt;br/&gt;&lt;br/&gt;接下来的鬼故事由我口述，不贴信息和来源了。感兴趣可以自己核实。&lt;br/&gt;&lt;br/&gt;因为我突然发现，在这一整段的时间内，这些新闻根本没有出现过。&lt;br/&gt;&lt;br/&gt;我想我不是最聪明的，有人知道，但没报，那肯定是被🤭了。&lt;br/&gt;&lt;br/&gt;先说黄被调查。&lt;br/&gt;&lt;br/&gt;黄为了卖卡，给买卡的人做了担保，如果这些人建设了数据中心，但租不出去，押金由英伟达垫付。&lt;br/&gt;&lt;br/&gt;同时，黄大概是帮这些人联系了客户。帮他们盈利。&lt;br/&gt;&lt;br/&gt;黄卸任后，董事会不认他的这些担保。不同意替他们付租金。&lt;br/&gt;&lt;br/&gt;这个事情大概是11月18日至22日公开的。&lt;br/&gt;&lt;br/&gt;但黄卸任之前，新管理层对担保的事情的态度，就应该是很多人都知道。&lt;br/&gt;&lt;br/&gt;黄12日离职，也就证明了，新管理层的态度将被执行。&lt;br/&gt;&lt;br/&gt;按理说，建数据中心这批人，如果他们盈利，自己付租金，这个担保有没有也无所谓。&lt;br/&gt;&lt;br/&gt;但是，美国限制算力出口的新规，在16号公布，19号生效。&lt;br/&gt;&lt;br/&gt;东南亚的算力中心占英伟达客户的10-15%。&lt;br/&gt;&lt;br/&gt;这些算力中心的大部分客户，都是中国人。&lt;br/&gt;&lt;br/&gt;所以中国人都退租了，这些算力中心没收入了。&lt;br/&gt;&lt;br/&gt;美国本土的算力中心，相信也有不少中国客户退租。&lt;br/&gt;&lt;br/&gt;租算力的需求，一下就少一截。&lt;br/&gt;&lt;br/&gt;以前的订单没了，算力中心就需要把空出来的算力再转租，转租就得降价。&lt;br/&gt;&lt;br/&gt;11月8日至24日，租金开始下跌，从10美元每小时跌到7美元。一直至今。&lt;br/&gt;&lt;br/&gt;高端一点的，spacex的租金也从15降到10。&lt;br/&gt;&lt;br/&gt;ant这个瘪犊子玩意，前面刚嚷嚷要限制ai发展。后脚找spacex退租了5万张h200。被报道出来的时间是11月25日。&lt;br/&gt;&lt;br/&gt;spacex只好把这批卡转租，转租租金是5美元每小时。&lt;br/&gt;&lt;br/&gt;这对卡租赁合约是个巨大的冲击。&lt;br/&gt;&lt;br/&gt;卡租金这玩意，也被美国人做成了合约。&lt;br/&gt;&lt;br/&gt;于是合约暴跌。&lt;br/&gt;&lt;br/&gt;11月27日，就是公布这个暴跌价的日期。&lt;br/&gt;&lt;br/&gt;各型号的远期合约，都下跌30-50%。&lt;br/&gt;&lt;br/&gt;于是，数据中心的其他客户，纷纷跑来退租。&lt;br/&gt;&lt;br/&gt;在12月3日，被爆出来，有个退租潮。&lt;br/&gt;&lt;br/&gt;12月4日，和openai业绩不及预期的事情一起发酵了。&lt;br/&gt;&lt;br/&gt;因为数据中心客户少了，远期租金暴跌了。数据中心就去找英伟达退芯片了。&lt;br/&gt;&lt;br/&gt;退的是2027年一季度的b300和gb300。一退就是好几百台。&lt;br/&gt;&lt;br/&gt;退了，那订单就少了，原料就过剩了。&lt;br/&gt;&lt;br/&gt;众所周知，整个硬科技，大部分都是靠英伟达一家养着的。&lt;br/&gt;&lt;br/&gt;什么pcb，什么光模块，什么存储。&lt;br/&gt;&lt;br/&gt;英伟达减少采购，那ai全业绩增速放缓。&lt;br/&gt;&lt;br/&gt;租金下降，数据中心赚钱不行了。&lt;br/&gt;&lt;br/&gt;没人买算力，就没人开数据中心，没有数据中心，就没人买芯片，没人买芯片，科技一条线都噶。&lt;br/&gt;&lt;br/&gt;当然，这还不是最鬼的。&lt;br/&gt;&lt;br/&gt;那些人建数据中心，那肯定是贷款的。&lt;br/&gt;&lt;br/&gt;数据中心盈利一旦下降，如果出现还不上钱的情况，那就要爆一爆了，&lt;br/&gt;&lt;br/&gt;首先二手处置的，价格一定便宜吧。&lt;br/&gt;&lt;br/&gt;再，既然有因为不赚钱爆的，那么肯定没人新建了吧。&lt;br/&gt;&lt;br/&gt;再，既然有爆的，是不是就有抽贷？&lt;br/&gt;&lt;br/&gt;一口气打死一条链？&lt;br/&gt;&lt;br/&gt;4号同一天，英伟达cds5年期利差彪涨147.27个基点。&lt;br/&gt;&lt;br/&gt;所以，大家都知道btc3号崩了，却不知道远期算力价格，跌的比btc还要多。&lt;br/&gt;&lt;br/&gt;而这件事，这一整个逻辑，新闻里没人提过。&lt;br/&gt;&lt;br/&gt;你在任何地方都搜不到。&lt;br/&gt;&lt;br/&gt;大家看黄，只是觉得，他一辞任，股市就大跌。&lt;br/&gt;&lt;br/&gt;应该是不知道，这背后，连带着芯片法案一起，是一整套逻辑。&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;这不就是循环贷吗&lt;br/&gt;&lt;br/&gt;怎么没人报道？&lt;br/&gt;&lt;br/&gt;仅仅是我都“报道”过很多次了&lt;br/&gt;&lt;br/&gt;老黄背后的flywheel，开源模型，东南亚数据中心和中国客户之间的关系&lt;br/&gt;&lt;br/&gt;你指的是“国内新闻”是吧，&lt;br/&gt;&lt;br/&gt;那算了&lt;br/&gt;&lt;br/&gt;涉嫌自证其罪的敏感话题，故意不说罢了&lt;br/&gt;&lt;br/&gt;他们面对黄仁勋的听证会还在喊冤呢&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/jay30494/status/2129195029206020353"&gt;@jay30494&lt;/a&gt;&lt;/p&gt;&lt;p&gt;4日的下跌，有一件国内新闻没报道的事情。&lt;br/&gt;&lt;br/&gt;一个链条。&lt;br/&gt;&lt;br/&gt;引爆点是&amp;quot;数据中心托管退订潮&amp;quot;，最早在2026年12月3日被公开披露，并在12月4日随着OpenAI营收利空发酵而进一步显现。&lt;br/&gt;&lt;br/&gt;接下来的鬼故事由我口述，不贴信息和来源了。感兴趣可以自己核实。&lt;br/&gt;&lt;br/&gt;因为我突然发现，在这一整段的时间内，这些新闻根本没有出现过。&lt;br/&gt;&lt;br/&gt;我想我不是最聪明的，有人知道，但没报，那肯定是被🤭了。&lt;br/&gt;&lt;br/&gt;先说黄被调查。&lt;br/&gt;&lt;br/&gt;黄为了卖卡，给买卡的人做了担保，如果这些人建设了数据中心，但租不出去，押金由英伟达垫付。&lt;br/&gt;&lt;br/&gt;同时，黄大概是帮这些人联系了客户。帮他们盈利。&lt;br/&gt;&lt;br/&gt;黄卸任后，董事会不认他的这些担保。不同意替他们付租金。&lt;br/&gt;&lt;br/&gt;这个事情大概是11月18日至22日公开的。&lt;br/&gt;&lt;br/&gt;但黄卸任之前，新管理层对担保的事情的态度，就应该是很多人都知道。&lt;br/&gt;&lt;br/&gt;黄12日离职，也就证明了，新管理层的态度将被执行。&lt;br/&gt;&lt;br/&gt;按理说，建数据中心这批人，如果他们盈利，自己付租金，这个担保有没有也无所谓。&lt;br/&gt;&lt;br/&gt;但是，美国限制算力出口的新规，在16号公布，19号生效。&lt;br/&gt;&lt;br/&gt;东南亚的算力中心占英伟达客户的10-15%。&lt;br/&gt;&lt;br/&gt;这些算力中心的大部分客户，都是中国人。&lt;br/&gt;&lt;br/&gt;所以中国人都退租了，这些算力中心没收入了。&lt;br/&gt;&lt;br/&gt;美国本土的算力中心，相信也有不少中国客户退租。&lt;br/&gt;&lt;br/&gt;租算力的需求，一下就少一截。&lt;br/&gt;&lt;br/&gt;以前的订单没了，算力中心就需要把空出来的算力再转租，转租就得降价。&lt;br/&gt;&lt;br/&gt;11月8日至24日，租金开始下跌，从10美元每小时跌到7美元。一直至今。&lt;br/&gt;&lt;br/&gt;高端一点的，spacex的租金也从15降到10。&lt;br/&gt;&lt;br/&gt;ant这个瘪犊子玩意，前面刚嚷嚷要限制ai发展。后脚找spacex退租了5万张h200。被报道出来的时间是11月25日。&lt;br/&gt;&lt;br/&gt;spacex只好把这批卡转租，转租租金是5美元每小时。&lt;br/&gt;&lt;br/&gt;这对卡租赁合约是个巨大的冲击。&lt;br/&gt;&lt;br/&gt;卡租金这玩意，也被美国人做成了合约。&lt;br/&gt;&lt;br/&gt;于是合约暴跌。&lt;br/&gt;&lt;br/&gt;11月27日，就是公布这个暴跌价的日期。&lt;br/&gt;&lt;br/&gt;各型号的远期合约，都下跌30-50%。&lt;br/&gt;&lt;br/&gt;于是，数据中心的其他客户，纷纷跑来退租。&lt;br/&gt;&lt;br/&gt;在12月3日，被爆出来，有个退租潮。&lt;br/&gt;&lt;br/&gt;12月4日，和openai业绩不及预期的事情一起发酵了。&lt;br/&gt;&lt;br/&gt;因为数据中心客户少了，远期租金暴跌了。数据中心就去找英伟达退芯片了。&lt;br/&gt;&lt;br/&gt;退的是2027年一季度的b300和gb300。一退就是好几百台。&lt;br/&gt;&lt;br/&gt;退了，那订单就少了，原料就过剩了。&lt;br/&gt;&lt;br/&gt;众所周知，整个硬科技，大部分都是靠英伟达一家养着的。&lt;br/&gt;&lt;br/&gt;什么pcb，什么光模块，什么存储。&lt;br/&gt;&lt;br/&gt;英伟达减少采购，那ai全业绩增速放缓。&lt;br/&gt;&lt;br/&gt;租金下降，数据中心赚钱不行了。&lt;br/&gt;&lt;br/&gt;没人买算力，就没人开数据中心，没有数据中心，就没人买芯片，没人买芯片，科技一条线都噶。&lt;br/&gt;&lt;br/&gt;当然，这还不是最鬼的。&lt;br/&gt;&lt;br/&gt;那些人建数据中心，那肯定是贷款的。&lt;br/&gt;&lt;br/&gt;数据中心盈利一旦下降，如果出现还不上钱的情况，那就要爆一爆了，&lt;br/&gt;&lt;br/&gt;首先二手处置的，价格一定便宜吧。&lt;br/&gt;&lt;br/&gt;再，既然有因为不赚钱爆的，那么肯定没人新建了吧。&lt;br/&gt;&lt;br/&gt;再，既然有爆的，是不是就有抽贷？&lt;br/&gt;&lt;br/&gt;一口气打死一条链？&lt;br/&gt;&lt;br/&gt;4号同一天，英伟达cds5年期利差彪涨147.27个基点。&lt;br/&gt;&lt;br/&gt;所以，大家都知道btc3号崩了，却不知道远期算力价格，跌的比btc还要多。&lt;br/&gt;&lt;br/&gt;而这件事，这一整个逻辑，新闻里没人提过。&lt;br/&gt;&lt;br/&gt;你在任何地方都搜不到。&lt;br/&gt;&lt;br/&gt;大家看黄，只是觉得，他一辞任，股市就大跌。&lt;br/&gt;&lt;br/&gt;应该是不知道，这背后，连带着芯片法案一起，是一整套逻辑。&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2129425812889964617</guid>
+      <pubDate>Sun, 06 Dec 2026 04:00:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>这些基金经理们纯粹是拿着别人的钱，干着散户的事 还不如把钱给我 至少我能从几何结构</title>
+      <link>https://x.com/bboczeng/status/2129424511883989406</link>
+      <description>&lt;p&gt;这些基金经理们纯粹是拿着别人的钱，干着散户的事&lt;br/&gt;&lt;br/&gt;还不如把钱给我&lt;br/&gt;&lt;br/&gt;至少我能从几何结构出发&lt;br/&gt;&lt;br/&gt;避开10月这种出乎意料的踩踏式崩盘&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Pencil4448/status/2129396061110415460"&gt;@Pencil4448&lt;/a&gt;&lt;/p&gt;&lt;p&gt;彭博社：在经历重大亏损之后，中国最顶尖的基金经理们开始把目光投向人工智能之外的领域&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY0ibBLaYAA5CpQ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY0ia9faQAA7yOp.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY0ia9dbIAAuUy8.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY0ibBHbYAA5sEL.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;这些基金经理们纯粹是拿着别人的钱，干着散户的事&lt;br/&gt;&lt;br/&gt;还不如把钱给我&lt;br/&gt;&lt;br/&gt;至少我能从几何结构出发&lt;br/&gt;&lt;br/&gt;避开10月这种出乎意料的踩踏式崩盘&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Pencil4448/status/2129396061110415460"&gt;@Pencil4448&lt;/a&gt;&lt;/p&gt;&lt;p&gt;彭博社：在经历重大亏损之后，中国最顶尖的基金经理们开始把目光投向人工智能之外的领域&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY0ibBLaYAA5CpQ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY0ia9faQAA7yOp.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY0ia9dbIAAuUy8.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY0ibBHbYAA5sEL.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2129424511883989406</guid>
+      <pubDate>Sun, 06 Dec 2026 03:55:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>这个图最大的问题， 是没有计入未来即将下调的EPS PE比2022年熊市还低是吧？</title>
+      <link>https://x.com/bboczeng/status/2129424182727573712</link>
+      <description>&lt;p&gt;这个图最大的问题，&lt;br/&gt;&lt;br/&gt;是没有计入未来即将下调的EPS&lt;br/&gt;&lt;br/&gt;PE比2022年熊市还低是吧？&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/MikeZaccardi/status/2129247178996465911"&gt;@MikeZaccardi&lt;/a&gt;&lt;/p&gt;&lt;p&gt;渣打银行：全球半导体12个月远期市盈率...从30倍以上至近10倍&lt;br/&gt;&lt;br/&gt;“随着全球半导体估值已降至 10.5 倍的 12 个月远期市盈率，我们认为监管、融资和人工智能资本支出风险已在很大程度上反映在价格中”&lt;/p&gt;&lt;p&gt;StanChart: Global semiconductors 12-month forward P/E ratio... from above 30x to near 10x&lt;br/&gt;&lt;br/&gt;&amp;#x27;With global semiconductor valuations having derated to a 10.5x 12-month forward P/E ratio, we believe regulatory, financing and AI capex risks have been largely priced in&amp;#x27;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYybBsuWkAAxMDl.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;这个图最大的问题，&lt;br/&gt;&lt;br/&gt;是没有计入未来即将下调的EPS&lt;br/&gt;&lt;br/&gt;PE比2022年熊市还低是吧？&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/MikeZaccardi/status/2129247178996465911"&gt;@MikeZaccardi&lt;/a&gt;&lt;/p&gt;&lt;p&gt;渣打银行：全球半导体12个月远期市盈率...从30倍以上至近10倍&lt;br/&gt;&lt;br/&gt;“随着全球半导体估值已降至 10.5 倍的 12 个月远期市盈率，我们认为监管、融资和人工智能资本支出风险已在很大程度上反映在价格中”&lt;/p&gt;&lt;p&gt;StanChart: Global semiconductors 12-month forward P/E ratio... from above 30x to near 10x&lt;br/&gt;&lt;br/&gt;&amp;#x27;With global semiconductor valuations having derated to a 10.5x 12-month forward P/E ratio, we believe regulatory, financing and AI capex risks have been largely priced in&amp;#x27;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYybBsuWkAAxMDl.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2129424182727573712</guid>
+      <pubDate>Sun, 06 Dec 2026 03:54:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>《富爸爸穷爸爸》作者罗伯特·清崎在预测比特币今年将升至 25 万美元后，却卖掉了他所</title>
+      <link>https://x.com/bboczeng/status/2129423597265698869</link>
+      <description>&lt;p&gt;《富爸爸穷爸爸》作者罗伯特·清崎在预测比特币今年将升至 25 万美元后，却卖掉了他所有的比特币。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;《富爸爸穷爸爸》作者罗伯特·清崎在预测比特币今年将升至 25 万美元后，却卖掉了他所有的比特币。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2129423597265698869</guid>
+      <pubDate>Sun, 06 Dec 2026 03:52:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>如果10Q真的下调27年的全年预期，那么英伟达年底确实还有重测120的机会 我待会研究一</title>
+      <link>https://x.com/bboczeng/status/2129421711095501043</link>
+      <description>&lt;p&gt;如果10Q真的下调27年的全年预期，那么英伟达年底确实还有重测120的机会&lt;br/&gt;&lt;br/&gt;我待会研究一下&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Mikewake2000/status/2129388007195308401"&gt;@Mikewake2000&lt;/a&gt;&lt;/p&gt;&lt;p&gt;英伟达的卡终于要卖不掉了，东南亚机房正在爆发大规模退单潮&lt;br/&gt;算力交易平台 GPU Mart 挂出来的 B300 和 GB300 撤单货源已经堆到 20 亿美元&lt;br/&gt;美国商务部刚生效的新规直接切断了中国企业去海外远程租用大集群的渠道&lt;br/&gt;东南亚最高四分之一的算力需求原本都靠中国客户&lt;br/&gt;高盛测算多达 39.5 万张显卡和每年 250 亿美元租约面临重签或抛售&lt;br/&gt;几个月前还抢不到的 B300，现在美国市场单卡低至 9.6 万美元都在急着找人接盘&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;如果10Q真的下调27年的全年预期，那么英伟达年底确实还有重测120的机会&lt;br/&gt;&lt;br/&gt;我待会研究一下&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Mikewake2000/status/2129388007195308401"&gt;@Mikewake2000&lt;/a&gt;&lt;/p&gt;&lt;p&gt;英伟达的卡终于要卖不掉了，东南亚机房正在爆发大规模退单潮&lt;br/&gt;算力交易平台 GPU Mart 挂出来的 B300 和 GB300 撤单货源已经堆到 20 亿美元&lt;br/&gt;美国商务部刚生效的新规直接切断了中国企业去海外远程租用大集群的渠道&lt;br/&gt;东南亚最高四分之一的算力需求原本都靠中国客户&lt;br/&gt;高盛测算多达 39.5 万张显卡和每年 250 亿美元租约面临重签或抛售&lt;br/&gt;几个月前还抢不到的 B300，现在美国市场单卡低至 9.6 万美元都在急着找人接盘&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2129421711095501043</guid>
+      <pubDate>Sun, 06 Dec 2026 03:44:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>美国广播公司12月5日援引多名知情人士的话报道，初步迹象显示，4日在霍尔木兹海峡坠毁</title>
+      <link>https://x.com/bboczeng/status/2129421048580083744</link>
+      <description>&lt;p&gt;美国广播公司12月5日援引多名知情人士的话报道，初步迹象显示，4日在霍尔木兹海峡坠毁的一架美军F-16战斗机系被己方误击。&lt;br/&gt;&lt;br/&gt;报道说，对此次事件的调查正聚焦于这架F－16战机是否可能被另一架美军战机击落。美军中央司令部尚未证实相关报道&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;美国广播公司12月5日援引多名知情人士的话报道，初步迹象显示，4日在霍尔木兹海峡坠毁的一架美军F-16战斗机系被己方误击。&lt;br/&gt;&lt;br/&gt;报道说，对此次事件的调查正聚焦于这架F－16战机是否可能被另一架美军战机击落。美军中央司令部尚未证实相关报道&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2129421048580083744</guid>
+      <pubDate>Sun, 06 Dec 2026 03:41:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>不一样啊，那次可能是流动性不足互相踩踏 现在是科技进步信任危机 年轻的时候感冒，和</title>
+      <link>https://x.com/bboczeng/status/2129416214879608972</link>
+      <description>&lt;p&gt;不一样啊，那次可能是流动性不足互相踩踏&lt;br/&gt;&lt;br/&gt;现在是科技进步信任危机&lt;br/&gt;&lt;br/&gt;年轻的时候感冒，和80岁快死的时候住院&lt;br/&gt;&lt;br/&gt;能是一回事吗&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/hibtc37/status/2129210729706463255"&gt;@hibtc37&lt;/a&gt;&lt;/p&gt;&lt;p&gt;所以312敢抄底的人没几个，现在你理解了吧&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;不一样啊，那次可能是流动性不足互相踩踏&lt;br/&gt;&lt;br/&gt;现在是科技进步信任危机&lt;br/&gt;&lt;br/&gt;年轻的时候感冒，和80岁快死的时候住院&lt;br/&gt;&lt;br/&gt;能是一回事吗&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/hibtc37/status/2129210729706463255"&gt;@hibtc37&lt;/a&gt;&lt;/p&gt;&lt;p&gt;所以312敢抄底的人没几个，现在你理解了吧&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2129416214879608972</guid>
+      <pubDate>Sun, 06 Dec 2026 03:22:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>他疯了 就算是国会监管加速科技巨头拆分吧 还一定要把他们比喻成“长城” 这人是多么喜</title>
+      <link>https://x.com/bboczeng/status/2129414582343180509</link>
+      <description>&lt;p&gt;他疯了&lt;br/&gt;&lt;br/&gt;就算是国会监管加速科技巨头拆分吧&lt;br/&gt;&lt;br/&gt;还一定要把他们比喻成“长城”&lt;br/&gt;&lt;br/&gt;这人是多么喜欢长城啊？&lt;br/&gt;&lt;br/&gt;那就祝愿他永远住在长城里&lt;br/&gt;&lt;br/&gt;永远不要拆掉&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY0zOwxa8AA5Gjz.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;他疯了&lt;br/&gt;&lt;br/&gt;就算是国会监管加速科技巨头拆分吧&lt;br/&gt;&lt;br/&gt;还一定要把他们比喻成“长城”&lt;br/&gt;&lt;br/&gt;这人是多么喜欢长城啊？&lt;br/&gt;&lt;br/&gt;那就祝愿他永远住在长城里&lt;br/&gt;&lt;br/&gt;永远不要拆掉&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY0zOwxa8AA5Gjz.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2129414582343180509</guid>
+      <pubDate>Sun, 06 Dec 2026 03:16:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>不是，现在已经是Saturday了 99%的山寨币也没归零啊</title>
+      <link>https://x.com/bboczeng/status/2129413508047814740</link>
+      <description>&lt;p&gt;不是，现在已经是Saturday了&lt;br/&gt;&lt;br/&gt;99%的山寨币也没归零啊&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Pumpbob_/status/2129164680719687762"&gt;@Pumpbob_&lt;/a&gt;&lt;/p&gt;&lt;p&gt;tom is satoshi &lt;br/&gt;&lt;br/&gt;tom is satoshi&lt;br/&gt;&lt;br/&gt;tom is satoshi&lt;br/&gt;&lt;br/&gt;tom is satoshi&lt;br/&gt;&lt;br/&gt;tom is satoshi&lt;br/&gt;&lt;br/&gt;THIS IS THE END.....&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYxP_TnasAAW7xE.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;不是，现在已经是Saturday了&lt;br/&gt;&lt;br/&gt;99%的山寨币也没归零啊&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Pumpbob_/status/2129164680719687762"&gt;@Pumpbob_&lt;/a&gt;&lt;/p&gt;&lt;p&gt;tom is satoshi &lt;br/&gt;&lt;br/&gt;tom is satoshi&lt;br/&gt;&lt;br/&gt;tom is satoshi&lt;br/&gt;&lt;br/&gt;tom is satoshi&lt;br/&gt;&lt;br/&gt;tom is satoshi&lt;br/&gt;&lt;br/&gt;THIS IS THE END.....&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYxP_TnasAAW7xE.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2129413508047814740</guid>
+      <pubDate>Sun, 06 Dec 2026 03:11:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>40k看样子是跌不下去了，要等周一开盘看机构的选择 谢谢大家</title>
+      <link>https://x.com/bboczeng/status/2129412606620467621</link>
+      <description>&lt;p&gt;40k看样子是跌不下去了，要等周一开盘看机构的选择&lt;br/&gt;&lt;br/&gt;谢谢大家&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;40k看样子是跌不下去了，要等周一开盘看机构的选择&lt;br/&gt;&lt;br/&gt;谢谢大家&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2129412606620467621</guid>
+      <pubDate>Sun, 06 Dec 2026 03:08:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>RT: @wangzhian8848 能不能不要抄AI，不要抄我， 不要抄CCTV？ 你懂什么是SGOV，VOO吗？ </title>
+      <link>https://x.com/bboczeng/status/2129411286907884019</link>
+      <description>&lt;p&gt;@wangzhian8848 能不能不要抄AI，不要抄我，&lt;br/&gt;&lt;br/&gt;不要抄CCTV？&lt;br/&gt;&lt;br/&gt;你懂什么是SGOV，VOO吗？&lt;br/&gt;&lt;br/&gt;张口闭口一个纳斯达克，比标普500&lt;br/&gt;&lt;br/&gt;标普500成分股你能说出10个？日本入管局都得给你下跪&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;@wangzhian8848 能不能不要抄AI，不要抄我，&lt;br/&gt;&lt;br/&gt;不要抄CCTV？&lt;br/&gt;&lt;br/&gt;你懂什么是SGOV，VOO吗？&lt;br/&gt;&lt;br/&gt;张口闭口一个纳斯达克，比标普500&lt;br/&gt;&lt;br/&gt;标普500成分股你能说出10个？日本入管局都得给你下跪&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2129411286907884019</guid>
+      <pubDate>Sun, 06 Dec 2026 03:03:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>能不能不要抄AI，不要抄我， 不要抄CCTV？ 你懂什么是SGOV，VOO吗？ 张口闭口一个纳斯</title>
+      <link>https://x.com/bboczeng/status/2129411298194804878</link>
+      <description>&lt;p&gt;能不能不要抄AI，不要抄我，&lt;br/&gt;&lt;br/&gt;不要抄CCTV？&lt;br/&gt;&lt;br/&gt;你懂什么是SGOV，VOO吗？&lt;br/&gt;&lt;br/&gt;张口闭口一个纳斯达克，比标普500&lt;br/&gt;&lt;br/&gt;标普500成分股你能说出10个？日本入管局都得给你下跪&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/wangzhian8848/status/2129377075962564959"&gt;@wangzhian8848&lt;/a&gt;&lt;/p&gt;&lt;p&gt;普通人投资，还是买指数比较好，国内的可以买沪深300，年化6%左右，远远高于存款利息，考虑到人民币一直在升值，这个收益率不低了。&lt;br/&gt;&lt;br/&gt;境外的可以买标普500和纳斯达克，过去25年平均年化15%，纳斯达克要高一些。&lt;br/&gt;&lt;br/&gt;买指数能战胜95%的基金，98%的个人投资者。&lt;br/&gt;&lt;br/&gt;千万不要买比特币，没有现金流支持的资产没有基本面，也就没有任何投资价值。&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;能不能不要抄AI，不要抄我，&lt;br/&gt;&lt;br/&gt;不要抄CCTV？&lt;br/&gt;&lt;br/&gt;你懂什么是SGOV，VOO吗？&lt;br/&gt;&lt;br/&gt;张口闭口一个纳斯达克，比标普500&lt;br/&gt;&lt;br/&gt;标普500成分股你能说出10个？日本入管局都得给你下跪&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/wangzhian8848/status/2129377075962564959"&gt;@wangzhian8848&lt;/a&gt;&lt;/p&gt;&lt;p&gt;普通人投资，还是买指数比较好，国内的可以买沪深300，年化6%左右，远远高于存款利息，考虑到人民币一直在升值，这个收益率不低了。&lt;br/&gt;&lt;br/&gt;境外的可以买标普500和纳斯达克，过去25年平均年化15%，纳斯达克要高一些。&lt;br/&gt;&lt;br/&gt;买指数能战胜95%的基金，98%的个人投资者。&lt;br/&gt;&lt;br/&gt;千万不要买比特币，没有现金流支持的资产没有基本面，也就没有任何投资价值。&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2129411298194804878</guid>
+      <pubDate>Sun, 06 Dec 2026 03:03:10 +0000</pubDate>
+    </item>
     <item>
       <title>孙宇晨能用这样的价值观吸引到全国2000万舔狗每天在推特上给他吹牛逼，什么“永远缺存</title>
       <link>https://x.com/bboczeng/status/2129410764574470347</link>
@@ -16,118 +128,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/justinsuntron/status/2128866340719272279"&gt;@justinsuntron&lt;/a&gt;&lt;/p&gt;&lt;p&gt;这个世界上不存在牛逼但是坏的人。牛逼的人就是好人，菜逼就是坏逼。菜就是坏，菜才是坏。&lt;br/&gt;&lt;br/&gt;以前我搞管理搞考核还要看动机，到底是故意搞坏的，还是本来就是菜？都 AI 时代了，菜本身就是坏，一棍子打死没有任何问题。没听说过卸载豆包还要给理由的。&lt;br/&gt;&lt;br/&gt;看结果说话。&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/bboczeng/status/2129410764574470347</guid>
       <pubDate>Sun, 06 Dec 2026 03:01:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>为什么陈一发自嘲，说自己今年好像踩遍了所有的坑？ 这其实并不是发姐的问题，这是市</title>
-      <link>https://x.com/bboczeng/status/2129231867937427713</link>
-      <description>&lt;p&gt;为什么陈一发自嘲，说自己今年好像踩遍了所有的坑？&lt;br/&gt;&lt;br/&gt;这其实并不是发姐的问题，这是市场所有资产波动性在AI催化下同步放大这一新宏观态势下的必然结果&lt;br/&gt;&lt;br/&gt;请记住这么一句话：倾巢之下，安有完卵？&lt;br/&gt;&lt;br/&gt;谢谢大家&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/bboczeng/status/2129203622106034575"&gt;@bboczeng&lt;/a&gt;&lt;/p&gt;&lt;p&gt;比特币大概率周末跌破40k，见证历史了&lt;br/&gt;&lt;br/&gt;但大家请不要惊慌。随着AI临界点的到来，其实这种事情只会不断发生&lt;br/&gt;&lt;br/&gt;我们已经进入了singularity，资产波动会越来越剧烈，建议避开任何一种单一资产，直接买入voo保命 。&lt;br/&gt;&lt;br/&gt;AI会死很多人，半导体会死很多人，英伟达会死很多人，SaaS会死很多人，Neocloud会死很多人，BTC会死很多人&lt;br/&gt;&lt;br/&gt;历史上最大的财富蒸发已经开始了&lt;br/&gt;&lt;br/&gt;这波2020年积累下来的泡沫，可能机会以这种轮流击杀的形式暴炸，其背后的推手居然是AI——AI的颠覆和破坏力&lt;br/&gt;&lt;br/&gt;怎么样才能保命？&lt;br/&gt;&lt;br/&gt;我就不再赘述了，希望等到人类资产大灭绝到来的那一天，&lt;br/&gt;&lt;br/&gt;你的账户里还有80%以上的SGOV&lt;br/&gt;&lt;br/&gt;因为政府，毕竟是最后的接盘侠&lt;br/&gt;&lt;br/&gt;谢谢大家&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;为什么陈一发自嘲，说自己今年好像踩遍了所有的坑？&lt;br/&gt;&lt;br/&gt;这其实并不是发姐的问题，这是市场所有资产波动性在AI催化下同步放大这一新宏观态势下的必然结果&lt;br/&gt;&lt;br/&gt;请记住这么一句话：倾巢之下，安有完卵？&lt;br/&gt;&lt;br/&gt;谢谢大家&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/bboczeng/status/2129203622106034575"&gt;@bboczeng&lt;/a&gt;&lt;/p&gt;&lt;p&gt;比特币大概率周末跌破40k，见证历史了&lt;br/&gt;&lt;br/&gt;但大家请不要惊慌。随着AI临界点的到来，其实这种事情只会不断发生&lt;br/&gt;&lt;br/&gt;我们已经进入了singularity，资产波动会越来越剧烈，建议避开任何一种单一资产，直接买入voo保命 。&lt;br/&gt;&lt;br/&gt;AI会死很多人，半导体会死很多人，英伟达会死很多人，SaaS会死很多人，Neocloud会死很多人，BTC会死很多人&lt;br/&gt;&lt;br/&gt;历史上最大的财富蒸发已经开始了&lt;br/&gt;&lt;br/&gt;这波2020年积累下来的泡沫，可能机会以这种轮流击杀的形式暴炸，其背后的推手居然是AI——AI的颠覆和破坏力&lt;br/&gt;&lt;br/&gt;怎么样才能保命？&lt;br/&gt;&lt;br/&gt;我就不再赘述了，希望等到人类资产大灭绝到来的那一天，&lt;br/&gt;&lt;br/&gt;你的账户里还有80%以上的SGOV&lt;br/&gt;&lt;br/&gt;因为政府，毕竟是最后的接盘侠&lt;br/&gt;&lt;br/&gt;谢谢大家&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2129231867937427713</guid>
-      <pubDate>Sat, 05 Dec 2026 15:10:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>比特币大概率周末跌破40k，见证历史了 但大家请不要惊慌。随着AI临界点的到来，其实这</title>
-      <link>https://x.com/bboczeng/status/2129203622106034575</link>
-      <description>&lt;p&gt;比特币大概率周末跌破40k，见证历史了&lt;br/&gt;&lt;br/&gt;但大家请不要惊慌。随着AI临界点的到来，其实这种事情只会不断发生&lt;br/&gt;&lt;br/&gt;我们已经进入了singularity，资产波动会越来越剧烈，建议避开任何一种单一资产，直接买入voo保命 。&lt;br/&gt;&lt;br/&gt;AI会死很多人，半导体会死很多人，英伟达会死很多人，SaaS会死很多人，Neocloud会死很多人，BTC会死很多人&lt;br/&gt;&lt;br/&gt;历史上最大的财富蒸发已经开始了&lt;br/&gt;&lt;br/&gt;这波2020年积累下来的泡沫，可能机会以这种轮流击杀的形式暴炸，其背后的推手居然是AI——AI的颠覆和破坏力&lt;br/&gt;&lt;br/&gt;怎么样才能保命？&lt;br/&gt;&lt;br/&gt;我就不再赘述了，希望等到人类资产大灭绝到来的那一天，&lt;br/&gt;&lt;br/&gt;你的账户里还有80%以上的SGOV&lt;br/&gt;&lt;br/&gt;因为政府，毕竟是最后的接盘侠&lt;br/&gt;&lt;br/&gt;谢谢大家&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;比特币大概率周末跌破40k，见证历史了&lt;br/&gt;&lt;br/&gt;但大家请不要惊慌。随着AI临界点的到来，其实这种事情只会不断发生&lt;br/&gt;&lt;br/&gt;我们已经进入了singularity，资产波动会越来越剧烈，建议避开任何一种单一资产，直接买入voo保命 。&lt;br/&gt;&lt;br/&gt;AI会死很多人，半导体会死很多人，英伟达会死很多人，SaaS会死很多人，Neocloud会死很多人，BTC会死很多人&lt;br/&gt;&lt;br/&gt;历史上最大的财富蒸发已经开始了&lt;br/&gt;&lt;br/&gt;这波2020年积累下来的泡沫，可能机会以这种轮流击杀的形式暴炸，其背后的推手居然是AI——AI的颠覆和破坏力&lt;br/&gt;&lt;br/&gt;怎么样才能保命？&lt;br/&gt;&lt;br/&gt;我就不再赘述了，希望等到人类资产大灭绝到来的那一天，&lt;br/&gt;&lt;br/&gt;你的账户里还有80%以上的SGOV&lt;br/&gt;&lt;br/&gt;因为政府，毕竟是最后的接盘侠&lt;br/&gt;&lt;br/&gt;谢谢大家&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2129203622106034575</guid>
-      <pubDate>Sat, 05 Dec 2026 13:17:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>为什么陈一发觉得自己今年好像踩遍了所有的坑？ 这其实并不是发姐的问题，这是市场所</title>
-      <link>https://x.com/bboczeng/status/2129231795812200913</link>
-      <description>&lt;p&gt;为什么陈一发觉得自己今年好像踩遍了所有的坑？&lt;br/&gt;&lt;br/&gt;这其实并不是发姐的问题，这是市场所有资产波动性在AI催化下同步放大这一新宏观态势下的必然结果&lt;br/&gt;&lt;br/&gt;请记住这么一句话：倾巢之下，安有完卵？&lt;br/&gt;&lt;br/&gt;谢谢大家&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;为什么陈一发觉得自己今年好像踩遍了所有的坑？&lt;br/&gt;&lt;br/&gt;这其实并不是发姐的问题，这是市场所有资产波动性在AI催化下同步放大这一新宏观态势下的必然结果&lt;br/&gt;&lt;br/&gt;请记住这么一句话：倾巢之下，安有完卵？&lt;br/&gt;&lt;br/&gt;谢谢大家&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2129231795812200913</guid>
-      <pubDate>Sat, 05 Dec 2026 15:09:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>Tom Lee会在今年宣告破产吗？ 他不破产，还在这里疯狂唱多 这是不是说明，他就是这个</title>
-      <link>https://x.com/bboczeng/status/2129215199853125895</link>
-      <description>&lt;p&gt;Tom Lee会在今年宣告破产吗？&lt;br/&gt;&lt;br/&gt;他不破产，还在这里疯狂唱多&lt;br/&gt;&lt;br/&gt;这是不是说明，他就是这个地球上&lt;br/&gt;&lt;br/&gt;最不要脸的男人之一？&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/AshCrypto/status/2129198707006722344"&gt;@AshCrypto&lt;/a&gt;&lt;/p&gt;&lt;p&gt;ETH 刚刚触及 4 年低点。 &lt;br/&gt;&lt;br/&gt;为了这件事浪费了我一生中最美好的时光。&lt;/p&gt;&lt;p&gt;$ETH just hit a 4-year low. &lt;br/&gt;&lt;br/&gt;Wasted best years of my life for this shit.&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYxu7jPboAEbGFW.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;Tom Lee会在今年宣告破产吗？&lt;br/&gt;&lt;br/&gt;他不破产，还在这里疯狂唱多&lt;br/&gt;&lt;br/&gt;这是不是说明，他就是这个地球上&lt;br/&gt;&lt;br/&gt;最不要脸的男人之一？&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/AshCrypto/status/2129198707006722344"&gt;@AshCrypto&lt;/a&gt;&lt;/p&gt;&lt;p&gt;ETH 刚刚触及 4 年低点。 &lt;br/&gt;&lt;br/&gt;为了这件事浪费了我一生中最美好的时光。&lt;/p&gt;&lt;p&gt;$ETH just hit a 4-year low. &lt;br/&gt;&lt;br/&gt;Wasted best years of my life for this shit.&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYxu7jPboAEbGFW.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2129215199853125895</guid>
-      <pubDate>Sat, 05 Dec 2026 14:03:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>要破40k了，见证历史 😅😅😅</title>
-      <link>https://x.com/bboczeng/status/2129204306901651808</link>
-      <description>&lt;p&gt;要破40k了，见证历史&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/i/status/2129124668372054275"&gt;@&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;要破40k了，见证历史&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/i/status/2129124668372054275"&gt;@&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2129204306901651808</guid>
-      <pubDate>Sat, 05 Dec 2026 13:20:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>木头姐，Tom Lee 韭菜救赎路上的三个敌人</title>
-      <link>https://x.com/bboczeng/status/2129188663565365643</link>
-      <description>&lt;p&gt;木头姐，Tom Lee&lt;br/&gt;&lt;br/&gt;韭菜救赎路上的三个敌人&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/oguzerkan/status/2129117640316580161"&gt;@oguzerkan&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Cathie Wood：“我们对 BTC 的 5 年目标价格是 150 万美元。”&lt;br/&gt;&lt;br/&gt;我不知道人们怎么还给她钱投资。&lt;/p&gt;&lt;p&gt;Cathie Wood: “Our 5-year price target for $BTC is $1.5 million.”&lt;br/&gt;&lt;br/&gt;I have no idea how people still give her money to invest.&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2129117622801141760/img/xo0mH0sknzO6-V8M.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;木头姐，Tom Lee&lt;br/&gt;&lt;br/&gt;韭菜救赎路上的三个敌人&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/oguzerkan/status/2129117640316580161"&gt;@oguzerkan&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Cathie Wood：“我们对 BTC 的 5 年目标价格是 150 万美元。”&lt;br/&gt;&lt;br/&gt;我不知道人们怎么还给她钱投资。&lt;/p&gt;&lt;p&gt;Cathie Wood: “Our 5-year price target for $BTC is $1.5 million.”&lt;br/&gt;&lt;br/&gt;I have no idea how people still give her money to invest.&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2129117622801141760/img/xo0mH0sknzO6-V8M.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2129188663565365643</guid>
-      <pubDate>Sat, 05 Dec 2026 12:18:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>来吧来吧，大不了跌回Baseline II， 我还有50%的SGOV，就等着到第二阶段抄底 抄完之后</title>
-      <link>https://x.com/bboczeng/status/2129188443897135150</link>
-      <description>&lt;p&gt;来吧来吧，大不了跌回Baseline II，&lt;br/&gt;&lt;br/&gt;我还有50%的SGOV，就等着到第二阶段抄底&lt;br/&gt;&lt;br/&gt;抄完之后基本就成型了，&lt;br/&gt;&lt;br/&gt;Baseline III的概率太低，暂时不看&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/trend_delta/status/2129047344033517854"&gt;@trend_delta&lt;/a&gt;&lt;/p&gt;&lt;p&gt;纳斯达克指数几乎每天都在与 2018 年押韵。&lt;br/&gt;&lt;br/&gt;$QQQ 2018：&lt;br/&gt;11 月 20 日低点&lt;br/&gt;12 月 3 日反弹止于 200 日均线&lt;br/&gt;12 月 4 日下跌 3.8%&lt;br/&gt;&lt;br/&gt;$QQQ 2026：&lt;br/&gt;11 月 20 日低点&lt;br/&gt;12 月 3 日反弹 1.4% 低于 200 日均线&lt;br/&gt;12 月 4 日下跌 2.6%&lt;br/&gt;&lt;br/&gt;2018 年接下来做了什么：&lt;br/&gt;12月17日突破11月20日低点&lt;br/&gt;12 月 24 日触底，较 12 月 3 日高点低 17%&lt;br/&gt;2 月 15 日前 200 天休市&lt;br/&gt;&lt;br/&gt;复制 2018 年周五收盘价的走势，到 12 月 24 日您将得到 567 点。&lt;br/&gt;&lt;br/&gt;问题是：如果 QQQ 只是坐在这里，那么 12 月 15 日左右，50 天的价格就会跌破 200 天的价格。在过去 17 次发生这种情况的情况下，3 个月后，有 13 次 QQQ 的价格更高（76%，而任何一天都是 67%）。 2018 年是 4 次失误之一。&lt;br/&gt;&lt;br/&gt;决定它的线是606，今年11月20日的低点。&lt;br/&gt;坚持住，这只是一个押韵。&lt;br/&gt;失去它，2018年的路就活了。&lt;/p&gt;&lt;p&gt;The Nasdaq is rhyming with 2018 almost to the day.&lt;br/&gt;&lt;br/&gt;$QQQ 2018:&lt;br/&gt;Nov 20 low&lt;br/&gt;Dec 3 bounce stalls at the 200-day&lt;br/&gt;Dec 4 drops 3.8%&lt;br/&gt;&lt;br/&gt;$QQQ 2026:&lt;br/&gt;Nov 20 low&lt;br/&gt;Dec 3 bounce stalls 1.4% under the 200-day&lt;br/&gt;Dec 4 drops 2.6%&lt;br/&gt;&lt;br/&gt;What 2018 did next:&lt;br/&gt;Broke its Nov 20 low on Dec 17&lt;br/&gt;Bottomed Dec 24, 17% under the Dec 3 high&lt;br/&gt;Closed under the 200-day until Feb 15&lt;br/&gt;&lt;br/&gt;Copy 2018&amp;#x27;s moves from Friday&amp;#x27;s close and you get 567 by Dec 24.&lt;br/&gt;&lt;br/&gt;The catch: if QQQ just sits here, the 50-day drops under the 200-day around Dec 15. The last 17 times that happened, QQQ was higher 3 months later in 13 (76%, vs 67% for any day). 2018 was one of the 4 misses.&lt;br/&gt;&lt;br/&gt;The line that decides it is 606, this year&amp;#x27;s Nov 20 low.&lt;br/&gt;Hold it, and this is just a rhyme.&lt;br/&gt;Lose it, and the 2018 path is live.&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYvlNejXUAAkw3j.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;来吧来吧，大不了跌回Baseline II，&lt;br/&gt;&lt;br/&gt;我还有50%的SGOV，就等着到第二阶段抄底&lt;br/&gt;&lt;br/&gt;抄完之后基本就成型了，&lt;br/&gt;&lt;br/&gt;Baseline III的概率太低，暂时不看&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/trend_delta/status/2129047344033517854"&gt;@trend_delta&lt;/a&gt;&lt;/p&gt;&lt;p&gt;纳斯达克指数几乎每天都在与 2018 年押韵。&lt;br/&gt;&lt;br/&gt;$QQQ 2018：&lt;br/&gt;11 月 20 日低点&lt;br/&gt;12 月 3 日反弹止于 200 日均线&lt;br/&gt;12 月 4 日下跌 3.8%&lt;br/&gt;&lt;br/&gt;$QQQ 2026：&lt;br/&gt;11 月 20 日低点&lt;br/&gt;12 月 3 日反弹 1.4% 低于 200 日均线&lt;br/&gt;12 月 4 日下跌 2.6%&lt;br/&gt;&lt;br/&gt;2018 年接下来做了什么：&lt;br/&gt;12月17日突破11月20日低点&lt;br/&gt;12 月 24 日触底，较 12 月 3 日高点低 17%&lt;br/&gt;2 月 15 日前 200 天休市&lt;br/&gt;&lt;br/&gt;复制 2018 年周五收盘价的走势，到 12 月 24 日您将得到 567 点。&lt;br/&gt;&lt;br/&gt;问题是：如果 QQQ 只是坐在这里，那么 12 月 15 日左右，50 天的价格就会跌破 200 天的价格。在过去 17 次发生这种情况的情况下，3 个月后，有 13 次 QQQ 的价格更高（76%，而任何一天都是 67%）。 2018 年是 4 次失误之一。&lt;br/&gt;&lt;br/&gt;决定它的线是606，今年11月20日的低点。&lt;br/&gt;坚持住，这只是一个押韵。&lt;br/&gt;失去它，2018年的路就活了。&lt;/p&gt;&lt;p&gt;The Nasdaq is rhyming with 2018 almost to the day.&lt;br/&gt;&lt;br/&gt;$QQQ 2018:&lt;br/&gt;Nov 20 low&lt;br/&gt;Dec 3 bounce stalls at the 200-day&lt;br/&gt;Dec 4 drops 3.8%&lt;br/&gt;&lt;br/&gt;$QQQ 2026:&lt;br/&gt;Nov 20 low&lt;br/&gt;Dec 3 bounce stalls 1.4% under the 200-day&lt;br/&gt;Dec 4 drops 2.6%&lt;br/&gt;&lt;br/&gt;What 2018 did next:&lt;br/&gt;Broke its Nov 20 low on Dec 17&lt;br/&gt;Bottomed Dec 24, 17% under the Dec 3 high&lt;br/&gt;Closed under the 200-day until Feb 15&lt;br/&gt;&lt;br/&gt;Copy 2018&amp;#x27;s moves from Friday&amp;#x27;s close and you get 567 by Dec 24.&lt;br/&gt;&lt;br/&gt;The catch: if QQQ just sits here, the 50-day drops under the 200-day around Dec 15. The last 17 times that happened, QQQ was higher 3 months later in 13 (76%, vs 67% for any day). 2018 was one of the 4 misses.&lt;br/&gt;&lt;br/&gt;The line that decides it is 606, this year&amp;#x27;s Nov 20 low.&lt;br/&gt;Hold it, and this is just a rhyme.&lt;br/&gt;Lose it, and the 2018 path is live.&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYvlNejXUAAkw3j.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2129188443897135150</guid>
-      <pubDate>Sat, 05 Dec 2026 12:17:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>RT: 随着AI带领人类逐渐逼近Singularity，各类资产都会面临越来越频繁，越来越剧烈的波动 </title>
-      <link>https://x.com/bboczeng/status/2129165590732657045</link>
-      <description>&lt;p&gt;随着AI带领人类逐渐逼近Singularity，各类资产都会面临越来越频繁，越来越剧烈的波动&lt;br/&gt;&lt;br/&gt;今年首先是存储暴涨暴跌，然后是Neocloud破产，再就是英伟达爆雷，现在是比特币三天-20%&lt;br/&gt;&lt;br/&gt;虽然美股上周开始反弹，但未来的波动显然不会就此停止&lt;br/&gt;&lt;br/&gt;在这种情况下，删掉个股，定投大盘，并保留必要的SGOV仓位应对抄底&lt;br/&gt;&lt;br/&gt;将是散户未来5年保住小命的&lt;br/&gt;&lt;br/&gt;唯一选择&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/c_valenzuelab/status/2128700941511651776"&gt;@c_valenzuelab&lt;/a&gt;&lt;/p&gt;&lt;p&gt;2026年至今&lt;/p&gt;&lt;p&gt;2026 so far&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYqqOZeXkAA7GWn.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;随着AI带领人类逐渐逼近Singularity，各类资产都会面临越来越频繁，越来越剧烈的波动&lt;br/&gt;&lt;br/&gt;今年首先是存储暴涨暴跌，然后是Neocloud破产，再就是英伟达爆雷，现在是比特币三天-20%&lt;br/&gt;&lt;br/&gt;虽然美股上周开始反弹，但未来的波动显然不会就此停止&lt;br/&gt;&lt;br/&gt;在这种情况下，删掉个股，定投大盘，并保留必要的SGOV仓位应对抄底&lt;br/&gt;&lt;br/&gt;将是散户未来5年保住小命的&lt;br/&gt;&lt;br/&gt;唯一选择&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/c_valenzuelab/status/2128700941511651776"&gt;@c_valenzuelab&lt;/a&gt;&lt;/p&gt;&lt;p&gt;2026年至今&lt;/p&gt;&lt;p&gt;2026 so far&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYqqOZeXkAA7GWn.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2129165590732657045</guid>
-      <pubDate>Sat, 05 Dec 2026 10:46:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>今天NVDA很惨，英特尔很惨，AMD很惨，半导体很惨， 但闪迪居然绿了 华尔街永远无法完</title>
-      <link>https://x.com/bboczeng/status/2128880060824445373</link>
-      <description>&lt;p&gt;今天NVDA很惨，英特尔很惨，AMD很惨，半导体很惨，&lt;br/&gt;&lt;br/&gt;但闪迪居然绿了&lt;br/&gt;&lt;br/&gt;华尔街永远无法完全遮住自己的真实足迹&lt;br/&gt;&lt;br/&gt;在今天这么一个好不容易连涨5天回调的大好日子&lt;br/&gt;&lt;br/&gt;我们当然是，继续定投了&lt;br/&gt;&lt;br/&gt;谢谢大家&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;今天NVDA很惨，英特尔很惨，AMD很惨，半导体很惨，&lt;br/&gt;&lt;br/&gt;但闪迪居然绿了&lt;br/&gt;&lt;br/&gt;华尔街永远无法完全遮住自己的真实足迹&lt;br/&gt;&lt;br/&gt;在今天这么一个好不容易连涨5天回调的大好日子&lt;br/&gt;&lt;br/&gt;我们当然是，继续定投了&lt;br/&gt;&lt;br/&gt;谢谢大家&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2128880060824445373</guid>
-      <pubDate>Fri, 04 Dec 2026 15:52:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>今天坚定执行了5x 定投voo的计划 我不认为12月会跌破11月的低点 反弹大概率还是会继续</title>
-      <link>https://x.com/bboczeng/status/2128922163101237597</link>
-      <description>&lt;p&gt;今天坚定执行了5x 定投voo的计划&lt;br/&gt;&lt;br/&gt;我不认为12月会跌破11月的低点&lt;br/&gt;&lt;br/&gt;反弹大概率还是会继续，等27年Anthropic出问题，Neocloud才会真正爆雷&lt;br/&gt;&lt;br/&gt;当然这是个人看法，欢迎批判&lt;br/&gt;&lt;br/&gt;虽然还有加息的不利因素，但我觉得华尔街不会轻易放弃这次反弹&lt;br/&gt;&lt;br/&gt;😭😭😭&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;今天坚定执行了5x 定投voo的计划&lt;br/&gt;&lt;br/&gt;我不认为12月会跌破11月的低点&lt;br/&gt;&lt;br/&gt;反弹大概率还是会继续，等27年Anthropic出问题，Neocloud才会真正爆雷&lt;br/&gt;&lt;br/&gt;当然这是个人看法，欢迎批判&lt;br/&gt;&lt;br/&gt;虽然还有加息的不利因素，但我觉得华尔街不会轻易放弃这次反弹&lt;br/&gt;&lt;br/&gt;😭😭😭&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2128922163101237597</guid>
-      <pubDate>Fri, 04 Dec 2026 18:39:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>盘后好像继续崩了，估计是10Q的问题 看下周FOMC加息，给本次反弹最后“一锤定音”吧。 </title>
-      <link>https://x.com/bboczeng/status/2129167745015304497</link>
-      <description>&lt;p&gt;盘后好像继续崩了，估计是10Q的问题&lt;br/&gt;&lt;br/&gt;看下周FOMC加息，给本次反弹最后“一锤定音”吧。&lt;br/&gt;&lt;br/&gt;也许是我抄底了，我个人觉得还是会继续反弹的&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;盘后好像继续崩了，估计是10Q的问题&lt;br/&gt;&lt;br/&gt;看下周FOMC加息，给本次反弹最后“一锤定音”吧。&lt;br/&gt;&lt;br/&gt;也许是我抄底了，我个人觉得还是会继续反弹的&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2129167745015304497</guid>
-      <pubDate>Sat, 05 Dec 2026 10:55:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>是的，Anthropic大概率已经完全实现了RSI 这也是为什么他能领衔本轮AI强势反弹的最主</title>
-      <link>https://x.com/bboczeng/status/2129167069157736680</link>
-      <description>&lt;p&gt;是的，Anthropic大概率已经完全实现了RSI&lt;br/&gt;&lt;br/&gt;这也是为什么他能领衔本轮AI强势反弹的最主要原因&lt;br/&gt;&lt;br/&gt;pretrain loss都到0.22了，香农信息论的压缩极限在哪里？&lt;br/&gt;&lt;br/&gt;update：通过bits per byte 归一化之后，现在在0.35左右&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYxSDk7aIAAme5T.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/cooperleong22/status/2128942851979653175"&gt;@cooperleong22&lt;/a&gt;&lt;/p&gt;&lt;p&gt;从这个图就能很直观看到rsi的力量了...pretrain loss这种这么难降的东西还能加速下降真是哈人啊&lt;br/&gt;&lt;br/&gt;pretrain loss越低，后训练起点越高，改善预训练能力越强，pretrain loss 更低&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;是的，Anthropic大概率已经完全实现了RSI&lt;br/&gt;&lt;br/&gt;这也是为什么他能领衔本轮AI强势反弹的最主要原因&lt;br/&gt;&lt;br/&gt;pretrain loss都到0.22了，香农信息论的压缩极限在哪里？&lt;br/&gt;&lt;br/&gt;update：通过bits per byte 归一化之后，现在在0.35左右&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYxSDk7aIAAme5T.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/cooperleong22/status/2128942851979653175"&gt;@cooperleong22&lt;/a&gt;&lt;/p&gt;&lt;p&gt;从这个图就能很直观看到rsi的力量了...pretrain loss这种这么难降的东西还能加速下降真是哈人啊&lt;br/&gt;&lt;br/&gt;pretrain loss越低，后训练起点越高，改善预训练能力越强，pretrain loss 更低&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2129167069157736680</guid>
-      <pubDate>Sat, 05 Dec 2026 10:52:41 +0000</pubDate>
     </item>
   </channel>
 </rss>
