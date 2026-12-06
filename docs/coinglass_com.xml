@@ -6,7 +6,17 @@
     <description>Posts from x.com/coinglass_com</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 06 Dec 2026 07:11:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 09:00:23 +0000</lastBuildDate>
+    <item>
+      <title>9,000 万次出价，售价 38,000 美元</title>
+      <link>https://x.com/coinglass_com/status/2129501195504910399</link>
+      <description>&lt;p&gt;9,000 万次出价，售价 38,000 美元&lt;/p&gt;&lt;p&gt;90M Bids at $38K&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY2CAeRXMAArG5G.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;9,000 万次出价，售价 38,000 美元&lt;/p&gt;&lt;p&gt;90M Bids at $38K&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY2CAeRXMAArG5G.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/coinglass_com/status/2129501195504910399</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:23 +0000</pubDate>
+    </item>
     <item>
       <title>短裤想在这里关闭👀 但这说起来容易做起来难🤠</title>
       <link>https://x.com/coinglass_com/status/2129473806532063324</link>
@@ -190,24 +200,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYmwyOZWUAATWmG.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/coinglass_com/status/2128426692163117341</guid>
       <pubDate>Thu, 03 Dec 2026 09:50:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>#BTC 订单热图</title>
-      <link>https://x.com/coinglass_com/status/2128422358751039870</link>
-      <description>&lt;p&gt;#BTC 订单热图&lt;/p&gt;&lt;p&gt;#BTC Orderbook Heatmap&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYms1tgbIAAkOS9.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;#BTC 订单热图&lt;/p&gt;&lt;p&gt;#BTC Orderbook Heatmap&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYms1tgbIAAkOS9.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/coinglass_com/status/2128422358751039870</guid>
-      <pubDate>Thu, 03 Dec 2026 09:33:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>来源：https://legend.coinglass.com/chart/ebgVOhXZ</title>
-      <link>https://x.com/coinglass_com/status/2128422445015253222</link>
-      <description>&lt;p&gt;来源：https://legend.coinglass.com/chart/ebgVOhXZ&lt;/p&gt;&lt;p&gt;source:https://legend.coinglass.com/chart/ebgVOhXZ&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;来源：https://legend.coinglass.com/chart/ebgVOhXZ&lt;/p&gt;&lt;p&gt;source:https://legend.coinglass.com/chart/ebgVOhXZ&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/coinglass_com/status/2128422445015253222</guid>
-      <pubDate>Thu, 03 Dec 2026 09:33:49 +0000</pubDate>
     </item>
   </channel>
 </rss>
