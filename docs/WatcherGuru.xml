@@ -6,7 +6,23 @@
     <description>Posts from x.com/WatcherGuru</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 06 Dec 2026 15:26:16 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 17:33:36 +0000</lastBuildDate>
+    <item>
+      <title>刚刚：以太坊基金会警告 Tornado Cash 用户由于加密漏洞而提取资金。</title>
+      <link>https://x.com/WatcherGuru/status/2129626128407003644</link>
+      <description>&lt;p&gt;刚刚：以太坊基金会警告 Tornado Cash 用户由于加密漏洞而提取资金。&lt;/p&gt;&lt;p&gt;JUST IN: Ethereum Foundation warns Tornado Cash users to withdraw funds due to cryptographic weaknesses.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;刚刚：以太坊基金会警告 Tornado Cash 用户由于加密漏洞而提取资金。&lt;/p&gt;&lt;p&gt;JUST IN: Ethereum Foundation warns Tornado Cash users to withdraw funds due to cryptographic weaknesses.&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/WatcherGuru/status/2129626128407003644</guid>
+      <pubDate>Sun, 06 Dec 2026 17:16:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>https://watcherguru.com/alert/vwNE7Jy</title>
+      <link>https://x.com/WatcherGuru/status/2129630347872833712</link>
+      <description>&lt;p&gt;https://watcherguru.com/alert/vwNE7Jy&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;https://watcherguru.com/alert/vwNE7Jy&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/WatcherGuru/status/2129630347872833712</guid>
+      <pubDate>Sun, 06 Dec 2026 17:33:36 +0000</pubDate>
+    </item>
     <item>
       <title>刚刚：🇺🇸 唐纳德·特朗普总统表示“不存在真正的通货膨胀，只有通货紧缩。”</title>
       <link>https://x.com/WatcherGuru/status/2129597777931899354</link>
@@ -182,22 +198,6 @@
       <content:encoded>&lt;p&gt;https://watcherguru.com/alert/QXNU9Hd&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/WatcherGuru/status/2129250186119786710</guid>
       <pubDate>Sat, 05 Dec 2026 16:22:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>刚刚：🇺🇸联邦调查局警告黑客现在正在利用人工智能对全球政府和关键基础设施发起自动网</title>
-      <link>https://x.com/WatcherGuru/status/2129233800911818984</link>
-      <description>&lt;p&gt;刚刚：🇺🇸联邦调查局警告黑客现在正在利用人工智能对全球政府和关键基础设施发起自动网络攻击。&lt;/p&gt;&lt;p&gt;JUST IN: 🇺🇸 FBI warns hackers are now using artificial superintelligence to launch automated cyberattacks against governments and critical infrastructure worldwide.&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;刚刚：🇺🇸联邦调查局警告黑客现在正在利用人工智能对全球政府和关键基础设施发起自动网络攻击。&lt;/p&gt;&lt;p&gt;JUST IN: 🇺🇸 FBI warns hackers are now using artificial superintelligence to launch automated cyberattacks against governments and critical infrastructure worldwide.&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/WatcherGuru/status/2129233800911818984</guid>
-      <pubDate>Sat, 05 Dec 2026 15:17:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>https://watcherguru.com/alert/B2PxYX8</title>
-      <link>https://x.com/WatcherGuru/status/2129234708043342238</link>
-      <description>&lt;p&gt;https://watcherguru.com/alert/B2PxYX8&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;https://watcherguru.com/alert/B2PxYX8&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/WatcherGuru/status/2129234708043342238</guid>
-      <pubDate>Sat, 05 Dec 2026 15:21:28 +0000</pubDate>
     </item>
   </channel>
 </rss>
