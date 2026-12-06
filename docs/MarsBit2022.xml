@@ -6,7 +6,15 @@
     <description>Posts from x.com/MarsBit2022</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 06 Dec 2026 04:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 08:00:00 +0000</lastBuildDate>
+    <item>
+      <title>跌到 4.18 万之后，我们离 FTX 那周还有多远？ 文章分析比特币跌至4.18万美元的市场动</title>
+      <link>https://x.com/MarsBit2022/status/2129485997788610957</link>
+      <description>&lt;p&gt;跌到 4.18 万之后，我们离 FTX 那周还有多远？&lt;br/&gt;&lt;br/&gt;文章分析比特币跌至4.18万美元的市场动因，指出此次暴跌由Anthropic量子计算论文引发的恐慌情绪放大所致，但实际技术威胁远未成熟；对比FTX爆雷时的市场状态，强调当前虽出现极端盘面信号（如杠杆清仓、资金费率转负、恐慌指数新低），但外部环境（美联储高利率、美股未充分调整）尚未配合见底，真正底部或需等待美联储议息结果和美股走势明朗。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261205114409779037.html?lang=zh-CN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;跌到 4.18 万之后，我们离 FTX 那周还有多远？&lt;br/&gt;&lt;br/&gt;文章分析比特币跌至4.18万美元的市场动因，指出此次暴跌由Anthropic量子计算论文引发的恐慌情绪放大所致，但实际技术威胁远未成熟；对比FTX爆雷时的市场状态，强调当前虽出现极端盘面信号（如杠杆清仓、资金费率转负、恐慌指数新低），但外部环境（美联储高利率、美股未充分调整）尚未配合见底，真正底部或需等待美联储议息结果和美股走势明朗。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261205114409779037.html?lang=zh-CN&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2129485997788610957</guid>
+      <pubDate>Sun, 06 Dec 2026 08:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了 中国开发者Misa Zhu历时8年独立开发开源项</title>
       <link>https://x.com/MarsBit2022/status/2129425599743832463</link>
@@ -158,14 +166,6 @@
       <content:encoded>&lt;p&gt;刚刚，阿莫迪将中本聪送进 ICU&lt;br/&gt;&lt;br/&gt;八家科技巨头联合呼吁加速迁移到后量子密码标准，源于AI辅助密码学研究取得新进展，引发对现有加密体系安全性的担忧；尽管Anthropic的研究未直接破解比特币，但暴露了格密码等后量子方案的潜在弱点，凸显AI加速密码分析的风险，导致加密市场大幅下跌。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261203213809029591.html?lang=zh-CN&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/MarsBit2022/status/2128700824251752772</guid>
       <pubDate>Fri, 04 Dec 2026 04:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>⚡火币HTX首席分析师Cloud：市场抛压有所减轻，但增量资金不足制约行情反转 12月4日，</title>
-      <link>https://x.com/MarsBit2022/status/2128675690187010104</link>
-      <description>&lt;p&gt;⚡火币HTX首席分析师Cloud：市场抛压有所减轻，但增量资金不足制约行情反转&lt;br/&gt;&lt;br/&gt;12月4日，火币HTX首席分析师Cloud表示，从历史周期来看，2018年和2022年比特币熊市最大回撤幅度分别约为85%和78%，而本轮比特币自126,000美元高点回落至50,855美元，累计跌幅约60%，尚未触及历史熊市回撤极值，仍存在进一步下探的可能。但78%至85%的回撤属于极端情形，不宜简单线性外推，作为本轮熊市的底部判断依据。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;⚡火币HTX首席分析师Cloud：市场抛压有所减轻，但增量资金不足制约行情反转&lt;br/&gt;&lt;br/&gt;12月4日，火币HTX首席分析师Cloud表示，从历史周期来看，2018年和2022年比特币熊市最大回撤幅度分别约为85%和78%，而本轮比特币自126,000美元高点回落至50,855美元，累计跌幅约60%，尚未触及历史熊市回撤极值，仍存在进一步下探的可能。但78%至85%的回撤属于极端情形，不宜简单线性外推，作为本轮熊市的底部判断依据。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2128675690187010104</guid>
-      <pubDate>Fri, 04 Dec 2026 02:20:08 +0000</pubDate>
     </item>
   </channel>
 </rss>
