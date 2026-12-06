@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 06 Dec 2026 12:33:49 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 13:04:46 +0000</lastBuildDate>
+    <item>
+      <title>AI + 麻将有没有搞头，如果另外三个也用的 AI，那就是拼谁的大模型更厉害了😅 人类坐</title>
+      <link>https://x.com/geekbb/status/2129562696974729634</link>
+      <description>&lt;p&gt;AI + 麻将有没有搞头，如果另外三个也用的 AI，那就是拼谁的大模型更厉害了😅&lt;br/&gt;&lt;br/&gt;人类坐在那里只是被 AI 操纵的初号机吧&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2129561962434715648/img/IIHR_qgcDbeff975.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;AI + 麻将有没有搞头，如果另外三个也用的 AI，那就是拼谁的大模型更厉害了😅&lt;br/&gt;&lt;br/&gt;人类坐在那里只是被 AI 操纵的初号机吧&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2129561962434715648/img/IIHR_qgcDbeff975.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2129562696974729634</guid>
+      <pubDate>Sun, 06 Dec 2026 13:04:46 +0000</pubDate>
+    </item>
     <item>
       <title>想让 Gemini 4 Neon 装一台黑苹果试试，全程所有驱动、OpenCore EFI、安装盘都由它代</title>
       <link>https://x.com/geekbb/status/2129554905971257853</link>
@@ -210,16 +220,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYqN5JkaYAI1RrI.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2128670463949980150</guid>
       <pubDate>Fri, 04 Dec 2026 01:59:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>AI 素养 🤔 开头说 请，最后我都会说 谢谢 算吗</title>
-      <link>https://x.com/geekbb/status/2128480314892951799</link>
-      <description>&lt;p&gt;AI 素养 🤔 开头说 请，最后我都会说 谢谢 算吗&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYnhZ2iawAAiTc_.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;AI 素养 🤔 开头说 请，最后我都会说 谢谢 算吗&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYnhZ2iawAAiTc_.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2128480314892951799</guid>
-      <pubDate>Thu, 03 Dec 2026 13:23:46 +0000</pubDate>
     </item>
   </channel>
 </rss>
