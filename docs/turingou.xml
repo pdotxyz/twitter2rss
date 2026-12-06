@@ -6,7 +6,15 @@
     <description>Posts from x.com/turingou</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 05 Dec 2026 09:16:13 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 09:36:59 +0000</lastBuildDate>
+    <item>
+      <title>昨天吃完晚饭回来看 Netflix 伊藤润二的《涡卷》，结果看着看着睡着了，整整睡了十几</title>
+      <link>https://x.com/turingou/status/2129510405563376112</link>
+      <description>&lt;p&gt;昨天吃完晚饭回来看 Netflix 伊藤润二的《涡卷》，结果看着看着睡着了，整整睡了十几个小时，下午 5 点钟才醒，我的妈呀！&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;昨天吃完晚饭回来看 Netflix 伊藤润二的《涡卷》，结果看着看着睡着了，整整睡了十几个小时，下午 5 点钟才醒，我的妈呀！&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/turingou/status/2129510405563376112</guid>
+      <pubDate>Sun, 06 Dec 2026 09:36:59 +0000</pubDate>
+    </item>
     <item>
       <title>怀有崇高的目标往往遭致不幸的结果，而纯粹的娱乐性目标却总能到达崇高的目的。</title>
       <link>https://x.com/turingou/status/2129142790470988222</link>
@@ -178,14 +186,6 @@
       <content:encoded>&lt;p&gt;今天终于彻底删除了我在本地电脑的代码仓库和东京服务器的代码仓库，彻底将软件开发这一工作迁移到了 coding agent 的云环境！我可以告别本地电脑，完全用手机和 iPad 自动化运行这一切了！&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/turingou/status/2128150744285196386</guid>
       <pubDate>Wed, 02 Dec 2026 15:34:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>我的一个直觉：云环境就是未来 AI 原生公司的基准。</title>
-      <link>https://x.com/turingou/status/2128121641502916642</link>
-      <description>&lt;p&gt;我的一个直觉：云环境就是未来 AI 原生公司的基准。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;我的一个直觉：云环境就是未来 AI 原生公司的基准。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/turingou/status/2128121641502916642</guid>
-      <pubDate>Wed, 02 Dec 2026 13:38:32 +0000</pubDate>
     </item>
   </channel>
 </rss>
