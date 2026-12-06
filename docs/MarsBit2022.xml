@@ -6,7 +6,15 @@
     <description>Posts from x.com/MarsBit2022</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 06 Dec 2026 12:22:05 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 16:00:00 +0000</lastBuildDate>
+    <item>
+      <title>傅盛：比特币膝盖斩，密码学要被 AI 掀翻？目前暂时还不至于 文章探讨比特币近期暴跌</title>
+      <link>https://x.com/MarsBit2022/status/2129606794012217786</link>
+      <description>&lt;p&gt;傅盛：比特币膝盖斩，密码学要被 AI 掀翻？目前暂时还不至于&lt;br/&gt;&lt;br/&gt;文章探讨比特币近期暴跌与AI可能破解RSA加密算法的市场恐慌之间的关联，分析现代密码学（如RSA和椭圆曲线算法）的安全基础依赖未被证明的数学难题假设，并指出八家科技巨头推动后量子密码学迁移的背景；作者认为当前AI尚未证实破解RSA，比特币短期下跌源于传言引发的恐慌，其协议可通过升级应对未来威胁，价值不至于归零。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261205213511607854.html?lang=zh-CN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;傅盛：比特币膝盖斩，密码学要被 AI 掀翻？目前暂时还不至于&lt;br/&gt;&lt;br/&gt;文章探讨比特币近期暴跌与AI可能破解RSA加密算法的市场恐慌之间的关联，分析现代密码学（如RSA和椭圆曲线算法）的安全基础依赖未被证明的数学难题假设，并指出八家科技巨头推动后量子密码学迁移的背景；作者认为当前AI尚未证实破解RSA，比特币短期下跌源于传言引发的恐慌，其协议可通过升级应对未来威胁，价值不至于归零。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261205213511607854.html?lang=zh-CN&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2129606794012217786</guid>
+      <pubDate>Sun, 06 Dec 2026 16:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>⚡知名交易员Killa：比特币长期投资逻辑正面临考验，未来需展现更强价格韧性 12 月 6 </title>
       <link>https://x.com/MarsBit2022/status/2129551952732463564</link>
@@ -158,14 +166,6 @@
       <content:encoded>&lt;p&gt;「12.3」后量子吹哨日：BTC 重挫 13%，一图速览各方观点&lt;br/&gt;&lt;br/&gt;八家科技巨头联署呼吁加速后量子密码迁移，引发市场剧烈震荡，比特币单日重挫13%，最低跌至50995美元，创28个月新低；各方观点聚焦于后量子密码迁移紧迫性及跨生态安全协作可能。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261203212309509214.html?lang=zh-CN&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/MarsBit2022/status/2128882018176082125</guid>
       <pubDate>Fri, 04 Dec 2026 16:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>比特币跌穿 51,000 美元后，业界大佬对后市怎么看？ 比特币跌破51,000美元引发市场剧</title>
-      <link>https://x.com/MarsBit2022/status/2128821620081041423</link>
-      <description>&lt;p&gt;比特币跌穿 51,000 美元后，业界大佬对后市怎么看？&lt;br/&gt;&lt;br/&gt;比特币跌破51,000美元引发市场剧烈反应，业界观点分化为看空、观望与看多三类：看空者聚焦量子计算威胁、MSTR现金流风险及技术升级滞后；观望者强调需待抗量子升级方案落地；看多者认为此次危机倒逼开发加速，历史放量规律和开发者承诺构成底部信号。后市走势取决于托管机构迁移进度与核心团队2027年1月底前的抗量子提案。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261204115548229052.html?lang=zh-CN&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;比特币跌穿 51,000 美元后，业界大佬对后市怎么看？&lt;br/&gt;&lt;br/&gt;比特币跌破51,000美元引发市场剧烈反应，业界观点分化为看空、观望与看多三类：看空者聚焦量子计算威胁、MSTR现金流风险及技术升级滞后；观望者强调需待抗量子升级方案落地；看多者认为此次危机倒逼开发加速，历史放量规律和开发者承诺构成底部信号。后市走势取决于托管机构迁移进度与核心团队2027年1月底前的抗量子提案。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261204115548229052.html?lang=zh-CN&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2128821620081041423</guid>
-      <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
