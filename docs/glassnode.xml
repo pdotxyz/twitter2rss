@@ -6,7 +6,19 @@
     <description>Posts from x.com/glassnode</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 07 Dec 2026 16:21:16 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 18:29:38 +0000</lastBuildDate>
+    <item>
+      <title>交易所也正在将比特币从量子暴露地址上移走。 我们的第一次统计仅跟踪 P2PK 和 Taproo</title>
+      <link>https://x.com/glassnode/status/2130006839568048182</link>
+      <description>&lt;p&gt;交易所也正在将比特币从量子暴露地址上移走。&lt;br/&gt;&lt;br/&gt;我们的第一次统计仅跟踪 P2PK 和 Taproot 硬币。由于地址被重复使用，暴露的供应量在 3 天内减少了 38.3 万 BTC。&lt;br/&gt;&lt;br/&gt;币安和 Coinbase 引领了这一举措。双方本周都宣布了后量子措施。&lt;/p&gt;&lt;p&gt;Exchanges are moving Bitcoin off quantum-exposed addresses too.&lt;br/&gt;&lt;br/&gt;Our first count tracked only P2PK and Taproot coins. With reused addresses, exposed supply fell by 383K BTC in 3 days.&lt;br/&gt;&lt;br/&gt;Binance and Coinbase led the move. Both announced post-quantum steps this week.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY9Kc0nW4AAsIXQ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/glassnode/status/2129925125294420054"&gt;@glassnode&lt;/a&gt;&lt;/p&gt;&lt;p&gt;比特币持有者正急于向量子计算机隐藏 1.5B 美元。&lt;br/&gt;&lt;br/&gt;在过去 30 天里，大约有 32K BTC 留下了未来量子计算机可能破解其密钥的地址，这是自 2013 年以来最快的速度。&lt;br/&gt;&lt;br/&gt;将硬币转移到新地址会隐藏密钥，直到硬币再次移动。&lt;/p&gt;&lt;p&gt;Bitcoin holders are rushing to hide $1.5B from quantum computers.&lt;br/&gt;&lt;br/&gt;In the last 30 days, about 32K BTC left addresses whose keys a future quantum computer might crack, the fastest pace since 2013.&lt;br/&gt;&lt;br/&gt;Moving coins to a fresh address hides the key until the coins move again.&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY7_Pk0XsAAlR5x.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;交易所也正在将比特币从量子暴露地址上移走。&lt;br/&gt;&lt;br/&gt;我们的第一次统计仅跟踪 P2PK 和 Taproot 硬币。由于地址被重复使用，暴露的供应量在 3 天内减少了 38.3 万 BTC。&lt;br/&gt;&lt;br/&gt;币安和 Coinbase 引领了这一举措。双方本周都宣布了后量子措施。&lt;/p&gt;&lt;p&gt;Exchanges are moving Bitcoin off quantum-exposed addresses too.&lt;br/&gt;&lt;br/&gt;Our first count tracked only P2PK and Taproot coins. With reused addresses, exposed supply fell by 383K BTC in 3 days.&lt;br/&gt;&lt;br/&gt;Binance and Coinbase led the move. Both announced post-quantum steps this week.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY9Kc0nW4AAsIXQ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/glassnode/status/2129925125294420054"&gt;@glassnode&lt;/a&gt;&lt;/p&gt;&lt;p&gt;比特币持有者正急于向量子计算机隐藏 1.5B 美元。&lt;br/&gt;&lt;br/&gt;在过去 30 天里，大约有 32K BTC 留下了未来量子计算机可能破解其密钥的地址，这是自 2013 年以来最快的速度。&lt;br/&gt;&lt;br/&gt;将硬币转移到新地址会隐藏密钥，直到硬币再次移动。&lt;/p&gt;&lt;p&gt;Bitcoin holders are rushing to hide $1.5B from quantum computers.&lt;br/&gt;&lt;br/&gt;In the last 30 days, about 32K BTC left addresses whose keys a future quantum computer might crack, the fastest pace since 2013.&lt;br/&gt;&lt;br/&gt;Moving coins to a fresh address hides the key until the coins move again.&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY7_Pk0XsAAlR5x.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/glassnode/status/2130006839568048182</guid>
+      <pubDate>Mon, 07 Dec 2026 18:29:38 +0000</pubDate>
+    </item>
     <item>
       <title>BTC 长期持有者在三天内向交易所发送了 5B 美元，创历史新高。 12 月 3 日至 5 日，长</title>
       <link>https://x.com/glassnode/status/2129974534849560985</link>
@@ -214,16 +226,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYu5DIoWcAAjRGm.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/glassnode/status/2128999643904123046</guid>
       <pubDate>Fri, 04 Dec 2026 23:47:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>比特币崩盘刚刚在 4.4 万美元的水平上得到了一些短期缓解。 比特币：低于该成本基础并</title>
-      <link>https://x.com/glassnode/status/2128995889981120645</link>
-      <description>&lt;p&gt;比特币崩盘刚刚在 4.4 万美元的水平上得到了一些短期缓解。&lt;br/&gt;&lt;br/&gt;比特币：低于该成本基础并小幅反弹。 &lt;br/&gt;&lt;br/&gt;如果它让位，下一个最大的区块将接近 4 万美元。&lt;/p&gt;&lt;p&gt;The Bitcoin crash just found some short term relief at $44K.&lt;br/&gt;&lt;br/&gt;bitcoin:native wicked below this cost basis cluster and bounced slightly. &lt;br/&gt;&lt;br/&gt;If it gives way, the next largest block sits near $40K.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYu2J0AXYAAJkH1.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;比特币崩盘刚刚在 4.4 万美元的水平上得到了一些短期缓解。&lt;br/&gt;&lt;br/&gt;比特币：低于该成本基础并小幅反弹。 &lt;br/&gt;&lt;br/&gt;如果它让位，下一个最大的区块将接近 4 万美元。&lt;/p&gt;&lt;p&gt;The Bitcoin crash just found some short term relief at $44K.&lt;br/&gt;&lt;br/&gt;bitcoin:native wicked below this cost basis cluster and bounced slightly. &lt;br/&gt;&lt;br/&gt;If it gives way, the next largest block sits near $40K.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYu2J0AXYAAJkH1.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/glassnode/status/2128995889981120645</guid>
-      <pubDate>Fri, 04 Dec 2026 23:32:29 +0000</pubDate>
     </item>
   </channel>
 </rss>
