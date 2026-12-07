@@ -6,7 +6,17 @@
     <description>Posts from x.com/Handre</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 07 Dec 2026 13:15:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 15:50:00 +0000</lastBuildDate>
+    <item>
+      <title>谁拥有所有黄金，谁在购买？</title>
+      <link>https://x.com/Handre/status/2129966664250724700</link>
+      <description>&lt;p&gt;谁拥有所有黄金，谁在购买？&lt;/p&gt;&lt;p&gt;Who has all the gold vs. who is buying?&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY8AZdKWYAE7I4c.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;谁拥有所有黄金，谁在购买？&lt;/p&gt;&lt;p&gt;Who has all the gold vs. who is buying?&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY8AZdKWYAE7I4c.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/Handre/status/2129966664250724700</guid>
+      <pubDate>Mon, 07 Dec 2026 15:50:00 +0000</pubDate>
+    </item>
     <item>
       <title>路德维希·冯·米塞斯如此彻底地建立了反对中央计划的知识论据，以至于他的对手在接下来</title>
       <link>https://x.com/Handre/status/2129927658733535597</link>
@@ -194,14 +204,6 @@
       <content:encoded>&lt;p&gt;我讨厌电影《星际穿越》。&lt;/p&gt;&lt;p&gt;I hated the movie Interstellar.&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/Handre/status/2129311878216065067</guid>
       <pubDate>Sat, 05 Dec 2026 20:28:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>在线赌博已成为南非的一场国家危机。</title>
-      <link>https://x.com/Handre/status/2129296903326122141</link>
-      <description>&lt;p&gt;在线赌博已成为南非的一场国家危机。&lt;/p&gt;&lt;p&gt;Online gambling has become a national crisis in South Africa.&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;在线赌博已成为南非的一场国家危机。&lt;/p&gt;&lt;p&gt;Online gambling has become a national crisis in South Africa.&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/Handre/status/2129296903326122141</guid>
-      <pubDate>Sat, 05 Dec 2026 19:28:36 +0000</pubDate>
     </item>
   </channel>
 </rss>

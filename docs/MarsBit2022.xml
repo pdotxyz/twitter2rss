@@ -6,7 +6,15 @@
     <description>Posts from x.com/MarsBit2022</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 07 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 16:00:01 +0000</lastBuildDate>
+    <item>
+      <title>AI倒逼全球换锁潮，没“售后”的币圈怎么办？ AI加速破解传统公钥密码（RSA和EC）的潜在</title>
+      <link>https://x.com/MarsBit2022/status/2129969184461504632</link>
+      <description>&lt;p&gt;AI倒逼全球换锁潮，没“售后”的币圈怎么办？&lt;br/&gt;&lt;br/&gt;AI加速破解传统公钥密码（RSA和EC）的潜在风险，推动全球加速迁移到NIST后量子密码标准（如ML-KEM、ML-DSA、HQC），引发美股网安板块上涨与币圈安全担忧；比特币等加密资产因依赖256位椭圆曲线签名面临私钥暴露风险，但迁移受制于去中心化‘无售后’特性；换锁需求带动密码平台、防火墙、安全芯片等产业链机会。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261206111510477503.html?lang=zh-CN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;AI倒逼全球换锁潮，没“售后”的币圈怎么办？&lt;br/&gt;&lt;br/&gt;AI加速破解传统公钥密码（RSA和EC）的潜在风险，推动全球加速迁移到NIST后量子密码标准（如ML-KEM、ML-DSA、HQC），引发美股网安板块上涨与币圈安全担忧；比特币等加密资产因依赖256位椭圆曲线签名面临私钥暴露风险，但迁移受制于去中心化‘无售后’特性；换锁需求带动密码平台、防火墙、安全芯片等产业链机会。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261206111510477503.html?lang=zh-CN&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2129969184461504632</guid>
+      <pubDate>Mon, 07 Dec 2026 16:00:01 +0000</pubDate>
+    </item>
     <item>
       <title>融资周报 | 智元完成数十亿元融资，估值超600亿元；JusToken获1000万美元A轮融资 上周</title>
       <link>https://x.com/MarsBit2022/status/2129908783799554232</link>
@@ -158,14 +166,6 @@
       <content:encoded>&lt;p&gt;⽐特币死不了，但再也回不去辉煌了&lt;br/&gt;&lt;br/&gt;文章分析比特币近期暴跌原因，指出AI技术进展引发市场对加密算法安全性的担忧，虽实际算法未被破解，但信心崩塌导致价格腰斩；核心论点是比特币不会归零，但因开发团队在AI时代反应迟缓、傲慢守旧、内耗严重，已无法重回12.6万美元历史高点，其辉煌时代终结。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261205141410200363.html?lang=zh-CN&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/MarsBit2022/status/2129244406171775168</guid>
       <pubDate>Sat, 05 Dec 2026 16:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>社区争论焦点：中本聪的币，烧掉还是留着？ 比特币因远古地址异动与后量子签名升级预</title>
-      <link>https://x.com/MarsBit2022/status/2129184007997080007</link>
-      <description>&lt;p&gt;社区争论焦点：中本聪的币，烧掉还是留着？&lt;br/&gt;&lt;br/&gt;比特币因远古地址异动与后量子签名升级预期引发社区激辩：一方主张烧毁中本聪约110万枚未动用比特币以消除量子攻击风险；另一方坚持财产权不可侵犯，认为强制销毁违背去中心化本质。争议核心在于如何平衡技术安全与协议不可篡改性，目前尚无共识，相关提案仍处草案阶段。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261204230611870461.html?lang=zh-CN&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;社区争论焦点：中本聪的币，烧掉还是留着？&lt;br/&gt;&lt;br/&gt;比特币因远古地址异动与后量子签名升级预期引发社区激辩：一方主张烧毁中本聪约110万枚未动用比特币以消除量子攻击风险；另一方坚持财产权不可侵犯，认为强制销毁违背去中心化本质。争议核心在于如何平衡技术安全与协议不可篡改性，目前尚无共识，相关提案仍处草案阶段。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261204230611870461.html?lang=zh-CN&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2129184007997080007</guid>
-      <pubDate>Sat, 05 Dec 2026 12:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
