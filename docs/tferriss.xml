@@ -6,7 +6,15 @@
     <description>Posts from x.com/tferriss</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 07 Dec 2026 17:00:02 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 20:04:00 +0000</lastBuildDate>
+    <item>
+      <title>“想想我们生活的世界。它充满了缺陷。几乎一切都不会是最好的版本。如果你只能满足于</title>
+      <link>https://x.com/tferriss/status/2130030586115059738</link>
+      <description>&lt;p&gt;“想想我们生活的世界。它充满了缺陷。几乎一切都不会是最好的版本。如果你只能满足于最好的版本，你就永远完蛋了。”&lt;br/&gt;— 贾森·弗里德 (@jasonfried)  &lt;br/&gt;&lt;br/&gt;听我对 Jason Fried 的采访：https://tim.blog/2026/12/03/jason-fried-2/&lt;/p&gt;&lt;p&gt;“Think about the world we all live in. It’s full of flaws. Almost everything is not going to be the best version of it. And if you can only be satisfied by the best version, you are forever screwed.”&lt;br/&gt;— Jason Fried (@jasonfried)  &lt;br/&gt;&lt;br/&gt;Listen to my interview with Jason Fried: https://tim.blog/2026/12/03/jason-fried-2/&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;“想想我们生活的世界。它充满了缺陷。几乎一切都不会是最好的版本。如果你只能满足于最好的版本，你就永远完蛋了。”&lt;br/&gt;— 贾森·弗里德 (@jasonfried)  &lt;br/&gt;&lt;br/&gt;听我对 Jason Fried 的采访：https://tim.blog/2026/12/03/jason-fried-2/&lt;/p&gt;&lt;p&gt;“Think about the world we all live in. It’s full of flaws. Almost everything is not going to be the best version of it. And if you can only be satisfied by the best version, you are forever screwed.”&lt;br/&gt;— Jason Fried (@jasonfried)  &lt;br/&gt;&lt;br/&gt;Listen to my interview with Jason Fried: https://tim.blog/2026/12/03/jason-fried-2/&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/tferriss/status/2130030586115059738</guid>
+      <pubDate>Mon, 07 Dec 2026 20:04:00 +0000</pubDate>
+    </item>
     <item>
       <title>“这就是禅宗真正致力于帮助我们发现的：早上泡一杯茶和获得深刻的开悟之间实际上没有</title>
       <link>https://x.com/tferriss/status/2129984288019894562</link>
@@ -160,14 +168,6 @@
       <content:encoded>&lt;p&gt;@jasonfried 立即在 YouTube 上观看：https://www.youtube.com/watch?v=oWYj4wkVgwE&lt;/p&gt;&lt;p&gt;@jasonfried Watch now on YouTube: https://www.youtube.com/watch?v=oWYj4wkVgwE&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/tferriss/status/2128877420942164363</guid>
       <pubDate>Fri, 04 Dec 2026 15:41:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>@jasonfried 讨论的所有内容的链接：https://tim.blog/2026/12/03/jason-fried-2/</title>
-      <link>https://x.com/tferriss/status/2128877382031593680</link>
-      <description>&lt;p&gt;@jasonfried 讨论的所有内容的链接：https://tim.blog/2026/12/03/jason-fried-2/&lt;/p&gt;&lt;p&gt;@jasonfried Links to everything discussed: https://tim.blog/2026/12/03/jason-fried-2/&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;@jasonfried 讨论的所有内容的链接：https://tim.blog/2026/12/03/jason-fried-2/&lt;/p&gt;&lt;p&gt;@jasonfried Links to everything discussed: https://tim.blog/2026/12/03/jason-fried-2/&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/tferriss/status/2128877382031593680</guid>
-      <pubDate>Fri, 04 Dec 2026 15:41:35 +0000</pubDate>
     </item>
   </channel>
 </rss>
