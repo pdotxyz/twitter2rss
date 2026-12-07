@@ -6,7 +6,17 @@
     <description>Posts from x.com/openmarket_xyz</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 07 Dec 2026 05:04:02 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 11:33:13 +0000</lastBuildDate>
+    <item>
+      <title>随时随地观看股票、期货和加密货币的原始交易流。 完整的 DOM 阶梯和订单簿流动性直接</title>
+      <link>https://x.com/openmarket_xyz/status/2129902041757892763</link>
+      <description>&lt;p&gt;随时随地观看股票、期货和加密货币的原始交易流。&lt;br/&gt;&lt;br/&gt;完整的 DOM 阶梯和订单簿流动性直接映射在价格旁边。&lt;/p&gt;&lt;p&gt;Watch the raw trade streams of equities, futures and crypto on the go.&lt;br/&gt;&lt;br/&gt;Full DOM ladder and order book liquidity mapped directly beside price.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2129900844888006656/img/cQu2rhamBrLhT619.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;随时随地观看股票、期货和加密货币的原始交易流。&lt;br/&gt;&lt;br/&gt;完整的 DOM 阶梯和订单簿流动性直接映射在价格旁边。&lt;/p&gt;&lt;p&gt;Watch the raw trade streams of equities, futures and crypto on the go.&lt;br/&gt;&lt;br/&gt;Full DOM ladder and order book liquidity mapped directly beside price.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2129900844888006656/img/cQu2rhamBrLhT619.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/openmarket_xyz/status/2129902041757892763</guid>
+      <pubDate>Mon, 07 Dec 2026 11:33:13 +0000</pubDate>
+    </item>
     <item>
       <title>Bar Replay 现在可以在手机上免费使用。 错过了设置？您现在可以随时重播并随时随地学</title>
       <link>https://x.com/openmarket_xyz/status/2129804101160735105</link>
@@ -188,14 +198,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HXAY1WFasAAGO2F.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/openmarket_xyz/status/2121223163862499742</guid>
       <pubDate>Fri, 13 Nov 2026 12:46:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>我们的 iOS 私人测试版填满的速度比我们预期的要快 🙏 所以我们要打开它。 iOS 上的任</title>
-      <link>https://x.com/openmarket_xyz/status/2120431132005278164</link>
-      <description>&lt;p&gt;我们的 iOS 私人测试版填满的速度比我们预期的要快 🙏&lt;br/&gt;&lt;br/&gt;所以我们要打开它。 iOS 上的任何人现在都可以通过 TestFlight 尝试最新的 OpenMarket beta 应用程序：&lt;br/&gt;&lt;br/&gt;https://testflight.apple.com/join/VBEkn4AH&lt;/p&gt;&lt;p&gt;Our iOS private beta filled up faster than we expected 🙏&lt;br/&gt;&lt;br/&gt;So we’re opening it up. Anyone on iOS can now try the latest OpenMarket beta app through TestFlight:&lt;br/&gt;&lt;br/&gt;https://testflight.apple.com/join/VBEkn4AH&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;我们的 iOS 私人测试版填满的速度比我们预期的要快 🙏&lt;br/&gt;&lt;br/&gt;所以我们要打开它。 iOS 上的任何人现在都可以通过 TestFlight 尝试最新的 OpenMarket beta 应用程序：&lt;br/&gt;&lt;br/&gt;https://testflight.apple.com/join/VBEkn4AH&lt;/p&gt;&lt;p&gt;Our iOS private beta filled up faster than we expected 🙏&lt;br/&gt;&lt;br/&gt;So we’re opening it up. Anyone on iOS can now try the latest OpenMarket beta app through TestFlight:&lt;br/&gt;&lt;br/&gt;https://testflight.apple.com/join/VBEkn4AH&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/openmarket_xyz/status/2120431132005278164</guid>
-      <pubDate>Wed, 11 Nov 2026 08:19:12 +0000</pubDate>
     </item>
   </channel>
 </rss>
