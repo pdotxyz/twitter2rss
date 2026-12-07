@@ -6,7 +6,15 @@
     <description>Posts from x.com/MarsBit2022</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 00:16:54 +0000</lastBuildDate>
+    <item>
+      <title>⚡Tether CEO Paolo Ardoino：不应因 AI 担忧而退出比特币 Tether 首席执行官 Paolo A</title>
+      <link>https://x.com/MarsBit2022/status/2129731843490750605</link>
+      <description>&lt;p&gt;⚡Tether CEO Paolo Ardoino：不应因 AI 担忧而退出比特币&lt;br/&gt;&lt;br/&gt;Tether 首席执行官 Paolo Ardoino 表示，因担忧 AI 可能破解密码学而退出比特币，就像因为担心机器人会抢走所有工作而停止学习。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;⚡Tether CEO Paolo Ardoino：不应因 AI 担忧而退出比特币&lt;br/&gt;&lt;br/&gt;Tether 首席执行官 Paolo Ardoino 表示，因担忧 AI 可能破解密码学而退出比特币，就像因为担心机器人会抢走所有工作而停止学习。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2129731843490750605</guid>
+      <pubDate>Mon, 07 Dec 2026 00:16:54 +0000</pubDate>
+    </item>
     <item>
       <title>美股潮向（12 月 5 日）：英伟达重挫 7.8%，费城半导体指数暴跌 6.4%，非农意外减少 6</title>
       <link>https://x.com/MarsBit2022/status/2129727590118408512</link>
@@ -158,14 +166,6 @@
       <content:encoded>&lt;p&gt;⚡观点：破解单个比特币密钥需要约2⁸⁵次运算，中本聪持仓分散于2.2万个密钥中&lt;br/&gt;&lt;br/&gt;12 月 5 日，CryptoQuant 创始人 Ki Young Ju 发文表示，即使椭圆曲线密码学（ECC）确实能够被破解，也不意味着攻击者可以立即窃取比特币。按照每个密钥需要执行约 2⁸⁵次运算的估算，即使使用全球最快的超级计算机，也需要数百年才能完成破解。 他还指出，中本聪的比特币分散在约 22,000 个密钥中，每个密钥对应约 50 枚 BTC。攻击者不太可能为了获取单个密钥对应的 50 枚 BTC，投入如此庞大的计算资源。&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/MarsBit2022/status/2129047753544355891</guid>
       <pubDate>Sat, 05 Dec 2026 02:58:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>伯恩斯坦研报解读：量子焦虑未破比特币周期，2027 年仍看 15万美元 伯恩斯坦研报指出</title>
-      <link>https://x.com/MarsBit2022/status/2129002814034895061</link>
-      <description>&lt;p&gt;伯恩斯坦研报解读：量子焦虑未破比特币周期，2027 年仍看 15万美元&lt;br/&gt;&lt;br/&gt;伯恩斯坦研报指出，当前量子计算尚无法攻破比特币ECDSA签名，但后量子密码迁移已成紧迫任务；比特币四年减半周期依然有效，2026年回调主因ETF资金流出与监管及技术恐慌，预计2027年价格升至15万美元；维持Strategy（http://MSTR.US）‘跑赢大盘’评级及350美元目标价。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261204125708541992.html?lang=zh-CN&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;伯恩斯坦研报解读：量子焦虑未破比特币周期，2027 年仍看 15万美元&lt;br/&gt;&lt;br/&gt;伯恩斯坦研报指出，当前量子计算尚无法攻破比特币ECDSA签名，但后量子密码迁移已成紧迫任务；比特币四年减半周期依然有效，2026年回调主因ETF资金流出与监管及技术恐慌，预计2027年价格升至15万美元；维持Strategy（http://MSTR.US）‘跑赢大盘’评级及350美元目标价。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261204125708541992.html?lang=zh-CN&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2129002814034895061</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
