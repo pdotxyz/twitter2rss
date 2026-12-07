@@ -6,7 +6,23 @@
     <description>Posts from x.com/turingou</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 07 Dec 2026 09:50:23 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 12:16:12 +0000</lastBuildDate>
+    <item>
+      <title>自从开始做简单的小事之后，每天都能提交好几个 App 进到审核，而且每天通常都会有一</title>
+      <link>https://x.com/turingou/status/2129912518831411247</link>
+      <description>&lt;p&gt;自从开始做简单的小事之后，每天都能提交好几个 App 进到审核，而且每天通常都会有一两个过审。现在的开发节奏和年初完全不同了。首先投入的时间并没有那么多，因为 token 消耗得极快，大量的产品都是在循环当中，通过逼近实验结果研发出来的。而且由于做的都是小东西，几乎都是几个小时就可以做一个完成度极高的东西出来。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;自从开始做简单的小事之后，每天都能提交好几个 App 进到审核，而且每天通常都会有一两个过审。现在的开发节奏和年初完全不同了。首先投入的时间并没有那么多，因为 token 消耗得极快，大量的产品都是在循环当中，通过逼近实验结果研发出来的。而且由于做的都是小东西，几乎都是几个小时就可以做一个完成度极高的东西出来。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/turingou/status/2129912518831411247</guid>
+      <pubDate>Mon, 07 Dec 2026 12:14:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>我大量的时间反而用在思考和审批上，所以我专门把 Shipkey 改造成了审批工具。现在一</title>
+      <link>https://x.com/turingou/status/2129912859429921105</link>
+      <description>&lt;p&gt;我大量的时间反而用在思考和审批上，所以我专门把 Shipkey 改造成了审批工具。现在一天到晚就是审批各种各样的云环境当中的 Agent 要求的权限。我要做的事情就是打开邮件，点击审批，跳到 App 扫脸。感觉跟皇帝批奏折一样。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;我大量的时间反而用在思考和审批上，所以我专门把 Shipkey 改造成了审批工具。现在一天到晚就是审批各种各样的云环境当中的 Agent 要求的权限。我要做的事情就是打开邮件，点击审批，跳到 App 扫脸。感觉跟皇帝批奏折一样。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/turingou/status/2129912859429921105</guid>
+      <pubDate>Mon, 07 Dec 2026 12:16:12 +0000</pubDate>
+    </item>
     <item>
       <title>好神奇的想法！通过改造普通的 3D 打印机，让 AI 来控制 3D 打印机的喷头，采用完全不</title>
       <link>https://x.com/turingou/status/2129876166601527471</link>
@@ -170,22 +186,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/tokufxug/status/2128667849308983457"&gt;@tokufxug&lt;/a&gt;&lt;/p&gt;&lt;p&gt;3D Gaussian Splatting（3DGS）を物理演算で変形！「Deformable Gaussians」&lt;br/&gt;&lt;br/&gt;🔹約68万個の3D Gaussianを約21万個のMPM粒子で駆動&lt;br/&gt;🔹Newtonの独自ソルバーで物体の変形を計算&lt;br/&gt;🔹RTX 5090搭載ノートPCで4K・60fps出力を実現&lt;br/&gt;&lt;br/&gt;開発：Scott Dempsey氏&lt;br/&gt;情報元はリプ欄。&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2128667794736910336/img/pBZAheifgBpF_n4n.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/turingou/status/2128787071439651006</guid>
       <pubDate>Fri, 04 Dec 2026 09:42:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>Claude Code 最近开始大量开放云项目的测试权限，我的好几个 Claude Code 账号都收到</title>
-      <link>https://x.com/turingou/status/2128715735266697479</link>
-      <description>&lt;p&gt;Claude Code 最近开始大量开放云项目的测试权限，我的好几个 Claude Code 账号都收到了云项目的批准&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Claude Code 最近开始大量开放云项目的测试权限，我的好几个 Claude Code 账号都收到了云项目的批准&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/turingou/status/2128715735266697479</guid>
-      <pubDate>Fri, 04 Dec 2026 04:59:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>我心目中未来的 AI Native 组织结构：推理和计算（开发云环境）位于各大 SOTA 模型 ha</title>
-      <link>https://x.com/turingou/status/2128494158100992206</link>
-      <description>&lt;p&gt;我心目中未来的 AI Native 组织结构：推理和计算（开发云环境）位于各大 SOTA 模型 harness 托管的云服务中，私有构建，私有 git 或者其他为 agent 设计的版本管理工具，私有设备群（浏览器+云手机），私有 GPU（或者 runpod 类的 GPU 群），如果组织非常大，甚至可以把推理和计算部署在 aws 的私有服务上，但结构都是类似的。这些环节的 agents 互相协作，完成工作，而且指定大部分空间决策，最后指派任务给不得不以人类用户身份做的事情。但大部分工作会在回环中消化。软件开发，游戏开发，制造业，从第一性角度来看，工作其实本质上并没什么不同。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;我心目中未来的 AI Native 组织结构：推理和计算（开发云环境）位于各大 SOTA 模型 harness 托管的云服务中，私有构建，私有 git 或者其他为 agent 设计的版本管理工具，私有设备群（浏览器+云手机），私有 GPU（或者 runpod 类的 GPU 群），如果组织非常大，甚至可以把推理和计算部署在 aws 的私有服务上，但结构都是类似的。这些环节的 agents 互相协作，完成工作，而且指定大部分空间决策，最后指派任务给不得不以人类用户身份做的事情。但大部分工作会在回环中消化。软件开发，游戏开发，制造业，从第一性角度来看，工作其实本质上并没什么不同。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/turingou/status/2128494158100992206</guid>
-      <pubDate>Thu, 03 Dec 2026 14:18:47 +0000</pubDate>
     </item>
   </channel>
 </rss>
