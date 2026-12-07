@@ -6,7 +6,19 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 07 Dec 2026 02:26:02 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 03:41:53 +0000</lastBuildDate>
+    <item>
+      <title>Gemini 4 Neon 提醒我现在 5~7 ms 内网 P2P 已经打通了，你可以直接在 Syncthing 网页</title>
+      <link>https://x.com/geekbb/status/2129783428770062605</link>
+      <description>&lt;p&gt;Gemini 4 Neon 提醒我现在 5~7 ms 内网 P2P 已经打通了，你可以直接在 Syncthing 网页里把远程设备的地址改成优先走内网直连。&lt;br/&gt;&lt;br/&gt;改完之后，文件同步会直接走刚打通的 7 ms Tailscale 内网隧道满速同步，不再绕海外中继服务器！&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY6Cl64acAEvgPV.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/geekbb/status/2129121515799187802"&gt;@geekbb&lt;/a&gt;&lt;/p&gt;&lt;p&gt;闲来无事，让 Gemini 4 Neon 在 PVE 里开了一台 256MB 的独立 Debian LXC 跑 Tailscale 子网路由，OpenWrt 单 IP 放行 UDP，彻底告别 FRP 打洞，这应该是全屋无公网 IP 内网穿透最优解了吧。&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYwnsCwboAAaq35.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;Gemini 4 Neon 提醒我现在 5~7 ms 内网 P2P 已经打通了，你可以直接在 Syncthing 网页里把远程设备的地址改成优先走内网直连。&lt;br/&gt;&lt;br/&gt;改完之后，文件同步会直接走刚打通的 7 ms Tailscale 内网隧道满速同步，不再绕海外中继服务器！&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY6Cl64acAEvgPV.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/geekbb/status/2129121515799187802"&gt;@geekbb&lt;/a&gt;&lt;/p&gt;&lt;p&gt;闲来无事，让 Gemini 4 Neon 在 PVE 里开了一台 256MB 的独立 Debian LXC 跑 Tailscale 子网路由，OpenWrt 单 IP 放行 UDP，彻底告别 FRP 打洞，这应该是全屋无公网 IP 内网穿透最优解了吧。&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYwnsCwboAAaq35.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2129783428770062605</guid>
+      <pubDate>Mon, 07 Dec 2026 03:41:53 +0000</pubDate>
+    </item>
     <item>
       <title>小 VPS 也能装下的自托管 PaaS，连运维一起打包好了。 不想在小型 VPS 上自己折腾反代</title>
       <link>https://x.com/geekbb/status/2129764342199734356</link>
@@ -208,16 +220,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYq_DMdbcAAhPVo.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2128723863592919175</guid>
       <pubDate>Fri, 04 Dec 2026 05:31:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>给 Herdr 加上鼠标侧键和键盘前进后退功能，按一下就能切回之前用过的 Agent、终端窗</title>
-      <link>https://x.com/geekbb/status/2128696830980677763</link>
-      <description>&lt;p&gt;给 Herdr 加上鼠标侧键和键盘前进后退功能，按一下就能切回之前用过的 Agent、终端窗格、标签页、工作区以及 Files/Changes 侧栏。&lt;br/&gt;&lt;br/&gt;https://github.com/dawidope/herdr-nav-history&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYqmPL9aAAAMROK.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;给 Herdr 加上鼠标侧键和键盘前进后退功能，按一下就能切回之前用过的 Agent、终端窗格、标签页、工作区以及 Files/Changes 侧栏。&lt;br/&gt;&lt;br/&gt;https://github.com/dawidope/herdr-nav-history&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYqmPL9aAAAMROK.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2128696830980677763</guid>
-      <pubDate>Fri, 04 Dec 2026 03:44:08 +0000</pubDate>
     </item>
   </channel>
 </rss>

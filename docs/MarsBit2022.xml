@@ -6,7 +6,23 @@
     <description>Posts from x.com/MarsBit2022</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 07 Dec 2026 02:38:55 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 04:00:00 +0000</lastBuildDate>
+    <item>
+      <title>刚刚，OpenAI连发6篇论文，庞加莱猜想最后一块拼图补齐了 OpenAI在其公开数学仓库open</title>
+      <link>https://x.com/MarsBit2022/status/2129787986997018953</link>
+      <description>&lt;p&gt;刚刚，OpenAI连发6篇论文，庞加莱猜想最后一块拼图补齐了&lt;br/&gt;&lt;br/&gt;OpenAI在其公开数学仓库openai/math中一次性发布6篇论文，宣称证伪光滑四维庞加莱猜想，构造出无穷多个怪异四维球面，并通过Khovanov同调与非阿贝尔磁单极子两条独立数学路径完成证明，同时提供45万行Lean形式化验证代码。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261205182209465345.html?lang=zh-CN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;刚刚，OpenAI连发6篇论文，庞加莱猜想最后一块拼图补齐了&lt;br/&gt;&lt;br/&gt;OpenAI在其公开数学仓库openai/math中一次性发布6篇论文，宣称证伪光滑四维庞加莱猜想，构造出无穷多个怪异四维球面，并通过Khovanov同调与非阿贝尔磁单极子两条独立数学路径完成证明，同时提供45万行Lean形式化验证代码。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261205182209465345.html?lang=zh-CN&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2129787986997018953</guid>
+      <pubDate>Mon, 07 Dec 2026 04:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>⚡Anthropic CEO：出于就业风险考虑，AI的部署可能需要放缓 12 月 7 日，Anthropic 首</title>
+      <link>https://x.com/MarsBit2022/status/2129783140596305998</link>
+      <description>&lt;p&gt;⚡Anthropic CEO：出于就业风险考虑，AI的部署可能需要放缓&lt;br/&gt;&lt;br/&gt;12 月 7 日，Anthropic 首席执行官阿莫代伊表示，美国 AI 行业不应单方面暂停。出于就业风险考虑，人工智能的部署可能需要放缓。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;⚡Anthropic CEO：出于就业风险考虑，AI的部署可能需要放缓&lt;br/&gt;&lt;br/&gt;12 月 7 日，Anthropic 首席执行官阿莫代伊表示，美国 AI 行业不应单方面暂停。出于就业风险考虑，人工智能的部署可能需要放缓。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2129783140596305998</guid>
+      <pubDate>Mon, 07 Dec 2026 03:40:44 +0000</pubDate>
+    </item>
     <item>
       <title>⚡Dragonfly 合伙人：AI 或将密码学升级周期缩短至 1-2 年，比特币需采取“战时应对姿</title>
       <link>https://x.com/MarsBit2022/status/2129767582890897562</link>
@@ -150,22 +166,6 @@
       <content:encoded>&lt;p&gt;大白话解析：暴击BTC的“P=BQP”，为何极难证明&lt;br/&gt;&lt;br/&gt;文章解析了‘P=BQP’被误传为已证明所引发的比特币市场恐慌，指出该命题若成立将意味着经典计算机可替代量子计算机破解公钥密码，但实际证明可能性极低，因其需先解决更基础的P=BPP等难题，且局部密码学突破不等于P=BQP；同时澄清比特币使用的secp256k1曲线与传闻中的P-256不同，社区已在推进后量子签名升级。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261205090610801190.html?lang=zh-CN&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/MarsBit2022/status/2129063211899204013</guid>
       <pubDate>Sat, 05 Dec 2026 04:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>⚡Tom Lee：加密市场正集中反映AI破解加密技术的恐慌，ETH仍具长期优势 12 月 5 日，T</title>
-      <link>https://x.com/MarsBit2022/status/2129062268025672166</link>
-      <description>&lt;p&gt;⚡Tom Lee：加密市场正集中反映AI破解加密技术的恐慌，ETH仍具长期优势&lt;br/&gt;&lt;br/&gt;12 月 5 日，Tom Lee 发文表示，近期加密市场大幅去风险，反映了市场对 AI 实验室利用传统计算模型破解加密技术的集中担忧，以及对数学基础可能失效的恐惧。他指出，政府、国家安全、医疗、金融和知识产权领域面临的加密风险更高，尽管加密行业使用了更先进的加密技术，但短期内仍受到市场情绪冲击。 Tom Lee 认为，AI 能力快速提升并不意味着加密技术走向终结。目前已有 NIST 后量子密码学标准、混合算法及密码敏捷性等应对方案。相比传统系统，加密网络能够更快部署升级，可能率先完成安全加固。 近期部分关于量子破解的报道可能存在恐慌炒作，随着实际解决方案落地，市场将逐步建立更高安全边际；资产代币化和自我托管的重要性也将进一步凸显。Tom Lee 认为，以太坊已为未来做好准备。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;⚡Tom Lee：加密市场正集中反映AI破解加密技术的恐慌，ETH仍具长期优势&lt;br/&gt;&lt;br/&gt;12 月 5 日，Tom Lee 发文表示，近期加密市场大幅去风险，反映了市场对 AI 实验室利用传统计算模型破解加密技术的集中担忧，以及对数学基础可能失效的恐惧。他指出，政府、国家安全、医疗、金融和知识产权领域面临的加密风险更高，尽管加密行业使用了更先进的加密技术，但短期内仍受到市场情绪冲击。 Tom Lee 认为，AI 能力快速提升并不意味着加密技术走向终结。目前已有 NIST 后量子密码学标准、混合算法及密码敏捷性等应对方案。相比传统系统，加密网络能够更快部署升级，可能率先完成安全加固。 近期部分关于量子破解的报道可能存在恐慌炒作，随着实际解决方案落地，市场将逐步建立更高安全边际；资产代币化和自我托管的重要性也将进一步凸显。Tom Lee 认为，以太坊已为未来做好准备。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2129062268025672166</guid>
-      <pubDate>Sat, 05 Dec 2026 03:56:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>⚡The Kobeissi Letter：当前叙事是恐慌，理性即超额收益 全球资本市场评论机构 The K</title>
-      <link>https://x.com/MarsBit2022/status/2129050078736474277</link>
-      <description>&lt;p&gt;⚡The Kobeissi Letter：当前叙事是恐慌，理性即超额收益&lt;br/&gt;&lt;br/&gt;全球资本市场评论机构 The Kobeissi Letter 表示，当前盛行的叙事包括六项。第一，英伟达是会计欺诈，并被称作“下一个安然”。第二，加密货币将归零，因为人工智能将使其失去用途。第三，美国国会将因为人工智能过于危险而禁止人工智能。第四，整个人工智能行业正由循环融资支撑。 第五，私人信贷市场是一枚定时炸弹。第六，人工智能将破解现代加密，并危及全球金融体系。The Kobeissi Letter 将上述叙事称为恐慌的定义，并表示，在这一环境中，理性就是超额收益。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;⚡The Kobeissi Letter：当前叙事是恐慌，理性即超额收益&lt;br/&gt;&lt;br/&gt;全球资本市场评论机构 The Kobeissi Letter 表示，当前盛行的叙事包括六项。第一，英伟达是会计欺诈，并被称作“下一个安然”。第二，加密货币将归零，因为人工智能将使其失去用途。第三，美国国会将因为人工智能过于危险而禁止人工智能。第四，整个人工智能行业正由循环融资支撑。 第五，私人信贷市场是一枚定时炸弹。第六，人工智能将破解现代加密，并危及全球金融体系。The Kobeissi Letter 将上述叙事称为恐慌的定义，并表示，在这一环境中，理性就是超额收益。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2129050078736474277</guid>
-      <pubDate>Sat, 05 Dec 2026 03:07:49 +0000</pubDate>
     </item>
   </channel>
 </rss>
