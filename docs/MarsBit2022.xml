@@ -6,7 +6,15 @@
     <description>Posts from x.com/MarsBit2022</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 07 Dec 2026 00:16:54 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 02:38:55 +0000</lastBuildDate>
+    <item>
+      <title>⚡Dragonfly 合伙人：AI 或将密码学升级周期缩短至 1-2 年，比特币需采取“战时应对姿</title>
+      <link>https://x.com/MarsBit2022/status/2129767582890897562</link>
+      <description>&lt;p&gt;⚡Dragonfly 合伙人：AI 或将密码学升级周期缩短至 1-2 年，比特币需采取“战时应对姿态”&lt;br/&gt;&lt;br/&gt;Dragonfly 合伙人 Haseeb 在 X 发文表示，AI 正在加速密码学研究，未来区块链可能需要更频繁地进行密码学迁移。过去，密码学算法通常每十年左右才需要进行一次升级，但随着 AI 能力提升，这一周期可能缩短至每一到两年一次。Haseeb 认为，应该为多次密码学迁移做好准备，并不是只准备一次。他指出，以太坊正在探索将账户与密钥、签名算法分离的架构，使签名算法能够根据需要进行更换，NEAR 已经采用这一模式。他同时认为，如果比特币希望重新赢回市场信心，就必须做出同样的选择，采取战时应对姿态。否则比特币将无法适应当前局势，从而导致这些原本被视为优势的特性最终可能成为它的负担。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;⚡Dragonfly 合伙人：AI 或将密码学升级周期缩短至 1-2 年，比特币需采取“战时应对姿态”&lt;br/&gt;&lt;br/&gt;Dragonfly 合伙人 Haseeb 在 X 发文表示，AI 正在加速密码学研究，未来区块链可能需要更频繁地进行密码学迁移。过去，密码学算法通常每十年左右才需要进行一次升级，但随着 AI 能力提升，这一周期可能缩短至每一到两年一次。Haseeb 认为，应该为多次密码学迁移做好准备，并不是只准备一次。他指出，以太坊正在探索将账户与密钥、签名算法分离的架构，使签名算法能够根据需要进行更换，NEAR 已经采用这一模式。他同时认为，如果比特币希望重新赢回市场信心，就必须做出同样的选择，采取战时应对姿态。否则比特币将无法适应当前局势，从而导致这些原本被视为优势的特性最终可能成为它的负担。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2129767582890897562</guid>
+      <pubDate>Mon, 07 Dec 2026 02:38:55 +0000</pubDate>
+    </item>
     <item>
       <title>⚡Tether CEO Paolo Ardoino：不应因 AI 担忧而退出比特币 Tether 首席执行官 Paolo A</title>
       <link>https://x.com/MarsBit2022/status/2129731843490750605</link>
@@ -158,14 +166,6 @@
       <content:encoded>&lt;p&gt;⚡The Kobeissi Letter：当前叙事是恐慌，理性即超额收益&lt;br/&gt;&lt;br/&gt;全球资本市场评论机构 The Kobeissi Letter 表示，当前盛行的叙事包括六项。第一，英伟达是会计欺诈，并被称作“下一个安然”。第二，加密货币将归零，因为人工智能将使其失去用途。第三，美国国会将因为人工智能过于危险而禁止人工智能。第四，整个人工智能行业正由循环融资支撑。 第五，私人信贷市场是一枚定时炸弹。第六，人工智能将破解现代加密，并危及全球金融体系。The Kobeissi Letter 将上述叙事称为恐慌的定义，并表示，在这一环境中，理性就是超额收益。&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/MarsBit2022/status/2129050078736474277</guid>
       <pubDate>Sat, 05 Dec 2026 03:07:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>⚡观点：破解单个比特币密钥需要约2⁸⁵次运算，中本聪持仓分散于2.2万个密钥中 12 月 5</title>
-      <link>https://x.com/MarsBit2022/status/2129047753544355891</link>
-      <description>&lt;p&gt;⚡观点：破解单个比特币密钥需要约2⁸⁵次运算，中本聪持仓分散于2.2万个密钥中&lt;br/&gt;&lt;br/&gt;12 月 5 日，CryptoQuant 创始人 Ki Young Ju 发文表示，即使椭圆曲线密码学（ECC）确实能够被破解，也不意味着攻击者可以立即窃取比特币。按照每个密钥需要执行约 2⁸⁵次运算的估算，即使使用全球最快的超级计算机，也需要数百年才能完成破解。 他还指出，中本聪的比特币分散在约 22,000 个密钥中，每个密钥对应约 50 枚 BTC。攻击者不太可能为了获取单个密钥对应的 50 枚 BTC，投入如此庞大的计算资源。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;⚡观点：破解单个比特币密钥需要约2⁸⁵次运算，中本聪持仓分散于2.2万个密钥中&lt;br/&gt;&lt;br/&gt;12 月 5 日，CryptoQuant 创始人 Ki Young Ju 发文表示，即使椭圆曲线密码学（ECC）确实能够被破解，也不意味着攻击者可以立即窃取比特币。按照每个密钥需要执行约 2⁸⁵次运算的估算，即使使用全球最快的超级计算机，也需要数百年才能完成破解。 他还指出，中本聪的比特币分散在约 22,000 个密钥中，每个密钥对应约 50 枚 BTC。攻击者不太可能为了获取单个密钥对应的 50 枚 BTC，投入如此庞大的计算资源。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2129047753544355891</guid>
-      <pubDate>Sat, 05 Dec 2026 02:58:34 +0000</pubDate>
     </item>
   </channel>
 </rss>

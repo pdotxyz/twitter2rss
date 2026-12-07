@@ -6,7 +6,15 @@
     <description>Posts from x.com/WatcherGuru</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 07 Dec 2026 02:04:04 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 02:57:10 +0000</lastBuildDate>
+    <item>
+      <title>刚刚：🇰🇷 韩国国家人工智能数据中心“NHN Cloud”遭受利用 Nvidia GPU 安全漏洞的网络攻</title>
+      <link>https://x.com/WatcherGuru/status/2129772175607341281</link>
+      <description>&lt;p&gt;刚刚：🇰🇷 韩国国家人工智能数据中心“NHN Cloud”遭受利用 Nvidia GPU 安全漏洞的网络攻击。&lt;/p&gt;&lt;p&gt;JUST IN: 🇰🇷 South Korea&amp;#x27;s national AI data center &amp;#x27;NHN Cloud&amp;#x27; hit by cyberattack exploiting Nvidia GPU security flaw.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;刚刚：🇰🇷 韩国国家人工智能数据中心“NHN Cloud”遭受利用 Nvidia GPU 安全漏洞的网络攻击。&lt;/p&gt;&lt;p&gt;JUST IN: 🇰🇷 South Korea&amp;#x27;s national AI data center &amp;#x27;NHN Cloud&amp;#x27; hit by cyberattack exploiting Nvidia GPU security flaw.&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/WatcherGuru/status/2129772175607341281</guid>
+      <pubDate>Mon, 07 Dec 2026 02:57:10 +0000</pubDate>
+    </item>
     <item>
       <title>刚刚：🇺🇸 美国证券交易所纳斯达克和纽约证券交易所 Arca 正式开始每周 5 天、每天 23 </title>
       <link>https://x.com/WatcherGuru/status/2129757791589982450</link>
@@ -162,14 +170,6 @@
       <content:encoded>&lt;p&gt;最新报道：埃隆·马斯克 (Elon Musk) 的 X Money 表示，它已“做好后量子准备”，采用旨在抵御量子计算机攻击的加密技术。&lt;/p&gt;&lt;p&gt;JUST IN: Elon Musk&amp;#x27;s X Money says it&amp;#x27;s &amp;quot;post-quantum ready&amp;quot; with cryptographic encryption designed to resist quantum computer attacks.&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/WatcherGuru/status/2129296631141204036</guid>
       <pubDate>Sat, 05 Dec 2026 19:27:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>最新消息：过去 48 小时内，现货比特币 ETF 的 BTC 净流出额超过 1,250,000,000 美元</title>
-      <link>https://x.com/WatcherGuru/status/2129286269956133106</link>
-      <description>&lt;p&gt;最新消息：过去 48 小时内，现货比特币 ETF 的 BTC 净流出额超过 1,250,000,000 美元。&lt;/p&gt;&lt;p&gt;JUST IN: Spot Bitcoin ETFs record over $1,250,000,000 worth of net $BTC outflows in the past 48 hours.&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;最新消息：过去 48 小时内，现货比特币 ETF 的 BTC 净流出额超过 1,250,000,000 美元。&lt;/p&gt;&lt;p&gt;JUST IN: Spot Bitcoin ETFs record over $1,250,000,000 worth of net $BTC outflows in the past 48 hours.&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/WatcherGuru/status/2129286269956133106</guid>
-      <pubDate>Sat, 05 Dec 2026 18:46:21 +0000</pubDate>
     </item>
   </channel>
 </rss>

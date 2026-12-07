@@ -6,7 +6,25 @@
     <description>Posts from x.com/turingou</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 06 Dec 2026 21:29:51 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 02:42:08 +0000</lastBuildDate>
+    <item>
+      <title>今天正式发布今年第 25 款产品：kumomado（云窗）把所有 agent 的云浏览器收进你的 iP</title>
+      <link>https://x.com/turingou/status/2129760842099065297</link>
+      <description>&lt;p&gt;今天正式发布今年第 25 款产品：kumomado（云窗）把所有 agent 的云浏览器收进你的 iPhone，今天在 App Store 上架了！&lt;br/&gt;&lt;br/&gt;全面切换到云环境开发之后，我最烦的一件事，就是它们的云电脑中的浏览器散落得到处都是。Claude Code 一个，Codex 一个，Grok Bot 再一个，需要人接管的时候，每次都要从登录页重新来，想伸手帮一下，远程桌面屏幕上一个小小的鼠标指针，手机上根本点不准。&lt;br/&gt;&lt;br/&gt;kumomado 做的事很简单：把这些云浏览器都放到你的 iPhone 上，并同步它们的登录状态，一处登录，处处登录！要人接管的时候，页面是手机排版，用你自己的键盘，手指直接点，支持长按粘贴，自动填写密码，密码可以从 Apple 密码或 1Password 里选，Face ID 一下就填进去，登录状态会加密同步，新开的浏览器也是已经登录好的。如果你的 Agent 没有云，电脑无法打开浏览器也没关系，云窗会直接帮你打开一个云浏览器，按分钟计费。&lt;br/&gt;&lt;br/&gt;网站老是要验证的话，打开「用我的网络」云浏览器走你自己的 iPhone 上网，对方看到的是你的网络，不是机房。处理 Agent 浏览器遇到的验证码问题也很方便！&lt;br/&gt;&lt;br/&gt;云窗不仅支持浏览器，还支持自己的手机也可以用同样的方式连上来接管。&lt;br/&gt;&lt;br/&gt;把这句话发给你的 agent 就能开始用： Read https://api.kumomado.com/install.md and set up Kumomado for me, then open a browser for me.&lt;br/&gt;&lt;br/&gt;当你的 Agent 需要你接管浏览器或者云手机的时候，你会收到推送，使用云窗就是这么简单，习惯了之后再也不需要让 Agent 控制你的桌面电脑的 Chrome。&lt;br/&gt;&lt;br/&gt;云窗免费试用三天，之后 9.99 美元买断，没有订阅。自己的浏览器和手机可以各连一台；agent 临时新开的云浏览器和未来的云手机按分钟计费。&lt;br/&gt;&lt;br/&gt;官网：https://kumomado.com App Store：https://apps.apple.com/app/id6839761902&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2129760766199017472/img/F_Q-P1OA1_VuDNp4.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;今天正式发布今年第 25 款产品：kumomado（云窗）把所有 agent 的云浏览器收进你的 iPhone，今天在 App Store 上架了！&lt;br/&gt;&lt;br/&gt;全面切换到云环境开发之后，我最烦的一件事，就是它们的云电脑中的浏览器散落得到处都是。Claude Code 一个，Codex 一个，Grok Bot 再一个，需要人接管的时候，每次都要从登录页重新来，想伸手帮一下，远程桌面屏幕上一个小小的鼠标指针，手机上根本点不准。&lt;br/&gt;&lt;br/&gt;kumomado 做的事很简单：把这些云浏览器都放到你的 iPhone 上，并同步它们的登录状态，一处登录，处处登录！要人接管的时候，页面是手机排版，用你自己的键盘，手指直接点，支持长按粘贴，自动填写密码，密码可以从 Apple 密码或 1Password 里选，Face ID 一下就填进去，登录状态会加密同步，新开的浏览器也是已经登录好的。如果你的 Agent 没有云，电脑无法打开浏览器也没关系，云窗会直接帮你打开一个云浏览器，按分钟计费。&lt;br/&gt;&lt;br/&gt;网站老是要验证的话，打开「用我的网络」云浏览器走你自己的 iPhone 上网，对方看到的是你的网络，不是机房。处理 Agent 浏览器遇到的验证码问题也很方便！&lt;br/&gt;&lt;br/&gt;云窗不仅支持浏览器，还支持自己的手机也可以用同样的方式连上来接管。&lt;br/&gt;&lt;br/&gt;把这句话发给你的 agent 就能开始用： Read https://api.kumomado.com/install.md and set up Kumomado for me, then open a browser for me.&lt;br/&gt;&lt;br/&gt;当你的 Agent 需要你接管浏览器或者云手机的时候，你会收到推送，使用云窗就是这么简单，习惯了之后再也不需要让 Agent 控制你的桌面电脑的 Chrome。&lt;br/&gt;&lt;br/&gt;云窗免费试用三天，之后 9.99 美元买断，没有订阅。自己的浏览器和手机可以各连一台；agent 临时新开的云浏览器和未来的云手机按分钟计费。&lt;br/&gt;&lt;br/&gt;官网：https://kumomado.com App Store：https://apps.apple.com/app/id6839761902&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2129760766199017472/img/F_Q-P1OA1_VuDNp4.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/turingou/status/2129760842099065297</guid>
+      <pubDate>Mon, 07 Dec 2026 02:12:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>忘了说了，最重要的功能，它支持 passkey！意味着你可以借助 Apple 密码或者是 1Passw</title>
+      <link>https://x.com/turingou/status/2129768391095550245</link>
+      <description>&lt;p&gt;忘了说了，最重要的功能，它支持 passkey！意味着你可以借助 Apple 密码或者是 1Password，直接在云浏览器登录需要二次验证、有 passkey 的网站，也可以在登录之后保存网站生成的 passkey 到密码管理器&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;忘了说了，最重要的功能，它支持 passkey！意味着你可以借助 Apple 密码或者是 1Password，直接在云浏览器登录需要二次验证、有 passkey 的网站，也可以在登录之后保存网站生成的 passkey 到密码管理器&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/turingou/status/2129768391095550245</guid>
+      <pubDate>Mon, 07 Dec 2026 02:42:08 +0000</pubDate>
+    </item>
     <item>
       <title>爱是向高处去，并与你同行。</title>
       <link>https://x.com/turingou/status/2129689802664731035</link>
@@ -168,26 +186,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/ajkemps/status/2128197700608790626"&gt;@ajkemps&lt;/a&gt;&lt;/p&gt;&lt;p&gt;在我看来，未来几年将归结为老公司能否比本土代理公司更快地拆除其前代理官僚机构来吸引客户&lt;/p&gt;&lt;p&gt;Seems to me the next few years will boil down to whether old companies can dismantle their pre-agent bureaucracies faster than agent-native companies can take their customers&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/turingou/status/2128390666598375675</guid>
       <pubDate>Thu, 03 Dec 2026 07:27:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>不可思议，过去 24 个小时，我竟然用了 1316 分钟的构建时间！最近每天平稳定在平均 2</title>
-      <link>https://x.com/turingou/status/2128347414075752571</link>
-      <description>&lt;p&gt;不可思议，过去 24 个小时，我竟然用了 1316 分钟的构建时间！最近每天平稳定在平均 200~300 个代码提交，事实证明，使用手机开发反而会提升每天提交的数量，因为能够工作的时间和地点都增多了。比如经常在 X 上或者邮箱里看到反馈，随手跟他说一下，这件事情就会马上被修复。而在传统的工作环境中，还得随身携带电脑，或者回到工作环境当中去看 backlog，有时时间长了就忘记到底要做什么了…&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYlosPxawAAl7O-.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;不可思议，过去 24 个小时，我竟然用了 1316 分钟的构建时间！最近每天平稳定在平均 200~300 个代码提交，事实证明，使用手机开发反而会提升每天提交的数量，因为能够工作的时间和地点都增多了。比如经常在 X 上或者邮箱里看到反馈，随手跟他说一下，这件事情就会马上被修复。而在传统的工作环境中，还得随身携带电脑，或者回到工作环境当中去看 backlog，有时时间长了就忘记到底要做什么了…&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYlosPxawAAl7O-.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/turingou/status/2128347414075752571</guid>
-      <pubDate>Thu, 03 Dec 2026 04:35:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>正式发布今年第 24 款产品 http://haya.build，专为 agent 设计的极速云端 iOS 构建服</title>
-      <link>https://x.com/turingou/status/2128282640134582768</link>
-      <description>&lt;p&gt;正式发布今年第 24 款产品 http://haya.build，专为 agent 设计的极速云端 iOS 构建服务，iPhone 应用今天上线！&lt;br/&gt;&lt;br/&gt;相信大家最近都遇到这种问题，AI 写代码太快，CI 却太慢，Github 构建又贵又经常宕机，用自己家里的 Mac 构建电脑又太卡， 于是我做了 haya build，给 agent 用的极速云构建，背后由 Mac Mini M5 Pro 托管机柜支持。&lt;br/&gt;&lt;br/&gt;它做的事很简单，你的 Claude Code、Codex、Cursor、Grok Bot、Muse 只负责在云环境写代码，不需要在 Mac 上运行，直接把代码推到 haya build 编译，通过提升重复项目的缓存命中，同样的 macOS 任务，GitHub Actions 中位数 317 秒，http://haya.build 是 120 秒，支持模拟器里截图，合并之后会自动打到 TestFlight。所以没有自己的 Mac，也能做 iOS 应用。&lt;br/&gt;&lt;br/&gt;把这句话发给你的 agent 就能开始用：&lt;br/&gt;Read https://haya.build/agent-setup.md and set up Hayabuild for this repository.&lt;br/&gt;&lt;br/&gt;每月有免费构建时长，绑卡可以额外增加时长，用完按秒付，也可以买包月，包月主要是提升并发并且可以插队。&lt;br/&gt;&lt;br/&gt;官网：https://haya.build/&lt;br/&gt;App Store：https://apps.apple.com/app/id6834320846&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2128282589479964672/img/12zsVaW6Mu_oJp0R.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;正式发布今年第 24 款产品 http://haya.build，专为 agent 设计的极速云端 iOS 构建服务，iPhone 应用今天上线！&lt;br/&gt;&lt;br/&gt;相信大家最近都遇到这种问题，AI 写代码太快，CI 却太慢，Github 构建又贵又经常宕机，用自己家里的 Mac 构建电脑又太卡， 于是我做了 haya build，给 agent 用的极速云构建，背后由 Mac Mini M5 Pro 托管机柜支持。&lt;br/&gt;&lt;br/&gt;它做的事很简单，你的 Claude Code、Codex、Cursor、Grok Bot、Muse 只负责在云环境写代码，不需要在 Mac 上运行，直接把代码推到 haya build 编译，通过提升重复项目的缓存命中，同样的 macOS 任务，GitHub Actions 中位数 317 秒，http://haya.build 是 120 秒，支持模拟器里截图，合并之后会自动打到 TestFlight。所以没有自己的 Mac，也能做 iOS 应用。&lt;br/&gt;&lt;br/&gt;把这句话发给你的 agent 就能开始用：&lt;br/&gt;Read https://haya.build/agent-setup.md and set up Hayabuild for this repository.&lt;br/&gt;&lt;br/&gt;每月有免费构建时长，绑卡可以额外增加时长，用完按秒付，也可以买包月，包月主要是提升并发并且可以插队。&lt;br/&gt;&lt;br/&gt;官网：https://haya.build/&lt;br/&gt;App Store：https://apps.apple.com/app/id6834320846&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2128282589479964672/img/12zsVaW6Mu_oJp0R.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/turingou/status/2128282640134582768</guid>
-      <pubDate>Thu, 03 Dec 2026 00:18:17 +0000</pubDate>
     </item>
   </channel>
 </rss>

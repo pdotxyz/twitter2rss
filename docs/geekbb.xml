@@ -6,7 +6,15 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 06 Dec 2026 13:04:46 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 02:26:02 +0000</lastBuildDate>
+    <item>
+      <title>小 VPS 也能装下的自托管 PaaS，连运维一起打包好了。 不想在小型 VPS 上自己折腾反代</title>
+      <link>https://x.com/geekbb/status/2129764342199734356</link>
+      <description>&lt;p&gt;小 VPS 也能装下的自托管 PaaS，连运维一起打包好了。&lt;br/&gt;&lt;br/&gt;不想在小型 VPS 上自己折腾反代、证书、CI、数据库备份和监控，又觉得现有自托管 PaaS 吃内存，装这一个 Go 单二进制就能跑起 git push 到 HTTPS 上线的整套流程。&lt;br/&gt;&lt;br/&gt;https://github.com/glincker/levelrail&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;小 VPS 也能装下的自托管 PaaS，连运维一起打包好了。&lt;br/&gt;&lt;br/&gt;不想在小型 VPS 上自己折腾反代、证书、CI、数据库备份和监控，又觉得现有自托管 PaaS 吃内存，装这一个 Go 单二进制就能跑起 git push 到 HTTPS 上线的整套流程。&lt;br/&gt;&lt;br/&gt;https://github.com/glincker/levelrail&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2129764342199734356</guid>
+      <pubDate>Mon, 07 Dec 2026 02:26:02 +0000</pubDate>
+    </item>
     <item>
       <title>AI + 麻将有没有搞头，如果另外三个也用的 AI，那就是拼谁的大模型更厉害了😅 人类坐</title>
       <link>https://x.com/geekbb/status/2129562696974729634</link>
@@ -210,16 +218,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYqmPL9aAAAMROK.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2128696830980677763</guid>
       <pubDate>Fri, 04 Dec 2026 03:44:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>Antigravity 更新到 V2.38.0，终于有了官方上下文与配额指示器，在外观界面 - 高级设</title>
-      <link>https://x.com/geekbb/status/2128670463949980150</link>
-      <description>&lt;p&gt;Antigravity 更新到 V2.38.0，终于有了官方上下文与配额指示器，在外观界面 - 高级设置 - 对话布局 里面开启。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYqN5JkaYAI1RrI.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Antigravity 更新到 V2.38.0，终于有了官方上下文与配额指示器，在外观界面 - 高级设置 - 对话布局 里面开启。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYqN5JkaYAI1RrI.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2128670463949980150</guid>
-      <pubDate>Fri, 04 Dec 2026 01:59:22 +0000</pubDate>
     </item>
   </channel>
 </rss>

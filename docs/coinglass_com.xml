@@ -6,7 +6,17 @@
     <description>Posts from x.com/coinglass_com</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 06 Dec 2026 23:53:02 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 01:12:34 +0000</lastBuildDate>
+    <item>
+      <title>融资利率转负 https://legend.coinglass.com/chart</title>
+      <link>https://x.com/coinglass_com/status/2129745853178851348</link>
+      <description>&lt;p&gt;融资利率转负&lt;br/&gt;&lt;br/&gt;https://legend.coinglass.com/chart&lt;/p&gt;&lt;p&gt;Funding rates turning negative&lt;br/&gt;&lt;br/&gt;https://legend.coinglass.com/chart&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY5gfACWwAAlpIo.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;融资利率转负&lt;br/&gt;&lt;br/&gt;https://legend.coinglass.com/chart&lt;/p&gt;&lt;p&gt;Funding rates turning negative&lt;br/&gt;&lt;br/&gt;https://legend.coinglass.com/chart&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY5gfACWwAAlpIo.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/coinglass_com/status/2129745853178851348</guid>
+      <pubDate>Mon, 07 Dec 2026 01:12:34 +0000</pubDate>
+    </item>
     <item>
       <title>信号好。 从这里开始感觉就像是砍伐季节。🧐🧐</title>
       <link>https://x.com/coinglass_com/status/2129725835955327107</link>
@@ -190,16 +200,6 @@
       <content:encoded>&lt;p&gt;https://legend.coinglass.com/chart/BiYPLZTv&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/coinglass_com/status/2128706783875060212</guid>
       <pubDate>Fri, 04 Dec 2026 04:23:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>OI仍刷新新高 不好</title>
-      <link>https://x.com/coinglass_com/status/2128503779809190279</link>
-      <description>&lt;p&gt;OI仍刷新新高&lt;br/&gt;&lt;br/&gt;不好&lt;/p&gt;&lt;p&gt;OI still refreshing new high&lt;br/&gt;&lt;br/&gt;NOT GOOD&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYn21oVX0AEQlbm.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;OI仍刷新新高&lt;br/&gt;&lt;br/&gt;不好&lt;/p&gt;&lt;p&gt;OI still refreshing new high&lt;br/&gt;&lt;br/&gt;NOT GOOD&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYn21oVX0AEQlbm.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/coinglass_com/status/2128503779809190279</guid>
-      <pubDate>Thu, 03 Dec 2026 14:57:01 +0000</pubDate>
     </item>
   </channel>
 </rss>
