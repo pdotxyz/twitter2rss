@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 07 Dec 2026 06:16:09 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 08:44:00 +0000</lastBuildDate>
+    <item>
+      <title>这看起来真可怕，一只会追踪鼠标光标的 3D 程序化哥特风 ASCII 眼球。 内置 10 种程序</title>
+      <link>https://x.com/geekbb/status/2129859457673040013</link>
+      <description>&lt;p&gt;这看起来真可怕，一只会追踪鼠标光标的 3D 程序化哥特风 ASCII 眼球。&lt;br/&gt;&lt;br/&gt;内置 10 种程序化虹膜纹理、6 套主题及汉字/图片虹膜印记，提供 Rust 纯 CPU 桌面端、WebGL Wallpaper Engine 壁纸与 KDE Plasma 6 原生插件三个版本。&lt;br/&gt;&lt;br/&gt;https://github.com/excepterr/asciieye/&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2129801465829208065/img/W2btjol2gUmrBl9M.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;这看起来真可怕，一只会追踪鼠标光标的 3D 程序化哥特风 ASCII 眼球。&lt;br/&gt;&lt;br/&gt;内置 10 种程序化虹膜纹理、6 套主题及汉字/图片虹膜印记，提供 Rust 纯 CPU 桌面端、WebGL Wallpaper Engine 壁纸与 KDE Plasma 6 原生插件三个版本。&lt;br/&gt;&lt;br/&gt;https://github.com/excepterr/asciieye/&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2129801465829208065/img/W2btjol2gUmrBl9M.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2129859457673040013</guid>
+      <pubDate>Mon, 07 Dec 2026 08:44:00 +0000</pubDate>
+    </item>
     <item>
       <title>想折腾 Qwen4 35B A3B 的心达到了顶点，但是又买不起显卡，咋办。把黑苹果拆了，装成 </title>
       <link>https://x.com/geekbb/status/2129822252602650750</link>
@@ -210,16 +220,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYsbRAwaQAAupdf.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2128826289692008839</guid>
       <pubDate>Fri, 04 Dec 2026 12:18:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>沉浸在自己的升级艺术里，Antigravity 每次更新隆重的一逼，结果一看就两三个功能更新</title>
-      <link>https://x.com/geekbb/status/2128736289004585006</link>
-      <description>&lt;p&gt;沉浸在自己的升级艺术里，Antigravity 每次更新隆重的一逼，结果一看就两三个功能更新，大厂都是这样的吗。🤣&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/ckbrox13/status/2128706850552262676"&gt;@ckbrox13&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Antigravity v2.38 发布了一些不错的生活质量更新和节日新主题❄️&lt;br/&gt;&lt;br/&gt;在这里找到完整的变更日志：https://antigravity.google/docs/changelog?tab=hub&lt;/p&gt;&lt;p&gt;Antigravity v2.38 dropped with some nice quality of life updates and a festive new theme ❄️&lt;br/&gt;&lt;br/&gt;Find the full change log here: https://antigravity.google/docs/changelog?tab=hub&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYqvkVKaYAAUH1H.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;沉浸在自己的升级艺术里，Antigravity 每次更新隆重的一逼，结果一看就两三个功能更新，大厂都是这样的吗。🤣&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/ckbrox13/status/2128706850552262676"&gt;@ckbrox13&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Antigravity v2.38 发布了一些不错的生活质量更新和节日新主题❄️&lt;br/&gt;&lt;br/&gt;在这里找到完整的变更日志：https://antigravity.google/docs/changelog?tab=hub&lt;/p&gt;&lt;p&gt;Antigravity v2.38 dropped with some nice quality of life updates and a festive new theme ❄️&lt;br/&gt;&lt;br/&gt;Find the full change log here: https://antigravity.google/docs/changelog?tab=hub&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYqvkVKaYAAUH1H.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2128736289004585006</guid>
-      <pubDate>Fri, 04 Dec 2026 06:20:55 +0000</pubDate>
     </item>
   </channel>
 </rss>

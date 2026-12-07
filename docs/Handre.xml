@@ -6,7 +6,17 @@
     <description>Posts from x.com/Handre</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 07 Dec 2026 07:29:57 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 08:17:53 +0000</lastBuildDate>
+    <item>
+      <title>最大的垄断。</title>
+      <link>https://x.com/Handre/status/2129852886142353597</link>
+      <description>&lt;p&gt;最大的垄断。&lt;/p&gt;&lt;p&gt;Greatest Monopolies.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY7BzS5XwAAo8jP.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;最大的垄断。&lt;/p&gt;&lt;p&gt;Greatest Monopolies.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY7BzS5XwAAo8jP.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/Handre/status/2129852886142353597</guid>
+      <pubDate>Mon, 07 Dec 2026 08:17:53 +0000</pubDate>
+    </item>
     <item>
       <title>在 1800 年代的一段时期内，现在南非的金伯利镇是世界上最富有的城镇。 南非北开普省</title>
       <link>https://x.com/Handre/status/2129840823927759227</link>
@@ -192,14 +202,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYwiGz0WcAAk6r7.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/Handre/status/2129114230892740781</guid>
       <pubDate>Sat, 05 Dec 2026 07:22:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>纯粹基于情绪，现在可能不是购买一些比特币的好时机。</title>
-      <link>https://x.com/Handre/status/2129105337357681081</link>
-      <description>&lt;p&gt;纯粹基于情绪，现在可能不是购买一些比特币的好时机。&lt;/p&gt;&lt;p&gt;Based purely on sentiment, now would probably not be a bad time to buy some Bitcoin.&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;纯粹基于情绪，现在可能不是购买一些比特币的好时机。&lt;/p&gt;&lt;p&gt;Based purely on sentiment, now would probably not be a bad time to buy some Bitcoin.&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/Handre/status/2129105337357681081</guid>
-      <pubDate>Sat, 05 Dec 2026 06:47:23 +0000</pubDate>
     </item>
   </channel>
 </rss>
