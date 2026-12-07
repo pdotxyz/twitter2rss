@@ -6,7 +6,15 @@
     <description>Posts from x.com/MarsBit2022</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 06 Dec 2026 20:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>美股潮向（12 月 5 日）：英伟达重挫 7.8%，费城半导体指数暴跌 6.4%，非农意外减少 6</title>
+      <link>https://x.com/MarsBit2022/status/2129727590118408512</link>
+      <description>&lt;p&gt;美股潮向（12 月 5 日）：英伟达重挫 7.8%，费城半导体指数暴跌 6.4%，非农意外减少 6000 人&lt;br/&gt;&lt;br/&gt;美股三大指数集体下跌，纳指跌2.37%，费城半导体指数暴跌6.4%并失守万点；英伟达因传推迟提交季报及AI需求担忧重挫7.81%，拖累芯片与云计算股普跌；OpenAI营收不及预期加剧市场对AI泡沫的疑虑；非农就业意外减少6000人，但加息预期仍高。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261205090908669670.html?lang=zh-CN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;美股潮向（12 月 5 日）：英伟达重挫 7.8%，费城半导体指数暴跌 6.4%，非农意外减少 6000 人&lt;br/&gt;&lt;br/&gt;美股三大指数集体下跌，纳指跌2.37%，费城半导体指数暴跌6.4%并失守万点；英伟达因传推迟提交季报及AI需求担忧重挫7.81%，拖累芯片与云计算股普跌；OpenAI营收不及预期加剧市场对AI泡沫的疑虑；非农就业意外减少6000人，但加息预期仍高。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261205090908669670.html?lang=zh-CN&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2129727590118408512</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>抽离情绪看比特币暴跌：量子误读、杠杆出清与美联储的利率考题 比特币近期暴跌主因是</title>
       <link>https://x.com/MarsBit2022/status/2129667191994032420</link>
@@ -158,14 +166,6 @@
       <content:encoded>&lt;p&gt;伯恩斯坦研报解读：量子焦虑未破比特币周期，2027 年仍看 15万美元&lt;br/&gt;&lt;br/&gt;伯恩斯坦研报指出，当前量子计算尚无法攻破比特币ECDSA签名，但后量子密码迁移已成紧迫任务；比特币四年减半周期依然有效，2026年回调主因ETF资金流出与监管及技术恐慌，预计2027年价格升至15万美元；维持Strategy（http://MSTR.US）‘跑赢大盘’评级及350美元目标价。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261204125708541992.html?lang=zh-CN&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/MarsBit2022/status/2129002814034895061</guid>
       <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>BTC创下FTX崩盘以来单日最大跌幅，远古巨鲸集体逃亡 受美国八家科技公司联合呼吁加速</title>
-      <link>https://x.com/MarsBit2022/status/2128942416287932826</link>
-      <description>&lt;p&gt;BTC创下FTX崩盘以来单日最大跌幅，远古巨鲸集体逃亡&lt;br/&gt;&lt;br/&gt;受美国八家科技公司联合呼吁加速采用后量子密码学影响，BTC单日暴跌超13%，创FTX崩盘以来最大跌幅；远古比特币巨鲸地址（2009–2010年）集体异动，转移数万枚BTC，主因或为防御性迁移以规避量子计算对暴露公钥地址的潜在威胁；同期ZEC、STRK等抗量子叙事代币逆势大涨。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261204111209508741.html?lang=zh-CN&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;BTC创下FTX崩盘以来单日最大跌幅，远古巨鲸集体逃亡&lt;br/&gt;&lt;br/&gt;受美国八家科技公司联合呼吁加速采用后量子密码学影响，BTC单日暴跌超13%，创FTX崩盘以来最大跌幅；远古比特币巨鲸地址（2009–2010年）集体异动，转移数万枚BTC，主因或为防御性迁移以规避量子计算对暴露公钥地址的潜在威胁；同期ZEC、STRK等抗量子叙事代币逆势大涨。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261204111209508741.html?lang=zh-CN&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2128942416287932826</guid>
-      <pubDate>Fri, 04 Dec 2026 20:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
