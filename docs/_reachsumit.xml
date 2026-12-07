@@ -6,7 +6,57 @@
     <description>Posts from x.com/_reachsumit</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 04 Dec 2026 06:34:29 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 07:58:21 +0000</lastBuildDate>
+    <item>
+      <title>Loop2Vec：深度循环法学硕士作为推理检索器 通过使用循环传递作为推理步骤，将循环 LL</title>
+      <link>https://x.com/_reachsumit/status/2129847969063301144</link>
+      <description>&lt;p&gt;Loop2Vec：深度循环法学硕士作为推理检索器&lt;br/&gt;&lt;br/&gt;通过使用循环传递作为推理步骤，将循环 LLM 转换为密集检索器。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.07682&lt;/p&gt;&lt;p&gt;Loop2Vec: Depth-Recurrent LLMs as Reasoning Retrievers&lt;br/&gt;&lt;br/&gt;Converts looped LLMs into dense retrievers by using the loop passes as the reasoning step.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.07682&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Loop2Vec：深度循环法学硕士作为推理检索器&lt;br/&gt;&lt;br/&gt;通过使用循环传递作为推理步骤，将循环 LLM 转换为密集检索器。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.07682&lt;/p&gt;&lt;p&gt;Loop2Vec: Depth-Recurrent LLMs as Reasoning Retrievers&lt;br/&gt;&lt;br/&gt;Converts looped LLMs into dense retrievers by using the loop passes as the reasoning step.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.07682&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2129847969063301144</guid>
+      <pubDate>Mon, 07 Dec 2026 07:58:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>重新排序错过了桥：通过接地桥重新排序诊断多跳 RAG 故障 发现重排序器会丢弃多跳证据</title>
+      <link>https://x.com/_reachsumit/status/2129847798095098266</link>
+      <description>&lt;p&gt;重新排序错过了桥：通过接地桥重新排序诊断多跳 RAG 故障&lt;br/&gt;&lt;br/&gt;发现重排序器会丢弃多跳证据，因为查询中缺少桥接实体，并提出了免训练修复方案。&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.06892&lt;br/&gt;👨🏽‍💻https://github.com/jeewooyoon-raondata/GBR-AAAI27&lt;/p&gt;&lt;p&gt;Reranking Misses the Bridge: Diagnosing Multi-Hop RAG Failures with Grounded-Bridge Reranking&lt;br/&gt;&lt;br/&gt;Finds that rerankers drop multi-hop evidence because the bridge entity is missing from the query, and proposes a training-free fix.&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.06892&lt;br/&gt;👨🏽‍💻https://github.com/jeewooyoon-raondata/GBR-AAAI27&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;重新排序错过了桥：通过接地桥重新排序诊断多跳 RAG 故障&lt;br/&gt;&lt;br/&gt;发现重排序器会丢弃多跳证据，因为查询中缺少桥接实体，并提出了免训练修复方案。&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.06892&lt;br/&gt;👨🏽‍💻https://github.com/jeewooyoon-raondata/GBR-AAAI27&lt;/p&gt;&lt;p&gt;Reranking Misses the Bridge: Diagnosing Multi-Hop RAG Failures with Grounded-Bridge Reranking&lt;br/&gt;&lt;br/&gt;Finds that rerankers drop multi-hop evidence because the bridge entity is missing from the query, and proposes a training-free fix.&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.06892&lt;br/&gt;👨🏽‍💻https://github.com/jeewooyoon-raondata/GBR-AAAI27&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2129847798095098266</guid>
+      <pubDate>Mon, 07 Dec 2026 07:57:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>ChunkingVDR：使用结构化页面块桥接页面级和标记级视觉文档检索 嵌入多尺度页面块（每</title>
+      <link>https://x.com/_reachsumit/status/2129847568943444329</link>
+      <description>&lt;p&gt;ChunkingVDR：使用结构化页面块桥接页面级和标记级视觉文档检索&lt;br/&gt;&lt;br/&gt;嵌入多尺度页面块（每个一个向量），以低得多的存储和延迟获得接近令牌级别的质量。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.07150&lt;br/&gt;👨🏽‍💻 https://github.com/zellee1998/ChunkingVDR&lt;/p&gt;&lt;p&gt;ChunkingVDR: Bridging Page-Level and Token-Level Visual Document Retrieval with Structured Page Chunks&lt;br/&gt;&lt;br/&gt;Embeds multi-scale page chunks (one vector each) to get near token-level quality at far lower storage and latency.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.07150&lt;br/&gt;👨🏽‍💻 https://github.com/zellee1998/ChunkingVDR&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;ChunkingVDR：使用结构化页面块桥接页面级和标记级视觉文档检索&lt;br/&gt;&lt;br/&gt;嵌入多尺度页面块（每个一个向量），以低得多的存储和延迟获得接近令牌级别的质量。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.07150&lt;br/&gt;👨🏽‍💻 https://github.com/zellee1998/ChunkingVDR&lt;/p&gt;&lt;p&gt;ChunkingVDR: Bridging Page-Level and Token-Level Visual Document Retrieval with Structured Page Chunks&lt;br/&gt;&lt;br/&gt;Embeds multi-scale page chunks (one vector each) to get near token-level quality at far lower storage and latency.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.07150&lt;br/&gt;👨🏽‍💻 https://github.com/zellee1998/ChunkingVDR&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2129847568943444329</guid>
+      <pubDate>Mon, 07 Dec 2026 07:56:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>EdgeVDB：用于亚毫秒级设备上 RAG 的 324 KB 矢量数据库 为设备上的 RAG 引入了一个小</title>
+      <link>https://x.com/_reachsumit/status/2129847358615957810</link>
+      <description>&lt;p&gt;EdgeVDB：用于亚毫秒级设备上 RAG 的 324 KB 矢量数据库&lt;br/&gt;&lt;br/&gt;为设备上的 RAG 引入了一个小型开源矢量数据库，并带有 HNSW 构建修复程序，可在修剪邻居列表时保留远程链接。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.07423&lt;br/&gt;👨🏽‍💻 https://github.com/XformAI/EDGEVDB&lt;/p&gt;&lt;p&gt;EdgeVDB: A 324 KB Vector Database for Sub-Millisecond On-Device RAG&lt;br/&gt;&lt;br/&gt;Introduces a tiny open-source vector database for on-device RAG, with an HNSW build fix that keeps long-range links when trimming neighbor lists.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.07423&lt;br/&gt;👨🏽‍💻 https://github.com/XformAI/EDGEVDB&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;EdgeVDB：用于亚毫秒级设备上 RAG 的 324 KB 矢量数据库&lt;br/&gt;&lt;br/&gt;为设备上的 RAG 引入了一个小型开源矢量数据库，并带有 HNSW 构建修复程序，可在修剪邻居列表时保留远程链接。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.07423&lt;br/&gt;👨🏽‍💻 https://github.com/XformAI/EDGEVDB&lt;/p&gt;&lt;p&gt;EdgeVDB: A 324 KB Vector Database for Sub-Millisecond On-Device RAG&lt;br/&gt;&lt;br/&gt;Introduces a tiny open-source vector database for on-device RAG, with an HNSW build fix that keeps long-range links when trimming neighbor lists.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.07423&lt;br/&gt;👨🏽‍💻 https://github.com/XformAI/EDGEVDB&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2129847358615957810</guid>
+      <pubDate>Mon, 07 Dec 2026 07:55:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>坏处：生成推荐中的回溯自回归解码 添加一个轻量级回溯头，以便生成推荐器可以避免错</title>
+      <link>https://x.com/_reachsumit/status/2129847213732024830</link>
+      <description>&lt;p&gt;坏处：生成推荐中的回溯自回归解码&lt;br/&gt;&lt;br/&gt;添加一个轻量级回溯头，以便生成推荐器可以避免错误的早期标记。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.07775&lt;/p&gt;&lt;p&gt;BAD: Backtracking Autoregressive Decoding in Generative Recommendation&lt;br/&gt;&lt;br/&gt;Adds a lightweight backtracking head so generative recommenders can steer away from wrong early tokens.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.07775&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;坏处：生成推荐中的回溯自回归解码&lt;br/&gt;&lt;br/&gt;添加一个轻量级回溯头，以便生成推荐器可以避免错误的早期标记。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.07775&lt;/p&gt;&lt;p&gt;BAD: Backtracking Autoregressive Decoding in Generative Recommendation&lt;br/&gt;&lt;br/&gt;Adds a lightweight backtracking head so generative recommenders can steer away from wrong early tokens.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.07775&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2129847213732024830</guid>
+      <pubDate>Mon, 07 Dec 2026 07:55:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>我出版了卷。 Substack 上的“本周热门信息检索论文”第 185 篇。 🔗 https://recsys.su</title>
+      <link>https://x.com/_reachsumit/status/2129847040071078119</link>
+      <description>&lt;p&gt;我出版了卷。 Substack 上的“本周热门信息检索论文”第 185 篇。&lt;br/&gt;🔗 https://recsys.substack.com/p/can-cheap-decision-models-replace&lt;/p&gt;&lt;p&gt;I published Vol. 185 of &amp;quot;Top Information Retrieval Papers of the Week&amp;quot; on Substack.&lt;br/&gt;🔗 https://recsys.substack.com/p/can-cheap-decision-models-replace&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY68l3jbcAAEVko.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;我出版了卷。 Substack 上的“本周热门信息检索论文”第 185 篇。&lt;br/&gt;🔗 https://recsys.substack.com/p/can-cheap-decision-models-replace&lt;/p&gt;&lt;p&gt;I published Vol. 185 of &amp;quot;Top Information Retrieval Papers of the Week&amp;quot; on Substack.&lt;br/&gt;🔗 https://recsys.substack.com/p/can-cheap-decision-models-replace&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY68l3jbcAAEVko.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2129847040071078119</guid>
+      <pubDate>Mon, 07 Dec 2026 07:54:39 +0000</pubDate>
+    </item>
     <item>
       <title>多模态检索中测试时推理的错觉 发现测试时推理对多模态检索几乎没有什么帮助，因为简</title>
       <link>https://x.com/_reachsumit/status/2128739701695844614</link>
@@ -118,54 +168,6 @@
       <content:encoded>&lt;p&gt;SiftMax：用于多向量检索的具有量化界限的渐进式 MaxSim 重排序&lt;br/&gt;&lt;br/&gt;通过使用廉价的 1 位代码丢弃较弱的候选者并仅在重要的地方增加精度来加速多向量重新排序。&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.00706&lt;br/&gt;👨🏽‍💻https://github.com/SimoneZeng/siftmax_repo&lt;/p&gt;&lt;p&gt;SiftMax: Progressive MaxSim Reranking with Quantization Bounds for Multi-vector Retrieval&lt;br/&gt;&lt;br/&gt;Speeds up multi-vector reranking by using cheap 1-bit codes to drop weak candidates and adding precision only where it matters.&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.00706&lt;br/&gt;👨🏽‍💻https://github.com/SimoneZeng/siftmax_repo&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/_reachsumit/status/2128176666669355484</guid>
       <pubDate>Wed, 02 Dec 2026 17:17:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>Instinct-Reranker：从排序到检索决策 发布紧凑的重新排序器，对文档进行排序，并通过</title>
-      <link>https://x.com/_reachsumit/status/2128176579193037303</link>
-      <description>&lt;p&gt;Instinct-Reranker：从排序到检索决策&lt;br/&gt;&lt;br/&gt;发布紧凑的重新排序器，对文档进行排序，并通过根据任务指令自行判断每个文档来决定保留哪些文档或是否相关。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.00868&lt;br/&gt;👨🏽‍💻 https://github.com/SerendipityOneInc/instinct-reranker&lt;/p&gt;&lt;p&gt;Instinct-Reranker: From Ranking to Decisions in Retrieval&lt;br/&gt;&lt;br/&gt;Releases compact rerankers that rank documents and also decide which to keep, or whether any is relevant, by judging each one on its own against a task instruction.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.00868&lt;br/&gt;👨🏽‍💻 https://github.com/SerendipityOneInc/instinct-reranker&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Instinct-Reranker：从排序到检索决策&lt;br/&gt;&lt;br/&gt;发布紧凑的重新排序器，对文档进行排序，并通过根据任务指令自行判断每个文档来决定保留哪些文档或是否相关。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.00868&lt;br/&gt;👨🏽‍💻 https://github.com/SerendipityOneInc/instinct-reranker&lt;/p&gt;&lt;p&gt;Instinct-Reranker: From Ranking to Decisions in Retrieval&lt;br/&gt;&lt;br/&gt;Releases compact rerankers that rank documents and also decide which to keep, or whether any is relevant, by judging each one on its own against a task instruction.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.00868&lt;br/&gt;👨🏽‍💻 https://github.com/SerendipityOneInc/instinct-reranker&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2128176579193037303</guid>
-      <pubDate>Wed, 02 Dec 2026 17:16:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>结构扩散量化：学习稳定的从粗到细的语义ID以进行生成推荐 Ant Group 使用相关项上的</title>
-      <link>https://x.com/_reachsumit/status/2128176283175829857</link>
-      <description>&lt;p&gt;结构扩散量化：学习稳定的从粗到细的语义ID以进行生成推荐&lt;br/&gt;&lt;br/&gt;Ant Group 使用相关项上的图扩散来构建比标准残差量化更好的 ID。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.01219&lt;br/&gt;👨🏽‍💻 https://github.com/MTandHJ/SDQ&lt;/p&gt;&lt;p&gt;Structure Diffusion Quantization: Learning Stable Coarse-to-Fine Semantic IDs for Generative Recommendation&lt;br/&gt;&lt;br/&gt;Ant Group uses graph diffusion over related items to build better IDs than standard residual quantization.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.01219&lt;br/&gt;👨🏽‍💻 https://github.com/MTandHJ/SDQ&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;结构扩散量化：学习稳定的从粗到细的语义ID以进行生成推荐&lt;br/&gt;&lt;br/&gt;Ant Group 使用相关项上的图扩散来构建比标准残差量化更好的 ID。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.01219&lt;br/&gt;👨🏽‍💻 https://github.com/MTandHJ/SDQ&lt;/p&gt;&lt;p&gt;Structure Diffusion Quantization: Learning Stable Coarse-to-Fine Semantic IDs for Generative Recommendation&lt;br/&gt;&lt;br/&gt;Ant Group uses graph diffusion over related items to build better IDs than standard residual quantization.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.01219&lt;br/&gt;👨🏽‍💻 https://github.com/MTandHJ/SDQ&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2128176283175829857</guid>
-      <pubDate>Wed, 02 Dec 2026 17:15:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>Yuanbao-Reranker v1.5：FFN宽度、注意力头和层的联合剪枝 腾讯通过结构化修剪和恢复</title>
-      <link>https://x.com/_reachsumit/status/2128176180885061998</link>
-      <description>&lt;p&gt;Yuanbao-Reranker v1.5：FFN宽度、注意力头和层的联合剪枝&lt;br/&gt;&lt;br/&gt;腾讯通过结构化修剪和恢复训练缩小了基于解码器的重新排序器。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.01429&lt;br/&gt;👨🏽‍💻 https://github.com/Tencent/Tencent-Yuanbao-Reranker-v1.5&lt;br/&gt;🤗 https://huggingface.co/tencent/Tencent-Yuanbao-Reranker-v1.5-0.4B&lt;br/&gt;🤗 https://huggingface.co/tencent/Tencent-Yuanbao-Reranker-v1.5-2B&lt;/p&gt;&lt;p&gt;Yuanbao-Reranker v1.5: Joint Pruning of FFN Width, Attention Heads, and Layers&lt;br/&gt;&lt;br/&gt;Tencent shrinks decoder-based rerankers with structured pruning and recovery training.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.01429&lt;br/&gt;👨🏽‍💻 https://github.com/Tencent/Tencent-Yuanbao-Reranker-v1.5&lt;br/&gt;🤗 https://huggingface.co/tencent/Tencent-Yuanbao-Reranker-v1.5-0.4B&lt;br/&gt;🤗 https://huggingface.co/tencent/Tencent-Yuanbao-Reranker-v1.5-2B&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Yuanbao-Reranker v1.5：FFN宽度、注意力头和层的联合剪枝&lt;br/&gt;&lt;br/&gt;腾讯通过结构化修剪和恢复训练缩小了基于解码器的重新排序器。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.01429&lt;br/&gt;👨🏽‍💻 https://github.com/Tencent/Tencent-Yuanbao-Reranker-v1.5&lt;br/&gt;🤗 https://huggingface.co/tencent/Tencent-Yuanbao-Reranker-v1.5-0.4B&lt;br/&gt;🤗 https://huggingface.co/tencent/Tencent-Yuanbao-Reranker-v1.5-2B&lt;/p&gt;&lt;p&gt;Yuanbao-Reranker v1.5: Joint Pruning of FFN Width, Attention Heads, and Layers&lt;br/&gt;&lt;br/&gt;Tencent shrinks decoder-based rerankers with structured pruning and recovery training.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.01429&lt;br/&gt;👨🏽‍💻 https://github.com/Tencent/Tencent-Yuanbao-Reranker-v1.5&lt;br/&gt;🤗 https://huggingface.co/tencent/Tencent-Yuanbao-Reranker-v1.5-0.4B&lt;br/&gt;🤗 https://huggingface.co/tencent/Tencent-Yuanbao-Reranker-v1.5-2B&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2128176180885061998</guid>
-      <pubDate>Wed, 02 Dec 2026 17:15:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>语义 ID 是接口：持续生成推荐的稳定性约束演化 引入了一种仅更新可能改进推荐的项目 </title>
-      <link>https://x.com/_reachsumit/status/2128176096592187858</link>
-      <description>&lt;p&gt;语义 ID 是接口：持续生成推荐的稳定性约束演化&lt;br/&gt;&lt;br/&gt;引入了一种仅更新可能改进推荐的项目 ID 的方法，同时限制对训练生成模型的干扰。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.01572&lt;/p&gt;&lt;p&gt;Semantic IDs Are Interfaces: Stability-Constrained Evolution for Continual Generative Recommendation&lt;br/&gt;&lt;br/&gt;Introduces a method that updates only the item IDs likely to improve recommendations, while limiting disruption to the trained generative model.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.01572&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;语义 ID 是接口：持续生成推荐的稳定性约束演化&lt;br/&gt;&lt;br/&gt;引入了一种仅更新可能改进推荐的项目 ID 的方法，同时限制对训练生成模型的干扰。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.01572&lt;/p&gt;&lt;p&gt;Semantic IDs Are Interfaces: Stability-Constrained Evolution for Continual Generative Recommendation&lt;br/&gt;&lt;br/&gt;Introduces a method that updates only the item IDs likely to improve recommendations, while limiting disruption to the trained generative model.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.01572&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2128176096592187858</guid>
-      <pubDate>Wed, 02 Dec 2026 17:14:55 +0000</pubDate>
-    </item>
-    <item>
-      <title>在重要的地方进行调整：基于 LLM 的生成推荐的关键分支偏好优化 腾讯发现 LLM 推荐者</title>
-      <link>https://x.com/_reachsumit/status/2128176001058578915</link>
-      <description>&lt;p&gt;在重要的地方进行调整：基于 LLM 的生成推荐的关键分支偏好优化&lt;br/&gt;&lt;br/&gt;腾讯发现 LLM 推荐者在早期语义 ID 级别获益最多，并在首选 ID 和拒绝 ID 首先出现分歧的地方应用 DPO。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.01649&lt;/p&gt;&lt;p&gt;Aligning Where It Matters: Critical-Branch Preference Optimization for LLM-based Generative Recommendation&lt;br/&gt;&lt;br/&gt;Tencent finds LLM recommenders gain most at early Semantic ID levels and applies DPO right where preferred and rejected IDs first diverge.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.01649&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;在重要的地方进行调整：基于 LLM 的生成推荐的关键分支偏好优化&lt;br/&gt;&lt;br/&gt;腾讯发现 LLM 推荐者在早期语义 ID 级别获益最多，并在首选 ID 和拒绝 ID 首先出现分歧的地方应用 DPO。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.01649&lt;/p&gt;&lt;p&gt;Aligning Where It Matters: Critical-Branch Preference Optimization for LLM-based Generative Recommendation&lt;br/&gt;&lt;br/&gt;Tencent finds LLM recommenders gain most at early Semantic ID levels and applies DPO right where preferred and rejected IDs first diverge.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.01649&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2128176001058578915</guid>
-      <pubDate>Wed, 02 Dec 2026 17:14:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>通过强化学习和循环中的生产搜索引擎提供个性化查询建议 Roblox 使用 RL 来训练一个小</title>
-      <link>https://x.com/_reachsumit/status/2128175917776384339</link>
-      <description>&lt;p&gt;通过强化学习和循环中的生产搜索引擎提供个性化查询建议&lt;br/&gt;&lt;br/&gt;Roblox 使用 RL 来训练一个小型 LLM，以根据游戏历史记录提出查询建议，奖励那些搜索结果显示用户后来玩的游戏的人。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.02013&lt;/p&gt;&lt;p&gt;Personalized Query Suggestion via Reinforcement Learning with a Production Search Engine in the Loop&lt;br/&gt;&lt;br/&gt;Roblox uses RL to train a small LLM to suggest queries from play history, rewarding those whose search results surface games users later play.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.02013&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;通过强化学习和循环中的生产搜索引擎提供个性化查询建议&lt;br/&gt;&lt;br/&gt;Roblox 使用 RL 来训练一个小型 LLM，以根据游戏历史记录提出查询建议，奖励那些搜索结果显示用户后来玩的游戏的人。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.02013&lt;/p&gt;&lt;p&gt;Personalized Query Suggestion via Reinforcement Learning with a Production Search Engine in the Loop&lt;br/&gt;&lt;br/&gt;Roblox uses RL to train a small LLM to suggest queries from play history, rewarding those whose search results surface games users later play.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.02013&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2128175917776384339</guid>
-      <pubDate>Wed, 02 Dec 2026 17:14:13 +0000</pubDate>
     </item>
   </channel>
 </rss>
