@@ -6,7 +6,17 @@
     <description>Posts from x.com/InvestingVisual</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 07 Dec 2026 20:55:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 22:22:00 +0000</lastBuildDate>
+    <item>
+      <title>Media post</title>
+      <link>https://x.com/InvestingVisual/status/2130065314109132909</link>
+      <description>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY8yXjlXUAEak5N.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY8yXjlXUAEak5N.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/InvestingVisual/status/2130065314109132909</guid>
+      <pubDate>Mon, 07 Dec 2026 22:22:00 +0000</pubDate>
+    </item>
     <item>
       <title>2026 年简而言之</title>
       <link>https://x.com/InvestingVisual/status/2130043419762549010</link>
@@ -198,14 +208,6 @@
       <content:encoded>&lt;p&gt;关于“盈利预测被夸大”的论点： &lt;br/&gt;&lt;br/&gt;如果我们假设这是真的，那么即使将远期预测削减 30%，仍将与我们在 2000 年看到的 2000 年脱节相去甚远。&lt;/p&gt;&lt;p&gt;On the “earnings estimates are inflated” argument: &lt;br/&gt;&lt;br/&gt;If we assume that’s true, even a 30% cut in forward estimates would still leave this nowhere near the 2000 disconnect we saw in 2000.&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/InvestingVisual/status/2129244412341543070</guid>
       <pubDate>Sat, 05 Dec 2026 16:00:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>改变你对股票的看法是被极度低估的。 你不欠股票任何东西。 它应该向您证明为什么它值</title>
-      <link>https://x.com/InvestingVisual/status/2129237610455572693</link>
-      <description>&lt;p&gt;改变你对股票的看法是被极度低估的。&lt;br/&gt;&lt;br/&gt;你不欠股票任何东西。 &lt;br/&gt;&lt;br/&gt;它应该向您证明为什么它值得加入您的投资组合。 &lt;br/&gt;&lt;br/&gt;如果它不符合你的标准，或者新的信息改变了你的论点，那么改变你的观点就是一种超能力。&lt;/p&gt;&lt;p&gt;Changing your opinion on a stock is extremely underrated.&lt;br/&gt;&lt;br/&gt;You don’t owe a stock anything. &lt;br/&gt;&lt;br/&gt;It should prove to you why it’s worthy to be in your portfolio. &lt;br/&gt;&lt;br/&gt;If it doesn’t live up to your standards, or new information arrives that changes the thesis, changing your opinion is a super power.&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;改变你对股票的看法是被极度低估的。&lt;br/&gt;&lt;br/&gt;你不欠股票任何东西。 &lt;br/&gt;&lt;br/&gt;它应该向您证明为什么它值得加入您的投资组合。 &lt;br/&gt;&lt;br/&gt;如果它不符合你的标准，或者新的信息改变了你的论点，那么改变你的观点就是一种超能力。&lt;/p&gt;&lt;p&gt;Changing your opinion on a stock is extremely underrated.&lt;br/&gt;&lt;br/&gt;You don’t owe a stock anything. &lt;br/&gt;&lt;br/&gt;It should prove to you why it’s worthy to be in your portfolio. &lt;br/&gt;&lt;br/&gt;If it doesn’t live up to your standards, or new information arrives that changes the thesis, changing your opinion is a super power.&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/InvestingVisual/status/2129237610455572693</guid>
-      <pubDate>Sat, 05 Dec 2026 15:33:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
