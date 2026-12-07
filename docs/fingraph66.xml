@@ -6,7 +6,17 @@
     <description>Posts from x.com/fingraph66</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 07 Dec 2026 09:00:01 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 09:30:00 +0000</lastBuildDate>
+    <item>
+      <title>Media post</title>
+      <link>https://x.com/fingraph66/status/2129871034107203939</link>
+      <description>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY2_6TMaoAEa_b9.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY2_6TMaoAEa_b9.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fingraph66/status/2129871034107203939</guid>
+      <pubDate>Mon, 07 Dec 2026 09:30:00 +0000</pubDate>
+    </item>
     <item>
       <title>根据美国劳工统计局数据，10月与11月美国休闲和酒店业分别削减1.1万和3.1万个岗位，若</title>
       <link>https://x.com/fingraph66/status/2129863489208320018</link>
@@ -196,16 +206,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY2_D7NaAAAHQzl.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fingraph66/status/2129734383259238889</guid>
       <pubDate>Mon, 07 Dec 2026 00:27:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>下图显示了上周中国A股风格/宽基ETF的表现。 来源：边际Lab x FinGraph财经图集</title>
-      <link>https://x.com/fingraph66/status/2129725575589757289</link>
-      <description>&lt;p&gt;下图显示了上周中国A股风格/宽基ETF的表现。&lt;br/&gt;来源：边际Lab x FinGraph财经图集&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY23H5DbQAA0qyU.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;下图显示了上周中国A股风格/宽基ETF的表现。&lt;br/&gt;来源：边际Lab x FinGraph财经图集&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY23H5DbQAA0qyU.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fingraph66/status/2129725575589757289</guid>
-      <pubDate>Sun, 06 Dec 2026 23:52:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

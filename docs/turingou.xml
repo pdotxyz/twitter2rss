@@ -6,7 +6,17 @@
     <description>Posts from x.com/turingou</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 07 Dec 2026 02:42:08 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 09:50:23 +0000</lastBuildDate>
+    <item>
+      <title>好神奇的想法！通过改造普通的 3D 打印机，让 AI 来控制 3D 打印机的喷头，采用完全不</title>
+      <link>https://x.com/turingou/status/2129876166601527471</link>
+      <description>&lt;p&gt;好神奇的想法！通过改造普通的 3D 打印机，让 AI 来控制 3D 打印机的喷头，采用完全不符合 3D 打印重力沉降的方式，强行将力整合到布料当中，这完全可以把普通的 3D 打印机改造成立体织造机！！&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/momomarui0505/status/2129773140699971860"&gt;@momomarui0505&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Bambu Lab A1で、毛糸などの糸を織り込めるらしい。&lt;br/&gt;&lt;br/&gt;デルフト工科大学の「FilaLoom」という研究で、3Dプリントの途中に糸を配置することで、硬い樹脂と柔らかい繊維を組み合わせた造形ができる。&lt;br/&gt;&lt;br/&gt;しかも、追加の電子回路やプリンタ本体の改造は不要。A1自体の動きを利用している。&lt;br/&gt;&lt;br/&gt;糸を引っ張ることで変形する機構まで作れるのが面白い。&lt;br/&gt;&lt;br/&gt;専用アタッチメントの3Dモデルや組立手順、G-code生成用のGrasshopperスクリプトも公開されている。&lt;br/&gt;（Rhinocerosが必要、非商用利用限定）&lt;br/&gt;&lt;br/&gt;樹脂以外の素材を組み込むことで、家庭用3Dプリンタの可能性はまだまだ広がりそう。&lt;br/&gt;&lt;br/&gt;https://github.com/johaas-ams/FilaLoom&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY5i1N4bEAA8pFS.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;好神奇的想法！通过改造普通的 3D 打印机，让 AI 来控制 3D 打印机的喷头，采用完全不符合 3D 打印重力沉降的方式，强行将力整合到布料当中，这完全可以把普通的 3D 打印机改造成立体织造机！！&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/momomarui0505/status/2129773140699971860"&gt;@momomarui0505&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Bambu Lab A1で、毛糸などの糸を織り込めるらしい。&lt;br/&gt;&lt;br/&gt;デルフト工科大学の「FilaLoom」という研究で、3Dプリントの途中に糸を配置することで、硬い樹脂と柔らかい繊維を組み合わせた造形ができる。&lt;br/&gt;&lt;br/&gt;しかも、追加の電子回路やプリンタ本体の改造は不要。A1自体の動きを利用している。&lt;br/&gt;&lt;br/&gt;糸を引っ張ることで変形する機構まで作れるのが面白い。&lt;br/&gt;&lt;br/&gt;専用アタッチメントの3Dモデルや組立手順、G-code生成用のGrasshopperスクリプトも公開されている。&lt;br/&gt;（Rhinocerosが必要、非商用利用限定）&lt;br/&gt;&lt;br/&gt;樹脂以外の素材を組み込むことで、家庭用3Dプリンタの可能性はまだまだ広がりそう。&lt;br/&gt;&lt;br/&gt;https://github.com/johaas-ams/FilaLoom&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY5i1N4bEAA8pFS.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/turingou/status/2129876166601527471</guid>
+      <pubDate>Mon, 07 Dec 2026 09:50:23 +0000</pubDate>
+    </item>
     <item>
       <title>今天正式发布今年第 25 款产品：kumomado（云窗）把所有 agent 的云浏览器收进你的 iP</title>
       <link>https://x.com/turingou/status/2129760842099065297</link>
@@ -176,16 +186,6 @@
       <content:encoded>&lt;p&gt;我心目中未来的 AI Native 组织结构：推理和计算（开发云环境）位于各大 SOTA 模型 harness 托管的云服务中，私有构建，私有 git 或者其他为 agent 设计的版本管理工具，私有设备群（浏览器+云手机），私有 GPU（或者 runpod 类的 GPU 群），如果组织非常大，甚至可以把推理和计算部署在 aws 的私有服务上，但结构都是类似的。这些环节的 agents 互相协作，完成工作，而且指定大部分空间决策，最后指派任务给不得不以人类用户身份做的事情。但大部分工作会在回环中消化。软件开发，游戏开发，制造业，从第一性角度来看，工作其实本质上并没什么不同。&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/turingou/status/2128494158100992206</guid>
       <pubDate>Thu, 03 Dec 2026 14:18:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>人改变组织的速度不可能比 AI 原生组织更快，这基本上会是一场血腥的屠杀</title>
-      <link>https://x.com/turingou/status/2128390666598375675</link>
-      <description>&lt;p&gt;人改变组织的速度不可能比 AI 原生组织更快，这基本上会是一场血腥的屠杀&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/ajkemps/status/2128197700608790626"&gt;@ajkemps&lt;/a&gt;&lt;/p&gt;&lt;p&gt;在我看来，未来几年将归结为老公司能否比本土代理公司更快地拆除其前代理官僚机构来吸引客户&lt;/p&gt;&lt;p&gt;Seems to me the next few years will boil down to whether old companies can dismantle their pre-agent bureaucracies faster than agent-native companies can take their customers&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;人改变组织的速度不可能比 AI 原生组织更快，这基本上会是一场血腥的屠杀&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/ajkemps/status/2128197700608790626"&gt;@ajkemps&lt;/a&gt;&lt;/p&gt;&lt;p&gt;在我看来，未来几年将归结为老公司能否比本土代理公司更快地拆除其前代理官僚机构来吸引客户&lt;/p&gt;&lt;p&gt;Seems to me the next few years will boil down to whether old companies can dismantle their pre-agent bureaucracies faster than agent-native companies can take their customers&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/turingou/status/2128390666598375675</guid>
-      <pubDate>Thu, 03 Dec 2026 07:27:33 +0000</pubDate>
     </item>
   </channel>
 </rss>
