@@ -6,7 +6,17 @@
     <description>Posts from x.com/fingraph66</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 08 Dec 2026 19:17:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 20:18:00 +0000</lastBuildDate>
+    <item>
+      <title>Media post</title>
+      <link>https://x.com/fingraph66/status/2130396496235262282</link>
+      <description>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZBQVXwbcAEiUP8.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZBQVXwbcAEiUP8.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fingraph66/status/2130396496235262282</guid>
+      <pubDate>Tue, 08 Dec 2026 20:18:00 +0000</pubDate>
+    </item>
     <item>
       <title>Media post</title>
       <link>https://x.com/fingraph66/status/2130381145221296282</link>
@@ -202,16 +212,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY-w2hCaAAAj97Z.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fingraph66/status/2130120427435417840</guid>
       <pubDate>Tue, 08 Dec 2026 02:01:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>CoreWeave公布第三季度业绩，当季营收同比飙升168%至36.61亿美元（预期35.4亿），调整</title>
-      <link>https://x.com/fingraph66/status/2130120178696679869</link>
-      <description>&lt;p&gt;CoreWeave公布第三季度业绩，当季营收同比飙升168%至36.61亿美元（预期35.4亿），调整后EBITDA达22.56亿美元，调整后营业利润率升至10.4%，积压订单达1325亿美元（单季新增280亿）并签约超4.6 GW电力。然而，因高杠杆扩产，单季净利息支出高达8.46亿美元，彻底吞噬2.07亿美元GAAP营业利润并致净亏损7.09亿美元。公司将2026年营收指引上调至130亿–133亿美元、年末ARR上调至200亿–210亿，目标2028年上半年调整后净利润转正。&lt;br/&gt;来源：边际Lab x FinGraph财经图集&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY-rX6GaEAAiKZj.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;CoreWeave公布第三季度业绩，当季营收同比飙升168%至36.61亿美元（预期35.4亿），调整后EBITDA达22.56亿美元，调整后营业利润率升至10.4%，积压订单达1325亿美元（单季新增280亿）并签约超4.6 GW电力。然而，因高杠杆扩产，单季净利息支出高达8.46亿美元，彻底吞噬2.07亿美元GAAP营业利润并致净亏损7.09亿美元。公司将2026年营收指引上调至130亿–133亿美元、年末ARR上调至200亿–210亿，目标2028年上半年调整后净利润转正。&lt;br/&gt;来源：边际Lab x FinGraph财经图集&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY-rX6GaEAAiKZj.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fingraph66/status/2130120178696679869</guid>
-      <pubDate>Tue, 08 Dec 2026 02:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
