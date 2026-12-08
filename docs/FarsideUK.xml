@@ -6,7 +6,17 @@
     <description>Posts from x.com/FarsideUK</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 08 Dec 2026 06:03:40 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 10:25:04 +0000</lastBuildDate>
+    <item>
+      <title>RT: 由于我们都在讨论 NIST 曲线参数的起源以及 NSA 是否可能落入后门：今年早些时候，Ant</title>
+      <link>https://x.com/callebtc/status/2130247279571341641</link>
+      <description>&lt;p&gt;由于我们都在讨论 NIST 曲线参数的起源以及 NSA 是否可能落入后门：今年早些时候，Anthropic 发现了 NIST P-192、P-224、P-256、P-384 和 P-521 种子的起源。&lt;br/&gt;&lt;br/&gt;自己验证一下。您也可能会得出这样的结论：实际上没有后门的空间。&lt;br/&gt;&lt;br/&gt;https://www.anthropic.com/research/ecdsa-curve-origins&lt;/p&gt;&lt;p&gt;Since we&amp;#x27;re all discussing the origins of NIST curve parameters and whether NSA might have slipped in a backdoor: Earlier this year, Anthropic discovered the origins of the NIST P-192, P-224, P-256, P-384, and P-521 seeds.&lt;br/&gt;&lt;br/&gt;Verify it yourself. You too might come to the conclusion that there is practically no room for a backdoor.&lt;br/&gt;&lt;br/&gt;https://www.anthropic.com/research/ecdsa-curve-origins&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZAoc4uXoAAvkp_.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;由于我们都在讨论 NIST 曲线参数的起源以及 NSA 是否可能落入后门：今年早些时候，Anthropic 发现了 NIST P-192、P-224、P-256、P-384 和 P-521 种子的起源。&lt;br/&gt;&lt;br/&gt;自己验证一下。您也可能会得出这样的结论：实际上没有后门的空间。&lt;br/&gt;&lt;br/&gt;https://www.anthropic.com/research/ecdsa-curve-origins&lt;/p&gt;&lt;p&gt;Since we&amp;#x27;re all discussing the origins of NIST curve parameters and whether NSA might have slipped in a backdoor: Earlier this year, Anthropic discovered the origins of the NIST P-192, P-224, P-256, P-384, and P-521 seeds.&lt;br/&gt;&lt;br/&gt;Verify it yourself. You too might come to the conclusion that there is practically no room for a backdoor.&lt;br/&gt;&lt;br/&gt;https://www.anthropic.com/research/ecdsa-curve-origins&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZAoc4uXoAAvkp_.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/callebtc/status/2130247279571341641</guid>
+      <pubDate>Tue, 08 Dec 2026 10:25:04 +0000</pubDate>
+    </item>
     <item>
       <title>比特币 ETF 每日流量 - 美元 WisdomTree ($BTCW): 0 百万</title>
       <link>https://x.com/FarsideUK/status/2130181497789227107</link>
@@ -171,14 +181,6 @@
       <description>&lt;p&gt;Solana ETF 每日流量 - 美元&lt;br/&gt;&lt;br/&gt;按位 ($BSOL): 0 百万&lt;/p&gt;&lt;p&gt;Solana ETF Daily Flow - US$&lt;br/&gt;&lt;br/&gt;Bitwise ($BSOL): 0 million&lt;/p&gt;</description>
       <content:encoded>&lt;p&gt;Solana ETF 每日流量 - 美元&lt;br/&gt;&lt;br/&gt;按位 ($BSOL): 0 百万&lt;/p&gt;&lt;p&gt;Solana ETF Daily Flow - US$&lt;br/&gt;&lt;br/&gt;Bitwise ($BSOL): 0 million&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/FarsideUK/status/2130147064528933065</guid>
-      <pubDate>Tue, 08 Dec 2026 03:46:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>Solana ETF 每日流量 - 美元 21 股 ($TSOL): 0 百万</title>
-      <link>https://x.com/FarsideUK/status/2130147064507937191</link>
-      <description>&lt;p&gt;Solana ETF 每日流量 - 美元&lt;br/&gt;&lt;br/&gt;21 股 ($TSOL): 0 百万&lt;/p&gt;&lt;p&gt;Solana ETF Daily Flow - US$&lt;br/&gt;&lt;br/&gt;21 Shares ($TSOL): 0 million&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Solana ETF 每日流量 - 美元&lt;br/&gt;&lt;br/&gt;21 股 ($TSOL): 0 百万&lt;/p&gt;&lt;p&gt;Solana ETF Daily Flow - US$&lt;br/&gt;&lt;br/&gt;21 Shares ($TSOL): 0 million&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/FarsideUK/status/2130147064507937191</guid>
       <pubDate>Tue, 08 Dec 2026 03:46:51 +0000</pubDate>
     </item>
   </channel>
