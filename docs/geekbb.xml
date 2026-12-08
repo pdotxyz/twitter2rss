@@ -6,7 +6,19 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 08 Dec 2026 01:28:31 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 02:46:00 +0000</lastBuildDate>
+    <item>
+      <title>Antigravity 一个查看上下文窗口的小功能，为什么在翻来覆去的宣传，这是什么壮举更新</title>
+      <link>https://x.com/geekbb/status/2130131751859364304</link>
+      <description>&lt;p&gt;Antigravity 一个查看上下文窗口的小功能，为什么在翻来覆去的宣传，这是什么壮举更新吗，还不如 Logan Kilpatrick 哥的一根香蕉🍌。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY-xw1Mb0AA5bvE.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/antigravity/status/2130104762607484967"&gt;@antigravity&lt;/a&gt;&lt;/p&gt;&lt;p&gt;上下文窗口可见性处于反重力状态。随时在“设置”&amp;gt;“外观”&amp;gt;“高级设置”下将其打开，以查看上下文窗口的完整程度，然后单击查看完整的细分。&lt;/p&gt;&lt;p&gt;Context window visibility is in Antigravity. Turn it on anytime under Settings &amp;gt; Appearance &amp;gt; Advanced Settings to see how full your context window is and click for a full breakdown.&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2130104737273966592/img/V4M47PU1YYlasEDF.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;Antigravity 一个查看上下文窗口的小功能，为什么在翻来覆去的宣传，这是什么壮举更新吗，还不如 Logan Kilpatrick 哥的一根香蕉🍌。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY-xw1Mb0AA5bvE.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/antigravity/status/2130104762607484967"&gt;@antigravity&lt;/a&gt;&lt;/p&gt;&lt;p&gt;上下文窗口可见性处于反重力状态。随时在“设置”&amp;gt;“外观”&amp;gt;“高级设置”下将其打开，以查看上下文窗口的完整程度，然后单击查看完整的细分。&lt;/p&gt;&lt;p&gt;Context window visibility is in Antigravity. Turn it on anytime under Settings &amp;gt; Appearance &amp;gt; Advanced Settings to see how full your context window is and click for a full breakdown.&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2130104737273966592/img/V4M47PU1YYlasEDF.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2130131751859364304</guid>
+      <pubDate>Tue, 08 Dec 2026 02:46:00 +0000</pubDate>
+    </item>
     <item>
       <title>roxmox VE 9.x 缺乏图形化 Homelab 运维工具，得靠 SSH 敲命令处理的端口转发、反代、</title>
       <link>https://x.com/geekbb/status/2130112251780890703</link>
@@ -206,14 +218,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/sundarpichai/status/2129009868380279120"&gt;@sundarpichai&lt;/a&gt;&lt;/p&gt;&lt;p&gt;自两周前推出 Gemini 4 Neon 以来，势头强劲。 Neon 在我们的 API 上突破了 100T 累积代币，比我们之前的任何模型都快 50%，@Antigravity 每日活跃用户现已增长超过 60% 以上，并且还在不断增长！&lt;br/&gt;&lt;br/&gt;自推出 Gemini 4 以来，Google AI Ultra 付费用户数量增加了一倍多，Gemini 应用程序的使用率也创历史新高。很高兴你们这么多人喜欢这些模型，感谢您的反馈，还有更多反馈；）&lt;/p&gt;&lt;p&gt;Seeing amazing momentum since launching Gemini 4 Neon two weeks ago. Neon crossed 100T cumulative tokens on our APIs, 50% faster than any of our prior models, and @Antigravity daily active users are now up over 60%+ and growing!&lt;br/&gt;&lt;br/&gt;Since launching Gemini 4, Google AI Ultra paid subs have more than doubled and Gemini app usage is at all time highs. So glad so many of you are enjoying these models, thanks for the feedback, still more to come;)&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2129028985443222008</guid>
       <pubDate>Sat, 05 Dec 2026 01:44:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>RT: Tailscale v1.106 在 WireGuard 握手中添加了后量子密钥交换。当两台设备都使用 v1.10</title>
-      <link>https://x.com/Tailscale/status/2128877589162823685</link>
-      <description>&lt;p&gt;Tailscale v1.106 在 WireGuard 握手中添加了后量子密钥交换。当两台设备都使用 v1.106 或更高版本时，它们使用混合握手来帮助保护当前的流量免遭未来解密。&lt;br/&gt;&lt;br/&gt;它的工作原理如下：&lt;br/&gt;&lt;br/&gt;https://buff.ly/IyonPV0&lt;/p&gt;&lt;p&gt;Tailscale v1.106 adds post-quantum key exchange to WireGuard handshakes. When both devices are on v1.106 or later, they use a hybrid handshake to help protect today’s traffic from future decryption.&lt;br/&gt;&lt;br/&gt;Here’s how it works:&lt;br/&gt;&lt;br/&gt;https://buff.ly/IyonPV0&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Tailscale v1.106 在 WireGuard 握手中添加了后量子密钥交换。当两台设备都使用 v1.106 或更高版本时，它们使用混合握手来帮助保护当前的流量免遭未来解密。&lt;br/&gt;&lt;br/&gt;它的工作原理如下：&lt;br/&gt;&lt;br/&gt;https://buff.ly/IyonPV0&lt;/p&gt;&lt;p&gt;Tailscale v1.106 adds post-quantum key exchange to WireGuard handshakes. When both devices are on v1.106 or later, they use a hybrid handshake to help protect today’s traffic from future decryption.&lt;br/&gt;&lt;br/&gt;Here’s how it works:&lt;br/&gt;&lt;br/&gt;https://buff.ly/IyonPV0&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/Tailscale/status/2128877589162823685</guid>
-      <pubDate>Fri, 04 Dec 2026 15:42:24 +0000</pubDate>
     </item>
   </channel>
 </rss>
