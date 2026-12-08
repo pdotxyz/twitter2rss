@@ -6,7 +6,17 @@
     <description>Posts from x.com/turingou</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 08 Dec 2026 18:12:21 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 19:38:32 +0000</lastBuildDate>
+    <item>
+      <title>从没在这个视角思考过问题，也许可以通过 AI 发现新的动物和植物，探索海洋考古，整个</title>
+      <link>https://x.com/turingou/status/2130386566107537857</link>
+      <description>&lt;p&gt;从没在这个视角思考过问题，也许可以通过 AI 发现新的动物和植物，探索海洋考古，整个世界突然变成了一个像 GTA6 一样的开放式游戏！&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/AnthropicAI/status/2130380794904317956"&gt;@AnthropicAI&lt;/a&gt;&lt;/p&gt;&lt;p&gt;天文学家已经在其他恒星周围发现了数千颗行星，但在海王星以外的太阳系中只有几十个大型天体。研究星系的博士生诺兰·科布利施克(Nolan Koblischke)利用克劳德的研究，在公共望远镜数据中发现了一颗新的候选矮行星。&lt;/p&gt;&lt;p&gt;Astronomers have found thousands of planets around other stars, but only a few dozen large bodies in our solar system beyond Neptune. Using Claude, Nolan Koblischke, a PhD student who studies galaxies, has found a new dwarf planet candidate hidden in public telescope data.&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/tweet_video_thumb/HZChPMlW0AAQrpg.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;从没在这个视角思考过问题，也许可以通过 AI 发现新的动物和植物，探索海洋考古，整个世界突然变成了一个像 GTA6 一样的开放式游戏！&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/AnthropicAI/status/2130380794904317956"&gt;@AnthropicAI&lt;/a&gt;&lt;/p&gt;&lt;p&gt;天文学家已经在其他恒星周围发现了数千颗行星，但在海王星以外的太阳系中只有几十个大型天体。研究星系的博士生诺兰·科布利施克(Nolan Koblischke)利用克劳德的研究，在公共望远镜数据中发现了一颗新的候选矮行星。&lt;/p&gt;&lt;p&gt;Astronomers have found thousands of planets around other stars, but only a few dozen large bodies in our solar system beyond Neptune. Using Claude, Nolan Koblischke, a PhD student who studies galaxies, has found a new dwarf planet candidate hidden in public telescope data.&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/tweet_video_thumb/HZChPMlW0AAQrpg.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/turingou/status/2130386566107537857</guid>
+      <pubDate>Tue, 08 Dec 2026 19:38:32 +0000</pubDate>
+    </item>
     <item>
       <title>太牛太离谱了！这个在过去就是 Photoshop 一样的东西</title>
       <link>https://x.com/turingou/status/2130364875293782046</link>
@@ -178,16 +188,6 @@
       <content:encoded>&lt;p&gt;今天做了一个很有意思的功能，haya build 在云环境中支持了自定义的 GH 适配器。&lt;br/&gt;&lt;br/&gt;用户可以新增自己部署的 Git 源（如 GitLab）或者是各种不同的 Git 客户端；还支持新版为 Agent 设计的非 Git 存储方案，类似于 Cloudflare artifacts。&lt;br/&gt;&lt;br/&gt;今年年初发布的 ShipKey 也有一个很大的更新，不过这个更新还没有正式上线。&lt;br/&gt;&lt;br/&gt;ShipKey 现在可以为各种 Agent 的云环境配置临时的、可随时撤销的 token，并且提供一个 Face ID 的签名工具，支持 1Password 的签名。这也是我全面把开发和运维工作迁移到 Claude Projects、Codex Cloud 以及 Anti-Gravity 远程环境的非常重要的一步。&lt;br/&gt;&lt;br/&gt;我相信，由这些各种各样散落的功能组成的有机组织形态，一定会有大公司把它打包起来，卖给某种现有的组织，说服他们使用这种东西来进行 AI 原生组织的切换。&lt;br/&gt;&lt;br/&gt;但在我自己的实践当中，这毫无疑问是徒劳的。AI Agent 之间联系越强、越紧密，就越不需要与人沟通，人在其中基本上起到一个观察者和用 Face ID 签名的作用。&lt;br/&gt;&lt;br/&gt;实际上在大部分情况下，我们也不会去真正判断需要签名的内容的实际含义和具体参数。提到这个，这其实很像加密钱包。想象一下，如果在 AI 原生组织当中，所有人要负责的工作只是不断地签名，为什么不把这一个简单的工作环节也进行自动化呢？&lt;br/&gt;&lt;br/&gt;所以我认为 AI 原生必定会是一人公司，我想象不到有什么比较好的方式可以将现有的组织切换成这种方式，也许创造一块飞地是比较好的尝试。&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/turingou/status/2128901676006539590</guid>
       <pubDate>Fri, 04 Dec 2026 17:18:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>美国的这套系统真的是还蛮强的，无论什么人都得遵守法律，乖乖地坐在听证会上去听这些</title>
-      <link>https://x.com/turingou/status/2128861697134010545</link>
-      <description>&lt;p&gt;美国的这套系统真的是还蛮强的，无论什么人都得遵守法律，乖乖地坐在听证会上去听这些由大众选民选出来的人，以非常不专业的角度对他进行质询。&lt;br/&gt;&lt;br/&gt;这背后其实隐藏着一个非常尴尬的问题，就是人类社会走到了一个很重要的节点：到底要不要以大众作为权力来源？而且大众的角色也在变化。&lt;br/&gt;&lt;br/&gt;未来人口的结构绝对是穆斯林占有绝对优势，那么谁能够在他们的大众社会当中适应他们的生活方式，就变成了所有移民国家和非移民国家不得不思考的问题。&lt;br/&gt;&lt;br/&gt;如果说谁是这个世界上权力最大的人，现在也许还是美国总统，但未来可能就是像马斯克这样有能力走出地球的人。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/deliprao/status/2128659645858455873"&gt;@deliprao&lt;/a&gt;&lt;/p&gt;&lt;p&gt;你可以感觉到Jensen在每次Warren说“AliABBA”时都用尽了他所有的意志力才没有爆发出大笑声。&lt;/p&gt;&lt;p&gt;You can sense Jensen using all his willpower to not burst into peals of laughter each time Warren says &amp;quot;AliABBA&amp;quot;.&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2128554422187753472/img/8LI3D-EVx-3Hu2lO.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;美国的这套系统真的是还蛮强的，无论什么人都得遵守法律，乖乖地坐在听证会上去听这些由大众选民选出来的人，以非常不专业的角度对他进行质询。&lt;br/&gt;&lt;br/&gt;这背后其实隐藏着一个非常尴尬的问题，就是人类社会走到了一个很重要的节点：到底要不要以大众作为权力来源？而且大众的角色也在变化。&lt;br/&gt;&lt;br/&gt;未来人口的结构绝对是穆斯林占有绝对优势，那么谁能够在他们的大众社会当中适应他们的生活方式，就变成了所有移民国家和非移民国家不得不思考的问题。&lt;br/&gt;&lt;br/&gt;如果说谁是这个世界上权力最大的人，现在也许还是美国总统，但未来可能就是像马斯克这样有能力走出地球的人。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/deliprao/status/2128659645858455873"&gt;@deliprao&lt;/a&gt;&lt;/p&gt;&lt;p&gt;你可以感觉到Jensen在每次Warren说“AliABBA”时都用尽了他所有的意志力才没有爆发出大笑声。&lt;/p&gt;&lt;p&gt;You can sense Jensen using all his willpower to not burst into peals of laughter each time Warren says &amp;quot;AliABBA&amp;quot;.&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2128554422187753472/img/8LI3D-EVx-3Hu2lO.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/turingou/status/2128861697134010545</guid>
-      <pubDate>Fri, 04 Dec 2026 14:39:15 +0000</pubDate>
     </item>
   </channel>
 </rss>
