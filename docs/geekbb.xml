@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 08 Dec 2026 05:32:51 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 07:26:09 +0000</lastBuildDate>
+    <item>
+      <title>最近看到兄弟们让 Antigravity 把自己的项目优化了 200x，我就想能不能让 Gemini 4 Ne</title>
+      <link>https://x.com/geekbb/status/2130202254959653207</link>
+      <description>&lt;p&gt;最近看到兄弟们让 Antigravity 把自己的项目优化了 200x，我就想能不能让 Gemini 4 Neon 也帮我把 J1900 主板性能提升 200 倍，一跃变成 ASUS ROG MAXIMUS Z890 EXTREME……&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY_-hKFacAEZjXu.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;最近看到兄弟们让 Antigravity 把自己的项目优化了 200x，我就想能不能让 Gemini 4 Neon 也帮我把 J1900 主板性能提升 200 倍，一跃变成 ASUS ROG MAXIMUS Z890 EXTREME……&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY_-hKFacAEZjXu.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2130202254959653207</guid>
+      <pubDate>Tue, 08 Dec 2026 07:26:09 +0000</pubDate>
+    </item>
     <item>
       <title>RT: 🤯卧槽，接上 Gemini 4 和 Neon 跑完一轮，这台电脑简直像换了台新机器 不用超频，也</title>
       <link>https://x.com/SolhawkGo/status/2130173741674152057</link>
@@ -204,18 +214,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYwnsCwboAAaq35.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2129121515799187802</guid>
       <pubDate>Sat, 05 Dec 2026 07:51:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>Google Al 半个月的用量，如果没有 Google Al Pro 订阅，换算成纯 Gemini API Key 调</title>
-      <link>https://x.com/geekbb/status/2129081128934121667</link>
-      <description>&lt;p&gt;Google Al 半个月的用量，如果没有 Google Al Pro 订阅，换算成纯 Gemini API Key 调用计算的话，我一个月要花 1200！没有缓存的话一个月可能要花 5000 😅&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYwD5LMbcAAAwYL.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYwD6H-a4AAFcMp.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Google Al 半个月的用量，如果没有 Google Al Pro 订阅，换算成纯 Gemini API Key 调用计算的话，我一个月要花 1200！没有缓存的话一个月可能要花 5000 😅&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYwD5LMbcAAAwYL.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYwD6H-a4AAFcMp.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2129081128934121667</guid>
-      <pubDate>Sat, 05 Dec 2026 05:11:12 +0000</pubDate>
     </item>
   </channel>
 </rss>
