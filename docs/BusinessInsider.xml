@@ -6,7 +6,15 @@
     <description>Posts from x.com/BusinessInsider</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 08 Dec 2026 17:48:40 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 18:08:11 +0000</lastBuildDate>
+    <item>
+      <title>高盛警告称，利率上限可能会导致一些借款人“信贷供应量净减少”。 https://bit.ly/4ACA</title>
+      <link>https://x.com/BusinessInsider/status/2130363825975124424</link>
+      <description>&lt;p&gt;高盛警告称，利率上限可能会导致一些借款人“信贷供应量净减少”。 https://bit.ly/4ACAAh4&lt;/p&gt;&lt;p&gt;Goldman warned that a rate cap could result in some borrowers seeing a &amp;quot;net reduction in credit availability.&amp;quot; https://bit.ly/4ACAAh4&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;高盛警告称，利率上限可能会导致一些借款人“信贷供应量净减少”。 https://bit.ly/4ACAAh4&lt;/p&gt;&lt;p&gt;Goldman warned that a rate cap could result in some borrowers seeing a &amp;quot;net reduction in credit availability.&amp;quot; https://bit.ly/4ACAAh4&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/BusinessInsider/status/2130363825975124424</guid>
+      <pubDate>Tue, 08 Dec 2026 18:08:11 +0000</pubDate>
+    </item>
     <item>
       <title>美国司法部指控一名中国首席执行官试图将装有 Nvidia 芯片的服务器转移到中国以供 Meg</title>
       <link>https://x.com/BusinessInsider/status/2130358918421295511</link>
@@ -158,14 +166,6 @@
       <content:encoded>&lt;p&gt;一项集体诉讼指控南加州大学夸大其排名，导致学生报名参加负担不起的课程。 https://bit.ly/4fj9Cm3&lt;/p&gt;&lt;p&gt;A class action lawsuit accused the University of Southern California of inflating its rankings, leading students to enroll in unaffordable programs. https://bit.ly/4fj9Cm3&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/BusinessInsider/status/2130241834760736854</guid>
       <pubDate>Tue, 08 Dec 2026 10:03:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>从企业高管和总统到普通购物者和通勤者，当今美国每个人都在违反规则。 https://bit.l</title>
-      <link>https://x.com/BusinessInsider/status/2130234540610175287</link>
-      <description>&lt;p&gt;从企业高管和总统到普通购物者和通勤者，当今美国每个人都在违反规则。 https://bit.ly/4fWVUp9&lt;/p&gt;&lt;p&gt;From business executives and presidents to average shoppers and commuters, everyone in America is breaking the rules these days. https://bit.ly/4fWVUp9&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;从企业高管和总统到普通购物者和通勤者，当今美国每个人都在违反规则。 https://bit.ly/4fWVUp9&lt;/p&gt;&lt;p&gt;From business executives and presidents to average shoppers and commuters, everyone in America is breaking the rules these days. https://bit.ly/4fWVUp9&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/BusinessInsider/status/2130234540610175287</guid>
-      <pubDate>Tue, 08 Dec 2026 09:34:26 +0000</pubDate>
     </item>
   </channel>
 </rss>

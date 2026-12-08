@@ -6,7 +6,17 @@
     <description>Posts from x.com/turingou</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 08 Dec 2026 08:21:38 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 18:12:21 +0000</lastBuildDate>
+    <item>
+      <title>太牛太离谱了！这个在过去就是 Photoshop 一样的东西</title>
+      <link>https://x.com/turingou/status/2130364875293782046</link>
+      <description>&lt;p&gt;太牛太离谱了！这个在过去就是 Photoshop 一样的东西&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/GoogleDeepMind/status/2130347348953845824"&gt;@GoogleDeepMind&lt;/a&gt;&lt;/p&gt;&lt;p&gt;纳米香蕉3来了。 🍌&lt;br/&gt;&lt;br/&gt;我们迄今为止最精确的图像模型是为逐步编辑而构建的 - 让您可以隔离对象、将场景分割成图层以及创建透明背景。&lt;/p&gt;&lt;p&gt;Nano Banana 3 is here. 🍌&lt;br/&gt;&lt;br/&gt;Our most precise image model yet is built for step-by-step editing - letting you isolate objects, split scenes into layers, and create transparent backgrounds.&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2130345910605393920/img/ZYoMKVbzCzNjz9_v.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;太牛太离谱了！这个在过去就是 Photoshop 一样的东西&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/GoogleDeepMind/status/2130347348953845824"&gt;@GoogleDeepMind&lt;/a&gt;&lt;/p&gt;&lt;p&gt;纳米香蕉3来了。 🍌&lt;br/&gt;&lt;br/&gt;我们迄今为止最精确的图像模型是为逐步编辑而构建的 - 让您可以隔离对象、将场景分割成图层以及创建透明背景。&lt;/p&gt;&lt;p&gt;Nano Banana 3 is here. 🍌&lt;br/&gt;&lt;br/&gt;Our most precise image model yet is built for step-by-step editing - letting you isolate objects, split scenes into layers, and create transparent backgrounds.&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2130345910605393920/img/ZYoMKVbzCzNjz9_v.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/turingou/status/2130364875293782046</guid>
+      <pubDate>Tue, 08 Dec 2026 18:12:21 +0000</pubDate>
+    </item>
     <item>
       <title>今天正式发布今年第 26 款 App，Shipkey 1.0 在 App Store 上架了！ 全面切换到云环境</title>
       <link>https://x.com/turingou/status/2130216217697042522</link>
@@ -178,14 +188,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/deliprao/status/2128659645858455873"&gt;@deliprao&lt;/a&gt;&lt;/p&gt;&lt;p&gt;你可以感觉到Jensen在每次Warren说“AliABBA”时都用尽了他所有的意志力才没有爆发出大笑声。&lt;/p&gt;&lt;p&gt;You can sense Jensen using all his willpower to not burst into peals of laughter each time Warren says &amp;quot;AliABBA&amp;quot;.&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2128554422187753472/img/8LI3D-EVx-3Hu2lO.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/turingou/status/2128861697134010545</guid>
       <pubDate>Fri, 04 Dec 2026 14:39:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>现在 AI 写代码的速度实在是太快了。今天下午到晚上，我不得已真正地考虑全面从 GitHu</title>
-      <link>https://x.com/turingou/status/2128819683143164341</link>
-      <description>&lt;p&gt;现在 AI 写代码的速度实在是太快了。今天下午到晚上，我不得已真正地考虑全面从 GitHub 切换到全新的方案，让 Claude Code 研究了一些专门为 Agent 设计、用来做版本管理（主要是替代 PR）的 Git。结论是没有一个非常成熟的方案，大家目前有没有正在做类似的事情的？&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;现在 AI 写代码的速度实在是太快了。今天下午到晚上，我不得已真正地考虑全面从 GitHub 切换到全新的方案，让 Claude Code 研究了一些专门为 Agent 设计、用来做版本管理（主要是替代 PR）的 Git。结论是没有一个非常成熟的方案，大家目前有没有正在做类似的事情的？&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/turingou/status/2128819683143164341</guid>
-      <pubDate>Fri, 04 Dec 2026 11:52:18 +0000</pubDate>
     </item>
   </channel>
 </rss>
