@@ -6,7 +6,17 @@
     <description>Posts from x.com/nejm</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 08 Dec 2026 14:00:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 15:00:18 +0000</lastBuildDate>
+    <item>
+      <title>Images in Clinical Medicine: Acute Retinal Necrosis Due to Varicella–Zoster Viru</title>
+      <link>https://x.com/NEJM/status/2130316545603575849</link>
+      <description>&lt;p&gt;Images in Clinical Medicine: Acute Retinal Necrosis Due to Varicella–Zoster Virus https://nej.md/49uVLpg&lt;br/&gt;&lt;br/&gt;#InfectiousDisease #Ophthalmology&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZBnm6DWgAEQpYY.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Images in Clinical Medicine: Acute Retinal Necrosis Due to Varicella–Zoster Virus https://nej.md/49uVLpg&lt;br/&gt;&lt;br/&gt;#InfectiousDisease #Ophthalmology&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZBnm6DWgAEQpYY.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/NEJM/status/2130316545603575849</guid>
+      <pubDate>Tue, 08 Dec 2026 15:00:18 +0000</pubDate>
+    </item>
     <item>
       <title>通讯：针对成人 MASLD 的肝脏靶向 𝘊𝘐𝘋𝘌𝘉 siRNA https://nej.md/4fcxkjE #胃肠病学#遗</title>
       <link>https://x.com/NEJM/status/2130301441877192890</link>
@@ -198,16 +208,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYx9G4MXoAAC6k3.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/NEJM/status/2129214283602866552</guid>
       <pubDate>Sat, 05 Dec 2026 14:00:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>通讯：血脑屏障靶向基因治疗后致命性脑水肿 https://nej.md/4zZoIom #神经学#遗传学</title>
-      <link>https://x.com/NEJM/status/2128972668007272662</link>
-      <description>&lt;p&gt;通讯：血脑屏障靶向基因治疗后致命性脑水肿 https://nej.md/4zZoIom &lt;br/&gt;&lt;br/&gt;#神经学#遗传学&lt;/p&gt;&lt;p&gt;Correspondence: Fatal Cerebral Edema after Blood–Brain Barrier–Targeted Gene Therapy https://nej.md/4zZoIom &lt;br/&gt;&lt;br/&gt;#Neurology #Genetics&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYuhWr0W0AAtwLm.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;通讯：血脑屏障靶向基因治疗后致命性脑水肿 https://nej.md/4zZoIom &lt;br/&gt;&lt;br/&gt;#神经学#遗传学&lt;/p&gt;&lt;p&gt;Correspondence: Fatal Cerebral Edema after Blood–Brain Barrier–Targeted Gene Therapy https://nej.md/4zZoIom &lt;br/&gt;&lt;br/&gt;#Neurology #Genetics&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYuhWr0W0AAtwLm.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/NEJM/status/2128972668007272662</guid>
-      <pubDate>Fri, 04 Dec 2026 22:00:13 +0000</pubDate>
     </item>
   </channel>
 </rss>
