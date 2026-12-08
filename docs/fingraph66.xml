@@ -6,7 +6,17 @@
     <description>Posts from x.com/fingraph66</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 08 Dec 2026 20:18:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 21:18:00 +0000</lastBuildDate>
+    <item>
+      <title>Media post</title>
+      <link>https://x.com/fingraph66/status/2130411596807651721</link>
+      <description>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZBQZGGbsAE0BOq.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZBQZGGbsAE0BOq.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fingraph66/status/2130411596807651721</guid>
+      <pubDate>Tue, 08 Dec 2026 21:18:00 +0000</pubDate>
+    </item>
     <item>
       <title>Media post</title>
       <link>https://x.com/fingraph66/status/2130396496235262282</link>
@@ -202,16 +212,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY-rj3iaMAExr3D.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fingraph66/status/2130124706359484720</guid>
       <pubDate>Tue, 08 Dec 2026 02:18:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>汇丰追踪的美联储沟通情绪指数与标普500指数估值高度同步；随着近期美联储官员表态持</title>
-      <link>https://x.com/fingraph66/status/2130120427435417840</link>
-      <description>&lt;p&gt;汇丰追踪的美联储沟通情绪指数与标普500指数估值高度同步；随着近期美联储官员表态持续向鹰派倾斜，标普500远期市盈率已从年初逾23倍的高位一路回落至17倍下方。由于本周三美联储加息预期已被市场高度定价，本周议息会议的措辞或将成为年末股票走势的关键因素。&lt;br/&gt;来源：汇丰&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY-w2hCaAAAj97Z.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;汇丰追踪的美联储沟通情绪指数与标普500指数估值高度同步；随着近期美联储官员表态持续向鹰派倾斜，标普500远期市盈率已从年初逾23倍的高位一路回落至17倍下方。由于本周三美联储加息预期已被市场高度定价，本周议息会议的措辞或将成为年末股票走势的关键因素。&lt;br/&gt;来源：汇丰&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY-w2hCaAAAj97Z.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fingraph66/status/2130120427435417840</guid>
-      <pubDate>Tue, 08 Dec 2026 02:01:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
