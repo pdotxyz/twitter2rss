@@ -6,7 +6,15 @@
     <description>Posts from x.com/lidangzzz</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 08 Dec 2026 02:28:27 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 02:59:16 +0000</lastBuildDate>
+    <item>
+      <title>RT: 希望老登程序员周知，没有任何人的代码可以写的过 AI，没有任何人的优化功底比得过 AI</title>
+      <link>https://x.com/fiapp_pro/status/2130135093679456574</link>
+      <description>&lt;p&gt;希望老登程序员周知，没有任何人的代码可以写的过 AI，没有任何人的优化功底比得过 AI，没有任何人的 review 准的过 AI&lt;br/&gt;&lt;br/&gt;RSi 模型 100x 在明年就会到来，直接把整个 CS 行业彻底干烂，&lt;br/&gt;&lt;br/&gt;不要和历史趋势做对。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;希望老登程序员周知，没有任何人的代码可以写的过 AI，没有任何人的优化功底比得过 AI，没有任何人的 review 准的过 AI&lt;br/&gt;&lt;br/&gt;RSi 模型 100x 在明年就会到来，直接把整个 CS 行业彻底干烂，&lt;br/&gt;&lt;br/&gt;不要和历史趋势做对。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fiapp_pro/status/2130135093679456574</guid>
+      <pubDate>Tue, 08 Dec 2026 02:59:16 +0000</pubDate>
+    </item>
     <item>
       <title>期待这个火遍全网的傻逼舞能上今年春晚，给赵本山“慌啥子嘛”和旗帜上的中国伴舞</title>
       <link>https://x.com/lidangzzz/status/2130127334975902031</link>
@@ -184,16 +192,6 @@
       <content:encoded>&lt;p&gt;张国清担任上海市委书记后，二十一大后的下一届会继续担任这个位置，还是高升国务院第一副总理？&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/lidangzzz/status/2129768443972919780</guid>
       <pubDate>Mon, 07 Dec 2026 02:42:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>这个我的方案更极致，弹性缓存，弹性计数，弹性删除 https://github.com/RSI-Labs/Rus</title>
-      <link>https://x.com/lidangzzz/status/2129731244946559009</link>
-      <description>&lt;p&gt;这个我的方案更极致，弹性缓存，弹性计数，弹性删除&lt;br/&gt;&lt;br/&gt;https://github.com/RSI-Labs/Rust-Elastic-Build&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/xiangyuli/status/2129730332002054152"&gt;@xiangyuli&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Vibe42专们做了底层的压缩与去重。&lt;br/&gt;&lt;br/&gt;支持APFS/ZFS/XFS/btrfs，此功能可以极大缓解Rust+Git Worktree开发环境下的储存空间浪费问题。&lt;br/&gt;&lt;br/&gt;Vibe42 底层一直是 Rust 编译的，而且Rust的空间浪费问题也一直都是大家的痛点，也让我们自己很痛苦。&lt;br/&gt;&lt;br/&gt;我只能说乔木大佬的痛，我们可太懂了！！！&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY5Q6CCbgAEOymw.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;这个我的方案更极致，弹性缓存，弹性计数，弹性删除&lt;br/&gt;&lt;br/&gt;https://github.com/RSI-Labs/Rust-Elastic-Build&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/xiangyuli/status/2129730332002054152"&gt;@xiangyuli&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Vibe42专们做了底层的压缩与去重。&lt;br/&gt;&lt;br/&gt;支持APFS/ZFS/XFS/btrfs，此功能可以极大缓解Rust+Git Worktree开发环境下的储存空间浪费问题。&lt;br/&gt;&lt;br/&gt;Vibe42 底层一直是 Rust 编译的，而且Rust的空间浪费问题也一直都是大家的痛点，也让我们自己很痛苦。&lt;br/&gt;&lt;br/&gt;我只能说乔木大佬的痛，我们可太懂了！！！&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY5Q6CCbgAEOymw.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2129731244946559009</guid>
-      <pubDate>Mon, 07 Dec 2026 00:14:31 +0000</pubDate>
     </item>
   </channel>
 </rss>

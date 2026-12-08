@@ -6,7 +6,15 @@
     <description>Posts from x.com/BlockBeatsAsia</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 08 Dec 2026 08:40:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 09:10:00 +0000</lastBuildDate>
+    <item>
+      <title>当 AI 算力越来越贵，曾经给智能合约做安全审计的 @CertiK，开始给 AI 计算「做审计」</title>
+      <link>https://x.com/BlockBeatsAsia/status/2130228389432987921</link>
+      <description>&lt;p&gt;当 AI 算力越来越贵，曾经给智能合约做安全审计的 @CertiK，开始给 AI 计算「做审计」了。&lt;br/&gt;&lt;br/&gt;近日，CertiK 与哥伦比亚大学联合推出 TensorLean，利用形式化验证技术，以数学证明检查 AI 底层 GPU 计算代码的正确性。&lt;br/&gt;&lt;br/&gt;研究团队在 @deepseek_ai 的 DeepGEMM、FlashAttention 等计算库中发现了 66 个此前未知的 Bug，其中一个甚至躲过了 17,760 个测试用例。&lt;br/&gt;&lt;br/&gt;从审计智能合约、保障链上资产安全，到验证 GPU 计算代码、保障昂贵算力的可靠性，CertiK 正在尝试将自己多年积累的形式化验证技术带入一个更大的市场。&lt;br/&gt;&lt;br/&gt;大模型公司、芯片厂商、云计算平台、AI 算力服务商，都可能成为这门生意的潜在客户。&lt;br/&gt;&lt;br/&gt;这篇文章从技术原理、商业化路径、潜在客户到估值想象空间，详细拆解了 CertiK 从 Web3 迈向 AI 的商业逻辑。&lt;br/&gt;&lt;br/&gt;相比于讨论 AI 将如何改变加密行业，我们或许也应该关注，加密行业过去十年积累的技术和人才，能为 AI 行业带来什么。&lt;br/&gt;&lt;br/&gt;原文链接：👇&lt;br/&gt;《当 AI 算力越来越贵，CertiK 开始给 AI 计算「做审计」》&lt;br/&gt;https://www.theblockbeats.info/news/64338&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;当 AI 算力越来越贵，曾经给智能合约做安全审计的 @CertiK，开始给 AI 计算「做审计」了。&lt;br/&gt;&lt;br/&gt;近日，CertiK 与哥伦比亚大学联合推出 TensorLean，利用形式化验证技术，以数学证明检查 AI 底层 GPU 计算代码的正确性。&lt;br/&gt;&lt;br/&gt;研究团队在 @deepseek_ai 的 DeepGEMM、FlashAttention 等计算库中发现了 66 个此前未知的 Bug，其中一个甚至躲过了 17,760 个测试用例。&lt;br/&gt;&lt;br/&gt;从审计智能合约、保障链上资产安全，到验证 GPU 计算代码、保障昂贵算力的可靠性，CertiK 正在尝试将自己多年积累的形式化验证技术带入一个更大的市场。&lt;br/&gt;&lt;br/&gt;大模型公司、芯片厂商、云计算平台、AI 算力服务商，都可能成为这门生意的潜在客户。&lt;br/&gt;&lt;br/&gt;这篇文章从技术原理、商业化路径、潜在客户到估值想象空间，详细拆解了 CertiK 从 Web3 迈向 AI 的商业逻辑。&lt;br/&gt;&lt;br/&gt;相比于讨论 AI 将如何改变加密行业，我们或许也应该关注，加密行业过去十年积累的技术和人才，能为 AI 行业带来什么。&lt;br/&gt;&lt;br/&gt;原文链接：👇&lt;br/&gt;《当 AI 算力越来越贵，CertiK 开始给 AI 计算「做审计」》&lt;br/&gt;https://www.theblockbeats.info/news/64338&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2130228389432987921</guid>
+      <pubDate>Tue, 08 Dec 2026 09:10:00 +0000</pubDate>
+    </item>
     <item>
       <title>究竟谁有权决定比特币的未来？ 最近围绕 $BTC 抗量子升级的争论，让人想起了 2017 年</title>
       <link>https://x.com/BlockBeatsAsia/status/2130220839144472799</link>
@@ -192,16 +200,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2129789326334763008/img/LmrGjwsi9QW5SIj4.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2129789697945993475</guid>
       <pubDate>Mon, 07 Dec 2026 04:06:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>美股正式进入每周 5 天、每天 23 小时交易时代。 币圈给华尔街上了一课：你可以收盘，</title>
-      <link>https://x.com/BlockBeatsAsia/status/2129748558920507845</link>
-      <description>&lt;p&gt;美股正式进入每周 5 天、每天 23 小时交易时代。&lt;br/&gt;&lt;br/&gt;币圈给华尔街上了一课：你可以收盘，但订单可以去别处。&lt;br/&gt;&lt;br/&gt;今天起，纳斯达克和纽交所旗下 NYSE Arca 将交易时间延长至每天 23 小时，夜盘从北京时间上午 10 点开始，覆盖亚洲投资者的白天交易需求。&lt;br/&gt;&lt;br/&gt;过去，华尔街休市期间突发重大消息，加密市场已经可以通过股票代币、美股永续合约提前交易，甚至率先完成价格发现。&lt;br/&gt;&lt;br/&gt;据 Bitquery 统计，10 月 2 日至 31 日，其追踪的 DEX 样本中，65% 的代币化股票成交量发生在美股常规交易时段之外。&lt;br/&gt;&lt;br/&gt;当币安、Hyperliquid 等加密交易平台不断拓展美股交易业务，传统交易所也不得不加速打破交易时间的限制。&lt;br/&gt;&lt;br/&gt;华尔街延长交易时间，争夺的不只是亚洲投资者，更是全球资产的定价权。&lt;br/&gt;&lt;br/&gt;23 小时之后呢？周末交易。&lt;br/&gt;&lt;br/&gt;从 5×6.5 小时到 5×23 小时，再到未来的 7×24 小时，加密市场正在倒逼传统金融改变延续多年的交易规则。&lt;br/&gt;&lt;br/&gt;传统金融与加密金融的竞争，本质上是一场全球资产定价权的争夺战。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY5jBWgaEAAJIsO.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;美股正式进入每周 5 天、每天 23 小时交易时代。&lt;br/&gt;&lt;br/&gt;币圈给华尔街上了一课：你可以收盘，但订单可以去别处。&lt;br/&gt;&lt;br/&gt;今天起，纳斯达克和纽交所旗下 NYSE Arca 将交易时间延长至每天 23 小时，夜盘从北京时间上午 10 点开始，覆盖亚洲投资者的白天交易需求。&lt;br/&gt;&lt;br/&gt;过去，华尔街休市期间突发重大消息，加密市场已经可以通过股票代币、美股永续合约提前交易，甚至率先完成价格发现。&lt;br/&gt;&lt;br/&gt;据 Bitquery 统计，10 月 2 日至 31 日，其追踪的 DEX 样本中，65% 的代币化股票成交量发生在美股常规交易时段之外。&lt;br/&gt;&lt;br/&gt;当币安、Hyperliquid 等加密交易平台不断拓展美股交易业务，传统交易所也不得不加速打破交易时间的限制。&lt;br/&gt;&lt;br/&gt;华尔街延长交易时间，争夺的不只是亚洲投资者，更是全球资产的定价权。&lt;br/&gt;&lt;br/&gt;23 小时之后呢？周末交易。&lt;br/&gt;&lt;br/&gt;从 5×6.5 小时到 5×23 小时，再到未来的 7×24 小时，加密市场正在倒逼传统金融改变延续多年的交易规则。&lt;br/&gt;&lt;br/&gt;传统金融与加密金融的竞争，本质上是一场全球资产定价权的争夺战。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY5jBWgaEAAJIsO.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2129748558920507845</guid>
-      <pubDate>Mon, 07 Dec 2026 01:23:19 +0000</pubDate>
     </item>
   </channel>
 </rss>
