@@ -6,7 +6,17 @@
     <description>Posts from x.com/fingraph66</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 08 Dec 2026 21:18:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 22:19:00 +0000</lastBuildDate>
+    <item>
+      <title>Media post</title>
+      <link>https://x.com/fingraph66/status/2130426946932584915</link>
+      <description>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZBQc3wbMAABkaV.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZBQc3wbMAABkaV.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fingraph66/status/2130426946932584915</guid>
+      <pubDate>Tue, 08 Dec 2026 22:19:00 +0000</pubDate>
+    </item>
     <item>
       <title>Media post</title>
       <link>https://x.com/fingraph66/status/2130411596807651721</link>
@@ -202,16 +212,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY-xOKCbwAAeBKl.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fingraph66/status/2130161196212891669</guid>
       <pubDate>Tue, 08 Dec 2026 04:43:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>礼来（Eli Lilly）周一在波士顿举行五年来首次投资者“创新日”，其披露公司研发投入自2</title>
-      <link>https://x.com/fingraph66/status/2130124706359484720</link>
-      <description>&lt;p&gt;礼来（Eli Lilly）周一在波士顿举行五年来首次投资者“创新日”，其披露公司研发投入自2021年以来暴增92%至每年逾130亿美元，正将降糖减重王牌药Mounjaro与Zepbound带来的逾1000亿美元累计营收，全面投入阿尔茨海默病预防、戒瘾及癌症与黄斑变性细胞重编程等高难度“治愈型”疗法研发。目前礼来约三分之二在研管线已分布在肥胖症之外，以提前对冲约十年后GLP-1重磅专利悬崖的冲击&lt;br/&gt;来源：Bloomberg&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY-rj3iaMAExr3D.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;礼来（Eli Lilly）周一在波士顿举行五年来首次投资者“创新日”，其披露公司研发投入自2021年以来暴增92%至每年逾130亿美元，正将降糖减重王牌药Mounjaro与Zepbound带来的逾1000亿美元累计营收，全面投入阿尔茨海默病预防、戒瘾及癌症与黄斑变性细胞重编程等高难度“治愈型”疗法研发。目前礼来约三分之二在研管线已分布在肥胖症之外，以提前对冲约十年后GLP-1重磅专利悬崖的冲击&lt;br/&gt;来源：Bloomberg&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY-rj3iaMAExr3D.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fingraph66/status/2130124706359484720</guid>
-      <pubDate>Tue, 08 Dec 2026 02:18:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
