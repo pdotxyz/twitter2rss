@@ -6,7 +6,15 @@
     <description>Posts from x.com/BusinessInsider</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 08 Dec 2026 07:33:21 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 09:03:45 +0000</lastBuildDate>
+    <item>
+      <title>根据 Mamdani 的计划，年收入 100 万至 250 万美元的纽约人的个人所得税税率将从 3.9%</title>
+      <link>https://x.com/BusinessInsider/status/2130226818036748746</link>
+      <description>&lt;p&gt;根据 Mamdani 的计划，年收入 100 万至 250 万美元的纽约人的个人所得税税率将从 3.9% 左右上升至 5.9% https://bit.ly/4CSIJ2w&lt;/p&gt;&lt;p&gt;Under Mamdani&amp;#x27;s plan, New Yorkers making between $1 million and $2.5 million would see their personal income tax rate rise from around 3.9% to 5.9% https://bit.ly/4CSIJ2w&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;根据 Mamdani 的计划，年收入 100 万至 250 万美元的纽约人的个人所得税税率将从 3.9% 左右上升至 5.9% https://bit.ly/4CSIJ2w&lt;/p&gt;&lt;p&gt;Under Mamdani&amp;#x27;s plan, New Yorkers making between $1 million and $2.5 million would see their personal income tax rate rise from around 3.9% to 5.9% https://bit.ly/4CSIJ2w&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/BusinessInsider/status/2130226818036748746</guid>
+      <pubDate>Tue, 08 Dec 2026 09:03:45 +0000</pubDate>
+    </item>
     <item>
       <title>当他的“十七”乐队成员入伍时，韩国流行歌手约书亚·洪（Joshua Hong）想知道他自己能做</title>
       <link>https://x.com/BusinessInsider/status/2130204068563890495</link>
@@ -158,14 +166,6 @@
       <content:encoded>&lt;p&gt;11 月份，零售交易员是股票的净卖家，但他们纷纷买入 Nvidia 和 Anthropic。 https://bit.ly/4jz3Rlz&lt;/p&gt;&lt;p&gt;Retail traders were net sellers of stocks in November, but they piled into Nvidia and Anthropic. https://bit.ly/4jz3Rlz&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/BusinessInsider/status/2129989924891836857</guid>
       <pubDate>Mon, 07 Dec 2026 17:22:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>在线视频让您一睹 SpaceX 的节日盛宴。它的狂野程度足以让科幻小说脸红。 https://bit</title>
-      <link>https://x.com/BusinessInsider/status/2129982435941073319</link>
-      <description>&lt;p&gt;在线视频让您一睹 SpaceX 的节日盛宴。它的狂野程度足以让科幻小说脸红。 https://bit.ly/3Xjifa9&lt;/p&gt;&lt;p&gt;Videos online offer a glimpse inside SpaceX&amp;#x27;s holiday bash. It was wild enough to make a sci-fi novel blush. https://bit.ly/3Xjifa9&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;在线视频让您一睹 SpaceX 的节日盛宴。它的狂野程度足以让科幻小说脸红。 https://bit.ly/3Xjifa9&lt;/p&gt;&lt;p&gt;Videos online offer a glimpse inside SpaceX&amp;#x27;s holiday bash. It was wild enough to make a sci-fi novel blush. https://bit.ly/3Xjifa9&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/BusinessInsider/status/2129982435941073319</guid>
-      <pubDate>Mon, 07 Dec 2026 16:52:40 +0000</pubDate>
     </item>
   </channel>
 </rss>

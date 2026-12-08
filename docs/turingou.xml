@@ -6,7 +6,17 @@
     <description>Posts from x.com/turingou</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 07 Dec 2026 12:16:12 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 08:21:38 +0000</lastBuildDate>
+    <item>
+      <title>今天正式发布今年第 26 款 App，Shipkey 1.0 在 App Store 上架了！ 全面切换到云环境</title>
+      <link>https://x.com/turingou/status/2130216217697042522</link>
+      <description>&lt;p&gt;今天正式发布今年第 26 款 App，Shipkey 1.0 在 App Store 上架了！&lt;br/&gt;&lt;br/&gt;全面切换到云环境开发之后，我所有的工作都在云端的 Claude Projects 和 Codex Cloud 里跑。最麻烦的是密钥，每开一个云环境都要自己配一遍，也没办法把密钥发在聊天里，但是把长期有效的 key 直接塞进一个我管不了的沙盒，一次提示注入或者一个有问题的依赖，就漏出去了。&lt;br/&gt;&lt;br/&gt;Shipkey 其实年初就有了。2 月写它的时候只是个命令行工具，帮我把散在各个 .env 里的 key 扫出来存进 1Password，这次我干脆把它重做了一遍，用它统一所有云环境的启动脚本和密钥管理。&lt;br/&gt;&lt;br/&gt;云环境里不放任何 key，真 key 只在你自己 Cloudflare 账户里的网关里。新环境跑同一份启动脚本，开口要它需要的权限，拿到的是几小时就过期的令牌。每一次授权，都是你用 passkey 签的名。支持同一个账户分享同一种角色的签名列表，同一账户下的会话不需要反复授权。&lt;br/&gt;&lt;br/&gt;所以现在我大量的时间反而花在思考和审批上，每日工作就是批各个云环境里 Agent 要的权限：收到通知，看一眼，扫脸。开发软件就是不断授权 agent 做决定。&lt;br/&gt;&lt;br/&gt;App 里每个 Agent 就像群聊里的一个人，说清楚要什么、为什么；每一项按风险标成绿、黄、红；Face ID 签下去的，就是你看到的那一条。&lt;br/&gt;&lt;br/&gt;仍然还是 MIT 协议开源，无需 Shipkey 账号，issuer 和网关部署在你自己的 Cloudflare 里，App 扫码配对。Claude Code、Codex、Cursor、Gemini CLI 都有插件。&lt;br/&gt;&lt;br/&gt;欢迎试用，进入软件开发的云端 agents 时代！&lt;br/&gt;&lt;br/&gt;官网：https://shipkey.dev App Store：https://apps.apple.com/app/id6842984376 GitHub：https://github.com/chekusu/shipkey&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2130216173480689665/img/WCEGc45Jf7c72L3y.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;今天正式发布今年第 26 款 App，Shipkey 1.0 在 App Store 上架了！&lt;br/&gt;&lt;br/&gt;全面切换到云环境开发之后，我所有的工作都在云端的 Claude Projects 和 Codex Cloud 里跑。最麻烦的是密钥，每开一个云环境都要自己配一遍，也没办法把密钥发在聊天里，但是把长期有效的 key 直接塞进一个我管不了的沙盒，一次提示注入或者一个有问题的依赖，就漏出去了。&lt;br/&gt;&lt;br/&gt;Shipkey 其实年初就有了。2 月写它的时候只是个命令行工具，帮我把散在各个 .env 里的 key 扫出来存进 1Password，这次我干脆把它重做了一遍，用它统一所有云环境的启动脚本和密钥管理。&lt;br/&gt;&lt;br/&gt;云环境里不放任何 key，真 key 只在你自己 Cloudflare 账户里的网关里。新环境跑同一份启动脚本，开口要它需要的权限，拿到的是几小时就过期的令牌。每一次授权，都是你用 passkey 签的名。支持同一个账户分享同一种角色的签名列表，同一账户下的会话不需要反复授权。&lt;br/&gt;&lt;br/&gt;所以现在我大量的时间反而花在思考和审批上，每日工作就是批各个云环境里 Agent 要的权限：收到通知，看一眼，扫脸。开发软件就是不断授权 agent 做决定。&lt;br/&gt;&lt;br/&gt;App 里每个 Agent 就像群聊里的一个人，说清楚要什么、为什么；每一项按风险标成绿、黄、红；Face ID 签下去的，就是你看到的那一条。&lt;br/&gt;&lt;br/&gt;仍然还是 MIT 协议开源，无需 Shipkey 账号，issuer 和网关部署在你自己的 Cloudflare 里，App 扫码配对。Claude Code、Codex、Cursor、Gemini CLI 都有插件。&lt;br/&gt;&lt;br/&gt;欢迎试用，进入软件开发的云端 agents 时代！&lt;br/&gt;&lt;br/&gt;官网：https://shipkey.dev App Store：https://apps.apple.com/app/id6842984376 GitHub：https://github.com/chekusu/shipkey&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2130216173480689665/img/WCEGc45Jf7c72L3y.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/turingou/status/2130216217697042522</guid>
+      <pubDate>Tue, 08 Dec 2026 08:21:38 +0000</pubDate>
+    </item>
     <item>
       <title>自从开始做简单的小事之后，每天都能提交好几个 App 进到审核，而且每天通常都会有一</title>
       <link>https://x.com/turingou/status/2129912518831411247</link>
@@ -176,16 +186,6 @@
       <content:encoded>&lt;p&gt;现在 AI 写代码的速度实在是太快了。今天下午到晚上，我不得已真正地考虑全面从 GitHub 切换到全新的方案，让 Claude Code 研究了一些专门为 Agent 设计、用来做版本管理（主要是替代 PR）的 Git。结论是没有一个非常成熟的方案，大家目前有没有正在做类似的事情的？&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/turingou/status/2128819683143164341</guid>
       <pubDate>Fri, 04 Dec 2026 11:52:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>这个思路很有意思！</title>
-      <link>https://x.com/turingou/status/2128787071439651006</link>
-      <description>&lt;p&gt;这个思路很有意思！&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/tokufxug/status/2128667849308983457"&gt;@tokufxug&lt;/a&gt;&lt;/p&gt;&lt;p&gt;3D Gaussian Splatting（3DGS）を物理演算で変形！「Deformable Gaussians」&lt;br/&gt;&lt;br/&gt;🔹約68万個の3D Gaussianを約21万個のMPM粒子で駆動&lt;br/&gt;🔹Newtonの独自ソルバーで物体の変形を計算&lt;br/&gt;🔹RTX 5090搭載ノートPCで4K・60fps出力を実現&lt;br/&gt;&lt;br/&gt;開発：Scott Dempsey氏&lt;br/&gt;情報元はリプ欄。&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2128667794736910336/img/pBZAheifgBpF_n4n.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;这个思路很有意思！&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/tokufxug/status/2128667849308983457"&gt;@tokufxug&lt;/a&gt;&lt;/p&gt;&lt;p&gt;3D Gaussian Splatting（3DGS）を物理演算で変形！「Deformable Gaussians」&lt;br/&gt;&lt;br/&gt;🔹約68万個の3D Gaussianを約21万個のMPM粒子で駆動&lt;br/&gt;🔹Newtonの独自ソルバーで物体の変形を計算&lt;br/&gt;🔹RTX 5090搭載ノートPCで4K・60fps出力を実現&lt;br/&gt;&lt;br/&gt;開発：Scott Dempsey氏&lt;br/&gt;情報元はリプ欄。&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2128667794736910336/img/pBZAheifgBpF_n4n.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/turingou/status/2128787071439651006</guid>
-      <pubDate>Fri, 04 Dec 2026 09:42:43 +0000</pubDate>
     </item>
   </channel>
 </rss>
