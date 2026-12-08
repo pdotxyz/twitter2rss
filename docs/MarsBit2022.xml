@@ -6,7 +6,15 @@
     <description>Posts from x.com/MarsBit2022</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:23:25 +0000</lastBuildDate>
+    <item>
+      <title>⚡中信证券：AI密码学进展引发安全担忧 关注前沿模型监管收紧风险 中信证券研报指出，</title>
+      <link>https://x.com/MarsBit2022/status/2130095868946829761</link>
+      <description>&lt;p&gt;⚡中信证券：AI密码学进展引发安全担忧 关注前沿模型监管收紧风险&lt;br/&gt;&lt;br/&gt;中信证券研报指出，AI加速密码学攻防演进，后量子密码迁移时间窗口压缩，AI发展已开始为现行秩序带来隐患。研报认为，后续安全攻击事件增多、市场恐慌，叠加美国中期选举后分裂的政府，可能导致前沿模型监管面临持续收紧的风险，这亦符合Anthropic、OpenAI的利益诉求。模型训练节奏放缓，以及由此带来的AI算力需求风险，是需要重点关注的长尾风险。(财联社)&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;⚡中信证券：AI密码学进展引发安全担忧 关注前沿模型监管收紧风险&lt;br/&gt;&lt;br/&gt;中信证券研报指出，AI加速密码学攻防演进，后量子密码迁移时间窗口压缩，AI发展已开始为现行秩序带来隐患。研报认为，后续安全攻击事件增多、市场恐慌，叠加美国中期选举后分裂的政府，可能导致前沿模型监管面临持续收紧的风险，这亦符合Anthropic、OpenAI的利益诉求。模型训练节奏放缓，以及由此带来的AI算力需求风险，是需要重点关注的长尾风险。(财联社)&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2130095868946829761</guid>
+      <pubDate>Tue, 08 Dec 2026 00:23:25 +0000</pubDate>
+    </item>
     <item>
       <title>突发！OpenAI、Anthropic被曝叫停密码学研究，最强模型已被紧急撤回 美国政府因AI在密</title>
       <link>https://x.com/MarsBit2022/status/2130089977551962173</link>
@@ -158,14 +166,6 @@
       <content:encoded>&lt;p&gt;屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了&lt;br/&gt;&lt;br/&gt;中国开发者Misa Zhu历时8年独立开发开源项目EwokOS及KUDA框架，实现对英伟达、高通、博通GPU的底层驱动支持与CUDA API级兼容，性能超越英伟达官方TensorRT，在边缘AI设备上展现极低内存占用与高推理效率，挑战封闭AI软件生态。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261205111618030591.html?lang=zh-CN&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/MarsBit2022/status/2129425599743832463</guid>
       <pubDate>Sun, 06 Dec 2026 04:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>比特币“跌倒”，AI 和黄金“吃饱” 受美国国家安全局及科技巨头联合发布抗量子加密迁移警</title>
-      <link>https://x.com/MarsBit2022/status/2129365201879548349</link>
-      <description>&lt;p&gt;比特币“跌倒”，AI 和黄金“吃饱”&lt;br/&gt;&lt;br/&gt;受美国国家安全局及科技巨头联合发布抗量子加密迁移警告影响，比特币单日重挫约14%，创两年多新低，引发加密市场大规模抛售；资金同步转向人工智能、网络安全和黄金等板块，AI概念股与网络安全股大涨，现货黄金突破3750美元，凸显市场风险偏好从加密资产向传统避险资产与前沿科技赛道切换。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261204115535911395.html?lang=zh-CN&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;比特币“跌倒”，AI 和黄金“吃饱”&lt;br/&gt;&lt;br/&gt;受美国国家安全局及科技巨头联合发布抗量子加密迁移警告影响，比特币单日重挫约14%，创两年多新低，引发加密市场大规模抛售；资金同步转向人工智能、网络安全和黄金等板块，AI概念股与网络安全股大涨，现货黄金突破3750美元，凸显市场风险偏好从加密资产向传统避险资产与前沿科技赛道切换。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261204115535911395.html?lang=zh-CN&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2129365201879548349</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
