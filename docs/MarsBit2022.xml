@@ -6,7 +6,15 @@
     <description>Posts from x.com/MarsBit2022</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 07 Dec 2026 20:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>突发！OpenAI、Anthropic被曝叫停密码学研究，最强模型已被紧急撤回 美国政府因AI在密</title>
+      <link>https://x.com/MarsBit2022/status/2130089977551962173</link>
+      <description>&lt;p&gt;突发！OpenAI、Anthropic被曝叫停密码学研究，最强模型已被紧急撤回&lt;br/&gt;&lt;br/&gt;美国政府因AI在密码学领域取得超预期突破，紧急叫停OpenAI、Anthropic和谷歌的敏感密码学研究，并拟实施安全许可、模型能力限制及成果优先审查等新规；尽管当前现网加密未被实际破解，但AI已揭示底层数学弱点，暴露RSA等传统加密体系潜在风险，加速推动后量子加密迁移。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261207083708418543.html?lang=zh-CN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;突发！OpenAI、Anthropic被曝叫停密码学研究，最强模型已被紧急撤回&lt;br/&gt;&lt;br/&gt;美国政府因AI在密码学领域取得超预期突破，紧急叫停OpenAI、Anthropic和谷歌的敏感密码学研究，并拟实施安全许可、模型能力限制及成果优先审查等新规；尽管当前现网加密未被实际破解，但AI已揭示底层数学弱点，暴露RSA等传统加密体系潜在风险，加速推动后量子加密迁移。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261207083708418543.html?lang=zh-CN&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2130089977551962173</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>一周预告 | 美联储年末议息会议、美国11月CPI公布；以太坊第二个后量子开发网启动 本</title>
       <link>https://x.com/MarsBit2022/status/2130029580195172674</link>
@@ -158,14 +166,6 @@
       <content:encoded>&lt;p&gt;比特币“跌倒”，AI 和黄金“吃饱”&lt;br/&gt;&lt;br/&gt;受美国国家安全局及科技巨头联合发布抗量子加密迁移警告影响，比特币单日重挫约14%，创两年多新低，引发加密市场大规模抛售；资金同步转向人工智能、网络安全和黄金等板块，AI概念股与网络安全股大涨，现货黄金突破3750美元，凸显市场风险偏好从加密资产向传统避险资产与前沿科技赛道切换。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261204115535911395.html?lang=zh-CN&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/MarsBit2022/status/2129365201879548349</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>币圈崩了，大厂赢了 比特币等加密币因量子计算技术突破面临底层算法安全威胁，美国国</title>
-      <link>https://x.com/MarsBit2022/status/2129304803859980640</link>
-      <description>&lt;p&gt;币圈崩了，大厂赢了&lt;br/&gt;&lt;br/&gt;比特币等加密币因量子计算技术突破面临底层算法安全威胁，美国国家安全局发出警告，谷歌、Anthropic等科技巨头联合推动加密系统升级，币圈遭遇恐慌性抛售；文章指出技术话语权正向大厂转移，无论攻防结果如何，科技大厂将成为最终赢家。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261205114811102831.html?lang=zh-CN&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;币圈崩了，大厂赢了&lt;br/&gt;&lt;br/&gt;比特币等加密币因量子计算技术突破面临底层算法安全威胁，美国国家安全局发出警告，谷歌、Anthropic等科技巨头联合推动加密系统升级，币圈遭遇恐慌性抛售；文章指出技术话语权正向大厂转移，无论攻防结果如何，科技大厂将成为最终赢家。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261205114811102831.html?lang=zh-CN&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2129304803859980640</guid>
-      <pubDate>Sat, 05 Dec 2026 20:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
