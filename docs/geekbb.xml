@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 08 Dec 2026 07:26:09 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 15:02:48 +0000</lastBuildDate>
+    <item>
+      <title>逐渐疯狂</title>
+      <link>https://x.com/geekbb/status/2130317172908208562</link>
+      <description>&lt;p&gt;逐渐疯狂&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/camtheclarinet/status/2130188036940165432"&gt;@camtheclarinet&lt;/a&gt;&lt;/p&gt;&lt;p&gt;macOS。在 Raspberry Pi 5 上。裸机。&lt;br/&gt;&lt;br/&gt;介绍马鲁姆项目。&lt;br/&gt;&lt;br/&gt;原生 ARM64 执行、Broadcom VideoCore VII 上的硬件加速 Metal、千兆位以太网和完整的 Aqua 桌面。&lt;br/&gt;&lt;br/&gt;不是虚拟机。不是远程桌面。&lt;br/&gt;&lt;br/&gt;https://github.com/Cam396/ProjectMalum&lt;/p&gt;&lt;p&gt;macOS. On a Raspberry Pi 5. Bare metal.&lt;br/&gt;&lt;br/&gt;Introducing Project Malum.&lt;br/&gt;&lt;br/&gt;Native ARM64 execution, hardware-accelerated Metal on Broadcom VideoCore VII, Gigabit Ethernet, and a full Aqua desktop.&lt;br/&gt;&lt;br/&gt;Not a VM. Not remote desktop.&lt;br/&gt;&lt;br/&gt;https://github.com/Cam396/ProjectMalum&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY_ysh7X0AABR-C.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;逐渐疯狂&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/camtheclarinet/status/2130188036940165432"&gt;@camtheclarinet&lt;/a&gt;&lt;/p&gt;&lt;p&gt;macOS。在 Raspberry Pi 5 上。裸机。&lt;br/&gt;&lt;br/&gt;介绍马鲁姆项目。&lt;br/&gt;&lt;br/&gt;原生 ARM64 执行、Broadcom VideoCore VII 上的硬件加速 Metal、千兆位以太网和完整的 Aqua 桌面。&lt;br/&gt;&lt;br/&gt;不是虚拟机。不是远程桌面。&lt;br/&gt;&lt;br/&gt;https://github.com/Cam396/ProjectMalum&lt;/p&gt;&lt;p&gt;macOS. On a Raspberry Pi 5. Bare metal.&lt;br/&gt;&lt;br/&gt;Introducing Project Malum.&lt;br/&gt;&lt;br/&gt;Native ARM64 execution, hardware-accelerated Metal on Broadcom VideoCore VII, Gigabit Ethernet, and a full Aqua desktop.&lt;br/&gt;&lt;br/&gt;Not a VM. Not remote desktop.&lt;br/&gt;&lt;br/&gt;https://github.com/Cam396/ProjectMalum&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY_ysh7X0AABR-C.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2130317172908208562</guid>
+      <pubDate>Tue, 08 Dec 2026 15:02:48 +0000</pubDate>
+    </item>
     <item>
       <title>最近看到兄弟们让 Antigravity 把自己的项目优化了 200x，我就想能不能让 Gemini 4 Ne</title>
       <link>https://x.com/geekbb/status/2130202254959653207</link>
@@ -204,16 +214,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYyRjqTbYAAjUJP.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2129236957134045547</guid>
       <pubDate>Sat, 05 Dec 2026 15:30:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>闲来无事，让 Gemini 4 Neon 在 PVE 里开了一台 256MB 的独立 Debian LXC 跑 Tailscal</title>
-      <link>https://x.com/geekbb/status/2129121515799187802</link>
-      <description>&lt;p&gt;闲来无事，让 Gemini 4 Neon 在 PVE 里开了一台 256MB 的独立 Debian LXC 跑 Tailscale 子网路由，OpenWrt 单 IP 放行 UDP，彻底告别 FRP 打洞，这应该是全屋无公网 IP 内网穿透最优解了吧。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYwnsCwboAAaq35.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;闲来无事，让 Gemini 4 Neon 在 PVE 里开了一台 256MB 的独立 Debian LXC 跑 Tailscale 子网路由，OpenWrt 单 IP 放行 UDP，彻底告别 FRP 打洞，这应该是全屋无公网 IP 内网穿透最优解了吧。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYwnsCwboAAaq35.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2129121515799187802</guid>
-      <pubDate>Sat, 05 Dec 2026 07:51:41 +0000</pubDate>
     </item>
   </channel>
 </rss>
