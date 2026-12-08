@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 08 Dec 2026 02:46:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 03:51:00 +0000</lastBuildDate>
+    <item>
+      <title>🤡</title>
+      <link>https://x.com/geekbb/status/2130148109535608889</link>
+      <description>&lt;p&gt;🤡&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/OfficialLoganK/status/2123657759896007035"&gt;@OfficialLoganK&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@kunchenguid 12月2日我们迈出了第一步&lt;/p&gt;&lt;p&gt;@kunchenguid December 2nd we take the first step&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;🤡&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/OfficialLoganK/status/2123657759896007035"&gt;@OfficialLoganK&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@kunchenguid 12月2日我们迈出了第一步&lt;/p&gt;&lt;p&gt;@kunchenguid December 2nd we take the first step&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2130148109535608889</guid>
+      <pubDate>Tue, 08 Dec 2026 03:51:00 +0000</pubDate>
+    </item>
     <item>
       <title>Antigravity 一个查看上下文窗口的小功能，为什么在翻来覆去的宣传，这是什么壮举更新</title>
       <link>https://x.com/geekbb/status/2130131751859364304</link>
@@ -208,16 +218,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYvrbI5bAAAHi3-.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2129054246884827136</guid>
       <pubDate>Sat, 05 Dec 2026 03:24:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>评论区给我的感觉是谷歌员工在 CEO 帖子下团建</title>
-      <link>https://x.com/geekbb/status/2129028985443222008</link>
-      <description>&lt;p&gt;评论区给我的感觉是谷歌员工在 CEO 帖子下团建&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/sundarpichai/status/2129009868380279120"&gt;@sundarpichai&lt;/a&gt;&lt;/p&gt;&lt;p&gt;自两周前推出 Gemini 4 Neon 以来，势头强劲。 Neon 在我们的 API 上突破了 100T 累积代币，比我们之前的任何模型都快 50%，@Antigravity 每日活跃用户现已增长超过 60% 以上，并且还在不断增长！&lt;br/&gt;&lt;br/&gt;自推出 Gemini 4 以来，Google AI Ultra 付费用户数量增加了一倍多，Gemini 应用程序的使用率也创历史新高。很高兴你们这么多人喜欢这些模型，感谢您的反馈，还有更多反馈；）&lt;/p&gt;&lt;p&gt;Seeing amazing momentum since launching Gemini 4 Neon two weeks ago. Neon crossed 100T cumulative tokens on our APIs, 50% faster than any of our prior models, and @Antigravity daily active users are now up over 60%+ and growing!&lt;br/&gt;&lt;br/&gt;Since launching Gemini 4, Google AI Ultra paid subs have more than doubled and Gemini app usage is at all time highs. So glad so many of you are enjoying these models, thanks for the feedback, still more to come;)&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;评论区给我的感觉是谷歌员工在 CEO 帖子下团建&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/sundarpichai/status/2129009868380279120"&gt;@sundarpichai&lt;/a&gt;&lt;/p&gt;&lt;p&gt;自两周前推出 Gemini 4 Neon 以来，势头强劲。 Neon 在我们的 API 上突破了 100T 累积代币，比我们之前的任何模型都快 50%，@Antigravity 每日活跃用户现已增长超过 60% 以上，并且还在不断增长！&lt;br/&gt;&lt;br/&gt;自推出 Gemini 4 以来，Google AI Ultra 付费用户数量增加了一倍多，Gemini 应用程序的使用率也创历史新高。很高兴你们这么多人喜欢这些模型，感谢您的反馈，还有更多反馈；）&lt;/p&gt;&lt;p&gt;Seeing amazing momentum since launching Gemini 4 Neon two weeks ago. Neon crossed 100T cumulative tokens on our APIs, 50% faster than any of our prior models, and @Antigravity daily active users are now up over 60%+ and growing!&lt;br/&gt;&lt;br/&gt;Since launching Gemini 4, Google AI Ultra paid subs have more than doubled and Gemini app usage is at all time highs. So glad so many of you are enjoying these models, thanks for the feedback, still more to come;)&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2129028985443222008</guid>
-      <pubDate>Sat, 05 Dec 2026 01:44:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
