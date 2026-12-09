@@ -6,7 +6,17 @@
     <description>Posts from x.com/cperruna</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 08 Dec 2026 15:38:34 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 12:32:00 +0000</lastBuildDate>
+    <item>
+      <title>祝你好运，纽约。</title>
+      <link>https://x.com/cperruna/status/2130641610790576596</link>
+      <description>&lt;p&gt;祝你好运，纽约。&lt;/p&gt;&lt;p&gt;Good luck, NY.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZGPQKsXAAAC4VU.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;祝你好运，纽约。&lt;/p&gt;&lt;p&gt;Good luck, NY.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZGPQKsXAAAC4VU.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/cperruna/status/2130641610790576596</guid>
+      <pubDate>Wed, 09 Dec 2026 12:32:00 +0000</pubDate>
+    </item>
     <item>
       <title>上一次超级厄尔尼诺现象是 2015-16 年。除了 1 月份的暴风雪（27.1 英寸）外，新泽西</title>
       <link>https://x.com/cperruna/status/2130326177202295081</link>
