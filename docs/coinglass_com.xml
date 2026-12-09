@@ -6,7 +6,17 @@
     <description>Posts from x.com/coinglass_com</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 09 Dec 2026 11:02:09 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 16:14:31 +0000</lastBuildDate>
+    <item>
+      <title>今天+10% 我们就这么回来了</title>
+      <link>https://x.com/coinglass_com/status/2130697608696091119</link>
+      <description>&lt;p&gt;今天+10%&lt;br/&gt;&lt;br/&gt;我们就这么回来了&lt;/p&gt;&lt;p&gt;+10% Today&lt;br/&gt;&lt;br/&gt;We&amp;#x27;re so back&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZHCJ7eXcAAoW4g.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;今天+10%&lt;br/&gt;&lt;br/&gt;我们就这么回来了&lt;/p&gt;&lt;p&gt;+10% Today&lt;br/&gt;&lt;br/&gt;We&amp;#x27;re so back&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZHCJ7eXcAAoW4g.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/coinglass_com/status/2130697608696091119</guid>
+      <pubDate>Wed, 09 Dec 2026 16:14:31 +0000</pubDate>
+    </item>
     <item>
       <title>24 小时交易量排名前 10 位的 Perps 中有 4 个现在是 TradFi。</title>
       <link>https://x.com/coinglass_com/status/2130618998983160258</link>
@@ -198,16 +208,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/coinglass_com/status/2129473806532063324"&gt;@coinglass_com&lt;/a&gt;&lt;/p&gt;&lt;p&gt;短裤想在这里关闭👀&lt;br/&gt;&lt;br/&gt;但这说起来容易做起来难🤠&lt;/p&gt;&lt;p&gt;Shorts wanna close here 👀&lt;br/&gt;&lt;br/&gt;But that&amp;#x27;s easier said than done 🤠&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY1o3Q7XQAABNwZ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/coinglass_com/status/2129554867203223984</guid>
       <pubDate>Sun, 06 Dec 2026 12:33:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>9,000 万次出价，售价 38,000 美元</title>
-      <link>https://x.com/coinglass_com/status/2129501195504910399</link>
-      <description>&lt;p&gt;9,000 万次出价，售价 38,000 美元&lt;/p&gt;&lt;p&gt;90M Bids at $38K&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY2CAeRXMAArG5G.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;9,000 万次出价，售价 38,000 美元&lt;/p&gt;&lt;p&gt;90M Bids at $38K&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY2CAeRXMAArG5G.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/coinglass_com/status/2129501195504910399</guid>
-      <pubDate>Sun, 06 Dec 2026 09:00:23 +0000</pubDate>
     </item>
   </channel>
 </rss>
