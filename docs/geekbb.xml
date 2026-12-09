@@ -6,7 +6,27 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 09 Dec 2026 06:47:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 10:56:09 +0000</lastBuildDate>
+    <item>
+      <title>人生目标更新</title>
+      <link>https://x.com/geekbb/status/2130617489197547738</link>
+      <description>&lt;p&gt;人生目标更新&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZDc8nKW4AAAmAo.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;人生目标更新&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZDc8nKW4AAAmAo.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2130617489197547738</guid>
+      <pubDate>Wed, 09 Dec 2026 10:56:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>现在折腾点什么都太方便了，直接跟 Neon 讲你有什么，准备做什么，帮我实现🤣 这台打</title>
+      <link>https://x.com/geekbb/status/2130608371766341746</link>
+      <description>&lt;p&gt;现在折腾点什么都太方便了，直接跟 Neon 讲你有什么，准备做什么，帮我实现🤣&lt;br/&gt;&lt;br/&gt;这台打印机坏了很久，照着 YouTube 上的教程把它修好了，然后接上家里淘汰的旧路由器，一句话，Neon 下载固件、刷机、设置、测试一条龙服务好。&lt;br/&gt;&lt;br/&gt;什么时候能有具身机器人，修打印机都不必自己动手，全程只需对着 AI 说一句话，它就全干了。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZFvx0CbQAAzdX9.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;现在折腾点什么都太方便了，直接跟 Neon 讲你有什么，准备做什么，帮我实现🤣&lt;br/&gt;&lt;br/&gt;这台打印机坏了很久，照着 YouTube 上的教程把它修好了，然后接上家里淘汰的旧路由器，一句话，Neon 下载固件、刷机、设置、测试一条龙服务好。&lt;br/&gt;&lt;br/&gt;什么时候能有具身机器人，修打印机都不必自己动手，全程只需对着 AI 说一句话，它就全干了。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZFvx0CbQAAzdX9.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2130608371766341746</guid>
+      <pubDate>Wed, 09 Dec 2026 10:19:55 +0000</pubDate>
+    </item>
     <item>
       <title>首先提前恭喜尊贵的 Google Al Ultra 用户，我得问问 Google，如果 Google Al Pro 用</title>
       <link>https://x.com/geekbb/status/2130554789348159949</link>
@@ -192,24 +212,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY2lnz_bcAAOGMz.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2129540585598111783</guid>
       <pubDate>Sun, 06 Dec 2026 11:36:55 +0000</pubDate>
-    </item>
-    <item>
-      <title>Gemini 4 Neon 出来后我就觉得 AI 领域根本没有什么真正的护城河，谁的模型更便宜、更</title>
-      <link>https://x.com/geekbb/status/2129491295513317626</link>
-      <description>&lt;p&gt;Gemini 4 Neon 出来后我就觉得 AI 领域根本没有什么真正的护城河，谁的模型更便宜、更好用，用户就选谁。一旦 Neon 被其他模型超越，且价格更低，我会毫不犹豫地抛弃它。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Gemini 4 Neon 出来后我就觉得 AI 领域根本没有什么真正的护城河，谁的模型更便宜、更好用，用户就选谁。一旦 Neon 被其他模型超越，且价格更低，我会毫不犹豫地抛弃它。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2129491295513317626</guid>
-      <pubDate>Sun, 06 Dec 2026 08:21:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>OpenUU 这些名字取得……开源跨平台单应用窗口远程桌面，支持 macOS、Windows、iOS、And</title>
-      <link>https://x.com/geekbb/status/2129453209152540787</link>
-      <description>&lt;p&gt;OpenUU 这些名字取得……开源跨平台单应用窗口远程桌面，支持 macOS、Windows、iOS、Android 原生客户端与免安装 Web 端。&lt;br/&gt;&lt;br/&gt;像原生窗口一样独立缩放、切换和打字，告别传统远程桌面套娃窗口。&lt;br/&gt;&lt;br/&gt;https://github.com/onekb/OpenUU&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY1WFR_aIAAByrL.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;OpenUU 这些名字取得……开源跨平台单应用窗口远程桌面，支持 macOS、Windows、iOS、Android 原生客户端与免安装 Web 端。&lt;br/&gt;&lt;br/&gt;像原生窗口一样独立缩放、切换和打字，告别传统远程桌面套娃窗口。&lt;br/&gt;&lt;br/&gt;https://github.com/onekb/OpenUU&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY1WFR_aIAAByrL.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2129453209152540787</guid>
-      <pubDate>Sun, 06 Dec 2026 05:49:43 +0000</pubDate>
     </item>
   </channel>
 </rss>
