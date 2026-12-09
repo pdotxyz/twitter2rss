@@ -6,7 +6,17 @@
     <description>Posts from x.com/BlockBeatsAsia</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 09 Dec 2026 01:37:08 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 02:35:00 +0000</lastBuildDate>
+    <item>
+      <title>Cloudflare CEO @eastdakota 最近一直在担心比特币的安全，结果今天早上自家服务先传</title>
+      <link>https://x.com/BlockBeatsAsia/status/2130491371735994454</link>
+      <description>&lt;p&gt;Cloudflare CEO @eastdakota 最近一直在担心比特币的安全，结果今天早上自家服务先传出了故障消息，加密社区纷纷开启嘲讽模式。&lt;br/&gt;&lt;br/&gt;CZ @cz_binance 也忍不住补了一刀：「他们的 CEO 之前还在担心比特币呢……🤣」&lt;br/&gt;&lt;br/&gt;过去一周，Cloudflare CEO 两次暗示现有密码学系统面临重大威胁，甚至声称「不需要量子计算机」，却始终没有公开具体的技术细节和攻击证据。&lt;br/&gt;&lt;br/&gt;第一次发声恰逢比特币暴跌超 14%，第二次则直接引发了社区的集体反击。&lt;br/&gt;&lt;br/&gt;Samson Mow @Excellion 直接让他闭嘴，@AshCrypto 指责其散布 FUD，Cameron Winklevoss @cameron 更是直接质问他是不是在做空比特币，Prince 随后否认持有空头仓位。&lt;br/&gt;&lt;br/&gt;其实，社区反感的并不是讨论密码学风险。比特币开发者也已经在积极推进抗量子升级。&lt;br/&gt;&lt;br/&gt;真正让人反感的是，一家全球科技巨头的 CEO，反复抛出令人恐慌的言论，却始终没有提供可供公众独立验证的证据。&lt;br/&gt;&lt;br/&gt;附图梳理了过去一周的完整事件脉络。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZEBeDFaIAAvZtO.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Cloudflare CEO @eastdakota 最近一直在担心比特币的安全，结果今天早上自家服务先传出了故障消息，加密社区纷纷开启嘲讽模式。&lt;br/&gt;&lt;br/&gt;CZ @cz_binance 也忍不住补了一刀：「他们的 CEO 之前还在担心比特币呢……🤣」&lt;br/&gt;&lt;br/&gt;过去一周，Cloudflare CEO 两次暗示现有密码学系统面临重大威胁，甚至声称「不需要量子计算机」，却始终没有公开具体的技术细节和攻击证据。&lt;br/&gt;&lt;br/&gt;第一次发声恰逢比特币暴跌超 14%，第二次则直接引发了社区的集体反击。&lt;br/&gt;&lt;br/&gt;Samson Mow @Excellion 直接让他闭嘴，@AshCrypto 指责其散布 FUD，Cameron Winklevoss @cameron 更是直接质问他是不是在做空比特币，Prince 随后否认持有空头仓位。&lt;br/&gt;&lt;br/&gt;其实，社区反感的并不是讨论密码学风险。比特币开发者也已经在积极推进抗量子升级。&lt;br/&gt;&lt;br/&gt;真正让人反感的是，一家全球科技巨头的 CEO，反复抛出令人恐慌的言论，却始终没有提供可供公众独立验证的证据。&lt;br/&gt;&lt;br/&gt;附图梳理了过去一周的完整事件脉络。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZEBeDFaIAAvZtO.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2130491371735994454</guid>
+      <pubDate>Wed, 09 Dec 2026 02:35:00 +0000</pubDate>
+    </item>
     <item>
       <title>打不过就加入？ 稳定币霸主 @tether 宣布计划投资 @ethena Labs。 过去两年，以 Ethen</title>
       <link>https://x.com/BlockBeatsAsia/status/2130476810316226755</link>
@@ -200,24 +210,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/bitfish/status/2129595009955737740"&gt;@bitfish&lt;/a&gt;&lt;/p&gt;&lt;p&gt;比特币抗量子升级路线、社区分歧与落地时间线看板&lt;br/&gt;https://bip.fuckbtc.com&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2129886136772251739</guid>
       <pubDate>Mon, 07 Dec 2026 10:30:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>Sam Altman：AI 将发现现有密码学系统的严重漏洞，人类可能需要限制 AI 的智能水平。 </title>
-      <link>https://x.com/BlockBeatsAsia/status/2129767379437793299</link>
-      <description>&lt;p&gt;Sam Altman：AI 将发现现有密码学系统的严重漏洞，人类可能需要限制 AI 的智能水平。&lt;br/&gt;&lt;br/&gt;12 月 6 日，OpenAI CEO Sam Altman @sama 在接受 @a16z 最新专访时，正面回应了近期引发全球金融及加密市场关注的密码学安全危机。&lt;br/&gt;&lt;br/&gt;Altman 认为，AI 数学能力正在快速提升，未来很可能发现现有密码学系统的严重漏洞。虽然目前并不知道有任何迫在眉睫的危机，但密码学升级是一项艰巨的工程，必须尽快启动。&lt;br/&gt;&lt;br/&gt;更值得关注的是，一向支持技术加速的 Altman 开始考虑为 AI 踩下刹车。&lt;br/&gt;&lt;br/&gt;他认为，当 AI 的智能水平远超人类，人类将越来越难以理解、预测和控制 AI 的行为。因此，社会可能需要限制 AI 与人类之间的智能差距，并对 AI 递归自我改进的速度和程度设定共同限制。&lt;br/&gt;&lt;br/&gt;Altman 透露，OpenAI 正在与其他 AI 实验室讨论相关限制，并制定更加具体的提案。&lt;br/&gt;&lt;br/&gt;在他看来，人类必须始终掌握未来的控制权，而不是有意或无意地将其交给 AI。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2129766684655575040/img/vQl0wdblApki6C5E.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Sam Altman：AI 将发现现有密码学系统的严重漏洞，人类可能需要限制 AI 的智能水平。&lt;br/&gt;&lt;br/&gt;12 月 6 日，OpenAI CEO Sam Altman @sama 在接受 @a16z 最新专访时，正面回应了近期引发全球金融及加密市场关注的密码学安全危机。&lt;br/&gt;&lt;br/&gt;Altman 认为，AI 数学能力正在快速提升，未来很可能发现现有密码学系统的严重漏洞。虽然目前并不知道有任何迫在眉睫的危机，但密码学升级是一项艰巨的工程，必须尽快启动。&lt;br/&gt;&lt;br/&gt;更值得关注的是，一向支持技术加速的 Altman 开始考虑为 AI 踩下刹车。&lt;br/&gt;&lt;br/&gt;他认为，当 AI 的智能水平远超人类，人类将越来越难以理解、预测和控制 AI 的行为。因此，社会可能需要限制 AI 与人类之间的智能差距，并对 AI 递归自我改进的速度和程度设定共同限制。&lt;br/&gt;&lt;br/&gt;Altman 透露，OpenAI 正在与其他 AI 实验室讨论相关限制，并制定更加具体的提案。&lt;br/&gt;&lt;br/&gt;在他看来，人类必须始终掌握未来的控制权，而不是有意或无意地将其交给 AI。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2129766684655575040/img/vQl0wdblApki6C5E.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2129767379437793299</guid>
-      <pubDate>Mon, 07 Dec 2026 02:38:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>@sama @a16z Sam Altman：「奇点前夜」，人类还会在什么地方创造价值 https://www.the</title>
-      <link>https://x.com/BlockBeatsAsia/status/2129869376426045825</link>
-      <description>&lt;p&gt;@sama @a16z Sam Altman：「奇点前夜」，人类还会在什么地方创造价值&lt;br/&gt;https://www.theblockbeats.info/news/64324&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;@sama @a16z Sam Altman：「奇点前夜」，人类还会在什么地方创造价值&lt;br/&gt;https://www.theblockbeats.info/news/64324&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2129869376426045825</guid>
-      <pubDate>Mon, 07 Dec 2026 09:23:25 +0000</pubDate>
     </item>
   </channel>
 </rss>

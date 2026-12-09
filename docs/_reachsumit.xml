@@ -6,7 +6,87 @@
     <description>Posts from x.com/_reachsumit</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 07 Dec 2026 07:58:21 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 02:45:33 +0000</lastBuildDate>
+    <item>
+      <title>使用基于余弦的损失训练的两塔模型中流行度偏差的理论依据 表明使用普通 SGD 训练的简</title>
+      <link>https://x.com/_reachsumit/status/2130494027053375880</link>
+      <description>&lt;p&gt;使用基于余弦的损失训练的两塔模型中流行度偏差的理论依据&lt;br/&gt;&lt;br/&gt;表明使用普通 SGD 训练的简单 ID 嵌入项目塔可以支持点积检索中的热门项目。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.08068&lt;br/&gt;👨🏽‍💻 https://github.com/wrapper228/popularity_bias/&lt;/p&gt;&lt;p&gt;Theoretical Grounds for Popularity Bias in Two-Tower Models Trained with Cosine-Based Loss&lt;br/&gt;&lt;br/&gt;Shows that a simple ID-embedding item tower trained with plain SGD can favor popular items in dot-product retrieval.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.08068&lt;br/&gt;👨🏽‍💻 https://github.com/wrapper228/popularity_bias/&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;使用基于余弦的损失训练的两塔模型中流行度偏差的理论依据&lt;br/&gt;&lt;br/&gt;表明使用普通 SGD 训练的简单 ID 嵌入项目塔可以支持点积检索中的热门项目。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.08068&lt;br/&gt;👨🏽‍💻 https://github.com/wrapper228/popularity_bias/&lt;/p&gt;&lt;p&gt;Theoretical Grounds for Popularity Bias in Two-Tower Models Trained with Cosine-Based Loss&lt;br/&gt;&lt;br/&gt;Shows that a simple ID-embedding item tower trained with plain SGD can favor popular items in dot-product retrieval.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.08068&lt;br/&gt;👨🏽‍💻 https://github.com/wrapper228/popularity_bias/&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2130494027053375880</guid>
+      <pubDate>Wed, 09 Dec 2026 02:45:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>PAT：用于生成推荐的流行度感知标记化 引入了一种分词器训练方法，可以阻止流行的项目</title>
+      <link>https://x.com/_reachsumit/status/2130493863190294697</link>
+      <description>&lt;p&gt;PAT：用于生成推荐的流行度感知标记化&lt;br/&gt;&lt;br/&gt;引入了一种分词器训练方法，可以阻止流行的项目挤入几个语义标记中，从而减少生成推荐器中的流行度偏差，而无需额外的推理成本。&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.08742&lt;/p&gt;&lt;p&gt;PAT: Popularity-Aware Tokenization for Generative Recommendation&lt;br/&gt;&lt;br/&gt;Introduces a tokenizer training method that stops popular items from crowding into a few semantic tokens, reducing popularity bias in generative recommenders with no extra inference cost.&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.08742&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;PAT：用于生成推荐的流行度感知标记化&lt;br/&gt;&lt;br/&gt;引入了一种分词器训练方法，可以阻止流行的项目挤入几个语义标记中，从而减少生成推荐器中的流行度偏差，而无需额外的推理成本。&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.08742&lt;/p&gt;&lt;p&gt;PAT: Popularity-Aware Tokenization for Generative Recommendation&lt;br/&gt;&lt;br/&gt;Introduces a tokenizer training method that stops popular items from crowding into a few semantic tokens, reducing popularity bias in generative recommenders with no extra inference cost.&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.08742&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2130493863190294697</guid>
+      <pubDate>Wed, 09 Dec 2026 02:44:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>问两次，搜索一次：使用加权检索器增强语义查询 建议让法学硕士解释查询或概述其背后</title>
+      <link>https://x.com/_reachsumit/status/2130493715294949779</link>
+      <description>&lt;p&gt;问两次，搜索一次：使用加权检索器增强语义查询&lt;br/&gt;&lt;br/&gt;建议让法学硕士解释查询或概述其背后的事件，然后在一次加权传递中使用两个版本进行搜索，而不是运行单独的搜索。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.09303&lt;/p&gt;&lt;p&gt;Ask Twice, Search Once: Semantic Query Augmentation with a Weighted Retriever&lt;br/&gt;&lt;br/&gt;Proposes having an LLM paraphrase a query or outline the event behind it, then searching with both versions in a single weighted pass instead of running separate searches.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.09303&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;问两次，搜索一次：使用加权检索器增强语义查询&lt;br/&gt;&lt;br/&gt;建议让法学硕士解释查询或概述其背后的事件，然后在一次加权传递中使用两个版本进行搜索，而不是运行单独的搜索。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.09303&lt;/p&gt;&lt;p&gt;Ask Twice, Search Once: Semantic Query Augmentation with a Weighted Retriever&lt;br/&gt;&lt;br/&gt;Proposes having an LLM paraphrase a query or outline the event behind it, then searching with both versions in a single weighted pass instead of running separate searches.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.09303&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2130493715294949779</guid>
+      <pubDate>Wed, 09 Dec 2026 02:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>Omni2Vec：从全模态语言模型到统一嵌入 引入了一个完全开放的框架，将全模式法学硕士</title>
+      <link>https://x.com/_reachsumit/status/2130493523216724334</link>
+      <description>&lt;p&gt;Omni2Vec：从全模态语言模型到统一嵌入&lt;br/&gt;&lt;br/&gt;引入了一个完全开放的框架，将全模式法学硕士转变为一个嵌入模型，以便使用公共数据跨文本、图像、视频和音频进行检索。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.09747&lt;br/&gt;👨🏽‍💻 https://github.com/EIT-NLP/Omni2Vec&lt;/p&gt;&lt;p&gt;Omni2Vec: From Omni-Modal Language Models to Unified Embeddings&lt;br/&gt;&lt;br/&gt;Introduces a fully open framework that turns omni-modal LLMs into one embedding model for retrieval across text, images, video, and audio, using public data.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.09747&lt;br/&gt;👨🏽‍💻 https://github.com/EIT-NLP/Omni2Vec&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Omni2Vec：从全模态语言模型到统一嵌入&lt;br/&gt;&lt;br/&gt;引入了一个完全开放的框架，将全模式法学硕士转变为一个嵌入模型，以便使用公共数据跨文本、图像、视频和音频进行检索。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.09747&lt;br/&gt;👨🏽‍💻 https://github.com/EIT-NLP/Omni2Vec&lt;/p&gt;&lt;p&gt;Omni2Vec: From Omni-Modal Language Models to Unified Embeddings&lt;br/&gt;&lt;br/&gt;Introduces a fully open framework that turns omni-modal LLMs into one embedding model for retrieval across text, images, video, and audio, using public data.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.09747&lt;br/&gt;👨🏽‍💻 https://github.com/EIT-NLP/Omni2Vec&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2130493523216724334</guid>
+      <pubDate>Wed, 09 Dec 2026 02:43:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>用于双曲生成乘积检索的洛伦兹前缀蕴涵锥 美团使用双曲几何来构建用于生成产品搜索的</title>
+      <link>https://x.com/_reachsumit/status/2130492865868632506</link>
+      <description>&lt;p&gt;用于双曲生成乘积检索的洛伦兹前缀蕴涵锥&lt;br/&gt;&lt;br/&gt;美团使用双曲几何来构建用于生成产品搜索的语义项目 ID，并指导沿着树状层次结构进行解码。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.09884&lt;/p&gt;&lt;p&gt;Lorentz Prefix Entailment Cones for Hyperbolic Generative Product Retrieval&lt;br/&gt;&lt;br/&gt;Meituan uses hyperbolic geometry to build semantic item IDs for generative product search and to guide decoding along their tree hierarchy.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.09884&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;用于双曲生成乘积检索的洛伦兹前缀蕴涵锥&lt;br/&gt;&lt;br/&gt;美团使用双曲几何来构建用于生成产品搜索的语义项目 ID，并指导沿着树状层次结构进行解码。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.09884&lt;/p&gt;&lt;p&gt;Lorentz Prefix Entailment Cones for Hyperbolic Generative Product Retrieval&lt;br/&gt;&lt;br/&gt;Meituan uses hyperbolic geometry to build semantic item IDs for generative product search and to guide decoding along their tree hierarchy.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.09884&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2130492865868632506</guid>
+      <pubDate>Wed, 09 Dec 2026 02:40:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>不仅仅是一场比赛：州政府对统一排名的关注 腾讯推出了一个插件注意力模块，让排名模</title>
+      <link>https://x.com/_reachsumit/status/2130492727674777843</link>
+      <description>&lt;p&gt;不仅仅是一场比赛：州政府对统一排名的关注&lt;br/&gt;&lt;br/&gt;腾讯推出了一个插件注意力模块，让排名模型判断过去的行为在上下文中的重要性，而不仅仅是它与目标项目的匹配程度。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.10205&lt;/p&gt;&lt;p&gt;More Than a Match: State-Informed Attention for Unified Ranking&lt;br/&gt;&lt;br/&gt;Tencent introduces a plug-in attention module that lets ranking models judge how important a past behavior is in context, not just how well it matches the target item.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.10205&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;不仅仅是一场比赛：州政府对统一排名的关注&lt;br/&gt;&lt;br/&gt;腾讯推出了一个插件注意力模块，让排名模型判断过去的行为在上下文中的重要性，而不仅仅是它与目标项目的匹配程度。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.10205&lt;/p&gt;&lt;p&gt;More Than a Match: State-Informed Attention for Unified Ranking&lt;br/&gt;&lt;br/&gt;Tencent introduces a plug-in attention module that lets ranking models judge how important a past behavior is in context, not just how well it matches the target item.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.10205&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2130492727674777843</guid>
+      <pubDate>Wed, 09 Dec 2026 02:40:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>学习用于逐项推荐的语义和共同参与感知嵌入 Meta 训练多模式法学硕士来推理为什么两个</title>
+      <link>https://x.com/_reachsumit/status/2130492316708413900</link>
+      <description>&lt;p&gt;学习用于逐项推荐的语义和共同参与感知嵌入&lt;br/&gt;&lt;br/&gt;Meta 训练多模式法学硕士来推理为什么两个视频吸引相同的观看者，从而在不产生额外服务成本的情况下产生更好的项目嵌入。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.10396&lt;/p&gt;&lt;p&gt;Learning Semantic and Co-engagement Aware Embedding for Item-to-Item Recommendation&lt;br/&gt;&lt;br/&gt;Meta trains a multimodal LLM to reason about why two videos attract the same viewers, yielding better item embeddings at no extra serving cost.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.10396&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;学习用于逐项推荐的语义和共同参与感知嵌入&lt;br/&gt;&lt;br/&gt;Meta 训练多模式法学硕士来推理为什么两个视频吸引相同的观看者，从而在不产生额外服务成本的情况下产生更好的项目嵌入。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.10396&lt;/p&gt;&lt;p&gt;Learning Semantic and Co-engagement Aware Embedding for Item-to-Item Recommendation&lt;br/&gt;&lt;br/&gt;Meta trains a multimodal LLM to reason about why two videos attract the same viewers, yielding better item embeddings at no extra serving cost.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.10396&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2130492316708413900</guid>
+      <pubDate>Wed, 09 Dec 2026 02:38:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>推荐系统中非固定用户偏好在线学习的基准套件 引入的数据集和指标显示准确的评分预测</title>
+      <link>https://x.com/_reachsumit/status/2130492138559598667</link>
+      <description>&lt;p&gt;推荐系统中非固定用户偏好在线学习的基准套件&lt;br/&gt;&lt;br/&gt;引入的数据集和指标显示准确的评分预测并不能保证模型跟踪不断变化的用户品味。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.10421&lt;br/&gt;👨🏽‍💻 https://github.com/Ton-moy/nonstationary-user-preferences&lt;/p&gt;&lt;p&gt;A Benchmark Suite for Online Learning of Non-Stationary User Preferences in Recommender Systems&lt;br/&gt;&lt;br/&gt;Introduces datasets and metrics showing accurate rating prediction doesn&amp;#x27;t guarantee a model tracks changing user tastes.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.10421&lt;br/&gt;👨🏽‍💻 https://github.com/Ton-moy/nonstationary-user-preferences&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;推荐系统中非固定用户偏好在线学习的基准套件&lt;br/&gt;&lt;br/&gt;引入的数据集和指标显示准确的评分预测并不能保证模型跟踪不断变化的用户品味。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.10421&lt;br/&gt;👨🏽‍💻 https://github.com/Ton-moy/nonstationary-user-preferences&lt;/p&gt;&lt;p&gt;A Benchmark Suite for Online Learning of Non-Stationary User Preferences in Recommender Systems&lt;br/&gt;&lt;br/&gt;Introduces datasets and metrics showing accurate rating prediction doesn&amp;#x27;t guarantee a model tracks changing user tastes.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.10421&lt;br/&gt;👨🏽‍💻 https://github.com/Ton-moy/nonstationary-user-preferences&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2130492138559598667</guid>
+      <pubDate>Wed, 09 Dec 2026 02:38:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>高效且有效：通过即插即用重建后期交互进行视觉文档检索 将页面嵌入存储为稀疏代码以</title>
+      <link>https://x.com/_reachsumit/status/2130491837962137980</link>
+      <description>&lt;p&gt;高效且有效：通过即插即用重建后期交互进行视觉文档检索&lt;br/&gt;&lt;br/&gt;将页面嵌入存储为稀疏代码以进行快速候选搜索，然后仅解码入围页面以进行重新排名。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.10866&lt;br/&gt;👨🏽‍💻 https://github.com/FFFFFFUN/ReLI&lt;/p&gt;&lt;p&gt;Efficient yet Effective: Visual Document Retrieval via Plug-and-Play Reconstructive Late Interaction&lt;br/&gt;&lt;br/&gt;Stores page embeddings as sparse codes for fast candidate search, then decodes only shortlisted pages for reranking.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.10866&lt;br/&gt;👨🏽‍💻 https://github.com/FFFFFFUN/ReLI&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;高效且有效：通过即插即用重建后期交互进行视觉文档检索&lt;br/&gt;&lt;br/&gt;将页面嵌入存储为稀疏代码以进行快速候选搜索，然后仅解码入围页面以进行重新排名。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.10866&lt;br/&gt;👨🏽‍💻 https://github.com/FFFFFFUN/ReLI&lt;/p&gt;&lt;p&gt;Efficient yet Effective: Visual Document Retrieval via Plug-and-Play Reconstructive Late Interaction&lt;br/&gt;&lt;br/&gt;Stores page embeddings as sparse codes for fast candidate search, then decodes only shortlisted pages for reranking.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.10866&lt;br/&gt;👨🏽‍💻 https://github.com/FFFFFFUN/ReLI&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2130491837962137980</guid>
+      <pubDate>Wed, 09 Dec 2026 02:36:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>OmniDeBERTa：用一种跨文本、图像和语音嵌入、决策和写入的高效编码器取代模态塔 @bio</title>
+      <link>https://x.com/_reachsumit/status/2130489662540251612</link>
+      <description>&lt;p&gt;OmniDeBERTa：用一种跨文本、图像和语音嵌入、决策和写入的高效编码器取代模态塔&lt;br/&gt;&lt;br/&gt;@bioMikeee 等人。将 EmbeddingGemma-2 提炼为共享其向量空间的更快编码器。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.11176&lt;br/&gt;🤗 https://huggingface.co/collections/knowledgator/omnideberta-6b16979f305fbb0d598921eb&lt;/p&gt;&lt;p&gt;OmniDeBERTa: Replacing Modality Towers with One Efficient Encoder that Embeds, Decides and Writes Across Text, Images and Speech&lt;br/&gt;&lt;br/&gt;@bioMikeee et al. distill EmbeddingGemma-2 into faster encoders that share its vector space.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.11176&lt;br/&gt;🤗 https://huggingface.co/collections/knowledgator/omnideberta-6b16979f305fbb0d598921eb&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;OmniDeBERTa：用一种跨文本、图像和语音嵌入、决策和写入的高效编码器取代模态塔&lt;br/&gt;&lt;br/&gt;@bioMikeee 等人。将 EmbeddingGemma-2 提炼为共享其向量空间的更快编码器。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.11176&lt;br/&gt;🤗 https://huggingface.co/collections/knowledgator/omnideberta-6b16979f305fbb0d598921eb&lt;/p&gt;&lt;p&gt;OmniDeBERTa: Replacing Modality Towers with One Efficient Encoder that Embeds, Decides and Writes Across Text, Images and Speech&lt;br/&gt;&lt;br/&gt;@bioMikeee et al. distill EmbeddingGemma-2 into faster encoders that share its vector space.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.11176&lt;br/&gt;🤗 https://huggingface.co/collections/knowledgator/omnideberta-6b16979f305fbb0d598921eb&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2130489662540251612</guid>
+      <pubDate>Wed, 09 Dec 2026 02:28:12 +0000</pubDate>
+    </item>
     <item>
       <title>Loop2Vec：深度循环法学硕士作为推理检索器 通过使用循环传递作为推理步骤，将循环 LL</title>
       <link>https://x.com/_reachsumit/status/2129847969063301144</link>
@@ -88,86 +168,6 @@
       <content:encoded>&lt;p&gt;MARS：在 CPU 和 SSD 上进行细粒度过滤的多向量检索&lt;br/&gt;&lt;br/&gt;引入了用于 ColBERT 式搜索的 CPU 引擎，该引擎可以从 SSD 提供整个索引，具有更快的评分、相似的文档存储在一起以及仅根据需要读取额外的位。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04573&lt;/p&gt;&lt;p&gt;MARS: Multi-Vector Retrieval with Fine-Grained Filtering on CPUs and SSDs&lt;br/&gt;&lt;br/&gt;Introduces a CPU engine for ColBERT-style search that can serve its whole index from SSD, with faster scoring, similar docs stored together, and extra bits read only as needed.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04573&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/_reachsumit/status/2128739293900505327</guid>
       <pubDate>Fri, 04 Dec 2026 06:32:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>定向上游学习：为冻结推荐器引导辅助模型 Meta 提出了一种无需重新训练排名器即可改进</title>
-      <link>https://x.com/_reachsumit/status/2128739168264257907</link>
-      <description>&lt;p&gt;定向上游学习：为冻结推荐器引导辅助模型&lt;br/&gt;&lt;br/&gt;Meta 提出了一种无需重新训练排名器即可改进推荐器的方法，通过调整单独的辅助模型来补充它，同时保留该模型已经知道的内容。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04678&lt;/p&gt;&lt;p&gt;Directed Upstream Learning: Steering Auxiliary Models for Frozen Recommenders&lt;br/&gt;&lt;br/&gt;Meta presents a way to improve recommenders without retraining the ranker, by tuning a separate helper model to complement it while preserving what that model already knows.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04678&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;定向上游学习：为冻结推荐器引导辅助模型&lt;br/&gt;&lt;br/&gt;Meta 提出了一种无需重新训练排名器即可改进推荐器的方法，通过调整单独的辅助模型来补充它，同时保留该模型已经知道的内容。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04678&lt;/p&gt;&lt;p&gt;Directed Upstream Learning: Steering Auxiliary Models for Frozen Recommenders&lt;br/&gt;&lt;br/&gt;Meta presents a way to improve recommenders without retraining the ranker, by tuning a separate helper model to complement it while preserving what that model already knows.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04678&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2128739168264257907</guid>
-      <pubDate>Fri, 04 Dec 2026 06:32:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>超越后期融合：多模态生成推荐的相互批评和可撤销解码 快手推出了一个轻量级插件，其</title>
-      <link>https://x.com/_reachsumit/status/2128739021237243961</link>
-      <description>&lt;p&gt;超越后期融合：多模态生成推荐的相互批评和可撤销解码&lt;br/&gt;&lt;br/&gt;快手推出了一个轻量级插件，其中文本和图像预测可以相互检查，并从第一个可能的错误中重做项目 ID。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04884&lt;/p&gt;&lt;p&gt;Beyond Late Fusion: Reciprocal Critique and Revocable Decoding for Multimodal Generative Recommendation&lt;br/&gt;&lt;br/&gt;Kuaishou introduces a lightweight add-on where text and image predictions check each other and redo item IDs from the first likely mistake.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04884&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;超越后期融合：多模态生成推荐的相互批评和可撤销解码&lt;br/&gt;&lt;br/&gt;快手推出了一个轻量级插件，其中文本和图像预测可以相互检查，并从第一个可能的错误中重做项目 ID。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04884&lt;/p&gt;&lt;p&gt;Beyond Late Fusion: Reciprocal Critique and Revocable Decoding for Multimodal Generative Recommendation&lt;br/&gt;&lt;br/&gt;Kuaishou introduces a lightweight add-on where text and image predictions check each other and redo item IDs from the first likely mistake.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04884&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2128739021237243961</guid>
-      <pubDate>Fri, 04 Dec 2026 06:31:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>ColPiPNN：提升基于分区的图构建以实现可扩展的多向量检索 引入用于 ColBERT 式检索的</title>
-      <link>https://x.com/_reachsumit/status/2128382275016626618</link>
-      <description>&lt;p&gt;ColPiPNN：提升基于分区的图构建以实现可扩展的多向量检索&lt;br/&gt;&lt;br/&gt;引入用于 ColBERT 式检索的图形索引，该索引通过对相似的标记进行分组来快速构建，并使用紧凑的代码进行高效搜索。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.02602&lt;/p&gt;&lt;p&gt;ColPiPNN: Lifting Partition-Based Graph Construction for Scalable Multi-Vector Retrieval&lt;br/&gt;&lt;br/&gt;Introduce a graph index for ColBERT-style retrieval that builds quickly by grouping similar tokens and searches efficiently with compact codes.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.02602&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;ColPiPNN：提升基于分区的图构建以实现可扩展的多向量检索&lt;br/&gt;&lt;br/&gt;引入用于 ColBERT 式检索的图形索引，该索引通过对相似的标记进行分组来快速构建，并使用紧凑的代码进行高效搜索。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.02602&lt;/p&gt;&lt;p&gt;ColPiPNN: Lifting Partition-Based Graph Construction for Scalable Multi-Vector Retrieval&lt;br/&gt;&lt;br/&gt;Introduce a graph index for ColBERT-style retrieval that builds quickly by grouping similar tokens and searches efficiently with compact codes.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.02602&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2128382275016626618</guid>
-      <pubDate>Thu, 03 Dec 2026 06:54:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>Nemotron 3.5 嵌入和重新排序：开放最先进的多模式和多语言检索模型 @ybabakhin 等人</title>
-      <link>https://x.com/_reachsumit/status/2128382187808620886</link>
-      <description>&lt;p&gt;Nemotron 3.5 嵌入和重新排序：开放最先进的多模式和多语言检索模型&lt;br/&gt;&lt;br/&gt;@ybabakhin 等人。 NVIDIA 发布了重用 Nemotron 3 文本索引的 1B 和 8B 嵌入和重新排序模型。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.02850&lt;br/&gt;🤗 https://huggingface.co/collections/nvidia/nemotron-35-retriever&lt;/p&gt;&lt;p&gt;Nemotron 3.5 Embed and Rerank: Open State-of-the-Art Models for Multimodal and Multilingual Retrieval&lt;br/&gt;&lt;br/&gt;@ybabakhin et al. at NVIDIA release 1B and 8B embedding and reranking models that reuse Nemotron 3 text indexes.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.02850&lt;br/&gt;🤗 https://huggingface.co/collections/nvidia/nemotron-35-retriever&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Nemotron 3.5 嵌入和重新排序：开放最先进的多模式和多语言检索模型&lt;br/&gt;&lt;br/&gt;@ybabakhin 等人。 NVIDIA 发布了重用 Nemotron 3 文本索引的 1B 和 8B 嵌入和重新排序模型。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.02850&lt;br/&gt;🤗 https://huggingface.co/collections/nvidia/nemotron-35-retriever&lt;/p&gt;&lt;p&gt;Nemotron 3.5 Embed and Rerank: Open State-of-the-Art Models for Multimodal and Multilingual Retrieval&lt;br/&gt;&lt;br/&gt;@ybabakhin et al. at NVIDIA release 1B and 8B embedding and reranking models that reuse Nemotron 3 text indexes.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.02850&lt;br/&gt;🤗 https://huggingface.co/collections/nvidia/nemotron-35-retriever&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2128382187808620886</guid>
-      <pubDate>Thu, 03 Dec 2026 06:53:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>用于生成推荐的分层条件转换记忆 为生成推荐器添加查找内存，以便它们可以在项目内部</title>
-      <link>https://x.com/_reachsumit/status/2128381946946609354</link>
-      <description>&lt;p&gt;用于生成推荐的分层条件转换记忆&lt;br/&gt;&lt;br/&gt;为生成推荐器添加查找内存，以便它们可以在项目内部和项目之间重用重复出现的语义 ID 模式，并使用上下文来决定对它们的依赖程度。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.03251&lt;/p&gt;&lt;p&gt;Hierarchical Conditional Transition Memory for Generative Recommendation&lt;br/&gt;&lt;br/&gt;Adds lookup memory to generative recommenders so they can reuse recurring Semantic-ID patterns within and across items, using context to decide how much to rely on them.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.03251&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;用于生成推荐的分层条件转换记忆&lt;br/&gt;&lt;br/&gt;为生成推荐器添加查找内存，以便它们可以在项目内部和项目之间重用重复出现的语义 ID 模式，并使用上下文来决定对它们的依赖程度。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.03251&lt;/p&gt;&lt;p&gt;Hierarchical Conditional Transition Memory for Generative Recommendation&lt;br/&gt;&lt;br/&gt;Adds lookup memory to generative recommenders so they can reuse recurring Semantic-ID patterns within and across items, using context to decide how much to rely on them.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.03251&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2128381946946609354</guid>
-      <pubDate>Thu, 03 Dec 2026 06:52:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>通过法学硕士的强化偶然指导改进顺序推荐 使用 LLM 推断的意图使顺序推荐器更加偶然，</title>
-      <link>https://x.com/_reachsumit/status/2128381834207932448</link>
-      <description>&lt;p&gt;通过法学硕士的强化偶然指导改进顺序推荐&lt;br/&gt;&lt;br/&gt;使用 LLM 推断的意图使顺序推荐器更加偶然，在服务时无需 LLM。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.03849&lt;br/&gt;👨🏽‍💻 https://github.com/hongxicui111-eng/RESELL&lt;/p&gt;&lt;p&gt;Improving Sequential Recommendation through Reinforced Serendipitous Guidance from LLMs&lt;br/&gt;&lt;br/&gt;Uses LLM-inferred intents to make sequential recommenders more serendipitous, with no LLM at serving time.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.03849&lt;br/&gt;👨🏽‍💻 https://github.com/hongxicui111-eng/RESELL&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;通过法学硕士的强化偶然指导改进顺序推荐&lt;br/&gt;&lt;br/&gt;使用 LLM 推断的意图使顺序推荐器更加偶然，在服务时无需 LLM。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.03849&lt;br/&gt;👨🏽‍💻 https://github.com/hongxicui111-eng/RESELL&lt;/p&gt;&lt;p&gt;Improving Sequential Recommendation through Reinforced Serendipitous Guidance from LLMs&lt;br/&gt;&lt;br/&gt;Uses LLM-inferred intents to make sequential recommenders more serendipitous, with no LLM at serving time.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.03849&lt;br/&gt;👨🏽‍💻 https://github.com/hongxicui111-eng/RESELL&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2128381834207932448</guid>
-      <pubDate>Thu, 03 Dec 2026 06:52:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>FlashRetrieve：使用 GPU 加速的超快、高吞吐量稀疏检索 @马卡瓦尼等人。提出了一个 G</title>
-      <link>https://x.com/_reachsumit/status/2128381651654939062</link>
-      <description>&lt;p&gt;FlashRetrieve：使用 GPU 加速的超快、高吞吐量稀疏检索&lt;br/&gt;&lt;br/&gt;@马卡瓦尼等人。提出了一个 GPU 引擎，用于通过修剪进行精确稀疏检索，在 MS MARCO 上运行 BM25 比基线快 14 倍。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04332&lt;br/&gt;👨🏽‍💻 https://github.com/seanmacavaney/flash-retr&lt;/p&gt;&lt;p&gt;FlashRetrieve: Ultrafast and High-Throughput Sparse Retrieval using GPU Acceleration&lt;br/&gt;&lt;br/&gt;@macavaney et al. present a GPU engine for exact sparse retrieval with pruning, running BM25 on MS MARCO 14× faster than the baseline.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04332&lt;br/&gt;👨🏽‍💻 https://github.com/seanmacavaney/flash-retr&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;FlashRetrieve：使用 GPU 加速的超快、高吞吐量稀疏检索&lt;br/&gt;&lt;br/&gt;@马卡瓦尼等人。提出了一个 GPU 引擎，用于通过修剪进行精确稀疏检索，在 MS MARCO 上运行 BM25 比基线快 14 倍。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04332&lt;br/&gt;👨🏽‍💻 https://github.com/seanmacavaney/flash-retr&lt;/p&gt;&lt;p&gt;FlashRetrieve: Ultrafast and High-Throughput Sparse Retrieval using GPU Acceleration&lt;br/&gt;&lt;br/&gt;@macavaney et al. present a GPU engine for exact sparse retrieval with pruning, running BM25 on MS MARCO 14× faster than the baseline.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04332&lt;br/&gt;👨🏽‍💻 https://github.com/seanmacavaney/flash-retr&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2128381651654939062</guid>
-      <pubDate>Thu, 03 Dec 2026 06:51:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>AutoEmbed：编码代理可以训练文本嵌入模型吗？ @AdnanElAssadi 等人。提出一个基准，</title>
-      <link>https://x.com/_reachsumit/status/2128177155779817691</link>
-      <description>&lt;p&gt;AutoEmbed：编码代理可以训练文本嵌入模型吗？&lt;br/&gt;&lt;br/&gt;@AdnanElAssadi 等人。提出一个基准，编码代理在固定预算下训练嵌入模型。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.01133&lt;br/&gt;👨🏽‍💻 https://github.com/embeddings-benchmark/autoembed&lt;/p&gt;&lt;p&gt;AutoEmbed: Can Coding Agents Train Text Embedding Models?&lt;br/&gt;&lt;br/&gt;@AdnanElAssadi et al. present a benchmark where coding agents train embedding models on a fixed budget.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.01133&lt;br/&gt;👨🏽‍💻 https://github.com/embeddings-benchmark/autoembed&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;AutoEmbed：编码代理可以训练文本嵌入模型吗？&lt;br/&gt;&lt;br/&gt;@AdnanElAssadi 等人。提出一个基准，编码代理在固定预算下训练嵌入模型。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.01133&lt;br/&gt;👨🏽‍💻 https://github.com/embeddings-benchmark/autoembed&lt;/p&gt;&lt;p&gt;AutoEmbed: Can Coding Agents Train Text Embedding Models?&lt;br/&gt;&lt;br/&gt;@AdnanElAssadi et al. present a benchmark where coding agents train embedding models on a fixed budget.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.01133&lt;br/&gt;👨🏽‍💻 https://github.com/embeddings-benchmark/autoembed&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2128177155779817691</guid>
-      <pubDate>Wed, 02 Dec 2026 17:19:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>超越Pointwise：学习全球排名偏好以实现高效的LLM重新排名 美团在训练期间向逐点 LLM </title>
-      <link>https://x.com/_reachsumit/status/2128176793886818789</link>
-      <description>&lt;p&gt;超越Pointwise：学习全球排名偏好以实现高效的LLM重新排名&lt;br/&gt;&lt;br/&gt;美团在训练期间向逐点 LLM 重新排序者教授如何将查询的候选者相互比较，同时仍然在推理时对每个候选者进行独立评分。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.02056&lt;/p&gt;&lt;p&gt;Beyond Pointwise: Learning Global Ranking Preferences for Efficient LLM Reranking&lt;br/&gt;&lt;br/&gt;Meituan teaches pointwise LLM rerankers during training how a query&amp;#x27;s candidates compare with each other, while still scoring each one independently at inference.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.02056&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;超越Pointwise：学习全球排名偏好以实现高效的LLM重新排名&lt;br/&gt;&lt;br/&gt;美团在训练期间向逐点 LLM 重新排序者教授如何将查询的候选者相互比较，同时仍然在推理时对每个候选者进行独立评分。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.02056&lt;/p&gt;&lt;p&gt;Beyond Pointwise: Learning Global Ranking Preferences for Efficient LLM Reranking&lt;br/&gt;&lt;br/&gt;Meituan teaches pointwise LLM rerankers during training how a query&amp;#x27;s candidates compare with each other, while still scoring each one independently at inference.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.02056&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2128176793886818789</guid>
-      <pubDate>Wed, 02 Dec 2026 17:17:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>SiftMax：用于多向量检索的具有量化界限的渐进式 MaxSim 重排序 通过使用廉价的 1 位</title>
-      <link>https://x.com/_reachsumit/status/2128176666669355484</link>
-      <description>&lt;p&gt;SiftMax：用于多向量检索的具有量化界限的渐进式 MaxSim 重排序&lt;br/&gt;&lt;br/&gt;通过使用廉价的 1 位代码丢弃较弱的候选者并仅在重要的地方增加精度来加速多向量重新排序。&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.00706&lt;br/&gt;👨🏽‍💻https://github.com/SimoneZeng/siftmax_repo&lt;/p&gt;&lt;p&gt;SiftMax: Progressive MaxSim Reranking with Quantization Bounds for Multi-vector Retrieval&lt;br/&gt;&lt;br/&gt;Speeds up multi-vector reranking by using cheap 1-bit codes to drop weak candidates and adding precision only where it matters.&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.00706&lt;br/&gt;👨🏽‍💻https://github.com/SimoneZeng/siftmax_repo&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;SiftMax：用于多向量检索的具有量化界限的渐进式 MaxSim 重排序&lt;br/&gt;&lt;br/&gt;通过使用廉价的 1 位代码丢弃较弱的候选者并仅在重要的地方增加精度来加速多向量重新排序。&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.00706&lt;br/&gt;👨🏽‍💻https://github.com/SimoneZeng/siftmax_repo&lt;/p&gt;&lt;p&gt;SiftMax: Progressive MaxSim Reranking with Quantization Bounds for Multi-vector Retrieval&lt;br/&gt;&lt;br/&gt;Speeds up multi-vector reranking by using cheap 1-bit codes to drop weak candidates and adding precision only where it matters.&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.00706&lt;br/&gt;👨🏽‍💻https://github.com/SimoneZeng/siftmax_repo&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2128176666669355484</guid>
-      <pubDate>Wed, 02 Dec 2026 17:17:11 +0000</pubDate>
     </item>
   </channel>
 </rss>

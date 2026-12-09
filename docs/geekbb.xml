@@ -6,7 +6,23 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 09 Dec 2026 01:42:56 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 02:03:04 +0000</lastBuildDate>
+    <item>
+      <title>话说回来，翻完 Intel Arc Pro B70-32GB 上的推理优化报告，脱离 CUDA 走原生 SYCL + </title>
+      <link>https://x.com/geekbb/status/2130483334711222474</link>
+      <description>&lt;p&gt;话说回来，翻完 Intel Arc Pro B70-32GB 上的推理优化报告，脱离 CUDA 走原生 SYCL + Level Zero V2 跑 Qwen4-35B-A3B-NVFP4 完成度很高，好像有点香啊～这会不会变成我自部署大模型的起点。&lt;br/&gt;&lt;br/&gt;• 单卡日常 129 tok/s，双卡写代码/JSON 开 DFlash2 稳定 315–336 tok/s，局部改代码峰值 522 tok/s&lt;br/&gt;• 19GB 稀疏词表 mmap 进系统内存，双卡每卡只用 18.3 GiB 就能跑满 1M 原生上下文&lt;br/&gt;• 双卡 8 并发吞吐 380 tok/s，还带 27 层原生视觉/视频编码与像素哈希缓存&lt;br/&gt;&lt;br/&gt;单人用 128K 上下文一张 B70 就够了；冲 1M 上下文和团队并发再上双卡。&lt;br/&gt;&lt;br/&gt;https://github.com/CAMonett/qwengine-b70&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZD-tJMagAAkrYg.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZD-udQaEAAGknP.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZD-vhTb0AAU0yy.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZD-w1saEAA6PJM.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;话说回来，翻完 Intel Arc Pro B70-32GB 上的推理优化报告，脱离 CUDA 走原生 SYCL + Level Zero V2 跑 Qwen4-35B-A3B-NVFP4 完成度很高，好像有点香啊～这会不会变成我自部署大模型的起点。&lt;br/&gt;&lt;br/&gt;• 单卡日常 129 tok/s，双卡写代码/JSON 开 DFlash2 稳定 315–336 tok/s，局部改代码峰值 522 tok/s&lt;br/&gt;• 19GB 稀疏词表 mmap 进系统内存，双卡每卡只用 18.3 GiB 就能跑满 1M 原生上下文&lt;br/&gt;• 双卡 8 并发吞吐 380 tok/s，还带 27 层原生视觉/视频编码与像素哈希缓存&lt;br/&gt;&lt;br/&gt;单人用 128K 上下文一张 B70 就够了；冲 1M 上下文和团队并发再上双卡。&lt;br/&gt;&lt;br/&gt;https://github.com/CAMonett/qwengine-b70&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZD-tJMagAAkrYg.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZD-udQaEAAGknP.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZD-vhTb0AAU0yy.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZD-w1saEAA6PJM.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2130483334711222474</guid>
+      <pubDate>Wed, 09 Dec 2026 02:03:04 +0000</pubDate>
+    </item>
     <item>
       <title>对，Intel Arc Pro B70 有可能马上涨价变成空气卡，普通用户还是什么都买不到！</title>
       <link>https://x.com/geekbb/status/2130478270416392278</link>
@@ -194,18 +210,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/tweet_video_thumb/HY02jXhaUAA7P2U.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2129418316813054316</guid>
       <pubDate>Sun, 06 Dec 2026 03:31:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>虽然 Antigravity 有很多问题，但人类还是迷失在一次次重置当中……</title>
-      <link>https://x.com/geekbb/status/2129386239195509113</link>
-      <description>&lt;p&gt;虽然 Antigravity 有很多问题，但人类还是迷失在一次次重置当中……&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY0ZQc6aUAEoJfF.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/_mohansolo/status/2129336314948681895"&gt;@_mohansolo&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Antigravity 正在快速增长，每周活跃用户刚刚达到 500 万 🚀&lt;br/&gt;&lt;br/&gt;为大家重置双子座配额！&lt;br/&gt;&lt;br/&gt;再次感谢大家成为用户并不断提供反馈，还有更多反馈！&lt;/p&gt;&lt;p&gt;Antigravity is growing quickly, just hit 5 million weekly active users 🚀&lt;br/&gt;&lt;br/&gt;Resetting Gemini quota for everyone!&lt;br/&gt;&lt;br/&gt;Once again, thank you all for being users and keep the feedback coming, lots more to come!&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;虽然 Antigravity 有很多问题，但人类还是迷失在一次次重置当中……&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY0ZQc6aUAEoJfF.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/_mohansolo/status/2129336314948681895"&gt;@_mohansolo&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Antigravity 正在快速增长，每周活跃用户刚刚达到 500 万 🚀&lt;br/&gt;&lt;br/&gt;为大家重置双子座配额！&lt;br/&gt;&lt;br/&gt;再次感谢大家成为用户并不断提供反馈，还有更多反馈！&lt;/p&gt;&lt;p&gt;Antigravity is growing quickly, just hit 5 million weekly active users 🚀&lt;br/&gt;&lt;br/&gt;Resetting Gemini quota for everyone!&lt;br/&gt;&lt;br/&gt;Once again, thank you all for being users and keep the feedback coming, lots more to come!&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2129386239195509113</guid>
-      <pubDate>Sun, 06 Dec 2026 01:23:36 +0000</pubDate>
     </item>
   </channel>
 </rss>
