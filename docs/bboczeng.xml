@@ -6,7 +6,77 @@
     <description>Posts from x.com/bboczeng</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 09 Dec 2026 19:02:30 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 20:01:08 +0000</lastBuildDate>
+    <item>
+      <title>差生文具多，看的越多，亏的越多 这些人每天早上估计连一份报纸都看不完 但巴菲特却能</title>
+      <link>https://x.com/bboczeng/status/2130754641600409999</link>
+      <description>&lt;p&gt;差生文具多，看的越多，亏的越多&lt;br/&gt;&lt;br/&gt;这些人每天早上估计连一份报纸都看不完&lt;br/&gt;&lt;br/&gt;但巴菲特却能靠这个简单的习惯，赚十万倍&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/XiangFuTV/status/2130493226385604690"&gt;@XiangFuTV&lt;/a&gt;&lt;/p&gt;&lt;p&gt;别再只会用 Grok 分析行情了，GitHub 上已经有足够成熟的开源工具，能够让你搭建一套 24 小时自主运行的 AI 交易系统&lt;br/&gt;&lt;br/&gt;从行情监控、信号生成、策略回测，到订单执行、仓位管理和交易复盘，根本不需要从零编写代码&lt;br/&gt;&lt;br/&gt;以下 10 个开源项目，几乎覆盖了自动化量化交易系统所需的核心模块，建议收藏👇&lt;br/&gt;&lt;br/&gt;01｜TradingView Lightweight Charts — 交易可视化&lt;br/&gt;&lt;br/&gt;搭建轻量化交易面板，实时展示价格走势、技术指标及买卖点位，方便监控机器人的交易行为&lt;br/&gt;&lt;br/&gt;GitHub：https://github.com/tradingview/lightweight-charts&lt;br/&gt;&lt;br/&gt;02｜APScheduler — 自动化任务调度&lt;br/&gt;&lt;br/&gt;定时更新行情、检查账户余额、执行策略扫描和生成交易报告，无需每次手动唤醒 AI 智能体&lt;br/&gt;&lt;br/&gt;GitHub：https://github.com/agronholm/apscheduler&lt;br/&gt;&lt;br/&gt;03｜DuckDB — 交易数据存储与分析&lt;br/&gt;&lt;br/&gt;统一记录市场快照、交易信号、历史订单及成交数据，方便复盘机器人每一次建仓与退出时的市场状态&lt;br/&gt;&lt;br/&gt;GitHub：https://github.com/duckdb/duckdb&lt;br/&gt;&lt;br/&gt;04｜QuantStats — 策略绩效分析&lt;br/&gt;&lt;br/&gt;自动生成量化交易绩效报告，涵盖最大回撤、胜率、夏普比率、收益波动率及基准收益对比&lt;br/&gt;&lt;br/&gt;GitHub：https://github.com/ranaroussi/quantstats&lt;br/&gt;&lt;br/&gt;05｜skfolio — 投资组合优化&lt;br/&gt;&lt;br/&gt;优化不同资产之间的资金分配，将交易成本、换手率限制和仓位上限纳入组合优化模型&lt;br/&gt;&lt;br/&gt;GitHub：https://github.com/skfolio/skfolio&lt;br/&gt;&lt;br/&gt;06｜TA-Lib — 技术指标计算&lt;br/&gt;&lt;br/&gt;将原始行情数据转化为可量化的技术指标，支持相对强弱指数、移动平均线等数十种常用指标&lt;br/&gt;&lt;br/&gt;GitHub：https://github.com/TA-Lib/ta-lib-python&lt;br/&gt;&lt;br/&gt;07｜VectorBT — 高频策略回测&lt;br/&gt;&lt;br/&gt;利用历史行情快速测试数千种入场与退出规则，通过收益率、交易次数和最大回撤筛选具有研究价值的策略&lt;br/&gt;&lt;br/&gt;GitHub：https://github.com/polakowo/vectorbt&lt;br/&gt;&lt;br/&gt;08｜Freqtrade — 自动化交易框架&lt;br/&gt;&lt;br/&gt;覆盖加密货币策略开发、历史回测、模拟交易及实盘执行，内置仓位追踪与网页管理界面&lt;br/&gt;&lt;br/&gt;GitHub：https://github.com/freqtrade/freqtrade&lt;br/&gt;&lt;br/&gt;09｜CCXT — 交易所接口聚合&lt;br/&gt;&lt;br/&gt;通过统一接口获取多个加密货币交易所的行情、账户余额及订单数据，无需为每家交易所单独编写连接程序&lt;br/&gt;&lt;br/&gt;GitHub：https://github.com/ccxt/ccxt&lt;br/&gt;&lt;br/&gt;10｜Cryptofeed — 实时行情数据&lt;br/&gt;&lt;br/&gt;实时接收交易所的价格、成交记录和订单簿数据，让 AI 智能体及时捕捉流动性变化与市场异动&lt;br/&gt;&lt;br/&gt;GitHub：https://github.com/bmoscon/cryptofeed&lt;br/&gt;&lt;br/&gt;将这 10 个工具组合起来，就能构建一套完整的自动化交易流程：&lt;br/&gt;&lt;br/&gt;实时行情监控&lt;br/&gt;↓&lt;br/&gt;交易信号生成&lt;br/&gt;↓&lt;br/&gt;策略回测与筛选&lt;br/&gt;↓&lt;br/&gt;仓位计算与风控&lt;br/&gt;↓&lt;br/&gt;订单执行&lt;br/&gt;↓&lt;br/&gt;交易数据存储&lt;br/&gt;↓&lt;br/&gt;绩效分析与策略迭代&lt;br/&gt;&lt;br/&gt;通过 Python、API 或 MCP 将各个模块连接起来，由 Grok 负责协调和分析，底层程序负责严格执行交易指令与风控规则&lt;br/&gt;&lt;br/&gt;如果用于 Polymarket，则需要额外接入其专用行情及订单簿接口&lt;br/&gt;&lt;br/&gt;正式接入真实资金之前，有两条规则不能打破：&lt;br/&gt;→ 先完成充分的历史回测，再进行模拟交易&lt;br/&gt;→ 不要给予 AI 无限制的资金操作权限，仓位上限、最大亏损及停止交易条件必须由独立程序控制&lt;br/&gt;&lt;br/&gt;真正的交易优势，并不是让 Grok 猜对下一根 K 线，而是将行情监控、策略验证、订单执行和交易复盘整合成一套能够持续运行的系统&lt;br/&gt;&lt;br/&gt;很多人还在研究如何向 AI 提问，而另一批人已经开始研究如何让 AI 协调整个交易系统&lt;br/&gt;&lt;br/&gt;建议收藏这 10 个开源项目，它们比单纯收集所谓的交易提示词更有研究价值&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2130492295287853056/img/D_Pwn6olldTOi87H.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;差生文具多，看的越多，亏的越多&lt;br/&gt;&lt;br/&gt;这些人每天早上估计连一份报纸都看不完&lt;br/&gt;&lt;br/&gt;但巴菲特却能靠这个简单的习惯，赚十万倍&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/XiangFuTV/status/2130493226385604690"&gt;@XiangFuTV&lt;/a&gt;&lt;/p&gt;&lt;p&gt;别再只会用 Grok 分析行情了，GitHub 上已经有足够成熟的开源工具，能够让你搭建一套 24 小时自主运行的 AI 交易系统&lt;br/&gt;&lt;br/&gt;从行情监控、信号生成、策略回测，到订单执行、仓位管理和交易复盘，根本不需要从零编写代码&lt;br/&gt;&lt;br/&gt;以下 10 个开源项目，几乎覆盖了自动化量化交易系统所需的核心模块，建议收藏👇&lt;br/&gt;&lt;br/&gt;01｜TradingView Lightweight Charts — 交易可视化&lt;br/&gt;&lt;br/&gt;搭建轻量化交易面板，实时展示价格走势、技术指标及买卖点位，方便监控机器人的交易行为&lt;br/&gt;&lt;br/&gt;GitHub：https://github.com/tradingview/lightweight-charts&lt;br/&gt;&lt;br/&gt;02｜APScheduler — 自动化任务调度&lt;br/&gt;&lt;br/&gt;定时更新行情、检查账户余额、执行策略扫描和生成交易报告，无需每次手动唤醒 AI 智能体&lt;br/&gt;&lt;br/&gt;GitHub：https://github.com/agronholm/apscheduler&lt;br/&gt;&lt;br/&gt;03｜DuckDB — 交易数据存储与分析&lt;br/&gt;&lt;br/&gt;统一记录市场快照、交易信号、历史订单及成交数据，方便复盘机器人每一次建仓与退出时的市场状态&lt;br/&gt;&lt;br/&gt;GitHub：https://github.com/duckdb/duckdb&lt;br/&gt;&lt;br/&gt;04｜QuantStats — 策略绩效分析&lt;br/&gt;&lt;br/&gt;自动生成量化交易绩效报告，涵盖最大回撤、胜率、夏普比率、收益波动率及基准收益对比&lt;br/&gt;&lt;br/&gt;GitHub：https://github.com/ranaroussi/quantstats&lt;br/&gt;&lt;br/&gt;05｜skfolio — 投资组合优化&lt;br/&gt;&lt;br/&gt;优化不同资产之间的资金分配，将交易成本、换手率限制和仓位上限纳入组合优化模型&lt;br/&gt;&lt;br/&gt;GitHub：https://github.com/skfolio/skfolio&lt;br/&gt;&lt;br/&gt;06｜TA-Lib — 技术指标计算&lt;br/&gt;&lt;br/&gt;将原始行情数据转化为可量化的技术指标，支持相对强弱指数、移动平均线等数十种常用指标&lt;br/&gt;&lt;br/&gt;GitHub：https://github.com/TA-Lib/ta-lib-python&lt;br/&gt;&lt;br/&gt;07｜VectorBT — 高频策略回测&lt;br/&gt;&lt;br/&gt;利用历史行情快速测试数千种入场与退出规则，通过收益率、交易次数和最大回撤筛选具有研究价值的策略&lt;br/&gt;&lt;br/&gt;GitHub：https://github.com/polakowo/vectorbt&lt;br/&gt;&lt;br/&gt;08｜Freqtrade — 自动化交易框架&lt;br/&gt;&lt;br/&gt;覆盖加密货币策略开发、历史回测、模拟交易及实盘执行，内置仓位追踪与网页管理界面&lt;br/&gt;&lt;br/&gt;GitHub：https://github.com/freqtrade/freqtrade&lt;br/&gt;&lt;br/&gt;09｜CCXT — 交易所接口聚合&lt;br/&gt;&lt;br/&gt;通过统一接口获取多个加密货币交易所的行情、账户余额及订单数据，无需为每家交易所单独编写连接程序&lt;br/&gt;&lt;br/&gt;GitHub：https://github.com/ccxt/ccxt&lt;br/&gt;&lt;br/&gt;10｜Cryptofeed — 实时行情数据&lt;br/&gt;&lt;br/&gt;实时接收交易所的价格、成交记录和订单簿数据，让 AI 智能体及时捕捉流动性变化与市场异动&lt;br/&gt;&lt;br/&gt;GitHub：https://github.com/bmoscon/cryptofeed&lt;br/&gt;&lt;br/&gt;将这 10 个工具组合起来，就能构建一套完整的自动化交易流程：&lt;br/&gt;&lt;br/&gt;实时行情监控&lt;br/&gt;↓&lt;br/&gt;交易信号生成&lt;br/&gt;↓&lt;br/&gt;策略回测与筛选&lt;br/&gt;↓&lt;br/&gt;仓位计算与风控&lt;br/&gt;↓&lt;br/&gt;订单执行&lt;br/&gt;↓&lt;br/&gt;交易数据存储&lt;br/&gt;↓&lt;br/&gt;绩效分析与策略迭代&lt;br/&gt;&lt;br/&gt;通过 Python、API 或 MCP 将各个模块连接起来，由 Grok 负责协调和分析，底层程序负责严格执行交易指令与风控规则&lt;br/&gt;&lt;br/&gt;如果用于 Polymarket，则需要额外接入其专用行情及订单簿接口&lt;br/&gt;&lt;br/&gt;正式接入真实资金之前，有两条规则不能打破：&lt;br/&gt;→ 先完成充分的历史回测，再进行模拟交易&lt;br/&gt;→ 不要给予 AI 无限制的资金操作权限，仓位上限、最大亏损及停止交易条件必须由独立程序控制&lt;br/&gt;&lt;br/&gt;真正的交易优势，并不是让 Grok 猜对下一根 K 线，而是将行情监控、策略验证、订单执行和交易复盘整合成一套能够持续运行的系统&lt;br/&gt;&lt;br/&gt;很多人还在研究如何向 AI 提问，而另一批人已经开始研究如何让 AI 协调整个交易系统&lt;br/&gt;&lt;br/&gt;建议收藏这 10 个开源项目，它们比单纯收集所谓的交易提示词更有研究价值&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2130492295287853056/img/D_Pwn6olldTOi87H.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2130754641600409999</guid>
+      <pubDate>Wed, 09 Dec 2026 20:01:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>沃什：不想说股市无关紧要 沃什：财富增加会影响收入较高的那一半人群的消费 沃什：金</title>
+      <link>https://x.com/bboczeng/status/2130752411593850919</link>
+      <description>&lt;p&gt;沃什：不想说股市无关紧要&lt;br/&gt;&lt;br/&gt;沃什：财富增加会影响收入较高的那一半人群的消费&lt;br/&gt;&lt;br/&gt;沃什：金融状况涉及的远不止股市&lt;br/&gt;&lt;br/&gt;沃什：我不会说自己特别关注股票&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;沃什：不想说股市无关紧要&lt;br/&gt;&lt;br/&gt;沃什：财富增加会影响收入较高的那一半人群的消费&lt;br/&gt;&lt;br/&gt;沃什：金融状况涉及的远不止股市&lt;br/&gt;&lt;br/&gt;沃什：我不会说自己特别关注股票&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2130752411593850919</guid>
+      <pubDate>Wed, 09 Dec 2026 19:52:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>量化机器人上场了，和每次FOMC一样，画出delta函数的一阶导， 多空双杀，散户 do noth</title>
+      <link>https://x.com/bboczeng/status/2130752260313657796</link>
+      <description>&lt;p&gt;量化机器人上场了，和每次FOMC一样，画出delta函数的一阶导，&lt;br/&gt;&lt;br/&gt;多空双杀，散户 do nothing and win&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/bboczeng/status/2130745090650063197"&gt;@bboczeng&lt;/a&gt;&lt;/p&gt;&lt;p&gt;SPY -0.9%，纳指 -0.8%&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;量化机器人上场了，和每次FOMC一样，画出delta函数的一阶导，&lt;br/&gt;&lt;br/&gt;多空双杀，散户 do nothing and win&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/bboczeng/status/2130745090650063197"&gt;@bboczeng&lt;/a&gt;&lt;/p&gt;&lt;p&gt;SPY -0.9%，纳指 -0.8%&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2130752260313657796</guid>
+      <pubDate>Wed, 09 Dec 2026 19:51:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>今天的FOMC声明和上次相比几乎没有改动： 1）删去了"随着信息的不断积累，将有助于委</title>
+      <link>https://x.com/bboczeng/status/2130750089044103263</link>
+      <description>&lt;p&gt;今天的FOMC声明和上次相比几乎没有改动：&lt;br/&gt;&lt;br/&gt;1）删去了&amp;quot;随着信息的不断积累，将有助于委员会判断适当的政策立场，以确保……&amp;quot;这段文字，&lt;br/&gt;&lt;br/&gt;2）替换为&amp;quot;今天的政策行动将有助于推动通胀及时回落至委员会2%的目标&amp;quot;。&lt;br/&gt;&lt;br/&gt;由此可见，Warsh已经积累了足够信息，他是铁了心要把通胀搞回2%了&lt;br/&gt;&lt;br/&gt;加息周期已经启动，2027，美联储将打响抗击加息的攻坚战！&lt;br/&gt;&lt;br/&gt;你觉得那还会是个牛市吗？&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;今天的FOMC声明和上次相比几乎没有改动：&lt;br/&gt;&lt;br/&gt;1）删去了&amp;quot;随着信息的不断积累，将有助于委员会判断适当的政策立场，以确保……&amp;quot;这段文字，&lt;br/&gt;&lt;br/&gt;2）替换为&amp;quot;今天的政策行动将有助于推动通胀及时回落至委员会2%的目标&amp;quot;。&lt;br/&gt;&lt;br/&gt;由此可见，Warsh已经积累了足够信息，他是铁了心要把通胀搞回2%了&lt;br/&gt;&lt;br/&gt;加息周期已经启动，2027，美联储将打响抗击加息的攻坚战！&lt;br/&gt;&lt;br/&gt;你觉得那还会是个牛市吗？&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2130750089044103263</guid>
+      <pubDate>Wed, 09 Dec 2026 19:43:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>美联储目前预计2027年还将再加息两次（共50个基点），将利率推高至4.50%-4.75%，为202</title>
+      <link>https://x.com/bboczeng/status/2130748214731239743</link>
+      <description>&lt;p&gt;美联储目前预计2027年还将再加息两次（共50个基点），将利率推高至4.50%-4.75%，为2024年12月以来的最高水平。&lt;br/&gt;&lt;br/&gt;18位美联储官员中有17位预计至少加息两次，只有1位预计会降息。&lt;br/&gt;&lt;br/&gt;Kalshi（预测市场平台）的交易者目前认为，1月再次加息的概率为70%。&lt;br/&gt;&lt;br/&gt;So Much For “鸽派加息”&lt;br/&gt;&lt;br/&gt;恭喜大家；让我们一起等2027大熊市&lt;br/&gt;&lt;br/&gt;😅😅😅😅&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;美联储目前预计2027年还将再加息两次（共50个基点），将利率推高至4.50%-4.75%，为2024年12月以来的最高水平。&lt;br/&gt;&lt;br/&gt;18位美联储官员中有17位预计至少加息两次，只有1位预计会降息。&lt;br/&gt;&lt;br/&gt;Kalshi（预测市场平台）的交易者目前认为，1月再次加息的概率为70%。&lt;br/&gt;&lt;br/&gt;So Much For “鸽派加息”&lt;br/&gt;&lt;br/&gt;恭喜大家；让我们一起等2027大熊市&lt;br/&gt;&lt;br/&gt;😅😅😅😅&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2130748214731239743</guid>
+      <pubDate>Wed, 09 Dec 2026 19:35:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>我看，推特上这群多头想牛市真的想疯了，以至于每一次加息都被叫成“鸽派加息” 神他妈“</title>
+      <link>https://x.com/bboczeng/status/2130723891849155027</link>
+      <description>&lt;p&gt;我看，推特上这群多头想牛市真的想疯了，以至于每一次加息都被叫成“鸽派加息”&lt;br/&gt;&lt;br/&gt;神他妈“鸽派加息”&lt;br/&gt;&lt;br/&gt;你们不如直接改叫“丧事喜办”得了&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;我看，推特上这群多头想牛市真的想疯了，以至于每一次加息都被叫成“鸽派加息”&lt;br/&gt;&lt;br/&gt;神他妈“鸽派加息”&lt;br/&gt;&lt;br/&gt;你们不如直接改叫“丧事喜办”得了&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2130723891849155027</guid>
+      <pubDate>Wed, 09 Dec 2026 17:58:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>今天的结果，还算是鸽派吗？</title>
+      <link>https://x.com/bboczeng/status/2130747476001079709</link>
+      <description>&lt;p&gt;今天的结果，还算是鸽派吗？&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;今天的结果，还算是鸽派吗？&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2130747476001079709</guid>
+      <pubDate>Wed, 09 Dec 2026 19:32:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>SPY -0.9%，纳指 -0.8%</title>
+      <link>https://x.com/bboczeng/status/2130745090650063197</link>
+      <description>&lt;p&gt;SPY -0.9%，纳指 -0.8%&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/bboczeng/status/2130739884075937925"&gt;@bboczeng&lt;/a&gt;&lt;/p&gt;&lt;p&gt;美联储正式宣布加息25个基点，为今年来第二次&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;SPY -0.9%，纳指 -0.8%&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/bboczeng/status/2130739884075937925"&gt;@bboczeng&lt;/a&gt;&lt;/p&gt;&lt;p&gt;美联储正式宣布加息25个基点，为今年来第二次&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2130745090650063197</guid>
+      <pubDate>Wed, 09 Dec 2026 19:23:11 +0000</pubDate>
+    </item>
     <item>
       <title>美联储正式宣布加息25个基点，为今年来第二次</title>
       <link>https://x.com/bboczeng/status/2130739884075937925</link>
@@ -24,14 +94,6 @@
       <pubDate>Tue, 08 Dec 2026 19:56:47 +0000</pubDate>
     </item>
     <item>
-      <title>我看，推特上这群多头想牛市真的想疯了，以至于每一次加息都被叫成“鸽派加息” 神他妈“</title>
-      <link>https://x.com/bboczeng/status/2130723891849155027</link>
-      <description>&lt;p&gt;我看，推特上这群多头想牛市真的想疯了，以至于每一次加息都被叫成“鸽派加息”&lt;br/&gt;&lt;br/&gt;神他妈“鸽派加息”&lt;br/&gt;&lt;br/&gt;你们不如直接改叫“丧事喜办”得了&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;我看，推特上这群多头想牛市真的想疯了，以至于每一次加息都被叫成“鸽派加息”&lt;br/&gt;&lt;br/&gt;神他妈“鸽派加息”&lt;br/&gt;&lt;br/&gt;你们不如直接改叫“丧事喜办”得了&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2130723891849155027</guid>
-      <pubDate>Wed, 09 Dec 2026 17:58:57 +0000</pubDate>
-    </item>
-    <item>
       <title>好办法，可惜我当时没办法去北京 😭😭😭</title>
       <link>https://x.com/bboczeng/status/2130720553531331064</link>
       <description>&lt;p&gt;好办法，可惜我当时没办法去北京&lt;br/&gt;&lt;br/&gt;😭😭😭&lt;/p&gt;
@@ -40,54 +102,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/taihejingg/status/2130535632636158282"&gt;@taihejingg&lt;/a&gt;&lt;/p&gt;&lt;p&gt;被诬告强奸最好的解决办法！！！&lt;br/&gt;&lt;br/&gt;对于普通人而言，最好的的办法是润到北京，然后找个零工，外卖，保安什么的维持生活。&lt;br/&gt;&lt;br/&gt;核心思路是无限增加对方成本，只要你在北京，对方不敢轻易跨省抓捕，被挂网逃，就在当地派出所自首，跨省接逃的费用也不低。打电话就说马上回去，态度要诚恳，就这样一直拖下去。&lt;br/&gt;&lt;br/&gt;大多数人巫女的目的就是敲诈，千万不要花钱和解，刑事案件花钱不合法，依然可以告你。大多数被判案的，都是老老实实听到传唤就去了。送上门的KPI,立案直接送检察院，众所周知，检察院有罪率100%。&lt;br/&gt;&lt;br/&gt;只要不给口供，不承认事实，证据不足，流程跑不下来的。&lt;br/&gt;&lt;br/&gt;君子不立于危墙，最好的办法就是远离陌生女人，哪怕有需求，去香港，去新加坡这些合法的地区，都是持证上岗，安全而且价格也不贵。&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/bboczeng/status/2130720553531331064</guid>
       <pubDate>Wed, 09 Dec 2026 17:45:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>RT: @rosesgardeners 我觉得如果真的需要这笔钱，花多少就用多少，剩下的捐给纽约市政府，</title>
-      <link>https://x.com/bboczeng/status/2130699041344536944</link>
-      <description>&lt;p&gt;@rosesgardeners 我觉得如果真的需要这笔钱，花多少就用多少，剩下的捐给纽约市政府，降低自己的欲望，阻止自己一夜暴富，这是最好的选择&lt;br/&gt;&lt;br/&gt;如果贪了，就我对这群人家庭情况和个人素质的了解，分遗产的时候估计还要死不止1个人&lt;br/&gt;&lt;br/&gt;这其实必然是个悲剧。&lt;br/&gt;&lt;br/&gt;具体可以参考中了彩票的人&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;@rosesgardeners 我觉得如果真的需要这笔钱，花多少就用多少，剩下的捐给纽约市政府，降低自己的欲望，阻止自己一夜暴富，这是最好的选择&lt;br/&gt;&lt;br/&gt;如果贪了，就我对这群人家庭情况和个人素质的了解，分遗产的时候估计还要死不止1个人&lt;br/&gt;&lt;br/&gt;这其实必然是个悲剧。&lt;br/&gt;&lt;br/&gt;具体可以参考中了彩票的人&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2130699041344536944</guid>
-      <pubDate>Wed, 09 Dec 2026 16:20:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>钱多钱少当然不重要，如果因为袭击案件，粱杰财及其家人花了2000万美金，那我觉得可以</title>
-      <link>https://x.com/bboczeng/status/2130713914866532501</link>
-      <description>&lt;p&gt;钱多钱少当然不重要，如果因为袭击案件，粱杰财及其家人花了2000万美金，那我觉得可以捐2000万&lt;br/&gt;&lt;br/&gt;问题是，当募捐变成敛财，性质就变了&lt;br/&gt;&lt;br/&gt;如果家属根本不需要这么多钱，这些钱的意义是什么？&lt;br/&gt;&lt;br/&gt;让他们中彩票一样一夜暴富，成为人上人吗？&lt;br/&gt;&lt;br/&gt;这就是捐助的目的？&lt;br/&gt;&lt;br/&gt;你真的让我大开眼界&lt;br/&gt;&lt;br/&gt;社会公益行为的基础，就要保证公平性，不能创造新的不公平&lt;br/&gt;&lt;br/&gt;这也是全社会的共同价值所在&lt;br/&gt;&lt;br/&gt;如果他家一条人命价值1000万，其他人怎么办？&lt;br/&gt;&lt;br/&gt;我倒是无所谓了&lt;br/&gt;&lt;br/&gt;但纽约过去死过的所有华人家属是不是都要上街造反，开始抢劫？&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Ghayylxvl/status/2130648343378587694"&gt;@Ghayylxvl&lt;/a&gt;&lt;/p&gt;&lt;p&gt;钱多钱少真的重要么，重要的不应该大家都参与进来，贡献一份我在意的声音吗&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZGVXqrakAAmDwQ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;钱多钱少当然不重要，如果因为袭击案件，粱杰财及其家人花了2000万美金，那我觉得可以捐2000万&lt;br/&gt;&lt;br/&gt;问题是，当募捐变成敛财，性质就变了&lt;br/&gt;&lt;br/&gt;如果家属根本不需要这么多钱，这些钱的意义是什么？&lt;br/&gt;&lt;br/&gt;让他们中彩票一样一夜暴富，成为人上人吗？&lt;br/&gt;&lt;br/&gt;这就是捐助的目的？&lt;br/&gt;&lt;br/&gt;你真的让我大开眼界&lt;br/&gt;&lt;br/&gt;社会公益行为的基础，就要保证公平性，不能创造新的不公平&lt;br/&gt;&lt;br/&gt;这也是全社会的共同价值所在&lt;br/&gt;&lt;br/&gt;如果他家一条人命价值1000万，其他人怎么办？&lt;br/&gt;&lt;br/&gt;我倒是无所谓了&lt;br/&gt;&lt;br/&gt;但纽约过去死过的所有华人家属是不是都要上街造反，开始抢劫？&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Ghayylxvl/status/2130648343378587694"&gt;@Ghayylxvl&lt;/a&gt;&lt;/p&gt;&lt;p&gt;钱多钱少真的重要么，重要的不应该大家都参与进来，贡献一份我在意的声音吗&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZGVXqrakAAmDwQ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2130713914866532501</guid>
-      <pubDate>Wed, 09 Dec 2026 17:19:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>比梁杰财惨的华人数不胜数，这位母亲养3个孩子，身中77刀，他的亲属估计每天以泪洗面</title>
-      <link>https://x.com/bboczeng/status/2130711237784916323</link>
-      <description>&lt;p&gt;比梁杰财惨的华人数不胜数，这位母亲养3个孩子，身中77刀，他的亲属估计每天以泪洗面，都没说什么，&lt;br/&gt;&lt;br/&gt;咱们吴吉明倒好，天天在网上接受采访，到处哭，甚至还去国内哭&lt;br/&gt;&lt;br/&gt;生离死别本就是人间常态，谁家这辈子还没死几个亲人，出几个意外？&lt;br/&gt;&lt;br/&gt;我怎么感觉吴吉明认为全世界都欠他似的？&lt;br/&gt;&lt;br/&gt;还什么“我家的梁杰才没了，你家的梁杰才还有”&lt;br/&gt;&lt;br/&gt;有你妈的逼呢？&lt;br/&gt;&lt;br/&gt;拿到一千万美金善款还不满足&lt;br/&gt;&lt;br/&gt;他如果不是有点精神疾病，就是个巨婴&lt;br/&gt;&lt;br/&gt;甚至他们全家都是巨婴&lt;br/&gt;&lt;br/&gt;吴吉明这种人迟早出事，但我也不想关注他了&lt;br/&gt;&lt;br/&gt;世界上坏人、傻子、笨蛋、变态太多，可惜他们100年后都得死&lt;br/&gt;&lt;br/&gt;这就是这个地球，唯一公平的地方&lt;br/&gt;&lt;br/&gt;天降横福还不懂得珍惜，这种人自会有天收&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/whyyoutouzhele/status/2130683890444497298"&gt;@whyyoutouzhele&lt;/a&gt;&lt;/p&gt;&lt;p&gt;广西母亲在纽约打工养三个孩子，身中约77刀遇害，12岁儿子以为妈妈只是手机坏了&lt;br/&gt;&lt;br/&gt;12月8日，据纽约《世界日报》报道，华人厨师梁杰财遇害案引发关注后，有华人也开始转发另一位遇害者黄少玲的募款信息。&lt;br/&gt;39岁的黄少玲来自广西，生前在纽约法拉盛做按摩，几乎每天都和留在老家的儿子打视频电话。家人告诉孩子妈妈去世了，他不肯相信，坚持说一定是妈妈的手机坏了。&lt;br/&gt;&lt;br/&gt;据为家属募款的工人组织“红莺歌”介绍，黄少玲是全家唯一挣钱的人。她的弟弟曾被贩运到缅甸，后来因涉嫌网络诈骗被起诉，目前仍在押。弟弟两个孩子的母亲离开后，黄少玲靠在纽约做按摩的收入，养着自己的儿子和弟弟的两个孩子，还要赡养母亲、接济狱中的弟弟。&lt;br/&gt;&lt;br/&gt;11月6日下午，黄少玲独自在按摩店工作。纽约皇后区检方指控，54岁的布洛迪旺进店后对她实施性侵、抢走财物，并刺了她约77刀。12月4日，他被大陪审团以一级谋杀、一级性虐待和一级抢劫等罪名起诉。&lt;br/&gt;&lt;br/&gt;在黄少玲的追思会上，一名工友说起她留在广西的孩子：“他是我们所有人的儿子。”&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZErdHFaMAAXaTJ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZErfmmaUAAezjh.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZEriEUbwAAd6b2.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZErkFHaoAAOA7x.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;比梁杰财惨的华人数不胜数，这位母亲养3个孩子，身中77刀，他的亲属估计每天以泪洗面，都没说什么，&lt;br/&gt;&lt;br/&gt;咱们吴吉明倒好，天天在网上接受采访，到处哭，甚至还去国内哭&lt;br/&gt;&lt;br/&gt;生离死别本就是人间常态，谁家这辈子还没死几个亲人，出几个意外？&lt;br/&gt;&lt;br/&gt;我怎么感觉吴吉明认为全世界都欠他似的？&lt;br/&gt;&lt;br/&gt;还什么“我家的梁杰才没了，你家的梁杰才还有”&lt;br/&gt;&lt;br/&gt;有你妈的逼呢？&lt;br/&gt;&lt;br/&gt;拿到一千万美金善款还不满足&lt;br/&gt;&lt;br/&gt;他如果不是有点精神疾病，就是个巨婴&lt;br/&gt;&lt;br/&gt;甚至他们全家都是巨婴&lt;br/&gt;&lt;br/&gt;吴吉明这种人迟早出事，但我也不想关注他了&lt;br/&gt;&lt;br/&gt;世界上坏人、傻子、笨蛋、变态太多，可惜他们100年后都得死&lt;br/&gt;&lt;br/&gt;这就是这个地球，唯一公平的地方&lt;br/&gt;&lt;br/&gt;天降横福还不懂得珍惜，这种人自会有天收&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/whyyoutouzhele/status/2130683890444497298"&gt;@whyyoutouzhele&lt;/a&gt;&lt;/p&gt;&lt;p&gt;广西母亲在纽约打工养三个孩子，身中约77刀遇害，12岁儿子以为妈妈只是手机坏了&lt;br/&gt;&lt;br/&gt;12月8日，据纽约《世界日报》报道，华人厨师梁杰财遇害案引发关注后，有华人也开始转发另一位遇害者黄少玲的募款信息。&lt;br/&gt;39岁的黄少玲来自广西，生前在纽约法拉盛做按摩，几乎每天都和留在老家的儿子打视频电话。家人告诉孩子妈妈去世了，他不肯相信，坚持说一定是妈妈的手机坏了。&lt;br/&gt;&lt;br/&gt;据为家属募款的工人组织“红莺歌”介绍，黄少玲是全家唯一挣钱的人。她的弟弟曾被贩运到缅甸，后来因涉嫌网络诈骗被起诉，目前仍在押。弟弟两个孩子的母亲离开后，黄少玲靠在纽约做按摩的收入，养着自己的儿子和弟弟的两个孩子，还要赡养母亲、接济狱中的弟弟。&lt;br/&gt;&lt;br/&gt;11月6日下午，黄少玲独自在按摩店工作。纽约皇后区检方指控，54岁的布洛迪旺进店后对她实施性侵、抢走财物，并刺了她约77刀。12月4日，他被大陪审团以一级谋杀、一级性虐待和一级抢劫等罪名起诉。&lt;br/&gt;&lt;br/&gt;在黄少玲的追思会上，一名工友说起她留在广西的孩子：“他是我们所有人的儿子。”&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZErdHFaMAAXaTJ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZErfmmaUAAezjh.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZEriEUbwAAd6b2.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZErkFHaoAAOA7x.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2130711237784916323</guid>
-      <pubDate>Wed, 09 Dec 2026 17:08:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>喊你妈呢， 他的意思是，全世界15亿中国人，唯独他一人有过失去亲人之痛，其他人家里</title>
-      <link>https://x.com/bboczeng/status/2130707509489135672</link>
-      <description>&lt;p&gt;喊你妈呢，&lt;br/&gt;&lt;br/&gt;他的意思是，全世界15亿中国人，唯独他一人有过失去亲人之痛，其他人家里没有出过一点事，而且不论意外还是被害，从没死过一个人是吧？&lt;br/&gt;&lt;br/&gt;这种自以为是，大搞特殊化的煽情&lt;br/&gt;&lt;br/&gt;真的令人恶心&lt;br/&gt;&lt;br/&gt;毛泽东死的时候都没见你这么哭过&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/yimingtalks/status/2130597413979394318"&gt;@yimingtalks&lt;/a&gt;&lt;/p&gt;&lt;p&gt;被梁杰财表弟吴继明的长文看哭了！&lt;br/&gt;&lt;br/&gt;面对那么多媒体采访，&lt;br/&gt;他一直忍着眼泪，&lt;br/&gt;直到听到朋友写给表哥的歌，&lt;br/&gt;才终于崩溃大哭。&lt;br/&gt;&lt;br/&gt;事发当天，&lt;br/&gt;两个人还在计划明年换一辆大餐车，&lt;br/&gt;想着一起做大生意。&lt;br/&gt;&lt;br/&gt;到了ICU，&lt;br/&gt;二舅拿着苹果橙子求护士多照顾他一点，&lt;br/&gt;&lt;br/&gt;表弟求医生用药让他醒几十秒道个别，可惜.....&lt;br/&gt;&lt;br/&gt;一个苹果&lt;br/&gt;一次道别&lt;br/&gt;一个还没实现的餐车梦想。&lt;br/&gt;&lt;br/&gt;可惜，连这么小的愿望都没能实现。&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZFmXKhb0AAxLKW.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZFmXKeasAA3xN9.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZFmXKia4AAeUOE.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZFmXKmaoAAANCW.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZFmXKfa8AAGcbQ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZFmXK4a0AAzNUS.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZFm2embsAA10Jv.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;喊你妈呢，&lt;br/&gt;&lt;br/&gt;他的意思是，全世界15亿中国人，唯独他一人有过失去亲人之痛，其他人家里没有出过一点事，而且不论意外还是被害，从没死过一个人是吧？&lt;br/&gt;&lt;br/&gt;这种自以为是，大搞特殊化的煽情&lt;br/&gt;&lt;br/&gt;真的令人恶心&lt;br/&gt;&lt;br/&gt;毛泽东死的时候都没见你这么哭过&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/yimingtalks/status/2130597413979394318"&gt;@yimingtalks&lt;/a&gt;&lt;/p&gt;&lt;p&gt;被梁杰财表弟吴继明的长文看哭了！&lt;br/&gt;&lt;br/&gt;面对那么多媒体采访，&lt;br/&gt;他一直忍着眼泪，&lt;br/&gt;直到听到朋友写给表哥的歌，&lt;br/&gt;才终于崩溃大哭。&lt;br/&gt;&lt;br/&gt;事发当天，&lt;br/&gt;两个人还在计划明年换一辆大餐车，&lt;br/&gt;想着一起做大生意。&lt;br/&gt;&lt;br/&gt;到了ICU，&lt;br/&gt;二舅拿着苹果橙子求护士多照顾他一点，&lt;br/&gt;&lt;br/&gt;表弟求医生用药让他醒几十秒道个别，可惜.....&lt;br/&gt;&lt;br/&gt;一个苹果&lt;br/&gt;一次道别&lt;br/&gt;一个还没实现的餐车梦想。&lt;br/&gt;&lt;br/&gt;可惜，连这么小的愿望都没能实现。&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZFmXKhb0AAxLKW.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZFmXKeasAA3xN9.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZFmXKia4AAeUOE.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZFmXKmaoAAANCW.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZFmXKfa8AAGcbQ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZFmXK4a0AAzNUS.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZFm2embsAA10Jv.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2130707509489135672</guid>
-      <pubDate>Wed, 09 Dec 2026 16:53:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>平台当然设限，因为款项必须要符合捐款目的。 否则大家都可以去gofundme上炒作、煽情</title>
-      <link>https://x.com/bboczeng/status/2130706890212729180</link>
-      <description>&lt;p&gt;平台当然设限，因为款项必须要符合捐款目的。&lt;br/&gt;&lt;br/&gt;否则大家都可以去gofundme上炒作、煽情、诈骗了&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/FengGU9/status/2130378652357722211"&gt;@FengGU9&lt;/a&gt;&lt;/p&gt;&lt;p&gt;除了“捐款不宜太多”这条，其他都同意。只要平台不设限并且合乎美国法律，我觉得多多益善。用一条生命换三代人包括他表弟未来的舒适生活，两千万美元甚至更多也不过分。王局还是别操这个心，把官司打赢比啥都强。&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;平台当然设限，因为款项必须要符合捐款目的。&lt;br/&gt;&lt;br/&gt;否则大家都可以去gofundme上炒作、煽情、诈骗了&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/FengGU9/status/2130378652357722211"&gt;@FengGU9&lt;/a&gt;&lt;/p&gt;&lt;p&gt;除了“捐款不宜太多”这条，其他都同意。只要平台不设限并且合乎美国法律，我觉得多多益善。用一条生命换三代人包括他表弟未来的舒适生活，两千万美元甚至更多也不过分。王局还是别操这个心，把官司打赢比啥都强。&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2130706890212729180</guid>
-      <pubDate>Wed, 09 Dec 2026 16:51:23 +0000</pubDate>
     </item>
   </channel>
 </rss>
