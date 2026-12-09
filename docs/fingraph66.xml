@@ -6,7 +6,17 @@
     <description>Posts from x.com/fingraph66</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 08 Dec 2026 23:20:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:20:00 +0000</lastBuildDate>
+    <item>
+      <title>Media post</title>
+      <link>https://x.com/fingraph66/status/2130457397454143529</link>
+      <description>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZBQxNVboAAFpRd.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZBQxNVboAAFpRd.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fingraph66/status/2130457397454143529</guid>
+      <pubDate>Wed, 09 Dec 2026 00:20:00 +0000</pubDate>
+    </item>
     <item>
       <title>每天仅1元，解锁高质量图文资讯与深度研报大礼包。 加入知识星球《财经图集》1年会员</title>
       <link>https://x.com/fingraph66/status/2130442298324287689</link>
@@ -202,16 +212,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY-yejUagAAQ2be.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fingraph66/status/2130192653086298375</guid>
       <pubDate>Tue, 08 Dec 2026 06:48:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>基于标普500成分股财报电话会的文本追踪显示，截至2026年三季度，企业管理层已连续四</title>
-      <link>https://x.com/fingraph66/status/2130176546992173257</link>
-      <description>&lt;p&gt;基于标普500成分股财报电话会的文本追踪显示，截至2026年三季度，企业管理层已连续四个季度反馈芯片短缺带来净负面冲击。过去一年标普500财报中提及“芯片短缺”的频次激增83%，AI基础设施建设对晶圆与先进封装产能的虹吸效应，导致传统存储与通用芯片供应趋紧、价格攀升；彭博预计2027年标准DRAM价格将上涨40%，仍将持续挤压汽车、消费电子及硬件制造商利润率。&lt;br/&gt;来源：Bloomberg&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY-xYAnaQAALw0G.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;基于标普500成分股财报电话会的文本追踪显示，截至2026年三季度，企业管理层已连续四个季度反馈芯片短缺带来净负面冲击。过去一年标普500财报中提及“芯片短缺”的频次激增83%，AI基础设施建设对晶圆与先进封装产能的虹吸效应，导致传统存储与通用芯片供应趋紧、价格攀升；彭博预计2027年标准DRAM价格将上涨40%，仍将持续挤压汽车、消费电子及硬件制造商利润率。&lt;br/&gt;来源：Bloomberg&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY-xYAnaQAALw0G.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fingraph66/status/2130176546992173257</guid>
-      <pubDate>Tue, 08 Dec 2026 05:44:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

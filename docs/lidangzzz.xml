@@ -6,7 +6,31 @@
     <description>Posts from x.com/lidangzzz</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 08 Dec 2026 23:58:12 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:55:14 +0000</lastBuildDate>
+    <item>
+      <title>来，你们说说你们日常是怎么工作的。 A. Agent跑在本地，所有环境在本地，只有LLM API</title>
+      <link>https://x.com/lidangzzz/status/2130466264560865579</link>
+      <description>&lt;p&gt;来，你们说说你们日常是怎么工作的。&lt;br/&gt;&lt;br/&gt;A. Agent跑在本地，所有环境在本地，只有LLM API是买的；&lt;br/&gt;B. 本地Agent跑在本地，环境用买的agent sandbox，LLM API也是掏钱买的；&lt;br/&gt;C. 一切云端化，本地只开个浏览器，agent、sandbox、LLM全都跑在服务器上；&lt;br/&gt;D. 一切本地化，本地Agent，本地环境，本地推理LLM。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;来，你们说说你们日常是怎么工作的。&lt;br/&gt;&lt;br/&gt;A. Agent跑在本地，所有环境在本地，只有LLM API是买的；&lt;br/&gt;B. 本地Agent跑在本地，环境用买的agent sandbox，LLM API也是掏钱买的；&lt;br/&gt;C. 一切云端化，本地只开个浏览器，agent、sandbox、LLM全都跑在服务器上；&lt;br/&gt;D. 一切本地化，本地Agent，本地环境，本地推理LLM。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2130466264560865579</guid>
+      <pubDate>Wed, 09 Dec 2026 00:55:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>如果当年我们袁世凯的中华民国政府能争口气，把孙中山和国民革命军这些逆贼们尽早剿灭</title>
+      <link>https://x.com/lidangzzz/status/2130456725933224133</link>
+      <description>&lt;p&gt;如果当年我们袁世凯的中华民国政府能争口气，把孙中山和国民革命军这些逆贼们尽早剿灭，尽早防止被孙中山这些逆贼篡改了“中华民国”国祚和名号，&lt;br/&gt;&lt;br/&gt;现在天津早就崛起了，天津的经济地位将把上海和深圳彻底甩开，甚至袁世凯、黎元洪、段祺瑞、冯国璋、张作霖、徐世昌会协商把首都搬到天津， &lt;br/&gt;&lt;br/&gt;比如把中华民国政府搬到赤峰道和陕西路交口，离这几位的老宅子还能近一点，最好脸对脸贴着党哥故居，党哥就能投资加盟个超意兴把子肉，给他们中午卖盒饭了。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;如果当年我们袁世凯的中华民国政府能争口气，把孙中山和国民革命军这些逆贼们尽早剿灭，尽早防止被孙中山这些逆贼篡改了“中华民国”国祚和名号，&lt;br/&gt;&lt;br/&gt;现在天津早就崛起了，天津的经济地位将把上海和深圳彻底甩开，甚至袁世凯、黎元洪、段祺瑞、冯国璋、张作霖、徐世昌会协商把首都搬到天津， &lt;br/&gt;&lt;br/&gt;比如把中华民国政府搬到赤峰道和陕西路交口，离这几位的老宅子还能近一点，最好脸对脸贴着党哥故居，党哥就能投资加盟个超意兴把子肉，给他们中午卖盒饭了。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2130456725933224133</guid>
+      <pubDate>Wed, 09 Dec 2026 00:17:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>我重新思考了一下， 1. 对于agent写并且运行一个语言，生态不是问题，因为可以手搓eve</title>
+      <link>https://x.com/lidangzzz/status/2130453418313474138</link>
+      <description>&lt;p&gt;我重新思考了一下，&lt;br/&gt;&lt;br/&gt;1. 对于agent写并且运行一个语言，生态不是问题，因为可以手搓everything，测试everything，除了非常专精或者无法test的功能（比如芯片、模拟仿真、力学）；&lt;br/&gt;&lt;br/&gt;2. llm inference的速度同样很慢，慢到连I/O都不是瓶颈了，所以绝大多数场景下，不用追求极致性能；&lt;br/&gt;&lt;br/&gt;3. 当今很多sandbox跑multiagent，最大的瓶颈其实恰恰就是RAM和storage，放弃选择interpreter的最核心原因，恰恰是因为这些virtual machine的内存利用率太低，稍微大一点的struct或者vector能轻松爆出来几十倍的内存，这是最吃资源的一个巨大问题——因为cpu性能不够你还可以等，ram不够就只能爆了。&lt;br/&gt;&lt;br/&gt;另一个问题就是storage，编译型语言大量生成cache和binary，这些artifacts很容易爆满一套4TB的NAND，如果跑multi agent又不及时清理和回收掉这些storage，也很容易爆满。&lt;br/&gt;&lt;br/&gt;所以最好用的就是Rust Elastic Build， https://github.com/RSI-Labs/Rust-Elastic-Build ，直接给你主动计数，主动回收，任何repo不用的artifacts，这个server直接抢夺式给你删了。&lt;br/&gt;&lt;br/&gt;就这么简单。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;我重新思考了一下，&lt;br/&gt;&lt;br/&gt;1. 对于agent写并且运行一个语言，生态不是问题，因为可以手搓everything，测试everything，除了非常专精或者无法test的功能（比如芯片、模拟仿真、力学）；&lt;br/&gt;&lt;br/&gt;2. llm inference的速度同样很慢，慢到连I/O都不是瓶颈了，所以绝大多数场景下，不用追求极致性能；&lt;br/&gt;&lt;br/&gt;3. 当今很多sandbox跑multiagent，最大的瓶颈其实恰恰就是RAM和storage，放弃选择interpreter的最核心原因，恰恰是因为这些virtual machine的内存利用率太低，稍微大一点的struct或者vector能轻松爆出来几十倍的内存，这是最吃资源的一个巨大问题——因为cpu性能不够你还可以等，ram不够就只能爆了。&lt;br/&gt;&lt;br/&gt;另一个问题就是storage，编译型语言大量生成cache和binary，这些artifacts很容易爆满一套4TB的NAND，如果跑multi agent又不及时清理和回收掉这些storage，也很容易爆满。&lt;br/&gt;&lt;br/&gt;所以最好用的就是Rust Elastic Build， https://github.com/RSI-Labs/Rust-Elastic-Build ，直接给你主动计数，主动回收，任何repo不用的artifacts，这个server直接抢夺式给你删了。&lt;br/&gt;&lt;br/&gt;就这么简单。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2130453418313474138</guid>
+      <pubDate>Wed, 09 Dec 2026 00:04:11 +0000</pubDate>
+    </item>
     <item>
       <title>我不理解现在学生们的一个问题，就是填志愿的时候，一个个填数学和物理，扭过头来到处</title>
       <link>https://x.com/lidangzzz/status/2130451912755499340</link>
@@ -174,24 +198,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/itsOnlyqq/status/2129884724802081044"&gt;@itsOnlyqq&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@lidangzzz 党哥，分享一下思路呗，如何判断的？需要补充哪一块的知识&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/lidangzzz/status/2129901347281523086</guid>
       <pubDate>Mon, 07 Dec 2026 11:30:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>张国清同志出任上海市委书记 https://x.com/i/spaces/1evZdadKybepvY</title>
-      <link>https://x.com/lidangzzz/status/2129898110277030292</link>
-      <description>&lt;p&gt;张国清同志出任上海市委书记 https://x.com/i/spaces/1evZdadKybepvY&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;张国清同志出任上海市委书记 https://x.com/i/spaces/1evZdadKybepvY&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2129898110277030292</guid>
-      <pubDate>Mon, 07 Dec 2026 11:17:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>让我们恭喜张国清同志</title>
-      <link>https://x.com/lidangzzz/status/2129881906539819111</link>
-      <description>&lt;p&gt;让我们恭喜张国清同志&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY7cQ8NWsAAydLz.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;让我们恭喜张国清同志&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY7cQ8NWsAAydLz.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2129881906539819111</guid>
-      <pubDate>Mon, 07 Dec 2026 10:13:12 +0000</pubDate>
     </item>
   </channel>
 </rss>
