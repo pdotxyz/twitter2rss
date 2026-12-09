@@ -6,7 +6,17 @@
     <description>Posts from x.com/BlockBeatsAsia</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 09 Dec 2026 02:35:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 03:45:00 +0000</lastBuildDate>
+    <item>
+      <title>ZEC 能否成为比特币密码学风险的对冲资产？ 12 月 8 日，@GalaxyDigital 研究主管 Ale</title>
+      <link>https://x.com/BlockBeatsAsia/status/2130508987665981490</link>
+      <description>&lt;p&gt;ZEC 能否成为比特币密码学风险的对冲资产？&lt;br/&gt;&lt;br/&gt;12 月 8 日，@GalaxyDigital 研究主管 Alex Thorn @intangiblecoins 在接受彭博采访时，谈及 $Zcash 的安全性、投资吸引力、Galaxy 对 Zcash 的投资，以及比特币抗量子升级面临的挑战。&lt;br/&gt;&lt;br/&gt;值得注意的是，同日 @Zcash Labs 公布了最新社区投票结果，约 163 万枚 ZEC 参与投票，三项密码学安全升级提案均获得超过 99.5% 的支持，反对比例为零。&lt;br/&gt;&lt;br/&gt;其中包括引入基于 SPHINCS 的抗量子签名方案，以及针对新旧隐私池的安全保护措施。&lt;br/&gt;&lt;br/&gt;当比特币社区仍在讨论如何协调抗量子升级、如何处置长期休眠的旧币时，Zcash 社区也在加速推进自己的安全升级计划。&lt;br/&gt;&lt;br/&gt;从隐私叙事到抗量子升级，ZEC 能否迎来新的投资逻辑？&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2130504230867988480/img/aoQi3tFGbVndkbSt.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;ZEC 能否成为比特币密码学风险的对冲资产？&lt;br/&gt;&lt;br/&gt;12 月 8 日，@GalaxyDigital 研究主管 Alex Thorn @intangiblecoins 在接受彭博采访时，谈及 $Zcash 的安全性、投资吸引力、Galaxy 对 Zcash 的投资，以及比特币抗量子升级面临的挑战。&lt;br/&gt;&lt;br/&gt;值得注意的是，同日 @Zcash Labs 公布了最新社区投票结果，约 163 万枚 ZEC 参与投票，三项密码学安全升级提案均获得超过 99.5% 的支持，反对比例为零。&lt;br/&gt;&lt;br/&gt;其中包括引入基于 SPHINCS 的抗量子签名方案，以及针对新旧隐私池的安全保护措施。&lt;br/&gt;&lt;br/&gt;当比特币社区仍在讨论如何协调抗量子升级、如何处置长期休眠的旧币时，Zcash 社区也在加速推进自己的安全升级计划。&lt;br/&gt;&lt;br/&gt;从隐私叙事到抗量子升级，ZEC 能否迎来新的投资逻辑？&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2130504230867988480/img/aoQi3tFGbVndkbSt.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2130508987665981490</guid>
+      <pubDate>Wed, 09 Dec 2026 03:45:00 +0000</pubDate>
+    </item>
     <item>
       <title>Cloudflare CEO @eastdakota 最近一直在担心比特币的安全，结果今天早上自家服务先传</title>
       <link>https://x.com/BlockBeatsAsia/status/2130491371735994454</link>
@@ -200,16 +210,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Han_Gate/status/2129883668730544515"&gt;@Han_Gate&lt;/a&gt;&lt;/p&gt;&lt;p&gt;https://x.com/i/article/2129755639039885313&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2129896840749519308</guid>
       <pubDate>Mon, 07 Dec 2026 11:12:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>关于「要不要冻结中本聪的 110 万枚比特币」，我们可能从一开始就问错了问题。 昨天，</title>
-      <link>https://x.com/BlockBeatsAsia/status/2129886136772251739</link>
-      <description>&lt;p&gt;关于「要不要冻结中本聪的 110 万枚比特币」，我们可能从一开始就问错了问题。&lt;br/&gt;&lt;br/&gt;昨天，神鱼（@bitfish）上线了一个「比特币抗量子升级看板」，将目前的技术路线、升级进度、社区分歧以及各方代表人物的立场全部整理到了一起。&lt;br/&gt;&lt;br/&gt;首先，比特币协议无法识别哪些币属于中本聪，只能根据脚本类型、休眠时长等链上特征划定范围。目前直接暴露公钥的 P2PK 地址涉及约 171 万枚 BTC，而中本聪持有的 110 万枚 BTC，本身也只是基于 Patoshi 挖矿模式的估算。&lt;br/&gt;&lt;br/&gt;其次，社区并非简单地分为「冻结派」和「反冻结派」，目前至少存在六条路线：&lt;br/&gt;&lt;br/&gt;- 自愿迁移升级；&lt;br/&gt;- Hourglass 限速释放；&lt;br/&gt;- BIP-361 日落冻结；&lt;br/&gt;- 冻结后提供资产救援机制；&lt;br/&gt;- 王纯 @satofishi 提出的回收再分配构想；&lt;br/&gt;- Nic Carter 提出的资产打捞方案。&lt;br/&gt;&lt;br/&gt;这些路线背后真正的分歧是：没有及时迁移的比特币，是否仍然属于原持有人？比特币网络是否有权为了整体安全而限制部分持有人的财产权？&lt;br/&gt;&lt;br/&gt;另外，目前比特币抗量子升级仍处于阶段 0，2027 年 1 月底的目标只是提交抗量子签名方案，而非主网激活。所谓 2028 年 4 月激活，也只是看板基于紧急升级节奏给出的推演，并非官方时间表。&lt;br/&gt;&lt;br/&gt;这场争论已经不单单是技术问题，更涉及比特币最核心的价值观：私有财产、不可侵犯性与社会共识。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/bitfish/status/2129595009955737740"&gt;@bitfish&lt;/a&gt;&lt;/p&gt;&lt;p&gt;比特币抗量子升级路线、社区分歧与落地时间线看板&lt;br/&gt;https://bip.fuckbtc.com&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;关于「要不要冻结中本聪的 110 万枚比特币」，我们可能从一开始就问错了问题。&lt;br/&gt;&lt;br/&gt;昨天，神鱼（@bitfish）上线了一个「比特币抗量子升级看板」，将目前的技术路线、升级进度、社区分歧以及各方代表人物的立场全部整理到了一起。&lt;br/&gt;&lt;br/&gt;首先，比特币协议无法识别哪些币属于中本聪，只能根据脚本类型、休眠时长等链上特征划定范围。目前直接暴露公钥的 P2PK 地址涉及约 171 万枚 BTC，而中本聪持有的 110 万枚 BTC，本身也只是基于 Patoshi 挖矿模式的估算。&lt;br/&gt;&lt;br/&gt;其次，社区并非简单地分为「冻结派」和「反冻结派」，目前至少存在六条路线：&lt;br/&gt;&lt;br/&gt;- 自愿迁移升级；&lt;br/&gt;- Hourglass 限速释放；&lt;br/&gt;- BIP-361 日落冻结；&lt;br/&gt;- 冻结后提供资产救援机制；&lt;br/&gt;- 王纯 @satofishi 提出的回收再分配构想；&lt;br/&gt;- Nic Carter 提出的资产打捞方案。&lt;br/&gt;&lt;br/&gt;这些路线背后真正的分歧是：没有及时迁移的比特币，是否仍然属于原持有人？比特币网络是否有权为了整体安全而限制部分持有人的财产权？&lt;br/&gt;&lt;br/&gt;另外，目前比特币抗量子升级仍处于阶段 0，2027 年 1 月底的目标只是提交抗量子签名方案，而非主网激活。所谓 2028 年 4 月激活，也只是看板基于紧急升级节奏给出的推演，并非官方时间表。&lt;br/&gt;&lt;br/&gt;这场争论已经不单单是技术问题，更涉及比特币最核心的价值观：私有财产、不可侵犯性与社会共识。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/bitfish/status/2129595009955737740"&gt;@bitfish&lt;/a&gt;&lt;/p&gt;&lt;p&gt;比特币抗量子升级路线、社区分歧与落地时间线看板&lt;br/&gt;https://bip.fuckbtc.com&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2129886136772251739</guid>
-      <pubDate>Mon, 07 Dec 2026 10:30:01 +0000</pubDate>
     </item>
   </channel>
 </rss>
