@@ -6,7 +6,27 @@
     <description>Posts from x.com/fingraph66</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 09 Dec 2026 08:42:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 10:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Media post</title>
+      <link>https://x.com/fingraph66/status/2130603360831385741</link>
+      <description>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZE3o6KaIAEuARF.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZE3o6KaIAEuARF.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fingraph66/status/2130603360831385741</guid>
+      <pubDate>Wed, 09 Dec 2026 10:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>高盛Prime Brokerage主经纪商数据显示，美国TMT板块（信息技术+通信服务）上周录得约</title>
+      <link>https://x.com/fingraph66/status/2130599585341231496</link>
+      <description>&lt;p&gt;高盛Prime Brokerage主经纪商数据显示，美国TMT板块（信息技术+通信服务）上周录得约三个月以来最大规模的净买入，资金流主要由多头增持与空头回补共同推动（比例1.4比1）。经历此前连续去杠杆后，对冲基金对美股TMT的总敞口与净敞口双双触底回升（总敞口回升至约28%、净敞口回升至28%附近）。&lt;br/&gt;来源：高盛&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZEJFsqboAEkf5c.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;高盛Prime Brokerage主经纪商数据显示，美国TMT板块（信息技术+通信服务）上周录得约三个月以来最大规模的净买入，资金流主要由多头增持与空头回补共同推动（比例1.4比1）。经历此前连续去杠杆后，对冲基金对美股TMT的总敞口与净敞口双双触底回升（总敞口回升至约28%、净敞口回升至28%附近）。&lt;br/&gt;来源：高盛&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZEJFsqboAEkf5c.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fingraph66/status/2130599585341231496</guid>
+      <pubDate>Wed, 09 Dec 2026 09:45:00 +0000</pubDate>
+    </item>
     <item>
       <title>彭博数据显示，在当地散户热衷逢低加杠杆抄底的推动下，追踪台湾地区本地股市的杠杆ET</title>
       <link>https://x.com/fingraph66/status/2130583730037346737</link>
@@ -186,26 +206,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZBQc3wbMAABkaV.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fingraph66/status/2130426946932584915</guid>
       <pubDate>Tue, 08 Dec 2026 22:19:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Media post</title>
-      <link>https://x.com/fingraph66/status/2130411596807651721</link>
-      <description>&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZBQZGGbsAE0BOq.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZBQZGGbsAE0BOq.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fingraph66/status/2130411596807651721</guid>
-      <pubDate>Tue, 08 Dec 2026 21:18:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Media post</title>
-      <link>https://x.com/fingraph66/status/2130396496235262282</link>
-      <description>&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZBQVXwbcAEiUP8.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZBQVXwbcAEiUP8.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fingraph66/status/2130396496235262282</guid>
-      <pubDate>Tue, 08 Dec 2026 20:18:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
