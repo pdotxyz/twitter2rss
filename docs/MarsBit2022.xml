@@ -6,7 +6,15 @@
     <description>Posts from x.com/MarsBit2022</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 08 Dec 2026 20:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>“Vibe Coding 坑死人”：明星平台突然停服，留给150万用户一堆跑不通的AI代码 AI应用构</title>
+      <link>https://x.com/MarsBit2022/status/2130452365572755844</link>
+      <description>&lt;p&gt;“Vibe Coding 坑死人”：明星平台突然停服，留给150万用户一堆跑不通的AI代码&lt;br/&gt;&lt;br/&gt;AI应用构建平台Anything突然关停AI应用构建与托管业务，影响150万用户；其旗下AI Agent产品Skydive同步终止服务。多家Vibe Coding平台如Rocket接连退出，暴露该赛道在商业模式、技术依赖、用户留存和运维成本等方面的深层困境，行业正从狂热转向理性，开发者转向Claude Code等编程Agent+基础设施组合的新工作流。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261207182010483789.html?lang=zh-CN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;“Vibe Coding 坑死人”：明星平台突然停服，留给150万用户一堆跑不通的AI代码&lt;br/&gt;&lt;br/&gt;AI应用构建平台Anything突然关停AI应用构建与托管业务，影响150万用户；其旗下AI Agent产品Skydive同步终止服务。多家Vibe Coding平台如Rocket接连退出，暴露该赛道在商业模式、技术依赖、用户留存和运维成本等方面的深层困境，行业正从狂热转向理性，开发者转向Claude Code等编程Agent+基础设施组合的新工作流。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261207182010483789.html?lang=zh-CN&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2130452365572755844</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>GPT-6.3大量灰测流出，OpenAI回来了 OpenAI正灰度测试新一代大模型GPT-6.3（含Astra与</title>
       <link>https://x.com/MarsBit2022/status/2130391967645528222</link>
@@ -158,14 +166,6 @@
       <content:encoded>&lt;p&gt;抽离情绪看比特币暴跌：量子误读、杠杆出清与美联储的利率考题&lt;br/&gt;&lt;br/&gt;比特币近期暴跌主因是市场对量子计算威胁的误读与夸大，叠加杠杆多头集中爆仓及流动性枯竭；文章指出基本面未实质恶化，当前下跌更多反映情绪恐慌与技术面超卖，而真正企稳需等待美联储议息结果及美股走势明朗。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261205191107500251.html?lang=zh-CN&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/MarsBit2022/status/2129667191994032420</guid>
       <pubDate>Sun, 06 Dec 2026 20:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>傅盛：比特币膝盖斩，密码学要被 AI 掀翻？目前暂时还不至于 文章探讨比特币近期暴跌</title>
-      <link>https://x.com/MarsBit2022/status/2129606794012217786</link>
-      <description>&lt;p&gt;傅盛：比特币膝盖斩，密码学要被 AI 掀翻？目前暂时还不至于&lt;br/&gt;&lt;br/&gt;文章探讨比特币近期暴跌与AI可能破解RSA加密算法的市场恐慌之间的关联，分析现代密码学（如RSA和椭圆曲线算法）的安全基础依赖未被证明的数学难题假设，并指出八家科技巨头推动后量子密码学迁移的背景；作者认为当前AI尚未证实破解RSA，比特币短期下跌源于传言引发的恐慌，其协议可通过升级应对未来威胁，价值不至于归零。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261205213511607854.html?lang=zh-CN&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;傅盛：比特币膝盖斩，密码学要被 AI 掀翻？目前暂时还不至于&lt;br/&gt;&lt;br/&gt;文章探讨比特币近期暴跌与AI可能破解RSA加密算法的市场恐慌之间的关联，分析现代密码学（如RSA和椭圆曲线算法）的安全基础依赖未被证明的数学难题假设，并指出八家科技巨头推动后量子密码学迁移的背景；作者认为当前AI尚未证实破解RSA，比特币短期下跌源于传言引发的恐慌，其协议可通过升级应对未来威胁，价值不至于归零。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261205213511607854.html?lang=zh-CN&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2129606794012217786</guid>
-      <pubDate>Sun, 06 Dec 2026 16:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
