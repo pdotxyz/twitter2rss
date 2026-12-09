@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 09 Dec 2026 10:56:09 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 11:36:25 +0000</lastBuildDate>
+    <item>
+      <title>很多人表面看起来一切正常，其实内心早就疯了。</title>
+      <link>https://x.com/geekbb/status/2130627625832120722</link>
+      <description>&lt;p&gt;很多人表面看起来一切正常，其实内心早就疯了。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZEx02lWwAAmYeY.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;很多人表面看起来一切正常，其实内心早就疯了。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZEx02lWwAAmYeY.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2130627625832120722</guid>
+      <pubDate>Wed, 09 Dec 2026 11:36:25 +0000</pubDate>
+    </item>
     <item>
       <title>人生目标更新</title>
       <link>https://x.com/geekbb/status/2130617489197547738</link>
@@ -200,18 +210,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY2ybNGa4AA-osz.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2129554905971257853</guid>
       <pubDate>Sun, 06 Dec 2026 12:33:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>把电脑里的本地影音直接推给局域网里的智能电视或播放器。 一款使用 Rust 编写的跨平</title>
-      <link>https://x.com/geekbb/status/2129540585598111783</link>
-      <description>&lt;p&gt;把电脑里的本地影音直接推给局域网里的智能电视或播放器。&lt;br/&gt;&lt;br/&gt;一款使用 Rust 编写的跨平台 DLNA 与 UPnP AV 数字媒体服务器。&lt;br/&gt;&lt;br/&gt;https://github.com/omwardhanM/RustDLNA&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY2lmuWbAAAmmb3.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY2lnz_bcAAOGMz.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;把电脑里的本地影音直接推给局域网里的智能电视或播放器。&lt;br/&gt;&lt;br/&gt;一款使用 Rust 编写的跨平台 DLNA 与 UPnP AV 数字媒体服务器。&lt;br/&gt;&lt;br/&gt;https://github.com/omwardhanM/RustDLNA&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY2lmuWbAAAmmb3.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY2lnz_bcAAOGMz.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2129540585598111783</guid>
-      <pubDate>Sun, 06 Dec 2026 11:36:55 +0000</pubDate>
     </item>
   </channel>
 </rss>
