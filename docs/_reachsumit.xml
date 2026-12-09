@@ -6,7 +6,63 @@
     <description>Posts from x.com/_reachsumit</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 09 Dec 2026 02:45:33 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 06:59:02 +0000</lastBuildDate>
+    <item>
+      <title>LAG：检索增强系统中复杂推理的逻辑增强生成 引入了 RAG 框架，该框架将复杂的问题拆</title>
+      <link>https://x.com/_reachsumit/status/2130557819380531356</link>
+      <description>&lt;p&gt;LAG：检索增强系统中复杂推理的逻辑增强生成&lt;br/&gt;&lt;br/&gt;引入了 RAG 框架，该框架将复杂的问题拆分为有序的子问题，使用每个答案来指导下一次检索，并在无法回答的步骤上停止。&lt;br/&gt;&lt;br/&gt;📝 https://doi.org/10.1145/3872966&lt;/p&gt;&lt;p&gt;LAG: Logic-Augmented Generation for Complex Reasoning in Retrieval-Augmented System&lt;br/&gt;&lt;br/&gt;Introduces a RAG framework that splits a complex question into ordered sub-questions, uses each answer to guide the next retrieval, and halts on unanswerable steps.&lt;br/&gt;&lt;br/&gt;📝 https://doi.org/10.1145/3872966&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;LAG：检索增强系统中复杂推理的逻辑增强生成&lt;br/&gt;&lt;br/&gt;引入了 RAG 框架，该框架将复杂的问题拆分为有序的子问题，使用每个答案来指导下一次检索，并在无法回答的步骤上停止。&lt;br/&gt;&lt;br/&gt;📝 https://doi.org/10.1145/3872966&lt;/p&gt;&lt;p&gt;LAG: Logic-Augmented Generation for Complex Reasoning in Retrieval-Augmented System&lt;br/&gt;&lt;br/&gt;Introduces a RAG framework that splits a complex question into ordered sub-questions, uses each answer to guide the next retrieval, and halts on unanswerable steps.&lt;br/&gt;&lt;br/&gt;📝 https://doi.org/10.1145/3872966&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2130557819380531356</guid>
+      <pubDate>Wed, 09 Dec 2026 06:59:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>MaxSail：通过代理搜索在网络信息的海洋中航行 针对硬合成问题训练网络搜索代理，并添</title>
+      <link>https://x.com/_reachsumit/status/2130557593471107311</link>
+      <description>&lt;p&gt;MaxSail：通过代理搜索在网络信息的海洋中航行&lt;br/&gt;&lt;br/&gt;针对硬合成问题训练网络搜索代理，并添加一个推理时间循环来根据证据检查答案。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.12367&lt;br/&gt;👨🏽‍💻 https://github.com/maxwell-model&lt;br/&gt;🤗 https://huggingface.co/maxwell-model&lt;/p&gt;&lt;p&gt;MaxSail: Navigating the Sea of Web Information with Agentic Search&lt;br/&gt;&lt;br/&gt;Trains web search agents on hard synthetic questions and adds an inference-time loop that checks answers against evidence.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.12367&lt;br/&gt;👨🏽‍💻 https://github.com/maxwell-model&lt;br/&gt;🤗 https://huggingface.co/maxwell-model&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;MaxSail：通过代理搜索在网络信息的海洋中航行&lt;br/&gt;&lt;br/&gt;针对硬合成问题训练网络搜索代理，并添加一个推理时间循环来根据证据检查答案。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.12367&lt;br/&gt;👨🏽‍💻 https://github.com/maxwell-model&lt;br/&gt;🤗 https://huggingface.co/maxwell-model&lt;/p&gt;&lt;p&gt;MaxSail: Navigating the Sea of Web Information with Agentic Search&lt;br/&gt;&lt;br/&gt;Trains web search agents on hard synthetic questions and adds an inference-time loop that checks answers against evidence.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.12367&lt;br/&gt;👨🏽‍💻 https://github.com/maxwell-model&lt;br/&gt;🤗 https://huggingface.co/maxwell-model&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2130557593471107311</guid>
+      <pubDate>Wed, 09 Dec 2026 06:58:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>并非每个工作流程都有帮助：发现、验证和组装 Agentic RAG 的工作流程 在检索到的证据</title>
+      <link>https://x.com/_reachsumit/status/2130557465096044546</link>
+      <description>&lt;p&gt;并非每个工作流程都有帮助：发现、验证和组装 Agentic RAG 的工作流程&lt;br/&gt;&lt;br/&gt;在检索到的证据状态之间不进行干预的情况下测试每个可重用代理 RAG 工作流程，并仅在有帮助的情况下使用它。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.11788&lt;br/&gt;👨🏽‍💻 https://github.com/ZJU-REAL/Remedy-RAG&lt;/p&gt;&lt;p&gt;Not Every Workflow Helps: Discover, Verify, and Assemble Workflows for Agentic RAG&lt;br/&gt;&lt;br/&gt;Tests each reusable agentic RAG workflow against no intervention across retrieved-evidence states, and uses it only where it helps.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.11788&lt;br/&gt;👨🏽‍💻 https://github.com/ZJU-REAL/Remedy-RAG&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;并非每个工作流程都有帮助：发现、验证和组装 Agentic RAG 的工作流程&lt;br/&gt;&lt;br/&gt;在检索到的证据状态之间不进行干预的情况下测试每个可重用代理 RAG 工作流程，并仅在有帮助的情况下使用它。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.11788&lt;br/&gt;👨🏽‍💻 https://github.com/ZJU-REAL/Remedy-RAG&lt;/p&gt;&lt;p&gt;Not Every Workflow Helps: Discover, Verify, and Assemble Workflows for Agentic RAG&lt;br/&gt;&lt;br/&gt;Tests each reusable agentic RAG workflow against no intervention across retrieved-evidence states, and uses it only where it helps.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.11788&lt;br/&gt;👨🏽‍💻 https://github.com/ZJU-REAL/Remedy-RAG&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2130557465096044546</guid>
+      <pubDate>Wed, 09 Dec 2026 06:57:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>RecScale：减少堆栈，增加循环，以实现顺序推荐中的参数高效缩放 用一些循环共享块和</title>
+      <link>https://x.com/_reachsumit/status/2130557277296038119</link>
+      <description>&lt;p&gt;RecScale：减少堆栈，增加循环，以实现顺序推荐中的参数高效缩放&lt;br/&gt;&lt;br/&gt;用一些循环共享块和小型 LoRA 适配器替换顺序推荐器中独特层的深堆栈。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.12107&lt;br/&gt;👨🏽‍💻 https://github.com/KevinC2015/RecScale&lt;/p&gt;&lt;p&gt;RecScale: Stack Less, Loop More for Parameter-Efficient Scaling in Sequential Recommendation&lt;br/&gt;&lt;br/&gt;Replaces deep stacks of unique layers in sequential recommenders with a few looped shared blocks and small LoRA adapters.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.12107&lt;br/&gt;👨🏽‍💻 https://github.com/KevinC2015/RecScale&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;RecScale：减少堆栈，增加循环，以实现顺序推荐中的参数高效缩放&lt;br/&gt;&lt;br/&gt;用一些循环共享块和小型 LoRA 适配器替换顺序推荐器中独特层的深堆栈。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.12107&lt;br/&gt;👨🏽‍💻 https://github.com/KevinC2015/RecScale&lt;/p&gt;&lt;p&gt;RecScale: Stack Less, Loop More for Parameter-Efficient Scaling in Sequential Recommendation&lt;br/&gt;&lt;br/&gt;Replaces deep stacks of unique layers in sequential recommenders with a few looped shared blocks and small LoRA adapters.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.12107&lt;br/&gt;👨🏽‍💻 https://github.com/KevinC2015/RecScale&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2130557277296038119</guid>
+      <pubDate>Wed, 09 Dec 2026 06:56:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>歌剧技术报告 阿里巴巴将精细排名和混合合并到其视频源的单个评分通道中，并利用节省</title>
+      <link>https://x.com/_reachsumit/status/2130557131145490617</link>
+      <description>&lt;p&gt;歌剧技术报告&lt;br/&gt;&lt;br/&gt;阿里巴巴将精细排名和混合合并到其视频源的单个评分通道中，并利用节省的延迟对视频、直播和广告中大约八倍的候选者进行重新排名。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.12810&lt;/p&gt;&lt;p&gt;OPERA Technical Report&lt;br/&gt;&lt;br/&gt;Alibaba merges fine ranking and blending into a single scoring pass for its video feed and uses the saved latency to re-rank roughly eight times as many candidates across videos, live streams, and ads.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.12810&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;歌剧技术报告&lt;br/&gt;&lt;br/&gt;阿里巴巴将精细排名和混合合并到其视频源的单个评分通道中，并利用节省的延迟对视频、直播和广告中大约八倍的候选者进行重新排名。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.12810&lt;/p&gt;&lt;p&gt;OPERA Technical Report&lt;br/&gt;&lt;br/&gt;Alibaba merges fine ranking and blending into a single scoring pass for its video feed and uses the saved latency to re-rank roughly eight times as many candidates across videos, live streams, and ads.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.12810&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2130557131145490617</guid>
+      <pubDate>Wed, 09 Dec 2026 06:56:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>GRAM-RR：电子商务搜索中多意图检索和排名的生成原理对齐 JD 用检索和排名共享的并行</title>
+      <link>https://x.com/_reachsumit/status/2130556816081977838</link>
+      <description>&lt;p&gt;GRAM-RR：电子商务搜索中多意图检索和排名的生成原理对齐&lt;br/&gt;&lt;br/&gt;JD 用检索和排名共享的并行连续意图嵌入取代了语义 ID 解码，离线提炼了 LLM 推理。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.12974&lt;/p&gt;&lt;p&gt;GRAM-RR: Generative Rationale Alignment for Multi-Intent Retrieval and Ranking in E-commerce Search&lt;br/&gt;&lt;br/&gt;JD replaces Semantic ID decoding with parallel continuous intent embeddings shared by retrieval and ranking, distilling LLM reasoning offline.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.12974&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;GRAM-RR：电子商务搜索中多意图检索和排名的生成原理对齐&lt;br/&gt;&lt;br/&gt;JD 用检索和排名共享的并行连续意图嵌入取代了语义 ID 解码，离线提炼了 LLM 推理。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.12974&lt;/p&gt;&lt;p&gt;GRAM-RR: Generative Rationale Alignment for Multi-Intent Retrieval and Ranking in E-commerce Search&lt;br/&gt;&lt;br/&gt;JD replaces Semantic ID decoding with parallel continuous intent embeddings shared by retrieval and ranking, distilling LLM reasoning offline.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.12974&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2130556816081977838</guid>
+      <pubDate>Wed, 09 Dec 2026 06:55:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>当早期离线评估拒绝更好的转换模型时 表明在后期转化到达之前筛选最近点击的转化模型</title>
+      <link>https://x.com/_reachsumit/status/2130556653741449228</link>
+      <description>&lt;p&gt;当早期离线评估拒绝更好的转换模型时&lt;br/&gt;&lt;br/&gt;表明在后期转化到达之前筛选最近点击的转化模型可以拒绝更好的模型，并建议仅在两个标签更正一致时选择获胜者。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.13650&lt;/p&gt;&lt;p&gt;When Early Offline Evaluation Rejects Better Conversion Models&lt;br/&gt;&lt;br/&gt;Shows that screening conversion models on recent clicks, before late conversions arrive, can reject the better model, and proposes picking a winner only when two label corrections agree.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.13650&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;当早期离线评估拒绝更好的转换模型时&lt;br/&gt;&lt;br/&gt;表明在后期转化到达之前筛选最近点击的转化模型可以拒绝更好的模型，并建议仅在两个标签更正一致时选择获胜者。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.13650&lt;/p&gt;&lt;p&gt;When Early Offline Evaluation Rejects Better Conversion Models&lt;br/&gt;&lt;br/&gt;Shows that screening conversion models on recent clicks, before late conversions arrive, can reject the better model, and proposes picking a winner only when two label corrections agree.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.13650&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2130556653741449228</guid>
+      <pubDate>Wed, 09 Dec 2026 06:54:24 +0000</pubDate>
+    </item>
     <item>
       <title>使用基于余弦的损失训练的两塔模型中流行度偏差的理论依据 表明使用普通 SGD 训练的简</title>
       <link>https://x.com/_reachsumit/status/2130494027053375880</link>
@@ -110,64 +166,6 @@
       <content:encoded>&lt;p&gt;ChunkingVDR：使用结构化页面块桥接页面级和标记级视觉文档检索&lt;br/&gt;&lt;br/&gt;嵌入多尺度页面块（每个一个向量），以低得多的存储和延迟获得接近令牌级别的质量。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.07150&lt;br/&gt;👨🏽‍💻 https://github.com/zellee1998/ChunkingVDR&lt;/p&gt;&lt;p&gt;ChunkingVDR: Bridging Page-Level and Token-Level Visual Document Retrieval with Structured Page Chunks&lt;br/&gt;&lt;br/&gt;Embeds multi-scale page chunks (one vector each) to get near token-level quality at far lower storage and latency.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.07150&lt;br/&gt;👨🏽‍💻 https://github.com/zellee1998/ChunkingVDR&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/_reachsumit/status/2129847568943444329</guid>
       <pubDate>Mon, 07 Dec 2026 07:56:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>EdgeVDB：用于亚毫秒级设备上 RAG 的 324 KB 矢量数据库 为设备上的 RAG 引入了一个小</title>
-      <link>https://x.com/_reachsumit/status/2129847358615957810</link>
-      <description>&lt;p&gt;EdgeVDB：用于亚毫秒级设备上 RAG 的 324 KB 矢量数据库&lt;br/&gt;&lt;br/&gt;为设备上的 RAG 引入了一个小型开源矢量数据库，并带有 HNSW 构建修复程序，可在修剪邻居列表时保留远程链接。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.07423&lt;br/&gt;👨🏽‍💻 https://github.com/XformAI/EDGEVDB&lt;/p&gt;&lt;p&gt;EdgeVDB: A 324 KB Vector Database for Sub-Millisecond On-Device RAG&lt;br/&gt;&lt;br/&gt;Introduces a tiny open-source vector database for on-device RAG, with an HNSW build fix that keeps long-range links when trimming neighbor lists.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.07423&lt;br/&gt;👨🏽‍💻 https://github.com/XformAI/EDGEVDB&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;EdgeVDB：用于亚毫秒级设备上 RAG 的 324 KB 矢量数据库&lt;br/&gt;&lt;br/&gt;为设备上的 RAG 引入了一个小型开源矢量数据库，并带有 HNSW 构建修复程序，可在修剪邻居列表时保留远程链接。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.07423&lt;br/&gt;👨🏽‍💻 https://github.com/XformAI/EDGEVDB&lt;/p&gt;&lt;p&gt;EdgeVDB: A 324 KB Vector Database for Sub-Millisecond On-Device RAG&lt;br/&gt;&lt;br/&gt;Introduces a tiny open-source vector database for on-device RAG, with an HNSW build fix that keeps long-range links when trimming neighbor lists.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.07423&lt;br/&gt;👨🏽‍💻 https://github.com/XformAI/EDGEVDB&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2129847358615957810</guid>
-      <pubDate>Mon, 07 Dec 2026 07:55:55 +0000</pubDate>
-    </item>
-    <item>
-      <title>坏处：生成推荐中的回溯自回归解码 添加一个轻量级回溯头，以便生成推荐器可以避免错</title>
-      <link>https://x.com/_reachsumit/status/2129847213732024830</link>
-      <description>&lt;p&gt;坏处：生成推荐中的回溯自回归解码&lt;br/&gt;&lt;br/&gt;添加一个轻量级回溯头，以便生成推荐器可以避免错误的早期标记。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.07775&lt;/p&gt;&lt;p&gt;BAD: Backtracking Autoregressive Decoding in Generative Recommendation&lt;br/&gt;&lt;br/&gt;Adds a lightweight backtracking head so generative recommenders can steer away from wrong early tokens.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.07775&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;坏处：生成推荐中的回溯自回归解码&lt;br/&gt;&lt;br/&gt;添加一个轻量级回溯头，以便生成推荐器可以避免错误的早期标记。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.07775&lt;/p&gt;&lt;p&gt;BAD: Backtracking Autoregressive Decoding in Generative Recommendation&lt;br/&gt;&lt;br/&gt;Adds a lightweight backtracking head so generative recommenders can steer away from wrong early tokens.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.07775&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2129847213732024830</guid>
-      <pubDate>Mon, 07 Dec 2026 07:55:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>我出版了卷。 Substack 上的“本周热门信息检索论文”第 185 篇。 🔗 https://recsys.su</title>
-      <link>https://x.com/_reachsumit/status/2129847040071078119</link>
-      <description>&lt;p&gt;我出版了卷。 Substack 上的“本周热门信息检索论文”第 185 篇。&lt;br/&gt;🔗 https://recsys.substack.com/p/can-cheap-decision-models-replace&lt;/p&gt;&lt;p&gt;I published Vol. 185 of &amp;quot;Top Information Retrieval Papers of the Week&amp;quot; on Substack.&lt;br/&gt;🔗 https://recsys.substack.com/p/can-cheap-decision-models-replace&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY68l3jbcAAEVko.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;我出版了卷。 Substack 上的“本周热门信息检索论文”第 185 篇。&lt;br/&gt;🔗 https://recsys.substack.com/p/can-cheap-decision-models-replace&lt;/p&gt;&lt;p&gt;I published Vol. 185 of &amp;quot;Top Information Retrieval Papers of the Week&amp;quot; on Substack.&lt;br/&gt;🔗 https://recsys.substack.com/p/can-cheap-decision-models-replace&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY68l3jbcAAEVko.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2129847040071078119</guid>
-      <pubDate>Mon, 07 Dec 2026 07:54:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>多模态检索中测试时推理的错觉 发现测试时推理对多模态检索几乎没有什么帮助，因为简</title>
-      <link>https://x.com/_reachsumit/status/2128739701695844614</link>
-      <description>&lt;p&gt;多模态检索中测试时推理的错觉&lt;br/&gt;&lt;br/&gt;发现测试时推理对多模态检索几乎没有什么帮助，因为简单地居中嵌入会缩小其增益，而来自小型视觉语言模型的短文本会以更便宜的方式击败它。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04601&lt;/p&gt;&lt;p&gt;The Illusion of Test-Time Reasoning in Multimodal Retrieval&lt;br/&gt;&lt;br/&gt;Finds that test-time reasoning adds little to multimodal retrieval, as simply centering embeddings shrinks its gains and short text from a small vision-language model beats it more cheaply.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04601&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;多模态检索中测试时推理的错觉&lt;br/&gt;&lt;br/&gt;发现测试时推理对多模态检索几乎没有什么帮助，因为简单地居中嵌入会缩小其增益，而来自小型视觉语言模型的短文本会以更便宜的方式击败它。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04601&lt;/p&gt;&lt;p&gt;The Illusion of Test-Time Reasoning in Multimodal Retrieval&lt;br/&gt;&lt;br/&gt;Finds that test-time reasoning adds little to multimodal retrieval, as simply centering embeddings shrinks its gains and short text from a small vision-language model beats it more cheaply.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04601&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2128739701695844614</guid>
-      <pubDate>Fri, 04 Dec 2026 06:34:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>RoBlock：通过嵌入缓解崩溃来广泛和深入地扩展推荐系统 提出了一种可堆叠的构建块，随</title>
-      <link>https://x.com/_reachsumit/status/2128739599002608119</link>
-      <description>&lt;p&gt;RoBlock：通过嵌入缓解崩溃来广泛和深入地扩展推荐系统&lt;br/&gt;&lt;br/&gt;提出了一种可堆叠的构建块，随着推荐模型变得更宽更深，可以减少嵌入崩溃。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04890&lt;br/&gt;👨🏽‍💻 https://github.com/vasile-paskardlgm/RoBlock&lt;/p&gt;&lt;p&gt;RoBlock: Wide and Deep Scaling of Recommender Systems via Embedding Collapse Mitigation&lt;br/&gt;&lt;br/&gt;Proposes a stackable building block that reduces embedding collapse as recommender models grow wider and deeper.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04890&lt;br/&gt;👨🏽‍💻 https://github.com/vasile-paskardlgm/RoBlock&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;RoBlock：通过嵌入缓解崩溃来广泛和深入地扩展推荐系统&lt;br/&gt;&lt;br/&gt;提出了一种可堆叠的构建块，随着推荐模型变得更宽更深，可以减少嵌入崩溃。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04890&lt;br/&gt;👨🏽‍💻 https://github.com/vasile-paskardlgm/RoBlock&lt;/p&gt;&lt;p&gt;RoBlock: Wide and Deep Scaling of Recommender Systems via Embedding Collapse Mitigation&lt;br/&gt;&lt;br/&gt;Proposes a stackable building block that reduces embedding collapse as recommender models grow wider and deeper.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04890&lt;br/&gt;👨🏽‍💻 https://github.com/vasile-paskardlgm/RoBlock&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2128739599002608119</guid>
-      <pubDate>Fri, 04 Dec 2026 06:34:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>用于行业推荐的高效业务可控自回归重排序 Shopee 提出了一个逐项重新排名框架，可根据</title>
-      <link>https://x.com/_reachsumit/status/2128739424758546881</link>
-      <description>&lt;p&gt;用于行业推荐的高效业务可控自回归重排序&lt;br/&gt;&lt;br/&gt;Shopee 提出了一个逐项重新排名框架，可根据业务规则调整分数，并使用更精简的 Transformer 设计来降低服务成本。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04447&lt;/p&gt;&lt;p&gt;Efficient Business-Controllable Autoregressive Re-ranking for Industrial Recommendation&lt;br/&gt;&lt;br/&gt;Shopee presents an item-by-item re-ranking framework that keeps scores adjustable for business rules and uses a leaner Transformer design to cut serving costs.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04447&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;用于行业推荐的高效业务可控自回归重排序&lt;br/&gt;&lt;br/&gt;Shopee 提出了一个逐项重新排名框架，可根据业务规则调整分数，并使用更精简的 Transformer 设计来降低服务成本。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04447&lt;/p&gt;&lt;p&gt;Efficient Business-Controllable Autoregressive Re-ranking for Industrial Recommendation&lt;br/&gt;&lt;br/&gt;Shopee presents an item-by-item re-ranking framework that keeps scores adjustable for business rules and uses a leaner Transformer design to cut serving costs.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04447&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2128739424758546881</guid>
-      <pubDate>Fri, 04 Dec 2026 06:33:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>MARS：在 CPU 和 SSD 上进行细粒度过滤的多向量检索 引入了用于 ColBERT 式搜索的 CPU</title>
-      <link>https://x.com/_reachsumit/status/2128739293900505327</link>
-      <description>&lt;p&gt;MARS：在 CPU 和 SSD 上进行细粒度过滤的多向量检索&lt;br/&gt;&lt;br/&gt;引入了用于 ColBERT 式搜索的 CPU 引擎，该引擎可以从 SSD 提供整个索引，具有更快的评分、相似的文档存储在一起以及仅根据需要读取额外的位。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04573&lt;/p&gt;&lt;p&gt;MARS: Multi-Vector Retrieval with Fine-Grained Filtering on CPUs and SSDs&lt;br/&gt;&lt;br/&gt;Introduces a CPU engine for ColBERT-style search that can serve its whole index from SSD, with faster scoring, similar docs stored together, and extra bits read only as needed.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04573&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;MARS：在 CPU 和 SSD 上进行细粒度过滤的多向量检索&lt;br/&gt;&lt;br/&gt;引入了用于 ColBERT 式搜索的 CPU 引擎，该引擎可以从 SSD 提供整个索引，具有更快的评分、相似的文档存储在一起以及仅根据需要读取额外的位。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04573&lt;/p&gt;&lt;p&gt;MARS: Multi-Vector Retrieval with Fine-Grained Filtering on CPUs and SSDs&lt;br/&gt;&lt;br/&gt;Introduces a CPU engine for ColBERT-style search that can serve its whole index from SSD, with faster scoring, similar docs stored together, and extra bits read only as needed.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.04573&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2128739293900505327</guid>
-      <pubDate>Fri, 04 Dec 2026 06:32:52 +0000</pubDate>
     </item>
   </channel>
 </rss>
