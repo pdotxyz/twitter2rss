@@ -6,7 +6,15 @@
     <description>Posts from x.com/BusinessInsider</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 10 Dec 2026 02:52:13 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 04:52:34 +0000</lastBuildDate>
+    <item>
+      <title>劳工部表示，此事正在公开刑事调查中。 https://bit.ly/4jAOeKg</title>
+      <link>https://x.com/BusinessInsider/status/2130888378526613547</link>
+      <description>&lt;p&gt;劳工部表示，此事正在公开刑事调查中。 https://bit.ly/4jAOeKg&lt;/p&gt;&lt;p&gt;The Department of Labor said the matter is an open criminal investigation. https://bit.ly/4jAOeKg&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;劳工部表示，此事正在公开刑事调查中。 https://bit.ly/4jAOeKg&lt;/p&gt;&lt;p&gt;The Department of Labor said the matter is an open criminal investigation. https://bit.ly/4jAOeKg&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/BusinessInsider/status/2130888378526613547</guid>
+      <pubDate>Thu, 10 Dec 2026 04:52:34 +0000</pubDate>
+    </item>
     <item>
       <title>特朗普政府正在改变法学院的认证方式，这是特朗普重塑大学监督体系努力的重大举措 htt</title>
       <link>https://x.com/BusinessInsider/status/2130858094259302559</link>
@@ -158,14 +166,6 @@
       <content:encoded>&lt;p&gt;Megaspeed 否认与一名中国首席执行官有联系，该首席执行官被指控代表该公司非法将装有 Nvidia 芯片的服务器输送到中国。 https://bit.ly/4AC1kOA&lt;/p&gt;&lt;p&gt;Megaspeed is denying ties to a Chinese CEO accused of working on its behalf to illegally funnel servers with Nvidia chips to China. https://bit.ly/4AC1kOA&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/BusinessInsider/status/2130679662346973526</guid>
       <pubDate>Wed, 09 Dec 2026 15:03:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>“查理·芒格是对的。归根结底，比特币是老鼠药。” https://bit.ly/4CP4f8h</title>
-      <link>https://x.com/BusinessInsider/status/2130675889134334400</link>
-      <description>&lt;p&gt;“查理·芒格是对的。归根结底，比特币是老鼠药。” https://bit.ly/4CP4f8h&lt;/p&gt;&lt;p&gt;&amp;quot;Charlie Munger was right. In the end, bitcoin is rat poison.&amp;quot; https://bit.ly/4CP4f8h&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;“查理·芒格是对的。归根结底，比特币是老鼠药。” https://bit.ly/4CP4f8h&lt;/p&gt;&lt;p&gt;&amp;quot;Charlie Munger was right. In the end, bitcoin is rat poison.&amp;quot; https://bit.ly/4CP4f8h&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/BusinessInsider/status/2130675889134334400</guid>
-      <pubDate>Wed, 09 Dec 2026 14:48:12 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 10 Dec 2026 01:26:02 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 04:25:56 +0000</lastBuildDate>
+    <item>
+      <title>除了 Antigravity，Agent 备选我只用 Hermes 了，但对 Hermes 这外观一言难尽，虽然尊</title>
+      <link>https://x.com/geekbb/status/2130881678608605310</link>
+      <description>&lt;p&gt;除了 Antigravity，Agent 备选我只用 Hermes 了，但对 Hermes 这外观一言难尽，虽然尊重个人审美，我还是要吐槽一句，这太难看了！&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZJo4Jla4AAsBYU.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;除了 Antigravity，Agent 备选我只用 Hermes 了，但对 Hermes 这外观一言难尽，虽然尊重个人审美，我还是要吐槽一句，这太难看了！&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZJo4Jla4AAsBYU.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2130881678608605310</guid>
+      <pubDate>Thu, 10 Dec 2026 04:25:56 +0000</pubDate>
+    </item>
     <item>
       <title>我有一个不好的习惯，十多年来注册了一堆域名，服务删了从来不清理二级域名，导致产生</title>
       <link>https://x.com/geekbb/status/2130836405618368644</link>
@@ -200,18 +210,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY6l8V9bsAA5OYw.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2129822252602650750</guid>
       <pubDate>Mon, 07 Dec 2026 06:16:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>Gemini 4 Neon 提醒我现在 5~7 ms 内网 P2P 已经打通了，你可以直接在 Syncthing 网页</title>
-      <link>https://x.com/geekbb/status/2129783428770062605</link>
-      <description>&lt;p&gt;Gemini 4 Neon 提醒我现在 5~7 ms 内网 P2P 已经打通了，你可以直接在 Syncthing 网页里把远程设备的地址改成优先走内网直连。&lt;br/&gt;&lt;br/&gt;改完之后，文件同步会直接走刚打通的 7 ms Tailscale 内网隧道满速同步，不再绕海外中继服务器！&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY6Cl64acAEvgPV.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/geekbb/status/2129121515799187802"&gt;@geekbb&lt;/a&gt;&lt;/p&gt;&lt;p&gt;闲来无事，让 Gemini 4 Neon 在 PVE 里开了一台 256MB 的独立 Debian LXC 跑 Tailscale 子网路由，OpenWrt 单 IP 放行 UDP，彻底告别 FRP 打洞，这应该是全屋无公网 IP 内网穿透最优解了吧。&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYwnsCwboAAaq35.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;Gemini 4 Neon 提醒我现在 5~7 ms 内网 P2P 已经打通了，你可以直接在 Syncthing 网页里把远程设备的地址改成优先走内网直连。&lt;br/&gt;&lt;br/&gt;改完之后，文件同步会直接走刚打通的 7 ms Tailscale 内网隧道满速同步，不再绕海外中继服务器！&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY6Cl64acAEvgPV.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/geekbb/status/2129121515799187802"&gt;@geekbb&lt;/a&gt;&lt;/p&gt;&lt;p&gt;闲来无事，让 Gemini 4 Neon 在 PVE 里开了一台 256MB 的独立 Debian LXC 跑 Tailscale 子网路由，OpenWrt 单 IP 放行 UDP，彻底告别 FRP 打洞，这应该是全屋无公网 IP 内网穿透最优解了吧。&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYwnsCwboAAaq35.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2129783428770062605</guid>
-      <pubDate>Mon, 07 Dec 2026 03:41:53 +0000</pubDate>
     </item>
   </channel>
 </rss>
