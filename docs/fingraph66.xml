@@ -6,7 +6,17 @@
     <description>Posts from x.com/fingraph66</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 10 Dec 2026 12:54:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 13:54:00 +0000</lastBuildDate>
+    <item>
+      <title>Media post</title>
+      <link>https://x.com/fingraph66/status/2131024635864977865</link>
+      <description>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZJ98phbsAABr-T.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZJ98phbsAABr-T.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fingraph66/status/2131024635864977865</guid>
+      <pubDate>Thu, 10 Dec 2026 13:54:00 +0000</pubDate>
+    </item>
     <item>
       <title>Media post</title>
       <link>https://x.com/fingraph66/status/2131009535833718806</link>
@@ -196,16 +206,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZE6vAAa8AAvcUD.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fingraph66/status/2130802421563642146</guid>
       <pubDate>Wed, 09 Dec 2026 23:11:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>世界黄金协会最新报告显示，2026年11月全球黄金ETF录得16亿美元净流出，为6月以来首次</title>
-      <link>https://x.com/fingraph66/status/2130786063513972914</link>
-      <description>&lt;p&gt;世界黄金协会最新报告显示，2026年11月全球黄金ETF录得16亿美元净流出，为6月以来首次出现月度资金净撤离，总资产管理规模随之下降7%至5020亿美元，总持仓量减少21吨至4254吨。分区域看，欧美投资者是本轮获利了结的主力——北美净流出10亿美元、欧洲净流出7.09亿美元；相比之下，亚洲市场仅小幅净流出600万美元。&lt;br/&gt;来源：边际Lab x FinGraph财经图集&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZE3BzJbgAAjGIr.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;世界黄金协会最新报告显示，2026年11月全球黄金ETF录得16亿美元净流出，为6月以来首次出现月度资金净撤离，总资产管理规模随之下降7%至5020亿美元，总持仓量减少21吨至4254吨。分区域看，欧美投资者是本轮获利了结的主力——北美净流出10亿美元、欧洲净流出7.09亿美元；相比之下，亚洲市场仅小幅净流出600万美元。&lt;br/&gt;来源：边际Lab x FinGraph财经图集&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZE3BzJbgAAjGIr.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fingraph66/status/2130786063513972914</guid>
-      <pubDate>Wed, 09 Dec 2026 22:06:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

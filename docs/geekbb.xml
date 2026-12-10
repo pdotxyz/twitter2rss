@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 10 Dec 2026 08:12:22 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 12:20:11 +0000</lastBuildDate>
+    <item>
+      <title>我发现很多消费概念都是伪需求，最近想买块便携屏搭配 Mac mini，结果一搜，15 寸 4K </title>
+      <link>https://x.com/geekbb/status/2131001028564987942</link>
+      <description>&lt;p&gt;我发现很多消费概念都是伪需求，最近想买块便携屏搭配 Mac mini，结果一搜，15 寸 4K 60Hz 的居然要 1100 ~ 1500 元，简直离谱。&lt;br/&gt;&lt;br/&gt;转头在京东搜 24 寸 4K 60Hz 显示器，正好碰见一款搞活动只要 700 多，HDMI PD TYPE-C 65W 接口很全，还送一堆线，便携与否根本不重要，实用才是王道，果断下单。到货检查了一下，没有坏点，只有两个亮点，这价格还要什么自行车。&lt;br/&gt;&lt;br/&gt;想起以前买过的双口软路由、四口小主机，都是贵的一逼，性能却完全不成正比，典型的 NAS 伪需求，也踩了不少坑。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZLS89YacAA1jG5.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;我发现很多消费概念都是伪需求，最近想买块便携屏搭配 Mac mini，结果一搜，15 寸 4K 60Hz 的居然要 1100 ~ 1500 元，简直离谱。&lt;br/&gt;&lt;br/&gt;转头在京东搜 24 寸 4K 60Hz 显示器，正好碰见一款搞活动只要 700 多，HDMI PD TYPE-C 65W 接口很全，还送一堆线，便携与否根本不重要，实用才是王道，果断下单。到货检查了一下，没有坏点，只有两个亮点，这价格还要什么自行车。&lt;br/&gt;&lt;br/&gt;想起以前买过的双口软路由、四口小主机，都是贵的一逼，性能却完全不成正比，典型的 NAS 伪需求，也踩了不少坑。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZLS89YacAA1jG5.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2131001028564987942</guid>
+      <pubDate>Thu, 10 Dec 2026 12:20:11 +0000</pubDate>
+    </item>
     <item>
       <title>Cool～ 给 Hermes Desktop 经典界面集成 Bot 导航、待办管理与日程视图的浅色和深色双</title>
       <link>https://x.com/geekbb/status/2130938661256740929</link>
@@ -202,16 +212,6 @@
       <content:encoded>&lt;p&gt;人类很快就能在 12 个月以内见证相当一千年的科学进步和发明创造。&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2129931388623409534</guid>
       <pubDate>Mon, 07 Dec 2026 13:29:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>这看起来真可怕，一只会追踪鼠标光标的 3D 程序化哥特风 ASCII 眼球。 内置 10 种程序</title>
-      <link>https://x.com/geekbb/status/2129859457673040013</link>
-      <description>&lt;p&gt;这看起来真可怕，一只会追踪鼠标光标的 3D 程序化哥特风 ASCII 眼球。&lt;br/&gt;&lt;br/&gt;内置 10 种程序化虹膜纹理、6 套主题及汉字/图片虹膜印记，提供 Rust 纯 CPU 桌面端、WebGL Wallpaper Engine 壁纸与 KDE Plasma 6 原生插件三个版本。&lt;br/&gt;&lt;br/&gt;https://github.com/excepterr/asciieye/&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2129801465829208065/img/W2btjol2gUmrBl9M.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;这看起来真可怕，一只会追踪鼠标光标的 3D 程序化哥特风 ASCII 眼球。&lt;br/&gt;&lt;br/&gt;内置 10 种程序化虹膜纹理、6 套主题及汉字/图片虹膜印记，提供 Rust 纯 CPU 桌面端、WebGL Wallpaper Engine 壁纸与 KDE Plasma 6 原生插件三个版本。&lt;br/&gt;&lt;br/&gt;https://github.com/excepterr/asciieye/&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2129801465829208065/img/W2btjol2gUmrBl9M.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2129859457673040013</guid>
-      <pubDate>Mon, 07 Dec 2026 08:44:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
