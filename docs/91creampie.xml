@@ -6,43 +6,7 @@
     <description>Posts from x.com/91creampie</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 09 Dec 2026 12:52:35 +0000</lastBuildDate>
-    <item>
-      <title>RT: Monad团队开源了一个Rust实现的量化框架，主要用于构建、研究、回测和实盘运行系统性</title>
-      <link>https://x.com/alacheng/status/2130586200608313801</link>
-      <description>&lt;p&gt;Monad团队开源了一个Rust实现的量化框架，主要用于构建、研究、回测和实盘运行系统性交易策略（尤其是做市/市场微观结构策略）&lt;br/&gt;&lt;br/&gt;特性：&lt;br/&gt;-市场数据录制与标准化：支持中心化交易所（CEX）、链上订单簿（CLOB，包括 Monad 上的 Kuru 等）以及部分 AMM，统一成同一套数据流。&lt;br/&gt;&lt;br/&gt;-信号研究与策略开发：提供市场数据解析器、信号图、订单逻辑等基础设施，方便定义新信号并围绕它们构建策略。&lt;br/&gt;&lt;br/&gt;-高精度模拟与实盘：支持队列精确的回放/模拟，并且研究、模拟、影子交易、实盘使用同一套代码路径，减少回测与实盘的差异。&lt;br/&gt;&lt;br/&gt;https://www.monte.trade/&lt;br/&gt;&lt;br/&gt;备注：Monad核心团队在高频交易领域深耕约8年，创始人在Jump Trading 担任过量化与交易团队负责人。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Monad团队开源了一个Rust实现的量化框架，主要用于构建、研究、回测和实盘运行系统性交易策略（尤其是做市/市场微观结构策略）&lt;br/&gt;&lt;br/&gt;特性：&lt;br/&gt;-市场数据录制与标准化：支持中心化交易所（CEX）、链上订单簿（CLOB，包括 Monad 上的 Kuru 等）以及部分 AMM，统一成同一套数据流。&lt;br/&gt;&lt;br/&gt;-信号研究与策略开发：提供市场数据解析器、信号图、订单逻辑等基础设施，方便定义新信号并围绕它们构建策略。&lt;br/&gt;&lt;br/&gt;-高精度模拟与实盘：支持队列精确的回放/模拟，并且研究、模拟、影子交易、实盘使用同一套代码路径，减少回测与实盘的差异。&lt;br/&gt;&lt;br/&gt;https://www.monte.trade/&lt;br/&gt;&lt;br/&gt;备注：Monad核心团队在高频交易领域深耕约8年，创始人在Jump Trading 担任过量化与交易团队负责人。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/alacheng/status/2130586200608313801</guid>
-      <pubDate>Wed, 09 Dec 2026 08:51:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>RT: 奥斯卡健康股票可能有风险，但期权交易者有机会获得 146% 的股息 $OSCR https://www.b</title>
-      <link>https://x.com/BarchartNews/status/2130350917782323664</link>
-      <description>&lt;p&gt;奥斯卡健康股票可能有风险，但期权交易者有机会获得 146% 的股息 $OSCR&lt;br/&gt;&lt;br/&gt;https://www.barchart.com/story/news/9190707/oscar-health-stock-may-be-risky-but-options-traders-have-a-shot-at-a-146-payout&lt;/p&gt;&lt;p&gt;Oscar Health Stock May Be Risky, But Options Traders Have a Shot at a 146% Payout $OSCR&lt;br/&gt;&lt;br/&gt;https://www.barchart.com/story/news/9190707/oscar-health-stock-may-be-risky-but-options-traders-have-a-shot-at-a-146-payout&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;奥斯卡健康股票可能有风险，但期权交易者有机会获得 146% 的股息 $OSCR&lt;br/&gt;&lt;br/&gt;https://www.barchart.com/story/news/9190707/oscar-health-stock-may-be-risky-but-options-traders-have-a-shot-at-a-146-payout&lt;/p&gt;&lt;p&gt;Oscar Health Stock May Be Risky, But Options Traders Have a Shot at a 146% Payout $OSCR&lt;br/&gt;&lt;br/&gt;https://www.barchart.com/story/news/9190707/oscar-health-stock-may-be-risky-but-options-traders-have-a-shot-at-a-146-payout&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/BarchartNews/status/2130350917782323664</guid>
-      <pubDate>Tue, 08 Dec 2026 17:16:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>RT: 可靠的算法我们监控大股市底部闪烁的概率为 95%。 关注第一季度的多周反弹。</title>
-      <link>https://x.com/saxena_puru/status/2130646791226077464</link>
-      <description>&lt;p&gt;可靠的算法我们监控大股市底部闪烁的概率为 95%。&lt;br/&gt;&lt;br/&gt;关注第一季度的多周反弹。&lt;/p&gt;&lt;p&gt;Reliable algorithm we monitor flashing 95% probability of a large stock market bottom.&lt;br/&gt;&lt;br/&gt;On watch for a multi-week rally into Q1.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZGTv6taoAAJn66.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;可靠的算法我们监控大股市底部闪烁的概率为 95%。&lt;br/&gt;&lt;br/&gt;关注第一季度的多周反弹。&lt;/p&gt;&lt;p&gt;Reliable algorithm we monitor flashing 95% probability of a large stock market bottom.&lt;br/&gt;&lt;br/&gt;On watch for a multi-week rally into Q1.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZGTv6taoAAJn66.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/saxena_puru/status/2130646791226077464</guid>
-      <pubDate>Wed, 09 Dec 2026 12:52:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>RT: 【交易记录贴】 BTC 48.25k空 2倍仓位 （短线摸针单，币安USDC合约价格） 窄止损500点</title>
-      <link>https://x.com/Jiangzhuoer2/status/2129835596474683717</link>
-      <description>&lt;p&gt;【交易记录贴】&lt;br/&gt;BTC 48.25k空 2倍仓位&lt;br/&gt;（短线摸针单，币安USDC合约价格）&lt;br/&gt;窄止损500点&lt;br/&gt;&lt;br/&gt;《摸针单原理》https://x.com/Jiangzhuoer2/status/2125305375352369438&lt;br/&gt;《3次典型摸针单讲解》https://x.com/Jiangzhuoer2/status/2127413068758200604&lt;br/&gt;《什么是摸针成功的形态》https://x.com/Jiangzhuoer2/status/2127779739880554998&lt;br/&gt;&lt;br/&gt;【摸针单历史记录】&lt;br/&gt;4负（亏4.5%）+4平+5胜（赚9.67%）=13单（总赚5.17%）&lt;br/&gt;&lt;br/&gt;26年12月6日，保本走：https://x.com/Jiangzhuoer2/status/2129599136374944230&lt;br/&gt;26年12月4日，亏2%：https://x.com/Jiangzhuoer2/status/2128828548395975001&lt;br/&gt;26年12月4日，赚1.44%：https://x.com/Jiangzhuoer2/status/2128791325017526481&lt;br/&gt;26年12月3日，保本走：https://x.com/Jiangzhuoer2/status/2128426507093889377&lt;br/&gt;26年12月3日，赚1.78%：https://x.com/Jiangzhuoer2/status/2128384706421080175&lt;br/&gt;26年12月3日，亏1%：https://x.com/Jiangzhuoer2/status/2128371078548636084&lt;br/&gt;26年12月3日，亏1%：https://x.com/Jiangzhuoer2/status/2128366917341880803&lt;br/&gt;26年12月3日，赚3.18%：https://x.com/Jiangzhuoer2/status/2128344311448420789&lt;br/&gt;从此时间往后改为2倍仓位&lt;br/&gt;26年12月2日，赚1.00%：https://x.com/Jiangzhuoer2/status/2127601020390060387&lt;br/&gt;26年12月1日，保本走：https://x.com/Jiangzhuoer2/status/2127601020390060387&lt;br/&gt;26年11月30日，赚2.27%：https://x.com/Jiangzhuoer2/status/2127183832889848090&lt;br/&gt;26年11月29日，亏0.5%：https://x.com/Jiangzhuoer2/status/2126984740825903279&lt;br/&gt;26年11月25日，保本走：https://x.com/Jiangzhuoer2/status/2125598572393709716&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Jiangzhuoer2/status/2127779739880554998"&gt;@Jiangzhuoer2&lt;/a&gt;&lt;/p&gt;&lt;p&gt;早上的摸针空单，&lt;br/&gt;https://x.com/Jiangzhuoer2/status/2127601020390060387&lt;br/&gt;&lt;br/&gt;当时说【感觉跌不下去， 这不是摸针成功的形态】&lt;br/&gt;保本走后，果然接着涨了。&lt;br/&gt;&lt;br/&gt;说一下怎么感觉的：&lt;br/&gt;&lt;br/&gt;1、摸针最成功的情况，&lt;br/&gt;一进去就会反向快速走，&lt;br/&gt;一进去就是浮盈状态，&lt;br/&gt;这种一般要求几个条件都凑足，&lt;br/&gt;关键支撑阻力位+1分钟大振幅+放大量，&lt;br/&gt;这种针到波段反转点，&lt;br/&gt;用1分钟线看一下，&lt;br/&gt;形态都很典型。&lt;br/&gt;&lt;br/&gt;2、差一点的，&lt;br/&gt;就是摸针后不越过针尖，&lt;br/&gt;反向慢慢走，&lt;br/&gt;这种慢慢等也能盈利。&lt;br/&gt;&lt;br/&gt;3、再差一些的，&lt;br/&gt;就是早上这种情况，&lt;br/&gt;摸针以后震荡，&lt;br/&gt;多次接近针尖，&lt;br/&gt;甚至早上还连续两次越过针尖，&lt;br/&gt;虽然只越过了一点，&lt;br/&gt;但也足以判定反转的概率不高。&lt;br/&gt;&lt;br/&gt;并且插针位置也不是支撑阻力位，&lt;br/&gt;放量也不大够，&lt;br/&gt;这时候就保本或小亏一点走。&lt;br/&gt;&lt;br/&gt;4、最差的就是，&lt;br/&gt;插针以后反向距离很短，&lt;br/&gt;没法提高到保本损，&lt;br/&gt;短时间继续正向走，&lt;br/&gt;被迫-0.5%止损出局。&lt;br/&gt;&lt;br/&gt;《摸针单原理》https://x.com/Jiangzhuoer2/status/2125305375352369438&lt;br/&gt;《3次典型摸针单讲解》https://x.com/Jiangzhuoer2/status/2127413068758200604&lt;br/&gt;&lt;br/&gt;【摸针单历史记录】&lt;br/&gt;26年12月1日，保本走：https://x.com/Jiangzhuoer2/status/2127601020390060387&lt;br/&gt;26年11月30日，赚2.27%：https://x.com/Jiangzhuoer2/status/2127183832889848090&lt;br/&gt;26年11月29日，亏0.5%：https://x.com/Jiangzhuoer2/status/2126984740825903279&lt;br/&gt;26年11月25日，保本走：https://x.com/Jiangzhuoer2/status/2125598572393709716&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYdhPjZaoAACO-v.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;【交易记录贴】&lt;br/&gt;BTC 48.25k空 2倍仓位&lt;br/&gt;（短线摸针单，币安USDC合约价格）&lt;br/&gt;窄止损500点&lt;br/&gt;&lt;br/&gt;《摸针单原理》https://x.com/Jiangzhuoer2/status/2125305375352369438&lt;br/&gt;《3次典型摸针单讲解》https://x.com/Jiangzhuoer2/status/2127413068758200604&lt;br/&gt;《什么是摸针成功的形态》https://x.com/Jiangzhuoer2/status/2127779739880554998&lt;br/&gt;&lt;br/&gt;【摸针单历史记录】&lt;br/&gt;4负（亏4.5%）+4平+5胜（赚9.67%）=13单（总赚5.17%）&lt;br/&gt;&lt;br/&gt;26年12月6日，保本走：https://x.com/Jiangzhuoer2/status/2129599136374944230&lt;br/&gt;26年12月4日，亏2%：https://x.com/Jiangzhuoer2/status/2128828548395975001&lt;br/&gt;26年12月4日，赚1.44%：https://x.com/Jiangzhuoer2/status/2128791325017526481&lt;br/&gt;26年12月3日，保本走：https://x.com/Jiangzhuoer2/status/2128426507093889377&lt;br/&gt;26年12月3日，赚1.78%：https://x.com/Jiangzhuoer2/status/2128384706421080175&lt;br/&gt;26年12月3日，亏1%：https://x.com/Jiangzhuoer2/status/2128371078548636084&lt;br/&gt;26年12月3日，亏1%：https://x.com/Jiangzhuoer2/status/2128366917341880803&lt;br/&gt;26年12月3日，赚3.18%：https://x.com/Jiangzhuoer2/status/2128344311448420789&lt;br/&gt;从此时间往后改为2倍仓位&lt;br/&gt;26年12月2日，赚1.00%：https://x.com/Jiangzhuoer2/status/2127601020390060387&lt;br/&gt;26年12月1日，保本走：https://x.com/Jiangzhuoer2/status/2127601020390060387&lt;br/&gt;26年11月30日，赚2.27%：https://x.com/Jiangzhuoer2/status/2127183832889848090&lt;br/&gt;26年11月29日，亏0.5%：https://x.com/Jiangzhuoer2/status/2126984740825903279&lt;br/&gt;26年11月25日，保本走：https://x.com/Jiangzhuoer2/status/2125598572393709716&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Jiangzhuoer2/status/2127779739880554998"&gt;@Jiangzhuoer2&lt;/a&gt;&lt;/p&gt;&lt;p&gt;早上的摸针空单，&lt;br/&gt;https://x.com/Jiangzhuoer2/status/2127601020390060387&lt;br/&gt;&lt;br/&gt;当时说【感觉跌不下去， 这不是摸针成功的形态】&lt;br/&gt;保本走后，果然接着涨了。&lt;br/&gt;&lt;br/&gt;说一下怎么感觉的：&lt;br/&gt;&lt;br/&gt;1、摸针最成功的情况，&lt;br/&gt;一进去就会反向快速走，&lt;br/&gt;一进去就是浮盈状态，&lt;br/&gt;这种一般要求几个条件都凑足，&lt;br/&gt;关键支撑阻力位+1分钟大振幅+放大量，&lt;br/&gt;这种针到波段反转点，&lt;br/&gt;用1分钟线看一下，&lt;br/&gt;形态都很典型。&lt;br/&gt;&lt;br/&gt;2、差一点的，&lt;br/&gt;就是摸针后不越过针尖，&lt;br/&gt;反向慢慢走，&lt;br/&gt;这种慢慢等也能盈利。&lt;br/&gt;&lt;br/&gt;3、再差一些的，&lt;br/&gt;就是早上这种情况，&lt;br/&gt;摸针以后震荡，&lt;br/&gt;多次接近针尖，&lt;br/&gt;甚至早上还连续两次越过针尖，&lt;br/&gt;虽然只越过了一点，&lt;br/&gt;但也足以判定反转的概率不高。&lt;br/&gt;&lt;br/&gt;并且插针位置也不是支撑阻力位，&lt;br/&gt;放量也不大够，&lt;br/&gt;这时候就保本或小亏一点走。&lt;br/&gt;&lt;br/&gt;4、最差的就是，&lt;br/&gt;插针以后反向距离很短，&lt;br/&gt;没法提高到保本损，&lt;br/&gt;短时间继续正向走，&lt;br/&gt;被迫-0.5%止损出局。&lt;br/&gt;&lt;br/&gt;《摸针单原理》https://x.com/Jiangzhuoer2/status/2125305375352369438&lt;br/&gt;《3次典型摸针单讲解》https://x.com/Jiangzhuoer2/status/2127413068758200604&lt;br/&gt;&lt;br/&gt;【摸针单历史记录】&lt;br/&gt;26年12月1日，保本走：https://x.com/Jiangzhuoer2/status/2127601020390060387&lt;br/&gt;26年11月30日，赚2.27%：https://x.com/Jiangzhuoer2/status/2127183832889848090&lt;br/&gt;26年11月29日，亏0.5%：https://x.com/Jiangzhuoer2/status/2126984740825903279&lt;br/&gt;26年11月25日，保本走：https://x.com/Jiangzhuoer2/status/2125598572393709716&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYdhPjZaoAACO-v.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/Jiangzhuoer2/status/2129835596474683717</guid>
-      <pubDate>Mon, 07 Dec 2026 07:09:11 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 26 Feb 2026 03:31:20 +0000</lastBuildDate>
     <item>
       <title>RT: 相互仇恨或不喜欢的国家： 🇮🇳 印度 → 🇵🇰 巴基斯坦 🇨🇳 中国 → 🇺🇸 美国 🇨🇳中国→🇹🇼台湾 🇦</title>
       <link>https://x.com/Globalstats11/status/2026862619181855002</link>
@@ -62,14 +26,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/GQVdyK2bgAAbJjX.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/91creampie/status/1802950385583427912</guid>
       <pubDate>Tue, 18 Jun 2024 06:24:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>RT: 瑞幸咖啡用美股投资者补贴中国消费者，我们光荣的接盘 $MOBILE 为水深火热的美国底层</title>
-      <link>https://x.com/keyahayek/status/1735188375815197180</link>
-      <description>&lt;p&gt;瑞幸咖啡用美股投资者补贴中国消费者，我们光荣的接盘 $MOBILE 为水深火热的美国底层尼哥老墨兄弟们充话费。&lt;br/&gt;&lt;br/&gt;懂？&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;瑞幸咖啡用美股投资者补贴中国消费者，我们光荣的接盘 $MOBILE 为水深火热的美国底层尼哥老墨兄弟们充话费。&lt;br/&gt;&lt;br/&gt;懂？&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/keyahayek/status/1735188375815197180</guid>
-      <pubDate>Thu, 14 Dec 2023 06:42:01 +0000</pubDate>
     </item>
     <item>
       <title>RT: 市场上有6万亿美金需要配置资产。这个数字相比2018年已经翻倍。当前这些资金在货币市</title>
@@ -172,6 +128,56 @@
       <content:encoded>&lt;p&gt;新加坡可不是资本好的避风港&lt;br/&gt;&lt;br/&gt;专制资本主义&lt;br/&gt;&lt;br/&gt;处处透露着中华文化的鸡贼&lt;br/&gt;&lt;br/&gt;关门打狗不是一次两次了&lt;br/&gt;&lt;br/&gt;不全盘西化的东亚地区&lt;br/&gt;&lt;br/&gt;都不能去&lt;br/&gt;&lt;br/&gt;台湾完成了70%&lt;br/&gt;&lt;br/&gt;还是大批台湾人移民离开&lt;br/&gt;&lt;br/&gt;可见一斑&lt;br/&gt;&lt;br/&gt;日本算完成90%&lt;br/&gt;&lt;br/&gt;可以考虑落脚&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/jessyshen/status/1726440245485244512</guid>
       <pubDate>Mon, 20 Nov 2023 03:20:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>RT @stacy_muur: 27个值得考虑的低价币↓ ❯𝗟𝟭𝗮𝗻𝗱𝗟𝟮𝗯𝗹𝗼𝗰𝗸𝗰𝗵𝗮𝗶𝗻𝘀 本月增长领先者：$SOL (+165%) 和 $CRO (</title>
+      <link>https://x.com/stacy_muur/status/1723361355363975497</link>
+      <description>&lt;p&gt;27个值得考虑的低价币↓&lt;br/&gt;&lt;br/&gt;❯𝗟𝟭𝗮𝗻𝗱𝗟𝟮𝗯𝗹𝗼𝗰𝗸𝗰𝗵𝗮𝗶𝗻𝘀&lt;br/&gt;&lt;br/&gt;本月增长领先者：$SOL (+165%) 和 $CRO (+112%)&lt;br/&gt;&lt;br/&gt;还是便宜：&lt;br/&gt;•@BNBCHAIN，$BNB（+21%）&lt;br/&gt;• @litecoin，LTC 美元（+23%）&lt;br/&gt;•@trondao，$TRX（+25%）&lt;br/&gt;&lt;br/&gt;🧵1/10&lt;/p&gt;&lt;p&gt;27 low-priced coins worth considering ↓&lt;br/&gt;&lt;br/&gt;❯ 𝗟𝟭 𝗮𝗻𝗱 𝗟𝟮 𝗯𝗹𝗼𝗰𝗸𝗰𝗵𝗮𝗶𝗻𝘀&lt;br/&gt;&lt;br/&gt;Growth leaders this month: $SOL (+165%) and $CRO (+112%)&lt;br/&gt;&lt;br/&gt;Still cheap:&lt;br/&gt;• @BNBCHAIN, $BNB (+21%)&lt;br/&gt;• @litecoin, $LTC (+23%)&lt;br/&gt;• @trondao, $TRX (+25%)&lt;br/&gt;&lt;br/&gt;🧵 1/10&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/F-qcAv-aMAA32WA.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;27个值得考虑的低价币↓&lt;br/&gt;&lt;br/&gt;❯𝗟𝟭𝗮𝗻𝗱𝗟𝟮𝗯𝗹𝗼𝗰𝗸𝗰𝗵𝗮𝗶𝗻𝘀&lt;br/&gt;&lt;br/&gt;本月增长领先者：$SOL (+165%) 和 $CRO (+112%)&lt;br/&gt;&lt;br/&gt;还是便宜：&lt;br/&gt;•@BNBCHAIN，$BNB（+21%）&lt;br/&gt;• @litecoin，LTC 美元（+23%）&lt;br/&gt;•@trondao，$TRX（+25%）&lt;br/&gt;&lt;br/&gt;🧵1/10&lt;/p&gt;&lt;p&gt;27 low-priced coins worth considering ↓&lt;br/&gt;&lt;br/&gt;❯ 𝗟𝟭 𝗮𝗻𝗱 𝗟𝟮 𝗯𝗹𝗼𝗰𝗸𝗰𝗵𝗮𝗶𝗻𝘀&lt;br/&gt;&lt;br/&gt;Growth leaders this month: $SOL (+165%) and $CRO (+112%)&lt;br/&gt;&lt;br/&gt;Still cheap:&lt;br/&gt;• @BNBCHAIN, $BNB (+21%)&lt;br/&gt;• @litecoin, $LTC (+23%)&lt;br/&gt;• @trondao, $TRX (+25%)&lt;br/&gt;&lt;br/&gt;🧵 1/10&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/F-qcAv-aMAA32WA.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/stacy_muur/status/1723361355363975497</guid>
+      <pubDate>Sat, 11 Nov 2023 15:25:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>RT @redacted_noah: 过去几周我的时间表</title>
+      <link>https://x.com/redacted_noah/status/1724869459460923864</link>
+      <description>&lt;p&gt;过去几周我的时间表&lt;/p&gt;&lt;p&gt;My timeline this last few weeks&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/F-_3oQ_W8AATOls.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;过去几周我的时间表&lt;/p&gt;&lt;p&gt;My timeline this last few weeks&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/F-_3oQ_W8AATOls.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/redacted_noah/status/1724869459460923864</guid>
+      <pubDate>Wed, 15 Nov 2023 19:18:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>RT @lidangzzz: 过去三四年最成功的投资，就是卖房去买城投债（当然不能是非标债）。 如果你在2019年</title>
+      <link>https://x.com/lidangzzz/status/1724841164870713687</link>
+      <description>&lt;p&gt;过去三四年最成功的投资，就是卖房去买城投债（当然不能是非标债）。&lt;br/&gt;&lt;br/&gt;如果你在2019年卖房套现，拿出来几百万、几千万人民币，直接all in贵州城投债，把每年11%的利率吃到嘴里。&lt;br/&gt;&lt;br/&gt;那么，你就是全国人民的爹。&lt;br/&gt;&lt;br/&gt;全国到处再融资、展期、大放水、体制内停薪、缩编、乱收费，就为了咬着牙把你的钱还上。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;过去三四年最成功的投资，就是卖房去买城投债（当然不能是非标债）。&lt;br/&gt;&lt;br/&gt;如果你在2019年卖房套现，拿出来几百万、几千万人民币，直接all in贵州城投债，把每年11%的利率吃到嘴里。&lt;br/&gt;&lt;br/&gt;那么，你就是全国人民的爹。&lt;br/&gt;&lt;br/&gt;全国到处再融资、展期、大放水、体制内停薪、缩编、乱收费，就为了咬着牙把你的钱还上。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/1724841164870713687</guid>
+      <pubDate>Wed, 15 Nov 2023 17:25:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>RT @BeijingDai: 加拿大真是无耻。它的寄宿学校是集中营，虐待甚至屠杀天真的印度儿童，将他们埋在操场</title>
+      <link>https://x.com/BeijingDai/status/1719564406328283515</link>
+      <description>&lt;p&gt;加拿大真是无耻。它的寄宿学校是集中营，虐待甚至屠杀天真的印度儿童，将他们埋在操场上。他们以为中国的寄宿学校都一样，甚至在微博上虚伪地教育中国不要这样做。 &lt;br/&gt;&lt;br/&gt;这是胡说八道。中国的寄宿学校是真正的学校，我高中时（1994-1997）就读于这样的学校。那时条件很差，40多人住在一个​​大宿舍，上下铺，吃饭在学校食堂。 &lt;br/&gt;&lt;br/&gt;我们可以吃饱睡好（习惯了打呼噜之后）。价格便宜，贫困家庭也能买得起。我们每天学习12个小时，老师很严格，但我们偶尔也会偷偷溜出去玩电子游戏。&lt;/p&gt;&lt;p&gt;Canada is shameless. Its boarding schools were concentration camps that mistreats or even massacres naive Indian children, burying them in the playground. They assume that China&amp;#x27;s boarding schools are the same, and even hypocritically educate China on Weibo not to do so. &lt;br/&gt;&lt;br/&gt;This is bullshit. The boarding school in China is real school, and I attended such a school in my high school (1994-1997). At that time, the conditions were very poor, with more than 40 people living in a big dormitory with bunk beds, and eating in the school cafeteria. &lt;br/&gt;&lt;br/&gt;We can eat enough and sleep well (after getting used to snoring). The price was cheap enough for poor family to afford. We studied for 12 hours every day, and the teacher was very strict, but we occasionally sneaked out to play video games.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/F90anfJasAAvmeH.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;加拿大真是无耻。它的寄宿学校是集中营，虐待甚至屠杀天真的印度儿童，将他们埋在操场上。他们以为中国的寄宿学校都一样，甚至在微博上虚伪地教育中国不要这样做。 &lt;br/&gt;&lt;br/&gt;这是胡说八道。中国的寄宿学校是真正的学校，我高中时（1994-1997）就读于这样的学校。那时条件很差，40多人住在一个​​大宿舍，上下铺，吃饭在学校食堂。 &lt;br/&gt;&lt;br/&gt;我们可以吃饱睡好（习惯了打呼噜之后）。价格便宜，贫困家庭也能买得起。我们每天学习12个小时，老师很严格，但我们偶尔也会偷偷溜出去玩电子游戏。&lt;/p&gt;&lt;p&gt;Canada is shameless. Its boarding schools were concentration camps that mistreats or even massacres naive Indian children, burying them in the playground. They assume that China&amp;#x27;s boarding schools are the same, and even hypocritically educate China on Weibo not to do so. &lt;br/&gt;&lt;br/&gt;This is bullshit. The boarding school in China is real school, and I attended such a school in my high school (1994-1997). At that time, the conditions were very poor, with more than 40 people living in a big dormitory with bunk beds, and eating in the school cafeteria. &lt;br/&gt;&lt;br/&gt;We can eat enough and sleep well (after getting used to snoring). The price was cheap enough for poor family to afford. We studied for 12 hours every day, and the teacher was very strict, but we occasionally sneaked out to play video games.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/F90anfJasAAvmeH.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/BeijingDai/status/1719564406328283515</guid>
+      <pubDate>Wed, 01 Nov 2023 03:57:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>RT @lesliewins_: 给在香港的泼个冷水 1，没有创新和想象力的项目无法创造现象级的产品，走不远。 2，中</title>
+      <link>https://x.com/lesliewins_/status/1646015172274946048</link>
+      <description>&lt;p&gt;给在香港的泼个冷水&lt;br/&gt;1，没有创新和想象力的项目无法创造现象级的产品，走不远。&lt;br/&gt;2，中国是Retail 市场，不是Builder市场&lt;br/&gt;3，Crypto是全球市场，狭隘民族观会束缚住&lt;br/&gt;4，香港更像是为资金出去准备的，不是Builder准备的&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/FtfSEVXaUAEmS1J.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/FtfSEVUaUAEk3jF.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;给在香港的泼个冷水&lt;br/&gt;1，没有创新和想象力的项目无法创造现象级的产品，走不远。&lt;br/&gt;2，中国是Retail 市场，不是Builder市场&lt;br/&gt;3，Crypto是全球市场，狭隘民族观会束缚住&lt;br/&gt;4，香港更像是为资金出去准备的，不是Builder准备的&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/FtfSEVXaUAEmS1J.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/FtfSEVUaUAEk3jF.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lesliewins_/status/1646015172274946048</guid>
+      <pubDate>Wed, 12 Apr 2023 04:59:33 +0000</pubDate>
     </item>
   </channel>
 </rss>
