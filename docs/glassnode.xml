@@ -6,7 +6,19 @@
     <description>Posts from x.com/glassnode</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 09 Dec 2026 21:13:33 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 09:20:35 +0000</lastBuildDate>
+    <item>
+      <title>上周股市崩盘期间介入的买家已经恢复盈利。 本周转手的硬币平均价格为 47,600 美元。</title>
+      <link>https://x.com/glassnode/status/2130955827574169680</link>
+      <description>&lt;p&gt;上周股市崩盘期间介入的买家已经恢复盈利。&lt;br/&gt;&lt;br/&gt;本周转手的硬币平均价格为 47,600 美元。现在价格略高于该价格。&lt;br/&gt;&lt;br/&gt;所有今年早些时候购买的人仍然处于水深火热之中。&lt;/p&gt;&lt;p&gt;The buyers who stepped in during last week&amp;#x27;s crash are already back in profit.&lt;br/&gt;&lt;br/&gt;Coins that changed hands this week cost $47.6K on average. Price now sits just above that.&lt;br/&gt;&lt;br/&gt;Everyone who bought earlier in the year is still under water.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZKpk8GW4AAXuzY.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/glassnode/status/2130332271164924340"&gt;@glassnode&lt;/a&gt;&lt;/p&gt;&lt;p&gt;比特币三天内下跌 27%，持有者遭遇历史上最大的美元损失。&lt;br/&gt;&lt;br/&gt;我们最新的每周链上报告包含另外十二项分析，包括旧代币的变动、杠杆率、过去的崩盘等等。 https://x.com/i/article/2130330668072607744&lt;/p&gt;&lt;p&gt;Bitcoin fell 27% in three days, and holders locked in the largest dollar losses in history.&lt;br/&gt;&lt;br/&gt;Our latest Week On-chain report contains twelve more analyses, including the movements of old coins, leverage, past crashes and much more. https://x.com/i/article/2130330668072607744&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;上周股市崩盘期间介入的买家已经恢复盈利。&lt;br/&gt;&lt;br/&gt;本周转手的硬币平均价格为 47,600 美元。现在价格略高于该价格。&lt;br/&gt;&lt;br/&gt;所有今年早些时候购买的人仍然处于水深火热之中。&lt;/p&gt;&lt;p&gt;The buyers who stepped in during last week&amp;#x27;s crash are already back in profit.&lt;br/&gt;&lt;br/&gt;Coins that changed hands this week cost $47.6K on average. Price now sits just above that.&lt;br/&gt;&lt;br/&gt;Everyone who bought earlier in the year is still under water.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZKpk8GW4AAXuzY.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/glassnode/status/2130332271164924340"&gt;@glassnode&lt;/a&gt;&lt;/p&gt;&lt;p&gt;比特币三天内下跌 27%，持有者遭遇历史上最大的美元损失。&lt;br/&gt;&lt;br/&gt;我们最新的每周链上报告包含另外十二项分析，包括旧代币的变动、杠杆率、过去的崩盘等等。 https://x.com/i/article/2130330668072607744&lt;/p&gt;&lt;p&gt;Bitcoin fell 27% in three days, and holders locked in the largest dollar losses in history.&lt;br/&gt;&lt;br/&gt;Our latest Week On-chain report contains twelve more analyses, including the movements of old coins, leverage, past crashes and much more. https://x.com/i/article/2130330668072607744&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/glassnode/status/2130955827574169680</guid>
+      <pubDate>Thu, 10 Dec 2026 09:20:35 +0000</pubDate>
+    </item>
     <item>
       <title>美联储因美元升值而加息。 美元指数尚未到达下跌通道的顶部。但 2023 年和 2024 年涨</title>
       <link>https://x.com/glassnode/status/2130772866966696291</link>
@@ -214,18 +226,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY9EezHW4AAQVd0.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/glassnode/status/2130027844655059275</guid>
       <pubDate>Mon, 07 Dec 2026 19:53:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>交易所也正在将比特币从量子暴露地址上移走。 我们的第一次统计仅跟踪 P2PK 和 Taproo</title>
-      <link>https://x.com/glassnode/status/2130006839568048182</link>
-      <description>&lt;p&gt;交易所也正在将比特币从量子暴露地址上移走。&lt;br/&gt;&lt;br/&gt;我们的第一次统计仅跟踪 P2PK 和 Taproot 硬币。由于地址被重复使用，暴露的供应量在 3 天内减少了 38.3 万 BTC。&lt;br/&gt;&lt;br/&gt;币安和 Coinbase 引领了这一举措。双方本周都宣布了后量子措施。&lt;/p&gt;&lt;p&gt;Exchanges are moving Bitcoin off quantum-exposed addresses too.&lt;br/&gt;&lt;br/&gt;Our first count tracked only P2PK and Taproot coins. With reused addresses, exposed supply fell by 383K BTC in 3 days.&lt;br/&gt;&lt;br/&gt;Binance and Coinbase led the move. Both announced post-quantum steps this week.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY9Kc0nW4AAsIXQ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/glassnode/status/2129925125294420054"&gt;@glassnode&lt;/a&gt;&lt;/p&gt;&lt;p&gt;比特币持有者正急于向量子计算机隐藏 1.5B 美元。&lt;br/&gt;&lt;br/&gt;在过去 30 天里，大约有 32K BTC 留下了未来量子计算机可能破解其密钥的地址，这是自 2013 年以来最快的速度。&lt;br/&gt;&lt;br/&gt;将硬币转移到新地址会隐藏密钥，直到硬币再次移动。&lt;/p&gt;&lt;p&gt;Bitcoin holders are rushing to hide $1.5B from quantum computers.&lt;br/&gt;&lt;br/&gt;In the last 30 days, about 32K BTC left addresses whose keys a future quantum computer might crack, the fastest pace since 2013.&lt;br/&gt;&lt;br/&gt;Moving coins to a fresh address hides the key until the coins move again.&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY7_Pk0XsAAlR5x.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;交易所也正在将比特币从量子暴露地址上移走。&lt;br/&gt;&lt;br/&gt;我们的第一次统计仅跟踪 P2PK 和 Taproot 硬币。由于地址被重复使用，暴露的供应量在 3 天内减少了 38.3 万 BTC。&lt;br/&gt;&lt;br/&gt;币安和 Coinbase 引领了这一举措。双方本周都宣布了后量子措施。&lt;/p&gt;&lt;p&gt;Exchanges are moving Bitcoin off quantum-exposed addresses too.&lt;br/&gt;&lt;br/&gt;Our first count tracked only P2PK and Taproot coins. With reused addresses, exposed supply fell by 383K BTC in 3 days.&lt;br/&gt;&lt;br/&gt;Binance and Coinbase led the move. Both announced post-quantum steps this week.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY9Kc0nW4AAsIXQ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/glassnode/status/2129925125294420054"&gt;@glassnode&lt;/a&gt;&lt;/p&gt;&lt;p&gt;比特币持有者正急于向量子计算机隐藏 1.5B 美元。&lt;br/&gt;&lt;br/&gt;在过去 30 天里，大约有 32K BTC 留下了未来量子计算机可能破解其密钥的地址，这是自 2013 年以来最快的速度。&lt;br/&gt;&lt;br/&gt;将硬币转移到新地址会隐藏密钥，直到硬币再次移动。&lt;/p&gt;&lt;p&gt;Bitcoin holders are rushing to hide $1.5B from quantum computers.&lt;br/&gt;&lt;br/&gt;In the last 30 days, about 32K BTC left addresses whose keys a future quantum computer might crack, the fastest pace since 2013.&lt;br/&gt;&lt;br/&gt;Moving coins to a fresh address hides the key until the coins move again.&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY7_Pk0XsAAlR5x.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/glassnode/status/2130006839568048182</guid>
-      <pubDate>Mon, 07 Dec 2026 18:29:38 +0000</pubDate>
     </item>
   </channel>
 </rss>
