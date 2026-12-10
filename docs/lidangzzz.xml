@@ -6,7 +6,37 @@
     <description>Posts from x.com/lidangzzz</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 10 Dec 2026 05:03:07 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 06:23:34 +0000</lastBuildDate>
+    <item>
+      <title>曹丰泽的脸都快被打烂了🤣</title>
+      <link>https://x.com/lidangzzz/status/2130911280538251760</link>
+      <description>&lt;p&gt;曹丰泽的脸都快被打烂了🤣&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZKEhCeWQAE4xeb.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;曹丰泽的脸都快被打烂了🤣&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZKEhCeWQAE4xeb.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2130911280538251760</guid>
+      <pubDate>Thu, 10 Dec 2026 06:23:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>这种事不给你隔三差五上个新闻，天天让你活在抖音的信息茧房里，你他妈真以为全中国都</title>
+      <link>https://x.com/lidangzzz/status/2130907980849639761</link>
+      <description>&lt;p&gt;这种事不给你隔三差五上个新闻，天天让你活在抖音的信息茧房里，你他妈真以为全中国都是上海，到处一片歌舞升平了。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZKBg_oW0AAPkMm.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;这种事不给你隔三差五上个新闻，天天让你活在抖音的信息茧房里，你他妈真以为全中国都是上海，到处一片歌舞升平了。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZKBg_oW0AAPkMm.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2130907980849639761</guid>
+      <pubDate>Thu, 10 Dec 2026 06:10:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>哈哈哈哈哈哈哈哈哈哈哈大傻逼</title>
+      <link>https://x.com/lidangzzz/status/2130907097542103071</link>
+      <description>&lt;p&gt;哈哈哈哈哈哈哈哈哈哈哈大傻逼&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZKArUXWYAAohU2.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;哈哈哈哈哈哈哈哈哈哈哈大傻逼&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZKArUXWYAAohU2.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2130907097542103071</guid>
+      <pubDate>Thu, 10 Dec 2026 06:06:57 +0000</pubDate>
+    </item>
     <item>
       <title>高凤山诞辰105年纪念专场，北京曲艺已经全面凋零。 我的师姑王玉兰已经步入暮年， 北</title>
       <link>https://x.com/lidangzzz/status/2130891034200584646</link>
@@ -160,32 +190,6 @@
       <content:encoded>&lt;p&gt;如果当年我们袁世凯的中华民国政府能争口气，把孙中山和国民革命军这些逆贼们尽早剿灭，尽早防止被孙中山这些逆贼篡改了“中华民国”国祚和名号，&lt;br/&gt;&lt;br/&gt;现在天津早就崛起了，天津的经济地位将把上海和深圳彻底甩开，甚至袁世凯、黎元洪、段祺瑞、冯国璋、张作霖、徐世昌会协商把首都搬到天津， &lt;br/&gt;&lt;br/&gt;比如把中华民国政府搬到赤峰道和陕西路交口，离这几位的老宅子还能近一点，最好脸对脸贴着党哥故居，党哥就能投资加盟个超意兴把子肉，给他们中午卖盒饭了。&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/lidangzzz/status/2130456725933224133</guid>
       <pubDate>Wed, 09 Dec 2026 00:17:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>我重新思考了一下， 1. 对于agent写并且运行一个语言，生态不是问题，因为可以手搓eve</title>
-      <link>https://x.com/lidangzzz/status/2130453418313474138</link>
-      <description>&lt;p&gt;我重新思考了一下，&lt;br/&gt;&lt;br/&gt;1. 对于agent写并且运行一个语言，生态不是问题，因为可以手搓everything，测试everything，除了非常专精或者无法test的功能（比如芯片、模拟仿真、力学）；&lt;br/&gt;&lt;br/&gt;2. llm inference的速度同样很慢，慢到连I/O都不是瓶颈了，所以绝大多数场景下，不用追求极致性能；&lt;br/&gt;&lt;br/&gt;3. 当今很多sandbox跑multiagent，最大的瓶颈其实恰恰就是RAM和storage，放弃选择interpreter的最核心原因，恰恰是因为这些virtual machine的内存利用率太低，稍微大一点的struct或者vector能轻松爆出来几十倍的内存，这是最吃资源的一个巨大问题——因为cpu性能不够你还可以等，ram不够就只能爆了。&lt;br/&gt;&lt;br/&gt;另一个问题就是storage，编译型语言大量生成cache和binary，这些artifacts很容易爆满一套4TB的NAND，如果跑multi agent又不及时清理和回收掉这些storage，也很容易爆满。&lt;br/&gt;&lt;br/&gt;所以最好用的就是Rust Elastic Build， https://github.com/RSI-Labs/Rust-Elastic-Build ，直接给你主动计数，主动回收，任何repo不用的artifacts，这个server直接抢夺式给你删了。&lt;br/&gt;&lt;br/&gt;就这么简单。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;我重新思考了一下，&lt;br/&gt;&lt;br/&gt;1. 对于agent写并且运行一个语言，生态不是问题，因为可以手搓everything，测试everything，除了非常专精或者无法test的功能（比如芯片、模拟仿真、力学）；&lt;br/&gt;&lt;br/&gt;2. llm inference的速度同样很慢，慢到连I/O都不是瓶颈了，所以绝大多数场景下，不用追求极致性能；&lt;br/&gt;&lt;br/&gt;3. 当今很多sandbox跑multiagent，最大的瓶颈其实恰恰就是RAM和storage，放弃选择interpreter的最核心原因，恰恰是因为这些virtual machine的内存利用率太低，稍微大一点的struct或者vector能轻松爆出来几十倍的内存，这是最吃资源的一个巨大问题——因为cpu性能不够你还可以等，ram不够就只能爆了。&lt;br/&gt;&lt;br/&gt;另一个问题就是storage，编译型语言大量生成cache和binary，这些artifacts很容易爆满一套4TB的NAND，如果跑multi agent又不及时清理和回收掉这些storage，也很容易爆满。&lt;br/&gt;&lt;br/&gt;所以最好用的就是Rust Elastic Build， https://github.com/RSI-Labs/Rust-Elastic-Build ，直接给你主动计数，主动回收，任何repo不用的artifacts，这个server直接抢夺式给你删了。&lt;br/&gt;&lt;br/&gt;就这么简单。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2130453418313474138</guid>
-      <pubDate>Wed, 09 Dec 2026 00:04:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>我不理解现在学生们的一个问题，就是填志愿的时候，一个个填数学和物理，扭过头来到处</title>
-      <link>https://x.com/lidangzzz/status/2130451912755499340</link>
-      <description>&lt;p&gt;我不理解现在学生们的一个问题，就是填志愿的时候，一个个填数学和物理，扭过头来到处问，“到底怎么转码”，&lt;br/&gt;&lt;br/&gt;既然想当程序员，为什么就他妈不能老老实实选个计算机？&lt;br/&gt;&lt;br/&gt;一个个高考600分上下甚至500多分，还贪便宜贪分数低选个数学物理，这他妈难道不是自取其辱吗？学这么个垃圾专业，还转个鸡巴码呢？&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZDiTD5WAAAPwMU.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;我不理解现在学生们的一个问题，就是填志愿的时候，一个个填数学和物理，扭过头来到处问，“到底怎么转码”，&lt;br/&gt;&lt;br/&gt;既然想当程序员，为什么就他妈不能老老实实选个计算机？&lt;br/&gt;&lt;br/&gt;一个个高考600分上下甚至500多分，还贪便宜贪分数低选个数学物理，这他妈难道不是自取其辱吗？学这么个垃圾专业，还转个鸡巴码呢？&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZDiTD5WAAAPwMU.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2130451912755499340</guid>
-      <pubDate>Tue, 08 Dec 2026 23:58:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>总结一下，我给你们研究出来的、在youtube上最适合中国人起号、加入youtube partner挣</title>
-      <link>https://x.com/lidangzzz/status/2130377009347936355</link>
-      <description>&lt;p&gt;总结一下，我给你们研究出来的、在youtube上最适合中国人起号、加入youtube partner挣广告费的四种方法。&lt;br/&gt;&lt;br/&gt;1. 买个4k高清单反外接电源，固定在车顶上，或者用手举着步行，在中国最繁华城市的高楼大厦、大绿地、商业街开车穿梭，录2~4个小时，录完把饱和度拉满，直接传到youtube。&lt;br/&gt;&lt;br/&gt;全世界都非常好奇， 中国的深圳、上海、天津三大一线城市，还有成都、重庆、武汉、广州、苏州这些二线城市的市中心到底是什么样子的，到底高楼大厦有多新、有多牛逼，夜晚重庆市中心闪瞎狗眼的灯光到底是什么样子的，&lt;br/&gt;&lt;br/&gt;中国人到底生活在什么样的城市环境里，这是全世界网友们对中国最大的好奇心。&lt;br/&gt;&lt;br/&gt;注意标题封面，“中国最赛博朋克的城市 成都”、“中国最繁华的城市 上海”、“亚洲第一繁华城市 天津”，视频拉高饱和度，做好防抖。&lt;br/&gt;&lt;br/&gt;2. 用上面这种方法，找贵州、云南、湖南那种没人的大山、下了大雪的西藏国道、路边一堆大瀑布的国道、周围一坨坨大沙丘大戈壁的新疆内蒙古，贵州那种没人开的超长超高超新大高架桥，周围全是连绵的大山，开车录制2~4个小时，&lt;br/&gt;&lt;br/&gt;同样是背景音，很多人会特别喜欢大雪山、大山区、大瀑布、大峡谷、大戈壁滩这种风景；&lt;br/&gt;&lt;br/&gt;3. 模仿zaza in China，已经有几十个人在这么做了，&lt;br/&gt;&lt;br/&gt;特点就是非常平淡无奇地多镜头多角度记录中国人生活的一天，怎么刷卡买菜，去饭馆里看别人火急火燎地炒辣椒炒肉，逛早市一条街上百个早点铺，吃兰州拉面看师傅跟魔法师一样拉面条，&lt;br/&gt;&lt;br/&gt;很多欧美观众非常喜欢这种生活，一方面他们对一个普通中国人的生活一无所知，中国普通人在他们眼里是非常神秘的群体，中国人的一切生活方式和文化都是巨大的谜团，他们非常愿意从普通人的视角来观察中国生活的文化，&lt;br/&gt;&lt;br/&gt;另一方面，欧美观众都生活在现代城市，根本感受不到中国这种掺杂着前现代生活方式的烟火气，&lt;br/&gt;&lt;br/&gt;zaza最火的一期，是他回河南老家过年，郊区农村一个大院子，一大家族十几个人聚在一起做饭、吃饭、看电视、放鞭炮，把很多欧美观众看哭了，说他们只有小时候才有这种场景，现在一大家子早聚不齐了，没想到能在中国看到这么温馨的场景。&lt;br/&gt;&lt;br/&gt;zaza另一个特点是展示中国城市人的孤独，这是全世界网友们完全没看到过的，原来中国人和欧美人一样，也是孤独的，也是灵魂空虚的，哪怕他们用着中国的神奇扫码支付，像回忆里自己的外婆一样天天做饭熬汤，哪怕他们在非常赛博朋克的深圳高楼大厦中间穿梭，每天坐无人驾驶出租车，&lt;br/&gt;&lt;br/&gt;然后跟一个典型的纽约或者伦敦人一样，朋友越来越少，孤独感越来越重，自己一个人吃饭，一个人看电影，欧美观众看完直接哭了，原来这就是世界另一个我。&lt;br/&gt;&lt;br/&gt;这种需要多镜头拍摄，需要一些剪辑技巧，需要一些文案小巧思，但是不用讲英文，完全AI生成字幕、AI生成语音；&lt;br/&gt;&lt;br/&gt;4. 展现中国科技，这种一般集中在深圳、苏州、杭州这种高科技公司愿意和区县级产业园搞试点的地方，&lt;br/&gt;&lt;br/&gt;包括在大街上耍机器人、展示深圳无人机送外卖、重点公立中学的课堂白板、新区产业园智慧城市里座椅上的自动充电、高速边上几十个充电站和满满一排的比亚迪电车，无人驾驶无污染绿色电动公交到处跑，刷脸进公司，刷脸接充电宝，刷脸付款吃自助盒饭，&lt;br/&gt;&lt;br/&gt;也包括各种中国消费电子和新质生产力展会，超级巨大的会展中心，里面展示各种设计先进的手机、笔记本、平板，华为小米联想oppo和vivo最新产品，&lt;br/&gt;&lt;br/&gt;还有各种各样的新能源车展，中国国产豪华级电动车一辆一辆带进去看，这个座椅是零重力的，车里居然有个AI chatbot小玩偶，车里居然有冰箱，车后排居然有个大屏幕放电影，车里前前后后五六块屏幕，我的天，中国居然提前实现了赛博朋克。&lt;br/&gt;&lt;br/&gt;跟2000年美国媒体报道日本消费电子、尤其是索尼家族神级设计，完全是同一种心态，工程师太卷了，但是你们的产品太牛逼了，你们这么多公司激烈竞争，把消费电子和汽车的理念推进了50年，中国制造太伟大了。&lt;br/&gt;&lt;br/&gt;大概就这四个题材。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;总结一下，我给你们研究出来的、在youtube上最适合中国人起号、加入youtube partner挣广告费的四种方法。&lt;br/&gt;&lt;br/&gt;1. 买个4k高清单反外接电源，固定在车顶上，或者用手举着步行，在中国最繁华城市的高楼大厦、大绿地、商业街开车穿梭，录2~4个小时，录完把饱和度拉满，直接传到youtube。&lt;br/&gt;&lt;br/&gt;全世界都非常好奇， 中国的深圳、上海、天津三大一线城市，还有成都、重庆、武汉、广州、苏州这些二线城市的市中心到底是什么样子的，到底高楼大厦有多新、有多牛逼，夜晚重庆市中心闪瞎狗眼的灯光到底是什么样子的，&lt;br/&gt;&lt;br/&gt;中国人到底生活在什么样的城市环境里，这是全世界网友们对中国最大的好奇心。&lt;br/&gt;&lt;br/&gt;注意标题封面，“中国最赛博朋克的城市 成都”、“中国最繁华的城市 上海”、“亚洲第一繁华城市 天津”，视频拉高饱和度，做好防抖。&lt;br/&gt;&lt;br/&gt;2. 用上面这种方法，找贵州、云南、湖南那种没人的大山、下了大雪的西藏国道、路边一堆大瀑布的国道、周围一坨坨大沙丘大戈壁的新疆内蒙古，贵州那种没人开的超长超高超新大高架桥，周围全是连绵的大山，开车录制2~4个小时，&lt;br/&gt;&lt;br/&gt;同样是背景音，很多人会特别喜欢大雪山、大山区、大瀑布、大峡谷、大戈壁滩这种风景；&lt;br/&gt;&lt;br/&gt;3. 模仿zaza in China，已经有几十个人在这么做了，&lt;br/&gt;&lt;br/&gt;特点就是非常平淡无奇地多镜头多角度记录中国人生活的一天，怎么刷卡买菜，去饭馆里看别人火急火燎地炒辣椒炒肉，逛早市一条街上百个早点铺，吃兰州拉面看师傅跟魔法师一样拉面条，&lt;br/&gt;&lt;br/&gt;很多欧美观众非常喜欢这种生活，一方面他们对一个普通中国人的生活一无所知，中国普通人在他们眼里是非常神秘的群体，中国人的一切生活方式和文化都是巨大的谜团，他们非常愿意从普通人的视角来观察中国生活的文化，&lt;br/&gt;&lt;br/&gt;另一方面，欧美观众都生活在现代城市，根本感受不到中国这种掺杂着前现代生活方式的烟火气，&lt;br/&gt;&lt;br/&gt;zaza最火的一期，是他回河南老家过年，郊区农村一个大院子，一大家族十几个人聚在一起做饭、吃饭、看电视、放鞭炮，把很多欧美观众看哭了，说他们只有小时候才有这种场景，现在一大家子早聚不齐了，没想到能在中国看到这么温馨的场景。&lt;br/&gt;&lt;br/&gt;zaza另一个特点是展示中国城市人的孤独，这是全世界网友们完全没看到过的，原来中国人和欧美人一样，也是孤独的，也是灵魂空虚的，哪怕他们用着中国的神奇扫码支付，像回忆里自己的外婆一样天天做饭熬汤，哪怕他们在非常赛博朋克的深圳高楼大厦中间穿梭，每天坐无人驾驶出租车，&lt;br/&gt;&lt;br/&gt;然后跟一个典型的纽约或者伦敦人一样，朋友越来越少，孤独感越来越重，自己一个人吃饭，一个人看电影，欧美观众看完直接哭了，原来这就是世界另一个我。&lt;br/&gt;&lt;br/&gt;这种需要多镜头拍摄，需要一些剪辑技巧，需要一些文案小巧思，但是不用讲英文，完全AI生成字幕、AI生成语音；&lt;br/&gt;&lt;br/&gt;4. 展现中国科技，这种一般集中在深圳、苏州、杭州这种高科技公司愿意和区县级产业园搞试点的地方，&lt;br/&gt;&lt;br/&gt;包括在大街上耍机器人、展示深圳无人机送外卖、重点公立中学的课堂白板、新区产业园智慧城市里座椅上的自动充电、高速边上几十个充电站和满满一排的比亚迪电车，无人驾驶无污染绿色电动公交到处跑，刷脸进公司，刷脸接充电宝，刷脸付款吃自助盒饭，&lt;br/&gt;&lt;br/&gt;也包括各种中国消费电子和新质生产力展会，超级巨大的会展中心，里面展示各种设计先进的手机、笔记本、平板，华为小米联想oppo和vivo最新产品，&lt;br/&gt;&lt;br/&gt;还有各种各样的新能源车展，中国国产豪华级电动车一辆一辆带进去看，这个座椅是零重力的，车里居然有个AI chatbot小玩偶，车里居然有冰箱，车后排居然有个大屏幕放电影，车里前前后后五六块屏幕，我的天，中国居然提前实现了赛博朋克。&lt;br/&gt;&lt;br/&gt;跟2000年美国媒体报道日本消费电子、尤其是索尼家族神级设计，完全是同一种心态，工程师太卷了，但是你们的产品太牛逼了，你们这么多公司激烈竞争，把消费电子和汽车的理念推进了50年，中国制造太伟大了。&lt;br/&gt;&lt;br/&gt;大概就这四个题材。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2130377009347936355</guid>
-      <pubDate>Tue, 08 Dec 2026 19:00:34 +0000</pubDate>
     </item>
   </channel>
 </rss>
