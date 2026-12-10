@@ -159,7 +159,8 @@ def build_feed(user, statuses, old_items=None):
             title += ch
         title = title or "Media post"
         if status.get("reposted_by"):
-            title = f"RT: {title}"
+            who = (status.get("author") or {}).get("screen_name", "")
+            title = f"RT @{who}: {title}"
         description = build_description(status, translations)
         if url in old_items:
             title, description = old_items[url]
