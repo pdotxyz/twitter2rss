@@ -6,7 +6,17 @@
     <description>Posts from x.com/lidangzzz</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 10 Dec 2026 02:40:19 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 03:11:25 +0000</lastBuildDate>
+    <item>
+      <title>我刚发布了一期视频，专门讲这件事： 按照现在的路线图，湾区和中国这些公司，需要雇3</title>
+      <link>https://x.com/lidangzzz/status/2130862926864998760</link>
+      <description>&lt;p&gt;我刚发布了一期视频，专门讲这件事：&lt;br/&gt;&lt;br/&gt;按照现在的路线图，湾区和中国这些公司，需要雇30个人收集半年数据，仅仅训练一个VLA，然后重复找3000个场景，训练3000个VLA，完成3000个任务，需要融资50个亿才能看个水花，&lt;br/&gt;&lt;br/&gt;结果被一个GPT-6 astra一脚全部瞬间秒杀消灭，&lt;br/&gt;&lt;br/&gt;所以只有我绝对正确，其他这些robotics和具身智能公司必然死路一条，死无葬身之地。&lt;br/&gt;&lt;br/&gt;https://www.youtube.com/watch?v=kWJPJMr3hKs&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/zhuodong666/status/2130860803909943342"&gt;@zhuodong666&lt;/a&gt;&lt;/p&gt;&lt;p&gt;有前途的关键是通用，这样绝大多数具身智能厂商，就不会浪费地球资源，日复一日年复一年地训练垃圾模型然后一个半月后再迅速扔掉了，不需要精巧设计和刻意过拟合，加大base model 算力和数据，这才是最符合the bitter lesson&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;我刚发布了一期视频，专门讲这件事：&lt;br/&gt;&lt;br/&gt;按照现在的路线图，湾区和中国这些公司，需要雇30个人收集半年数据，仅仅训练一个VLA，然后重复找3000个场景，训练3000个VLA，完成3000个任务，需要融资50个亿才能看个水花，&lt;br/&gt;&lt;br/&gt;结果被一个GPT-6 astra一脚全部瞬间秒杀消灭，&lt;br/&gt;&lt;br/&gt;所以只有我绝对正确，其他这些robotics和具身智能公司必然死路一条，死无葬身之地。&lt;br/&gt;&lt;br/&gt;https://www.youtube.com/watch?v=kWJPJMr3hKs&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/zhuodong666/status/2130860803909943342"&gt;@zhuodong666&lt;/a&gt;&lt;/p&gt;&lt;p&gt;有前途的关键是通用，这样绝大多数具身智能厂商，就不会浪费地球资源，日复一日年复一年地训练垃圾模型然后一个半月后再迅速扔掉了，不需要精巧设计和刻意过拟合，加大base model 算力和数据，这才是最符合the bitter lesson&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2130862926864998760</guid>
+      <pubDate>Thu, 10 Dec 2026 03:11:25 +0000</pubDate>
+    </item>
     <item>
       <title>这就是我反复说的，以前什么国防经费、地方城投、土地财政、高铁网络、高架高速、市政</title>
       <link>https://x.com/lidangzzz/status/2130855100398924253</link>
@@ -174,16 +184,6 @@
       <content:encoded>&lt;p&gt;党哥的RSI Chip的路线图。&lt;br/&gt;&lt;br/&gt;stage 1：AI Agent逐步设计出SystemVerilog完备、UVM最小子集完备、完成严格LEC、full stack RTL到生成netlist的EDA，初步达到cadence和synopsys的能力，实现一个功能齐全的Agent-driven EDA；&lt;br/&gt;&lt;br/&gt;stage 2：设计一款risc-v的最小指令集RV32I的CPU，验证这套EDA的功能性， 完完全全由AI Agent全自动设计模拟仿真benchmark，确保整个CPU设计正确；&lt;br/&gt;&lt;br/&gt;stage 3：AI Agent自己逐步完善AI EDA的整套功能，同时AI Agent设计一款高性能的RVA23指令集的商用级CPU，完成signoff和tapeout，继续验证AI Agent的进化能力、全面完善AI EDA的功能；&lt;br/&gt;&lt;br/&gt;stage 4：AI Agent继续逐步实现cuda-compatible tiny GPU，只支持PTX一个非常非常小的subset，实现一个minimum inference-only GPU的实现；&lt;br/&gt;&lt;br/&gt;stage 5：AI Agent继续实现一个商用级性能较强的全新架构LPU，实现inference的极致优化，能够让开源模型跑在上面，这样初步实现了RSI loop的闭环；&lt;br/&gt;&lt;br/&gt;stage 6：AI Agent开始设计可以规模级组建data center的training GPU和inference-only LPU，Agent自己训练的模型的同时，完成Agent自己逐步改进芯片，让RSI loop闭环进一步跑起来；&lt;br/&gt;&lt;br/&gt;stage 7：针对整个计算架构进行大刀阔斧的重新设计，包括CPU（其实现在流行的已经全部SoC化，包括里面的I/O，protocol，communication，其他encoding和decoding），training GPU，各个规格、各个功耗、各个场景下的inference only LPU，把场景和功能进一步细分，重新设计，从半导体层面重新设计整套RSI的硬件体系。&lt;br/&gt;&lt;br/&gt;以上每一步都由AI Agent来主导，党哥只是个聋子的耳朵——配的，娶媳妇打幡——凑热闹的。&lt;br/&gt;&lt;br/&gt;RSI的最后一步，一定是AI Agent设计EDA，AI Agent逐渐打磨AI EDA，和AI EDA一起进化，最终AI Agent完完全全自己接手芯片设计，AI Agent亲自为自己设计大脑和心脏。&lt;br/&gt;&lt;br/&gt;而不是今天其他大厂声称的仅仅某一个环节用AI Agent进行一小步优化。&lt;br/&gt;&lt;br/&gt;整个流程会公开在这里：https://github.com/rsi-labs/rsi-chip&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/lidangzzz/status/2109894498402685029</guid>
       <pubDate>Tue, 13 Oct 2026 06:30:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>这就是我说的，二本三本的智力欠费的小朋友，如果怕脏就别干PLC，老老实实复读，考个</title>
-      <link>https://x.com/lidangzzz/status/2130370761969824209</link>
-      <description>&lt;p&gt;这就是我说的，二本三本的智力欠费的小朋友，如果怕脏就别干PLC，老老实实复读，考个清华，踏踏实实进字节跳动。&lt;br/&gt;&lt;br/&gt;高考500分还他妈天天嫌PLC的工作环境脏，嫌跟其他一线工人吃大桌饭拉肚子，就千万别挣这一万多块钱。&lt;br/&gt;&lt;br/&gt;我的愿望是你们这些高考400～500分的同学们都进OpenAI、都进中央部委、都进联合国工作，&lt;br/&gt;&lt;br/&gt;现在这个理想暂时达不到的前提下，你们能不能就踏踏实实先干好本职工作？&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZCY6r6XIAAAgDS.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;这就是我说的，二本三本的智力欠费的小朋友，如果怕脏就别干PLC，老老实实复读，考个清华，踏踏实实进字节跳动。&lt;br/&gt;&lt;br/&gt;高考500分还他妈天天嫌PLC的工作环境脏，嫌跟其他一线工人吃大桌饭拉肚子，就千万别挣这一万多块钱。&lt;br/&gt;&lt;br/&gt;我的愿望是你们这些高考400～500分的同学们都进OpenAI、都进中央部委、都进联合国工作，&lt;br/&gt;&lt;br/&gt;现在这个理想暂时达不到的前提下，你们能不能就踏踏实实先干好本职工作？&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZCY6r6XIAAAgDS.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2130370761969824209</guid>
-      <pubDate>Tue, 08 Dec 2026 18:35:44 +0000</pubDate>
     </item>
   </channel>
 </rss>
