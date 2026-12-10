@@ -6,16 +6,34 @@
     <description>Posts from x.com/lidangzzz</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 10 Dec 2026 14:48:13 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 15:58:15 +0000</lastBuildDate>
+    <item>
+      <title>RT @fiapp_pro: 产品发版前必须要 agent 做的事情： api 照抄 Stripe 版本控制策略， 所有的对外接口</title>
+      <link>https://x.com/fiapp_pro/status/2131044964373295286</link>
+      <description>&lt;p&gt;产品发版前必须要 agent 做的事情：&lt;br/&gt;&lt;br/&gt;api 照抄 Stripe 版本控制策略，&lt;br/&gt;&lt;br/&gt;所有的对外接口、脚本、mcp 都要有固定的接口，同时内外只依赖一份协议，做好防呆，&lt;br/&gt;&lt;br/&gt;发布采用蓝绿部署，ci/cd 使用高性能的 infra（例如 tsrs），跳过不必要的检查， 避免发布时间过久拖累进度。&lt;br/&gt;&lt;br/&gt;每次发版自动 tag + 测试，用土豆姐的 0 规则全靠代码自己说来防呆运行。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;产品发版前必须要 agent 做的事情：&lt;br/&gt;&lt;br/&gt;api 照抄 Stripe 版本控制策略，&lt;br/&gt;&lt;br/&gt;所有的对外接口、脚本、mcp 都要有固定的接口，同时内外只依赖一份协议，做好防呆，&lt;br/&gt;&lt;br/&gt;发布采用蓝绿部署，ci/cd 使用高性能的 infra（例如 tsrs），跳过不必要的检查， 避免发布时间过久拖累进度。&lt;br/&gt;&lt;br/&gt;每次发版自动 tag + 测试，用土豆姐的 0 规则全靠代码自己说来防呆运行。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fiapp_pro/status/2131044964373295286</guid>
+      <pubDate>Thu, 10 Dec 2026 15:14:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>乐死我了，全错</title>
+      <link>https://x.com/lidangzzz/status/2131055905961648252</link>
+      <description>&lt;p&gt;乐死我了，全错&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZMIDX7XEAAZG2-.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;乐死我了，全错&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZMIDX7XEAAZG2-.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2131055905961648252</guid>
+      <pubDate>Thu, 10 Dec 2026 15:58:15 +0000</pubDate>
+    </item>
     <item>
       <title>阿里腾讯那个年代A/B股没问题，ipo之后一直涨， deepseek最大的问题是，IPO以后一定暴</title>
-      <link>https://x.com/lidangzzz/status/2131038280443715681</link>
+      <link>https://x.com/lidangzzz/status/2131054331818344826</link>
       <description>&lt;p&gt;阿里腾讯那个年代A/B股没问题，ipo之后一直涨，&lt;br/&gt;&lt;br/&gt;deepseek最大的问题是，IPO以后一定暴跌80%，如果按照这个架构，控制权的问题是小事，lockup时间太长了，而且这个节点会卡死在梁文锋手里。&lt;br/&gt;&lt;br/&gt;结果就是，IPO以后国家大基金先跑了，梁文锋后跑，这些投资人最后没跑掉，被A股打新IPO的狠狠割一波韭菜了。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/ritsu8964/status/2131021083717582891"&gt;@ritsu8964&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@lidangzzz 智谱才1000亿港币，deepseek2500亿美元估值合理吗？&lt;/p&gt;&lt;/blockquote&gt;</description>
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/cikn357964/status/2131036140098703502"&gt;@cikn357964&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@lidangzzz 这帮人格局还没高盛摩根大，阿里腾讯一样是这个架构，也不妨碍美资当年肯入局&lt;/p&gt;&lt;/blockquote&gt;</description>
       <content:encoded>&lt;p&gt;阿里腾讯那个年代A/B股没问题，ipo之后一直涨，&lt;br/&gt;&lt;br/&gt;deepseek最大的问题是，IPO以后一定暴跌80%，如果按照这个架构，控制权的问题是小事，lockup时间太长了，而且这个节点会卡死在梁文锋手里。&lt;br/&gt;&lt;br/&gt;结果就是，IPO以后国家大基金先跑了，梁文锋后跑，这些投资人最后没跑掉，被A股打新IPO的狠狠割一波韭菜了。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/ritsu8964/status/2131021083717582891"&gt;@ritsu8964&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@lidangzzz 智谱才1000亿港币，deepseek2500亿美元估值合理吗？&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2131038280443715681</guid>
-      <pubDate>Thu, 10 Dec 2026 14:48:13 +0000</pubDate>
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/cikn357964/status/2131036140098703502"&gt;@cikn357964&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@lidangzzz 这帮人格局还没高盛摩根大，阿里腾讯一样是这个架构，也不妨碍美资当年肯入局&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2131054331818344826</guid>
+      <pubDate>Thu, 10 Dec 2026 15:52:00 +0000</pubDate>
     </item>
     <item>
       <title>这恰恰是我对这批二流土味人民币VC的质疑， 为什么他们一定要相信自己进入董事会能管</title>
@@ -168,26 +186,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Zen_with_AI/status/2130531652933947900"&gt;@Zen_with_AI&lt;/a&gt;&lt;/p&gt;&lt;p&gt;湾区现在气氛很诡异 大家感觉出来了么， 有点世界末日前的宁静&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/lidangzzz/status/2130727810792628605</guid>
       <pubDate>Wed, 09 Dec 2026 18:14:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>没人关心这个领域， 因为我年初就讲过，agent只能跑verifiable的问题，无论是直接验证</title>
-      <link>https://x.com/lidangzzz/status/2130646735424995623</link>
-      <description>&lt;p&gt;没人关心这个领域，&lt;br/&gt;&lt;br/&gt;因为我年初就讲过，agent只能跑verifiable的问题，无论是直接验证，还是有各种仿真环境、软件、现有工业工具验证，而天文学都是垃圾数据，能挖掘的东西没有价值，数据来源也是垃圾，&lt;br/&gt;&lt;br/&gt;下一个问题我在RSI Chip讲过，一定是半导体设计，这是目前最重资产的问题，没有之一。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/zuilizhishier/status/2130631405143261555"&gt;@zuilizhishier&lt;/a&gt;&lt;/p&gt;&lt;p&gt;数学猜想做完了下一步应该就是做天文学来秀肌肉…&lt;br/&gt;天文领域绝对是AI蓝海，巡天望远镜及其海亮观测数据相比于其研究人员，简直是有太多太多的信息没有被挖掘出来…&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;没人关心这个领域，&lt;br/&gt;&lt;br/&gt;因为我年初就讲过，agent只能跑verifiable的问题，无论是直接验证，还是有各种仿真环境、软件、现有工业工具验证，而天文学都是垃圾数据，能挖掘的东西没有价值，数据来源也是垃圾，&lt;br/&gt;&lt;br/&gt;下一个问题我在RSI Chip讲过，一定是半导体设计，这是目前最重资产的问题，没有之一。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/zuilizhishier/status/2130631405143261555"&gt;@zuilizhishier&lt;/a&gt;&lt;/p&gt;&lt;p&gt;数学猜想做完了下一步应该就是做天文学来秀肌肉…&lt;br/&gt;天文领域绝对是AI蓝海，巡天望远镜及其海亮观测数据相比于其研究人员，简直是有太多太多的信息没有被挖掘出来…&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2130646735424995623</guid>
-      <pubDate>Wed, 09 Dec 2026 12:52:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>高情商：GPT-7会击穿具身智能 低情商：国产具身智能连VLA都用不上，一堆垃圾古典控制</title>
-      <link>https://x.com/lidangzzz/status/2130644368818315571</link>
-      <description>&lt;p&gt;高情商：GPT-7会击穿具身智能&lt;br/&gt;&lt;br/&gt;低情商：国产具身智能连VLA都用不上，一堆垃圾古典控制方法做机器人纯粹娱乐垃圾，根本没办法落地，&lt;br/&gt;&lt;br/&gt;在GPT-7这批VLM接agent接机械臂手柄之后，国产具身智能公司的诈骗属性全部暴露，技术路线错误，浪费巨大的精力去干没有意义的事情，最终无情地被技术碾压和时代淘汰。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZGRAj8XYAAXuaT.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;高情商：GPT-7会击穿具身智能&lt;br/&gt;&lt;br/&gt;低情商：国产具身智能连VLA都用不上，一堆垃圾古典控制方法做机器人纯粹娱乐垃圾，根本没办法落地，&lt;br/&gt;&lt;br/&gt;在GPT-7这批VLM接agent接机械臂手柄之后，国产具身智能公司的诈骗属性全部暴露，技术路线错误，浪费巨大的精力去干没有意义的事情，最终无情地被技术碾压和时代淘汰。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZGRAj8XYAAXuaT.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2130644368818315571</guid>
-      <pubDate>Wed, 09 Dec 2026 12:42:57 +0000</pubDate>
     </item>
   </channel>
 </rss>
