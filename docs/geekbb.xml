@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 09 Dec 2026 22:56:19 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 01:26:02 +0000</lastBuildDate>
+    <item>
+      <title>我有一个不好的习惯，十多年来注册了一堆域名，服务删了从来不清理二级域名，导致产生</title>
+      <link>https://x.com/geekbb/status/2130836405618368644</link>
+      <description>&lt;p&gt;我有一个不好的习惯，十多年来注册了一堆域名，服务删了从来不清理二级域名，导致产生了近百条 Cloudflare DNS 记录。&lt;br/&gt;&lt;br/&gt;今天使用 Cloudflare CLI + Gemini 4 Neon 几句话就帮我把主力 6 个域名做了一个大扫除，简直是省心省力又省时。&lt;br/&gt;&lt;br/&gt;所以说有时候拖延症也不是什么坏事，拖着拖着，等科技发展瞬间就把问题解决了🤭&lt;br/&gt;https://developers.cloudflare.com/cf/&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZJASgKaoAA3rT8.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;我有一个不好的习惯，十多年来注册了一堆域名，服务删了从来不清理二级域名，导致产生了近百条 Cloudflare DNS 记录。&lt;br/&gt;&lt;br/&gt;今天使用 Cloudflare CLI + Gemini 4 Neon 几句话就帮我把主力 6 个域名做了一个大扫除，简直是省心省力又省时。&lt;br/&gt;&lt;br/&gt;所以说有时候拖延症也不是什么坏事，拖着拖着，等科技发展瞬间就把问题解决了🤭&lt;br/&gt;https://developers.cloudflare.com/cf/&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZJASgKaoAA3rT8.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2130836405618368644</guid>
+      <pubDate>Thu, 10 Dec 2026 01:26:02 +0000</pubDate>
+    </item>
     <item>
       <title>Google 推出的一项为期 30 天限时试点 + 7 个指定应用白名单 允许个人版 Google AI Ul</title>
       <link>https://x.com/geekbb/status/2130798728936386577</link>
@@ -202,14 +212,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/geekbb/status/2129121515799187802"&gt;@geekbb&lt;/a&gt;&lt;/p&gt;&lt;p&gt;闲来无事，让 Gemini 4 Neon 在 PVE 里开了一台 256MB 的独立 Debian LXC 跑 Tailscale 子网路由，OpenWrt 单 IP 放行 UDP，彻底告别 FRP 打洞，这应该是全屋无公网 IP 内网穿透最优解了吧。&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYwnsCwboAAaq35.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2129783428770062605</guid>
       <pubDate>Mon, 07 Dec 2026 03:41:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>小 VPS 也能装下的自托管 PaaS，连运维一起打包好了。 不想在小型 VPS 上自己折腾反代</title>
-      <link>https://x.com/geekbb/status/2129764342199734356</link>
-      <description>&lt;p&gt;小 VPS 也能装下的自托管 PaaS，连运维一起打包好了。&lt;br/&gt;&lt;br/&gt;不想在小型 VPS 上自己折腾反代、证书、CI、数据库备份和监控，又觉得现有自托管 PaaS 吃内存，装这一个 Go 单二进制就能跑起 git push 到 HTTPS 上线的整套流程。&lt;br/&gt;&lt;br/&gt;https://github.com/glincker/levelrail&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;小 VPS 也能装下的自托管 PaaS，连运维一起打包好了。&lt;br/&gt;&lt;br/&gt;不想在小型 VPS 上自己折腾反代、证书、CI、数据库备份和监控，又觉得现有自托管 PaaS 吃内存，装这一个 Go 单二进制就能跑起 git push 到 HTTPS 上线的整套流程。&lt;br/&gt;&lt;br/&gt;https://github.com/glincker/levelrail&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2129764342199734356</guid>
-      <pubDate>Mon, 07 Dec 2026 02:26:02 +0000</pubDate>
     </item>
   </channel>
 </rss>
