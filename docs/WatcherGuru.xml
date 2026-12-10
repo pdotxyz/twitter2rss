@@ -6,7 +6,15 @@
     <description>Posts from x.com/WatcherGuru</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 10 Dec 2026 10:24:53 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 12:09:41 +0000</lastBuildDate>
+    <item>
+      <title>刚刚：🇺🇸 高盛表示，美联储可能会比预期更早加息。</title>
+      <link>https://x.com/WatcherGuru/status/2130998383347372297</link>
+      <description>&lt;p&gt;刚刚：🇺🇸 高盛表示，美联储可能会比预期更早加息。&lt;/p&gt;&lt;p&gt;JUST IN: 🇺🇸 Goldman Sachs says more Fed interest rate hikes could come sooner than expected.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;刚刚：🇺🇸 高盛表示，美联储可能会比预期更早加息。&lt;/p&gt;&lt;p&gt;JUST IN: 🇺🇸 Goldman Sachs says more Fed interest rate hikes could come sooner than expected.&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/WatcherGuru/status/2130998383347372297</guid>
+      <pubDate>Thu, 10 Dec 2026 12:09:41 +0000</pubDate>
+    </item>
     <item>
       <title>最新消息：据 Axios 报道，最近的人工智能网络攻击中有数千人遭到黑客攻击，远远超过</title>
       <link>https://x.com/WatcherGuru/status/2130972010004058620</link>
@@ -174,24 +182,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2130751334425018368/img/e5hioJSNuVqVzwgH.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/WatcherGuru/status/2130751371871977663</guid>
       <pubDate>Wed, 09 Dec 2026 19:48:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>突发新闻：🇺🇸 美联储加息 25 个基点。</title>
-      <link>https://x.com/WatcherGuru/status/2130739275889287343</link>
-      <description>&lt;p&gt;突发新闻：🇺🇸 美联储加息 25 个基点。&lt;/p&gt;&lt;p&gt;BREAKING: 🇺🇸 Federal Reserve raises interest rates by 25bps.&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;突发新闻：🇺🇸 美联储加息 25 个基点。&lt;/p&gt;&lt;p&gt;BREAKING: 🇺🇸 Federal Reserve raises interest rates by 25bps.&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/WatcherGuru/status/2130739275889287343</guid>
-      <pubDate>Wed, 09 Dec 2026 19:00:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>在 https://watcherguru.com/releases 上立即检测到</title>
-      <link>https://x.com/WatcherGuru/status/2130740988545241127</link>
-      <description>&lt;p&gt;在 https://watcherguru.com/releases 上立即检测到&lt;/p&gt;&lt;p&gt;Detected instantly on https://watcherguru.com/releases&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZHpoqnWEAAEh5x.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;在 https://watcherguru.com/releases 上立即检测到&lt;/p&gt;&lt;p&gt;Detected instantly on https://watcherguru.com/releases&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZHpoqnWEAAEh5x.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/WatcherGuru/status/2130740988545241127</guid>
-      <pubDate>Wed, 09 Dec 2026 19:06:53 +0000</pubDate>
     </item>
   </channel>
 </rss>

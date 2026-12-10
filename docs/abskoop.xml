@@ -6,7 +6,19 @@
     <description>Posts from x.com/abskoop</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 10 Dec 2026 04:16:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 12:43:57 +0000</lastBuildDate>
+    <item>
+      <title>疯狂充电中🔋😶‍🌫️</title>
+      <link>https://x.com/abskoop/status/2131007008891716045</link>
+      <description>&lt;p&gt;疯狂充电中🔋😶‍🌫️&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZLbGxvagAAFToJ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZLbaHBaoAEibwr.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;疯狂充电中🔋😶‍🌫️&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZLbGxvagAAFToJ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZLbaHBaoAEibwr.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/abskoop/status/2131007008891716045</guid>
+      <pubDate>Thu, 10 Dec 2026 12:43:57 +0000</pubDate>
+    </item>
     <item>
       <title>如果Telegram 账号丢了、收不到验证码、被登出后无法登录 现在终于有个官方正规渠道找</title>
       <link>https://x.com/abskoop/status/2130879177632907380</link>
@@ -218,16 +230,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/CFchangelog/status/2128285797220528139"&gt;@CFchangelog&lt;/a&gt;&lt;/p&gt;&lt;p&gt;中国旋转闸机现已上市。将区域设置为中国，验证速度和本地端点速度提高 10 倍。&lt;br/&gt;&lt;br/&gt;https://developers.cloudflare.com/changelog/post/2026-12-02-turnstile-in-china/&lt;/p&gt;&lt;p&gt;Turnstile in China is now available. Set the region to china for 10x faster validation and local endpoints.&lt;br/&gt;&lt;br/&gt;https://developers.cloudflare.com/changelog/post/2026-12-02-turnstile-in-china/&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/abskoop/status/2128450325720002661</guid>
       <pubDate>Thu, 03 Dec 2026 11:24:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>这就是小某书的其他用法？🥲</title>
-      <link>https://x.com/abskoop/status/2128293640271266252</link>
-      <description>&lt;p&gt;这就是小某书的其他用法？🥲&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYkPBqVbYAATQVq.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;这就是小某书的其他用法？🥲&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYkPBqVbYAATQVq.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/abskoop/status/2128293640271266252</guid>
-      <pubDate>Thu, 03 Dec 2026 01:02:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
