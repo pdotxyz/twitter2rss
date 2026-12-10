@@ -6,7 +6,15 @@
     <description>Posts from x.com/BlockBeatsAsia</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 10 Dec 2026 01:39:02 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 02:40:00 +0000</lastBuildDate>
+    <item>
+      <title>https://x.com/i/article/2130837600776998912</title>
+      <link>https://x.com/BlockBeatsAsia/status/2130855018765107435</link>
+      <description>&lt;p&gt;https://x.com/i/article/2130837600776998912&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;https://x.com/i/article/2130837600776998912&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2130855018765107435</guid>
+      <pubDate>Thu, 10 Dec 2026 02:40:00 +0000</pubDate>
+    </item>
     <item>
       <title>比特币现货 ETF 资金持续回流，暂录得连续三个交易日净流入。 据 @FarsideUK Investor</title>
       <link>https://x.com/BlockBeatsAsia/status/2130839674205933767</link>
@@ -206,14 +214,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/BlockBeatsAsia/status/2130215722542678459"&gt;@BlockBeatsAsia&lt;/a&gt;&lt;/p&gt;&lt;p&gt;https://x.com/i/article/2130151992265969664&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2130220839144472799</guid>
       <pubDate>Tue, 08 Dec 2026 08:40:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>https://x.com/i/article/2130151992265969664</title>
-      <link>https://x.com/BlockBeatsAsia/status/2130215722542678459</link>
-      <description>&lt;p&gt;https://x.com/i/article/2130151992265969664&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;https://x.com/i/article/2130151992265969664&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2130215722542678459</guid>
-      <pubDate>Tue, 08 Dec 2026 08:19:40 +0000</pubDate>
     </item>
   </channel>
 </rss>
