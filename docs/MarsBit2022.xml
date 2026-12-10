@@ -6,7 +6,15 @@
     <description>Posts from x.com/MarsBit2022</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 09 Dec 2026 20:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>七天喊两次“狼来了”，Cloudflare CEO 如何丢掉加密圈信任 Cloudflare CEO Matthew Pri</title>
+      <link>https://x.com/MarsBit2022/status/2130814753341915426</link>
+      <description>&lt;p&gt;七天喊两次“狼来了”，Cloudflare CEO 如何丢掉加密圈信任&lt;br/&gt;&lt;br/&gt;Cloudflare CEO Matthew Prince 在一周内两次发布模糊加密安全警告，引发市场恐慌和市值蒸发，但未提供技术依据，导致加密社区信任崩塌；其言论被质疑为借机推广公司后量子加密商业服务，随后多家加密项目迁出Cloudflare服务。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261209122308659429.html?lang=zh-CN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;七天喊两次“狼来了”，Cloudflare CEO 如何丢掉加密圈信任&lt;br/&gt;&lt;br/&gt;Cloudflare CEO Matthew Prince 在一周内两次发布模糊加密安全警告，引发市场恐慌和市值蒸发，但未提供技术依据，导致加密社区信任崩塌；其言论被质疑为借机推广公司后量子加密商业服务，随后多家加密项目迁出Cloudflare服务。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261209122308659429.html?lang=zh-CN&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2130814753341915426</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>美股潮向（12 月 8 日）：特斯拉暴跌 10%，英伟达四连跌累跌 16%，费城半导体指数跌破</title>
       <link>https://x.com/MarsBit2022/status/2130754355519471806</link>
@@ -158,14 +166,6 @@
       <content:encoded>&lt;p&gt;AI倒逼全球换锁潮，没“售后”的币圈怎么办？&lt;br/&gt;&lt;br/&gt;AI加速破解传统公钥密码（RSA和EC）的潜在风险，推动全球加速迁移到NIST后量子密码标准（如ML-KEM、ML-DSA、HQC），引发美股网安板块上涨与币圈安全担忧；比特币等加密资产因依赖256位椭圆曲线签名面临私钥暴露风险，但迁移受制于去中心化‘无售后’特性；换锁需求带动密码平台、防火墙、安全芯片等产业链机会。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261206111510477503.html?lang=zh-CN&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/MarsBit2022/status/2129969184461504632</guid>
       <pubDate>Mon, 07 Dec 2026 16:00:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>融资周报 | 智元完成数十亿元融资，估值超600亿元；JusToken获1000万美元A轮融资 上周</title>
-      <link>https://x.com/MarsBit2022/status/2129908783799554232</link>
-      <description>&lt;p&gt;融资周报 | 智元完成数十亿元融资，估值超600亿元；JusToken获1000万美元A轮融资&lt;br/&gt;&lt;br/&gt;上周全球科技融资活跃，AI领域成焦点：Cognition、Baseten、Discovery Loop等获数十亿美元级融资；智元机器人完成数十亿元融资，估值超600亿元；TerraFirma、光象科技等Physical AI企业密集获投；JusToken获1000万美元A轮，聚焦大宗商品与能源资产代币化。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261207111110248356.html?lang=zh-CN&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;融资周报 | 智元完成数十亿元融资，估值超600亿元；JusToken获1000万美元A轮融资&lt;br/&gt;&lt;br/&gt;上周全球科技融资活跃，AI领域成焦点：Cognition、Baseten、Discovery Loop等获数十亿美元级融资；智元机器人完成数十亿元融资，估值超600亿元；TerraFirma、光象科技等Physical AI企业密集获投；JusToken获1000万美元A轮，聚焦大宗商品与能源资产代币化。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261207111110248356.html?lang=zh-CN&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2129908783799554232</guid>
-      <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
