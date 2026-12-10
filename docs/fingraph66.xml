@@ -6,7 +6,17 @@
     <description>Posts from x.com/fingraph66</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 09 Dec 2026 23:11:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:21:00 +0000</lastBuildDate>
+    <item>
+      <title>Media post</title>
+      <link>https://x.com/fingraph66/status/2130820036994425214</link>
+      <description>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZE6gIkbsAA6_rU.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZE6gIkbsAA6_rU.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fingraph66/status/2130820036994425214</guid>
+      <pubDate>Thu, 10 Dec 2026 00:21:00 +0000</pubDate>
+    </item>
     <item>
       <title>每天仅1元，解锁高质量图文资讯与深度研报大礼包。 加入知识星球《财经图集》1年会员</title>
       <link>https://x.com/fingraph66/status/2130802421563642146</link>
@@ -196,16 +206,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZEJWfAakAAf9Ah.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fingraph66/status/2130630035208036510</guid>
       <pubDate>Wed, 09 Dec 2026 11:46:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Cboe期权数据显示，当前罗素2000与标普500的1个月隐含波动率利差已跌破1%，处于过去10</title>
-      <link>https://x.com/fingraph66/status/2130614935709204789</link>
-      <description>&lt;p&gt;Cboe期权数据显示，当前罗素2000与标普500的1个月隐含波动率利差已跌破1%，处于过去10年第1百分位的极端低位（历史均值高达6%），而纳指100与标普500利差却飙升至9%以上。Cboe警示，市场过度聚焦AI科技股波动而忽略了小盘股的顺周期脆弱性，一旦利率市场定价的宏观增长放缓兑现，小盘股将面临显著补跌风险。&lt;br/&gt;来源：Cboe&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZEJSUmaoAAwPrj.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Cboe期权数据显示，当前罗素2000与标普500的1个月隐含波动率利差已跌破1%，处于过去10年第1百分位的极端低位（历史均值高达6%），而纳指100与标普500利差却飙升至9%以上。Cboe警示，市场过度聚焦AI科技股波动而忽略了小盘股的顺周期脆弱性，一旦利率市场定价的宏观增长放缓兑现，小盘股将面临显著补跌风险。&lt;br/&gt;来源：Cboe&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZEJSUmaoAAwPrj.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fingraph66/status/2130614935709204789</guid>
-      <pubDate>Wed, 09 Dec 2026 10:46:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
