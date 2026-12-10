@@ -6,7 +6,17 @@
     <description>Posts from x.com/coinglass_com</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 10 Dec 2026 09:52:44 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 11:50:02 +0000</lastBuildDate>
+    <item>
+      <title>资金利率现在为负 看涨</title>
+      <link>https://x.com/coinglass_com/status/2130993438414016740</link>
+      <description>&lt;p&gt;资金利率现在为负&lt;br/&gt;&lt;br/&gt;看涨&lt;/p&gt;&lt;p&gt;Funding rates are now negative&lt;br/&gt;&lt;br/&gt;Bullish&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZLPKW5WwAADa6E.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;资金利率现在为负&lt;br/&gt;&lt;br/&gt;看涨&lt;/p&gt;&lt;p&gt;Funding rates are now negative&lt;br/&gt;&lt;br/&gt;Bullish&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZLPKW5WwAADa6E.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/coinglass_com/status/2130993438414016740</guid>
+      <pubDate>Thu, 10 Dec 2026 11:50:02 +0000</pubDate>
+    </item>
     <item>
       <title>出价高达 47,000 美元左右</title>
       <link>https://x.com/coinglass_com/status/2130963919917531312</link>
@@ -198,16 +208,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY6u-BcXIAAyLi7.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/coinglass_com/status/2129832140686688690</guid>
       <pubDate>Mon, 07 Dec 2026 06:55:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>融资利率转负 https://legend.coinglass.com/chart</title>
-      <link>https://x.com/coinglass_com/status/2129745853178851348</link>
-      <description>&lt;p&gt;融资利率转负&lt;br/&gt;&lt;br/&gt;https://legend.coinglass.com/chart&lt;/p&gt;&lt;p&gt;Funding rates turning negative&lt;br/&gt;&lt;br/&gt;https://legend.coinglass.com/chart&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY5gfACWwAAlpIo.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;融资利率转负&lt;br/&gt;&lt;br/&gt;https://legend.coinglass.com/chart&lt;/p&gt;&lt;p&gt;Funding rates turning negative&lt;br/&gt;&lt;br/&gt;https://legend.coinglass.com/chart&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY5gfACWwAAlpIo.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/coinglass_com/status/2129745853178851348</guid>
-      <pubDate>Mon, 07 Dec 2026 01:12:34 +0000</pubDate>
     </item>
   </channel>
 </rss>
