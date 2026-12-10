@@ -6,7 +6,15 @@
     <description>Posts from x.com/lidangzzz</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 10 Dec 2026 17:26:03 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 18:06:16 +0000</lastBuildDate>
+    <item>
+      <title>为什么美团不在中国密集城市搞那种外卖公交车呢？ 一辆大号加长公交车，一次性装上千</title>
+      <link>https://x.com/lidangzzz/status/2131088120506429945</link>
+      <description>&lt;p&gt;为什么美团不在中国密集城市搞那种外卖公交车呢？&lt;br/&gt;&lt;br/&gt;一辆大号加长公交车，一次性装上千个外卖，半小时跑一圈，外卖店铺一次性做100份，按照目的地分类全部装上外卖公交车，&lt;br/&gt;&lt;br/&gt;到了公交车站，公交车里面常驻一个服务员，抱着一个小区200多单外卖下车，在小区门口指定黄线等候区全部放好，回到公交车上，&lt;br/&gt;&lt;br/&gt;公交车半小时一趟，每站左边外卖店店员大批大批地装上去几十个外卖袋，右边由公交车服务员亲手大批大批地卸下几十个外卖袋，吃外卖的人直接下楼取外卖就完事了。&lt;br/&gt;&lt;br/&gt;这么做最大的好处，就是淘汰外卖员，每单外卖收1块钱，就能准时送达，减少了每单十几块钱的抽成和跑腿。&lt;br/&gt;&lt;br/&gt;代价是外卖店店员每次需要自己走路50米送货上车，顾客自己也要走50米去取餐，好处是双方都便宜了一大截。&lt;br/&gt;&lt;br/&gt;不如直接让你来选择，下面你有两个选项：&lt;br/&gt;&lt;br/&gt;A. 等40分钟后，你的黄焖牛肉饭到达你家门口，合计费用40元一份；&lt;br/&gt;&lt;br/&gt;B. 等待1小时10分钟后，你自己亲自出门到小区门口步行50米取外卖，合计费用15元一份。&lt;br/&gt;&lt;br/&gt;来，你们说说，你们会选择哪个？&lt;br/&gt;&lt;br/&gt;（当然，大前提是无人机每次1块钱送外卖送快递上楼的服务无法铺开）&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;为什么美团不在中国密集城市搞那种外卖公交车呢？&lt;br/&gt;&lt;br/&gt;一辆大号加长公交车，一次性装上千个外卖，半小时跑一圈，外卖店铺一次性做100份，按照目的地分类全部装上外卖公交车，&lt;br/&gt;&lt;br/&gt;到了公交车站，公交车里面常驻一个服务员，抱着一个小区200多单外卖下车，在小区门口指定黄线等候区全部放好，回到公交车上，&lt;br/&gt;&lt;br/&gt;公交车半小时一趟，每站左边外卖店店员大批大批地装上去几十个外卖袋，右边由公交车服务员亲手大批大批地卸下几十个外卖袋，吃外卖的人直接下楼取外卖就完事了。&lt;br/&gt;&lt;br/&gt;这么做最大的好处，就是淘汰外卖员，每单外卖收1块钱，就能准时送达，减少了每单十几块钱的抽成和跑腿。&lt;br/&gt;&lt;br/&gt;代价是外卖店店员每次需要自己走路50米送货上车，顾客自己也要走50米去取餐，好处是双方都便宜了一大截。&lt;br/&gt;&lt;br/&gt;不如直接让你来选择，下面你有两个选项：&lt;br/&gt;&lt;br/&gt;A. 等40分钟后，你的黄焖牛肉饭到达你家门口，合计费用40元一份；&lt;br/&gt;&lt;br/&gt;B. 等待1小时10分钟后，你自己亲自出门到小区门口步行50米取外卖，合计费用15元一份。&lt;br/&gt;&lt;br/&gt;来，你们说说，你们会选择哪个？&lt;br/&gt;&lt;br/&gt;（当然，大前提是无人机每次1块钱送外卖送快递上楼的服务无法铺开）&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2131088120506429945</guid>
+      <pubDate>Thu, 10 Dec 2026 18:06:16 +0000</pubDate>
+    </item>
     <item>
       <title>这东西肯定连投都不会投，否则一堆人要憋着二次创业了</title>
       <link>https://x.com/lidangzzz/status/2131078002020868588</link>
@@ -24,16 +32,6 @@
       <content:encoded>&lt;p&gt;产品发版前必须要 agent 做的事情：&lt;br/&gt;&lt;br/&gt;api 照抄 Stripe 版本控制策略，&lt;br/&gt;&lt;br/&gt;所有的对外接口、脚本、mcp 都要有固定的接口，同时内外只依赖一份协议，做好防呆，&lt;br/&gt;&lt;br/&gt;发布采用蓝绿部署，ci/cd 使用高性能的 infra（例如 tsrs），跳过不必要的检查， 避免发布时间过久拖累进度。&lt;br/&gt;&lt;br/&gt;每次发版自动 tag + 测试，用土豆姐的 0 规则全靠代码自己说来防呆运行。&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fiapp_pro/status/2131044964373295286</guid>
       <pubDate>Thu, 10 Dec 2026 15:14:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>乐死我了，全错</title>
-      <link>https://x.com/lidangzzz/status/2131055905961648252</link>
-      <description>&lt;p&gt;乐死我了，全错&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZMIDX7XEAAZG2-.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;乐死我了，全错&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZMIDX7XEAAZG2-.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2131055905961648252</guid>
-      <pubDate>Thu, 10 Dec 2026 15:58:15 +0000</pubDate>
     </item>
     <item>
       <title>阿里腾讯那个年代A/B股没问题，ipo之后一直涨， deepseek最大的问题是，IPO以后一定暴</title>
