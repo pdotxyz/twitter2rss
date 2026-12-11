@@ -6,7 +6,17 @@
     <description>Posts from x.com/coinglass_com</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 11 Dec 2026 09:57:45 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 11:32:36 +0000</lastBuildDate>
+    <item>
+      <title>主要 CEX 中的 BTC 融资现为负值</title>
+      <link>https://x.com/coinglass_com/status/2131351439582671028</link>
+      <description>&lt;p&gt;主要 CEX 中的 BTC 融资现为负值&lt;/p&gt;&lt;p&gt;$BTC funding are now negative in major CEXs&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZQUyLdWgAAsgYr.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;主要 CEX 中的 BTC 融资现为负值&lt;/p&gt;&lt;p&gt;$BTC funding are now negative in major CEXs&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZQUyLdWgAAsgYr.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/coinglass_com/status/2131351439582671028</guid>
+      <pubDate>Fri, 11 Dec 2026 11:32:36 +0000</pubDate>
+    </item>
     <item>
       <title>🥺🥺</title>
       <link>https://x.com/coinglass_com/status/2131327569655914513</link>
@@ -198,16 +208,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZAAr6JXAAA4nf7.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/coinglass_com/status/2130203406132269248</guid>
       <pubDate>Tue, 08 Dec 2026 07:30:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>添加你想要的🥸</title>
-      <link>https://x.com/coinglass_com/status/2130178026487030130</link>
-      <description>&lt;p&gt;添加你想要的🥸&lt;/p&gt;&lt;p&gt;Add what you want🥸&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY_plJEXwAE87k9.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;添加你想要的🥸&lt;/p&gt;&lt;p&gt;Add what you want🥸&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY_plJEXwAE87k9.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/coinglass_com/status/2130178026487030130</guid>
-      <pubDate>Tue, 08 Dec 2026 05:49:52 +0000</pubDate>
     </item>
   </channel>
 </rss>
