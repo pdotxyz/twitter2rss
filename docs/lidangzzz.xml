@@ -8,6 +8,22 @@
     <generator>python-feedgen</generator>
     <lastBuildDate>Fri, 11 Dec 2026 11:56:24 +0000</lastBuildDate>
     <item>
+      <title>RT @immortal_00994: 谷爱凌算 SituAsianShip 创始人了，要恰饭的时候直接我妈妈是华裔，我就一北京大妞，</title>
+      <link>https://x.com/immortal_00994/status/2131354704504594494</link>
+      <description>&lt;p&gt;谷爱凌算 SituAsianShip 创始人了，要恰饭的时候直接我妈妈是华裔，我就一北京大妞，不用恰饭的时候就 Wow.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;谷爱凌算 SituAsianShip 创始人了，要恰饭的时候直接我妈妈是华裔，我就一北京大妞，不用恰饭的时候就 Wow.&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/immortal_00994/status/2131354704504594494</guid>
+      <pubDate>Fri, 11 Dec 2026 11:45:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>RT @fiapp_pro: 如果你有一些数据和简单任务需要处理，别忘了白嫖 meta 的顶好用模型 muse-ember， 下</title>
+      <link>https://x.com/fiapp_pro/status/2131234180612923741</link>
+      <description>&lt;p&gt;如果你有一些数据和简单任务需要处理，别忘了白嫖 meta  的顶好用模型 muse-ember，&lt;br/&gt;&lt;br/&gt;下面是白嫖渠道，让你的 agent 直接启用：&lt;br/&gt;&lt;br/&gt;OpenCode (opencode/muse-ember-1.1-free)&lt;br/&gt;OpenRouter (meta/muse-ember-1.1:free)&lt;br/&gt;Meta Model API (muse-ember-1.1)&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;如果你有一些数据和简单任务需要处理，别忘了白嫖 meta  的顶好用模型 muse-ember，&lt;br/&gt;&lt;br/&gt;下面是白嫖渠道，让你的 agent 直接启用：&lt;br/&gt;&lt;br/&gt;OpenCode (opencode/muse-ember-1.1-free)&lt;br/&gt;OpenRouter (meta/muse-ember-1.1:free)&lt;br/&gt;Meta Model API (muse-ember-1.1)&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fiapp_pro/status/2131234180612923741</guid>
+      <pubDate>Fri, 11 Dec 2026 03:46:39 +0000</pubDate>
+    </item>
+    <item>
       <title>抖音上反贼恨国党越来越多了，甚至精选评论区都是这些人，我看迟早要重拳整顿</title>
       <link>https://x.com/lidangzzz/status/2131356372243550460</link>
       <description>&lt;p&gt;抖音上反贼恨国党越来越多了，甚至精选评论区都是这些人，我看迟早要重拳整顿&lt;/p&gt;
@@ -162,24 +178,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Zen_with_AI/status/2131058843937608101"&gt;@Zen_with_AI&lt;/a&gt;&lt;/p&gt;&lt;p&gt;美国国会提案： 从GitHub ，hugging face下载来源大模型也需要实名认证&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/lidangzzz/status/2131078002020868588</guid>
       <pubDate>Thu, 10 Dec 2026 17:26:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>RT @fiapp_pro: 产品发版前必须要 agent 做的事情： api 照抄 Stripe 版本控制策略， 所有的对外接口</title>
-      <link>https://x.com/fiapp_pro/status/2131044964373295286</link>
-      <description>&lt;p&gt;产品发版前必须要 agent 做的事情：&lt;br/&gt;&lt;br/&gt;api 照抄 Stripe 版本控制策略，&lt;br/&gt;&lt;br/&gt;所有的对外接口、脚本、mcp 都要有固定的接口，同时内外只依赖一份协议，做好防呆，&lt;br/&gt;&lt;br/&gt;发布采用蓝绿部署，ci/cd 使用高性能的 infra（例如 tsrs），跳过不必要的检查， 避免发布时间过久拖累进度。&lt;br/&gt;&lt;br/&gt;每次发版自动 tag + 测试，用土豆姐的 0 规则全靠代码自己说来防呆运行。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;产品发版前必须要 agent 做的事情：&lt;br/&gt;&lt;br/&gt;api 照抄 Stripe 版本控制策略，&lt;br/&gt;&lt;br/&gt;所有的对外接口、脚本、mcp 都要有固定的接口，同时内外只依赖一份协议，做好防呆，&lt;br/&gt;&lt;br/&gt;发布采用蓝绿部署，ci/cd 使用高性能的 infra（例如 tsrs），跳过不必要的检查， 避免发布时间过久拖累进度。&lt;br/&gt;&lt;br/&gt;每次发版自动 tag + 测试，用土豆姐的 0 规则全靠代码自己说来防呆运行。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fiapp_pro/status/2131044964373295286</guid>
-      <pubDate>Thu, 10 Dec 2026 15:14:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>阿里腾讯那个年代A/B股没问题，ipo之后一直涨， deepseek最大的问题是，IPO以后一定暴</title>
-      <link>https://x.com/lidangzzz/status/2131054331818344826</link>
-      <description>&lt;p&gt;阿里腾讯那个年代A/B股没问题，ipo之后一直涨，&lt;br/&gt;&lt;br/&gt;deepseek最大的问题是，IPO以后一定暴跌80%，如果按照这个架构，控制权的问题是小事，lockup时间太长了，而且这个节点会卡死在梁文锋手里。&lt;br/&gt;&lt;br/&gt;结果就是，IPO以后国家大基金先跑了，梁文锋后跑，这些投资人最后没跑掉，被A股打新IPO的狠狠割一波韭菜了。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/cikn357964/status/2131036140098703502"&gt;@cikn357964&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@lidangzzz 这帮人格局还没高盛摩根大，阿里腾讯一样是这个架构，也不妨碍美资当年肯入局&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;阿里腾讯那个年代A/B股没问题，ipo之后一直涨，&lt;br/&gt;&lt;br/&gt;deepseek最大的问题是，IPO以后一定暴跌80%，如果按照这个架构，控制权的问题是小事，lockup时间太长了，而且这个节点会卡死在梁文锋手里。&lt;br/&gt;&lt;br/&gt;结果就是，IPO以后国家大基金先跑了，梁文锋后跑，这些投资人最后没跑掉，被A股打新IPO的狠狠割一波韭菜了。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/cikn357964/status/2131036140098703502"&gt;@cikn357964&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@lidangzzz 这帮人格局还没高盛摩根大，阿里腾讯一样是这个架构，也不妨碍美资当年肯入局&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2131054331818344826</guid>
-      <pubDate>Thu, 10 Dec 2026 15:52:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
