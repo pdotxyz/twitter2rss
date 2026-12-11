@@ -6,7 +6,15 @@
     <description>Posts from x.com/TheLancet</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 11 Dec 2026 12:04:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 14:02:01 +0000</lastBuildDate>
+    <item>
+      <title>“......一个敬业、负责、透明和有能力的政府是一个更健康、更公平的社会的最佳保证。”</title>
+      <link>https://x.com/TheLancet/status/2131389040557449685</link>
+      <description>&lt;p&gt;“......一个敬业、负责、透明和有能力的政府是一个更健康、更公平的社会的最佳保证。”&lt;br/&gt;&lt;br/&gt;我们最新的社论：美国中期选举后的健康与科学 https://spkl.io/60197cycd&lt;/p&gt;&lt;p&gt;&amp;quot;...an engaged, accountable, transparent, and competent government is the best guarantee of a healthier and more equitable society.&amp;quot;&lt;br/&gt;&lt;br/&gt;Our latest Editorial: Health and science after the US midterm elections https://spkl.io/60197cycd&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;“......一个敬业、负责、透明和有能力的政府是一个更健康、更公平的社会的最佳保证。”&lt;br/&gt;&lt;br/&gt;我们最新的社论：美国中期选举后的健康与科学 https://spkl.io/60197cycd&lt;/p&gt;&lt;p&gt;&amp;quot;...an engaged, accountable, transparent, and competent government is the best guarantee of a healthier and more equitable society.&amp;quot;&lt;br/&gt;&lt;br/&gt;Our latest Editorial: Health and science after the US midterm elections https://spkl.io/60197cycd&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/TheLancet/status/2131389040557449685</guid>
+      <pubDate>Fri, 11 Dec 2026 14:02:01 +0000</pubDate>
+    </item>
     <item>
       <title>本周的封面上，一篇综述总结了自发性冠状动脉夹层 (SCAD) 的当前证据，包括遗传学在诊</title>
       <link>https://x.com/TheLancet/status/2131359343152898334</link>
@@ -176,16 +184,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYYi4GgXQAAOxmb.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/TheLancet/status/2127690165606838782</guid>
       <pubDate>Tue, 01 Dec 2026 09:04:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>今天在#RSNA26 ⤵️上发表 瑞典使用人工智能对被确定为高风险女性的乳腺癌进行补充 MRI </title>
-      <link>https://x.com/TheLancet/status/2127426176624804228</link>
-      <description>&lt;p&gt;今天在#RSNA26 ⤵️上发表&lt;br/&gt;&lt;br/&gt;瑞典使用人工智能对被确定为高风险女性的乳腺癌进行补充 MRI 筛查 (ScreenTrustMRI)：一项随机对照试验 https://spkl.io/6011759lT&lt;/p&gt;&lt;p&gt;Presented today at #RSNA26 ⤵️&lt;br/&gt;&lt;br/&gt;Supplemental MRI screening for breast cancer in women identified as high risk using artificial intelligence in Sweden (ScreenTrustMRI): a randomised controlled trial https://spkl.io/6011759lT&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYYaLSRXgAASaq7.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;今天在#RSNA26 ⤵️上发表&lt;br/&gt;&lt;br/&gt;瑞典使用人工智能对被确定为高风险女性的乳腺癌进行补充 MRI 筛查 (ScreenTrustMRI)：一项随机对照试验 https://spkl.io/6011759lT&lt;/p&gt;&lt;p&gt;Presented today at #RSNA26 ⤵️&lt;br/&gt;&lt;br/&gt;Supplemental MRI screening for breast cancer in women identified as high risk using artificial intelligence in Sweden (ScreenTrustMRI): a randomised controlled trial https://spkl.io/6011759lT&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYYaLSRXgAASaq7.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/TheLancet/status/2127426176624804228</guid>
-      <pubDate>Mon, 30 Nov 2026 15:35:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
