@@ -6,7 +6,17 @@
     <description>Posts from x.com/coinglass_com</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 10 Dec 2026 17:33:43 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 09:57:45 +0000</lastBuildDate>
+    <item>
+      <title>🥺🥺</title>
+      <link>https://x.com/coinglass_com/status/2131327569655914513</link>
+      <description>&lt;p&gt;🥺🥺&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZP_GFIXMAAO43H.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;🥺🥺&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZP_GFIXMAAO43H.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/coinglass_com/status/2131327569655914513</guid>
+      <pubDate>Fri, 11 Dec 2026 09:57:45 +0000</pubDate>
+    </item>
     <item>
       <title>$PREDICT TGE 即将到来，看起来很多交易者都在这里进行对冲。</title>
       <link>https://x.com/coinglass_com/status/2131079931245338934</link>
@@ -198,16 +208,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY_plJEXwAE87k9.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/coinglass_com/status/2130178026487030130</guid>
       <pubDate>Tue, 08 Dec 2026 05:49:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>快点</title>
-      <link>https://x.com/coinglass_com/status/2129965990062731283</link>
-      <description>&lt;p&gt;快点&lt;/p&gt;&lt;p&gt;Come on&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY8ottOWcAAPJ0f.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;快点&lt;/p&gt;&lt;p&gt;Come on&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY8ottOWcAAPJ0f.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/coinglass_com/status/2129965990062731283</guid>
-      <pubDate>Mon, 07 Dec 2026 15:47:19 +0000</pubDate>
     </item>
   </channel>
 </rss>
