@@ -6,7 +6,17 @@
     <description>Posts from x.com/WatcherGuru</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 10 Dec 2026 23:16:53 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:32:25 +0000</lastBuildDate>
+    <item>
+      <title>刚刚：🇺🇸 特朗普总统表示“美联储正在扼杀市场”。</title>
+      <link>https://x.com/WatcherGuru/status/2131185300995272877</link>
+      <description>&lt;p&gt;刚刚：🇺🇸 特朗普总统表示“美联储正在扼杀市场”。&lt;/p&gt;&lt;p&gt;JUST IN: 🇺🇸 President Trump says &amp;quot;the Fed is killing the market.&amp;quot;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZN9vHlWwAAA_v9.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;刚刚：🇺🇸 特朗普总统表示“美联储正在扼杀市场”。&lt;/p&gt;&lt;p&gt;JUST IN: 🇺🇸 President Trump says &amp;quot;the Fed is killing the market.&amp;quot;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZN9vHlWwAAA_v9.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/WatcherGuru/status/2131185300995272877</guid>
+      <pubDate>Fri, 11 Dec 2026 00:32:25 +0000</pubDate>
+    </item>
     <item>
       <title>上一篇：谷歌高级工程师在工作 14 年后辞职，警告人工智能开发的“鲁莽步伐”，并指责谷</title>
       <link>https://x.com/WatcherGuru/status/2131163971961192789</link>
@@ -174,14 +184,6 @@
       <content:encoded>&lt;p&gt;https://watcherguru.com/alert/la5BPQ1&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/WatcherGuru/status/2131062453857374271</guid>
       <pubDate>Thu, 10 Dec 2026 16:24:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>https://watcherguru.com/alert/7KO4gUU</title>
-      <link>https://x.com/WatcherGuru/status/2131056465893097642</link>
-      <description>&lt;p&gt;https://watcherguru.com/alert/7KO4gUU&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;https://watcherguru.com/alert/7KO4gUU&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/WatcherGuru/status/2131056465893097642</guid>
-      <pubDate>Thu, 10 Dec 2026 16:00:29 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -6,7 +6,15 @@
     <description>Posts from x.com/MarsBit2022</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:41:05 +0000</lastBuildDate>
+    <item>
+      <title>⚡Anthropic将人工智能研发风险评级从“低”上调至“不确定” 12月11日，Anthropic将人工</title>
+      <link>https://x.com/MarsBit2022/status/2131187480527564803</link>
+      <description>&lt;p&gt;⚡Anthropic将人工智能研发风险评级从“低”上调至“不确定”&lt;br/&gt;&lt;br/&gt;12月11日，Anthropic将人工智能研发风险评级从“低”上调至“不确定”。（广角观察）&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;⚡Anthropic将人工智能研发风险评级从“低”上调至“不确定”&lt;br/&gt;&lt;br/&gt;12月11日，Anthropic将人工智能研发风险评级从“低”上调至“不确定”。（广角观察）&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2131187480527564803</guid>
+      <pubDate>Fri, 11 Dec 2026 00:41:05 +0000</pubDate>
+    </item>
     <item>
       <title>沃什：通胀过高但未恶化，美联储未落后于曲线，金融条件难言紧缩（附全文） 美联储主</title>
       <link>https://x.com/MarsBit2022/status/2131177141253571069</link>
@@ -158,14 +166,6 @@
       <content:encoded>&lt;p&gt;“Vibe Coding 坑死人”：明星平台突然停服，留给150万用户一堆跑不通的AI代码&lt;br/&gt;&lt;br/&gt;AI应用构建平台Anything突然关停AI应用构建与托管业务，影响150万用户；其旗下AI Agent产品Skydive同步终止服务。多家Vibe Coding平台如Rocket接连退出，暴露该赛道在商业模式、技术依赖、用户留存和运维成本等方面的深层困境，行业正从狂热转向理性，开发者转向Claude Code等编程Agent+基础设施组合的新工作流。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261207182010483789.html?lang=zh-CN&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/MarsBit2022/status/2130452365572755844</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>GPT-6.3大量灰测流出，OpenAI回来了 OpenAI正灰度测试新一代大模型GPT-6.3（含Astra与</title>
-      <link>https://x.com/MarsBit2022/status/2130391967645528222</link>
-      <description>&lt;p&gt;GPT-6.3大量灰测流出，OpenAI回来了&lt;br/&gt;&lt;br/&gt;OpenAI正灰度测试新一代大模型GPT-6.3（含Astra与Sol两个版本），该模型在视觉生成、3D建模、编码能力及性价比方面实现显著突破，大幅超越GPT-6.2并正面碾压Anthropic Opus 5.6、Gemini 4 Krypton等竞品，标志着OpenAI强势回归全球AI模型竞争核心。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261207211759079068.html?lang=zh-CN&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;GPT-6.3大量灰测流出，OpenAI回来了&lt;br/&gt;&lt;br/&gt;OpenAI正灰度测试新一代大模型GPT-6.3（含Astra与Sol两个版本），该模型在视觉生成、3D建模、编码能力及性价比方面实现显著突破，大幅超越GPT-6.2并正面碾压Anthropic Opus 5.6、Gemini 4 Krypton等竞品，标志着OpenAI强势回归全球AI模型竞争核心。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261207211759079068.html?lang=zh-CN&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2130391967645528222</guid>
-      <pubDate>Tue, 08 Dec 2026 20:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
