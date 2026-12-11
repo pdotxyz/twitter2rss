@@ -6,7 +6,15 @@
     <description>Posts from x.com/FarsideUK</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 11 Dec 2026 09:18:26 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 16:56:16 +0000</lastBuildDate>
+    <item>
+      <title>RT @zndtoshi: 我改变了立场。 我对 P2MR 提案当前的格式感到满意。你只需要记住有一个收缩备份，而</title>
+      <link>https://x.com/zndtoshi/status/2131432892131930216</link>
+      <description>&lt;p&gt;我改变了立场。&lt;br/&gt;我对 P2MR 提案当前的格式感到满意。你只需要记住有一个收缩备份，而不仅仅是 p521 叶子，因为它可能会被冻结。&lt;/p&gt;&lt;p&gt;I changed position.&lt;br/&gt;I&amp;#x27;m fine with the P2MR proposal in its current format. You just have to remember to have a shrincs backup and not only a p521 leaf as that can get frozen.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;我改变了立场。&lt;br/&gt;我对 P2MR 提案当前的格式感到满意。你只需要记住有一个收缩备份，而不仅仅是 p521 叶子，因为它可能会被冻结。&lt;/p&gt;&lt;p&gt;I changed position.&lt;br/&gt;I&amp;#x27;m fine with the P2MR proposal in its current format. You just have to remember to have a shrincs backup and not only a p521 leaf as that can get frozen.&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/zndtoshi/status/2131432892131930216</guid>
+      <pubDate>Fri, 11 Dec 2026 16:56:16 +0000</pubDate>
+    </item>
     <item>
       <title>𝗕𝗶𝘁𝗰𝗼𝗶𝗻 𝗘𝗧𝗙 𝗙𝗹𝗼𝘄 (𝗨𝗦$ 𝗺𝗶𝗹𝗹𝗶𝗼𝗻) – 2026-12-10 总净流量：-40.8 IBIT：40.8 比特币：-</title>
       <link>https://x.com/FarsideUK/status/2131317676102353127</link>
@@ -175,14 +183,6 @@
       <description>&lt;p&gt;以太坊 ETF 每日流量 - 美元&lt;br/&gt;&lt;br/&gt;按位（$ETHW）：-270 万&lt;/p&gt;&lt;p&gt;Ethereum ETF Daily Flow - US$&lt;br/&gt;&lt;br/&gt;Bitwise ($ETHW): -2.7 million&lt;/p&gt;</description>
       <content:encoded>&lt;p&gt;以太坊 ETF 每日流量 - 美元&lt;br/&gt;&lt;br/&gt;按位（$ETHW）：-270 万&lt;/p&gt;&lt;p&gt;Ethereum ETF Daily Flow - US$&lt;br/&gt;&lt;br/&gt;Bitwise ($ETHW): -2.7 million&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/FarsideUK/status/2131187184157778179</guid>
-      <pubDate>Fri, 11 Dec 2026 00:39:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>Hyperliquid ETF 每日流量 - 美元 按位（$BHYP）：-100 万</title>
-      <link>https://x.com/FarsideUK/status/2131187181192384726</link>
-      <description>&lt;p&gt;Hyperliquid ETF 每日流量 - 美元&lt;br/&gt;&lt;br/&gt;按位（$BHYP）：-100 万&lt;/p&gt;&lt;p&gt;Hyperliquid ETF Daily Flow - US$&lt;br/&gt;&lt;br/&gt;Bitwise ($BHYP): -1 million&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Hyperliquid ETF 每日流量 - 美元&lt;br/&gt;&lt;br/&gt;按位（$BHYP）：-100 万&lt;/p&gt;&lt;p&gt;Hyperliquid ETF Daily Flow - US$&lt;br/&gt;&lt;br/&gt;Bitwise ($BHYP): -1 million&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/FarsideUK/status/2131187181192384726</guid>
       <pubDate>Fri, 11 Dec 2026 00:39:54 +0000</pubDate>
     </item>
   </channel>
