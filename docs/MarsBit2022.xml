@@ -6,7 +6,15 @@
     <description>Posts from x.com/MarsBit2022</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 11 Dec 2026 14:20:45 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 16:00:00 +0000</lastBuildDate>
+    <item>
+      <title>不等比特币完成抗量子升级，Coinbase 决定先换掉钱包架构 Coinbase为应对量子计算潜在</title>
+      <link>https://x.com/MarsBit2022/status/2131418733189201934</link>
+      <description>&lt;p&gt;不等比特币完成抗量子升级，Coinbase 决定先换掉钱包架构&lt;br/&gt;&lt;br/&gt;Coinbase为应对量子计算潜在威胁，提前启动钱包架构升级，将传统可重复使用钱包替换为一次性密钥架构，以减少公钥长期暴露风险；计划2027年1月完成全部托管BTC迁移，2月底覆盖85%托管资产，年底达近100%，升级属风险缓解措施，不依赖底层公链抗量子算法落地。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261210220007605291.html?lang=zh-CN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;不等比特币完成抗量子升级，Coinbase 决定先换掉钱包架构&lt;br/&gt;&lt;br/&gt;Coinbase为应对量子计算潜在威胁，提前启动钱包架构升级，将传统可重复使用钱包替换为一次性密钥架构，以减少公钥长期暴露风险；计划2027年1月完成全部托管BTC迁移，2月底覆盖85%托管资产，年底达近100%，升级属风险缓解措施，不依赖底层公链抗量子算法落地。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261210220007605291.html?lang=zh-CN&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2131418733189201934</guid>
+      <pubDate>Fri, 11 Dec 2026 16:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>⚡高盛：AI越强「卖铲人」越危险，看空软件与算力基建，看好头部模型公司 12 月 11 日</title>
       <link>https://x.com/MarsBit2022/status/2131393757153255648</link>
@@ -158,14 +166,6 @@
       <content:encoded>&lt;p&gt;美国11月CPI前瞻：发布时间、3.7%通胀预期及利率展望&lt;br/&gt;&lt;br/&gt;美国2026年11月CPI将于12月10日公布，市场预期同比3.7%、环比0.0%，虽在美联储12月9日议息后发布，不改变当次利率决定，但将作为首块‘试金石’检验其对2027年通胀与利率路径的预测可靠性，尤其核心CPI及服务业分项走势将主导市场对货币政策转向或延续紧缩的重新定价。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261208142438062969.html?lang=zh-CN&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/MarsBit2022/status/2130875151277564044</guid>
       <pubDate>Thu, 10 Dec 2026 04:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>七天喊两次“狼来了”，Cloudflare CEO 如何丢掉加密圈信任 Cloudflare CEO Matthew Pri</title>
-      <link>https://x.com/MarsBit2022/status/2130814753341915426</link>
-      <description>&lt;p&gt;七天喊两次“狼来了”，Cloudflare CEO 如何丢掉加密圈信任&lt;br/&gt;&lt;br/&gt;Cloudflare CEO Matthew Prince 在一周内两次发布模糊加密安全警告，引发市场恐慌和市值蒸发，但未提供技术依据，导致加密社区信任崩塌；其言论被质疑为借机推广公司后量子加密商业服务，随后多家加密项目迁出Cloudflare服务。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261209122308659429.html?lang=zh-CN&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;七天喊两次“狼来了”，Cloudflare CEO 如何丢掉加密圈信任&lt;br/&gt;&lt;br/&gt;Cloudflare CEO Matthew Prince 在一周内两次发布模糊加密安全警告，引发市场恐慌和市值蒸发，但未提供技术依据，导致加密社区信任崩塌；其言论被质疑为借机推广公司后量子加密商业服务，随后多家加密项目迁出Cloudflare服务。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261209122308659429.html?lang=zh-CN&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2130814753341915426</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
