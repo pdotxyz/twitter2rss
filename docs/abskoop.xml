@@ -6,7 +6,27 @@
     <description>Posts from x.com/abskoop</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 11 Dec 2026 13:15:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 11:08:52 +0000</lastBuildDate>
+    <item>
+      <title>我用 ChatGPT 6.3 生成了一段 4K 科技短片 从一颗晶体管，到一整座 AI 数据中心 20 秒</title>
+      <link>https://x.com/abskoop/status/2131707855334212023</link>
+      <description>&lt;p&gt;我用 ChatGPT 6.3 生成了一段 4K 科技短片&lt;br/&gt;&lt;br/&gt;从一颗晶体管，到一整座 AI 数据中心&lt;br/&gt;&lt;br/&gt;20 秒，1200 帧，连音效都是算法合成的 &lt;br/&gt;&lt;br/&gt;不错 有点意思🤠&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2131707210464112641/img/mUjDrJ46nL778Y6N.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;我用 ChatGPT 6.3 生成了一段 4K 科技短片&lt;br/&gt;&lt;br/&gt;从一颗晶体管，到一整座 AI 数据中心&lt;br/&gt;&lt;br/&gt;20 秒，1200 帧，连音效都是算法合成的 &lt;br/&gt;&lt;br/&gt;不错 有点意思🤠&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2131707210464112641/img/mUjDrJ46nL778Y6N.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/abskoop/status/2131707855334212023</guid>
+      <pubDate>Sat, 12 Dec 2026 11:08:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>有趣 这个是什么原理🤭</title>
+      <link>https://x.com/abskoop/status/2131626676765475087</link>
+      <description>&lt;p&gt;有趣 这个是什么原理🤭&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2131402443040718848/img/MjUNhgPgw5Jjg2YD.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;有趣 这个是什么原理🤭&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2131402443040718848/img/MjUNhgPgw5Jjg2YD.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/abskoop/status/2131626676765475087</guid>
+      <pubDate>Sat, 12 Dec 2026 05:46:18 +0000</pubDate>
+    </item>
     <item>
       <title>我的小米AI眼镜 iOS版的app为啥老连接不上 但是可以蓝牙确实连接上的了 可以播放音乐 </title>
       <link>https://x.com/abskoop/status/2131377208476516765</link>
@@ -84,16 +104,6 @@
       <pubDate>Fri, 11 Dec 2026 06:28:23 +0000</pubDate>
     </item>
     <item>
-      <title>继Muse后 Grok Bot 也支持原生 Apple Watch 了 现在可以在手表上直接语音通话跟Grok B</title>
-      <link>https://x.com/abskoop/status/2131174819911917833</link>
-      <description>&lt;p&gt;继Muse后 Grok Bot 也支持原生 Apple Watch 了&lt;br/&gt;&lt;br/&gt;现在可以在手表上直接语音通话跟Grok Bot 对话，再也不用掏手机了，需要 watchOS 26 或更高版本才可以，AI 逐渐融入生活了。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2131129124509093889/img/h9g2kr_l9QQ5VSai.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;继Muse后 Grok Bot 也支持原生 Apple Watch 了&lt;br/&gt;&lt;br/&gt;现在可以在手表上直接语音通话跟Grok Bot 对话，再也不用掏手机了，需要 watchOS 26 或更高版本才可以，AI 逐渐融入生活了。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2131129124509093889/img/h9g2kr_l9QQ5VSai.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/abskoop/status/2131174819911917833</guid>
-      <pubDate>Thu, 10 Dec 2026 23:50:47 +0000</pubDate>
-    </item>
-    <item>
       <title>Media post</title>
       <link>https://x.com/abskoop/status/2131174833891471389</link>
       <description>&lt;p&gt;&lt;/p&gt;
@@ -104,6 +114,16 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZN0NpcacAAAq_C.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/abskoop/status/2131174833891471389</guid>
       <pubDate>Thu, 10 Dec 2026 23:50:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>继Muse后 Grok Bot 也支持原生 Apple Watch 了 现在可以在手表上直接语音通话跟Grok B</title>
+      <link>https://x.com/abskoop/status/2131174819911917833</link>
+      <description>&lt;p&gt;继Muse后 Grok Bot 也支持原生 Apple Watch 了&lt;br/&gt;&lt;br/&gt;现在可以在手表上直接语音通话跟Grok Bot 对话，再也不用掏手机了，需要 watchOS 26 或更高版本才可以，AI 逐渐融入生活了。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2131129124509093889/img/h9g2kr_l9QQ5VSai.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;继Muse后 Grok Bot 也支持原生 Apple Watch 了&lt;br/&gt;&lt;br/&gt;现在可以在手表上直接语音通话跟Grok Bot 对话，再也不用掏手机了，需要 watchOS 26 或更高版本才可以，AI 逐渐融入生活了。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2131129124509093889/img/h9g2kr_l9QQ5VSai.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/abskoop/status/2131174819911917833</guid>
+      <pubDate>Thu, 10 Dec 2026 23:50:47 +0000</pubDate>
     </item>
     <item>
       <title>疯狂充电中🔋😶‍🌫️</title>
