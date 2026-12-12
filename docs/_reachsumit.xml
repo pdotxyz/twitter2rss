@@ -6,7 +6,111 @@
     <description>Posts from x.com/_reachsumit</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 09 Dec 2026 06:59:02 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 06:36:37 +0000</lastBuildDate>
+    <item>
+      <title>迷你前沿实验室：智能体能否自动化人工智能研究并从头开始训练语言模型？ Meta 在 8-G</title>
+      <link>https://x.com/_reachsumit/status/2131276954234151306</link>
+      <description>&lt;p&gt;迷你前沿实验室：智能体能否自动化人工智能研究并从头开始训练语言模型？&lt;br/&gt;&lt;br/&gt;Meta 在 8-GPU 节点上引入了 29 个开放式 LLM 研发任务的基准，其中任务可以链接以端到端地训练 LLM。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.17333&lt;br/&gt;👨🏽‍💻 https://github.com/facebookresearch/mini-frontier-lab&lt;/p&gt;&lt;p&gt;Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?&lt;br/&gt;&lt;br/&gt;Meta introduces a benchmark of 29 open-ended LLM R&amp;amp;D tasks on an 8-GPU node, where tasks can chain to train an LLM end-to-end.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.17333&lt;br/&gt;👨🏽‍💻 https://github.com/facebookresearch/mini-frontier-lab&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;迷你前沿实验室：智能体能否自动化人工智能研究并从头开始训练语言模型？&lt;br/&gt;&lt;br/&gt;Meta 在 8-GPU 节点上引入了 29 个开放式 LLM 研发任务的基准，其中任务可以链接以端到端地训练 LLM。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.17333&lt;br/&gt;👨🏽‍💻 https://github.com/facebookresearch/mini-frontier-lab&lt;/p&gt;&lt;p&gt;Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?&lt;br/&gt;&lt;br/&gt;Meta introduces a benchmark of 29 open-ended LLM R&amp;amp;D tasks on an 8-GPU node, where tasks can chain to train an LLM end-to-end.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.17333&lt;br/&gt;👨🏽‍💻 https://github.com/facebookresearch/mini-frontier-lab&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2131276954234151306</guid>
+      <pubDate>Fri, 11 Dec 2026 06:36:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>推荐系统的开放式自治模型研究 谷歌提出了一个推荐模型的研究代理，它以明确的假设而</title>
+      <link>https://x.com/_reachsumit/status/2131276704538820616</link>
+      <description>&lt;p&gt;推荐系统的开放式自治模型研究&lt;br/&gt;&lt;br/&gt;谷歌提出了一个推荐模型的研究代理，它以明确的假设而不是分数为指导，并行批量测试想法，并将每次试验记录在谱系图中。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.16576&lt;/p&gt;&lt;p&gt;Open-Ended Autonomous Model Research for Recommendation Systems&lt;br/&gt;&lt;br/&gt;Google presents a research agent for recommender models that is guided by explicit hypotheses rather than scores, tests ideas in parallel batches, and logs every trial in a lineage graph.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.16576&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;推荐系统的开放式自治模型研究&lt;br/&gt;&lt;br/&gt;谷歌提出了一个推荐模型的研究代理，它以明确的假设而不是分数为指导，并行批量测试想法，并将每次试验记录在谱系图中。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.16576&lt;/p&gt;&lt;p&gt;Open-Ended Autonomous Model Research for Recommendation Systems&lt;br/&gt;&lt;br/&gt;Google presents a research agent for recommender models that is guided by explicit hypotheses rather than scores, tests ideas in parallel batches, and logs every trial in a lineage graph.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.16576&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2131276704538820616</guid>
+      <pubDate>Fri, 11 Dec 2026 06:35:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>SwiftMem：为 LLM 代理实现轻量级高效内存 腾讯为 LLM 代理提供了一种高效的令牌存储</title>
+      <link>https://x.com/_reachsumit/status/2131276569327140990</link>
+      <description>&lt;p&gt;SwiftMem：为 LLM 代理实现轻量级高效内存&lt;br/&gt;&lt;br/&gt;腾讯为 LLM 代理提供了一种高效的令牌存储系统，该系统将记忆存储为纯文本文件，并帮助代理决定何时检索以及返回多少记忆。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.15525&lt;/p&gt;&lt;p&gt;SwiftMem: Towards Lightweight and Efficient Memory for LLM Agents&lt;br/&gt;&lt;br/&gt;Tencent presents a token-efficient memory system for LLM agents that stores memories as plain text files and helps the agent decide when to retrieve and how many memories to return.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.15525&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;SwiftMem：为 LLM 代理实现轻量级高效内存&lt;br/&gt;&lt;br/&gt;腾讯为 LLM 代理提供了一种高效的令牌存储系统，该系统将记忆存储为纯文本文件，并帮助代理决定何时检索以及返回多少记忆。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.15525&lt;/p&gt;&lt;p&gt;SwiftMem: Towards Lightweight and Efficient Memory for LLM Agents&lt;br/&gt;&lt;br/&gt;Tencent presents a token-efficient memory system for LLM agents that stores memories as plain text files and helps the agent decide when to retrieve and how many memories to return.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.15525&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2131276569327140990</guid>
+      <pubDate>Fri, 11 Dec 2026 06:35:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>一个模型，两个查询世界：网易云音乐统一关键字和自然语言查询理解 网易提出了一个 4B</title>
+      <link>https://x.com/_reachsumit/status/2131276450422763930</link>
+      <description>&lt;p&gt;一个模型，两个查询世界：网易云音乐统一关键字和自然语言查询理解&lt;br/&gt;&lt;br/&gt;网易提出了一个 4B 生成模型，可以解析关键字和自然语言音乐查询，而 RL 仅更新其查询扩展。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.16518&lt;/p&gt;&lt;p&gt;One Model, Two Query Worlds: Unifying Keyword and Natural-Language Query Understanding at NetEase Cloud Music&lt;br/&gt;&lt;br/&gt;NetEase presents a 4B generative model that parses keyword and natural-language music queries, with RL updating only its query expansions.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.16518&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;一个模型，两个查询世界：网易云音乐统一关键字和自然语言查询理解&lt;br/&gt;&lt;br/&gt;网易提出了一个 4B 生成模型，可以解析关键字和自然语言音乐查询，而 RL 仅更新其查询扩展。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.16518&lt;/p&gt;&lt;p&gt;One Model, Two Query Worlds: Unifying Keyword and Natural-Language Query Understanding at NetEase Cloud Music&lt;br/&gt;&lt;br/&gt;NetEase presents a 4B generative model that parses keyword and natural-language music queries, with RL updating only its query expansions.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.16518&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2131276450422763930</guid>
+      <pubDate>Fri, 11 Dec 2026 06:34:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>从稳定语义到细粒度信号：用于可扩展、稳健和可预测推荐的分层语义残差学习 元将广告</title>
+      <link>https://x.com/_reachsumit/status/2131276336140538182</link>
+      <description>&lt;p&gt;从稳定语义到细粒度信号：用于可扩展、稳健和可预测推荐的分层语义残差学习&lt;br/&gt;&lt;br/&gt;元将广告预测锚定在粗略的语义项目层上，并在更精细的层上添加轻微的残差校正。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.15929&lt;/p&gt;&lt;p&gt;From Stable Semantics to Fine-grained Signals: Hierarchical Semantic Residual Learning for Scalable, Robust and Predictable Recommendation&lt;br/&gt;&lt;br/&gt;Meta anchors ad predictions on coarse semantic item tiers and adds light residual corrections at finer tiers.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.15929&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;从稳定语义到细粒度信号：用于可扩展、稳健和可预测推荐的分层语义残差学习&lt;br/&gt;&lt;br/&gt;元将广告预测锚定在粗略的语义项目层上，并在更精细的层上添加轻微的残差校正。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.15929&lt;/p&gt;&lt;p&gt;From Stable Semantics to Fine-grained Signals: Hierarchical Semantic Residual Learning for Scalable, Robust and Predictable Recommendation&lt;br/&gt;&lt;br/&gt;Meta anchors ad predictions on coarse semantic item tiers and adds light residual corrections at finer tiers.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.15929&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2131276336140538182</guid>
+      <pubDate>Fri, 11 Dec 2026 06:34:10 +0000</pubDate>
+    </item>
+    <item>
+      <title>编码代理可以构建搜索引擎吗？ 引入了 Search-Engine Bench，其中有 47 项任务测试编</title>
+      <link>https://x.com/_reachsumit/status/2131276108851233275</link>
+      <description>&lt;p&gt;编码代理可以构建搜索引擎吗？&lt;br/&gt;&lt;br/&gt;引入了 Search-Engine Bench，其中有 47 项任务测试编码代理是否可以在延迟和内存限制下构建搜索管道、训练检索模型以及设置 RAG 系统。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.16984&lt;br/&gt;👨🏽‍💻 https://github.com/VectorSpaceLab/Search-Engine-Bench&lt;/p&gt;&lt;p&gt;Can Coding Agents Build Search Engines?&lt;br/&gt;&lt;br/&gt;Introduces Search-Engine Bench, 47 tasks testing whether coding agents can build search pipelines, train retrieval models, and set up RAG systems under latency and memory limits.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.16984&lt;br/&gt;👨🏽‍💻 https://github.com/VectorSpaceLab/Search-Engine-Bench&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;编码代理可以构建搜索引擎吗？&lt;br/&gt;&lt;br/&gt;引入了 Search-Engine Bench，其中有 47 项任务测试编码代理是否可以在延迟和内存限制下构建搜索管道、训练检索模型以及设置 RAG 系统。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.16984&lt;br/&gt;👨🏽‍💻 https://github.com/VectorSpaceLab/Search-Engine-Bench&lt;/p&gt;&lt;p&gt;Can Coding Agents Build Search Engines?&lt;br/&gt;&lt;br/&gt;Introduces Search-Engine Bench, 47 tasks testing whether coding agents can build search pipelines, train retrieval models, and set up RAG systems under latency and memory limits.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.16984&lt;br/&gt;👨🏽‍💻 https://github.com/VectorSpaceLab/Search-Engine-Bench&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2131276108851233275</guid>
+      <pubDate>Fri, 11 Dec 2026 06:33:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>好处还是负担？：将印象日志用于新闻推荐系统 认为印象日志扭曲了新闻推荐器的训练和</title>
+      <link>https://x.com/_reachsumit/status/2131212454315368783</link>
+      <description>&lt;p&gt;好处还是负担？：将印象日志用于新闻推荐系统&lt;br/&gt;&lt;br/&gt;认为印象日志扭曲了新闻推荐器的训练和测试方式，并建议随机抽样最近未点击的文章。&lt;br/&gt;&lt;br/&gt;📝 https://doi.org/10.1145/3874549&lt;br/&gt;👨🏽‍💻 https://github.com/jeewonahn/Benefit-or-Burden&lt;/p&gt;&lt;p&gt;Benefit or Burden?: Using Impression Logs for News Recommendation Systems&lt;br/&gt;&lt;br/&gt;Argues that impression logs skew how news recommenders are trained and tested, and proposes randomly sampling recent unclicked articles instead.&lt;br/&gt;&lt;br/&gt;📝 https://doi.org/10.1145/3874549&lt;br/&gt;👨🏽‍💻 https://github.com/jeewonahn/Benefit-or-Burden&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;好处还是负担？：将印象日志用于新闻推荐系统&lt;br/&gt;&lt;br/&gt;认为印象日志扭曲了新闻推荐器的训练和测试方式，并建议随机抽样最近未点击的文章。&lt;br/&gt;&lt;br/&gt;📝 https://doi.org/10.1145/3874549&lt;br/&gt;👨🏽‍💻 https://github.com/jeewonahn/Benefit-or-Burden&lt;/p&gt;&lt;p&gt;Benefit or Burden?: Using Impression Logs for News Recommendation Systems&lt;br/&gt;&lt;br/&gt;Argues that impression logs skew how news recommenders are trained and tested, and proposes randomly sampling recent unclicked articles instead.&lt;br/&gt;&lt;br/&gt;📝 https://doi.org/10.1145/3874549&lt;br/&gt;👨🏽‍💻 https://github.com/jeewonahn/Benefit-or-Burden&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2131212454315368783</guid>
+      <pubDate>Fri, 11 Dec 2026 02:20:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>ParetoPush：将搜索代理的准确性-效率前沿扩展到超出其自然部署范围 发现额外的搜索通</title>
+      <link>https://x.com/_reachsumit/status/2131212339911533006</link>
+      <description>&lt;p&gt;ParetoPush：将搜索代理的准确性-效率前沿扩展到超出其自然部署范围&lt;br/&gt;&lt;br/&gt;发现额外的搜索通常会削弱客服人员对正确答案的信心，并训练客服人员提前停止，从而通过更少的呼叫来提高准确性。&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.14034&lt;/p&gt;&lt;p&gt;ParetoPush: Expanding the Accuracy-Efficiency Frontier of Search Agents Beyond Their Natural Rollouts&lt;br/&gt;&lt;br/&gt;Finds that extra searches often weaken an agent&amp;#x27;s confidence in the right answer &amp;amp; trains agents to stop earlier, improving accuracy with fewer calls.&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.14034&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;ParetoPush：将搜索代理的准确性-效率前沿扩展到超出其自然部署范围&lt;br/&gt;&lt;br/&gt;发现额外的搜索通常会削弱客服人员对正确答案的信心，并训练客服人员提前停止，从而通过更少的呼叫来提高准确性。&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.14034&lt;/p&gt;&lt;p&gt;ParetoPush: Expanding the Accuracy-Efficiency Frontier of Search Agents Beyond Their Natural Rollouts&lt;br/&gt;&lt;br/&gt;Finds that extra searches often weaken an agent&amp;#x27;s confidence in the right answer &amp;amp; trains agents to stop earlier, improving accuracy with fewer calls.&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.14034&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2131212339911533006</guid>
+      <pubDate>Fri, 11 Dec 2026 02:19:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>MaxSim 不是一个函数：LIRK-Bench，ColBERT 式重排序的 CPU 后期交互内核基准 发现 Ma</title>
+      <link>https://x.com/_reachsumit/status/2131212151121654146</link>
+      <description>&lt;p&gt;MaxSim 不是一个函数：LIRK-Bench，ColBERT 式重排序的 CPU 后期交互内核基准&lt;br/&gt;&lt;br/&gt;发现 MaxSim 库对文档的评分不同，并且有些库存在错误。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.13986&lt;br/&gt;👨🏽‍💻 https://github.com/mrsladoje/sweet-search/tree/main/eval/maxsim-bench&lt;/p&gt;&lt;p&gt;MaxSim Is Not One Function: LIRK-Bench, a Benchmark of CPU Late-Interaction Kernels for ColBERT-Style Reranking&lt;br/&gt;&lt;br/&gt;Finds that MaxSim libraries score documents differently and some have bugs.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.13986&lt;br/&gt;👨🏽‍💻 https://github.com/mrsladoje/sweet-search/tree/main/eval/maxsim-bench&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;MaxSim 不是一个函数：LIRK-Bench，ColBERT 式重排序的 CPU 后期交互内核基准&lt;br/&gt;&lt;br/&gt;发现 MaxSim 库对文档的评分不同，并且有些库存在错误。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.13986&lt;br/&gt;👨🏽‍💻 https://github.com/mrsladoje/sweet-search/tree/main/eval/maxsim-bench&lt;/p&gt;&lt;p&gt;MaxSim Is Not One Function: LIRK-Bench, a Benchmark of CPU Late-Interaction Kernels for ColBERT-Style Reranking&lt;br/&gt;&lt;br/&gt;Finds that MaxSim libraries score documents differently and some have bugs.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.13986&lt;br/&gt;👨🏽‍💻 https://github.com/mrsladoje/sweet-search/tree/main/eval/maxsim-bench&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2131212151121654146</guid>
+      <pubDate>Fri, 11 Dec 2026 02:19:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>以固定检索质量评估矢量搜索：ANN 库的跨架构 CPU 基准 以相同的检索质量而不是相同的</title>
+      <link>https://x.com/_reachsumit/status/2131211964282253472</link>
+      <description>&lt;p&gt;以固定检索质量评估矢量搜索：ANN 库的跨架构 CPU 基准&lt;br/&gt;&lt;br/&gt;以相同的检索质量而不是相同的召回率比较矢量搜索库，发现召回目标可能会在两个方向上误判质量。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.14076&lt;/p&gt;&lt;p&gt;Evaluating Vector Search at Fixed Retrieval Quality: A Cross-Architecture CPU Benchmark of ANN Libraries&lt;br/&gt;&lt;br/&gt;Compares vector search libraries at equal retrieval quality, not equal recall &amp;amp; finds that recall targets can misjudge quality in both directions.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.14076&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;以固定检索质量评估矢量搜索：ANN 库的跨架构 CPU 基准&lt;br/&gt;&lt;br/&gt;以相同的检索质量而不是相同的召回率比较矢量搜索库，发现召回目标可能会在两个方向上误判质量。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.14076&lt;/p&gt;&lt;p&gt;Evaluating Vector Search at Fixed Retrieval Quality: A Cross-Architecture CPU Benchmark of ANN Libraries&lt;br/&gt;&lt;br/&gt;Compares vector search libraries at equal retrieval quality, not equal recall &amp;amp; finds that recall targets can misjudge quality in both directions.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.14076&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2131211964282253472</guid>
+      <pubDate>Fri, 11 Dec 2026 02:18:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>客观与主观内容理解：量化基础模型中的世界知识与短视频参与度预测的用户行为之间的差</title>
+      <link>https://x.com/_reachsumit/status/2131211556100997576</link>
+      <description>&lt;p&gt;客观与主观内容理解：量化基础模型中的世界知识与短视频参与度预测的用户行为之间的差距&lt;br/&gt;&lt;br/&gt;Meta 发现内容嵌入最多只值一小时左右的参与数据&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.14174&lt;/p&gt;&lt;p&gt;Objective vs. Subjective Content Understanding: Quantifying the Gap Between World Knowledge in Foundation Models And User Behavior For Short-Video Engagement Forecast&lt;br/&gt;&lt;br/&gt;Meta finds that content embeddings are worth at most about an hour of engagement data&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.14174&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;客观与主观内容理解：量化基础模型中的世界知识与短视频参与度预测的用户行为之间的差距&lt;br/&gt;&lt;br/&gt;Meta 发现内容嵌入最多只值一小时左右的参与数据&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.14174&lt;/p&gt;&lt;p&gt;Objective vs. Subjective Content Understanding: Quantifying the Gap Between World Knowledge in Foundation Models And User Behavior For Short-Video Engagement Forecast&lt;br/&gt;&lt;br/&gt;Meta finds that content embeddings are worth at most about an hour of engagement data&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.14174&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2131211556100997576</guid>
+      <pubDate>Fri, 11 Dec 2026 02:16:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>SpreadRAG：证据传播作为多证据检索的难点 引入了一个基准，表明当所需的段落在嵌入空</title>
+      <link>https://x.com/_reachsumit/status/2131211361032229029</link>
+      <description>&lt;p&gt;SpreadRAG：证据传播作为多证据检索的难点&lt;br/&gt;&lt;br/&gt;引入了一个基准，表明当所需的段落在嵌入空间中相距较远时，检索会变得更加困难，尤其是对于密集的检索器。&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.14861&lt;br/&gt;🤗https://huggingface.co/datasets/Sahngmin/SpreadRAG&lt;/p&gt;&lt;p&gt;SpreadRAG: Evidence Spread as a Difficulty Axis for Multi-Evidence Retrieval&lt;br/&gt;&lt;br/&gt;Introduces a benchmark showing that retrieval gets harder when the needed passages are far apart in embedding space, especially for dense retrievers.&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.14861&lt;br/&gt;🤗https://huggingface.co/datasets/Sahngmin/SpreadRAG&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;SpreadRAG：证据传播作为多证据检索的难点&lt;br/&gt;&lt;br/&gt;引入了一个基准，表明当所需的段落在嵌入空间中相距较远时，检索会变得更加困难，尤其是对于密集的检索器。&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.14861&lt;br/&gt;🤗https://huggingface.co/datasets/Sahngmin/SpreadRAG&lt;/p&gt;&lt;p&gt;SpreadRAG: Evidence Spread as a Difficulty Axis for Multi-Evidence Retrieval&lt;br/&gt;&lt;br/&gt;Introduces a benchmark showing that retrieval gets harder when the needed passages are far apart in embedding space, especially for dense retrievers.&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.14861&lt;br/&gt;🤗https://huggingface.co/datasets/Sahngmin/SpreadRAG&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2131211361032229029</guid>
+      <pubDate>Fri, 11 Dec 2026 02:15:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>WeMM-Embedding-Omni：跨模式、任务和规模推动嵌入前沿 腾讯发布了开放的嵌入模型，从</title>
+      <link>https://x.com/_reachsumit/status/2131211190382866594</link>
+      <description>&lt;p&gt;WeMM-Embedding-Omni：跨模式、任务和规模推动嵌入前沿&lt;br/&gt;&lt;br/&gt;腾讯发布了开放的嵌入模型，从0.9B到35B，适用于文本、图像、文档、音频和视频。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.15097&lt;br/&gt;👨🏽‍💻 https://github.com/Tencent/WeMM-Embedding&lt;br/&gt;🤗 https://huggingface.co/collections/tencent/wemm-embedding&lt;/p&gt;&lt;p&gt;WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales&lt;br/&gt;&lt;br/&gt;Tencent releases open embedding models, from 0.9B to 35B, for text, images, documents, audio, and video.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.15097&lt;br/&gt;👨🏽‍💻 https://github.com/Tencent/WeMM-Embedding&lt;br/&gt;🤗 https://huggingface.co/collections/tencent/wemm-embedding&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;WeMM-Embedding-Omni：跨模式、任务和规模推动嵌入前沿&lt;br/&gt;&lt;br/&gt;腾讯发布了开放的嵌入模型，从0.9B到35B，适用于文本、图像、文档、音频和视频。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.15097&lt;br/&gt;👨🏽‍💻 https://github.com/Tencent/WeMM-Embedding&lt;br/&gt;🤗 https://huggingface.co/collections/tencent/wemm-embedding&lt;/p&gt;&lt;p&gt;WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales&lt;br/&gt;&lt;br/&gt;Tencent releases open embedding models, from 0.9B to 35B, for text, images, documents, audio, and video.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.15097&lt;br/&gt;👨🏽‍💻 https://github.com/Tencent/WeMM-Embedding&lt;br/&gt;🤗 https://huggingface.co/collections/tencent/wemm-embedding&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2131211190382866594</guid>
+      <pubDate>Fri, 11 Dec 2026 02:15:18 +0000</pubDate>
+    </item>
     <item>
       <title>LAG：检索增强系统中复杂推理的逻辑增强生成 引入了 RAG 框架，该框架将复杂的问题拆</title>
       <link>https://x.com/_reachsumit/status/2130557819380531356</link>

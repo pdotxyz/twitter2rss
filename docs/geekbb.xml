@@ -6,7 +6,87 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 10 Dec 2026 12:20:11 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 03:17:00 +0000</lastBuildDate>
+    <item>
+      <title>小孩姐好厉害呀，看得我都想出去跑步了，为这样的学校点赞👍，我们也可以的🫡。</title>
+      <link>https://x.com/geekbb/status/2131589105733763319</link>
+      <description>&lt;p&gt;小孩姐好厉害呀，看得我都想出去跑步了，为这样的学校点赞👍，我们也可以的🫡。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2131588447894970368/img/5Sys2Iz_5el-ih13.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;小孩姐好厉害呀，看得我都想出去跑步了，为这样的学校点赞👍，我们也可以的🫡。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2131588447894970368/img/5Sys2Iz_5el-ih13.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2131589105733763319</guid>
+      <pubDate>Sat, 12 Dec 2026 03:17:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>让 macOS 用户直接在菜单栏里看清 sing-box 每条连接对应的应用、出站节点以及 Tailsc</title>
+      <link>https://x.com/geekbb/status/2131575078009831770</link>
+      <description>&lt;p&gt;让 macOS 用户直接在菜单栏里看清 sing-box 每条连接对应的应用、出站节点以及 Tailscale 走直连还是 DERP 中继。&lt;br/&gt;&lt;br/&gt;https://github.com/LuciusChen/hopiris&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZTgImcaoAA47Iy.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;让 macOS 用户直接在菜单栏里看清 sing-box 每条连接对应的应用、出站节点以及 Tailscale 走直连还是 DERP 中继。&lt;br/&gt;&lt;br/&gt;https://github.com/LuciusChen/hopiris&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZTgImcaoAA47Iy.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2131575078009831770</guid>
+      <pubDate>Sat, 12 Dec 2026 02:21:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>我 Gemini 4 Neon 80% 的额度都耗在了 OpenWrt 上，要等到周日才重置，不知道还顶不顶</title>
+      <link>https://x.com/geekbb/status/2131358165925253198</link>
+      <description>&lt;p&gt;我 Gemini 4 Neon 80% 的额度都耗在了 OpenWrt 上，要等到周日才重置，不知道还顶不顶得住 😂&lt;br/&gt;&lt;br/&gt;宁可相信世上有鬼，也不要相信 AI 那张嘴。早上还说 PassWall + MosDNS + Sing-Box 是公认的黄金组合，这会又跟我说黄金组合是早一两年的经验啦，现在新版 PassWall + Sing-Box 之后原生整合了巴拉巴拉一堆，更快、更准、更省心。&lt;br/&gt;&lt;br/&gt;好吧，切换到简洁分流试试。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZQZ1lFbEAEBfWM.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;我 Gemini 4 Neon 80% 的额度都耗在了 OpenWrt 上，要等到周日才重置，不知道还顶不顶得住 😂&lt;br/&gt;&lt;br/&gt;宁可相信世上有鬼，也不要相信 AI 那张嘴。早上还说 PassWall + MosDNS + Sing-Box 是公认的黄金组合，这会又跟我说黄金组合是早一两年的经验啦，现在新版 PassWall + Sing-Box 之后原生整合了巴拉巴拉一堆，更快、更准、更省心。&lt;br/&gt;&lt;br/&gt;好吧，切换到简洁分流试试。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZQZ1lFbEAEBfWM.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2131358165925253198</guid>
+      <pubDate>Fri, 11 Dec 2026 11:59:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>专门清理多工作树并行开发和 AI 代理跑任务攒下的冗余构建、缓存与旧模拟器，腾出硬盘</title>
+      <link>https://x.com/geekbb/status/2131308430740930832</link>
+      <description>&lt;p&gt;专门清理多工作树并行开发和 AI 代理跑任务攒下的冗余构建、缓存与旧模拟器，腾出硬盘空间还不误删未提交代码。&lt;br/&gt;&lt;br/&gt;https://github.com/morajabi/poo&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZPtpHaaoAAKyLG.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;专门清理多工作树并行开发和 AI 代理跑任务攒下的冗余构建、缓存与旧模拟器，腾出硬盘空间还不误删未提交代码。&lt;br/&gt;&lt;br/&gt;https://github.com/morajabi/poo&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZPtpHaaoAAKyLG.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2131308430740930832</guid>
+      <pubDate>Fri, 11 Dec 2026 08:41:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>突然发现 kiddin9 源编译的固件 PassWall 多了一个简洁分流的功能，可一键生成默认的</title>
+      <link>https://x.com/geekbb/status/2131228491257717010</link>
+      <description>&lt;p&gt;突然发现 kiddin9 源编译的固件 PassWall 多了一个简洁分流的功能，可一键生成默认的简洁分流节点，并预置常见规则（国内直连、AI 服务、流媒体、Telegram等）。&lt;br/&gt;&lt;br/&gt;直接内置了来自 MetaCubeX/meta-rules-dat 的大量常用 geosite/* 和 geoip/* 规则集，还支持添加多个备用节点及健康探测。&lt;br/&gt;&lt;br/&gt;Gemini 4 Neon 说我这套优化好 PassWall + MosDNS + Sing-Box 算是目前 OpenWrt 软路由里公认的进阶黄金组合了，如果想精简架构与上手维护成本，可以折腾一下简洁分流全接管，属于不装 MosDNS 也能获得接近的体验。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZOhk3XacAAV6zH.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;突然发现 kiddin9 源编译的固件 PassWall 多了一个简洁分流的功能，可一键生成默认的简洁分流节点，并预置常见规则（国内直连、AI 服务、流媒体、Telegram等）。&lt;br/&gt;&lt;br/&gt;直接内置了来自 MetaCubeX/meta-rules-dat 的大量常用 geosite/* 和 geoip/* 规则集，还支持添加多个备用节点及健康探测。&lt;br/&gt;&lt;br/&gt;Gemini 4 Neon 说我这套优化好 PassWall + MosDNS + Sing-Box 算是目前 OpenWrt 软路由里公认的进阶黄金组合了，如果想精简架构与上手维护成本，可以折腾一下简洁分流全接管，属于不装 MosDNS 也能获得接近的体验。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZOhk3XacAAV6zH.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2131228491257717010</guid>
+      <pubDate>Fri, 11 Dec 2026 03:24:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>Rust 重写 Hermes Agent</title>
+      <link>https://x.com/geekbb/status/2131215892738625902</link>
+      <description>&lt;p&gt;Rust 重写 Hermes Agent&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/itsflownium/status/2130920896898756934"&gt;@itsflownium&lt;/a&gt;&lt;/p&gt;&lt;p&gt;生锈 生锈 生锈。 &lt;br/&gt;&lt;br/&gt;有人正在生锈爱马仕代理。 &lt;br/&gt;&lt;br/&gt;纯粹的 Rust 核心，没有别的。可选的 Python 插件在独立的进程中运行，因此它们永远不会影响性能。&lt;br/&gt;&lt;br/&gt;请跟我一起锈蚀爱马仕特工：&lt;br/&gt;&lt;br/&gt;https://github.com/itsflownium/mercury-hermes-rust-rewrite&lt;br/&gt;&lt;br/&gt;这是一个小节目。 @NousResearch&lt;/p&gt;&lt;p&gt;rust rust rust. &lt;br/&gt;&lt;br/&gt;someone is rusting Hermes Agent. &lt;br/&gt;&lt;br/&gt;pure Rust core, nothing else. optional Python plugins run in isolated processes so they never compromise performance.&lt;br/&gt;&lt;br/&gt;please join me to rust up Hermes Agent:&lt;br/&gt;&lt;br/&gt;https://github.com/itsflownium/mercury-hermes-rust-rewrite&lt;br/&gt;&lt;br/&gt;here is a little show. @NousResearch&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/tweet_video_thumb/HZKNDtdbQAAD967.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;Rust 重写 Hermes Agent&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/itsflownium/status/2130920896898756934"&gt;@itsflownium&lt;/a&gt;&lt;/p&gt;&lt;p&gt;生锈 生锈 生锈。 &lt;br/&gt;&lt;br/&gt;有人正在生锈爱马仕代理。 &lt;br/&gt;&lt;br/&gt;纯粹的 Rust 核心，没有别的。可选的 Python 插件在独立的进程中运行，因此它们永远不会影响性能。&lt;br/&gt;&lt;br/&gt;请跟我一起锈蚀爱马仕特工：&lt;br/&gt;&lt;br/&gt;https://github.com/itsflownium/mercury-hermes-rust-rewrite&lt;br/&gt;&lt;br/&gt;这是一个小节目。 @NousResearch&lt;/p&gt;&lt;p&gt;rust rust rust. &lt;br/&gt;&lt;br/&gt;someone is rusting Hermes Agent. &lt;br/&gt;&lt;br/&gt;pure Rust core, nothing else. optional Python plugins run in isolated processes so they never compromise performance.&lt;br/&gt;&lt;br/&gt;please join me to rust up Hermes Agent:&lt;br/&gt;&lt;br/&gt;https://github.com/itsflownium/mercury-hermes-rust-rewrite&lt;br/&gt;&lt;br/&gt;here is a little show. @NousResearch&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/tweet_video_thumb/HZKNDtdbQAAD967.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2131215892738625902</guid>
+      <pubDate>Fri, 11 Dec 2026 02:33:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>号称 Nginx Proxy Manager 的平替？ 2 vCPU 下 79,370 req/s 吞吐、每次改动跑 openre</title>
+      <link>https://x.com/geekbb/status/2131200187502850076</link>
+      <description>&lt;p&gt;号称 Nginx Proxy Manager 的平替？&lt;br/&gt;&lt;br/&gt;2 vCPU 下 79,370 req/s 吞吐、每次改动跑 openresty -t 校验回滚，以及单容器自带的 WAF 和排队等候室。&lt;br/&gt;&lt;br/&gt;把反向代理、SSL 证书、WAF 防护、人机验证和流量排队塞进同一个 Docker 容器，让自托管站点五分钟上线且自带攻击拦截。&lt;br/&gt;&lt;br/&gt;https://github.com/corvus-gateway/corvus&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZOK5zybEAAB8kn.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;号称 Nginx Proxy Manager 的平替？&lt;br/&gt;&lt;br/&gt;2 vCPU 下 79,370 req/s 吞吐、每次改动跑 openresty -t 校验回滚，以及单容器自带的 WAF 和排队等候室。&lt;br/&gt;&lt;br/&gt;把反向代理、SSL 证书、WAF 防护、人机验证和流量排队塞进同一个 Docker 容器，让自托管站点五分钟上线且自带攻击拦截。&lt;br/&gt;&lt;br/&gt;https://github.com/corvus-gateway/corvus&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZOK5zybEAAB8kn.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2131200187502850076</guid>
+      <pubDate>Fri, 11 Dec 2026 01:31:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>我激动得流尿</title>
+      <link>https://x.com/geekbb/status/2131181669952446859</link>
+      <description>&lt;p&gt;我激动得流尿&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/SinisterX010/status/2131087525062279260"&gt;@SinisterX010&lt;/a&gt;&lt;/p&gt;&lt;p&gt;🚨macOS 27.2.1 在 SNAPDRAGON X ELITE 上本机运行！ 🔥&lt;br/&gt;&lt;br/&gt;Hackintosh 的重大突破！ macOS 现在可以直接在搭载 Snapdragon X Elite 的 Lenovo Yoga Slim 7x 上启动，无需虚拟机，底层也无需 Linux。甚至 Adreno GPU 加速、Wi-Fi、蓝牙和触摸屏都可以工作！&lt;br/&gt;&lt;br/&gt;主要亮点：&lt;br/&gt;&lt;br/&gt;- 本机裸机 macOS 启动&lt;br/&gt;- 所有 12 个 CPU 核心均工作&lt;br/&gt;- Adreno X1-85 GPU 具有金属加速功能&lt;br/&gt;- Wi-Fi 7 和蓝牙工作&lt;br/&gt;- 原生触摸屏和多点触控&lt;br/&gt;- Geekbench 7：13,133 多核（Linux 性能的 96–99%）&lt;br/&gt;&lt;br/&gt;音频、睡眠和一些硬件功能仍在开发中，但这是一个令人印象深刻的进步。&lt;br/&gt;&lt;br/&gt;ARM Hackintosh 变得真实！👀&lt;/p&gt;&lt;p&gt;🚨macOS 27.2.1 RUNNING NATIVELY ON SNAPDRAGON X ELITE! 🔥&lt;br/&gt;&lt;br/&gt;A massive Hackintosh breakthrough! macOS is now booting directly on a Lenovo Yoga Slim 7x with Snapdragon X Elite no VM, no Linux underneath. Even Adreno GPU acceleration, Wi-Fi, Bluetooth and touchscreen are working!&lt;br/&gt;&lt;br/&gt;Key Highlights:&lt;br/&gt;&lt;br/&gt;-  Native bare-metal macOS boot&lt;br/&gt;-  All 12 CPU cores working&lt;br/&gt;-  Adreno X1-85 GPU with Metal acceleration&lt;br/&gt;-  Wi-Fi 7 and Bluetooth working&lt;br/&gt;-  Native touchscreen and multitouch&lt;br/&gt;-  Geekbench 7: 13,133 multi-core (96–99% of Linux performance)&lt;br/&gt;&lt;br/&gt;Audio, sleep and several hardware features are still in development, but this is seriously impressive progress.&lt;br/&gt;&lt;br/&gt;ARM Hackintosh is getting REAL!👀&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2131087468917334016/img/2e0foIwXl-IknaS0.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;我激动得流尿&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/SinisterX010/status/2131087525062279260"&gt;@SinisterX010&lt;/a&gt;&lt;/p&gt;&lt;p&gt;🚨macOS 27.2.1 在 SNAPDRAGON X ELITE 上本机运行！ 🔥&lt;br/&gt;&lt;br/&gt;Hackintosh 的重大突破！ macOS 现在可以直接在搭载 Snapdragon X Elite 的 Lenovo Yoga Slim 7x 上启动，无需虚拟机，底层也无需 Linux。甚至 Adreno GPU 加速、Wi-Fi、蓝牙和触摸屏都可以工作！&lt;br/&gt;&lt;br/&gt;主要亮点：&lt;br/&gt;&lt;br/&gt;- 本机裸机 macOS 启动&lt;br/&gt;- 所有 12 个 CPU 核心均工作&lt;br/&gt;- Adreno X1-85 GPU 具有金属加速功能&lt;br/&gt;- Wi-Fi 7 和蓝牙工作&lt;br/&gt;- 原生触摸屏和多点触控&lt;br/&gt;- Geekbench 7：13,133 多核（Linux 性能的 96–99%）&lt;br/&gt;&lt;br/&gt;音频、睡眠和一些硬件功能仍在开发中，但这是一个令人印象深刻的进步。&lt;br/&gt;&lt;br/&gt;ARM Hackintosh 变得真实！👀&lt;/p&gt;&lt;p&gt;🚨macOS 27.2.1 RUNNING NATIVELY ON SNAPDRAGON X ELITE! 🔥&lt;br/&gt;&lt;br/&gt;A massive Hackintosh breakthrough! macOS is now booting directly on a Lenovo Yoga Slim 7x with Snapdragon X Elite no VM, no Linux underneath. Even Adreno GPU acceleration, Wi-Fi, Bluetooth and touchscreen are working!&lt;br/&gt;&lt;br/&gt;Key Highlights:&lt;br/&gt;&lt;br/&gt;-  Native bare-metal macOS boot&lt;br/&gt;-  All 12 CPU cores working&lt;br/&gt;-  Adreno X1-85 GPU with Metal acceleration&lt;br/&gt;-  Wi-Fi 7 and Bluetooth working&lt;br/&gt;-  Native touchscreen and multitouch&lt;br/&gt;-  Geekbench 7: 13,133 multi-core (96–99% of Linux performance)&lt;br/&gt;&lt;br/&gt;Audio, sleep and several hardware features are still in development, but this is seriously impressive progress.&lt;br/&gt;&lt;br/&gt;ARM Hackintosh is getting REAL!👀&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2131087468917334016/img/2e0foIwXl-IknaS0.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2131181669952446859</guid>
+      <pubDate>Fri, 11 Dec 2026 00:18:00 +0000</pubDate>
+    </item>
     <item>
       <title>我发现很多消费概念都是伪需求，最近想买块便携屏搭配 Mac mini，结果一搜，15 寸 4K </title>
       <link>https://x.com/geekbb/status/2131001028564987942</link>
