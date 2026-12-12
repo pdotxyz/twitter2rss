@@ -6,7 +6,19 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 12 Dec 2026 08:04:07 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 09:57:05 +0000</lastBuildDate>
+    <item>
+      <title>RT @xsser_w: 之前就把gemini网页里的额度拉出来用了，现在用起来比较舒服了，就把工具开源了。 支</title>
+      <link>https://x.com/xsser_w/status/2131689789506367778</link>
+      <description>&lt;p&gt;之前就把gemini网页里的额度拉出来用了，现在用起来比较舒服了，就把工具开源了。&lt;br/&gt;支持mcp和terminal。&lt;br/&gt;也就是你自己可以开个命令来执行 不用网页切换了，而且可以变成mcp让agy直接使用subagent。 额度也很好的用起来，反正网页的额度也很大很大 用不完。主要是网页的速度快，carbon速度起飞&lt;br/&gt;https://github.com/xsser/agx&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZVIBzhbwAAshP8.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZVIV4PakAAMqh3.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;之前就把gemini网页里的额度拉出来用了，现在用起来比较舒服了，就把工具开源了。&lt;br/&gt;支持mcp和terminal。&lt;br/&gt;也就是你自己可以开个命令来执行 不用网页切换了，而且可以变成mcp让agy直接使用subagent。 额度也很好的用起来，反正网页的额度也很大很大 用不完。主要是网页的速度快，carbon速度起飞&lt;br/&gt;https://github.com/xsser/agx&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZVIBzhbwAAshP8.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZVIV4PakAAMqh3.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/xsser_w/status/2131689789506367778</guid>
+      <pubDate>Sat, 12 Dec 2026 09:57:05 +0000</pubDate>
+    </item>
     <item>
       <title>RT @oran_ge: 根本不需要什么提示词 直接丢照片 让 Astra 6.3 3D 建模 五分钟后...</title>
       <link>https://x.com/oran_ge/status/2131661361600155665</link>
