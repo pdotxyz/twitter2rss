@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 12 Dec 2026 03:17:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 06:42:20 +0000</lastBuildDate>
+    <item>
+      <title>在 iPad 上用笔写完公式，助手直接看图读页，通过 Tailscale 调用 Mac 本地 Wolfram E</title>
+      <link>https://x.com/geekbb/status/2131640780108517742</link>
+      <description>&lt;p&gt;在 iPad 上用笔写完公式，助手直接看图读页，通过 Tailscale 调用 Mac 本地 Wolfram Engine 沙盒完成符号积分、逐步验算与交互式 3D 绘图。&lt;br/&gt;&lt;br/&gt;纯 Swift 6 打造，零第三方依赖，覆盖 iPadOS 18+、iOS 18+ 与 macOS 26+。内置跨页连续画布、14 种纸张模板、8 支笔刷及本地语音转写。&lt;br/&gt; https://github.com/Kombuchameister/Manicule&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZUbxMFbcAAK-cB.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;在 iPad 上用笔写完公式，助手直接看图读页，通过 Tailscale 调用 Mac 本地 Wolfram Engine 沙盒完成符号积分、逐步验算与交互式 3D 绘图。&lt;br/&gt;&lt;br/&gt;纯 Swift 6 打造，零第三方依赖，覆盖 iPadOS 18+、iOS 18+ 与 macOS 26+。内置跨页连续画布、14 种纸张模板、8 支笔刷及本地语音转写。&lt;br/&gt; https://github.com/Kombuchameister/Manicule&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZUbxMFbcAAK-cB.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2131640780108517742</guid>
+      <pubDate>Sat, 12 Dec 2026 06:42:20 +0000</pubDate>
+    </item>
     <item>
       <title>小孩姐好厉害呀，看得我都想出去跑步了，为这样的学校点赞👍，我们也可以的🫡。</title>
       <link>https://x.com/geekbb/status/2131589105733763319</link>
