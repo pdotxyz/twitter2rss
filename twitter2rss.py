@@ -32,6 +32,9 @@ import requests
 from feedgen.feed import FeedGenerator
 
 
+MAX_ITEMS = 100
+
+
 def fetch_statuses(user):
     # fxtwitter returns spurious 404s now and then; retry before giving up.
     for attempt in range(3):
@@ -113,14 +116,18 @@ def build_description(status, translations):
 
 
 def load_old_items(user):
-    """{guid: (title, description)} from the previously published feed."""
+    """{guid: (title, description, pubDate)} from the previously published feed."""
     for path in (f"docs/{user}.xml", f"{user}.xml"):
         try:
             root = ET.parse(path).getroot()
         except (OSError, ET.ParseError):
             continue
         return {
-            item.findtext("guid"): (item.findtext("title"), item.findtext("description"))
+            item.findtext("guid"): (
+                item.findtext("title"),
+                item.findtext("description"),
+                item.findtext("pubDate"),
+            )
             for item in root.iter("item")
         }
     return {}
@@ -163,7 +170,7 @@ def build_feed(user, statuses, old_items=None):
             title = f"RT @{who}: {title}"
         description = build_description(status, translations)
         if url in old_items:
-            title, description = old_items[url]
+            title, description, _ = old_items[url]
         entry.title(title)
         entry.description(description)
         entry.content(description, type="html")
@@ -171,6 +178,26 @@ def build_feed(user, statuses, old_items=None):
         ts = status.get("created_timestamp")
         if ts:
             entry.pubDate(datetime.fromtimestamp(ts, tz=timezone.utc))
+
+    # fxtwitter sometimes returns an old timeline instead of the latest one;
+    # keep previously published items so recent posts don't vanish.
+    for url, (title, description, pub_date) in old_items.items():
+        if url in seen:
+            continue
+        entry = feed.add_entry(order="append")
+        entry.id(url)
+        entry.link(href=url)
+        entry.title(title)
+        entry.description(description)
+        entry.content(description, type="html")
+        if pub_date:
+            entry.pubDate(pub_date)
+    entries = sorted(
+        feed.entry(),
+        key=lambda e: e.pubDate() or datetime.min.replace(tzinfo=timezone.utc),
+        reverse=True,
+    )
+    feed.entry(entries[:MAX_ITEMS], replace=True)
 
     # Keep lastBuildDate stable when the feed has not changed.
     dates = [e.pubDate() for e in feed.entry() if e.pubDate()]
