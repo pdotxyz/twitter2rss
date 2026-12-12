@@ -6,7 +6,25 @@
     <description>Posts from x.com/OtherSideBJ</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 12 Dec 2026 09:05:27 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 09:59:34 +0000</lastBuildDate>
+    <item>
+      <title>巴菲特说，别人恐惧我贪婪。 TradingView 上有个免费指标，能给每一只股票量一个恐惧</title>
+      <link>https://x.com/OtherSideBJ/status/2131690415598563587</link>
+      <description>&lt;p&gt;巴菲特说，别人恐惧我贪婪。&lt;br/&gt;&lt;br/&gt;TradingView 上有个免费指标，能给每一只股票量一个恐惧贪婪分，分九档。&lt;br/&gt;现在七巨头里最恐惧的是英伟达，比btc还恐惧，苹果是唯一一个还在 0 以上的。&lt;br/&gt;&lt;br/&gt;搜索 Fear &amp;amp; Greed Index by DGT，直接添加就可以使用。&lt;br/&gt;&lt;br/&gt;加上以后，K 线下面多出一条线，0 以上是贪婪，0 以下是恐惧，-25 以下是强烈恐惧，-41 以下是极度恐惧。&lt;br/&gt;K 线右边还有一列九档的图例，小箭头指着现在在哪一档。&lt;br/&gt;&lt;br/&gt;它把五样东西放在一起算：这只票离 144 日均线多远，144 天涨跌了多少，钱是在流进还是流出，再加上 VIX 恐慌指数和金价。&lt;br/&gt;&lt;br/&gt;图里是 AMD。2025 年 4 月 11 日，关税暴跌那几天，这条线掉到 -34，强烈恐惧，AMD 那天收在 93.40 美元。&lt;br/&gt;&lt;br/&gt;今年 10 月 8 日，它升到 58，是这几年最高，强烈贪婪。&lt;br/&gt;两天前 AMD 刚收在最高点 649.42 美元，将近 7 倍。之后跌了 35%，现在 420.28，这条线回到了 -4，中性。&lt;br/&gt;&lt;br/&gt;我照源码把七巨头和比特币都算了一遍。&lt;br/&gt;英伟达 -18.4，谷歌 -14.9，中度恐惧。 亚马逊 -6.2，轻度恐惧。 微软，Meta，特斯拉都在 -5 上下，卡在中性和轻度恐惧中间。 苹果 +1.0，是唯一一个在 0 以上的。 标普 500 -4.9，纳指 -5.9，也在这条边上。&lt;br/&gt;比特币 -17，中度恐惧。&lt;br/&gt;&lt;br/&gt;英伟达在 2025 年 4 月 8 日关税暴跌那天到过 -26.9，半年后涨了 96%。上个月 20 日它到过 -21.7，现在是 -18.4。&lt;br/&gt;&lt;br/&gt;设置里五样东西的权重都能改，默认 VIX 是 1.2，金价 0.8，其余是 1。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZVHCLIbgAAvMng.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;巴菲特说，别人恐惧我贪婪。&lt;br/&gt;&lt;br/&gt;TradingView 上有个免费指标，能给每一只股票量一个恐惧贪婪分，分九档。&lt;br/&gt;现在七巨头里最恐惧的是英伟达，比btc还恐惧，苹果是唯一一个还在 0 以上的。&lt;br/&gt;&lt;br/&gt;搜索 Fear &amp;amp; Greed Index by DGT，直接添加就可以使用。&lt;br/&gt;&lt;br/&gt;加上以后，K 线下面多出一条线，0 以上是贪婪，0 以下是恐惧，-25 以下是强烈恐惧，-41 以下是极度恐惧。&lt;br/&gt;K 线右边还有一列九档的图例，小箭头指着现在在哪一档。&lt;br/&gt;&lt;br/&gt;它把五样东西放在一起算：这只票离 144 日均线多远，144 天涨跌了多少，钱是在流进还是流出，再加上 VIX 恐慌指数和金价。&lt;br/&gt;&lt;br/&gt;图里是 AMD。2025 年 4 月 11 日，关税暴跌那几天，这条线掉到 -34，强烈恐惧，AMD 那天收在 93.40 美元。&lt;br/&gt;&lt;br/&gt;今年 10 月 8 日，它升到 58，是这几年最高，强烈贪婪。&lt;br/&gt;两天前 AMD 刚收在最高点 649.42 美元，将近 7 倍。之后跌了 35%，现在 420.28，这条线回到了 -4，中性。&lt;br/&gt;&lt;br/&gt;我照源码把七巨头和比特币都算了一遍。&lt;br/&gt;英伟达 -18.4，谷歌 -14.9，中度恐惧。 亚马逊 -6.2，轻度恐惧。 微软，Meta，特斯拉都在 -5 上下，卡在中性和轻度恐惧中间。 苹果 +1.0，是唯一一个在 0 以上的。 标普 500 -4.9，纳指 -5.9，也在这条边上。&lt;br/&gt;比特币 -17，中度恐惧。&lt;br/&gt;&lt;br/&gt;英伟达在 2025 年 4 月 8 日关税暴跌那天到过 -26.9，半年后涨了 96%。上个月 20 日它到过 -21.7，现在是 -18.4。&lt;br/&gt;&lt;br/&gt;设置里五样东西的权重都能改，默认 VIX 是 1.2，金价 0.8，其余是 1。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZVHCLIbgAAvMng.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/OtherSideBJ/status/2131690415598563587</guid>
+      <pubDate>Sat, 12 Dec 2026 09:59:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>美团创始人王兴连着8个交易日都在卖理想汽车。 后5天的卖价，已经低于6年前他跟投时的</title>
+      <link>https://x.com/OtherSideBJ/status/2131682699106791788</link>
+      <description>&lt;p&gt;美团创始人王兴连着8个交易日都在卖理想汽车。&lt;br/&gt;&lt;br/&gt;后5天的卖价，已经低于6年前他跟投时的发行价。&lt;br/&gt;&lt;br/&gt;12月1日到10日，他一共卖了1867万股，套现了8.3亿港元左右。&lt;br/&gt; 第一天一股还能卖47港元，最后两天只卖到41港元多。&lt;br/&gt;&lt;br/&gt;2020年理想汽车上市时，他的投资公司紫金环球按发行价跟投，折成港元是一股45港元左右。&lt;br/&gt;&lt;br/&gt;8天下来，紫金环球手里的理想少了17%。 美团手里的2.58亿股，一股没动。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;美团创始人王兴连着8个交易日都在卖理想汽车。&lt;br/&gt;&lt;br/&gt;后5天的卖价，已经低于6年前他跟投时的发行价。&lt;br/&gt;&lt;br/&gt;12月1日到10日，他一共卖了1867万股，套现了8.3亿港元左右。&lt;br/&gt; 第一天一股还能卖47港元，最后两天只卖到41港元多。&lt;br/&gt;&lt;br/&gt;2020年理想汽车上市时，他的投资公司紫金环球按发行价跟投，折成港元是一股45港元左右。&lt;br/&gt;&lt;br/&gt;8天下来，紫金环球手里的理想少了17%。 美团手里的2.58亿股，一股没动。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/OtherSideBJ/status/2131682699106791788</guid>
+      <pubDate>Sat, 12 Dec 2026 09:28:54 +0000</pubDate>
+    </item>
     <item>
       <title>1987年股灾那周，德鲁肯米勒打电话给索罗斯说：不知道是哪个疯子，在不要命的疯狂抛售</title>
       <link>https://x.com/OtherSideBJ/status/2131676796844421550</link>
