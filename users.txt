@@ -56,3 +56,4 @@ InvestingVisual
 WatcherGuru
 OtherSideBJ
 stacy_muur
+TradrETFs
