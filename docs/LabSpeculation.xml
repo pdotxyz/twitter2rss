@@ -6,7 +6,33 @@
     <description>Posts from x.com/LabSpeculation</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 12 Dec 2026 02:59:52 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 04:21:30 +0000</lastBuildDate>
+    <item>
+      <title>https://x.com/i/article/2131603778218635264</title>
+      <link>https://x.com/LabSpeculation/status/2131605339325988882</link>
+      <description>&lt;p&gt;https://x.com/i/article/2131603778218635264&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;https://x.com/i/article/2131603778218635264&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/LabSpeculation/status/2131605339325988882</guid>
+      <pubDate>Sat, 12 Dec 2026 04:21:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>交易员可能还是越老越厉害。 老交易员Larry Williams用一年的时间把10000美元做到了11</title>
+      <link>https://x.com/LabSpeculation/status/2131603161723146497</link>
+      <description>&lt;p&gt;交易员可能还是越老越厉害。&lt;br/&gt;&lt;br/&gt;老交易员Larry Williams用一年的时间把10000美元做到了110多万美元，收益率是11376%，靠这个成绩他拿下了罗宾斯杯期货交易大赛的冠军😘🥸&lt;br/&gt;&lt;br/&gt;多少年了到今天这都还是这个比赛的最高纪录。&lt;br/&gt;&lt;br/&gt;他有一个外包线策略很好用，我们之前专门讲过一期，写的是比特币胜率连续8年是在81.74%，但那期底下有人有疑问。&lt;br/&gt;&lt;br/&gt;有人说设置跟你一模一样，收益率却不一样，还有人说总盈利还不如一直拿着现货，所以我又拿同一段数据重新算了一遍，一共做了115笔赚了94笔，数据是一笔都不差。&lt;br/&gt;&lt;br/&gt;这两个问题怎么回事我也会在视频中回答。&lt;br/&gt;&lt;br/&gt;而且还有个意外的发现，就是不管有没有外包线，随便哪天买进去，照这套出场，胜率也有80%左右，这是怎么搞的？&lt;br/&gt;&lt;br/&gt;我们先回顾一遍规则。&lt;br/&gt;&lt;br/&gt;外包线就是今天这根 K 线的最高价比昨天高，最低价又比昨天低，把昨天整根包在了里面。&lt;br/&gt;&lt;br/&gt;Larry 在短线交易的长期秘密这本书里讲过，外包线收盘跌破昨天的最低价，看着是一根非常大的大阴线，很多书都把它当成卖出信号，但他发现大家看着坏的 K 线，短线反而常常会涨。&lt;br/&gt;&lt;br/&gt;所以他反着做，等第二天低开，也就是开盘价比外包线的收盘价还低，就在开盘买。&lt;br/&gt;&lt;br/&gt;止损用固定的金额，出场用他说的第一个赚钱的开盘，也就是买进以后，哪天开盘是赚的就走。&lt;br/&gt;&lt;br/&gt;他拿标普期货测了16年，109笔的胜率85%。&lt;br/&gt;&lt;br/&gt;要是把它用到比特币上，需要改好几处。&lt;br/&gt;&lt;br/&gt;先是加了一条，外包线的实体要有前一根的两倍以上，实体就是开盘价到收盘价这一段。&lt;br/&gt;&lt;br/&gt;还加了做空，外包线收盘涨过昨天的最高价，第二天一开盘就空，说实体这一条是 Larry 书里的，书里没有，做空也是我自己加的。&lt;br/&gt;&lt;br/&gt;止损改成放在外包线的最低价下面，再多留一个 ATR。&lt;br/&gt;&lt;br/&gt;ATR 就是过去十四天里，每天最高价和最低价平均差多少，做空就反过来，止损放在外包线最高价上面，再多留一个 ATR。&lt;br/&gt;&lt;br/&gt;出场学的是 Larry 有赚就走。&lt;br/&gt;&lt;br/&gt;开盘既然就是前一天的收盘，那就改成看收盘，哪天收盘比买的价高，日线一收完就卖掉，不等大行情，空单就反过来。&lt;br/&gt;&lt;br/&gt;没赚钱就一直拿着，直到打到止损，而且一次只拿一笔，出信号的时候手里要是还有单子，这个信号就不做。&lt;br/&gt;&lt;br/&gt;规则就是这些，看到这里知道了吧，这80%的胜率主要是出场方法给的，因为这套出场是赚一点就走，止损又放得很远，这是一种胜小亏大的策略。&lt;br/&gt;&lt;br/&gt;再把成本扣掉，手续费按币安合约市价单的费率算，加上滑点，一进一出差不多千分之一点四，结果是赚的，也能跑赢持有不动，但是赚的不多。&lt;br/&gt;&lt;br/&gt;回测也只是代表过去某个时间你开始用这个策略到现在能赚多少，不代表以后也能这样。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2131584934179651584/img/jgR9orrTsi2iwGrV.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;交易员可能还是越老越厉害。&lt;br/&gt;&lt;br/&gt;老交易员Larry Williams用一年的时间把10000美元做到了110多万美元，收益率是11376%，靠这个成绩他拿下了罗宾斯杯期货交易大赛的冠军😘🥸&lt;br/&gt;&lt;br/&gt;多少年了到今天这都还是这个比赛的最高纪录。&lt;br/&gt;&lt;br/&gt;他有一个外包线策略很好用，我们之前专门讲过一期，写的是比特币胜率连续8年是在81.74%，但那期底下有人有疑问。&lt;br/&gt;&lt;br/&gt;有人说设置跟你一模一样，收益率却不一样，还有人说总盈利还不如一直拿着现货，所以我又拿同一段数据重新算了一遍，一共做了115笔赚了94笔，数据是一笔都不差。&lt;br/&gt;&lt;br/&gt;这两个问题怎么回事我也会在视频中回答。&lt;br/&gt;&lt;br/&gt;而且还有个意外的发现，就是不管有没有外包线，随便哪天买进去，照这套出场，胜率也有80%左右，这是怎么搞的？&lt;br/&gt;&lt;br/&gt;我们先回顾一遍规则。&lt;br/&gt;&lt;br/&gt;外包线就是今天这根 K 线的最高价比昨天高，最低价又比昨天低，把昨天整根包在了里面。&lt;br/&gt;&lt;br/&gt;Larry 在短线交易的长期秘密这本书里讲过，外包线收盘跌破昨天的最低价，看着是一根非常大的大阴线，很多书都把它当成卖出信号，但他发现大家看着坏的 K 线，短线反而常常会涨。&lt;br/&gt;&lt;br/&gt;所以他反着做，等第二天低开，也就是开盘价比外包线的收盘价还低，就在开盘买。&lt;br/&gt;&lt;br/&gt;止损用固定的金额，出场用他说的第一个赚钱的开盘，也就是买进以后，哪天开盘是赚的就走。&lt;br/&gt;&lt;br/&gt;他拿标普期货测了16年，109笔的胜率85%。&lt;br/&gt;&lt;br/&gt;要是把它用到比特币上，需要改好几处。&lt;br/&gt;&lt;br/&gt;先是加了一条，外包线的实体要有前一根的两倍以上，实体就是开盘价到收盘价这一段。&lt;br/&gt;&lt;br/&gt;还加了做空，外包线收盘涨过昨天的最高价，第二天一开盘就空，说实体这一条是 Larry 书里的，书里没有，做空也是我自己加的。&lt;br/&gt;&lt;br/&gt;止损改成放在外包线的最低价下面，再多留一个 ATR。&lt;br/&gt;&lt;br/&gt;ATR 就是过去十四天里，每天最高价和最低价平均差多少，做空就反过来，止损放在外包线最高价上面，再多留一个 ATR。&lt;br/&gt;&lt;br/&gt;出场学的是 Larry 有赚就走。&lt;br/&gt;&lt;br/&gt;开盘既然就是前一天的收盘，那就改成看收盘，哪天收盘比买的价高，日线一收完就卖掉，不等大行情，空单就反过来。&lt;br/&gt;&lt;br/&gt;没赚钱就一直拿着，直到打到止损，而且一次只拿一笔，出信号的时候手里要是还有单子，这个信号就不做。&lt;br/&gt;&lt;br/&gt;规则就是这些，看到这里知道了吧，这80%的胜率主要是出场方法给的，因为这套出场是赚一点就走，止损又放得很远，这是一种胜小亏大的策略。&lt;br/&gt;&lt;br/&gt;再把成本扣掉，手续费按币安合约市价单的费率算，加上滑点，一进一出差不多千分之一点四，结果是赚的，也能跑赢持有不动，但是赚的不多。&lt;br/&gt;&lt;br/&gt;回测也只是代表过去某个时间你开始用这个策略到现在能赚多少，不代表以后也能这样。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2131584934179651584/img/jgR9orrTsi2iwGrV.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/LabSpeculation/status/2131603161723146497</guid>
+      <pubDate>Sat, 12 Dec 2026 04:12:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>不要对GPT抱有太多希望，最好也不要因为发布了6.3而充值。 这个货习惯拉大的，试试你</title>
+      <link>https://x.com/LabSpeculation/status/2131601488472637943</link>
+      <description>&lt;p&gt;不要对GPT抱有太多希望，最好也不要因为发布了6.3而充值。&lt;br/&gt;&lt;br/&gt;这个货习惯拉大的，试试你就知道了。&lt;br/&gt;&lt;br/&gt;它是一个思考够努力但智利不咋地的半成品。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;不要对GPT抱有太多希望，最好也不要因为发布了6.3而充值。&lt;br/&gt;&lt;br/&gt;这个货习惯拉大的，试试你就知道了。&lt;br/&gt;&lt;br/&gt;它是一个思考够努力但智利不咋地的半成品。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/LabSpeculation/status/2131601488472637943</guid>
+      <pubDate>Sat, 12 Dec 2026 04:06:12 +0000</pubDate>
+    </item>
     <item>
       <title>RT @zakk_okx: 来了！X Layer 抗量子交易。 不是路线，不是 PPT。是 X Layer 已实现所有人可验证的抗</title>
       <link>https://x.com/zakk_okx/status/2131584793724985581</link>
