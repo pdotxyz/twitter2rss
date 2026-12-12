@@ -6,7 +6,25 @@
     <description>Posts from x.com/bboczeng</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 12 Dec 2026 08:58:11 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 10:08:24 +0000</lastBuildDate>
+    <item>
+      <title>OpenAI 瞄准2027年初上市 Anthropic 的 IPO 以15万亿美元的初始估值募资810亿美元，上</title>
+      <link>https://x.com/bboczeng/status/2131692639384932521</link>
+      <description>&lt;p&gt;OpenAI 瞄准2027年初上市&lt;br/&gt;&lt;br/&gt;Anthropic 的 IPO 以15万亿美元的初始估值募资810亿美元，上市后股价一度上涨近50%。在此之后，OpenAI 正在向 IPO 业内人士表示，目标是在2027年一开年就做好上市准备。&lt;br/&gt;&lt;br/&gt;首席财务官萨拉·弗里亚尔（Sarah Friar）和总裁格雷格·布罗克曼（Greg Brockman）等高管已公开表示在考虑2027年上市，私下则在推动加快进度，以满足巨大的算力需求，并争取超过其1.25万亿美元的私募估值。&lt;br/&gt;&lt;br/&gt;预测市场给出了相当高的概率：4月1日前上市的概率为42%，5月或6月前为55%。与此同时，OpenAI 的融资规模已缩减，目标最高为200亿美元。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;OpenAI 瞄准2027年初上市&lt;br/&gt;&lt;br/&gt;Anthropic 的 IPO 以15万亿美元的初始估值募资810亿美元，上市后股价一度上涨近50%。在此之后，OpenAI 正在向 IPO 业内人士表示，目标是在2027年一开年就做好上市准备。&lt;br/&gt;&lt;br/&gt;首席财务官萨拉·弗里亚尔（Sarah Friar）和总裁格雷格·布罗克曼（Greg Brockman）等高管已公开表示在考虑2027年上市，私下则在推动加快进度，以满足巨大的算力需求，并争取超过其1.25万亿美元的私募估值。&lt;br/&gt;&lt;br/&gt;预测市场给出了相当高的概率：4月1日前上市的概率为42%，5月或6月前为55%。与此同时，OpenAI 的融资规模已缩减，目标最高为200亿美元。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2131692639384932521</guid>
+      <pubDate>Sat, 12 Dec 2026 10:08:24 +0000</pubDate>
+    </item>
+    <item>
+      <title>天津能装下6000张B300，我想问黄仁勋这卡是怎么运过去的 集装箱吗 😂😂😂</title>
+      <link>https://x.com/bboczeng/status/2131692353736020053</link>
+      <description>&lt;p&gt;天津能装下6000张B300，我想问黄仁勋这卡是怎么运过去的&lt;br/&gt;&lt;br/&gt;集装箱吗&lt;br/&gt;&lt;br/&gt;😂😂😂&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/GaoShanZkk/status/2131407343703478581"&gt;@GaoShanZkk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;💥炸了！百度工程师原本只是想修个 Bug，没想到把自家 6000 多张英伟达 B300 的训练集群给爆出来了！！&lt;br/&gt;&lt;br/&gt;事情的起因，是百度工程师为了排查同一批 64 张 GPU 反复崩溃的问题，在 GitHub 上提交了故障报告。&lt;br/&gt;&lt;br/&gt;结果被 OpenAI 的研究员捕捉到了两个关键信息👇：&lt;br/&gt;&lt;br/&gt;・一份报告写着「768 节点 B30Z」 &lt;br/&gt;・另一份报告标注了「B30Z，SM 10.3」&lt;br/&gt;&lt;br/&gt;而 SM 10.3 恰好对应英伟达 Blackwell Ultra 架构的 B300、GB300。&lt;br/&gt;&lt;br/&gt;按照每个节点配置 8 张 GPU 推算：&lt;br/&gt;&lt;br/&gt;768 × 8 = 6144 张 B300 级别的算力卡！&lt;br/&gt;&lt;br/&gt;更戏剧性的是，据披露，两份报告在短短 3 分钟内被先后修改，但 GitHub 的历史编辑记录仍然保留了相关线索。&lt;br/&gt;&lt;br/&gt;甚至连服务器主机名中的「tjdm」，也被推测指向天津的数据中心。&lt;br/&gt;&lt;br/&gt;要知道，B300 目前仍属于美国严格限制向中国出口的顶级 AI 算力卡。&lt;br/&gt;&lt;br/&gt;如果这个集群规模属实，那绝对是一套足以支撑前沿大模型训练的超级算力基础设施。&lt;br/&gt;&lt;br/&gt;目前芯片的实际数量、部署地点及获取渠道仍未得到独立证实。&lt;br/&gt;&lt;br/&gt;不过这件事多少有点戏剧性。😂&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZRHq_IaoAA0VWd.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZRHribakAAFWXE.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;天津能装下6000张B300，我想问黄仁勋这卡是怎么运过去的&lt;br/&gt;&lt;br/&gt;集装箱吗&lt;br/&gt;&lt;br/&gt;😂😂😂&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/GaoShanZkk/status/2131407343703478581"&gt;@GaoShanZkk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;💥炸了！百度工程师原本只是想修个 Bug，没想到把自家 6000 多张英伟达 B300 的训练集群给爆出来了！！&lt;br/&gt;&lt;br/&gt;事情的起因，是百度工程师为了排查同一批 64 张 GPU 反复崩溃的问题，在 GitHub 上提交了故障报告。&lt;br/&gt;&lt;br/&gt;结果被 OpenAI 的研究员捕捉到了两个关键信息👇：&lt;br/&gt;&lt;br/&gt;・一份报告写着「768 节点 B30Z」 &lt;br/&gt;・另一份报告标注了「B30Z，SM 10.3」&lt;br/&gt;&lt;br/&gt;而 SM 10.3 恰好对应英伟达 Blackwell Ultra 架构的 B300、GB300。&lt;br/&gt;&lt;br/&gt;按照每个节点配置 8 张 GPU 推算：&lt;br/&gt;&lt;br/&gt;768 × 8 = 6144 张 B300 级别的算力卡！&lt;br/&gt;&lt;br/&gt;更戏剧性的是，据披露，两份报告在短短 3 分钟内被先后修改，但 GitHub 的历史编辑记录仍然保留了相关线索。&lt;br/&gt;&lt;br/&gt;甚至连服务器主机名中的「tjdm」，也被推测指向天津的数据中心。&lt;br/&gt;&lt;br/&gt;要知道，B300 目前仍属于美国严格限制向中国出口的顶级 AI 算力卡。&lt;br/&gt;&lt;br/&gt;如果这个集群规模属实，那绝对是一套足以支撑前沿大模型训练的超级算力基础设施。&lt;br/&gt;&lt;br/&gt;目前芯片的实际数量、部署地点及获取渠道仍未得到独立证实。&lt;br/&gt;&lt;br/&gt;不过这件事多少有点戏剧性。😂&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZRHq_IaoAA0VWd.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZRHribakAAFWXE.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2131692353736020053</guid>
+      <pubDate>Sat, 12 Dec 2026 10:07:16 +0000</pubDate>
+    </item>
     <item>
       <title>RT @bboczeng: @wangzhian8848 没事，摔成残障人士被嘲笑一次之后，就可以以受害者签证身份访问台湾</title>
       <link>https://x.com/bboczeng/status/2131674966387232942</link>

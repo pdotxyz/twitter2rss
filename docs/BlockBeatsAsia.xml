@@ -6,7 +6,17 @@
     <description>Posts from x.com/BlockBeatsAsia</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 12 Dec 2026 09:38:43 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 10:32:36 +0000</lastBuildDate>
+    <item>
+      <title>黑客在抢比特币，神鱼 @bitfish 的 AI Agent 也在抢，只不过是为了还给失主。 近日，@</title>
+      <link>https://x.com/BlockBeatsAsia/status/2131698728365166898</link>
+      <description>&lt;p&gt;黑客在抢比特币，神鱼 @bitfish 的 AI Agent 也在抢，只不过是为了还给失主。&lt;br/&gt;&lt;br/&gt;近日，@Ledger 冷钱包曝出严重签名漏洞。即使用户从未泄露助记词，只是正常使用旧版 Bitcoin App 转账，攻击者也可能通过链上的历史签名推算出特定地址的私钥。&lt;br/&gt;&lt;br/&gt;据 @glxyresearch 估算：&lt;br/&gt;&lt;br/&gt;- 约 5.2 万个地址符合潜在风险筛选条件&lt;br/&gt;- 涉及 1,211 枚 BTC，价值约 5,800 万美元&lt;br/&gt;- 12 月 1 日至 10 日，已有 22 个地址出现异常清空，涉及约 1.1 枚 BTC&lt;br/&gt;&lt;br/&gt;而就在昨晚，神鱼 @bitfish 的 AI Agent 做了一场特殊的「社会实验」，尝试抢在黑客之前转移高风险资产，目前据报道已有约 1.07 枚 BTC 转入托管地址，等待原持有人认领。&lt;br/&gt;&lt;br/&gt;这件事最值得思考的地方，在于它提前上演了比特币未来可能面临的量子危机。&lt;br/&gt;&lt;br/&gt;当私钥可以被推算出来，掌握私钥的人还能证明自己是资产的真正主人吗？&lt;br/&gt;&lt;br/&gt;如果未来中本聪的比特币也面临同样的风险，除了冻结、销毁和任由破解者取走，是否还存在第四种选择？&lt;br/&gt;&lt;br/&gt;自动化抢救资产、去中心化确权、归还原持有人。&lt;br/&gt;&lt;br/&gt;量子计算机还没来，有人已经开始演练了。&lt;br/&gt;&lt;br/&gt;👇 一图看懂 Ledger 漏洞始末、影响范围及应对措施。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZVQsQXbcAE6o6H.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;黑客在抢比特币，神鱼 @bitfish 的 AI Agent 也在抢，只不过是为了还给失主。&lt;br/&gt;&lt;br/&gt;近日，@Ledger 冷钱包曝出严重签名漏洞。即使用户从未泄露助记词，只是正常使用旧版 Bitcoin App 转账，攻击者也可能通过链上的历史签名推算出特定地址的私钥。&lt;br/&gt;&lt;br/&gt;据 @glxyresearch 估算：&lt;br/&gt;&lt;br/&gt;- 约 5.2 万个地址符合潜在风险筛选条件&lt;br/&gt;- 涉及 1,211 枚 BTC，价值约 5,800 万美元&lt;br/&gt;- 12 月 1 日至 10 日，已有 22 个地址出现异常清空，涉及约 1.1 枚 BTC&lt;br/&gt;&lt;br/&gt;而就在昨晚，神鱼 @bitfish 的 AI Agent 做了一场特殊的「社会实验」，尝试抢在黑客之前转移高风险资产，目前据报道已有约 1.07 枚 BTC 转入托管地址，等待原持有人认领。&lt;br/&gt;&lt;br/&gt;这件事最值得思考的地方，在于它提前上演了比特币未来可能面临的量子危机。&lt;br/&gt;&lt;br/&gt;当私钥可以被推算出来，掌握私钥的人还能证明自己是资产的真正主人吗？&lt;br/&gt;&lt;br/&gt;如果未来中本聪的比特币也面临同样的风险，除了冻结、销毁和任由破解者取走，是否还存在第四种选择？&lt;br/&gt;&lt;br/&gt;自动化抢救资产、去中心化确权、归还原持有人。&lt;br/&gt;&lt;br/&gt;量子计算机还没来，有人已经开始演练了。&lt;br/&gt;&lt;br/&gt;👇 一图看懂 Ledger 漏洞始末、影响范围及应对措施。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZVQsQXbcAE6o6H.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2131698728365166898</guid>
+      <pubDate>Sat, 12 Dec 2026 10:32:36 +0000</pubDate>
+    </item>
     <item>
       <title>稳定币开始止跌，USDC 成了这轮回升的主力。 据 @DefiLlama 数据，截至 12 月 12 日，</title>
       <link>https://x.com/BlockBeatsAsia/status/2131685168784240919</link>
