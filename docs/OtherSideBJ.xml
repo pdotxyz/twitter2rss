@@ -6,7 +6,17 @@
     <description>Posts from x.com/OtherSideBJ</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 13 Dec 2026 04:56:57 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 07:20:37 +0000</lastBuildDate>
+    <item>
+      <title>16年前，有人凭空造出了1844亿个比特币，中本聪不到一天就让它们全部作废了。 那是201</title>
+      <link>https://x.com/OtherSideBJ/status/2132012801711628473</link>
+      <description>&lt;p&gt;16年前，有人凭空造出了1844亿个比特币，中本聪不到一天就让它们全部作废了。&lt;br/&gt;&lt;br/&gt;那是2010年8月15日，有一笔转账，给两个地址各转了922亿个比特币，当时全世界一共才挖出来370多万个。&lt;br/&gt;&lt;br/&gt;比特币的程序会核对，一笔转账转出去的不能比转进来的多。&lt;br/&gt;这笔转进来的只有0.5个，程序把两个922亿加在一起，数太大存不下，加出来反倒成了负数，比0.5还小，就这么放了过去。&lt;br/&gt;&lt;br/&gt;过了一个小时，论坛上有人把装着这笔转账的区块贴了出来，说它很奇怪。&lt;br/&gt;&lt;br/&gt;中本聪请大家先停止挖矿，几个小时就发了新版本，加了一条检查：一笔转账转出去的，不能超过2100万个比特币。&lt;br/&gt;这条检查到今天还在比特币的代码里。&lt;br/&gt;&lt;br/&gt;新版本不认那个区块，大家从它前面一个区块重新往下挖。&lt;br/&gt;不到9个小时，新挖的这条链超过了旧的那条，那1844亿个比特币跟着旧链一起作废了。&lt;br/&gt;&lt;br/&gt;造币的人用来转账的那0.5个比特币，到今天还在原来的地址上，16年没动过。&lt;br/&gt;&lt;br/&gt;他是谁，也没人知道。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZZuVukacAEU4-B.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;16年前，有人凭空造出了1844亿个比特币，中本聪不到一天就让它们全部作废了。&lt;br/&gt;&lt;br/&gt;那是2010年8月15日，有一笔转账，给两个地址各转了922亿个比特币，当时全世界一共才挖出来370多万个。&lt;br/&gt;&lt;br/&gt;比特币的程序会核对，一笔转账转出去的不能比转进来的多。&lt;br/&gt;这笔转进来的只有0.5个，程序把两个922亿加在一起，数太大存不下，加出来反倒成了负数，比0.5还小，就这么放了过去。&lt;br/&gt;&lt;br/&gt;过了一个小时，论坛上有人把装着这笔转账的区块贴了出来，说它很奇怪。&lt;br/&gt;&lt;br/&gt;中本聪请大家先停止挖矿，几个小时就发了新版本，加了一条检查：一笔转账转出去的，不能超过2100万个比特币。&lt;br/&gt;这条检查到今天还在比特币的代码里。&lt;br/&gt;&lt;br/&gt;新版本不认那个区块，大家从它前面一个区块重新往下挖。&lt;br/&gt;不到9个小时，新挖的这条链超过了旧的那条，那1844亿个比特币跟着旧链一起作废了。&lt;br/&gt;&lt;br/&gt;造币的人用来转账的那0.5个比特币，到今天还在原来的地址上，16年没动过。&lt;br/&gt;&lt;br/&gt;他是谁，也没人知道。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZZuVukacAEU4-B.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/OtherSideBJ/status/2132012801711628473</guid>
+      <pubDate>Sun, 13 Dec 2026 07:20:37 +0000</pubDate>
+    </item>
     <item>
       <title>今年英伟达跌了32%，比特币跌了46%。 可口可乐涨了35%，巴菲特老爷子去世前半个月还创</title>
       <link>https://x.com/OtherSideBJ/status/2131976647591211263</link>
