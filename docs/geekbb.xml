@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 13 Dec 2026 09:01:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 10:53:42 +0000</lastBuildDate>
+    <item>
+      <title>把本地文件先做 AES-256 或 GPG 加密再压缩增量传到云盘或远程服务器。 对接的是 Amaz</title>
+      <link>https://x.com/geekbb/status/2132066425582080385</link>
+      <description>&lt;p&gt;把本地文件先做 AES-256 或 GPG 加密再压缩增量传到云盘或远程服务器。&lt;br/&gt;&lt;br/&gt;对接的是 Amazon S3、Backblaze B2、WebDAV、SFTP、阿里云 OSS、腾讯云 COS 等十余类远程存储，配合内置调度器与 VSS/LVM 快照实现无人值守备份。&lt;br/&gt;&lt;br/&gt;https://github.com/duplicati/duplicati&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZaew1VbEAAmScM.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;把本地文件先做 AES-256 或 GPG 加密再压缩增量传到云盘或远程服务器。&lt;br/&gt;&lt;br/&gt;对接的是 Amazon S3、Backblaze B2、WebDAV、SFTP、阿里云 OSS、腾讯云 COS 等十余类远程存储，配合内置调度器与 VSS/LVM 快照实现无人值守备份。&lt;br/&gt;&lt;br/&gt;https://github.com/duplicati/duplicati&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZaew1VbEAAmScM.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2132066425582080385</guid>
+      <pubDate>Sun, 13 Dec 2026 10:53:42 +0000</pubDate>
+    </item>
     <item>
       <title>好东西，适合苹果全家桶+ NAS玩家，把 iPhone 和 iPad 备份到自己的 NAS 上。 告别 iC</title>
       <link>https://x.com/geekbb/status/2132038063404577068</link>
