@@ -6,7 +6,25 @@
     <description>Posts from x.com/LabSpeculation</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 13 Dec 2026 01:23:35 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 05:31:51 +0000</lastBuildDate>
+    <item>
+      <title>滚仓模拟器第一轮提示词：把表格改成滚仓模拟器： 把它改成一个「滚仓模拟器」，给做</title>
+      <link>https://x.com/LabSpeculation/status/2131985431030038721</link>
+      <description>&lt;p&gt;滚仓模拟器第一轮提示词：把表格改成滚仓模拟器：&lt;br/&gt;&lt;br/&gt;把它改成一个「滚仓模拟器」，给做合约的人看风险用。&lt;br/&gt;&lt;br/&gt;1. 表格换成滚仓记录：每涨一次、滚一次仓，就多一行：第几次、币价、账户权益、仓位、实际杠杆、强平价。每一行在表上长成一栋楼，楼高按仓位大小，颜色按离强平价的远近，从绿到红。&lt;br/&gt;&lt;br/&gt;2. 左上角放参数：本金（默认125,000美元）、起始价（默认1,490）、涨到多少（默认4,772）、杠杆（1到50倍，默认6）、每涨多少滚一次（默认10%）、每次把多少浮盈滚进去（默认100%）。&lt;br/&gt;&lt;br/&gt;3. 下面保留那个滑块，改成「从最高点回撤」，0%到30%。拖到强平价，所有楼一起塌掉，写「爆仓」和一共亏了多少。&lt;br/&gt;&lt;br/&gt;4. 强平按「能扛的跌幅 = 1 ÷ 实际杠杆 − 2%」算。&lt;br/&gt;&lt;br/&gt;5. 顶上一直显示：账户权益、翻了多少倍、离强平还差几个百分点。&lt;br/&gt;&lt;br/&gt;6. 加一个「播放」按钮：币价一步步往上走，一栋栋盖楼，最后按设定的回撤往下走。&lt;br/&gt;&lt;br/&gt;7. 要让普通浏览器和手机也能打开，别依赖HTML-in-Canvas。文字全部用中文，数字带千分位。&lt;br/&gt;&lt;br/&gt;第二轮提示词，加一个不滚仓的对照：&lt;br/&gt;&lt;br/&gt;再加一个对照：同样12.5万、同样6倍杠杆，一开始开好就不动，不滚仓。&lt;br/&gt;&lt;br/&gt;顶上多一张卡片，显示不滚仓的账户权益、翻了多少倍、能扛的跌幅。&lt;br/&gt;&lt;br/&gt;拖回撤滑块的时候，两边一起算，看谁先爆。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;滚仓模拟器第一轮提示词：把表格改成滚仓模拟器：&lt;br/&gt;&lt;br/&gt;把它改成一个「滚仓模拟器」，给做合约的人看风险用。&lt;br/&gt;&lt;br/&gt;1. 表格换成滚仓记录：每涨一次、滚一次仓，就多一行：第几次、币价、账户权益、仓位、实际杠杆、强平价。每一行在表上长成一栋楼，楼高按仓位大小，颜色按离强平价的远近，从绿到红。&lt;br/&gt;&lt;br/&gt;2. 左上角放参数：本金（默认125,000美元）、起始价（默认1,490）、涨到多少（默认4,772）、杠杆（1到50倍，默认6）、每涨多少滚一次（默认10%）、每次把多少浮盈滚进去（默认100%）。&lt;br/&gt;&lt;br/&gt;3. 下面保留那个滑块，改成「从最高点回撤」，0%到30%。拖到强平价，所有楼一起塌掉，写「爆仓」和一共亏了多少。&lt;br/&gt;&lt;br/&gt;4. 强平按「能扛的跌幅 = 1 ÷ 实际杠杆 − 2%」算。&lt;br/&gt;&lt;br/&gt;5. 顶上一直显示：账户权益、翻了多少倍、离强平还差几个百分点。&lt;br/&gt;&lt;br/&gt;6. 加一个「播放」按钮：币价一步步往上走，一栋栋盖楼，最后按设定的回撤往下走。&lt;br/&gt;&lt;br/&gt;7. 要让普通浏览器和手机也能打开，别依赖HTML-in-Canvas。文字全部用中文，数字带千分位。&lt;br/&gt;&lt;br/&gt;第二轮提示词，加一个不滚仓的对照：&lt;br/&gt;&lt;br/&gt;再加一个对照：同样12.5万、同样6倍杠杆，一开始开好就不动，不滚仓。&lt;br/&gt;&lt;br/&gt;顶上多一张卡片，显示不滚仓的账户权益、翻了多少倍、能扛的跌幅。&lt;br/&gt;&lt;br/&gt;拖回撤滑块的时候，两边一起算，看谁先爆。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/LabSpeculation/status/2131985431030038721</guid>
+      <pubDate>Sun, 13 Dec 2026 05:31:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>滚仓哥到底是怎么没的？ 我用Claude的探索功能做了一个滚仓模拟器，12.5万美元本金，6</title>
+      <link>https://x.com/LabSpeculation/status/2131985426525388828</link>
+      <description>&lt;p&gt;滚仓哥到底是怎么没的？&lt;br/&gt;&lt;br/&gt;我用Claude的探索功能做了一个滚仓模拟器，12.5万美元本金，6倍杠杆，以太坊每涨10%就把赚到的钱全部滚进去，滚了12次账户变成7138万美元，翻了571倍🤑😘&lt;br/&gt;&lt;br/&gt;可从最高点只要回撤14%，连本金一起全部爆仓。&lt;br/&gt;&lt;br/&gt;还记得滚仓哥吧，12.5万滚到账面4300万，最后归零，拖一下滑块就能直观看到他是怎么没的。&lt;br/&gt;&lt;br/&gt;探索页里放的全是别人用Claude做好的小应用，每个作品上都有一个按钮叫创建您自己的版本，点一下就复制一份只有你自己能看的，然后跟Claude说要改哪里就行，不会编程也没关系。&lt;br/&gt;&lt;br/&gt;我改模拟器用的两轮提示词全部放在下面，各位可以直接拿去改成自己的。&lt;br/&gt;&lt;br/&gt;纯娱乐，主要是介绍Claude的新功能。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2131980873927168000/img/x9EEbkZjSvls7049.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;滚仓哥到底是怎么没的？&lt;br/&gt;&lt;br/&gt;我用Claude的探索功能做了一个滚仓模拟器，12.5万美元本金，6倍杠杆，以太坊每涨10%就把赚到的钱全部滚进去，滚了12次账户变成7138万美元，翻了571倍🤑😘&lt;br/&gt;&lt;br/&gt;可从最高点只要回撤14%，连本金一起全部爆仓。&lt;br/&gt;&lt;br/&gt;还记得滚仓哥吧，12.5万滚到账面4300万，最后归零，拖一下滑块就能直观看到他是怎么没的。&lt;br/&gt;&lt;br/&gt;探索页里放的全是别人用Claude做好的小应用，每个作品上都有一个按钮叫创建您自己的版本，点一下就复制一份只有你自己能看的，然后跟Claude说要改哪里就行，不会编程也没关系。&lt;br/&gt;&lt;br/&gt;我改模拟器用的两轮提示词全部放在下面，各位可以直接拿去改成自己的。&lt;br/&gt;&lt;br/&gt;纯娱乐，主要是介绍Claude的新功能。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2131980873927168000/img/x9EEbkZjSvls7049.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/LabSpeculation/status/2131985426525388828</guid>
+      <pubDate>Sun, 13 Dec 2026 05:31:50 +0000</pubDate>
+    </item>
     <item>
       <title>爆仓三次的人，后来去对冲基金管几亿美元，靠的就是等别人全挤到一边，他再反着做😂 </title>
       <link>https://x.com/LabSpeculation/status/2131922953025843608</link>

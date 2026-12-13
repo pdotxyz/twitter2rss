@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 13 Dec 2026 03:03:26 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 06:00:49 +0000</lastBuildDate>
+    <item>
+      <title>为 Windows 11 桌面提供集灵动岛交互面板与毛玻璃 Dock 任务栏替代于一体的轻量级系统</title>
+      <link>https://x.com/geekbb/status/2131992720742981691</link>
+      <description>&lt;p&gt;为 Windows 11 桌面提供集灵动岛交互面板与毛玻璃 Dock 任务栏替代于一体的轻量级系统工具。&lt;br/&gt;&lt;br/&gt;Rust 编写的 Windows 11 桌面增强工具，安装包体积约 2 MB，常规运行内存占用在 15 至 40 MB 之间，可通过微软商店或独立安装程序部署。&lt;br/&gt;&lt;br/&gt;https://github.com/Rover1218/PixelPerch&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZZb70CbkAAEKMg.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;为 Windows 11 桌面提供集灵动岛交互面板与毛玻璃 Dock 任务栏替代于一体的轻量级系统工具。&lt;br/&gt;&lt;br/&gt;Rust 编写的 Windows 11 桌面增强工具，安装包体积约 2 MB，常规运行内存占用在 15 至 40 MB 之间，可通过微软商店或独立安装程序部署。&lt;br/&gt;&lt;br/&gt;https://github.com/Rover1218/PixelPerch&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZZb70CbkAAEKMg.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2131992720742981691</guid>
+      <pubDate>Sun, 13 Dec 2026 06:00:49 +0000</pubDate>
+    </item>
     <item>
       <title>Media post</title>
       <link>https://x.com/geekbb/status/2131948080987869410</link>
