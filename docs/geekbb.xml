@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 13 Dec 2026 06:00:49 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 06:56:34 +0000</lastBuildDate>
+    <item>
+      <title>感觉消费级显卡跑本地大模型的春天快到了 https://github.com/Betelgeuse-AI/Betelgeu</title>
+      <link>https://x.com/geekbb/status/2132006748567552193</link>
+      <description>&lt;p&gt;感觉消费级显卡跑本地大模型的春天快到了&lt;br/&gt;&lt;br/&gt;https://github.com/Betelgeuse-AI/Betelgeuse&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZZoGVxakAALNBl.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;感觉消费级显卡跑本地大模型的春天快到了&lt;br/&gt;&lt;br/&gt;https://github.com/Betelgeuse-AI/Betelgeuse&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZZoGVxakAALNBl.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2132006748567552193</guid>
+      <pubDate>Sun, 13 Dec 2026 06:56:34 +0000</pubDate>
+    </item>
     <item>
       <title>为 Windows 11 桌面提供集灵动岛交互面板与毛玻璃 Dock 任务栏替代于一体的轻量级系统</title>
       <link>https://x.com/geekbb/status/2131992720742981691</link>
