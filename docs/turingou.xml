@@ -6,7 +6,43 @@
     <description>Posts from x.com/turingou</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 12 Dec 2026 21:07:30 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 00:31:31 +0000</lastBuildDate>
+    <item>
+      <title>根本没必要，直接让它用 runpod 租 GPU 或者用 colab 就行了…</title>
+      <link>https://x.com/turingou/status/2131909849340625397</link>
+      <description>&lt;p&gt;根本没必要，直接让它用 runpod 租 GPU 或者用  colab 就行了…&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Khazix0918/status/2131669139999891918"&gt;@Khazix0918&lt;/a&gt;&lt;/p&gt;&lt;p&gt;限制 GPT-6.3 Astra 大人痛快的发挥自己的能力的瓶颈，头一回卡在了硬件上，爆了一天的内存了，为了做出好的效果，忍无可忍，直接下单了一台 128G 的 MacStudio，一会接着干...&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZU1yJpbAAAXio1.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;根本没必要，直接让它用 runpod 租 GPU 或者用  colab 就行了…&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Khazix0918/status/2131669139999891918"&gt;@Khazix0918&lt;/a&gt;&lt;/p&gt;&lt;p&gt;限制 GPT-6.3 Astra 大人痛快的发挥自己的能力的瓶颈，头一回卡在了硬件上，爆了一天的内存了，为了做出好的效果，忍无可忍，直接下单了一台 128G 的 MacStudio，一会接着干...&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZU1yJpbAAAXio1.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/turingou/status/2131909849340625397</guid>
+      <pubDate>Sun, 13 Dec 2026 00:31:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>使用混合渲染无需重新生成视频即可随意替换任意画面中的任意道具！视频生成模型不说完</title>
+      <link>https://x.com/turingou/status/2131902200221962369</link>
+      <description>&lt;p&gt;使用混合渲染无需重新生成视频即可随意替换任意画面中的任意道具！视频生成模型不说完蛋了，起码收入也会随着抽卡大规模减少而降低很多！世界命运线已然发生了变化&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZYJwHuacAA1BeR.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;使用混合渲染无需重新生成视频即可随意替换任意画面中的任意道具！视频生成模型不说完蛋了，起码收入也会随着抽卡大规模减少而降低很多！世界命运线已然发生了变化&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZYJwHuacAA1BeR.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/turingou/status/2131902200221962369</guid>
+      <pubDate>Sun, 13 Dec 2026 00:01:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>不可思议，GPT 6.3 Astra 仅仅花了五分钟构建完整的咖啡馆场景，家具和道具，我尝试让</title>
+      <link>https://x.com/turingou/status/2131898800461816154</link>
+      <description>&lt;p&gt;不可思议，GPT 6.3 Astra 仅仅花了五分钟构建完整的咖啡馆场景，家具和道具，我尝试让它用混合渲染的方式结合 3D 场景的一致性优势和视频生成模型对人物真实渲染效果，这一切结合的是如此自然，朋友们，长篇影视剧制作的一致性问题终于彻底被解决了！你看到的咖啡杯中像道具一样的拉花正是 blender 中的 3D 模型，如果你想替换杯中的拉花形状，再也不需要重新生成视频，因为这已经是可编辑的数字资产，配合 nano banana 3，你甚至可以随意替换固定视角镜头中的图像投影来代替 3D 资产！2027 年我们将真正看到长篇 AI 影视剧的大爆发！&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2131898785496547328/img/FuArXzX8VS8IacJs.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZYGpm5aMAAbemB.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZYGpnCaYAAZ1_m.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZYGpnEbkAApJa4.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;不可思议，GPT 6.3 Astra 仅仅花了五分钟构建完整的咖啡馆场景，家具和道具，我尝试让它用混合渲染的方式结合 3D 场景的一致性优势和视频生成模型对人物真实渲染效果，这一切结合的是如此自然，朋友们，长篇影视剧制作的一致性问题终于彻底被解决了！你看到的咖啡杯中像道具一样的拉花正是 blender 中的 3D 模型，如果你想替换杯中的拉花形状，再也不需要重新生成视频，因为这已经是可编辑的数字资产，配合 nano banana 3，你甚至可以随意替换固定视角镜头中的图像投影来代替 3D 资产！2027 年我们将真正看到长篇 AI 影视剧的大爆发！&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2131898785496547328/img/FuArXzX8VS8IacJs.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZYGpm5aMAAbemB.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZYGpnCaYAAZ1_m.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZYGpnEbkAApJa4.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/turingou/status/2131898800461816154</guid>
+      <pubDate>Sat, 12 Dec 2026 23:47:37 +0000</pubDate>
+    </item>
     <item>
       <title>现在真的是完全不想睡觉，唯一能阻止我 Vibe Coding 的就是做爱！换句话说，这两件事</title>
       <link>https://x.com/turingou/status/2131858505598636184</link>
