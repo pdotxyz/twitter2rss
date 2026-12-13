@@ -6,7 +6,31 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 12 Dec 2026 09:57:05 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 03:03:26 +0000</lastBuildDate>
+    <item>
+      <title>Media post</title>
+      <link>https://x.com/geekbb/status/2131948080987869410</link>
+      <description>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZYzIcSawAAT_zV.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZYzeLNbcAAP6At.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZYzIcSawAAT_zV.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZYzeLNbcAAP6At.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2131948080987869410</guid>
+      <pubDate>Sun, 13 Dec 2026 03:03:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>跑通了，这张图就是 Antigravity 指挥 Gemini APP 完成的，以后生图就交给它，能省点</title>
+      <link>https://x.com/geekbb/status/2131923359709671564</link>
+      <description>&lt;p&gt;跑通了，这张图就是 Antigravity 指挥 Gemini APP 完成的，以后生图就交给它，能省点算点。&lt;br/&gt;&lt;br/&gt;https://github.com/hejingzhouai/geminidock&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZYcQAPaUAElsKu.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/hejingzhouai/status/2131666344831820147"&gt;@hejingzhouai&lt;/a&gt;&lt;/p&gt;&lt;p&gt;走过路过不要错过！谷歌200美金的慷慨我们也能享受一下了。&lt;br/&gt;&lt;br/&gt;我把我自己在用的GeminiDock插件开源分享出来了，大家快来点个star。&lt;br/&gt;&lt;br/&gt;这不是一个完美的方案，也不是一个非此不可的选项。但是对于被暗砍了额度的用户来说，也不失为一个补充额度的方案。&lt;br/&gt;&lt;br/&gt;Github开源地址：https://github.com/hejingzhouai/geminidock&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;跑通了，这张图就是 Antigravity 指挥 Gemini APP 完成的，以后生图就交给它，能省点算点。&lt;br/&gt;&lt;br/&gt;https://github.com/hejingzhouai/geminidock&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZYcQAPaUAElsKu.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/hejingzhouai/status/2131666344831820147"&gt;@hejingzhouai&lt;/a&gt;&lt;/p&gt;&lt;p&gt;走过路过不要错过！谷歌200美金的慷慨我们也能享受一下了。&lt;br/&gt;&lt;br/&gt;我把我自己在用的GeminiDock插件开源分享出来了，大家快来点个star。&lt;br/&gt;&lt;br/&gt;这不是一个完美的方案，也不是一个非此不可的选项。但是对于被暗砍了额度的用户来说，也不失为一个补充额度的方案。&lt;br/&gt;&lt;br/&gt;Github开源地址：https://github.com/hejingzhouai/geminidock&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2131923359709671564</guid>
+      <pubDate>Sun, 13 Dec 2026 01:25:12 +0000</pubDate>
+    </item>
     <item>
       <title>RT @xsser_w: 之前就把gemini网页里的额度拉出来用了，现在用起来比较舒服了，就把工具开源了。 支</title>
       <link>https://x.com/xsser_w/status/2131689789506367778</link>

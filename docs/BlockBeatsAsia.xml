@@ -6,7 +6,17 @@
     <description>Posts from x.com/BlockBeatsAsia</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 12 Dec 2026 10:32:36 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 02:09:46 +0000</lastBuildDate>
+    <item>
+      <title>200 多位密码学研究者联名喊话 @AnthropicAI 和 @OpenAI，希望两家公司向合格研究人员</title>
+      <link>https://x.com/BlockBeatsAsia/status/2131934572372013412</link>
+      <description>&lt;p&gt;200 多位密码学研究者联名喊话 @AnthropicAI 和 @OpenAI，希望两家公司向合格研究人员开放最先进的模型。&lt;br/&gt;&lt;br/&gt;签名者里，有设计 AES 加密算法的 Joan Daemen 和 Vincent Rijmen，也有 Coinbase 密码学负责人 Yehuda Lindell。&lt;br/&gt;&lt;br/&gt;为什么吵起来？两家公司此前披露，它们在测试未发布模型时，分别发现了部分现用密码系统的数学弱点。Anthropic 随后收紧 Claude 的使用规则，限制用它开发或改进破解现用密码系统的方法，担心攻击者抢在修复前利用这些发现。&lt;br/&gt;&lt;br/&gt;研究者担心的是另一种时间差。设计一套新算法，同行得先拿最强的工具试着攻破它，才知道它能不能保护真实用户。&lt;br/&gt;&lt;br/&gt;如果攻击者可以换个模型继续找漏洞，负责修漏洞的人却失去了同样的工具，谁会先发现问题？&lt;br/&gt;&lt;br/&gt;所以他们在 12 月 11 日的公开信里提了一个折中方案：保留防滥用措施，给合格研究者开通受限访问。&lt;br/&gt;&lt;br/&gt;这也关系到谁能独立验证 AI 实验室的安全判断——尤其当我们正准备把下一代互联网的安全交给一套新的密码标准时。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZYnMMtasAApQrM.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;200 多位密码学研究者联名喊话 @AnthropicAI 和 @OpenAI，希望两家公司向合格研究人员开放最先进的模型。&lt;br/&gt;&lt;br/&gt;签名者里，有设计 AES 加密算法的 Joan Daemen 和 Vincent Rijmen，也有 Coinbase 密码学负责人 Yehuda Lindell。&lt;br/&gt;&lt;br/&gt;为什么吵起来？两家公司此前披露，它们在测试未发布模型时，分别发现了部分现用密码系统的数学弱点。Anthropic 随后收紧 Claude 的使用规则，限制用它开发或改进破解现用密码系统的方法，担心攻击者抢在修复前利用这些发现。&lt;br/&gt;&lt;br/&gt;研究者担心的是另一种时间差。设计一套新算法，同行得先拿最强的工具试着攻破它，才知道它能不能保护真实用户。&lt;br/&gt;&lt;br/&gt;如果攻击者可以换个模型继续找漏洞，负责修漏洞的人却失去了同样的工具，谁会先发现问题？&lt;br/&gt;&lt;br/&gt;所以他们在 12 月 11 日的公开信里提了一个折中方案：保留防滥用措施，给合格研究者开通受限访问。&lt;br/&gt;&lt;br/&gt;这也关系到谁能独立验证 AI 实验室的安全判断——尤其当我们正准备把下一代互联网的安全交给一套新的密码标准时。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZYnMMtasAApQrM.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2131934572372013412</guid>
+      <pubDate>Sun, 13 Dec 2026 02:09:46 +0000</pubDate>
+    </item>
     <item>
       <title>黑客在抢比特币，神鱼 @bitfish 的 AI Agent 也在抢，只不过是为了还给失主。 近日，@</title>
       <link>https://x.com/BlockBeatsAsia/status/2131698728365166898</link>
