@@ -6,7 +6,15 @@
     <description>Posts from x.com/FarsideUK</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 12 Dec 2026 12:00:20 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 22:30:49 +0000</lastBuildDate>
+    <item>
+      <title>RT @Rob1Ham: 巨大更新：Shrincs Agent Swarm 已经更新了 SHRINCs BIP！ @PortlandHODL 的伟大发现</title>
+      <link>https://x.com/Rob1Ham/status/2131879473217953936</link>
+      <description>&lt;p&gt;巨大更新：Shrincs Agent Swarm 已经更新了 SHRINCs BIP！&lt;br/&gt;&lt;br/&gt;@PortlandHODL 的伟大发现！！！&lt;br/&gt;&lt;br/&gt;https://github.com/SHRINCS/shrincs-bip/pull/171&lt;/p&gt;&lt;p&gt;Huge Update: The Shrincs Agent Swarm has already updated the SHRINCs BIP!&lt;br/&gt;&lt;br/&gt;Great find by @PortlandHODL!!!&lt;br/&gt;&lt;br/&gt;https://github.com/SHRINCS/shrincs-bip/pull/171&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;巨大更新：Shrincs Agent Swarm 已经更新了 SHRINCs BIP！&lt;br/&gt;&lt;br/&gt;@PortlandHODL 的伟大发现！！！&lt;br/&gt;&lt;br/&gt;https://github.com/SHRINCS/shrincs-bip/pull/171&lt;/p&gt;&lt;p&gt;Huge Update: The Shrincs Agent Swarm has already updated the SHRINCs BIP!&lt;br/&gt;&lt;br/&gt;Great find by @PortlandHODL!!!&lt;br/&gt;&lt;br/&gt;https://github.com/SHRINCS/shrincs-bip/pull/171&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/Rob1Ham/status/2131879473217953936</guid>
+      <pubDate>Sat, 12 Dec 2026 22:30:49 +0000</pubDate>
+    </item>
     <item>
       <title>打造您自己的 P2MR 结构 https://farside.co.uk/make-your-own-p2mr-struct/</title>
       <link>https://x.com/FarsideUK/status/2131720807323763073</link>
