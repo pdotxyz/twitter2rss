@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 13 Dec 2026 12:28:43 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 13:36:00 +0000</lastBuildDate>
+    <item>
+      <title>想在非苹果电脑上体验带图形加速的 macOS，门槛已经压到双击运行一个 exe。 Go 加 Wai</title>
+      <link>https://x.com/geekbb/status/2132107269135622504</link>
+      <description>&lt;p&gt;想在非苹果电脑上体验带图形加速的 macOS，门槛已经压到双击运行一个 exe。&lt;br/&gt;&lt;br/&gt;Go 加 Wails 封装 reims-vgpu，Vulkan 转发 Metal 指令到 Windows 独显。苹果官方直连拉取 Tahoe 26 镜像，16 GB 内存、150 GB 空闲盘起跑。&lt;br/&gt;&lt;br/&gt;*我接受不了这种黑苹果方式😅&lt;br/&gt;https://github.com/Nwflower/Reims-Go&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZaoo2caIAA_2BI.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;想在非苹果电脑上体验带图形加速的 macOS，门槛已经压到双击运行一个 exe。&lt;br/&gt;&lt;br/&gt;Go 加 Wails 封装 reims-vgpu，Vulkan 转发 Metal 指令到 Windows 独显。苹果官方直连拉取 Tahoe 26 镜像，16 GB 内存、150 GB 空闲盘起跑。&lt;br/&gt;&lt;br/&gt;*我接受不了这种黑苹果方式😅&lt;br/&gt;https://github.com/Nwflower/Reims-Go&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZaoo2caIAA_2BI.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2132107269135622504</guid>
+      <pubDate>Sun, 13 Dec 2026 13:36:00 +0000</pubDate>
+    </item>
     <item>
       <title>PassWall 新增一个 智能优选 功能，节点多的兄弟可以试试，看起来不错。</title>
       <link>https://x.com/geekbb/status/2132090338387075317</link>

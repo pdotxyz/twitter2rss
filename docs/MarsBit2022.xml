@@ -6,7 +6,15 @@
     <description>Posts from x.com/MarsBit2022</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 13 Dec 2026 12:37:05 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 14:06:45 +0000</lastBuildDate>
+    <item>
+      <title>⚡观点：Ledger 安全漏洞与 Taproot 无关，根源为签名随机数生成器存在缺陷 OpenTimes</title>
+      <link>https://x.com/MarsBit2022/status/2132115007139975333</link>
+      <description>&lt;p&gt;⚡观点：Ledger 安全漏洞与 Taproot 无关，根源为签名随机数生成器存在缺陷&lt;br/&gt;&lt;br/&gt;OpenTimestamps 创始人 Peter Todd 发文表示，加密硬件钱包制造商 Ledger 此次安全漏洞与 Taproot 本身无关，根本原因在于其签名过程中使用了存在缺陷且具有偏差的随机数生成器（RNG）。 比特币的所有签名方案都可能受到随机数生成器偏差的影响。此次 Ledger 仅在 Schnorr 签名的实现上出现问题。 他表示，确定性签名技术早在多年前就已为解决此类问题而开发，Ledger 未采用该技术令人费解，也是技术能力不足的表现。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;⚡观点：Ledger 安全漏洞与 Taproot 无关，根源为签名随机数生成器存在缺陷&lt;br/&gt;&lt;br/&gt;OpenTimestamps 创始人 Peter Todd 发文表示，加密硬件钱包制造商 Ledger 此次安全漏洞与 Taproot 本身无关，根本原因在于其签名过程中使用了存在缺陷且具有偏差的随机数生成器（RNG）。 比特币的所有签名方案都可能受到随机数生成器偏差的影响。此次 Ledger 仅在 Schnorr 签名的实现上出现问题。 他表示，确定性签名技术早在多年前就已为解决此类问题而开发，Ledger 未采用该技术令人费解，也是技术能力不足的表现。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2132115007139975333</guid>
+      <pubDate>Sun, 13 Dec 2026 14:06:45 +0000</pubDate>
+    </item>
     <item>
       <title>⚡Vitalik：若以太坊因AI网络安全危机崩溃，个人净资产将缩水约90%，但我不会抛售 12 </title>
       <link>https://x.com/MarsBit2022/status/2132092444271673553</link>
