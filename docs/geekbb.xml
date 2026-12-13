@@ -6,7 +6,19 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 13 Dec 2026 10:53:42 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 12:28:43 +0000</lastBuildDate>
+    <item>
+      <title>PassWall 新增一个 智能优选 功能，节点多的兄弟可以试试，看起来不错。</title>
+      <link>https://x.com/geekbb/status/2132090338387075317</link>
+      <description>&lt;p&gt;PassWall 新增一个 智能优选 功能，节点多的兄弟可以试试，看起来不错。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZa0Ig2a8AAmGjJ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZa0oU_bMAER1Xq.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;PassWall 新增一个 智能优选 功能，节点多的兄弟可以试试，看起来不错。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZa0Ig2a8AAmGjJ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZa0oU_bMAER1Xq.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2132090338387075317</guid>
+      <pubDate>Sun, 13 Dec 2026 12:28:43 +0000</pubDate>
+    </item>
     <item>
       <title>把本地文件先做 AES-256 或 GPG 加密再压缩增量传到云盘或远程服务器。 对接的是 Amaz</title>
       <link>https://x.com/geekbb/status/2132066425582080385</link>
