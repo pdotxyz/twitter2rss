@@ -6,7 +6,15 @@
     <description>Posts from x.com/NextBullReady</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 13 Dec 2026 06:53:04 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 06:47:01 +0000</lastBuildDate>
+    <item>
+      <title>有人把自己团队在用的 Grok 机器人整理成了一份清单，一共 10 个，全部围绕一个目标：</title>
+      <link>https://x.com/NextBullReady/status/2132366733843509327</link>
+      <description>&lt;p&gt;有人把自己团队在用的 Grok 机器人整理成了一份清单，一共 10 个，全部围绕一个目标：帮公司多赚钱。&lt;br/&gt;&lt;br/&gt;10. GitHub Scout：扫描新出的实用仓库、技能和工具，判断哪些值得接进团队工作流，省时间也省钱。&lt;br/&gt;&lt;br/&gt;9. Competitor Watch：盯着同领域创作者在发什么、什么内容跑得好，用来搭一套内容爆款系统。&lt;br/&gt;&lt;br/&gt;8. Chief of Staff：调度上面这些机器人，再把整个“团队”的简报汇总发出来。&lt;br/&gt;&lt;br/&gt;7. Sponsorship Hunter：找品牌合作、联名和拓展人脉的机会。&lt;br/&gt;&lt;br/&gt;6. Inbound Qualifier：监控 X 上的私信和互动，挑出真正值得约电话的人，避免漏单。&lt;br/&gt;&lt;br/&gt;5. Talent Scout：在 X 上物色写手、编辑和创意人才，招对人，产出自然上去。&lt;br/&gt;&lt;br/&gt;4. Investor Radar：追踪正在融资、符合其投资方向的早期 AI 初创公司，deal flow 基本自动化。&lt;br/&gt;&lt;br/&gt;3. Revenue Dashboard：把所有收入来源汇总成每日简报，哪块掉了就标出来，每天清楚钱从哪来。&lt;br/&gt;&lt;br/&gt;2. 给 BD 团队定制的机器人：每个成员都有上面这些机器人的定制版本，按自己的工作流调整，包括助理型和外联型 agent。&lt;br/&gt;&lt;br/&gt;1. Lead Pipeline Desk：为代理和咨询业务找有温度的线索，然后起草外联内容。直接带来最多收入的就是它。&lt;br/&gt;&lt;br/&gt;清单里有个思路值得注意：真正跑通的不是单个机器人，而是让机器人互相调度、再按岗位拆分定制。第 8 个负责统筹，第 2 个负责复制给团队每个人。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;有人把自己团队在用的 Grok 机器人整理成了一份清单，一共 10 个，全部围绕一个目标：帮公司多赚钱。&lt;br/&gt;&lt;br/&gt;10. GitHub Scout：扫描新出的实用仓库、技能和工具，判断哪些值得接进团队工作流，省时间也省钱。&lt;br/&gt;&lt;br/&gt;9. Competitor Watch：盯着同领域创作者在发什么、什么内容跑得好，用来搭一套内容爆款系统。&lt;br/&gt;&lt;br/&gt;8. Chief of Staff：调度上面这些机器人，再把整个“团队”的简报汇总发出来。&lt;br/&gt;&lt;br/&gt;7. Sponsorship Hunter：找品牌合作、联名和拓展人脉的机会。&lt;br/&gt;&lt;br/&gt;6. Inbound Qualifier：监控 X 上的私信和互动，挑出真正值得约电话的人，避免漏单。&lt;br/&gt;&lt;br/&gt;5. Talent Scout：在 X 上物色写手、编辑和创意人才，招对人，产出自然上去。&lt;br/&gt;&lt;br/&gt;4. Investor Radar：追踪正在融资、符合其投资方向的早期 AI 初创公司，deal flow 基本自动化。&lt;br/&gt;&lt;br/&gt;3. Revenue Dashboard：把所有收入来源汇总成每日简报，哪块掉了就标出来，每天清楚钱从哪来。&lt;br/&gt;&lt;br/&gt;2. 给 BD 团队定制的机器人：每个成员都有上面这些机器人的定制版本，按自己的工作流调整，包括助理型和外联型 agent。&lt;br/&gt;&lt;br/&gt;1. Lead Pipeline Desk：为代理和咨询业务找有温度的线索，然后起草外联内容。直接带来最多收入的就是它。&lt;br/&gt;&lt;br/&gt;清单里有个思路值得注意：真正跑通的不是单个机器人，而是让机器人互相调度、再按岗位拆分定制。第 8 个负责统筹，第 2 个负责复制给团队每个人。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/NextBullReady/status/2132366733843509327</guid>
+      <pubDate>Mon, 14 Dec 2026 06:47:01 +0000</pubDate>
+    </item>
     <item>
       <title>网页爬虫迎来重大升级。 PixelRAG 不读 HTML，它像你一样读网页。 100% 开源。 与其将</title>
       <link>https://x.com/NextBullReady/status/2132005869458264544</link>

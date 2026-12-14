@@ -6,7 +6,17 @@
     <description>Posts from x.com/BlockBeatsAsia</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 14 Dec 2026 04:59:08 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 06:20:00 +0000</lastBuildDate>
+    <item>
+      <title>10 月，Ledger 正品硬件钱包被植入恶意芯片，助记词遭窃取，涉及上亿美元资产。 11 月</title>
+      <link>https://x.com/BlockBeatsAsia/status/2132359934100525449</link>
+      <description>&lt;p&gt;10 月，Ledger 正品硬件钱包被植入恶意芯片，助记词遭窃取，涉及上亿美元资产。&lt;br/&gt;&lt;br/&gt;11 月，Ledger 官网被植入恶意脚本，可篡改用户的收款地址。&lt;br/&gt;&lt;br/&gt;12 月，Ledger 再曝底层签名漏洞，涉及 BTC、KAS 等 8 款应用，部分用户私钥面临泄露风险。&lt;br/&gt;&lt;br/&gt;连续三个月，三个不同环节出现安全事故。&lt;br/&gt;&lt;br/&gt;过去六年，@Ledger 相关生态至少发生 8 起安全事故，疑似被盗资产累计约 1.06 亿美元，仅今年就有 4 起。&lt;br/&gt;&lt;br/&gt;这让我好奇，Ledger 现在到底靠什么赚钱？&lt;br/&gt;&lt;br/&gt;翻了下 Ledger 官网的招聘信息，发现两个有意思的细节：&lt;br/&gt;&lt;br/&gt;- 买卖币、Swap 等交易业务已成为其服务收入的主要来源。&lt;br/&gt;- 公司希望法币出入金及支付业务在未来两到三年实现 10 倍收入增长。&lt;br/&gt;&lt;br/&gt;一台冷钱包能用五六年，买完之后长期囤币、不交易、不交互的用户，很难再给 Ledger 贡献收入。&lt;br/&gt;&lt;br/&gt;对于累计卖出超过 800 万台设备、今年曾寻求以 40 亿美元估值赴美上市的 Ledger 来说，如何持续变现这批高净值用户，显然是一门更大的生意。&lt;br/&gt;&lt;br/&gt;但越来越多的金融功能、第三方服务和软件依赖，也意味着越来越复杂的安全风险。&lt;br/&gt;&lt;br/&gt;这里存在一个很有意思的商业矛盾。&lt;br/&gt;&lt;br/&gt;用户买冷钱包，是为了远离交易所。&lt;br/&gt;&lt;br/&gt;而冷钱包厂商，却越来越想做交易所的生意。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZeiUc_boAA0sF8.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;10 月，Ledger 正品硬件钱包被植入恶意芯片，助记词遭窃取，涉及上亿美元资产。&lt;br/&gt;&lt;br/&gt;11 月，Ledger 官网被植入恶意脚本，可篡改用户的收款地址。&lt;br/&gt;&lt;br/&gt;12 月，Ledger 再曝底层签名漏洞，涉及 BTC、KAS 等 8 款应用，部分用户私钥面临泄露风险。&lt;br/&gt;&lt;br/&gt;连续三个月，三个不同环节出现安全事故。&lt;br/&gt;&lt;br/&gt;过去六年，@Ledger 相关生态至少发生 8 起安全事故，疑似被盗资产累计约 1.06 亿美元，仅今年就有 4 起。&lt;br/&gt;&lt;br/&gt;这让我好奇，Ledger 现在到底靠什么赚钱？&lt;br/&gt;&lt;br/&gt;翻了下 Ledger 官网的招聘信息，发现两个有意思的细节：&lt;br/&gt;&lt;br/&gt;- 买卖币、Swap 等交易业务已成为其服务收入的主要来源。&lt;br/&gt;- 公司希望法币出入金及支付业务在未来两到三年实现 10 倍收入增长。&lt;br/&gt;&lt;br/&gt;一台冷钱包能用五六年，买完之后长期囤币、不交易、不交互的用户，很难再给 Ledger 贡献收入。&lt;br/&gt;&lt;br/&gt;对于累计卖出超过 800 万台设备、今年曾寻求以 40 亿美元估值赴美上市的 Ledger 来说，如何持续变现这批高净值用户，显然是一门更大的生意。&lt;br/&gt;&lt;br/&gt;但越来越多的金融功能、第三方服务和软件依赖，也意味着越来越复杂的安全风险。&lt;br/&gt;&lt;br/&gt;这里存在一个很有意思的商业矛盾。&lt;br/&gt;&lt;br/&gt;用户买冷钱包，是为了远离交易所。&lt;br/&gt;&lt;br/&gt;而冷钱包厂商，却越来越想做交易所的生意。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZeiUc_boAA0sF8.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2132359934100525449</guid>
+      <pubDate>Mon, 14 Dec 2026 06:20:00 +0000</pubDate>
+    </item>
     <item>
       <title>当整个加密行业都在讨论 AI 和量子计算会不会破解比特币时，一场与量子计算无关的私钥</title>
       <link>https://x.com/BlockBeatsAsia/status/2132339583975412015</link>
