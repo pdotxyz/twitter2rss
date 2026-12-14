@@ -6,7 +6,63 @@
     <description>Posts from x.com/_reachsumit</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 13 Dec 2026 17:32:18 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 07:04:38 +0000</lastBuildDate>
+    <item>
+      <title>兴趣点推荐研究使用正确的数据吗？ @linuswdietz 等人。表明六个广泛使用的 POI 推荐</title>
+      <link>https://x.com/_reachsumit/status/2132371167646560459</link>
+      <description>&lt;p&gt;兴趣点推荐研究使用正确的数据吗？&lt;br/&gt;&lt;br/&gt;@linuswdietz 等人。表明六个广泛使用的 POI 推荐数据集过度代表当地人，覆盖的目的地很少，并且依赖于平台。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.18529&lt;/p&gt;&lt;p&gt;Is Point-of-Interest Recommendation Research Using the Right Data?&lt;br/&gt;&lt;br/&gt;@linuswdietz et al. show that six widely used POI recommendation datasets over-represent locals, cover few destinations, and depend on platform.&lt;br/&gt;&lt;br/&gt;📝  https://arxiv.org/abs/2612.18529&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;兴趣点推荐研究使用正确的数据吗？&lt;br/&gt;&lt;br/&gt;@linuswdietz 等人。表明六个广泛使用的 POI 推荐数据集过度代表当地人，覆盖的目的地很少，并且依赖于平台。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.18529&lt;/p&gt;&lt;p&gt;Is Point-of-Interest Recommendation Research Using the Right Data?&lt;br/&gt;&lt;br/&gt;@linuswdietz et al. show that six widely used POI recommendation datasets over-represent locals, cover few destinations, and depend on platform.&lt;br/&gt;&lt;br/&gt;📝  https://arxiv.org/abs/2612.18529&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2132371167646560459</guid>
+      <pubDate>Mon, 14 Dec 2026 07:04:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>消除决策模型中的立场偏差 @deliprao 等人。 Rev，决策模型在选项之间共享前缀特里树</title>
+      <link>https://x.com/_reachsumit/status/2132370985655693692</link>
+      <description>&lt;p&gt;消除决策模型中的立场偏差&lt;br/&gt;&lt;br/&gt;@deliprao 等人。 Rev，决策模型在选项之间共享前缀特里树，但隔离循环状态，一次性消除顺序偏差。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.17970&lt;br/&gt;🤗 https://huggingface.co/collections/delip/rev-gen1&lt;/p&gt;&lt;p&gt;Removing Position Bias in Decision Models&lt;br/&gt;&lt;br/&gt;@deliprao et al. present Rev, decision models that share a prefix trie across options but isolate recurrent state, eliminating order bias in one pass.&lt;br/&gt;&lt;br/&gt;📝  https://arxiv.org/abs/2612.17970&lt;br/&gt;🤗  https://huggingface.co/collections/delip/rev-gen1&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;消除决策模型中的立场偏差&lt;br/&gt;&lt;br/&gt;@deliprao 等人。 Rev，决策模型在选项之间共享前缀特里树，但隔离循环状态，一次性消除顺序偏差。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.17970&lt;br/&gt;🤗 https://huggingface.co/collections/delip/rev-gen1&lt;/p&gt;&lt;p&gt;Removing Position Bias in Decision Models&lt;br/&gt;&lt;br/&gt;@deliprao et al. present Rev, decision models that share a prefix trie across options but isolate recurrent state, eliminating order bias in one pass.&lt;br/&gt;&lt;br/&gt;📝  https://arxiv.org/abs/2612.17970&lt;br/&gt;🤗  https://huggingface.co/collections/delip/rev-gen1&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2132370985655693692</guid>
+      <pubDate>Mon, 14 Dec 2026 07:03:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>递归密集检索 @j_st_s 等人。提出了一种递归密集检索框架，通过使用指令条件编码器生</title>
+      <link>https://x.com/_reachsumit/status/2132369471625179486</link>
+      <description>&lt;p&gt;递归密集检索&lt;br/&gt;&lt;br/&gt;@j_st_s 等人。提出了一种递归密集检索框架，通过使用指令条件编码器生长检索树来统一单跳和多跳搜索。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.18472&lt;br/&gt;👨🏽‍💻 https://github.com/UKPLab/RecursiveDenseRetrieval&lt;br/&gt;🤗 https://huggingface.co/UKPLab/RDR-8B&lt;/p&gt;&lt;p&gt;Recursive Dense Retrieval&lt;br/&gt;&lt;br/&gt;@j_st_s et al. present a recursive dense retrieval framework that unifies single- and multi-hop search by growing a retrieval tree with an instruction-conditioned encoder.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.18472&lt;br/&gt;👨🏽‍💻 https://github.com/UKPLab/RecursiveDenseRetrieval&lt;br/&gt;🤗 https://huggingface.co/UKPLab/RDR-8B&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;递归密集检索&lt;br/&gt;&lt;br/&gt;@j_st_s 等人。提出了一种递归密集检索框架，通过使用指令条件编码器生长检索树来统一单跳和多跳搜索。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.18472&lt;br/&gt;👨🏽‍💻 https://github.com/UKPLab/RecursiveDenseRetrieval&lt;br/&gt;🤗 https://huggingface.co/UKPLab/RDR-8B&lt;/p&gt;&lt;p&gt;Recursive Dense Retrieval&lt;br/&gt;&lt;br/&gt;@j_st_s et al. present a recursive dense retrieval framework that unifies single- and multi-hop search by growing a retrieval tree with an instruction-conditioned encoder.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.18472&lt;br/&gt;👨🏽‍💻 https://github.com/UKPLab/RecursiveDenseRetrieval&lt;br/&gt;🤗 https://huggingface.co/UKPLab/RDR-8B&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2132369471625179486</guid>
+      <pubDate>Mon, 14 Dec 2026 06:57:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>SEISMOS：语义分块的统计信号检测框架 引入了一种统计分块方法，该方法可以从句子嵌入</title>
+      <link>https://x.com/_reachsumit/status/2132369133157355760</link>
+      <description>&lt;p&gt;SEISMOS：语义分块的统计信号检测框架&lt;br/&gt;&lt;br/&gt;引入了一种统计分块方法，该方法可以从句子嵌入相似性信号中导出文档边界，而无需 LLM 或全局阈值&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.17483&lt;br/&gt;👨🏽‍💻 https://github.com/SEISMOS-sc/SEISMOS-sc&lt;/p&gt;&lt;p&gt;SEISMOS: A Statistical Signal Detection Framework for Semantic Chunking&lt;br/&gt;&lt;br/&gt;Introduces a statistical chunking method that derives document boundaries from sentence-embedding similarity signals without LLMs or global thresholds&lt;br/&gt;&lt;br/&gt;📝  https://arxiv.org/abs/2612.17483&lt;br/&gt;👨🏽‍💻  https://github.com/SEISMOS-sc/SEISMOS-sc&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;SEISMOS：语义分块的统计信号检测框架&lt;br/&gt;&lt;br/&gt;引入了一种统计分块方法，该方法可以从句子嵌入相似性信号中导出文档边界，而无需 LLM 或全局阈值&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.17483&lt;br/&gt;👨🏽‍💻 https://github.com/SEISMOS-sc/SEISMOS-sc&lt;/p&gt;&lt;p&gt;SEISMOS: A Statistical Signal Detection Framework for Semantic Chunking&lt;br/&gt;&lt;br/&gt;Introduces a statistical chunking method that derives document boundaries from sentence-embedding similarity signals without LLMs or global thresholds&lt;br/&gt;&lt;br/&gt;📝  https://arxiv.org/abs/2612.17483&lt;br/&gt;👨🏽‍💻  https://github.com/SEISMOS-sc/SEISMOS-sc&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2132369133157355760</guid>
+      <pubDate>Mon, 14 Dec 2026 06:56:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>迷失在扩展中：锚定引导调整以实现扩展稳健的 LLM 重新排名 引入了即插即用的调整目标</title>
+      <link>https://x.com/_reachsumit/status/2132367538483024280</link>
+      <description>&lt;p&gt;迷失在扩展中：锚定引导调整以实现扩展稳健的 LLM 重新排名&lt;br/&gt;&lt;br/&gt;引入了即插即用的调整目标，可防止生成列表重排序器丢失更深候选池的证据。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.18476&lt;br/&gt;👨🏽‍💻 https://github.com/BdLI-group/AGLET&lt;/p&gt;&lt;p&gt;Lost in the Expansion: Anchor-Guided Tuning for Expansion-Robust LLM Reranking&lt;br/&gt;&lt;br/&gt;Introduces a plug-and-play tuning objective that stops generative listwise rerankers from losing evidence on deeper candidate pools.&lt;br/&gt;&lt;br/&gt;📝  https://arxiv.org/abs/2612.18476&lt;br/&gt;👨🏽‍💻  https://github.com/BdLI-group/AGLET&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;迷失在扩展中：锚定引导调整以实现扩展稳健的 LLM 重新排名&lt;br/&gt;&lt;br/&gt;引入了即插即用的调整目标，可防止生成列表重排序器丢失更深候选池的证据。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.18476&lt;br/&gt;👨🏽‍💻 https://github.com/BdLI-group/AGLET&lt;/p&gt;&lt;p&gt;Lost in the Expansion: Anchor-Guided Tuning for Expansion-Robust LLM Reranking&lt;br/&gt;&lt;br/&gt;Introduces a plug-and-play tuning objective that stops generative listwise rerankers from losing evidence on deeper candidate pools.&lt;br/&gt;&lt;br/&gt;📝  https://arxiv.org/abs/2612.18476&lt;br/&gt;👨🏽‍💻  https://github.com/BdLI-group/AGLET&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2132367538483024280</guid>
+      <pubDate>Mon, 14 Dec 2026 06:50:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>MaLaCo：用于高效生成推荐的屏蔽潜在完成 沃尔玛将语义 ID 检索分为双向历史完成通道</title>
+      <link>https://x.com/_reachsumit/status/2132366568189477009</link>
+      <description>&lt;p&gt;MaLaCo：用于高效生成推荐的屏蔽潜在完成&lt;br/&gt;&lt;br/&gt;沃尔玛将语义 ID 检索分为双向历史完成通道和小型自回归头，在提高召回率的同时降低了生成成本。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.17464&lt;/p&gt;&lt;p&gt;MaLaCo: Masked Latent Completion for Efficient Generative Recommendation&lt;br/&gt;&lt;br/&gt;Walmart splits semantic-ID retrieval into a bidirectional history-completion pass and a small autoregressive head, cutting generation cost while improving recall.&lt;br/&gt;&lt;br/&gt;📝  https://arxiv.org/abs/2612.17464&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;MaLaCo：用于高效生成推荐的屏蔽潜在完成&lt;br/&gt;&lt;br/&gt;沃尔玛将语义 ID 检索分为双向历史完成通道和小型自回归头，在提高召回率的同时降低了生成成本。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.17464&lt;/p&gt;&lt;p&gt;MaLaCo: Masked Latent Completion for Efficient Generative Recommendation&lt;br/&gt;&lt;br/&gt;Walmart splits semantic-ID retrieval into a bidirectional history-completion pass and a small autoregressive head, cutting generation cost while improving recall.&lt;br/&gt;&lt;br/&gt;📝  https://arxiv.org/abs/2612.17464&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2132366568189477009</guid>
+      <pubDate>Mon, 14 Dec 2026 06:46:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>分解序列以进行生成推荐 引入了一个生成推荐器，可分解序列，以便共同购买模式塑造语</title>
+      <link>https://x.com/_reachsumit/status/2132366213628166184</link>
+      <description>&lt;p&gt;分解序列以进行生成推荐&lt;br/&gt;&lt;br/&gt;引入了一个生成推荐器，可分解序列，以便共同购买模式塑造语义 ID，同时购买方向驱动重新排名。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.17611&lt;/p&gt;&lt;p&gt;Factorizing Sequences for Generative Recommendation&lt;br/&gt;&lt;br/&gt;Introduces a generative recommender that factorizes sequences so co-purchase patterns shape semantic IDs while purchase direction drives re-ranking.&lt;br/&gt;&lt;br/&gt;📝  https://arxiv.org/abs/2612.17611&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;分解序列以进行生成推荐&lt;br/&gt;&lt;br/&gt;引入了一个生成推荐器，可分解序列，以便共同购买模式塑造语义 ID，同时购买方向驱动重新排名。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.17611&lt;/p&gt;&lt;p&gt;Factorizing Sequences for Generative Recommendation&lt;br/&gt;&lt;br/&gt;Introduces a generative recommender that factorizes sequences so co-purchase patterns shape semantic IDs while purchase direction drives re-ranking.&lt;br/&gt;&lt;br/&gt;📝  https://arxiv.org/abs/2612.17611&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2132366213628166184</guid>
+      <pubDate>Mon, 14 Dec 2026 06:44:57 +0000</pubDate>
+    </item>
     <item>
       <title>我出版了卷。 Substack 上的“本周热门信息检索论文”第 186 篇。 🔗 https://recsys.su</title>
       <link>https://x.com/_reachsumit/status/2132166738410430695</link>

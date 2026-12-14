@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 14 Dec 2026 02:19:02 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 06:04:01 +0000</lastBuildDate>
+    <item>
+      <title>这很酷，把一整套电影级体积云拆成几十 KB 静态模块塞进浏览器。 https://github.com/</title>
+      <link>https://x.com/geekbb/status/2132355912019157335</link>
+      <description>&lt;p&gt;这很酷，把一整套电影级体积云拆成几十 KB 静态模块塞进浏览器。&lt;br/&gt;&lt;br/&gt;https://github.com/lovisdotio/cloud-lab&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2132355501593972736/img/HLn4Av5f7dvVH4Ta.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;这很酷，把一整套电影级体积云拆成几十 KB 静态模块塞进浏览器。&lt;br/&gt;&lt;br/&gt;https://github.com/lovisdotio/cloud-lab&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2132355501593972736/img/HLn4Av5f7dvVH4Ta.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2132355912019157335</guid>
+      <pubDate>Mon, 14 Dec 2026 06:04:01 +0000</pubDate>
+    </item>
     <item>
       <title>GPT‑6.3 Astra 再次提醒我们那条祖训：AI 不要包年。</title>
       <link>https://x.com/geekbb/status/2132299293214343441</link>

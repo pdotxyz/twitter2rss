@@ -6,7 +6,15 @@
     <description>Posts from x.com/MarsBit2022</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 14 Dec 2026 04:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 08:00:00 +0000</lastBuildDate>
+    <item>
+      <title>AI开始自己造科研工具了！GPT-6.2啃下诺奖技术几周苦活 OpenAI发布的GPT-6.2 Astra模</title>
+      <link>https://x.com/MarsBit2022/status/2132385100998594981</link>
+      <description>&lt;p&gt;AI开始自己造科研工具了！GPT-6.2啃下诺奖技术几周苦活&lt;br/&gt;&lt;br/&gt;OpenAI发布的GPT-6.2 Astra模型无需依赖RELION等专用软件，从零编写代码，自主完成冷冻电镜影像处理、3D蛋白质结构重建及原子模型搭建，多项任务分辨率达1.50–2.68埃，接近或超越专家水平，显著提升科研效率，但复杂任务中仍存在判断偏差和自我校验不足问题。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261213124108126488.html?lang=zh-CN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;AI开始自己造科研工具了！GPT-6.2啃下诺奖技术几周苦活&lt;br/&gt;&lt;br/&gt;OpenAI发布的GPT-6.2 Astra模型无需依赖RELION等专用软件，从零编写代码，自主完成冷冻电镜影像处理、3D蛋白质结构重建及原子模型搭建，多项任务分辨率达1.50–2.68埃，接近或超越专家水平，显著提升科研效率，但复杂任务中仍存在判断偏差和自我校验不足问题。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261213124108126488.html?lang=zh-CN&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2132385100998594981</guid>
+      <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>200多名密码学者发联名信，要求OpenAI与Anthropic放开密码研究 227名国际顶尖密码学家</title>
       <link>https://x.com/MarsBit2022/status/2132324701934653758</link>
