@@ -6,7 +6,15 @@
     <description>Posts from x.com/fxtrader</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 13 Dec 2026 15:03:05 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:28:38 +0000</lastBuildDate>
+    <item>
+      <title>#行情 日经225指数高开近1%，韩国首尔综指高开2%。</title>
+      <link>https://x.com/fxtrader/status/2132271512350851384</link>
+      <description>&lt;p&gt;#行情 日经225指数高开近1%，韩国首尔综指高开2%。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;#行情 日经225指数高开近1%，韩国首尔综指高开2%。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fxtrader/status/2132271512350851384</guid>
+      <pubDate>Mon, 14 Dec 2026 00:28:38 +0000</pubDate>
+    </item>
     <item>
       <title>美国贸易代表格里尔：我们已为G20峰会敲定了一些贸易协议。越南将把所有美国商品的关</title>
       <link>https://x.com/fxtrader/status/2132129183350530469</link>
