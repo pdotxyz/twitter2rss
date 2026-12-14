@@ -6,7 +6,25 @@
     <description>Posts from x.com/BlockBeatsAsia</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 14 Dec 2026 03:20:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 04:59:08 +0000</lastBuildDate>
+    <item>
+      <title>当整个加密行业都在讨论 AI 和量子计算会不会破解比特币时，一场与量子计算无关的私钥</title>
+      <link>https://x.com/BlockBeatsAsia/status/2132339583975412015</link>
+      <description>&lt;p&gt;当整个加密行业都在讨论 AI 和量子计算会不会破解比特币时，一场与量子计算无关的私钥泄露事件，已经真实发生了。&lt;br/&gt;&lt;br/&gt;Ledger 此次签名漏洞最值得警惕的地方在于：即使助记词从未泄露、硬件钱包从未离开过自己身边，攻击者依然可能通过历史交易签名反推出私钥。&lt;br/&gt;&lt;br/&gt;更令人担忧的是，从修复版本发布到官方公开预警，中间相隔了整整 29 天。而对于受影响的用户来说，升级固件和应用并不意味着风险已经解除。&lt;br/&gt;&lt;br/&gt;律动这篇文章详细梳理了此次漏洞的技术原理、事件时间线、实际损失、潜在影响范围，以及普通用户应该如何排查风险和安全迁移资产。&lt;br/&gt;&lt;br/&gt;无论你是不是 Ledger 用户，都推荐认真读一遍。&lt;br/&gt;&lt;br/&gt;我们习惯了把「Not your keys, not your coins」挂在嘴边，但掌握私钥，并不意味着掌握了绝对的安全。&lt;br/&gt;&lt;br/&gt;在加密世界，理解安全机制本身，也是保护资产的一部分。👇&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/BlockBeatsAsia/status/2132332521107144846"&gt;@BlockBeatsAsia&lt;/a&gt;&lt;/p&gt;&lt;p&gt;https://x.com/i/article/2132307365706035200&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;当整个加密行业都在讨论 AI 和量子计算会不会破解比特币时，一场与量子计算无关的私钥泄露事件，已经真实发生了。&lt;br/&gt;&lt;br/&gt;Ledger 此次签名漏洞最值得警惕的地方在于：即使助记词从未泄露、硬件钱包从未离开过自己身边，攻击者依然可能通过历史交易签名反推出私钥。&lt;br/&gt;&lt;br/&gt;更令人担忧的是，从修复版本发布到官方公开预警，中间相隔了整整 29 天。而对于受影响的用户来说，升级固件和应用并不意味着风险已经解除。&lt;br/&gt;&lt;br/&gt;律动这篇文章详细梳理了此次漏洞的技术原理、事件时间线、实际损失、潜在影响范围，以及普通用户应该如何排查风险和安全迁移资产。&lt;br/&gt;&lt;br/&gt;无论你是不是 Ledger 用户，都推荐认真读一遍。&lt;br/&gt;&lt;br/&gt;我们习惯了把「Not your keys, not your coins」挂在嘴边，但掌握私钥，并不意味着掌握了绝对的安全。&lt;br/&gt;&lt;br/&gt;在加密世界，理解安全机制本身，也是保护资产的一部分。👇&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/BlockBeatsAsia/status/2132332521107144846"&gt;@BlockBeatsAsia&lt;/a&gt;&lt;/p&gt;&lt;p&gt;https://x.com/i/article/2132307365706035200&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2132339583975412015</guid>
+      <pubDate>Mon, 14 Dec 2026 04:59:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>https://x.com/i/article/2132307365706035200</title>
+      <link>https://x.com/BlockBeatsAsia/status/2132332521107144846</link>
+      <description>&lt;p&gt;https://x.com/i/article/2132307365706035200&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;https://x.com/i/article/2132307365706035200&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2132332521107144846</guid>
+      <pubDate>Mon, 14 Dec 2026 04:31:04 +0000</pubDate>
+    </item>
     <item>
       <title>采访结束仅 24 小时，@AnthropicAI 露了尚未发布的 AI 模型 Model 7 的安全风险。 12 </title>
       <link>https://x.com/BlockBeatsAsia/status/2132314635965436372</link>
