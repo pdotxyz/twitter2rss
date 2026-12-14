@@ -6,7 +6,35 @@
     <description>Posts from x.com/LabSpeculation</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 13 Dec 2026 05:31:51 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 03:04:32 +0000</lastBuildDate>
+    <item>
+      <title>老交易员Larry Williams的外包线策略，胜率为什么这么高。 为什么说随便怎么买，不管</title>
+      <link>https://x.com/LabSpeculation/status/2132310742443663733</link>
+      <description>&lt;p&gt;老交易员Larry Williams的外包线策略，胜率为什么这么高。&lt;br/&gt;&lt;br/&gt;为什么说随便怎么买，不管有没有外包线，每天都买一笔，止损和出场照这套的来，这样胜率也有80%，随便哪天做空，也有75% 🤔🧐&lt;br/&gt;&lt;br/&gt;为嘛呢？&lt;br/&gt;&lt;br/&gt;真按外包线进场，胜率也只比随便买高几个点，这点差距，换一批日子就可能没了，所以这80%的胜率，主要是出场方法给的。&lt;br/&gt;&lt;br/&gt;因为这套出场赚一点就走，止损又放得很远，比特币一天里高低差个百分之四很正常，在打到止损之前，碰上一天收盘比买价高，太容易了。&lt;br/&gt;&lt;br/&gt;代价是赚的时候赚得少，亏的时候亏得多，赚钱的单子平均赚2%，亏钱的平均亏5.7%，亏一笔差不多要赚三笔才回得来。&lt;br/&gt;&lt;br/&gt;Larry 书里标普那一组也是这样，平均赚的还不到亏的一半。&lt;br/&gt;&lt;br/&gt;再把成本扣掉，手续费按币安合约市价单的费率算，加上滑点，一进一出差不多千分之一点四，拿仓过夜的资金费，也按真实的费率扣。这样算下来，胜率从81%降到77%。&lt;br/&gt;&lt;br/&gt;每次都拿全部本金进场，不加杠杆，八年下来只赚了百分之四五十，平均每年也就百分之五左右，同一段时间，比特币从四千多美元涨到了十二万多，所以总盈利确实比不上一直拿着。&lt;br/&gt;&lt;br/&gt;不过这套策略只有不到一成的日子拿着仓位，要是一直拿着比特币，中间最多跌过83%。&lt;br/&gt;&lt;br/&gt;按年份拆开看，差不多一半的年份，胜率就没到百分之八十，而且扣完成本，有的年份还是亏的。&lt;br/&gt;&lt;br/&gt;二零二零年比特币涨了三倍，这套策略反而亏了一成多。&lt;br/&gt;&lt;br/&gt;收益曲线中间最长有两年多，账户都没回到之前的最高点，参数稍微一改，结果就差很多。实体两倍的条件不动，只改止损多留几个 ATR，从零调到三个，胜率就能从不到60%升到百分之86%，但赚的钱不太稳定，忽高忽低，有的设置还是亏的。&lt;br/&gt;&lt;br/&gt;我们用的一个 ATR，就是赚得最多的那一个。&lt;br/&gt;&lt;br/&gt;Larry 在书的第二版里，也把这个形态往后接着测了七十六笔，胜率只剩53%，不过还是赚钱的。&lt;br/&gt;&lt;br/&gt;也就是胜率肯定是真的，主要靠的是出场方法，赚的是小钱，亏的时候是大钱，回测也只是代表过去某个时间你开始用这个策略到现在能赚多少，不代表以后也能这样。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2132304407450849280/img/AedU8tYH-3GTytXU.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;老交易员Larry Williams的外包线策略，胜率为什么这么高。&lt;br/&gt;&lt;br/&gt;为什么说随便怎么买，不管有没有外包线，每天都买一笔，止损和出场照这套的来，这样胜率也有80%，随便哪天做空，也有75% 🤔🧐&lt;br/&gt;&lt;br/&gt;为嘛呢？&lt;br/&gt;&lt;br/&gt;真按外包线进场，胜率也只比随便买高几个点，这点差距，换一批日子就可能没了，所以这80%的胜率，主要是出场方法给的。&lt;br/&gt;&lt;br/&gt;因为这套出场赚一点就走，止损又放得很远，比特币一天里高低差个百分之四很正常，在打到止损之前，碰上一天收盘比买价高，太容易了。&lt;br/&gt;&lt;br/&gt;代价是赚的时候赚得少，亏的时候亏得多，赚钱的单子平均赚2%，亏钱的平均亏5.7%，亏一笔差不多要赚三笔才回得来。&lt;br/&gt;&lt;br/&gt;Larry 书里标普那一组也是这样，平均赚的还不到亏的一半。&lt;br/&gt;&lt;br/&gt;再把成本扣掉，手续费按币安合约市价单的费率算，加上滑点，一进一出差不多千分之一点四，拿仓过夜的资金费，也按真实的费率扣。这样算下来，胜率从81%降到77%。&lt;br/&gt;&lt;br/&gt;每次都拿全部本金进场，不加杠杆，八年下来只赚了百分之四五十，平均每年也就百分之五左右，同一段时间，比特币从四千多美元涨到了十二万多，所以总盈利确实比不上一直拿着。&lt;br/&gt;&lt;br/&gt;不过这套策略只有不到一成的日子拿着仓位，要是一直拿着比特币，中间最多跌过83%。&lt;br/&gt;&lt;br/&gt;按年份拆开看，差不多一半的年份，胜率就没到百分之八十，而且扣完成本，有的年份还是亏的。&lt;br/&gt;&lt;br/&gt;二零二零年比特币涨了三倍，这套策略反而亏了一成多。&lt;br/&gt;&lt;br/&gt;收益曲线中间最长有两年多，账户都没回到之前的最高点，参数稍微一改，结果就差很多。实体两倍的条件不动，只改止损多留几个 ATR，从零调到三个，胜率就能从不到60%升到百分之86%，但赚的钱不太稳定，忽高忽低，有的设置还是亏的。&lt;br/&gt;&lt;br/&gt;我们用的一个 ATR，就是赚得最多的那一个。&lt;br/&gt;&lt;br/&gt;Larry 在书的第二版里，也把这个形态往后接着测了七十六笔，胜率只剩53%，不过还是赚钱的。&lt;br/&gt;&lt;br/&gt;也就是胜率肯定是真的，主要靠的是出场方法，赚的是小钱，亏的时候是大钱，回测也只是代表过去某个时间你开始用这个策略到现在能赚多少，不代表以后也能这样。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2132304407450849280/img/AedU8tYH-3GTytXU.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/LabSpeculation/status/2132310742443663733</guid>
+      <pubDate>Mon, 14 Dec 2026 03:04:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>James Cordier 赌天然气涨不到 5 美元，最后真没涨到，但他 290 个客户的钱全亏光了，</title>
+      <link>https://x.com/LabSpeculation/status/2132301665206481034</link>
+      <description>&lt;p&gt;James Cordier 赌天然气涨不到 5 美元，最后真没涨到，但他 290 个客户的钱全亏光了，还倒欠券商 3530 万美元。。&lt;br/&gt;&lt;br/&gt;这人写过书，平时专门教别人卖期权。&lt;br/&gt;&lt;br/&gt;他帮客户收别人一笔小钱，赌天然气涨不到那么高，没涨到，钱就归自己，涨过了就得赔，赔多少没有上限🤑🥲&lt;br/&gt;&lt;br/&gt;2018 年天然气在 3 美元左右，他说准备卖 4，4.5，5 美元的。有个客户后来把持仓晒了出来，大多在 5 美元以上，其中一张 5.25 的，最多能赚 500 美元，给它留的本金才 4600。&lt;br/&gt;&lt;br/&gt;11 月 14 号，天然气一天涨了 18%，到了 4.77。&lt;br/&gt;&lt;br/&gt;还没到 5.25，但大家怕它接着涨，这种期权一下贵了十几倍，想平仓就得按这个价买回来，一张亏了大概 7000，券商直接把账户全给平了。&lt;br/&gt;&lt;br/&gt;第二天，天然气又跌回去 18%。。&lt;br/&gt;&lt;br/&gt;两个多月后合约到期，价格是 2.95，5 美元以上的全成了废纸，能拿到那天的话一分钱都不用赔。&lt;br/&gt;&lt;br/&gt;后来他录了一个 10 分钟的视频，坐在老板椅上一个一个点名给客户道歉，差点哭出来，好像这个视频后来有50多万次观看。&lt;br/&gt;&lt;br/&gt;去年 11 月他又开了一家新公司，还是卖期权，说这次每卖一张就再买一张更远的，亏多少会有个限度。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZd1DM8bQAAsOvt.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;James Cordier 赌天然气涨不到 5 美元，最后真没涨到，但他 290 个客户的钱全亏光了，还倒欠券商 3530 万美元。。&lt;br/&gt;&lt;br/&gt;这人写过书，平时专门教别人卖期权。&lt;br/&gt;&lt;br/&gt;他帮客户收别人一笔小钱，赌天然气涨不到那么高，没涨到，钱就归自己，涨过了就得赔，赔多少没有上限🤑🥲&lt;br/&gt;&lt;br/&gt;2018 年天然气在 3 美元左右，他说准备卖 4，4.5，5 美元的。有个客户后来把持仓晒了出来，大多在 5 美元以上，其中一张 5.25 的，最多能赚 500 美元，给它留的本金才 4600。&lt;br/&gt;&lt;br/&gt;11 月 14 号，天然气一天涨了 18%，到了 4.77。&lt;br/&gt;&lt;br/&gt;还没到 5.25，但大家怕它接着涨，这种期权一下贵了十几倍，想平仓就得按这个价买回来，一张亏了大概 7000，券商直接把账户全给平了。&lt;br/&gt;&lt;br/&gt;第二天，天然气又跌回去 18%。。&lt;br/&gt;&lt;br/&gt;两个多月后合约到期，价格是 2.95，5 美元以上的全成了废纸，能拿到那天的话一分钱都不用赔。&lt;br/&gt;&lt;br/&gt;后来他录了一个 10 分钟的视频，坐在老板椅上一个一个点名给客户道歉，差点哭出来，好像这个视频后来有50多万次观看。&lt;br/&gt;&lt;br/&gt;去年 11 月他又开了一家新公司，还是卖期权，说这次每卖一张就再买一张更远的，亏多少会有个限度。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZd1DM8bQAAsOvt.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/LabSpeculation/status/2132301665206481034</guid>
+      <pubDate>Mon, 14 Dec 2026 02:28:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>重仓又不想卖币的可以研究下。 大跌前要是花 1049 美元给比特币买份保险，能少亏 1 万</title>
+      <link>https://x.com/LabSpeculation/status/2132299848154235306</link>
+      <description>&lt;p&gt;重仓又不想卖币的可以研究下。&lt;br/&gt;&lt;br/&gt;大跌前要是花 1049 美元给比特币买份保险，能少亏 1 万 3 千多🥲&lt;br/&gt;&lt;br/&gt;保险就是看跌期权，约好 5.5 万，到期要是跌到 4 万，它就赔你 1.5 万，没跌破就一分不赔，12 月 2 号晚上比特币还在 6 万，你手里有一枚，同时买这么一张，保到 25 号，当时成交价就是 1049 美元。&lt;br/&gt;&lt;br/&gt;三天后跌到 4.1 万，光拿着币的亏了 1 万 8 千多。&lt;br/&gt;&lt;br/&gt;那张期权涨到了 1 万 4 千多，当时就能卖掉，扣掉买它花的钱，两边一抵，只亏 4800 多。&lt;br/&gt;&lt;br/&gt;要是每个月底都买一张，过去一年 12 张里有 9 张到期一分钱没赔，白买。全年花了 1.6 万，赔回来 2.5 万，那是因为这一年币价跌了三成，碰上牛市基本就是一直往外掏钱。&lt;br/&gt;&lt;br/&gt;而且刚跌完买更贵，跟上面那张差不多的，现在要 1392 美元，保的天数还少了 4 天。&lt;br/&gt;&lt;br/&gt;一年 1.6 万也不少，主要就是赌一段时间有大跌，如果赶上大牛，就相当于供保了😂&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;重仓又不想卖币的可以研究下。&lt;br/&gt;&lt;br/&gt;大跌前要是花 1049 美元给比特币买份保险，能少亏 1 万 3 千多🥲&lt;br/&gt;&lt;br/&gt;保险就是看跌期权，约好 5.5 万，到期要是跌到 4 万，它就赔你 1.5 万，没跌破就一分不赔，12 月 2 号晚上比特币还在 6 万，你手里有一枚，同时买这么一张，保到 25 号，当时成交价就是 1049 美元。&lt;br/&gt;&lt;br/&gt;三天后跌到 4.1 万，光拿着币的亏了 1 万 8 千多。&lt;br/&gt;&lt;br/&gt;那张期权涨到了 1 万 4 千多，当时就能卖掉，扣掉买它花的钱，两边一抵，只亏 4800 多。&lt;br/&gt;&lt;br/&gt;要是每个月底都买一张，过去一年 12 张里有 9 张到期一分钱没赔，白买。全年花了 1.6 万，赔回来 2.5 万，那是因为这一年币价跌了三成，碰上牛市基本就是一直往外掏钱。&lt;br/&gt;&lt;br/&gt;而且刚跌完买更贵，跟上面那张差不多的，现在要 1392 美元，保的天数还少了 4 天。&lt;br/&gt;&lt;br/&gt;一年 1.6 万也不少，主要就是赌一段时间有大跌，如果赶上大牛，就相当于供保了😂&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/LabSpeculation/status/2132299848154235306</guid>
+      <pubDate>Mon, 14 Dec 2026 02:21:14 +0000</pubDate>
+    </item>
     <item>
       <title>滚仓模拟器第一轮提示词：把表格改成滚仓模拟器： 把它改成一个「滚仓模拟器」，给做</title>
       <link>https://x.com/LabSpeculation/status/2131985431030038721</link>
