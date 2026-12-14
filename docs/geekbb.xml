@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 14 Dec 2026 06:04:01 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 13:00:02 +0000</lastBuildDate>
+    <item>
+      <title>DeepSeek-V4.1-Flash-1214 更新</title>
+      <link>https://x.com/geekbb/status/2132460605869343148</link>
+      <description>&lt;p&gt;DeepSeek-V4.1-Flash-1214 更新&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZgFXARbYAA1L-L.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;DeepSeek-V4.1-Flash-1214 更新&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZgFXARbYAA1L-L.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2132460605869343148</guid>
+      <pubDate>Mon, 14 Dec 2026 13:00:02 +0000</pubDate>
+    </item>
     <item>
       <title>这很酷，把一整套电影级体积云拆成几十 KB 静态模块塞进浏览器。 https://github.com/</title>
       <link>https://x.com/geekbb/status/2132355912019157335</link>
