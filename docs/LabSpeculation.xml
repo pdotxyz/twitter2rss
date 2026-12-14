@@ -6,7 +6,25 @@
     <description>Posts from x.com/LabSpeculation</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 14 Dec 2026 08:01:21 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 08:44:01 +0000</lastBuildDate>
+    <item>
+      <title>这个看止损的指标叫抛物线转向，TradingView 里搜 SAR 就能找到，发明它的人叫 Wilder</title>
+      <link>https://x.com/LabSpeculation/status/2132396178742636670</link>
+      <description>&lt;p&gt;这个看止损的指标叫抛物线转向，TradingView 里搜 SAR 就能找到，发明它的人叫 Wilder，大家天天看的 RSI 也是他的。&lt;br/&gt;&lt;br/&gt;用法很简单，点在价格下面，就拿着，哪天价格碰到点了，就走。&lt;br/&gt;&lt;br/&gt;点在价格上面就先别碰，哪天涨过那个点，它会翻到下面去，这时候才买，点每天会往上挪一点，涨得越顺，它追得越快，而且只往上不往下。&lt;br/&gt;&lt;br/&gt;Wilder 原来是碰到点就反手做空，比特币上这么做是亏钱的，别那么做。&lt;br/&gt;&lt;br/&gt;横盘的时候它也会来回打脸，我觉得当止损用比当买点用靠谱。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZfKtVhbsAAvYGs.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;这个看止损的指标叫抛物线转向，TradingView 里搜 SAR 就能找到，发明它的人叫 Wilder，大家天天看的 RSI 也是他的。&lt;br/&gt;&lt;br/&gt;用法很简单，点在价格下面，就拿着，哪天价格碰到点了，就走。&lt;br/&gt;&lt;br/&gt;点在价格上面就先别碰，哪天涨过那个点，它会翻到下面去，这时候才买，点每天会往上挪一点，涨得越顺，它追得越快，而且只往上不往下。&lt;br/&gt;&lt;br/&gt;Wilder 原来是碰到点就反手做空，比特币上这么做是亏钱的，别那么做。&lt;br/&gt;&lt;br/&gt;横盘的时候它也会来回打脸，我觉得当止损用比当买点用靠谱。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZfKtVhbsAAvYGs.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/LabSpeculation/status/2132396178742636670</guid>
+      <pubDate>Mon, 14 Dec 2026 08:44:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>多单空单各开一张，是不是怎么走都不亏。 外网有篇文章专门讲这个，好多人亏了不想割</title>
+      <link>https://x.com/LabSpeculation/status/2132391198103077177</link>
+      <description>&lt;p&gt;多单空单各开一张，是不是怎么走都不亏。&lt;br/&gt;&lt;br/&gt;外网有篇文章专门讲这个，好多人亏了不想割，反手开一张一样大的空单锁住，以为这样就安全了，但很快就全爆了😳&lt;br/&gt;&lt;br/&gt;我拿这次的真实行情算了一下，为了好算，就当两张是同时开的。&lt;br/&gt;&lt;br/&gt;5 号早上比特币 45475，多单空单各开 1 枚逐仓，就是每张单子各管各的保证金，每张放 4547 美元。&lt;br/&gt;&lt;br/&gt;当天晚上 9 点多跌破 41092，多单先爆了，这时候空单正赚着 4383 美元，但交易所不管你另一张赚多少，它只看亏的这张保证金够不够。&lt;br/&gt;&lt;br/&gt;多单没了，锁也就没了，手里剩一张光杆的空单。&lt;br/&gt;&lt;br/&gt;9 号晚上比特币涨回 49823，空单也爆了，两张保证金 9095 美元全没。&lt;br/&gt;&lt;br/&gt;其实多单爆的那会儿，顺手把空单平掉，两张加起来只亏 164 美元。&lt;br/&gt;&lt;br/&gt;这个时间点是比较倒霉的，这十来天我每个整点都试了一次，215 次里两边都爆的只有 2 次，但 10 倍有快六成会先爆一边，3 倍的一次没爆。&lt;br/&gt;&lt;br/&gt;真想锁，就放在同一个账户里用全仓，有的所是多空一起算的，相当于锁住那一刻亏多少就已经定了，跟直接平掉没区别，还多交一份手续费。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;多单空单各开一张，是不是怎么走都不亏。&lt;br/&gt;&lt;br/&gt;外网有篇文章专门讲这个，好多人亏了不想割，反手开一张一样大的空单锁住，以为这样就安全了，但很快就全爆了😳&lt;br/&gt;&lt;br/&gt;我拿这次的真实行情算了一下，为了好算，就当两张是同时开的。&lt;br/&gt;&lt;br/&gt;5 号早上比特币 45475，多单空单各开 1 枚逐仓，就是每张单子各管各的保证金，每张放 4547 美元。&lt;br/&gt;&lt;br/&gt;当天晚上 9 点多跌破 41092，多单先爆了，这时候空单正赚着 4383 美元，但交易所不管你另一张赚多少，它只看亏的这张保证金够不够。&lt;br/&gt;&lt;br/&gt;多单没了，锁也就没了，手里剩一张光杆的空单。&lt;br/&gt;&lt;br/&gt;9 号晚上比特币涨回 49823，空单也爆了，两张保证金 9095 美元全没。&lt;br/&gt;&lt;br/&gt;其实多单爆的那会儿，顺手把空单平掉，两张加起来只亏 164 美元。&lt;br/&gt;&lt;br/&gt;这个时间点是比较倒霉的，这十来天我每个整点都试了一次，215 次里两边都爆的只有 2 次，但 10 倍有快六成会先爆一边，3 倍的一次没爆。&lt;br/&gt;&lt;br/&gt;真想锁，就放在同一个账户里用全仓，有的所是多空一起算的，相当于锁住那一刻亏多少就已经定了，跟直接平掉没区别，还多交一份手续费。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/LabSpeculation/status/2132391198103077177</guid>
+      <pubDate>Mon, 14 Dec 2026 08:24:14 +0000</pubDate>
+    </item>
     <item>
       <title>你的比特币成本跟谁在一个档次。 我从 12 万 6 到 1 万 5 的关键价位，把这些排成了一</title>
       <link>https://x.com/LabSpeculation/status/2132385438962991396</link>
