@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 15 Dec 2026 12:12:50 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 15:30:32 +0000</lastBuildDate>
+    <item>
+      <title>Media post</title>
+      <link>https://x.com/geekbb/status/2132860867696054571</link>
+      <description>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZlxodmakAAW1Cm.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZlxodmakAAW1Cm.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2132860867696054571</guid>
+      <pubDate>Tue, 15 Dec 2026 15:30:32 +0000</pubDate>
+    </item>
     <item>
       <title>压低 AI 编码代理读写大型代码库时的 token 开销，把冗余工程重写成只保留目标行为的</title>
       <link>https://x.com/geekbb/status/2132811115990229327</link>
