@@ -6,7 +6,15 @@
     <description>Posts from x.com/MarsBit2022</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 15 Dec 2026 08:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <item>
+      <title>私钥可以被推算出来？Ledger 漏洞已致约 11.5 枚 BTC 被盗 Ledger旧版Bitcoin App存在</title>
+      <link>https://x.com/MarsBit2022/status/2132807886573302184</link>
+      <description>&lt;p&gt;私钥可以被推算出来？Ledger 漏洞已致约 11.5 枚 BTC 被盗&lt;br/&gt;&lt;br/&gt;Ledger旧版Bitcoin App存在签名漏洞，因随机数生成偏差导致私钥可被链上签名推算，已致约11.5枚BTC被盗；漏洞影响Taproot地址用户，修复延迟29天才公开，引发对硬件钱包安全信任危机。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261215000009617927.html?lang=zh-CN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;私钥可以被推算出来？Ledger 漏洞已致约 11.5 枚 BTC 被盗&lt;br/&gt;&lt;br/&gt;Ledger旧版Bitcoin App存在签名漏洞，因随机数生成偏差导致私钥可被链上签名推算，已致约11.5枚BTC被盗；漏洞影响Taproot地址用户，修复延迟29天才公开，引发对硬件钱包安全信任危机。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261215000009617927.html?lang=zh-CN&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2132807886573302184</guid>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>AI全面崩盘、主权债危机、网络攻击风暴…盘点2027年十大潜在“黑天鹅” 文章分析2027年十</title>
       <link>https://x.com/MarsBit2022/status/2132747488713220133</link>
