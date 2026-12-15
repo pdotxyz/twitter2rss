@@ -6,7 +6,53 @@
     <description>Posts from x.com/abskoop</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 13 Dec 2026 14:38:49 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 03:31:41 +0000</lastBuildDate>
+    <item>
+      <title>今天起 港卡能直接在内地扫码付钱了 金管局与银联国际推出 转数快 x 银联二维码支付 </title>
+      <link>https://x.com/abskoop/status/2132679963279343735</link>
+      <description>&lt;p&gt;今天起 港卡能直接在内地扫码付钱了&lt;br/&gt;&lt;br/&gt;金管局与银联国际推出 转数快 x 银联二维码支付 服务&lt;br/&gt;&lt;br/&gt;用中银香港、大象银行这些App扫银联二维码，直接扣港币，每天1万、单笔8千，日常消费够用了，而且还不占5万美元额度，港币放卡里不用急，直接花就行了，跨境大融合又近了一步。&lt;br/&gt;&lt;br/&gt;目前支持的银行【图三】&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZjLNl9boAA7RdM.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZjLP3ZbgAAag3h.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZjMVsdbgAAYj0B.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;今天起 港卡能直接在内地扫码付钱了&lt;br/&gt;&lt;br/&gt;金管局与银联国际推出 转数快 x 银联二维码支付 服务&lt;br/&gt;&lt;br/&gt;用中银香港、大象银行这些App扫银联二维码，直接扣港币，每天1万、单笔8千，日常消费够用了，而且还不占5万美元额度，港币放卡里不用急，直接花就行了，跨境大融合又近了一步。&lt;br/&gt;&lt;br/&gt;目前支持的银行【图三】&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZjLNl9boAA7RdM.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZjLP3ZbgAAag3h.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZjMVsdbgAAYj0B.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/abskoop/status/2132679963279343735</guid>
+      <pubDate>Tue, 15 Dec 2026 03:31:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>豆包手机系统级智能体下线了 下线的是图形界面智能体，也就是AI识别屏幕、代替用户点</title>
+      <link>https://x.com/abskoop/status/2132643211781030084</link>
+      <description>&lt;p&gt;豆包手机系统级智能体下线了&lt;br/&gt;&lt;br/&gt;下线的是图形界面智能体，也就是AI识别屏幕、代替用户点击滑动跨App执行任务的能力。豆包App和语音助手还能用，已购用户可联系客服咨询补偿。&lt;br/&gt;&lt;br/&gt;这样就有点可惜了，核心卖点没了。&lt;br/&gt;&lt;br/&gt;说到底还是国内大厂生态问题？🤡&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZirsWra4AA-eoP.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;豆包手机系统级智能体下线了&lt;br/&gt;&lt;br/&gt;下线的是图形界面智能体，也就是AI识别屏幕、代替用户点击滑动跨App执行任务的能力。豆包App和语音助手还能用，已购用户可联系客服咨询补偿。&lt;br/&gt;&lt;br/&gt;这样就有点可惜了，核心卖点没了。&lt;br/&gt;&lt;br/&gt;说到底还是国内大厂生态问题？🤡&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZirsWra4AA-eoP.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/abskoop/status/2132643211781030084</guid>
+      <pubDate>Tue, 15 Dec 2026 01:05:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>经常用 Claude Code、Codex、Hermes 或 OpenClaw 的，可以关注一下这个开源项目：Hind</title>
+      <link>https://x.com/abskoop/status/2132470865921221006</link>
+      <description>&lt;p&gt;经常用 Claude Code、Codex、Hermes 或 OpenClaw 的，可以关注一下这个开源项目：Hindsight AI。&lt;br/&gt;&lt;br/&gt;一套支持 Docker 自托管的 AI Agent 长期记忆系统，可以从历史对话中提取事实、用户偏好和操作经验，并根据新信息更新已有记忆。&lt;br/&gt;&lt;br/&gt;支持独立记忆库、语义检索、知识图谱和记忆反思，兼容 DeepSeek、OpenAI、Ollama 等模型，提供 MCP、SDK 和 REST API 接口。&lt;br/&gt;&lt;br/&gt;MIT 开源，自带 Web 管理界面。&lt;br/&gt;&lt;br/&gt;如果你的 AI 助手总是换个会话就失忆，项目背景反复交代，这个可以试试看。&lt;br/&gt;&lt;br/&gt;👉 https://www.ahhhhfs.com/99079/&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZgOrcabMAAscbP.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;经常用 Claude Code、Codex、Hermes 或 OpenClaw 的，可以关注一下这个开源项目：Hindsight AI。&lt;br/&gt;&lt;br/&gt;一套支持 Docker 自托管的 AI Agent 长期记忆系统，可以从历史对话中提取事实、用户偏好和操作经验，并根据新信息更新已有记忆。&lt;br/&gt;&lt;br/&gt;支持独立记忆库、语义检索、知识图谱和记忆反思，兼容 DeepSeek、OpenAI、Ollama 等模型，提供 MCP、SDK 和 REST API 接口。&lt;br/&gt;&lt;br/&gt;MIT 开源，自带 Web 管理界面。&lt;br/&gt;&lt;br/&gt;如果你的 AI 助手总是换个会话就失忆，项目背景反复交代，这个可以试试看。&lt;br/&gt;&lt;br/&gt;👉 https://www.ahhhhfs.com/99079/&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZgOrcabMAAscbP.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/abskoop/status/2132470865921221006</guid>
+      <pubDate>Mon, 14 Dec 2026 13:40:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>ChatGPT 6.3 Astra 还是有点东西的 竟然可以通过笔杆运动轨迹和书写声音，反推出用户</title>
+      <link>https://x.com/abskoop/status/2132360135708389744</link>
+      <description>&lt;p&gt;ChatGPT 6.3 Astra 还是有点东西的 &lt;br/&gt;&lt;br/&gt;竟然可以通过笔杆运动轨迹和书写声音，反推出用户写了什么字 大大 震惊到我了呢😶‍🌫️&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2132360002514092032/img/mff2LBMJCIub2T84.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZeqPEvawAAyMxb.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;ChatGPT 6.3 Astra 还是有点东西的 &lt;br/&gt;&lt;br/&gt;竟然可以通过笔杆运动轨迹和书写声音，反推出用户写了什么字 大大 震惊到我了呢😶‍🌫️&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2132360002514092032/img/mff2LBMJCIub2T84.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZeqPEvawAAyMxb.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/abskoop/status/2132360135708389744</guid>
+      <pubDate>Mon, 14 Dec 2026 06:20:48 +0000</pubDate>
+    </item>
     <item>
       <title>Egron：开源 Mac 应用防火墙与网络监控工具，Little Snitch 替代方案。 可以实时查看 </title>
       <link>https://x.com/abskoop/status/2132123080181026901</link>

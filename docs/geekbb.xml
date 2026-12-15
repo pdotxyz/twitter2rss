@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 15 Dec 2026 05:46:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 06:18:05 +0000</lastBuildDate>
+    <item>
+      <title>一图看懂巴菲特遗嘱</title>
+      <link>https://x.com/geekbb/status/2132721840548352372</link>
+      <description>&lt;p&gt;一图看懂巴菲特遗嘱&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZjyRz9boAApTJd.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;一图看懂巴菲特遗嘱&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZjyRz9boAApTJd.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2132721840548352372</guid>
+      <pubDate>Tue, 15 Dec 2026 06:18:05 +0000</pubDate>
+    </item>
     <item>
       <title>好玩，一个可以把头和眼睛转向光标的扁平化头像 https://github.com/Jaciezyt/bot-ava</title>
       <link>https://x.com/geekbb/status/2132713765510566027</link>
