@@ -6,7 +6,17 @@
     <description>Posts from x.com/fingraph66</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 15 Dec 2026 11:32:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:32:00 +0000</lastBuildDate>
+    <item>
+      <title>Media post</title>
+      <link>https://x.com/fingraph66/status/2132815938923974941</link>
+      <description>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZi_klwbAAE3pv3.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZi_klwbAAE3pv3.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fingraph66/status/2132815938923974941</guid>
+      <pubDate>Tue, 15 Dec 2026 12:32:00 +0000</pubDate>
+    </item>
     <item>
       <title>欧洲航空煤油市场正由短缺转向过剩，西北欧航空煤油对布伦特原油的裂解价差过去一个月</title>
       <link>https://x.com/fingraph66/status/2132800839421141120</link>
@@ -998,16 +1008,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZRIXDhaEAELxh9.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fingraph66/status/2131649502931263908</guid>
       <pubDate>Sat, 12 Dec 2026 07:17:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>2026年初至今，中国三类出口呈现截然不同的驱动逻辑：存储芯片与模组几乎完全由AI供需</title>
-      <link>https://x.com/fingraph66/status/2131630629263724629</link>
-      <description>&lt;p&gt;2026年初至今，中国三类出口呈现截然不同的驱动逻辑：存储芯片与模组几乎完全由AI供需偏紧引发的涨价与产品升级驱动；电动车、锂电池与光伏“新三样”延续海外需求下的量价齐升；其余传统制造品则主要靠以量补价维系全球份额。摩根大通预计随着2026年罕见价格脉冲消退，2027年中国出口增速将温和放缓至约13%，净出口对GDP贡献仍稳在1.1个百分点。&lt;br/&gt;来源：摩根大通（《2027年中国经济展望：K型挑战》，更多详细内容请见《财经图集》知识星球&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZBMtTVakAANaq8.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;2026年初至今，中国三类出口呈现截然不同的驱动逻辑：存储芯片与模组几乎完全由AI供需偏紧引发的涨价与产品升级驱动；电动车、锂电池与光伏“新三样”延续海外需求下的量价齐升；其余传统制造品则主要靠以量补价维系全球份额。摩根大通预计随着2026年罕见价格脉冲消退，2027年中国出口增速将温和放缓至约13%，净出口对GDP贡献仍稳在1.1个百分点。&lt;br/&gt;来源：摩根大通（《2027年中国经济展望：K型挑战》，更多详细内容请见《财经图集》知识星球&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZBMtTVakAANaq8.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fingraph66/status/2131630629263724629</guid>
-      <pubDate>Sat, 12 Dec 2026 06:02:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
