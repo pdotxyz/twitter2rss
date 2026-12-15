@@ -6,7 +6,19 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 15 Dec 2026 01:28:03 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 02:51:38 +0000</lastBuildDate>
+    <item>
+      <title>RT @realchendahuang: 打磨了一个月的Tone UI，终于可以跟大家见面了。 项目的初心，是构建一套AI native的</title>
+      <link>https://x.com/realchendahuang/status/2132669884391927874</link>
+      <description>&lt;p&gt;打磨了一个月的Tone UI，终于可以跟大家见面了。&lt;br/&gt;&lt;br/&gt;项目的初心，是构建一套AI native的设计系统，让再愚蠢的AI都能借助搭积木的方式，设计出不那么丑陋的前端页面，至少来个大保底。&lt;br/&gt;&lt;br/&gt;设计系统涵盖了从组件、颜色、字体到间距等方方面面的细节，采用渐进式披露原则，让AI能够良好消化，官网提供一键复制的提示词，让AI直接复用。&lt;br/&gt;&lt;br/&gt;我们的目标是：让世界没有靛紫色和冗余的解释性文案。&lt;br/&gt;&lt;br/&gt;官网：https://tonenote.chendahuang.com/&lt;br/&gt;源码：https://github.com/realchendahuang/tonenote&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2132668788248338432/img/VFfEEzf7muwckfDk.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/realchendahuang/status/2132466168321683465"&gt;@realchendahuang&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我感觉每次让 AI 写各种各样的前端页面，它总是会习惯性地出现各种丑陋的设计。&lt;br/&gt;&lt;br/&gt;所以我一直在思考一个问题：我们能不能精雕细琢一套或者几套这样的设计系统，每次让 AI 直接复用就完事了？&lt;br/&gt;&lt;br/&gt;再垃圾的 AI，借助这一套系统搭积木，也能保底没那么丑&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;打磨了一个月的Tone UI，终于可以跟大家见面了。&lt;br/&gt;&lt;br/&gt;项目的初心，是构建一套AI native的设计系统，让再愚蠢的AI都能借助搭积木的方式，设计出不那么丑陋的前端页面，至少来个大保底。&lt;br/&gt;&lt;br/&gt;设计系统涵盖了从组件、颜色、字体到间距等方方面面的细节，采用渐进式披露原则，让AI能够良好消化，官网提供一键复制的提示词，让AI直接复用。&lt;br/&gt;&lt;br/&gt;我们的目标是：让世界没有靛紫色和冗余的解释性文案。&lt;br/&gt;&lt;br/&gt;官网：https://tonenote.chendahuang.com/&lt;br/&gt;源码：https://github.com/realchendahuang/tonenote&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2132668788248338432/img/VFfEEzf7muwckfDk.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/realchendahuang/status/2132466168321683465"&gt;@realchendahuang&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我感觉每次让 AI 写各种各样的前端页面，它总是会习惯性地出现各种丑陋的设计。&lt;br/&gt;&lt;br/&gt;所以我一直在思考一个问题：我们能不能精雕细琢一套或者几套这样的设计系统，每次让 AI 直接复用就完事了？&lt;br/&gt;&lt;br/&gt;再垃圾的 AI，借助这一套系统搭积木，也能保底没那么丑&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/realchendahuang/status/2132669884391927874</guid>
+      <pubDate>Tue, 15 Dec 2026 02:51:38 +0000</pubDate>
+    </item>
     <item>
       <title>Rust 原生重写，复用 Windows WebView2，安装包从 122 MB 压到 4.6 MB。内置 8 种划词</title>
       <link>https://x.com/geekbb/status/2132648849638576468</link>
@@ -36,6 +48,14 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZgFXARbYAA1L-L.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2132460605869343148</guid>
       <pubDate>Mon, 14 Dec 2026 13:00:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>RT @deepseek_ai: 🌐 一如既往的开源。 DeepSeek-V4.1-Flash-1214 现已推出： 🤗 拥抱脸：https://huggi</title>
+      <link>https://x.com/deepseek_ai/status/2132452707676094917</link>
+      <description>&lt;p&gt;🌐 一如既往的开源。&lt;br/&gt;&lt;br/&gt;DeepSeek-V4.1-Flash-1214 现已推出：&lt;br/&gt;&lt;br/&gt;🤗 拥抱脸：https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214&lt;br/&gt;🔹ModelScope：https://modelscope.cn/models/deepseek-ai/DeepSeek-V4.1-Flash-1214&lt;br/&gt;&lt;br/&gt;快乐建设！ 🐳&lt;br/&gt;&lt;br/&gt;5/5&lt;/p&gt;&lt;p&gt;🌐 Open source, as always.&lt;br/&gt;&lt;br/&gt;DeepSeek-V4.1-Flash-1214 is now available on:&lt;br/&gt;&lt;br/&gt;🤗 Hugging Face: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214&lt;br/&gt;🔹 ModelScope: https://modelscope.cn/models/deepseek-ai/DeepSeek-V4.1-Flash-1214&lt;br/&gt;&lt;br/&gt;Happy building! 🐳&lt;br/&gt;&lt;br/&gt;5/5&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;🌐 一如既往的开源。&lt;br/&gt;&lt;br/&gt;DeepSeek-V4.1-Flash-1214 现已推出：&lt;br/&gt;&lt;br/&gt;🤗 拥抱脸：https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214&lt;br/&gt;🔹ModelScope：https://modelscope.cn/models/deepseek-ai/DeepSeek-V4.1-Flash-1214&lt;br/&gt;&lt;br/&gt;快乐建设！ 🐳&lt;br/&gt;&lt;br/&gt;5/5&lt;/p&gt;&lt;p&gt;🌐 Open source, as always.&lt;br/&gt;&lt;br/&gt;DeepSeek-V4.1-Flash-1214 is now available on:&lt;br/&gt;&lt;br/&gt;🤗 Hugging Face: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214&lt;br/&gt;🔹 ModelScope: https://modelscope.cn/models/deepseek-ai/DeepSeek-V4.1-Flash-1214&lt;br/&gt;&lt;br/&gt;Happy building! 🐳&lt;br/&gt;&lt;br/&gt;5/5&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/deepseek_ai/status/2132452707676094917</guid>
+      <pubDate>Mon, 14 Dec 2026 12:28:39 +0000</pubDate>
     </item>
     <item>
       <title>这很酷，把一整套电影级体积云拆成几十 KB 静态模块塞进浏览器。 https://github.com/</title>
