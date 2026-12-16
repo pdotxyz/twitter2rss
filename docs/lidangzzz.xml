@@ -6,7 +6,71 @@
     <description>Posts from x.com/lidangzzz</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 16 Dec 2026 04:32:13 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 15:38:53 +0000</lastBuildDate>
+    <item>
+      <title>张林：下次把张国清、阴和俊、李乐成也全给我拉进来，我30分钟后要跟他们打微信语音</title>
+      <link>https://x.com/lidangzzz/status/2133225360095334663</link>
+      <description>&lt;p&gt;张林：下次把张国清、阴和俊、李乐成也全给我拉进来，我30分钟后要跟他们打微信语音&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/zoeyuxing/status/2133215706049319132"&gt;@zoeyuxing&lt;/a&gt;&lt;/p&gt;&lt;p&gt;这个创投圈大点名我真的lollllll&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZq0XzVbMAAwNbH.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;张林：下次把张国清、阴和俊、李乐成也全给我拉进来，我30分钟后要跟他们打微信语音&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/zoeyuxing/status/2133215706049319132"&gt;@zoeyuxing&lt;/a&gt;&lt;/p&gt;&lt;p&gt;这个创投圈大点名我真的lollllll&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZq0XzVbMAAwNbH.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2133225360095334663</guid>
+      <pubDate>Wed, 16 Dec 2026 15:38:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>我小时候的梦想之一，就是去联合国当总书记</title>
+      <link>https://x.com/lidangzzz/status/2133222017629380845</link>
+      <description>&lt;p&gt;我小时候的梦想之一，就是去联合国当总书记&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;我小时候的梦想之一，就是去联合国当总书记&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2133222017629380845</guid>
+      <pubDate>Wed, 16 Dec 2026 15:25:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>各位北漂们，你们能不能别再去武清买房子落户了，多来市区尤其是和平区接盘房子？ 600</title>
+      <link>https://x.com/lidangzzz/status/2133220529360261126</link>
+      <description>&lt;p&gt;各位北漂们，你们能不能别再去武清买房子落户了，多来市区尤其是和平区接盘房子？&lt;br/&gt;&lt;br/&gt;600年前明太宗朱棣建立天津城的时候，就亲口说过“宁交十个王八蛋，不交一个武清县”，时至今日天津人依然信奉这句话为圭臬。&lt;br/&gt;&lt;br/&gt;北漂们这么有钱，就应该来和平区接盘房子，买最好的学区，改善生活，别去跟武清人做朋友。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;各位北漂们，你们能不能别再去武清买房子落户了，多来市区尤其是和平区接盘房子？&lt;br/&gt;&lt;br/&gt;600年前明太宗朱棣建立天津城的时候，就亲口说过“宁交十个王八蛋，不交一个武清县”，时至今日天津人依然信奉这句话为圭臬。&lt;br/&gt;&lt;br/&gt;北漂们这么有钱，就应该来和平区接盘房子，买最好的学区，改善生活，别去跟武清人做朋友。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2133220529360261126</guid>
+      <pubDate>Wed, 16 Dec 2026 15:19:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>错了， 这种乱七八糟信号不经过modeling是没有任何物理和因果意义的，gemini这种strea</title>
+      <link>https://x.com/lidangzzz/status/2133194730049864170</link>
+      <description>&lt;p&gt;错了，&lt;br/&gt;&lt;br/&gt;这种乱七八糟信号不经过modeling是没有任何物理和因果意义的，gemini这种streaming塞进去Live API，解决这种问题，只能是garbage in garbage out是错误的，也压根不是可解释的路线，&lt;br/&gt;&lt;br/&gt;正确的方式是一层层抽象，一层层建模，一层层分析，这才是VLM Agent彻底击败VLA的正确路径。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/ikun10043/status/2133121943872393687"&gt;@ikun10043&lt;/a&gt;&lt;/p&gt;&lt;p&gt;因为学术界都是鸵鸟思维。&lt;br/&gt;一个冷知识：真正爆掉VLA具身智能的，不是昨天GPT的Skydive，反而是已经开放两星期的Gemini 4流式调用api。这是真正意义上能把各种力、力矩、传感器数据进行输入输出、完全实现机器人控制。&lt;br/&gt;可惜学术界因为沉没成本，还在当鸵鸟坚持VLA。直到Skydive出圈声量太大了，才认输。&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;错了，&lt;br/&gt;&lt;br/&gt;这种乱七八糟信号不经过modeling是没有任何物理和因果意义的，gemini这种streaming塞进去Live API，解决这种问题，只能是garbage in garbage out是错误的，也压根不是可解释的路线，&lt;br/&gt;&lt;br/&gt;正确的方式是一层层抽象，一层层建模，一层层分析，这才是VLM Agent彻底击败VLA的正确路径。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/ikun10043/status/2133121943872393687"&gt;@ikun10043&lt;/a&gt;&lt;/p&gt;&lt;p&gt;因为学术界都是鸵鸟思维。&lt;br/&gt;一个冷知识：真正爆掉VLA具身智能的，不是昨天GPT的Skydive，反而是已经开放两星期的Gemini 4流式调用api。这是真正意义上能把各种力、力矩、传感器数据进行输入输出、完全实现机器人控制。&lt;br/&gt;可惜学术界因为沉没成本，还在当鸵鸟坚持VLA。直到Skydive出圈声量太大了，才认输。&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2133194730049864170</guid>
+      <pubDate>Wed, 16 Dec 2026 13:37:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>坏了，已经有了</title>
+      <link>https://x.com/lidangzzz/status/2133092275118821668</link>
+      <description>&lt;p&gt;坏了，已经有了&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZpEHGlXwAAUDeo.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;坏了，已经有了&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZpEHGlXwAAUDeo.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2133092275118821668</guid>
+      <pubDate>Wed, 16 Dec 2026 06:50:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>24小时过去了，目前还没有人用claude code或者codex胡乱糊一堆狗屁逻辑直接开源一个op</title>
+      <link>https://x.com/lidangzzz/status/2133091344159785409</link>
+      <description>&lt;p&gt;24小时过去了，目前还没有人用claude code或者codex胡乱糊一堆狗屁逻辑直接开源一个open skydive出来。&lt;br/&gt;&lt;br/&gt;地球变天了。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;24小时过去了，目前还没有人用claude code或者codex胡乱糊一堆狗屁逻辑直接开源一个open skydive出来。&lt;br/&gt;&lt;br/&gt;地球变天了。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2133091344159785409</guid>
+      <pubDate>Wed, 16 Dec 2026 06:46:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>他妈的，我终于发现了robot use benchmark最好的商业变现模式了</title>
+      <link>https://x.com/lidangzzz/status/2133075829878108253</link>
+      <description>&lt;p&gt;他妈的，我终于发现了robot use benchmark最好的商业变现模式了&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/lidangzzz/status/2133049446367732178"&gt;@lidangzzz&lt;/a&gt;&lt;/p&gt;&lt;p&gt;能不能考虑做个标准化实体robot use benchmark，&lt;br/&gt;&lt;br/&gt;包括苹果pick and place 100次，26个字母游戏排序，PC内存CPU硬盘显卡在主板插拔，100件衣服裤子叠起来，计算器输入20个数字加法，一罐子维生素片一粒粒装进去，&lt;br/&gt;&lt;br/&gt;找50个任务，组成一个玩具大套装，2000刀一套，给全世界公司和大学推销？&lt;br/&gt;&lt;br/&gt;这样就像相机评测标准色卡一样，设计一套有工业化标准的实体benchmark，告诉他们“你们不要在simulation里面再打了，都买一套设备，现场把这些任务一个个完成，录成视频给我看”。&lt;br/&gt;&lt;br/&gt;教学版2000刀一套，商业版2万刀一套，买回家去直接拆开，里面是一包一包的玩具套装，直接让他们拿标准化的benchmark产品现场比划，&lt;br/&gt;&lt;br/&gt;然后做个leaderboard，要求约个时间，直接全程一道趟完成，按照所有tasks的成功数量计算分数，&lt;br/&gt;&lt;br/&gt;benchmark官方找个人一直全程监考，直接开视频会议，就跟考托福和GRE、SAT一样，雇个深职院的大学生在镜头前面，从头到尾一直盯着，最终考试成功，直接给你上传数据到leaderboard上面。&lt;br/&gt;&lt;br/&gt; @xdotli @wenhaocha1 @ktwu01&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;他妈的，我终于发现了robot use benchmark最好的商业变现模式了&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/lidangzzz/status/2133049446367732178"&gt;@lidangzzz&lt;/a&gt;&lt;/p&gt;&lt;p&gt;能不能考虑做个标准化实体robot use benchmark，&lt;br/&gt;&lt;br/&gt;包括苹果pick and place 100次，26个字母游戏排序，PC内存CPU硬盘显卡在主板插拔，100件衣服裤子叠起来，计算器输入20个数字加法，一罐子维生素片一粒粒装进去，&lt;br/&gt;&lt;br/&gt;找50个任务，组成一个玩具大套装，2000刀一套，给全世界公司和大学推销？&lt;br/&gt;&lt;br/&gt;这样就像相机评测标准色卡一样，设计一套有工业化标准的实体benchmark，告诉他们“你们不要在simulation里面再打了，都买一套设备，现场把这些任务一个个完成，录成视频给我看”。&lt;br/&gt;&lt;br/&gt;教学版2000刀一套，商业版2万刀一套，买回家去直接拆开，里面是一包一包的玩具套装，直接让他们拿标准化的benchmark产品现场比划，&lt;br/&gt;&lt;br/&gt;然后做个leaderboard，要求约个时间，直接全程一道趟完成，按照所有tasks的成功数量计算分数，&lt;br/&gt;&lt;br/&gt;benchmark官方找个人一直全程监考，直接开视频会议，就跟考托福和GRE、SAT一样，雇个深职院的大学生在镜头前面，从头到尾一直盯着，最终考试成功，直接给你上传数据到leaderboard上面。&lt;br/&gt;&lt;br/&gt; @xdotli @wenhaocha1 @ktwu01&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2133075829878108253</guid>
+      <pubDate>Wed, 16 Dec 2026 05:44:43 +0000</pubDate>
+    </item>
     <item>
       <title>因为这些地方出了问题直接往死里重罚，所有小农户早就不干了，或者把地和农场全卖了。</title>
       <link>https://x.com/lidangzzz/status/2133057588216688878</link>
@@ -854,46 +918,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HFuI0DkXIAEdkoX.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/lidangzzz/status/2131202437352407292</guid>
       <pubDate>Fri, 11 Dec 2026 01:40:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>党哥要告诉你们的是，普通一本、普通二本、民办三本、大专里面，95%的人都不学习， 而</title>
-      <link>https://x.com/lidangzzz/status/2131202086603808933</link>
-      <description>&lt;p&gt;党哥要告诉你们的是，普通一本、普通二本、民办三本、大专里面，95%的人都不学习，&lt;br/&gt;&lt;br/&gt;而只要你周围的人都不学习，你自己一定也不学习，跟着一起打游戏、不上课、抄作业、混考试，读个垃圾专业，什么也没学到，这是90%以上中国大学生的真实写照。&lt;br/&gt;&lt;br/&gt;党哥反复告诉你们，去深职院、广轻工、天津中德这种， 就是告诉你们，小学初中高中都不学习，大学哪怕读个专科，也要踏踏实实选个电气、电子、电类专业，踏踏实实学个手艺。&lt;br/&gt;&lt;br/&gt;大学是你进入社会前最后一步，18~22岁是很多人这辈子最后能学知识、学技术、学手艺的年龄和状态了。&lt;br/&gt;&lt;br/&gt;绝大多数人进入27岁以后，就已经几乎没有任何系统性学习和训练的能力了，大脑记忆力、学习能力、思考能力、接受能力都开始大幅下降，根本转不了行。&lt;br/&gt;&lt;br/&gt;看看你们家长辈就知道了，三四十岁的人，基本上处于油盐不进的状态，整个人跟个大傻逼一样，行尸走肉存活在自己行业和岗位上，几乎没有任何转行和试错的可能性，哪怕创业也只是弱智脑瘫傻逼都能干的奶茶、咖啡、烘焙三件套，让他们学炒个鱼香肉丝，他们都死活学不会。&lt;br/&gt;&lt;br/&gt;小学初中高中不学习，不是你的错，不是学习的错，可能是老师的错，可能是你所在家庭和环境的错，&lt;br/&gt;&lt;br/&gt;到了大学阶段，首先要挑选好的学校，深职院、深信院、广轻工、天津中德、江浙沪公立头部大专，一定强于99%的二本三本，进去之后才能认真学技术，踏踏实实吃几年苦，系统性地学两三年专业课，才能有一个工程行业和技术的起点。&lt;br/&gt;&lt;br/&gt;如果为了本科的名声，300分选一个垃圾三本，进去之后继续混四年日子，刷抖音打游戏浪费四年光阴，完全是对自己人生和青春的巨大浪费，也是浪费了你最后一次学习的机会。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;党哥要告诉你们的是，普通一本、普通二本、民办三本、大专里面，95%的人都不学习，&lt;br/&gt;&lt;br/&gt;而只要你周围的人都不学习，你自己一定也不学习，跟着一起打游戏、不上课、抄作业、混考试，读个垃圾专业，什么也没学到，这是90%以上中国大学生的真实写照。&lt;br/&gt;&lt;br/&gt;党哥反复告诉你们，去深职院、广轻工、天津中德这种， 就是告诉你们，小学初中高中都不学习，大学哪怕读个专科，也要踏踏实实选个电气、电子、电类专业，踏踏实实学个手艺。&lt;br/&gt;&lt;br/&gt;大学是你进入社会前最后一步，18~22岁是很多人这辈子最后能学知识、学技术、学手艺的年龄和状态了。&lt;br/&gt;&lt;br/&gt;绝大多数人进入27岁以后，就已经几乎没有任何系统性学习和训练的能力了，大脑记忆力、学习能力、思考能力、接受能力都开始大幅下降，根本转不了行。&lt;br/&gt;&lt;br/&gt;看看你们家长辈就知道了，三四十岁的人，基本上处于油盐不进的状态，整个人跟个大傻逼一样，行尸走肉存活在自己行业和岗位上，几乎没有任何转行和试错的可能性，哪怕创业也只是弱智脑瘫傻逼都能干的奶茶、咖啡、烘焙三件套，让他们学炒个鱼香肉丝，他们都死活学不会。&lt;br/&gt;&lt;br/&gt;小学初中高中不学习，不是你的错，不是学习的错，可能是老师的错，可能是你所在家庭和环境的错，&lt;br/&gt;&lt;br/&gt;到了大学阶段，首先要挑选好的学校，深职院、深信院、广轻工、天津中德、江浙沪公立头部大专，一定强于99%的二本三本，进去之后才能认真学技术，踏踏实实吃几年苦，系统性地学两三年专业课，才能有一个工程行业和技术的起点。&lt;br/&gt;&lt;br/&gt;如果为了本科的名声，300分选一个垃圾三本，进去之后继续混四年日子，刷抖音打游戏浪费四年光阴，完全是对自己人生和青春的巨大浪费，也是浪费了你最后一次学习的机会。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2131202086603808933</guid>
-      <pubDate>Fri, 11 Dec 2026 01:39:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>RT @ShanghaoJin: 我还真帮他去找过医生，要报告他不回我了 我曾以为虽然他人品差。或许也因为我不知道</title>
-      <link>https://x.com/ShanghaoJin/status/2131200771970736346</link>
-      <description>&lt;p&gt;我还真帮他去找过医生，要报告他不回我了&lt;br/&gt;&lt;br/&gt;我曾以为虽然他人品差。或许也因为我不知道他是同性恋，说的一些话伤害了他&lt;br/&gt;&lt;br/&gt;但现在看来他完全就是个attention whore，连续3年看空终于成功一次，居然被Jacky抢走，又心生嫉妒&lt;br/&gt;&lt;br/&gt;然而，做为中国人，岂能如此嘲讽同胞；作为一个人类，怎么可以毫无恻隐之心&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZOLzWwaMAA6wLR.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZOLzWzbkAEZamu.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/YueCheng_Witch/status/2130958748034449647"&gt;@YueCheng_Witch&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@LightVivien 这个人一开始在我的推送页面出现过，说什么自己得了绝症命不久矣……我以为是真的，还留言过安慰……&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;我还真帮他去找过医生，要报告他不回我了&lt;br/&gt;&lt;br/&gt;我曾以为虽然他人品差。或许也因为我不知道他是同性恋，说的一些话伤害了他&lt;br/&gt;&lt;br/&gt;但现在看来他完全就是个attention whore，连续3年看空终于成功一次，居然被Jacky抢走，又心生嫉妒&lt;br/&gt;&lt;br/&gt;然而，做为中国人，岂能如此嘲讽同胞；作为一个人类，怎么可以毫无恻隐之心&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZOLzWwaMAA6wLR.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZOLzWzbkAEZamu.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/YueCheng_Witch/status/2130958748034449647"&gt;@YueCheng_Witch&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@LightVivien 这个人一开始在我的推送页面出现过，说什么自己得了绝症命不久矣……我以为是真的，还留言过安慰……&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/ShanghaoJin/status/2131200771970736346</guid>
-      <pubDate>Fri, 11 Dec 2026 01:33:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>deepseek的估值应该等于Anthropic的70%，因为他有可能最终吃掉远东市场的所有市场份额</title>
-      <link>https://x.com/lidangzzz/status/2131199254127677879</link>
-      <description>&lt;p&gt;deepseek的估值应该等于Anthropic的70%，因为他有可能最终吃掉远东市场的所有市场份额&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;deepseek的估值应该等于Anthropic的70%，因为他有可能最终吃掉远东市场的所有市场份额&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2131199254127677879</guid>
-      <pubDate>Fri, 11 Dec 2026 01:27:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>biotech最大的问题是维度太高，系统太复杂，数据都是几万几亿个维度坍塌到几个维度的</title>
-      <link>https://x.com/lidangzzz/status/2131170115630600482</link>
-      <description>&lt;p&gt;biotech最大的问题是维度太高，系统太复杂，数据都是几万几亿个维度坍塌到几个维度的超级稀疏采样，这种数据跑出来的模型，是完完全全的garbage，不止是瞎子摸象，而是彻彻底底的蚊子摸地球。&lt;br/&gt;&lt;br/&gt;在这个大前提下，数据造不造假已经无所谓了，想靠数据摸索系统，几乎100%不可能。&lt;br/&gt;&lt;br/&gt;这是生物天坑的本质。&lt;br/&gt;&lt;br/&gt;举个例子，非biotech从第一性原理出发，设计一款肿瘤靶向药，首先想的是给人体精确建模，各个系统器官组织精确建模，然后把药放进去，&lt;br/&gt;&lt;br/&gt;但技术上显然不能这么做，你要面临的真实工作是一堆自动化跑出来的靶点一个个试试试，然后全球几百人团队找2000个病人吃药等一年做临床，10个亿砸进去，看2000个人比其他顶级靶向药好多少，&lt;br/&gt;&lt;br/&gt;从第一性原理出发，这种试验设计粗糙得跟他妈老太太炒剩饭一样，其他行业的人根本不敢捏着鼻子做，更不敢想象，&lt;br/&gt;&lt;br/&gt;但这是这个行业最顶级药厂财阀们的唯一出路，一款药物几年周期一大堆生物博士、临床博士、药物博士在各个核心关卡靠直觉做决策，否则就什么都做不出来。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Balder13946731/status/2131055032904917233"&gt;@Balder13946731&lt;/a&gt;&lt;/p&gt;&lt;p&gt;据传闻AI难以攻破生物学的一个原因是，生物学的研究论文，假数据和cherry pick的数据实在太多了。&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;biotech最大的问题是维度太高，系统太复杂，数据都是几万几亿个维度坍塌到几个维度的超级稀疏采样，这种数据跑出来的模型，是完完全全的garbage，不止是瞎子摸象，而是彻彻底底的蚊子摸地球。&lt;br/&gt;&lt;br/&gt;在这个大前提下，数据造不造假已经无所谓了，想靠数据摸索系统，几乎100%不可能。&lt;br/&gt;&lt;br/&gt;这是生物天坑的本质。&lt;br/&gt;&lt;br/&gt;举个例子，非biotech从第一性原理出发，设计一款肿瘤靶向药，首先想的是给人体精确建模，各个系统器官组织精确建模，然后把药放进去，&lt;br/&gt;&lt;br/&gt;但技术上显然不能这么做，你要面临的真实工作是一堆自动化跑出来的靶点一个个试试试，然后全球几百人团队找2000个病人吃药等一年做临床，10个亿砸进去，看2000个人比其他顶级靶向药好多少，&lt;br/&gt;&lt;br/&gt;从第一性原理出发，这种试验设计粗糙得跟他妈老太太炒剩饭一样，其他行业的人根本不敢捏着鼻子做，更不敢想象，&lt;br/&gt;&lt;br/&gt;但这是这个行业最顶级药厂财阀们的唯一出路，一款药物几年周期一大堆生物博士、临床博士、药物博士在各个核心关卡靠直觉做决策，否则就什么都做不出来。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Balder13946731/status/2131055032904917233"&gt;@Balder13946731&lt;/a&gt;&lt;/p&gt;&lt;p&gt;据传闻AI难以攻破生物学的一个原因是，生物学的研究论文，假数据和cherry pick的数据实在太多了。&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2131170115630600482</guid>
-      <pubDate>Thu, 10 Dec 2026 23:32:05 +0000</pubDate>
     </item>
   </channel>
 </rss>
