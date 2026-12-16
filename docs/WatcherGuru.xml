@@ -6,7 +6,23 @@
     <description>Posts from x.com/WatcherGuru</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 16 Dec 2026 17:54:51 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 18:55:51 +0000</lastBuildDate>
+    <item>
+      <title>https://watcherguru.com/alert/pXoEOpF</title>
+      <link>https://x.com/WatcherGuru/status/2133274926979186800</link>
+      <description>&lt;p&gt;https://watcherguru.com/alert/pXoEOpF&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;https://watcherguru.com/alert/pXoEOpF&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/WatcherGuru/status/2133274926979186800</guid>
+      <pubDate>Wed, 16 Dec 2026 18:55:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>最新消息：🇨🇳 中国研究人员使用 OpenAI 的新 AI 模型找到了攻击保护大部分互联网安全</title>
+      <link>https://x.com/WatcherGuru/status/2133272963092758670</link>
+      <description>&lt;p&gt;最新消息：🇨🇳 中国研究人员使用 OpenAI 的新 AI 模型找到了攻击保护大部分互联网安全的椭圆曲线密码学的理论方法。&lt;/p&gt;&lt;p&gt;JUST IN: 🇨🇳 Chinese researcher uses OpenAI&amp;#x27;s new AI model to find theoretical way to attack elliptic curve cryptography that secures most of the internet.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;最新消息：🇨🇳 中国研究人员使用 OpenAI 的新 AI 模型找到了攻击保护大部分互联网安全的椭圆曲线密码学的理论方法。&lt;/p&gt;&lt;p&gt;JUST IN: 🇨🇳 Chinese researcher uses OpenAI&amp;#x27;s new AI model to find theoretical way to attack elliptic curve cryptography that secures most of the internet.&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/WatcherGuru/status/2133272963092758670</guid>
+      <pubDate>Wed, 16 Dec 2026 18:48:03 +0000</pubDate>
+    </item>
     <item>
       <title>https://watcherguru.com/alert/e0y5A88</title>
       <link>https://x.com/WatcherGuru/status/2133259574069354829</link>
@@ -890,22 +906,6 @@
       <content:encoded>&lt;p&gt;https://watcherguru.com/alert/XAwckLR&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/WatcherGuru/status/2131911823670882422</guid>
       <pubDate>Sun, 13 Dec 2026 00:39:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>刚刚：🇺🇸 特朗普总统命令美国政府使用人工智能来防御网络攻击。</title>
-      <link>https://x.com/WatcherGuru/status/2131910849816342916</link>
-      <description>&lt;p&gt;刚刚：🇺🇸 特朗普总统命令美国政府使用人工智能来防御网络攻击。&lt;/p&gt;&lt;p&gt;JUST IN: 🇺🇸 President Trump orders US government to use AI to defend against cyberattacks.&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;刚刚：🇺🇸 特朗普总统命令美国政府使用人工智能来防御网络攻击。&lt;/p&gt;&lt;p&gt;JUST IN: 🇺🇸 President Trump orders US government to use AI to defend against cyberattacks.&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/WatcherGuru/status/2131910849816342916</guid>
-      <pubDate>Sun, 13 Dec 2026 00:35:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>https://watcherguru.com/alert/sOA7Toj</title>
-      <link>https://x.com/WatcherGuru/status/2131799872508514770</link>
-      <description>&lt;p&gt;https://watcherguru.com/alert/sOA7Toj&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;https://watcherguru.com/alert/sOA7Toj&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/WatcherGuru/status/2131799872508514770</guid>
-      <pubDate>Sat, 12 Dec 2026 17:14:31 +0000</pubDate>
     </item>
   </channel>
 </rss>
