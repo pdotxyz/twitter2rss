@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 15 Dec 2026 15:30:32 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:40:00 +0000</lastBuildDate>
+    <item>
+      <title>这个 Pi 扩展专门翻看你本地存下来的 Pi 历史会话，找出 Agent 以前顺手装过的全局工</title>
+      <link>https://x.com/geekbb/status/2132999145892057336</link>
+      <description>&lt;p&gt;这个 Pi 扩展专门翻看你本地存下来的 Pi 历史会话，找出 Agent 以前顺手装过的全局工具。&lt;br/&gt;&lt;br/&gt;能认出 npm、pip、pipx、uv、Cargo、Homebrew、Go、Docker、Playwright、apt 和 curl/wget 管道脚本这 12 种安装方式，敲 /leftovers 打开终端面板后，你可以一条条核对包路径、原命令和卸载命令，再点跳过、保留或卸载。&lt;br/&gt;&lt;br/&gt;https://github.com/bishalr0y/pi-leftovers&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/tweet_video_thumb/HZnhjnebcAAFRd5.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;这个 Pi 扩展专门翻看你本地存下来的 Pi 历史会话，找出 Agent 以前顺手装过的全局工具。&lt;br/&gt;&lt;br/&gt;能认出 npm、pip、pipx、uv、Cargo、Homebrew、Go、Docker、Playwright、apt 和 curl/wget 管道脚本这 12 种安装方式，敲 /leftovers 打开终端面板后，你可以一条条核对包路径、原命令和卸载命令，再点跳过、保留或卸载。&lt;br/&gt;&lt;br/&gt;https://github.com/bishalr0y/pi-leftovers&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/tweet_video_thumb/HZnhjnebcAAFRd5.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2132999145892057336</guid>
+      <pubDate>Wed, 16 Dec 2026 00:40:00 +0000</pubDate>
+    </item>
     <item>
       <title>Media post</title>
       <link>https://x.com/geekbb/status/2132860867696054571</link>

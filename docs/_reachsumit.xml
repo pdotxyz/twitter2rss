@@ -6,7 +6,103 @@
     <description>Posts from x.com/_reachsumit</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 14 Dec 2026 07:04:38 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:53:46 +0000</lastBuildDate>
+    <item>
+      <title>Valen-Decision-1.5 技术报告 发布五个开放决策模型 (0.8B–27B)，一次性返回文本、图</title>
+      <link>https://x.com/_reachsumit/status/2133002609506337092</link>
+      <description>&lt;p&gt;Valen-Decision-1.5 技术报告&lt;br/&gt;&lt;br/&gt;发布五个开放决策模型 (0.8B–27B)，一次性返回文本、图像和视频上的选择、谓词和视觉基础的概率。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.19976&lt;br/&gt;👨🏽‍💻 https://github.com/Valen-Team/Valen&lt;br/&gt;🤗 https://huggingface.co/Valen-Team&lt;/p&gt;&lt;p&gt;Valen-Decision-1.5 Technical Report&lt;br/&gt;&lt;br/&gt;Releases five open decision models (0.8B–27B) that return probabilities for choices, predicates, and visual grounding over text, images, and video in one pass.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.19976&lt;br/&gt;👨🏽‍💻 https://github.com/Valen-Team/Valen&lt;br/&gt;🤗 https://huggingface.co/Valen-Team&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Valen-Decision-1.5 技术报告&lt;br/&gt;&lt;br/&gt;发布五个开放决策模型 (0.8B–27B)，一次性返回文本、图像和视频上的选择、谓词和视觉基础的概率。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.19976&lt;br/&gt;👨🏽‍💻 https://github.com/Valen-Team/Valen&lt;br/&gt;🤗 https://huggingface.co/Valen-Team&lt;/p&gt;&lt;p&gt;Valen-Decision-1.5 Technical Report&lt;br/&gt;&lt;br/&gt;Releases five open decision models (0.8B–27B) that return probabilities for choices, predicates, and visual grounding over text, images, and video in one pass.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.19976&lt;br/&gt;👨🏽‍💻 https://github.com/Valen-Team/Valen&lt;br/&gt;🤗 https://huggingface.co/Valen-Team&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2133002609506337092</guid>
+      <pubDate>Wed, 16 Dec 2026 00:53:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>InnovatorVL-v2：用于科学发现和工业的多模态大语言模型 引入具有数据管理和视觉校准 </title>
+      <link>https://x.com/_reachsumit/status/2133002470213517579</link>
+      <description>&lt;p&gt;InnovatorVL-v2：用于科学发现和工业的多模态大语言模型&lt;br/&gt;&lt;br/&gt;引入具有数据管理和视觉校准 RL 的 9B 多模态模型。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.21257&lt;br/&gt;👨🏽‍💻 https://github.com/turturturtur/InnovatorVL-v2-eval-harness&lt;br/&gt;🤗 https://huggingface.co/InnovatorLab/InnovatorVL-v2&lt;/p&gt;&lt;p&gt;InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry&lt;br/&gt;&lt;br/&gt;Introduces a 9B multimodal model with data curation and visual-calibrated RL.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.21257&lt;br/&gt;👨🏽‍💻 https://github.com/turturturturtur/InnovatorVL-v2-eval-harness&lt;br/&gt;🤗 https://huggingface.co/InnovatorLab/InnovatorVL-v2&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;InnovatorVL-v2：用于科学发现和工业的多模态大语言模型&lt;br/&gt;&lt;br/&gt;引入具有数据管理和视觉校准 RL 的 9B 多模态模型。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.21257&lt;br/&gt;👨🏽‍💻 https://github.com/turturturtur/InnovatorVL-v2-eval-harness&lt;br/&gt;🤗 https://huggingface.co/InnovatorLab/InnovatorVL-v2&lt;/p&gt;&lt;p&gt;InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry&lt;br/&gt;&lt;br/&gt;Introduces a 9B multimodal model with data curation and visual-calibrated RL.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.21257&lt;br/&gt;👨🏽‍💻 https://github.com/turturturturtur/InnovatorVL-v2-eval-harness&lt;br/&gt;🤗 https://huggingface.co/InnovatorLab/InnovatorVL-v2&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2133002470213517579</guid>
+      <pubDate>Wed, 16 Dec 2026 00:53:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>重新思考具有本地索引的数据库中的向量搜索 @LeonardoKuffo 等人。在 DuckDB 中提出每</title>
+      <link>https://x.com/_reachsumit/status/2133002309957562486</link>
+      <description>&lt;p&gt;重新思考具有本地索引的数据库中的向量搜索&lt;br/&gt;&lt;br/&gt;@LeonardoKuffo 等人。在 DuckDB 中提出每行组本地向量索引，以实现并行摄取、漂移弹性和过滤搜索。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.21906&lt;br/&gt;👨🏽‍💻 https://github.com/cwida/DuckIR&lt;/p&gt;&lt;p&gt;Rethinking Vector Search in Databases with Local Indexes&lt;br/&gt;&lt;br/&gt;@LeonardoKuffo et al. propose per-row-group local vector indexes in DuckDB that enable parallel ingestion, drift resilience, and filtered search.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.21906&lt;br/&gt;👨🏽‍💻 https://github.com/cwida/DuckIR&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;重新思考具有本地索引的数据库中的向量搜索&lt;br/&gt;&lt;br/&gt;@LeonardoKuffo 等人。在 DuckDB 中提出每行组本地向量索引，以实现并行摄取、漂移弹性和过滤搜索。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.21906&lt;br/&gt;👨🏽‍💻 https://github.com/cwida/DuckIR&lt;/p&gt;&lt;p&gt;Rethinking Vector Search in Databases with Local Indexes&lt;br/&gt;&lt;br/&gt;@LeonardoKuffo et al. propose per-row-group local vector indexes in DuckDB that enable parallel ingestion, drift resilience, and filtered search.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.21906&lt;br/&gt;👨🏽‍💻 https://github.com/cwida/DuckIR&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2133002309957562486</guid>
+      <pubDate>Wed, 16 Dec 2026 00:52:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>继续击败默认值吗？对推荐系统的可重复性和进展的令人担忧的分析的更新 重现 KDD '24 </title>
+      <link>https://x.com/_reachsumit/status/2133002158677401674</link>
+      <description>&lt;p&gt;继续击败默认值吗？对推荐系统的可重复性和进展的令人担忧的分析的更新&lt;br/&gt;&lt;br/&gt;重现 KDD &amp;#x27;24 的推荐论文并发现只有一种模型可靠地优于正确调整的基线&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.20728&lt;br/&gt;👨🏽‍💻 https://anonymous.4open.science/r/repro-kdd-24/&lt;/p&gt;&lt;p&gt;Keep Defeating Defaults? An Update to a Worrying Analysis of Reproducibility and Progress in Recommender Systems&lt;br/&gt;&lt;br/&gt;Reproduces recommender papers from KDD &amp;#x27;24 &amp;amp; finds only one model reliably outperforms properly tuned baselines&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.20728&lt;br/&gt;👨🏽‍💻 https://anonymous.4open.science/r/repro-kdd-24/&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;继续击败默认值吗？对推荐系统的可重复性和进展的令人担忧的分析的更新&lt;br/&gt;&lt;br/&gt;重现 KDD &amp;#x27;24 的推荐论文并发现只有一种模型可靠地优于正确调整的基线&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.20728&lt;br/&gt;👨🏽‍💻 https://anonymous.4open.science/r/repro-kdd-24/&lt;/p&gt;&lt;p&gt;Keep Defeating Defaults? An Update to a Worrying Analysis of Reproducibility and Progress in Recommender Systems&lt;br/&gt;&lt;br/&gt;Reproduces recommender papers from KDD &amp;#x27;24 &amp;amp; finds only one model reliably outperforms properly tuned baselines&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.20728&lt;br/&gt;👨🏽‍💻 https://anonymous.4open.science/r/repro-kdd-24/&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2133002158677401674</guid>
+      <pubDate>Wed, 16 Dec 2026 00:51:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>通过目录保留查询适应进行高效的精确产品杂货检索 Instacart 提出了一种用于杂货图像</title>
+      <link>https://x.com/_reachsumit/status/2133001640009682996</link>
+      <description>&lt;p&gt;通过目录保留查询适应进行高效的精确产品杂货检索&lt;br/&gt;&lt;br/&gt;Instacart 提出了一种用于杂货图像检索的查询端适应方法，该方法保留现有的目录嵌入，避免完全索引重新计算。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.20326&lt;/p&gt;&lt;p&gt;Efficient Exact-Product Grocery Retrieval with Catalog-Preserving Query Adaptation&lt;br/&gt;&lt;br/&gt;Instacart proposes a query-side adaptation method for grocery image retrieval that preserves existing catalog embeddings, avoiding full index recomputation.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.20326&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;通过目录保留查询适应进行高效的精确产品杂货检索&lt;br/&gt;&lt;br/&gt;Instacart 提出了一种用于杂货图像检索的查询端适应方法，该方法保留现有的目录嵌入，避免完全索引重新计算。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.20326&lt;/p&gt;&lt;p&gt;Efficient Exact-Product Grocery Retrieval with Catalog-Preserving Query Adaptation&lt;br/&gt;&lt;br/&gt;Instacart proposes a query-side adaptation method for grocery image retrieval that preserves existing catalog embeddings, avoiding full index recomputation.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.20326&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2133001640009682996</guid>
+      <pubDate>Wed, 16 Dec 2026 00:49:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>检索最优并非知识最优：通过置信度塑造解开代理搜索 提出通过置信型强化学习将检索规</title>
+      <link>https://x.com/_reachsumit/status/2133001456982913389</link>
+      <description>&lt;p&gt;检索最优并非知识最优：通过置信度塑造解开代理搜索&lt;br/&gt;&lt;br/&gt;提出通过置信型强化学习将检索规划与代理 RAG 中的知识推理分开。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.20834&lt;br/&gt;👨🏽‍💻 https://github.com/zuochao912/Disc&lt;/p&gt;&lt;p&gt;Retrieval-Optimal is not Knowledge-Optimal: Disentangled Agentic Search with Confidence Shaping&lt;br/&gt;&lt;br/&gt;Proposes disentangling retrieval planning from knowledge reasoning in agentic RAG with confidence-shaped reinforcement learning.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.20834&lt;br/&gt;👨🏽‍💻 https://github.com/zuochao912/Disc&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;检索最优并非知识最优：通过置信度塑造解开代理搜索&lt;br/&gt;&lt;br/&gt;提出通过置信型强化学习将检索规划与代理 RAG 中的知识推理分开。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.20834&lt;br/&gt;👨🏽‍💻 https://github.com/zuochao912/Disc&lt;/p&gt;&lt;p&gt;Retrieval-Optimal is not Knowledge-Optimal: Disentangled Agentic Search with Confidence Shaping&lt;br/&gt;&lt;br/&gt;Proposes disentangling retrieval planning from knowledge reasoning in agentic RAG with confidence-shaped reinforcement learning.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.20834&lt;br/&gt;👨🏽‍💻 https://github.com/zuochao912/Disc&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2133001456982913389</guid>
+      <pubDate>Wed, 16 Dec 2026 00:49:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>图的回归：用于生产搜索和推荐的经济高效的大k ANNS 为大 k ANNS 引入基于磁盘的图索</title>
+      <link>https://x.com/_reachsumit/status/2133001306227060849</link>
+      <description>&lt;p&gt;图的回归：用于生产搜索和推荐的经济高效的大k ANNS&lt;br/&gt;&lt;br/&gt;为大 k ANNS 引入基于磁盘的图索引，该索引将全精度向量保留在 DRAM 中，并在 SSD 上仅存储邻近填充邻接列表。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.21696&lt;/p&gt;&lt;p&gt;Return of the Graph: Cost-Effective Large-k ANNS for Production Search and Recommendation&lt;br/&gt;&lt;br/&gt;Introduces a disk-based graph index for large-k ANNS that keeps full-precision vectors in DRAM and stores only proximity-packed adjacency lists on SSD.&lt;br/&gt;&lt;br/&gt;📝  https://arxiv.org/abs/2612.21696&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;图的回归：用于生产搜索和推荐的经济高效的大k ANNS&lt;br/&gt;&lt;br/&gt;为大 k ANNS 引入基于磁盘的图索引，该索引将全精度向量保留在 DRAM 中，并在 SSD 上仅存储邻近填充邻接列表。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.21696&lt;/p&gt;&lt;p&gt;Return of the Graph: Cost-Effective Large-k ANNS for Production Search and Recommendation&lt;br/&gt;&lt;br/&gt;Introduces a disk-based graph index for large-k ANNS that keeps full-precision vectors in DRAM and stores only proximity-packed adjacency lists on SSD.&lt;br/&gt;&lt;br/&gt;📝  https://arxiv.org/abs/2612.21696&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2133001306227060849</guid>
+      <pubDate>Wed, 16 Dec 2026 00:48:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>类似但未断言：RELEVER，关系证据检索的基准 引入了基准测试，测试检索器是否找到明确</title>
+      <link>https://x.com/_reachsumit/status/2133001108297773219</link>
+      <description>&lt;p&gt;类似但未断言：RELEVER，关系证据检索的基准&lt;br/&gt;&lt;br/&gt;引入了基准测试，测试检索器是否找到明确断言实体之间特定关系的段落。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.19826&lt;br/&gt;👨🏽‍💻 https://github.com/airbagdeer/Relever&lt;/p&gt;&lt;p&gt;Similar but Not Asserted: RELEVER, a Benchmark for Relation Evidence Retrieval&lt;br/&gt;&lt;br/&gt;Introduces a benchmark testing whether retrievers find passages that explicitly assert a specific relation between entities.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.19826&lt;br/&gt;👨🏽‍💻 https://github.com/airbagdeer/Relever&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;类似但未断言：RELEVER，关系证据检索的基准&lt;br/&gt;&lt;br/&gt;引入了基准测试，测试检索器是否找到明确断言实体之间特定关系的段落。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.19826&lt;br/&gt;👨🏽‍💻 https://github.com/airbagdeer/Relever&lt;/p&gt;&lt;p&gt;Similar but Not Asserted: RELEVER, a Benchmark for Relation Evidence Retrieval&lt;br/&gt;&lt;br/&gt;Introduces a benchmark testing whether retrievers find passages that explicitly assert a specific relation between entities.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.19826&lt;br/&gt;👨🏽‍💻 https://github.com/airbagdeer/Relever&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2133001108297773219</guid>
+      <pubDate>Wed, 16 Dec 2026 00:47:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>增强生成推荐中的转换模式记忆和泛化 提出一种结合语义兴趣提取和协作检索的方法来改</title>
+      <link>https://x.com/_reachsumit/status/2133000926546030758</link>
+      <description>&lt;p&gt;增强生成推荐中的转换模式记忆和泛化&lt;br/&gt;&lt;br/&gt;提出一种结合语义兴趣提取和协作检索的方法来改进生成推荐。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.21865&lt;br/&gt;👨🏽‍💻 https://anonymous.4open.science/r/AllRec_TMGRec-8C06&lt;/p&gt;&lt;p&gt;Enhancing Transition Pattern Memorization and Generalization in Generative Recommendation&lt;br/&gt;&lt;br/&gt;Proposes a method combining semantic interest extraction and collaborative retrieval to improve generative recommendation.&lt;br/&gt;&lt;br/&gt;📝  https://arxiv.org/abs/2612.21865&lt;br/&gt;👨🏽‍💻  https://anonymous.4open.science/r/AllRec_TMGRec-8C06&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;增强生成推荐中的转换模式记忆和泛化&lt;br/&gt;&lt;br/&gt;提出一种结合语义兴趣提取和协作检索的方法来改进生成推荐。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.21865&lt;br/&gt;👨🏽‍💻 https://anonymous.4open.science/r/AllRec_TMGRec-8C06&lt;/p&gt;&lt;p&gt;Enhancing Transition Pattern Memorization and Generalization in Generative Recommendation&lt;br/&gt;&lt;br/&gt;Proposes a method combining semantic interest extraction and collaborative retrieval to improve generative recommendation.&lt;br/&gt;&lt;br/&gt;📝  https://arxiv.org/abs/2612.21865&lt;br/&gt;👨🏽‍💻  https://anonymous.4open.science/r/AllRec_TMGRec-8C06&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2133000926546030758</guid>
+      <pubDate>Wed, 16 Dec 2026 00:47:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>TopoSID：生成推荐中语义 ID 的拓扑成对对齐 阿里巴巴推出了一个框架，将项目间关系结</title>
+      <link>https://x.com/_reachsumit/status/2133000740105031915</link>
+      <description>&lt;p&gt;TopoSID：生成推荐中语义 ID 的拓扑成对对齐&lt;br/&gt;&lt;br/&gt;阿里巴巴推出了一个框架，将项目间关系结构注入语义ID构建中以进行生成推荐。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.20909&lt;br/&gt;👨🏽‍💻 https://github.com/StupidThree/TopoSID&lt;/p&gt;&lt;p&gt;TopoSID: Topological Pairwise Alignment for Semantic ID in Generative Recommendation&lt;br/&gt;&lt;br/&gt;Alibaba introduces a framework that injects inter-item relational structure into Semantic ID construction for generative recommendation.&lt;br/&gt;&lt;br/&gt;📝  https://arxiv.org/abs/2612.20909&lt;br/&gt;👨🏽‍💻  https://github.com/StupidThree/TopoSID&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;TopoSID：生成推荐中语义 ID 的拓扑成对对齐&lt;br/&gt;&lt;br/&gt;阿里巴巴推出了一个框架，将项目间关系结构注入语义ID构建中以进行生成推荐。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.20909&lt;br/&gt;👨🏽‍💻 https://github.com/StupidThree/TopoSID&lt;/p&gt;&lt;p&gt;TopoSID: Topological Pairwise Alignment for Semantic ID in Generative Recommendation&lt;br/&gt;&lt;br/&gt;Alibaba introduces a framework that injects inter-item relational structure into Semantic ID construction for generative recommendation.&lt;br/&gt;&lt;br/&gt;📝  https://arxiv.org/abs/2612.20909&lt;br/&gt;👨🏽‍💻  https://github.com/StupidThree/TopoSID&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2133000740105031915</guid>
+      <pubDate>Wed, 16 Dec 2026 00:46:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>Lim-PO：用微调代替强化学习以进行生成推荐 表明监督微调可以以低得多的成本取代强化</title>
+      <link>https://x.com/_reachsumit/status/2133000614821114354</link>
+      <description>&lt;p&gt;Lim-PO：用微调代替强化学习以进行生成推荐&lt;br/&gt;&lt;br/&gt;表明监督微调可以以低得多的成本取代强化学习来进行生成推荐。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.19841&lt;/p&gt;&lt;p&gt;Lim-PO: Replacing Reinforcement Learning with Fine-Tuning for Generative Recommendation&lt;br/&gt;&lt;br/&gt;Shows that supervised fine-tuning can replace reinforcement learning for generative recommendation at substantially lower cost.&lt;br/&gt;&lt;br/&gt;📝  https://arxiv.org/abs/2612.19841&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Lim-PO：用微调代替强化学习以进行生成推荐&lt;br/&gt;&lt;br/&gt;表明监督微调可以以低得多的成本取代强化学习来进行生成推荐。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.19841&lt;/p&gt;&lt;p&gt;Lim-PO: Replacing Reinforcement Learning with Fine-Tuning for Generative Recommendation&lt;br/&gt;&lt;br/&gt;Shows that supervised fine-tuning can replace reinforcement learning for generative recommendation at substantially lower cost.&lt;br/&gt;&lt;br/&gt;📝  https://arxiv.org/abs/2612.19841&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2133000614821114354</guid>
+      <pubDate>Wed, 16 Dec 2026 00:45:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>BlitzRank++ 与决策模型：以更低的成本进行有效的重新排名 @Sahel_Sharify 等人。证明</title>
+      <link>https://x.com/_reachsumit/status/2133000466212765776</link>
+      <description>&lt;p&gt;BlitzRank++ 与决策模型：以更低的成本进行有效的重新排名&lt;br/&gt;&lt;br/&gt;@Sahel_Sharify 等人。证明决策模型使用具有共享上下文分级评分的增强调度，以更低的成本和延迟优于生成列表重排序。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.22833&lt;/p&gt;&lt;p&gt;BlitzRank++ with Decision Models: Effective Reranking at Lower Cost&lt;br/&gt;&lt;br/&gt;@Sahel_Sharify et al. demonstrate that decision models outperform generative listwise rerankers at lower cost and latency using enhanced scheduling with shared-context graded scoring.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.22833&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;BlitzRank++ 与决策模型：以更低的成本进行有效的重新排名&lt;br/&gt;&lt;br/&gt;@Sahel_Sharify 等人。证明决策模型使用具有共享上下文分级评分的增强调度，以更低的成本和延迟优于生成列表重排序。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.22833&lt;/p&gt;&lt;p&gt;BlitzRank++ with Decision Models: Effective Reranking at Lower Cost&lt;br/&gt;&lt;br/&gt;@Sahel_Sharify et al. demonstrate that decision models outperform generative listwise rerankers at lower cost and latency using enhanced scheduling with shared-context graded scoring.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.22833&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2133000466212765776</guid>
+      <pubDate>Wed, 16 Dec 2026 00:45:15 +0000</pubDate>
+    </item>
     <item>
       <title>兴趣点推荐研究使用正确的数据吗？ @linuswdietz 等人。表明六个广泛使用的 POI 推荐</title>
       <link>https://x.com/_reachsumit/status/2132371167646560459</link>
