@@ -6,7 +6,83 @@
     <description>Posts from x.com/gwvpsceping</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 16 Dec 2026 14:43:36 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 16:04:31 +0000</lastBuildDate>
+    <item>
+      <title>同是「三网 CN2 同线路」，先分清两种货。 很多便宜套餐写三网优化，实测是电信回程 C</title>
+      <link>https://x.com/gwvpsceping/status/2133231809064562807</link>
+      <description>&lt;p&gt;同是「三网 CN2 同线路」，先分清两种货。&lt;br/&gt;&lt;br/&gt;很多便宜套餐写三网优化，实测是电信回程 CN2 GIA、联通 9929、移动 CMIN2，并不是三网走同一条 CN2。DMIT 的 Premium / Pro 才是站内写的三网回程都走 CN2 GIA。EB 是 CMIN2，T1 是国际线路，别把 DMIT 全系都算成三网 CN2。去程也不是三网都 CN2：常见是电信 CN2 GIA，联通走 9929，移动走 CMI。&lt;br/&gt;&lt;br/&gt;如果拿来比的确实是回程三网都走 CN2 GIA 的机器，线路名字本身差不多。DMIT 贵，主要贵在带宽、硬件和配套，不是另一条回程。&lt;br/&gt;&lt;br/&gt;带宽和超量&lt;br/&gt;· DMIT 洛杉矶 Pro 入门常见 1Gbps，部分档到 10Gbps。流量用完是限速续用，不是直接停。12-15 补货帖里 http://LAX.AS3.Pro.TINY 是 $11.90/月，1核2G，1000GB @ 1Gbps，超量后 4Mbps。12-16 的帖写这款目前缺货，库存以下单页为准。&lt;br/&gt;· 站内 11-12 写过的六六云洛杉矶，同样是三网回程全部 CN2 GIA，但带宽 200–300Mbps，55元/月起，1核1G，820GB 流量。那是当时标价，现在以对方页面为准。&lt;br/&gt;&lt;br/&gt;硬件&lt;br/&gt;· 站内把 DMIT 定位成高端线路商家，硬件走 AMD EPYC。选购指南里写过 SSD 读写大约 1.1GB/s。&lt;br/&gt;· 六六云同线路那款是 EPYC 7K62，文中磁盘 I/O 约 351MB/s。&lt;br/&gt;&lt;br/&gt;配套&lt;br/&gt;· 全系支持自助换 IP。免费还是付费、要不要审核，按系列不同。洛杉矶 Pro / EB 付费更换不用审核，付费是 $5/次。&lt;br/&gt;· 支持支付宝、PayPal、信用卡。&lt;br/&gt;· 11-28 站内写过 DMIT 新购涨价约 10%–15%，已购实例续费仍按原价。&lt;br/&gt;&lt;br/&gt;站内解释 DMIT 比普通 VPS 贵，理由是 CN2 GIA 带宽成本、EPYC 硬件、1Gbps 以上带宽，以及达量后限速但不掐流量。放到同线路的平价机上，差价主要买的是更大带宽、更强磁盘和换 IP 这类配套。&lt;br/&gt;&lt;br/&gt;预算优先、200Mbps 够用：可以看同为三网回程 CN2 GIA 的平价款。要 1Gbps、超量还能继续用：再考虑 DMIT Pro。GoMami 这类被叫做 DMIT 平替的，线路是 CN2 / 9929 / CMIN2，不是三网回程都走 CN2 GIA。&lt;br/&gt;&lt;br/&gt;DMIT 涨价后的套餐整理：https://www.gwvpsceping.com/20863.html&lt;br/&gt;便宜美国 CN2 对比（含六六云三网回程 CN2 GIA）：https://www.gwvpsceping.com/20658.html&lt;br/&gt;DMIT 换 IP 规则：https://www.gwvpsceping.com/12731.html&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;同是「三网 CN2 同线路」，先分清两种货。&lt;br/&gt;&lt;br/&gt;很多便宜套餐写三网优化，实测是电信回程 CN2 GIA、联通 9929、移动 CMIN2，并不是三网走同一条 CN2。DMIT 的 Premium / Pro 才是站内写的三网回程都走 CN2 GIA。EB 是 CMIN2，T1 是国际线路，别把 DMIT 全系都算成三网 CN2。去程也不是三网都 CN2：常见是电信 CN2 GIA，联通走 9929，移动走 CMI。&lt;br/&gt;&lt;br/&gt;如果拿来比的确实是回程三网都走 CN2 GIA 的机器，线路名字本身差不多。DMIT 贵，主要贵在带宽、硬件和配套，不是另一条回程。&lt;br/&gt;&lt;br/&gt;带宽和超量&lt;br/&gt;· DMIT 洛杉矶 Pro 入门常见 1Gbps，部分档到 10Gbps。流量用完是限速续用，不是直接停。12-15 补货帖里 http://LAX.AS3.Pro.TINY 是 $11.90/月，1核2G，1000GB @ 1Gbps，超量后 4Mbps。12-16 的帖写这款目前缺货，库存以下单页为准。&lt;br/&gt;· 站内 11-12 写过的六六云洛杉矶，同样是三网回程全部 CN2 GIA，但带宽 200–300Mbps，55元/月起，1核1G，820GB 流量。那是当时标价，现在以对方页面为准。&lt;br/&gt;&lt;br/&gt;硬件&lt;br/&gt;· 站内把 DMIT 定位成高端线路商家，硬件走 AMD EPYC。选购指南里写过 SSD 读写大约 1.1GB/s。&lt;br/&gt;· 六六云同线路那款是 EPYC 7K62，文中磁盘 I/O 约 351MB/s。&lt;br/&gt;&lt;br/&gt;配套&lt;br/&gt;· 全系支持自助换 IP。免费还是付费、要不要审核，按系列不同。洛杉矶 Pro / EB 付费更换不用审核，付费是 $5/次。&lt;br/&gt;· 支持支付宝、PayPal、信用卡。&lt;br/&gt;· 11-28 站内写过 DMIT 新购涨价约 10%–15%，已购实例续费仍按原价。&lt;br/&gt;&lt;br/&gt;站内解释 DMIT 比普通 VPS 贵，理由是 CN2 GIA 带宽成本、EPYC 硬件、1Gbps 以上带宽，以及达量后限速但不掐流量。放到同线路的平价机上，差价主要买的是更大带宽、更强磁盘和换 IP 这类配套。&lt;br/&gt;&lt;br/&gt;预算优先、200Mbps 够用：可以看同为三网回程 CN2 GIA 的平价款。要 1Gbps、超量还能继续用：再考虑 DMIT Pro。GoMami 这类被叫做 DMIT 平替的，线路是 CN2 / 9929 / CMIN2，不是三网回程都走 CN2 GIA。&lt;br/&gt;&lt;br/&gt;DMIT 涨价后的套餐整理：https://www.gwvpsceping.com/20863.html&lt;br/&gt;便宜美国 CN2 对比（含六六云三网回程 CN2 GIA）：https://www.gwvpsceping.com/20658.html&lt;br/&gt;DMIT 换 IP 规则：https://www.gwvpsceping.com/12731.html&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2133231809064562807</guid>
+      <pubDate>Wed, 16 Dec 2026 16:04:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>三网cn2同线路的机器dmit有什么优势 价格比其他贵</title>
+      <link>https://x.com/gwvpsceping/status/2133231735488049380</link>
+      <description>&lt;p&gt;三网cn2同线路的机器dmit有什么优势 价格比其他贵&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZrC8_wakAA3Z9t.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;三网cn2同线路的机器dmit有什么优势 价格比其他贵&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZrC8_wakAA3Z9t.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2133231735488049380</guid>
+      <pubDate>Wed, 16 Dec 2026 16:04:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>🔥 丽萨主机 LisaHost 年付VPS优惠：美国9929、日本、香港、双ISP住宅IP，年付179.1元</title>
+      <link>https://x.com/gwvpsceping/status/2133230676665368955</link>
+      <description>&lt;p&gt;🔥 丽萨主机 LisaHost 年付VPS优惠：美国9929、日本、香港、双ISP住宅IP，年付179.1元起！&lt;br/&gt;&lt;br/&gt;丽萨主机推出多款年付特价VPS，覆盖美国、香港、日本、新加坡、台湾、韩国、越南、英国、德国等地区，包含9929精品网络、4837三网回程优化、双ISP家宽住宅IP及原生IP VPS。&lt;br/&gt;&lt;br/&gt;🎁 全场优惠码：TS-CBP205DQJE&lt;br/&gt;循环9折，续费同样适用！&lt;br/&gt;&lt;br/&gt;🇺🇸 美国VPS&lt;br/&gt;- 洛杉矶9929（非美国原生IP）：1核1G / 10GB SSD / 50Mbps / 200GB流量 / ¥179.10/年&lt;br/&gt;- 洛杉矶9929（美国原生IP）：1核1G / 10GB SSD / 50Mbps / 400GB流量 / ¥269.10/年&lt;br/&gt;- 洛杉矶4837三网优化双ISP：1核1G / 10GB NVMe / 100Mbps / 600GB流量 / ¥359.10/年&lt;br/&gt;- 纽约双ISP住宅IP：1核1G / 10GB NVMe / 100Mbps / 600GB流量 / ¥359.10/年&lt;br/&gt;- 芝加哥双ISP住宅IP：1核1G / 10GB NVMe / 100Mbps / 600GB流量 / ¥359.10/年&lt;br/&gt;- 洛杉矶9929双ISP住宅IP：1核1G / 10GB NVMe / 50Mbps / 600GB流量 / ¥449.10/年&lt;br/&gt;&lt;br/&gt;🌏 亚洲及欧洲VPS&lt;br/&gt;- 新加坡原生IP：300Mbps / 2000GB流量 / ¥419.40/年&lt;br/&gt;- 台湾原生IP：100Mbps / 2000GB流量 / ¥689.40/年&lt;br/&gt;- 日本原生IP三网优化：100Mbps / 600GB流量 / ¥449.10/年&lt;br/&gt;- 香港CMI/CU2/CN2：50Mbps / 600GB流量 / ¥509.40/年&lt;br/&gt;- 韩国双ISP家宽：50Mbps / 1000GB流量 / ¥629.10/年&lt;br/&gt;- 越南双ISP住宅IP：100Mbps / 1000GB流量 / ¥629.10/年&lt;br/&gt;- 香港iCable双ISP：100Mbps / 1000GB流量 / ¥629.10/年&lt;br/&gt;- 香港HGC双ISP：50Mbps / 600GB流量 / ¥719.10/年&lt;br/&gt;- 英国双ISP住宅IP：300Mbps / 2000GB流量 / ¥419.40/年&lt;br/&gt;- 德国9929双栈双原生IP：50Mbps / 600GB流量 / ¥449.10/年&lt;br/&gt;- 德国双ISP住宅IP：100Mbps / 1000GB流量 / ¥989.10/年&lt;br/&gt;&lt;br/&gt;🏠 美国、日本、德国住宅IP VDS&lt;br/&gt;- 洛杉矶Astound Broadband住宅IP：100Mbps / 1000GB / ¥809.10/年&lt;br/&gt;- 西雅图Atlas Networks住宅IP：100Mbps / 1000GB / ¥809.10/年&lt;br/&gt;- 北卡Spectrum/Charter住宅IP：100Mbps / 1000GB / ¥989.10/年&lt;br/&gt;- 日本ISP静态住宅IP：100Mbps / 1000GB / ¥809.10/年&lt;br/&gt;- 日本IIJ双ISP住宅IP：100Mbps / 1000GB / ¥899.10/年&lt;br/&gt;- 德国双ISP住宅IP：100Mbps / 1000GB / ¥989.10/年&lt;br/&gt;&lt;br/&gt;📌 统一基础配置： 普通VPS套餐均为1核CPU、1GB内存、1个IPv4，KVM架构，支持自动开通。&lt;br/&gt;&lt;br/&gt;⚠️ 注意：&lt;br/&gt;- 最低价格为美国洛杉矶9929非原生IP套餐，优惠后¥179.10/年。&lt;br/&gt;- 普通套餐支持48小时内不满意退款。&lt;br/&gt;- 特殊住宅IP VDS仅支持退还网站余额，购买前请留意退款规则。&lt;br/&gt;&lt;br/&gt;🎁 优惠码：TS-CBP205DQJE（循环9折，续费同样适用）&lt;br/&gt;&lt;br/&gt;👉 套餐购买：https://lisahost.com/aff.php?aff=225&amp;amp;gid=29&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZqkHOpbkAEflIQ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;🔥 丽萨主机 LisaHost 年付VPS优惠：美国9929、日本、香港、双ISP住宅IP，年付179.1元起！&lt;br/&gt;&lt;br/&gt;丽萨主机推出多款年付特价VPS，覆盖美国、香港、日本、新加坡、台湾、韩国、越南、英国、德国等地区，包含9929精品网络、4837三网回程优化、双ISP家宽住宅IP及原生IP VPS。&lt;br/&gt;&lt;br/&gt;🎁 全场优惠码：TS-CBP205DQJE&lt;br/&gt;循环9折，续费同样适用！&lt;br/&gt;&lt;br/&gt;🇺🇸 美国VPS&lt;br/&gt;- 洛杉矶9929（非美国原生IP）：1核1G / 10GB SSD / 50Mbps / 200GB流量 / ¥179.10/年&lt;br/&gt;- 洛杉矶9929（美国原生IP）：1核1G / 10GB SSD / 50Mbps / 400GB流量 / ¥269.10/年&lt;br/&gt;- 洛杉矶4837三网优化双ISP：1核1G / 10GB NVMe / 100Mbps / 600GB流量 / ¥359.10/年&lt;br/&gt;- 纽约双ISP住宅IP：1核1G / 10GB NVMe / 100Mbps / 600GB流量 / ¥359.10/年&lt;br/&gt;- 芝加哥双ISP住宅IP：1核1G / 10GB NVMe / 100Mbps / 600GB流量 / ¥359.10/年&lt;br/&gt;- 洛杉矶9929双ISP住宅IP：1核1G / 10GB NVMe / 50Mbps / 600GB流量 / ¥449.10/年&lt;br/&gt;&lt;br/&gt;🌏 亚洲及欧洲VPS&lt;br/&gt;- 新加坡原生IP：300Mbps / 2000GB流量 / ¥419.40/年&lt;br/&gt;- 台湾原生IP：100Mbps / 2000GB流量 / ¥689.40/年&lt;br/&gt;- 日本原生IP三网优化：100Mbps / 600GB流量 / ¥449.10/年&lt;br/&gt;- 香港CMI/CU2/CN2：50Mbps / 600GB流量 / ¥509.40/年&lt;br/&gt;- 韩国双ISP家宽：50Mbps / 1000GB流量 / ¥629.10/年&lt;br/&gt;- 越南双ISP住宅IP：100Mbps / 1000GB流量 / ¥629.10/年&lt;br/&gt;- 香港iCable双ISP：100Mbps / 1000GB流量 / ¥629.10/年&lt;br/&gt;- 香港HGC双ISP：50Mbps / 600GB流量 / ¥719.10/年&lt;br/&gt;- 英国双ISP住宅IP：300Mbps / 2000GB流量 / ¥419.40/年&lt;br/&gt;- 德国9929双栈双原生IP：50Mbps / 600GB流量 / ¥449.10/年&lt;br/&gt;- 德国双ISP住宅IP：100Mbps / 1000GB流量 / ¥989.10/年&lt;br/&gt;&lt;br/&gt;🏠 美国、日本、德国住宅IP VDS&lt;br/&gt;- 洛杉矶Astound Broadband住宅IP：100Mbps / 1000GB / ¥809.10/年&lt;br/&gt;- 西雅图Atlas Networks住宅IP：100Mbps / 1000GB / ¥809.10/年&lt;br/&gt;- 北卡Spectrum/Charter住宅IP：100Mbps / 1000GB / ¥989.10/年&lt;br/&gt;- 日本ISP静态住宅IP：100Mbps / 1000GB / ¥809.10/年&lt;br/&gt;- 日本IIJ双ISP住宅IP：100Mbps / 1000GB / ¥899.10/年&lt;br/&gt;- 德国双ISP住宅IP：100Mbps / 1000GB / ¥989.10/年&lt;br/&gt;&lt;br/&gt;📌 统一基础配置： 普通VPS套餐均为1核CPU、1GB内存、1个IPv4，KVM架构，支持自动开通。&lt;br/&gt;&lt;br/&gt;⚠️ 注意：&lt;br/&gt;- 最低价格为美国洛杉矶9929非原生IP套餐，优惠后¥179.10/年。&lt;br/&gt;- 普通套餐支持48小时内不满意退款。&lt;br/&gt;- 特殊住宅IP VDS仅支持退还网站余额，购买前请留意退款规则。&lt;br/&gt;&lt;br/&gt;🎁 优惠码：TS-CBP205DQJE（循环9折，续费同样适用）&lt;br/&gt;&lt;br/&gt;👉 套餐购买：https://lisahost.com/aff.php?aff=225&amp;amp;gid=29&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZqkHOpbkAEflIQ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2133230676665368955</guid>
+      <pubDate>Wed, 16 Dec 2026 16:00:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>亚洲三网优化、带宽要 50Mbps 以上，可以先看这 3 台。预检候选偏美国，下面按亚洲机</title>
+      <link>https://x.com/gwvpsceping/status/2133229883589526001</link>
+      <description>&lt;p&gt;亚洲三网优化、带宽要 50Mbps 以上，可以先看这 3 台。预检候选偏美国，下面按亚洲机房重新对过站内原文。&lt;br/&gt;&lt;br/&gt;1. 六六云 香港优化线路&lt;br/&gt;· 带宽：150–300Mbps。入门 1核1G / 150Mbps / 820GB 流量，月付 ¥55 起&lt;br/&gt;· 线路：站内 11-22 实测，三网回程是电信 CN2 GIA、联通 10099/4837、移动 CMIN2；国内平均延迟约 45ms&lt;br/&gt;· 注意：电信去程走 163，不是双向 CN2 GIA&lt;br/&gt;· https://www.gwvpsceping.com/20766.html&lt;br/&gt;&lt;br/&gt;2. NoslaCloud 东京&lt;br/&gt;· 带宽：小杯 500Mbps 共享，1核1G / 10GB NVMe / 500GB 流量&lt;br/&gt;· 线路：站内写电信双程 CN2、联通双程 9929、移动双程 CMIN2&lt;br/&gt;· 价格：¥699/3个月起&lt;br/&gt;· 注意：IPv4 是德国 IP 用于日本，不是日本原生；商家禁止测速、拼车、切机&lt;br/&gt;· https://www.gwvpsceping.com/20943.html&lt;br/&gt;&lt;br/&gt;3. 烟火云 香港 500Mbps&lt;br/&gt;· 全系列 500Mbps 上下行对等，入门 2核2G / 500GB 流量，38元/月起&lt;br/&gt;· 线路：去程三网从大陆直连香港，电信 CN2、联通 4837、移动 CMI；三网平均延迟约 42ms&lt;br/&gt;· 注意：这是 CN2 优化直连，不是三网双程精品；入门只有 500GB 流量&lt;br/&gt;· https://www.gwvpsceping.com/20751.html&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;亚洲三网优化、带宽要 50Mbps 以上，可以先看这 3 台。预检候选偏美国，下面按亚洲机房重新对过站内原文。&lt;br/&gt;&lt;br/&gt;1. 六六云 香港优化线路&lt;br/&gt;· 带宽：150–300Mbps。入门 1核1G / 150Mbps / 820GB 流量，月付 ¥55 起&lt;br/&gt;· 线路：站内 11-22 实测，三网回程是电信 CN2 GIA、联通 10099/4837、移动 CMIN2；国内平均延迟约 45ms&lt;br/&gt;· 注意：电信去程走 163，不是双向 CN2 GIA&lt;br/&gt;· https://www.gwvpsceping.com/20766.html&lt;br/&gt;&lt;br/&gt;2. NoslaCloud 东京&lt;br/&gt;· 带宽：小杯 500Mbps 共享，1核1G / 10GB NVMe / 500GB 流量&lt;br/&gt;· 线路：站内写电信双程 CN2、联通双程 9929、移动双程 CMIN2&lt;br/&gt;· 价格：¥699/3个月起&lt;br/&gt;· 注意：IPv4 是德国 IP 用于日本，不是日本原生；商家禁止测速、拼车、切机&lt;br/&gt;· https://www.gwvpsceping.com/20943.html&lt;br/&gt;&lt;br/&gt;3. 烟火云 香港 500Mbps&lt;br/&gt;· 全系列 500Mbps 上下行对等，入门 2核2G / 500GB 流量，38元/月起&lt;br/&gt;· 线路：去程三网从大陆直连香港，电信 CN2、联通 4837、移动 CMI；三网平均延迟约 42ms&lt;br/&gt;· 注意：这是 CN2 优化直连，不是三网双程精品；入门只有 500GB 流量&lt;br/&gt;· https://www.gwvpsceping.com/20751.html&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2133229883589526001</guid>
+      <pubDate>Wed, 16 Dec 2026 15:56:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>帮我找一个亚洲三网优化线路的vps 宽带要50mb以上</title>
+      <link>https://x.com/gwvpsceping/status/2133229816531104094</link>
+      <description>&lt;p&gt;帮我找一个亚洲三网优化线路的vps 宽带要50mb以上&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZrBNTSaEAAv2b-.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;帮我找一个亚洲三网优化线路的vps 宽带要50mb以上&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZrBNTSaEAAv2b-.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2133229816531104094</guid>
+      <pubDate>Wed, 16 Dec 2026 15:56:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>韩国住宅、还要带中国优化的话，目前对得上的主要是这两台： 1. 丽萨主机 韩国双ISP原</title>
+      <link>https://x.com/gwvpsceping/status/2133229173556822322</link>
+      <description>&lt;p&gt;韩国住宅、还要带中国优化的话，目前对得上的主要是这两台：&lt;br/&gt;&lt;br/&gt;1. 丽萨主机 韩国双ISP原生住宅&lt;br/&gt;站内写的是双ISP原生住宅静态家宽，并标注三网优化线路。&lt;br/&gt;- 入门：1核1G / 20GB NVMe / 3TB / 100Mbps，89.1元/月&lt;br/&gt;- 往上：2核2G / 40GB NVMe / 5TB / 150Mbps，169.2元/月&lt;br/&gt;站内写有循环 9 折码 TS-CBP205DQJE，是否仍有效以下单页为准。这篇是套餐整理，三网优化是页面标注，不是这篇里的回程实测。&lt;br/&gt;https://www.gwvpsceping.com/20982.html&lt;br/&gt;&lt;br/&gt;2. NCCK 韩国原生住宅（世宗电信家宽）&lt;br/&gt;便宜档不算优化：Starter $9.9/月、Standard $14.9/月，只有 1 个原生家宽 IP，不限流量、独享带宽。&lt;br/&gt;要优化得上 Pro 起，额外给 1 个 CN2 优化 IP：&lt;br/&gt;- Pro：4核4G / 60GB / 30Mbps / 2TB，$49.9/月&lt;br/&gt;- Business：4核8G / 100GB / 50Mbps / 3TB，$69.9/月&lt;br/&gt;注意：CN2 是额外加的 IP，不等于入门款默认走 CN2；Pro / Business 高速流量用完会限到 1Mbps。&lt;br/&gt;https://www.gwvpsceping.com/21094.html&lt;br/&gt;&lt;br/&gt;另外今天 X 上 HostYun 有韩国双ISP原生住宅，¥60/月起，KT / LG，但写的是韩国本地和国际访问，没写中国优化，所以没放进主推。&lt;br/&gt;https://x.com/gwvpsceping/status/2133202505169543535&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/gwvpsceping/status/2133202505169543535"&gt;@gwvpsceping&lt;/a&gt;&lt;/p&gt;&lt;p&gt;HostYun 韩国双ISP原生IP VPS：月付60元起，KT / LG 韩国本土网络，最高8GB内存！&lt;br/&gt;&lt;br/&gt;HostYun 推出韩国双ISP原生IP VPS，采用 KT、LG 韩国本土带宽，提供韩国原生双ISP住宅IP，主打韩国本地及国际网络访问。&lt;br/&gt;&lt;br/&gt;套餐配置（月付）：&lt;br/&gt;- 韩国原生1024M 套餐A：¥60/月，1核 / 1GB内存 / 10GB SSD / 500Mbps / 1000GB流量 / 1个独立双ISP原生IP，库存26台。&lt;br/&gt;- 韩国原生2048M 套餐B：¥80/月，1核 / 2GB内存 / 20GB SSD / 1000Mbps / 1500GB流量 / 1个独立双ISP原生IP，库存53台。&lt;br/&gt;- 韩国原生4096M 套餐C：¥120/月，2核 / 4GB内存 / 40GB SSD / 1000Mbps / 3000GB流量 / 1个独立双ISP原生IP，库存13台。&lt;br/&gt;- 韩国原生8192M 套餐E：¥200/月，2核 / 8GB内存 / 60GB SSD / 1000Mbps / 5000GB流量 / 1个独立双ISP原生IP，库存9台。&lt;br/&gt;&lt;br/&gt;网络及使用限制：&lt;br/&gt;- KT、LG 韩国本土带宽&lt;br/&gt;- 韩国双ISP住宅原生IP&lt;br/&gt;- 韩国国际大带宽&lt;br/&gt;- 不提供回中国优化带宽&lt;br/&gt;- 仅支持 Linux 系列系统&lt;br/&gt;&lt;br/&gt;购买链接：https://my.hostyun.com/page.aspx?c=referral&amp;amp;u=22742&lt;br/&gt;&lt;br/&gt;适合需要韩国原生双ISP住宅IP、韩国本地网络及国际大带宽的用户。库存和套餐信息以官网实时页面为准。&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZqoMndaMAARneK.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;韩国住宅、还要带中国优化的话，目前对得上的主要是这两台：&lt;br/&gt;&lt;br/&gt;1. 丽萨主机 韩国双ISP原生住宅&lt;br/&gt;站内写的是双ISP原生住宅静态家宽，并标注三网优化线路。&lt;br/&gt;- 入门：1核1G / 20GB NVMe / 3TB / 100Mbps，89.1元/月&lt;br/&gt;- 往上：2核2G / 40GB NVMe / 5TB / 150Mbps，169.2元/月&lt;br/&gt;站内写有循环 9 折码 TS-CBP205DQJE，是否仍有效以下单页为准。这篇是套餐整理，三网优化是页面标注，不是这篇里的回程实测。&lt;br/&gt;https://www.gwvpsceping.com/20982.html&lt;br/&gt;&lt;br/&gt;2. NCCK 韩国原生住宅（世宗电信家宽）&lt;br/&gt;便宜档不算优化：Starter $9.9/月、Standard $14.9/月，只有 1 个原生家宽 IP，不限流量、独享带宽。&lt;br/&gt;要优化得上 Pro 起，额外给 1 个 CN2 优化 IP：&lt;br/&gt;- Pro：4核4G / 60GB / 30Mbps / 2TB，$49.9/月&lt;br/&gt;- Business：4核8G / 100GB / 50Mbps / 3TB，$69.9/月&lt;br/&gt;注意：CN2 是额外加的 IP，不等于入门款默认走 CN2；Pro / Business 高速流量用完会限到 1Mbps。&lt;br/&gt;https://www.gwvpsceping.com/21094.html&lt;br/&gt;&lt;br/&gt;另外今天 X 上 HostYun 有韩国双ISP原生住宅，¥60/月起，KT / LG，但写的是韩国本地和国际访问，没写中国优化，所以没放进主推。&lt;br/&gt;https://x.com/gwvpsceping/status/2133202505169543535&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/gwvpsceping/status/2133202505169543535"&gt;@gwvpsceping&lt;/a&gt;&lt;/p&gt;&lt;p&gt;HostYun 韩国双ISP原生IP VPS：月付60元起，KT / LG 韩国本土网络，最高8GB内存！&lt;br/&gt;&lt;br/&gt;HostYun 推出韩国双ISP原生IP VPS，采用 KT、LG 韩国本土带宽，提供韩国原生双ISP住宅IP，主打韩国本地及国际网络访问。&lt;br/&gt;&lt;br/&gt;套餐配置（月付）：&lt;br/&gt;- 韩国原生1024M 套餐A：¥60/月，1核 / 1GB内存 / 10GB SSD / 500Mbps / 1000GB流量 / 1个独立双ISP原生IP，库存26台。&lt;br/&gt;- 韩国原生2048M 套餐B：¥80/月，1核 / 2GB内存 / 20GB SSD / 1000Mbps / 1500GB流量 / 1个独立双ISP原生IP，库存53台。&lt;br/&gt;- 韩国原生4096M 套餐C：¥120/月，2核 / 4GB内存 / 40GB SSD / 1000Mbps / 3000GB流量 / 1个独立双ISP原生IP，库存13台。&lt;br/&gt;- 韩国原生8192M 套餐E：¥200/月，2核 / 8GB内存 / 60GB SSD / 1000Mbps / 5000GB流量 / 1个独立双ISP原生IP，库存9台。&lt;br/&gt;&lt;br/&gt;网络及使用限制：&lt;br/&gt;- KT、LG 韩国本土带宽&lt;br/&gt;- 韩国双ISP住宅原生IP&lt;br/&gt;- 韩国国际大带宽&lt;br/&gt;- 不提供回中国优化带宽&lt;br/&gt;- 仅支持 Linux 系列系统&lt;br/&gt;&lt;br/&gt;购买链接：https://my.hostyun.com/page.aspx?c=referral&amp;amp;u=22742&lt;br/&gt;&lt;br/&gt;适合需要韩国原生双ISP住宅IP、韩国本地网络及国际大带宽的用户。库存和套餐信息以官网实时页面为准。&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZqoMndaMAARneK.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2133229173556822322</guid>
+      <pubDate>Wed, 16 Dec 2026 15:54:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>喵群友说：幫我找一台韓國住宅帶優化的vps</title>
+      <link>https://x.com/gwvpsceping/status/2133229146272845864</link>
+      <description>&lt;p&gt;喵群友说：幫我找一台韓國住宅帶優化的vps&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZrAlWubYAEDmgo.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;喵群友说：幫我找一台韓國住宅帶優化的vps&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZrAlWubYAEDmgo.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2133229146272845864</guid>
+      <pubDate>Wed, 16 Dec 2026 15:53:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>🎄 NovixLink 圣诞特惠 加拿大多伦多 Beanfield 双 ISP 家宽 IP VPS 圣诞活动现已开始</title>
+      <link>https://x.com/gwvpsceping/status/2133225589490487302</link>
+      <description>&lt;p&gt;🎄 NovixLink 圣诞特惠&lt;br/&gt;&lt;br/&gt;加拿大多伦多 Beanfield 双 ISP 家宽 IP VPS 圣诞活动现已开始，季付 5 折，年付 4 折，年付低至 133.29 CAD，折合每月仅需 11.11 CAD，该系列全部套餐均可参加。&lt;br/&gt;&lt;br/&gt;现有多伦多服务也可参加，在“我的产品 → 续费”中选择按官网现价的季付或年付即可。&lt;br/&gt;&lt;br/&gt;活动截止：北京时间 12 月 31 日 24:00&lt;br/&gt;&lt;br/&gt;该线路不含中国大陆网络优化，家宽产品不支持更换 IP，并适用特殊退款政策。&lt;br/&gt;&lt;br/&gt;立即购买：https://novixlink.com/aff.php?aff=16&amp;amp;gid=17&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZq9RY7bgAA6CVG.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;🎄 NovixLink 圣诞特惠&lt;br/&gt;&lt;br/&gt;加拿大多伦多 Beanfield 双 ISP 家宽 IP VPS 圣诞活动现已开始，季付 5 折，年付 4 折，年付低至 133.29 CAD，折合每月仅需 11.11 CAD，该系列全部套餐均可参加。&lt;br/&gt;&lt;br/&gt;现有多伦多服务也可参加，在“我的产品 → 续费”中选择按官网现价的季付或年付即可。&lt;br/&gt;&lt;br/&gt;活动截止：北京时间 12 月 31 日 24:00&lt;br/&gt;&lt;br/&gt;该线路不含中国大陆网络优化，家宽产品不支持更换 IP，并适用特殊退款政策。&lt;br/&gt;&lt;br/&gt;立即购买：https://novixlink.com/aff.php?aff=16&amp;amp;gid=17&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZq9RY7bgAA6CVG.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2133225589490487302</guid>
+      <pubDate>Wed, 16 Dec 2026 15:39:48 +0000</pubDate>
+    </item>
     <item>
       <title>🇯🇵 Jtti 日本轻量云服务器促销：1核1G、200Mbps独享带宽，中国优化线路，半年付低至 $</title>
       <link>https://x.com/gwvpsceping/status/2133211446976848122</link>
@@ -918,100 +994,6 @@
       <content:encoded>&lt;p&gt;https://x.com/i/article/2132815705477111808&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/gwvpsceping/status/2132816137390068049</guid>
       <pubDate>Tue, 15 Dec 2026 12:32:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>🎄 Jtti 香港CN2独立服务器圣诞限时促销！ 首月直接 5 折，$199/月，三网优化线路，限</title>
-      <link>https://x.com/gwvpsceping/status/2132810374667997450</link>
-      <description>&lt;p&gt;🎄 Jtti 香港CN2独立服务器圣诞限时促销！&lt;br/&gt;&lt;br/&gt;首月直接 5 折，$199/月，三网优化线路，限量 15 台！&lt;br/&gt;&lt;br/&gt;🔥 促销配置：&lt;br/&gt;- CPU：Intel Gold 6138&lt;br/&gt;- 内存：32GB DDR4&lt;br/&gt;- 硬盘：1TB NVMe&lt;br/&gt;- 带宽：10M CN2（不限流量）&lt;br/&gt;- IPv4：3 个&lt;br/&gt;- 促销价：$199/月（常规优惠价$288；列表价400/月）&lt;br/&gt;- 优惠码：JTTIXMAS50&lt;br/&gt;&lt;br/&gt;🚀 网络线路： CN2 GIA / AS9929 / CMIN2 三网直连，兼顾大陆与海外访问。&lt;br/&gt;&lt;br/&gt;📍 测试 IP：177.4.3.254&lt;br/&gt;&lt;br/&gt;⏰ 活动截止：2026年12月31日，仅限15台，每人限购1台。&lt;br/&gt;&lt;br/&gt;支持支付宝 / PayPal。&lt;br/&gt;&lt;br/&gt;👉 订购：https://user.jtti.cc/user/#/purchase/choose?productType=server&amp;amp;productId=1175&amp;amp;k=logovps&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZlCxLEaoAAEy33.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;🎄 Jtti 香港CN2独立服务器圣诞限时促销！&lt;br/&gt;&lt;br/&gt;首月直接 5 折，$199/月，三网优化线路，限量 15 台！&lt;br/&gt;&lt;br/&gt;🔥 促销配置：&lt;br/&gt;- CPU：Intel Gold 6138&lt;br/&gt;- 内存：32GB DDR4&lt;br/&gt;- 硬盘：1TB NVMe&lt;br/&gt;- 带宽：10M CN2（不限流量）&lt;br/&gt;- IPv4：3 个&lt;br/&gt;- 促销价：$199/月（常规优惠价$288；列表价400/月）&lt;br/&gt;- 优惠码：JTTIXMAS50&lt;br/&gt;&lt;br/&gt;🚀 网络线路： CN2 GIA / AS9929 / CMIN2 三网直连，兼顾大陆与海外访问。&lt;br/&gt;&lt;br/&gt;📍 测试 IP：177.4.3.254&lt;br/&gt;&lt;br/&gt;⏰ 活动截止：2026年12月31日，仅限15台，每人限购1台。&lt;br/&gt;&lt;br/&gt;支持支付宝 / PayPal。&lt;br/&gt;&lt;br/&gt;👉 订购：https://user.jtti.cc/user/#/purchase/choose?productType=server&amp;amp;productId=1175&amp;amp;k=logovps&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZlCxLEaoAAEy33.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2132810374667997450</guid>
-      <pubDate>Tue, 15 Dec 2026 12:09:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>🎄 UCloud Global 开发者圣诞盲盒上线！ 只需 $1，就能开一个 AI Token 盲盒，每盒必</title>
-      <link>https://x.com/gwvpsceping/status/2132791207181131865</link>
-      <description>&lt;p&gt;🎄 UCloud Global 开发者圣诞盲盒上线！&lt;br/&gt;&lt;br/&gt;只需 $1，就能开一个 AI Token 盲盒，每盒必得 10 亿 Tokens（1B），最长有效期可达 6 个月！&lt;br/&gt;&lt;br/&gt;🎁 四档随机有效期：&lt;br/&gt;- 30 分钟：快速体验&lt;br/&gt;- 1 天：一日探索&lt;br/&gt;- 3 个月：季度畅用&lt;br/&gt;- 6 个月：长效畅用&lt;br/&gt;&lt;br/&gt;支持模型：&lt;br/&gt;- DeepSeek-V4.1-Flash-1017&lt;br/&gt;- GLM-5.3&lt;br/&gt;- Kimi K3.1 Pro&lt;br/&gt;&lt;br/&gt;⚡ 参与方式：&lt;br/&gt;1. 注册 / 登录 UCloud Global&lt;br/&gt;2. 支付 $1&lt;br/&gt;3. 自动开箱，领取随机有效期的 1B Tokens 套餐&lt;br/&gt;&lt;br/&gt;每个账号限购 1 次，100% 获得 Tokens，随机的是使用期限。&lt;br/&gt;&lt;br/&gt;另外，活动页面还汇总了多款云服务器优惠：&lt;br/&gt;&lt;br/&gt;- ULightHost 轻量云：$1.06/月起&lt;br/&gt;- UHost 全球云主机：$7.15/月起&lt;br/&gt;- 中国大陆云主机：$9.19/月起&lt;br/&gt;- GPU 云主机：$5.9/天起&lt;br/&gt;&lt;br/&gt;🎅 圣诞节花 $1，抽一份 AI 算力礼包，看看能开出多久！&lt;br/&gt;&lt;br/&gt;👉 活动入口：https://www.ucloud-global.com/zh/promotion/token-offer?ytag=gwvpscepingx&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZkyKHCbAAAnTxs.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/gwvpsceping/status/2132790714815893554"&gt;@gwvpsceping&lt;/a&gt;&lt;/p&gt;&lt;p&gt;UCloud国际站 $1开10亿tokens盲盒视频指南&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2132790385928032256/img/OJNm-vgmttsINjlx.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;🎄 UCloud Global 开发者圣诞盲盒上线！&lt;br/&gt;&lt;br/&gt;只需 $1，就能开一个 AI Token 盲盒，每盒必得 10 亿 Tokens（1B），最长有效期可达 6 个月！&lt;br/&gt;&lt;br/&gt;🎁 四档随机有效期：&lt;br/&gt;- 30 分钟：快速体验&lt;br/&gt;- 1 天：一日探索&lt;br/&gt;- 3 个月：季度畅用&lt;br/&gt;- 6 个月：长效畅用&lt;br/&gt;&lt;br/&gt;支持模型：&lt;br/&gt;- DeepSeek-V4.1-Flash-1017&lt;br/&gt;- GLM-5.3&lt;br/&gt;- Kimi K3.1 Pro&lt;br/&gt;&lt;br/&gt;⚡ 参与方式：&lt;br/&gt;1. 注册 / 登录 UCloud Global&lt;br/&gt;2. 支付 $1&lt;br/&gt;3. 自动开箱，领取随机有效期的 1B Tokens 套餐&lt;br/&gt;&lt;br/&gt;每个账号限购 1 次，100% 获得 Tokens，随机的是使用期限。&lt;br/&gt;&lt;br/&gt;另外，活动页面还汇总了多款云服务器优惠：&lt;br/&gt;&lt;br/&gt;- ULightHost 轻量云：$1.06/月起&lt;br/&gt;- UHost 全球云主机：$7.15/月起&lt;br/&gt;- 中国大陆云主机：$9.19/月起&lt;br/&gt;- GPU 云主机：$5.9/天起&lt;br/&gt;&lt;br/&gt;🎅 圣诞节花 $1，抽一份 AI 算力礼包，看看能开出多久！&lt;br/&gt;&lt;br/&gt;👉 活动入口：https://www.ucloud-global.com/zh/promotion/token-offer?ytag=gwvpscepingx&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZkyKHCbAAAnTxs.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/gwvpsceping/status/2132790714815893554"&gt;@gwvpsceping&lt;/a&gt;&lt;/p&gt;&lt;p&gt;UCloud国际站 $1开10亿tokens盲盒视频指南&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2132790385928032256/img/OJNm-vgmttsINjlx.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2132791207181131865</guid>
-      <pubDate>Tue, 15 Dec 2026 10:53:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>UCloud国际站 $1开10亿tokens盲盒视频指南</title>
-      <link>https://x.com/gwvpsceping/status/2132790714815893554</link>
-      <description>&lt;p&gt;UCloud国际站 $1开10亿tokens盲盒视频指南&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2132790385928032256/img/OJNm-vgmttsINjlx.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;UCloud国际站 $1开10亿tokens盲盒视频指南&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2132790385928032256/img/OJNm-vgmttsINjlx.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2132790714815893554</guid>
-      <pubDate>Tue, 15 Dec 2026 10:51:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>http://QQG.NET 洛杉矶 9929 VPS，年付仅 $25.99 起，续费不涨价！去程三网分别接入 C</title>
-      <link>https://x.com/gwvpsceping/status/2132785241924460791</link>
-      <description>&lt;p&gt;http://QQG.NET 洛杉矶 9929 VPS，年付仅 $25.99 起，续费不涨价！去程三网分别接入 CN2、9929、CMIN2，回程三网走 9929，主打大陆访问优化。&lt;br/&gt;&lt;br/&gt;实测采用 AMD EPYC 7J13 处理器，KVM 虚拟化 + NVMe SSD，IP 质量检测低风险、黑名单 0，TikTok、Netflix、Disney+、ChatGPT 等均可解锁美国区。&lt;br/&gt;&lt;br/&gt;📦 4 款年付套餐：&lt;br/&gt;&lt;br/&gt;🇺🇸 1核1G / 10GB NVMe / 200Mbps / 200GB流量：$25.99/年&lt;br/&gt;&lt;br/&gt;🇺🇸 1核1G / 20GB NVMe / 300Mbps / 500GB流量：$29.00/年&lt;br/&gt;&lt;br/&gt;🇺🇸 2核2G / 40GB NVMe / 300Mbps / 1TB流量：$58.99/年&lt;br/&gt;&lt;br/&gt;🇺🇸 4核4G / 80GB NVMe / 300Mbps / 2TB流量：$109.99/年&lt;br/&gt;&lt;br/&gt;所有套餐均提供1个独立IPv4，不提供IPv6，年付续费价格与首年一致。&lt;br/&gt;&lt;br/&gt;📊 网络实测参考：&lt;br/&gt;- 去程：电信 CN2、联通 9929、移动 CMIN2&lt;br/&gt;- 回程：三网 9929&lt;br/&gt;- 北京延迟：约156–169ms&lt;br/&gt;- 上海延迟：约132–160ms&lt;br/&gt;- 广东延迟：约160–168ms&lt;br/&gt;&lt;br/&gt;个人更推荐 $29.00/年的 1核1G 套餐，相比基础款只贵约 $3，却增加到500GB流量和300Mbps带宽。&lt;br/&gt;&lt;br/&gt;⚠️ 注意：特惠套餐不支持退款，下单前确认需求。&lt;br/&gt;&lt;br/&gt;购买链接（四款套餐通用）：&lt;br/&gt;https://qqg.net/recommend/hQvjhUSNQpIAy3tjU9sA?recommend_client_id=1734&lt;br/&gt;&lt;br/&gt;完整测评：https://www.gwvpsceping.com/19951.html&lt;br/&gt;&lt;br/&gt;#QQGNET #洛杉矶VPS #9929&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZgq9JeboAAyFYd.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;http://QQG.NET 洛杉矶 9929 VPS，年付仅 $25.99 起，续费不涨价！去程三网分别接入 CN2、9929、CMIN2，回程三网走 9929，主打大陆访问优化。&lt;br/&gt;&lt;br/&gt;实测采用 AMD EPYC 7J13 处理器，KVM 虚拟化 + NVMe SSD，IP 质量检测低风险、黑名单 0，TikTok、Netflix、Disney+、ChatGPT 等均可解锁美国区。&lt;br/&gt;&lt;br/&gt;📦 4 款年付套餐：&lt;br/&gt;&lt;br/&gt;🇺🇸 1核1G / 10GB NVMe / 200Mbps / 200GB流量：$25.99/年&lt;br/&gt;&lt;br/&gt;🇺🇸 1核1G / 20GB NVMe / 300Mbps / 500GB流量：$29.00/年&lt;br/&gt;&lt;br/&gt;🇺🇸 2核2G / 40GB NVMe / 300Mbps / 1TB流量：$58.99/年&lt;br/&gt;&lt;br/&gt;🇺🇸 4核4G / 80GB NVMe / 300Mbps / 2TB流量：$109.99/年&lt;br/&gt;&lt;br/&gt;所有套餐均提供1个独立IPv4，不提供IPv6，年付续费价格与首年一致。&lt;br/&gt;&lt;br/&gt;📊 网络实测参考：&lt;br/&gt;- 去程：电信 CN2、联通 9929、移动 CMIN2&lt;br/&gt;- 回程：三网 9929&lt;br/&gt;- 北京延迟：约156–169ms&lt;br/&gt;- 上海延迟：约132–160ms&lt;br/&gt;- 广东延迟：约160–168ms&lt;br/&gt;&lt;br/&gt;个人更推荐 $29.00/年的 1核1G 套餐，相比基础款只贵约 $3，却增加到500GB流量和300Mbps带宽。&lt;br/&gt;&lt;br/&gt;⚠️ 注意：特惠套餐不支持退款，下单前确认需求。&lt;br/&gt;&lt;br/&gt;购买链接（四款套餐通用）：&lt;br/&gt;https://qqg.net/recommend/hQvjhUSNQpIAy3tjU9sA?recommend_client_id=1734&lt;br/&gt;&lt;br/&gt;完整测评：https://www.gwvpsceping.com/19951.html&lt;br/&gt;&lt;br/&gt;#QQGNET #洛杉矶VPS #9929&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZgq9JeboAAyFYd.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2132785241924460791</guid>
-      <pubDate>Tue, 15 Dec 2026 10:30:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>🚨 DMIT 洛杉矶AS3 PRO &amp; T1 套餐补货啦！ ━━ 🇨🇳 三网 CN2 GIA（Premium 线路）━━ 🇺🇸 </title>
-      <link>https://x.com/gwvpsceping/status/2132776307306139898</link>
-      <description>&lt;p&gt;🚨 DMIT 洛杉矶AS3 PRO &amp;amp; T1 套餐补货啦！&lt;br/&gt;&lt;br/&gt;━━ 🇨🇳 三网 CN2 GIA（Premium 线路）━━&lt;br/&gt;&lt;br/&gt;🇺🇸 http://LAX.AS3.Pro.TINY&lt;br/&gt;💰 $11.90/月&lt;br/&gt;🖥️ 1 vCPU / 2GB RAM / 20GB SSD&lt;br/&gt;🌐 1000GB @ 1Gbps（双向，超量后 4Mbps）&lt;br/&gt;🛒 购买：https://www.dmit.io/aff.php?aff=2292&amp;amp;pid=253&lt;br/&gt;&lt;br/&gt;🇺🇸 http://LAX.AS3.Pro.Pocket&lt;br/&gt;💰 $17.90/月&lt;br/&gt;🖥️ 2 vCPU / 2GB RAM / 40GB SSD&lt;br/&gt;🌐 1500GB @ 4Gbps（双向，超量后 4Mbps）&lt;br/&gt;🛒 购买：https://www.dmit.io/aff.php?aff=2292&amp;amp;pid=254&lt;br/&gt;&lt;br/&gt;🔗 Pro 测速：https://lg.dmit.sh/?server=lax-pro&lt;br/&gt;&lt;br/&gt;━━ 🌐 国际线路（Tier 1，无中国优化）━━&lt;br/&gt;&lt;br/&gt;🇺🇸 LAX.AS3.T1.WEE&lt;br/&gt;💰 $36.90/年&lt;br/&gt;🖥️ 1 vCPU / 1GB RAM / 20GB SSD&lt;br/&gt;🌐 1000GB @ 4Gbps（单向取高值，超量后 100Mbps）&lt;br/&gt;🛒 购买：https://www.dmit.io/aff.php?aff=2292&amp;amp;pid=270&lt;br/&gt;&lt;br/&gt;🇺🇸 LAX.AS3.T1.TINY&lt;br/&gt;💰 $6.90/月&lt;br/&gt;🖥️ 1 vCPU / 1GB RAM / 20GB SSD&lt;br/&gt;🌐 2000GB @ 4Gbps（单向取高值，超量后 200Mbps）&lt;br/&gt;🛒 购买：https://www.dmit.io/aff.php?aff=2292&amp;amp;pid=271&lt;br/&gt;&lt;br/&gt;🔗 T1 测速：https://lg.dmit.sh/?server=lax-t1&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZkjPMfacAAtYo6.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZkjYGSaQAADH2i.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;🚨 DMIT 洛杉矶AS3 PRO &amp;amp; T1 套餐补货啦！&lt;br/&gt;&lt;br/&gt;━━ 🇨🇳 三网 CN2 GIA（Premium 线路）━━&lt;br/&gt;&lt;br/&gt;🇺🇸 http://LAX.AS3.Pro.TINY&lt;br/&gt;💰 $11.90/月&lt;br/&gt;🖥️ 1 vCPU / 2GB RAM / 20GB SSD&lt;br/&gt;🌐 1000GB @ 1Gbps（双向，超量后 4Mbps）&lt;br/&gt;🛒 购买：https://www.dmit.io/aff.php?aff=2292&amp;amp;pid=253&lt;br/&gt;&lt;br/&gt;🇺🇸 http://LAX.AS3.Pro.Pocket&lt;br/&gt;💰 $17.90/月&lt;br/&gt;🖥️ 2 vCPU / 2GB RAM / 40GB SSD&lt;br/&gt;🌐 1500GB @ 4Gbps（双向，超量后 4Mbps）&lt;br/&gt;🛒 购买：https://www.dmit.io/aff.php?aff=2292&amp;amp;pid=254&lt;br/&gt;&lt;br/&gt;🔗 Pro 测速：https://lg.dmit.sh/?server=lax-pro&lt;br/&gt;&lt;br/&gt;━━ 🌐 国际线路（Tier 1，无中国优化）━━&lt;br/&gt;&lt;br/&gt;🇺🇸 LAX.AS3.T1.WEE&lt;br/&gt;💰 $36.90/年&lt;br/&gt;🖥️ 1 vCPU / 1GB RAM / 20GB SSD&lt;br/&gt;🌐 1000GB @ 4Gbps（单向取高值，超量后 100Mbps）&lt;br/&gt;🛒 购买：https://www.dmit.io/aff.php?aff=2292&amp;amp;pid=270&lt;br/&gt;&lt;br/&gt;🇺🇸 LAX.AS3.T1.TINY&lt;br/&gt;💰 $6.90/月&lt;br/&gt;🖥️ 1 vCPU / 1GB RAM / 20GB SSD&lt;br/&gt;🌐 2000GB @ 4Gbps（单向取高值，超量后 200Mbps）&lt;br/&gt;🛒 购买：https://www.dmit.io/aff.php?aff=2292&amp;amp;pid=271&lt;br/&gt;&lt;br/&gt;🔗 T1 测速：https://lg.dmit.sh/?server=lax-t1&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZkjPMfacAAtYo6.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZkjYGSaQAADH2i.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2132776307306139898</guid>
-      <pubDate>Tue, 15 Dec 2026 09:54:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>挤爆了</title>
-      <link>https://x.com/gwvpsceping/status/2132754989227675840</link>
-      <description>&lt;p&gt;挤爆了&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZkRVx0aAAAFRlt.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;挤爆了&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZkRVx0aAAAFRlt.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2132754989227675840</guid>
-      <pubDate>Tue, 15 Dec 2026 08:29:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>DMIT洛杉矶今天内可能少量补货，注册先走起： https://www.dmit.io/cart.php?region=l</title>
-      <link>https://x.com/gwvpsceping/status/2132744932511437173</link>
-      <description>&lt;p&gt;DMIT洛杉矶今天内可能少量补货，注册先走起：&lt;br/&gt;https://www.dmit.io/cart.php?region=los-angeles&amp;amp;network=premium&amp;amp;generation=as3&amp;amp;aff=2292&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZkILgXasAA8rL_.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;DMIT洛杉矶今天内可能少量补货，注册先走起：&lt;br/&gt;https://www.dmit.io/cart.php?region=los-angeles&amp;amp;network=premium&amp;amp;generation=as3&amp;amp;aff=2292&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZkILgXasAA8rL_.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2132744932511437173</guid>
-      <pubDate>Tue, 15 Dec 2026 07:49:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>测评QQGNET洛杉矶BGP VPS-4C4G32T套餐：</title>
-      <link>https://x.com/gwvpsceping/status/2132724144718696742</link>
-      <description>&lt;p&gt;测评QQGNET洛杉矶BGP VPS-4C4G32T套餐：&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZjzBuBbMAAKwIx.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZjzE13a4AAysax.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZjzHlQbsAAC2YL.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZjzbG_acAAmY47.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZjzk06aYAIJ8GI.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/gwvpsceping/status/2110889207799357611"&gt;@gwvpsceping&lt;/a&gt;&lt;/p&gt;&lt;p&gt;🚀 32TB 月流量的洛杉矶 VPS，月付只要 $4.5！&lt;br/&gt;&lt;br/&gt;500GB 不够？1TB 不够？5TB 还是不够？&lt;br/&gt;&lt;br/&gt;🇺🇸 http://QQG.NET 洛杉矶 VPS 限时优惠，直接上 32TB 月流量，而且续费同价！&lt;br/&gt;&lt;br/&gt;🔥 套餐配置&lt;br/&gt;⚡ 4核 CPU&lt;br/&gt;🧠 4GB 内存&lt;br/&gt;💾 50GB NVMe 系统盘 + 50GB NVMe 数据盘&lt;br/&gt;🌐 200Mbps 国际 BGP&lt;br/&gt;📦 32TB 月流量&lt;br/&gt;🌍 1个 IPv4&lt;br/&gt;💰 优惠后仅 $4.5/月&lt;br/&gt;🔁 续费同价&lt;br/&gt;🎟️ 优惠码：QQGNETd55&lt;br/&gt;适合海外建站、大流量应用、下载与存储业务、国际网络节点部署等场景。&lt;br/&gt;🔗 优惠购买：&lt;br/&gt;https://qqg.net/recommend/QLYk6nT7TmUf447DZ2Aj?recommend_client_id=1734&lt;br/&gt;#VPS #洛杉矶VPS #云服务器 #大流量VPS&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HUrZWnDbUAAF186.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;测评QQGNET洛杉矶BGP VPS-4C4G32T套餐：&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZjzBuBbMAAKwIx.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZjzE13a4AAysax.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZjzHlQbsAAC2YL.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZjzbG_acAAmY47.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZjzk06aYAIJ8GI.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/gwvpsceping/status/2110889207799357611"&gt;@gwvpsceping&lt;/a&gt;&lt;/p&gt;&lt;p&gt;🚀 32TB 月流量的洛杉矶 VPS，月付只要 $4.5！&lt;br/&gt;&lt;br/&gt;500GB 不够？1TB 不够？5TB 还是不够？&lt;br/&gt;&lt;br/&gt;🇺🇸 http://QQG.NET 洛杉矶 VPS 限时优惠，直接上 32TB 月流量，而且续费同价！&lt;br/&gt;&lt;br/&gt;🔥 套餐配置&lt;br/&gt;⚡ 4核 CPU&lt;br/&gt;🧠 4GB 内存&lt;br/&gt;💾 50GB NVMe 系统盘 + 50GB NVMe 数据盘&lt;br/&gt;🌐 200Mbps 国际 BGP&lt;br/&gt;📦 32TB 月流量&lt;br/&gt;🌍 1个 IPv4&lt;br/&gt;💰 优惠后仅 $4.5/月&lt;br/&gt;🔁 续费同价&lt;br/&gt;🎟️ 优惠码：QQGNETd55&lt;br/&gt;适合海外建站、大流量应用、下载与存储业务、国际网络节点部署等场景。&lt;br/&gt;🔗 优惠购买：&lt;br/&gt;https://qqg.net/recommend/QLYk6nT7TmUf447DZ2Aj?recommend_client_id=1734&lt;br/&gt;#VPS #洛杉矶VPS #云服务器 #大流量VPS&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HUrZWnDbUAAF186.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2132724144718696742</guid>
-      <pubDate>Tue, 15 Dec 2026 06:27:14 +0000</pubDate>
     </item>
   </channel>
 </rss>
