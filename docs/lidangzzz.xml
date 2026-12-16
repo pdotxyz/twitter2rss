@@ -6,7 +6,187 @@
     <description>Posts from x.com/lidangzzz</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 15 Dec 2026 04:42:02 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 04:32:13 +0000</lastBuildDate>
+    <item>
+      <title>因为这些地方出了问题直接往死里重罚，所有小农户早就不干了，或者把地和农场全卖了。</title>
+      <link>https://x.com/lidangzzz/status/2133057588216688878</link>
+      <description>&lt;p&gt;因为这些地方出了问题直接往死里重罚，所有小农户早就不干了，或者把地和农场全卖了。&lt;br/&gt;&lt;br/&gt;美国有一批极端保守与世隔绝的小农阿米什人，自己产了一大批牛奶，没有按照法案全部消毒，直接在超市卖，被直接禁止并且高额罚款，差点把这群奶农给弄破产了。&lt;br/&gt;&lt;br/&gt;中国如果这么严查，95%的农民就直接跟你玩命了。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Eeever37/status/2133053532593070320"&gt;@Eeever37&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@lidangzzz 但为什么日本，美国，澳洲的基层农民和养殖户 就能做到，是政府给兜底吗？&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;因为这些地方出了问题直接往死里重罚，所有小农户早就不干了，或者把地和农场全卖了。&lt;br/&gt;&lt;br/&gt;美国有一批极端保守与世隔绝的小农阿米什人，自己产了一大批牛奶，没有按照法案全部消毒，直接在超市卖，被直接禁止并且高额罚款，差点把这群奶农给弄破产了。&lt;br/&gt;&lt;br/&gt;中国如果这么严查，95%的农民就直接跟你玩命了。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Eeever37/status/2133053532593070320"&gt;@Eeever37&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@lidangzzz 但为什么日本，美国，澳洲的基层农民和养殖户 就能做到，是政府给兜底吗？&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2133057588216688878</guid>
+      <pubDate>Wed, 16 Dec 2026 04:32:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>还有 @TianxingChen_02 你们考虑不考虑？</title>
+      <link>https://x.com/lidangzzz/status/2133049978389987758</link>
+      <description>&lt;p&gt;还有 @TianxingChen_02  你们考虑不考虑？&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;还有 @TianxingChen_02  你们考虑不考虑？&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2133049978389987758</guid>
+      <pubDate>Wed, 16 Dec 2026 04:01:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>能不能考虑做个标准化实体robot use benchmark， 包括苹果pick and place 100次，26个</title>
+      <link>https://x.com/lidangzzz/status/2133049446367732178</link>
+      <description>&lt;p&gt;能不能考虑做个标准化实体robot use benchmark，&lt;br/&gt;&lt;br/&gt;包括苹果pick and place 100次，26个字母游戏排序，PC内存CPU硬盘显卡在主板插拔，100件衣服裤子叠起来，计算器输入20个数字加法，一罐子维生素片一粒粒装进去，&lt;br/&gt;&lt;br/&gt;找50个任务，组成一个玩具大套装，2000刀一套，给全世界公司和大学推销？&lt;br/&gt;&lt;br/&gt;这样就像相机评测标准色卡一样，设计一套有工业化标准的实体benchmark，告诉他们“你们不要在simulation里面再打了，都买一套设备，现场把这些任务一个个完成，录成视频给我看”。&lt;br/&gt;&lt;br/&gt;教学版2000刀一套，商业版2万刀一套，买回家去直接拆开，里面是一包一包的玩具套装，直接让他们拿标准化的benchmark产品现场比划，&lt;br/&gt;&lt;br/&gt;然后做个leaderboard，要求约个时间，直接全程一道趟完成，按照所有tasks的成功数量计算分数，&lt;br/&gt;&lt;br/&gt;benchmark官方找个人一直全程监考，直接开视频会议，就跟考托福和GRE、SAT一样，雇个深职院的大学生在镜头前面，从头到尾一直盯着，最终考试成功，直接给你上传数据到leaderboard上面。&lt;br/&gt;&lt;br/&gt; @xdotli @wenhaocha1 @ktwu01&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;能不能考虑做个标准化实体robot use benchmark，&lt;br/&gt;&lt;br/&gt;包括苹果pick and place 100次，26个字母游戏排序，PC内存CPU硬盘显卡在主板插拔，100件衣服裤子叠起来，计算器输入20个数字加法，一罐子维生素片一粒粒装进去，&lt;br/&gt;&lt;br/&gt;找50个任务，组成一个玩具大套装，2000刀一套，给全世界公司和大学推销？&lt;br/&gt;&lt;br/&gt;这样就像相机评测标准色卡一样，设计一套有工业化标准的实体benchmark，告诉他们“你们不要在simulation里面再打了，都买一套设备，现场把这些任务一个个完成，录成视频给我看”。&lt;br/&gt;&lt;br/&gt;教学版2000刀一套，商业版2万刀一套，买回家去直接拆开，里面是一包一包的玩具套装，直接让他们拿标准化的benchmark产品现场比划，&lt;br/&gt;&lt;br/&gt;然后做个leaderboard，要求约个时间，直接全程一道趟完成，按照所有tasks的成功数量计算分数，&lt;br/&gt;&lt;br/&gt;benchmark官方找个人一直全程监考，直接开视频会议，就跟考托福和GRE、SAT一样，雇个深职院的大学生在镜头前面，从头到尾一直盯着，最终考试成功，直接给你上传数据到leaderboard上面。&lt;br/&gt;&lt;br/&gt; @xdotli @wenhaocha1 @ktwu01&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2133049446367732178</guid>
+      <pubDate>Wed, 16 Dec 2026 03:59:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>文科庞氏骗局传销最常见、最傻逼、最洗脑的话术： 理工科是硬技术，只会做题、考试、</title>
+      <link>https://x.com/lidangzzz/status/2133041282045907329</link>
+      <description>&lt;p&gt;文科庞氏骗局传销最常见、最傻逼、最洗脑的话术：&lt;br/&gt;&lt;br/&gt;理工科是硬技术，只会做题、考试、推公式、写代码、做仿真，&lt;br/&gt;&lt;br/&gt;文科生全是软技能，大学四年精通沟通、管理、思维、传播、媒体、增长、分析、认知——这些吊打理工科学生，理工科学生一辈子学不会，所以文科生进入社会后可以管着理工科。&lt;br/&gt;&lt;br/&gt;我可操他妈的。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZoU3hMXoAAVC6z.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;文科庞氏骗局传销最常见、最傻逼、最洗脑的话术：&lt;br/&gt;&lt;br/&gt;理工科是硬技术，只会做题、考试、推公式、写代码、做仿真，&lt;br/&gt;&lt;br/&gt;文科生全是软技能，大学四年精通沟通、管理、思维、传播、媒体、增长、分析、认知——这些吊打理工科学生，理工科学生一辈子学不会，所以文科生进入社会后可以管着理工科。&lt;br/&gt;&lt;br/&gt;我可操他妈的。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZoU3hMXoAAVC6z.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2133041282045907329</guid>
+      <pubDate>Wed, 16 Dec 2026 03:27:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>做不了，中国的食品安全是个管理成本问题， 因为基层农民和养殖户全部多少都有点农药</title>
+      <link>https://x.com/lidangzzz/status/2133037337114218888</link>
+      <description>&lt;p&gt;做不了，中国的食品安全是个管理成本问题，&lt;br/&gt;&lt;br/&gt;因为基层农民和养殖户全部多少都有点农药和安全问题，你要是往死里严抓，就是逼他们上绝路，一个村子农户就敢团结起来跟你玩命，这在基层治理上是惹天大的祸，&lt;br/&gt;&lt;br/&gt;所以只能抓大放小，大电商大连锁大餐饮给你定期检测，基层农业种植养殖和餐饮只要不惹出大事，基本放开不管。&lt;br/&gt;&lt;br/&gt;你想吃得便宜，就随便吃不用管，因为哪怕病死猪肉也不是毒药，碰上一次也不会当场癌变，&lt;br/&gt;&lt;br/&gt;你想吃得健康，就无脑吃山姆、costco、盒马、七鲜，完事。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/zhuguangyi4/status/2133033181620437020"&gt;@zhuguangyi4&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@lidangzzz 党哥，能不能专门做个视频，讲讲食品安全问题？最近哈尔滨病猪肉挺火的&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;做不了，中国的食品安全是个管理成本问题，&lt;br/&gt;&lt;br/&gt;因为基层农民和养殖户全部多少都有点农药和安全问题，你要是往死里严抓，就是逼他们上绝路，一个村子农户就敢团结起来跟你玩命，这在基层治理上是惹天大的祸，&lt;br/&gt;&lt;br/&gt;所以只能抓大放小，大电商大连锁大餐饮给你定期检测，基层农业种植养殖和餐饮只要不惹出大事，基本放开不管。&lt;br/&gt;&lt;br/&gt;你想吃得便宜，就随便吃不用管，因为哪怕病死猪肉也不是毒药，碰上一次也不会当场癌变，&lt;br/&gt;&lt;br/&gt;你想吃得健康，就无脑吃山姆、costco、盒马、七鲜，完事。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/zhuguangyi4/status/2133033181620437020"&gt;@zhuguangyi4&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@lidangzzz 党哥，能不能专门做个视频，讲讲食品安全问题？最近哈尔滨病猪肉挺火的&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2133037337114218888</guid>
+      <pubDate>Wed, 16 Dec 2026 03:11:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>BBC《上岸》有个隐藏的背景。 中食（天津）物产公司，表面上是个中字头央国企，实际上</title>
+      <link>https://x.com/lidangzzz/status/2133033397190558052</link>
+      <description>&lt;p&gt;BBC《上岸》有个隐藏的背景。&lt;br/&gt;&lt;br/&gt;中食（天津）物产公司，表面上是个中字头央国企，实际上是山东某个农业集团、山东某供销社、中国食品安全报社等等几个国资背景实体混合持股的空壳公司。&lt;br/&gt;&lt;br/&gt;地方国资混合持股公司，在天津注册，在天津核心商圈写字楼办公，跟黑中介一起在23万中介费里拿分成。&lt;br/&gt;&lt;br/&gt;实话实说，济南成都长沙的奶茶咖啡餐饮快招被骗了，普通人还能一哭二闹三上吊斡旋一下，这种国资背景公司全是国企国徽国资的宣传照片，普通人反而不敢直接上去硬肛。&lt;br/&gt;&lt;br/&gt;事实证明，天津经济之所以不行，都是山东人害的。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;BBC《上岸》有个隐藏的背景。&lt;br/&gt;&lt;br/&gt;中食（天津）物产公司，表面上是个中字头央国企，实际上是山东某个农业集团、山东某供销社、中国食品安全报社等等几个国资背景实体混合持股的空壳公司。&lt;br/&gt;&lt;br/&gt;地方国资混合持股公司，在天津注册，在天津核心商圈写字楼办公，跟黑中介一起在23万中介费里拿分成。&lt;br/&gt;&lt;br/&gt;实话实说，济南成都长沙的奶茶咖啡餐饮快招被骗了，普通人还能一哭二闹三上吊斡旋一下，这种国资背景公司全是国企国徽国资的宣传照片，普通人反而不敢直接上去硬肛。&lt;br/&gt;&lt;br/&gt;事实证明，天津经济之所以不行，都是山东人害的。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2133033397190558052</guid>
+      <pubDate>Wed, 16 Dec 2026 02:56:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>都给我去抽满命冰神，操</title>
+      <link>https://x.com/lidangzzz/status/2133018408606220782</link>
+      <description>&lt;p&gt;都给我去抽满命冰神，操&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;都给我去抽满命冰神，操&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2133018408606220782</guid>
+      <pubDate>Wed, 16 Dec 2026 01:56:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>这就叫屁股蛋子上拔火罐，往死里嘬</title>
+      <link>https://x.com/lidangzzz/status/2133015503547343143</link>
+      <description>&lt;p&gt;这就叫屁股蛋子上拔火罐，往死里嘬&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/icmlconf/status/2132885123653894383"&gt;@icmlconf&lt;/a&gt;&lt;/p&gt;&lt;p&gt;对于#ICML2027，每次提交将收取 20 美元。所有这些都直接向 OpenReview 付款，符合他们的新要求，支持这一关键基础设施。来自低收入国家的潜艇可享受折扣&lt;br/&gt;ICML 帖子：https://blog.icml.cc/2026/12/15/introducing-icml-submission-fees/&lt;/p&gt;&lt;p&gt;For #ICML2027 will charge $20 per submission. All paid directly to OpenReview, complying with their new requirement, supporting this critical infrastructure. Discounts available for subs from low-income countries&lt;br/&gt;ICML post: https://blog.icml.cc/2026/12/15/introducing-icml-submission-fees/&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;这就叫屁股蛋子上拔火罐，往死里嘬&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/icmlconf/status/2132885123653894383"&gt;@icmlconf&lt;/a&gt;&lt;/p&gt;&lt;p&gt;对于#ICML2027，每次提交将收取 20 美元。所有这些都直接向 OpenReview 付款，符合他们的新要求，支持这一关键基础设施。来自低收入国家的潜艇可享受折扣&lt;br/&gt;ICML 帖子：https://blog.icml.cc/2026/12/15/introducing-icml-submission-fees/&lt;/p&gt;&lt;p&gt;For #ICML2027 will charge $20 per submission. All paid directly to OpenReview, complying with their new requirement, supporting this critical infrastructure. Discounts available for subs from low-income countries&lt;br/&gt;ICML post: https://blog.icml.cc/2026/12/15/introducing-icml-submission-fees/&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2133015503547343143</guid>
+      <pubDate>Wed, 16 Dec 2026 01:45:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>如果当年张国焘赢了毛泽东，现在北大的地位应该远远吊打清华，甚至清华估计地位直接下</title>
+      <link>https://x.com/lidangzzz/status/2132997399664837093</link>
+      <description>&lt;p&gt;如果当年张国焘赢了毛泽东，现在北大的地位应该远远吊打清华，甚至清华估计地位直接下降到跟北邮北理坐一桌。&lt;br/&gt;&lt;br/&gt;可惜了，当年北大的学生们不出来支持张国焘，结果被清华骑着脑袋将近一百年。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;如果当年张国焘赢了毛泽东，现在北大的地位应该远远吊打清华，甚至清华估计地位直接下降到跟北邮北理坐一桌。&lt;br/&gt;&lt;br/&gt;可惜了，当年北大的学生们不出来支持张国焘，结果被清华骑着脑袋将近一百年。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2132997399664837093</guid>
+      <pubDate>Wed, 16 Dec 2026 00:33:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>这个吉林大姨，抖音粉丝50万，每天视频唯一的内容，就是极致诱惑东北老头，约老头去吉</title>
+      <link>https://x.com/lidangzzz/status/2132993470721634713</link>
+      <description>&lt;p&gt;这个吉林大姨，抖音粉丝50万，每天视频唯一的内容，就是极致诱惑东北老头，约老头去吉林白城见面。&lt;br/&gt;&lt;br/&gt;每天全世界几十万东北老头在评论区跪着求着见面，和她一块住，跟他过日子。&lt;br/&gt;&lt;br/&gt;评论区大批大批的东北老头直接发照片，介绍自己前半生的情况，求着要见她，请她吃饭，要跟她搬一起住，一起过日子。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2132993444071006208/img/_QpUdFthOBgxu8HA.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2132993444071055360/img/daOq58MW4I7_US8L.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2132993444087799808/img/ChJ2vsrdvdOxAPzQ.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2132993444079370240/img/IA8dd33KIPHUE54K.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;这个吉林大姨，抖音粉丝50万，每天视频唯一的内容，就是极致诱惑东北老头，约老头去吉林白城见面。&lt;br/&gt;&lt;br/&gt;每天全世界几十万东北老头在评论区跪着求着见面，和她一块住，跟他过日子。&lt;br/&gt;&lt;br/&gt;评论区大批大批的东北老头直接发照片，介绍自己前半生的情况，求着要见她，请她吃饭，要跟她搬一起住，一起过日子。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2132993444071006208/img/_QpUdFthOBgxu8HA.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2132993444071055360/img/daOq58MW4I7_US8L.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2132993444087799808/img/ChJ2vsrdvdOxAPzQ.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2132993444079370240/img/IA8dd33KIPHUE54K.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2132993470721634713</guid>
+      <pubDate>Wed, 16 Dec 2026 00:17:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>我个人理解，王冰汝主要吐槽的是价格，45刀已经能连续吃两顿chinese buffet的前提下，</title>
+      <link>https://x.com/lidangzzz/status/2132940236179026333</link>
+      <description>&lt;p&gt;我个人理解，王冰汝主要吐槽的是价格，45刀已经能连续吃两顿chinese buffet的前提下，给她俩三明治，她觉得亏得慌。&lt;br/&gt;&lt;br/&gt;我不得不说，中国近70年外交和国际会议的一大规矩，是周恩来亲自拍板定调的，就是外交无小事，各种服务、吃饭、喝水、休息、住宿、设施、服务全方位拉满，并且给你全免费。&lt;br/&gt;&lt;br/&gt;这个规矩最大的问题，就是从周恩来时代开始，无论峰会、论坛、奥运会、首脑会务，每次都要花一大笔钱给外宾提供这种服务，雇几个北京国宴大师，带着几十人上百人煎炒烹炸，弄一个大厅几十桌，安排一堆人员给他们引导。&lt;br/&gt;&lt;br/&gt;而且周恩来的习惯是，这些事务他亲自监督，亲自管理，甚至把天津第一大清真饭馆鸿宾楼搬到北京来提供餐饮服务。&lt;br/&gt;&lt;br/&gt;我看G20 summit这个模式就挺好，以后就做一桌子饭，让老饭骨他们几个去炒个肉丝肉丁炸酱面，各国首脑和翻译吃一顿，剩下的记者和随从人员都他妈别吃饭了，剁几个肉夹馍让他们塞去吧，70块钱一个。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/jefflijun/status/2132928329007186084"&gt;@jefflijun&lt;/a&gt;&lt;/p&gt;&lt;p&gt;凤凰卫视驻美首席记者王冰汝是第一天去美国吗？这种会议餐的三明治，大概率是凉的甚至冰的。&lt;br/&gt;&lt;br/&gt;我在美国澳洲加拿大参加的技术培训和会议，基本都是拿着凉三明治，从满是冰碴子里的饮料桶里捞罐装饮料…&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZmvAswW8AApNE8.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZmvAs2XkAEA5Cw.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZmvAs1WQAA4nPS.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;我个人理解，王冰汝主要吐槽的是价格，45刀已经能连续吃两顿chinese buffet的前提下，给她俩三明治，她觉得亏得慌。&lt;br/&gt;&lt;br/&gt;我不得不说，中国近70年外交和国际会议的一大规矩，是周恩来亲自拍板定调的，就是外交无小事，各种服务、吃饭、喝水、休息、住宿、设施、服务全方位拉满，并且给你全免费。&lt;br/&gt;&lt;br/&gt;这个规矩最大的问题，就是从周恩来时代开始，无论峰会、论坛、奥运会、首脑会务，每次都要花一大笔钱给外宾提供这种服务，雇几个北京国宴大师，带着几十人上百人煎炒烹炸，弄一个大厅几十桌，安排一堆人员给他们引导。&lt;br/&gt;&lt;br/&gt;而且周恩来的习惯是，这些事务他亲自监督，亲自管理，甚至把天津第一大清真饭馆鸿宾楼搬到北京来提供餐饮服务。&lt;br/&gt;&lt;br/&gt;我看G20 summit这个模式就挺好，以后就做一桌子饭，让老饭骨他们几个去炒个肉丝肉丁炸酱面，各国首脑和翻译吃一顿，剩下的记者和随从人员都他妈别吃饭了，剁几个肉夹馍让他们塞去吧，70块钱一个。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/jefflijun/status/2132928329007186084"&gt;@jefflijun&lt;/a&gt;&lt;/p&gt;&lt;p&gt;凤凰卫视驻美首席记者王冰汝是第一天去美国吗？这种会议餐的三明治，大概率是凉的甚至冰的。&lt;br/&gt;&lt;br/&gt;我在美国澳洲加拿大参加的技术培训和会议，基本都是拿着凉三明治，从满是冰碴子里的饮料桶里捞罐装饮料…&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZmvAswW8AApNE8.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZmvAs2XkAEA5Cw.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZmvAs1WQAA4nPS.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2132940236179026333</guid>
+      <pubDate>Tue, 15 Dec 2026 20:45:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>RT @fiapp_pro: fiapp AI 形态识别模型 V5 发布了， 短周期信号密度提高 265% – 474%， 精准命中率提</title>
+      <link>https://x.com/fiapp_pro/status/2132873355670020448</link>
+      <description>&lt;p&gt;fiapp AI 形态识别模型 V5 发布了，&lt;br/&gt;&lt;br/&gt;短周期信号密度提高 265% – 474%，&lt;br/&gt;&lt;br/&gt;精准命中率提升 40% – 74%，&lt;br/&gt;&lt;br/&gt;有效反转信号增加 226%，&lt;br/&gt;&lt;br/&gt;严格收盘确认、0 额外延迟、绝不事后重绘，历史图与实盘所见完全一致。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZl8ijGbYAUnKOk.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;fiapp AI 形态识别模型 V5 发布了，&lt;br/&gt;&lt;br/&gt;短周期信号密度提高 265% – 474%，&lt;br/&gt;&lt;br/&gt;精准命中率提升 40% – 74%，&lt;br/&gt;&lt;br/&gt;有效反转信号增加 226%，&lt;br/&gt;&lt;br/&gt;严格收盘确认、0 额外延迟、绝不事后重绘，历史图与实盘所见完全一致。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZl8ijGbYAUnKOk.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fiapp_pro/status/2132873355670020448</guid>
+      <pubDate>Tue, 15 Dec 2026 16:20:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>RT @fiapp_pro: 答应我，一定要买个 1password 来管理自己的项目 env，密码，各种 key，ssh， 而不是</title>
+      <link>https://x.com/fiapp_pro/status/2132868811145818493</link>
+      <description>&lt;p&gt;答应我，一定要买个 1password 来管理自己的项目 env，密码，各种 key，ssh，&lt;br/&gt;&lt;br/&gt;而不是满地明文，到处乱放。&lt;br/&gt;&lt;br/&gt;agent 需要用的时候全程走 1password 加密通道就行了，小钱帮大 大大大忙。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;答应我，一定要买个 1password 来管理自己的项目 env，密码，各种 key，ssh，&lt;br/&gt;&lt;br/&gt;而不是满地明文，到处乱放。&lt;br/&gt;&lt;br/&gt;agent 需要用的时候全程走 1password 加密通道就行了，小钱帮大 大大大忙。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fiapp_pro/status/2132868811145818493</guid>
+      <pubDate>Tue, 15 Dec 2026 16:02:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>1. 通用性具身智能这一轮马上全部集体死绝； 2. 通用性VLM Agent+robouse+开放场景+通</title>
+      <link>https://x.com/lidangzzz/status/2132861395955851601</link>
+      <description>&lt;p&gt;1. 通用性具身智能这一轮马上全部集体死绝；&lt;br/&gt;&lt;br/&gt;2. 通用性VLM Agent+robouse+开放场景+通用+全无极万能机器人，准确度太差，市场上这些公司绝大多数活不到商业闭环；&lt;br/&gt;&lt;br/&gt;3. 短期内最能商业落地的，是VLM Agent+封闭场景+确定任务+某个细分高净值领域。&lt;br/&gt;&lt;br/&gt;我直接说了吧，&lt;br/&gt;&lt;br/&gt;目前最容易落地的场景，就是Agent+robouse+机械臂给人大规模洗纹身、大规模点痦子、大规模除疤、大规模点丝状疣、大规模精准脱毛，&lt;br/&gt;&lt;br/&gt;现在国内市场价一次大概3000左右，美国大概1000刀，完全是按面积收费，&lt;br/&gt;&lt;br/&gt;只要robouse+VLM Agent+4~8个机械臂+一个大黑盒子/透明盒子+一堆摄像头，只要一个护士守着，把你的脸、腿、身体放进去，就能把成本降到100块钱一次，极大幅度降低皮肤医美医生的劳务成本。&lt;br/&gt;&lt;br/&gt;无论中国美国还是欧洲，医美和整形医生的收入都是最高的，现在这个技术奇点就到这里了，这种VLM Agent+机械臂+光子激光皮肤设备是最封闭、最稳定、成功率最高的，也是能第一个跑通商业闭环的。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZlwFLYWgAE8ut_.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;1. 通用性具身智能这一轮马上全部集体死绝；&lt;br/&gt;&lt;br/&gt;2. 通用性VLM Agent+robouse+开放场景+通用+全无极万能机器人，准确度太差，市场上这些公司绝大多数活不到商业闭环；&lt;br/&gt;&lt;br/&gt;3. 短期内最能商业落地的，是VLM Agent+封闭场景+确定任务+某个细分高净值领域。&lt;br/&gt;&lt;br/&gt;我直接说了吧，&lt;br/&gt;&lt;br/&gt;目前最容易落地的场景，就是Agent+robouse+机械臂给人大规模洗纹身、大规模点痦子、大规模除疤、大规模点丝状疣、大规模精准脱毛，&lt;br/&gt;&lt;br/&gt;现在国内市场价一次大概3000左右，美国大概1000刀，完全是按面积收费，&lt;br/&gt;&lt;br/&gt;只要robouse+VLM Agent+4~8个机械臂+一个大黑盒子/透明盒子+一堆摄像头，只要一个护士守着，把你的脸、腿、身体放进去，就能把成本降到100块钱一次，极大幅度降低皮肤医美医生的劳务成本。&lt;br/&gt;&lt;br/&gt;无论中国美国还是欧洲，医美和整形医生的收入都是最高的，现在这个技术奇点就到这里了，这种VLM Agent+机械臂+光子激光皮肤设备是最封闭、最稳定、成功率最高的，也是能第一个跑通商业闭环的。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZlwFLYWgAE8ut_.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2132861395955851601</guid>
+      <pubDate>Tue, 15 Dec 2026 15:32:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>工业流水线在30年前就已经能100%高速准确灌装可乐了，而且所有瑕疵错误全自动挑出来，</title>
+      <link>https://x.com/lidangzzz/status/2132851477362229717</link>
+      <description>&lt;p&gt;工业流水线在30年前就已经能100%高速准确灌装可乐了，而且所有瑕疵错误全自动挑出来，全智能控制+统计+可视化，如果机械臂做不到这一点，那就隔绝了99%场景，只能找一些非常细分的场景，&lt;br/&gt;&lt;br/&gt;VLM Agent+机械臂手柄controller+摄像头+机械臂能解决的问题，必须是非常精细的非标化场景。&lt;br/&gt;&lt;br/&gt;我最开始预想的是手术机器人，全民切包皮，全民光子嫩肤，全民急救创伤缝合，还有高定蛋糕、玉石雕刻、打银镯子、切割钻石、镶嵌宝石等等，&lt;br/&gt;&lt;br/&gt;perplexity给我找了三十个场景，&lt;br/&gt;&lt;br/&gt;我个人感觉，如果这轮robot use机械臂能进军高定服装、高定婚礼、高级化妆，会是非常棒的场景，&lt;br/&gt;&lt;br/&gt;还有门诊社区医院的咽拭子采样，定制助听器，定制假牙，定制假腿假胳膊中间的人工步骤，&lt;br/&gt;&lt;br/&gt;还有大型非标准化工业品比如飞机、轮船、高铁的喷漆和检验，核电站的检修和操作之类的。&lt;br/&gt;&lt;br/&gt;还有一种我能想到的，就是远郊、森林、荒野的那些交通、物流、光伏、电力设备维护。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZlnWqFWAAAxuQI.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;工业流水线在30年前就已经能100%高速准确灌装可乐了，而且所有瑕疵错误全自动挑出来，全智能控制+统计+可视化，如果机械臂做不到这一点，那就隔绝了99%场景，只能找一些非常细分的场景，&lt;br/&gt;&lt;br/&gt;VLM Agent+机械臂手柄controller+摄像头+机械臂能解决的问题，必须是非常精细的非标化场景。&lt;br/&gt;&lt;br/&gt;我最开始预想的是手术机器人，全民切包皮，全民光子嫩肤，全民急救创伤缝合，还有高定蛋糕、玉石雕刻、打银镯子、切割钻石、镶嵌宝石等等，&lt;br/&gt;&lt;br/&gt;perplexity给我找了三十个场景，&lt;br/&gt;&lt;br/&gt;我个人感觉，如果这轮robot use机械臂能进军高定服装、高定婚礼、高级化妆，会是非常棒的场景，&lt;br/&gt;&lt;br/&gt;还有门诊社区医院的咽拭子采样，定制助听器，定制假牙，定制假腿假胳膊中间的人工步骤，&lt;br/&gt;&lt;br/&gt;还有大型非标准化工业品比如飞机、轮船、高铁的喷漆和检验，核电站的检修和操作之类的。&lt;br/&gt;&lt;br/&gt;还有一种我能想到的，就是远郊、森林、荒野的那些交通、物流、光伏、电力设备维护。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZlnWqFWAAAxuQI.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2132851477362229717</guid>
+      <pubDate>Tue, 15 Dec 2026 14:53:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>考公上岸率太低了，国考1%，省考3~5%，你难道让剩下95%的考生一年年考试当分母吗？ 还</title>
+      <link>https://x.com/lidangzzz/status/2132847282479346016</link>
+      <description>&lt;p&gt;考公上岸率太低了，国考1%，省考3~5%，你难道让剩下95%的考生一年年考试当分母吗？&lt;br/&gt;&lt;br/&gt;还有一个问题，就是考公考编这些人也非常下贱，要么北京上海深圳天津，要么去大省会，真正有缺口的西藏贵州云南县城的岗位，他们死活看不上，他们认为这些地方比非洲还落后，让他们报考完全是在侮辱自己。&lt;br/&gt;&lt;br/&gt;唯一还能稍微适合考公的岗位，就是分数太低被滑档去了垃圾预防医学，虽然在医学产业内部这个学历已经死无葬身之地，但好歹能考个卫健委之类的上岸，尤其是云贵川、新疆、西藏下面的地级市和县级市。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/KevinXu39101564/status/2132767792055374003"&gt;@KevinXu39101564&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@lidangzzz 虽然立党的智力是勃勃的三倍，但是我还是想说文科最佳出路是本科就去全力考公，文科考公才是正道&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;考公上岸率太低了，国考1%，省考3~5%，你难道让剩下95%的考生一年年考试当分母吗？&lt;br/&gt;&lt;br/&gt;还有一个问题，就是考公考编这些人也非常下贱，要么北京上海深圳天津，要么去大省会，真正有缺口的西藏贵州云南县城的岗位，他们死活看不上，他们认为这些地方比非洲还落后，让他们报考完全是在侮辱自己。&lt;br/&gt;&lt;br/&gt;唯一还能稍微适合考公的岗位，就是分数太低被滑档去了垃圾预防医学，虽然在医学产业内部这个学历已经死无葬身之地，但好歹能考个卫健委之类的上岸，尤其是云贵川、新疆、西藏下面的地级市和县级市。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/KevinXu39101564/status/2132767792055374003"&gt;@KevinXu39101564&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@lidangzzz 虽然立党的智力是勃勃的三倍，但是我还是想说文科最佳出路是本科就去全力考公，文科考公才是正道&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2132847282479346016</guid>
+      <pubDate>Tue, 15 Dec 2026 14:36:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>GPT-6.3 Astra这东西发布后，所有不用VLM Agent+机械臂游戏手柄的公司，还在尝试做VLA</title>
+      <link>https://x.com/lidangzzz/status/2132846073404182873</link>
+      <description>&lt;p&gt;GPT-6.3 Astra这东西发布后，所有不用VLM Agent+机械臂游戏手柄的公司，还在尝试做VLA和JEPA approach的公司，还有一批中华田园土味世界模型公司，基本都判死刑了。&lt;br/&gt;&lt;br/&gt;当然另一个更大的问题是，这些人是巨大的一个群体，因为我的这个观点，他们已经追着骂我半年的时间了，他们坚信他们是最后的赢家。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;GPT-6.3 Astra这东西发布后，所有不用VLM Agent+机械臂游戏手柄的公司，还在尝试做VLA和JEPA approach的公司，还有一批中华田园土味世界模型公司，基本都判死刑了。&lt;br/&gt;&lt;br/&gt;当然另一个更大的问题是，这些人是巨大的一个群体，因为我的这个观点，他们已经追着骂我半年的时间了，他们坚信他们是最后的赢家。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2132846073404182873</guid>
+      <pubDate>Tue, 15 Dec 2026 14:31:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>《立党基础教育》最核心的精髓，一个是给6岁孩子孩子买mac mini+大显示器，一个是订阅</title>
+      <link>https://x.com/lidangzzz/status/2132829825664463120</link>
+      <description>&lt;p&gt;《立党基础教育》最核心的精髓，一个是给6岁孩子孩子买mac mini+大显示器，一个是订阅coding plan（claude/OpenAI/智谱/kimi/阿里/grok），&lt;br/&gt;&lt;br/&gt;最核心是建立“党哥家庭图书馆”，卧室装满这些书，可以陪伴孩子从6岁到18岁的数学物理计算机教材，让孩子随机翻、随机看、躺着看、拉屎看，挖掘天赋潜能。&lt;br/&gt;&lt;br/&gt;一定要听党哥的，党哥就住天津图书大厦旁边，这些书党哥没给童年的自己买齐，党哥想扇自己100个大嘴巴子，你们一定不要给自己家聪明的孩子留遗憾，先把书买齐了，孩子只看10%，每本书只看一章，都是有用的。&lt;br/&gt;&lt;br/&gt;1. 小学、初中、高中全年级的数学、物理、信息学基础官方教材；&lt;br/&gt;&lt;br/&gt;2. 小学、初中、高中全年级的数学、物理、信息学学科竞赛教材和题集；&lt;br/&gt;&lt;br/&gt;上面这些书一定要买齐，供孩子随时按照兴趣翻阅，吃饭时翻阅，拉屎时翻阅，无聊时翻阅，&lt;br/&gt;&lt;br/&gt;3. 大学本科基础数学教材《微积分》《线性代数》《概率统计》《复变函数》，如果孩子看得津津有味并且觉得太简单，立刻按照北大数学系培养方案继续买实分析、高代、抽代、组合数学等等，&lt;br/&gt;&lt;br/&gt;喜欢物理直接买四大力学教材，或者直接买《费曼物理学讲义》，按照孩子需求买齐买全，挖掘孩子在数学和物理上的最大天赋；&lt;br/&gt;&lt;br/&gt;4. 一定要买齐计算机教材，从6岁可以陪伴到60岁的几本书，都是党哥自己掏真金白银在天津或者Texas亲自买过的纸质书，哈佛MIT斯坦福也用这些书当做本科生或者graduate level（硕士博士阶段课程）教材，记住，一定要买齐，摆孩子卧室里，让孩子随机翻阅，随机看，拉屎看，吃饭看，睡觉看，周末看，看一章节就算稳赚。&lt;br/&gt;&lt;br/&gt;记住，这些书尽量买齐，在中国就买影印版中文翻译版，一本书50块钱，买齐了并不贵，在英语国家可以买二手英文版，这些书可以陪伴绝大多数人从6岁到60岁。&lt;br/&gt;&lt;br/&gt;a. 《Python Crash Course: A Hands-on, Project-based Introduction to Programming》（Python编程：从入门到实践），孩子的第一本编程书，让孩子一边拿着书，一边对着电脑敲敲敲，敲敲敲，敲敲敲，&lt;br/&gt;&lt;br/&gt;python入门了以后，可以买《Thinking in Java》《C++ Primer》，挑着学Java和C++这两本书；&lt;br/&gt;&lt;br/&gt;b. 计算机三套经典，党哥都买了纸质版，党哥都没看完。&lt;br/&gt;&lt;br/&gt;- 计算机基础教材CSAPP《Computer Systems A Programmers Perspective》（CSAPP）&lt;br/&gt;&lt;br/&gt;- 算法和数据结构圣经《introduction to algorithms》（算法导论）&lt;br/&gt;&lt;br/&gt;- 可以陪伴到50岁、几代人读的圣经大套装《The Art of Computer Programming》（TAOCP）&lt;br/&gt;&lt;br/&gt;记住，党哥没看完是因为岁数太大了（算法导论看得最多，其他两本进度很少），你的孩子只有6~18岁，如果激发了巨大的兴趣，你的孩子是完完全全有精力看完的。&lt;br/&gt;&lt;br/&gt;如果18岁之前能扎扎实实看完这三本书，可以说比Google和Meta里面90%的员工要强。&lt;br/&gt;&lt;br/&gt;c. 全球公认的计算机其余主要专业教材&lt;br/&gt;&lt;br/&gt;操作系统《Operating Systems Concepts》（操作系统概念，恐龙书）&lt;br/&gt;&lt;br/&gt;编译原理《Compilers: Principles, Techniques, and Tools》（编译原理，龙书）&lt;br/&gt;《Modern Compiler Implementation in C》（现代编译原理，虎书）&lt;br/&gt;《Advanced Compiler Design and Implementation》（编译器设计与实现，鲸书）&lt;br/&gt;&lt;br/&gt;数据库《Database System Concepts》（数据库概念）&lt;br/&gt;&lt;br/&gt;计算机网络《Computer Networks》Andrew S. Tanenbaum&lt;br/&gt;&lt;br/&gt;计算机图形学《Fundamentals of Computer Graphics》（图形学虎书）&lt;br/&gt;&lt;br/&gt;机器学习和深度学习《Pattern Recognition and Machine Learning》(PRML）和《Deep Learning》 by MIT Press&lt;br/&gt;&lt;br/&gt;党哥不是拉书单，党哥给你推荐图书是非常谨慎小心的，已经砍到不能再砍，精简到不能再精简了，精简到再砍掉任何一本就会出现大问题了，&lt;br/&gt;&lt;br/&gt;记住，这些计算机科学computer science书籍，要买全，买齐，在中国大陆就买影印版、翻译版，在美国就买二手，把这些书整整齐齐放在孩子书架上，&lt;br/&gt;&lt;br/&gt;孩子靠兴趣驱动学习时，是跳跃的、离散的、冲动的，也许孩子感兴趣两个月看完一本书，也许两年翻不了三页，也许一本书只看零星两三章，&lt;br/&gt;&lt;br/&gt;但是一定要给孩子买齐、买全、买完整，放在卧室书架上，吃饭看、拉屎看、无聊看、闲着看、呆着看、随机翻看、边看边敲、边看边在claude code里实现，&lt;br/&gt;&lt;br/&gt;一定要买齐，在家里置办“党哥家庭图书馆”，孩子对知识的欲望和冲动，远比对抖音直播间大美女的冲动要强烈得多，当冲动来临的时候，一定要做好图书、知识、教材的准备，让孩子凭借一腔热血和兴趣，选择随机翻阅和学习。&lt;br/&gt;&lt;br/&gt;当然，另一件重要的事情，就是听党哥的话，围绕北京、上海、深圳、bay area全球四大科技中心，每个月至少带孩子逛一次电子展、科技展会、技术大会、学术会议、路演日、融资大会、技术沙龙、AI线下沙龙、技术公开课、产业大会、学校技术论坛、学校学术展览，逐步建立世界观，认识技术，认识产业，认识各行各业，形成自己的价值观，并且开始接触一些各行各业的“大朋友”，&lt;br/&gt;&lt;br/&gt;当这些大朋友给孩子一些启发的时候，孩子就会立刻回家，闷头去翻这些教材，继续去补充营养，带着白天开会时满脑子的小问号，回到自己的“党哥家庭图书馆”，去狠狠恶补自己欠缺的知识。&lt;br/&gt;&lt;br/&gt;记住，除了买mac mini+大显示器+人体工程学座椅+订阅coding plan，除了开会，家长首先要做到的，就是买书，买书，买书，买书，买书，买书，买书，买书，买书。&lt;br/&gt;&lt;br/&gt;如果要看视频课程，可以按照csdiy wiki上面课程去学习，可以上B站上中文平替，&lt;br/&gt;&lt;br/&gt;先从哈佛CS50起，接下来看UC Berkeley CS61A、CS61B、CS61C，然后按照csdiy wiki上面对应的视频课程自己去学习，一般youtube有原版，B站有翻译版本。&lt;br/&gt;&lt;br/&gt;让孩子自己自由随机去挑感兴趣的视频去跟着学。&lt;br/&gt;&lt;br/&gt;但是一定他妈给我把这些书给孩子买齐，买全，加起来没有几千块钱，能改变你的孩子一辈子的命运，让他获得一个9位数的人生。&lt;br/&gt;&lt;br/&gt;现在就给我去京东天猫拼多多闲鱼去下单，给我买！！！！&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;《立党基础教育》最核心的精髓，一个是给6岁孩子孩子买mac mini+大显示器，一个是订阅coding plan（claude/OpenAI/智谱/kimi/阿里/grok），&lt;br/&gt;&lt;br/&gt;最核心是建立“党哥家庭图书馆”，卧室装满这些书，可以陪伴孩子从6岁到18岁的数学物理计算机教材，让孩子随机翻、随机看、躺着看、拉屎看，挖掘天赋潜能。&lt;br/&gt;&lt;br/&gt;一定要听党哥的，党哥就住天津图书大厦旁边，这些书党哥没给童年的自己买齐，党哥想扇自己100个大嘴巴子，你们一定不要给自己家聪明的孩子留遗憾，先把书买齐了，孩子只看10%，每本书只看一章，都是有用的。&lt;br/&gt;&lt;br/&gt;1. 小学、初中、高中全年级的数学、物理、信息学基础官方教材；&lt;br/&gt;&lt;br/&gt;2. 小学、初中、高中全年级的数学、物理、信息学学科竞赛教材和题集；&lt;br/&gt;&lt;br/&gt;上面这些书一定要买齐，供孩子随时按照兴趣翻阅，吃饭时翻阅，拉屎时翻阅，无聊时翻阅，&lt;br/&gt;&lt;br/&gt;3. 大学本科基础数学教材《微积分》《线性代数》《概率统计》《复变函数》，如果孩子看得津津有味并且觉得太简单，立刻按照北大数学系培养方案继续买实分析、高代、抽代、组合数学等等，&lt;br/&gt;&lt;br/&gt;喜欢物理直接买四大力学教材，或者直接买《费曼物理学讲义》，按照孩子需求买齐买全，挖掘孩子在数学和物理上的最大天赋；&lt;br/&gt;&lt;br/&gt;4. 一定要买齐计算机教材，从6岁可以陪伴到60岁的几本书，都是党哥自己掏真金白银在天津或者Texas亲自买过的纸质书，哈佛MIT斯坦福也用这些书当做本科生或者graduate level（硕士博士阶段课程）教材，记住，一定要买齐，摆孩子卧室里，让孩子随机翻阅，随机看，拉屎看，吃饭看，睡觉看，周末看，看一章节就算稳赚。&lt;br/&gt;&lt;br/&gt;记住，这些书尽量买齐，在中国就买影印版中文翻译版，一本书50块钱，买齐了并不贵，在英语国家可以买二手英文版，这些书可以陪伴绝大多数人从6岁到60岁。&lt;br/&gt;&lt;br/&gt;a. 《Python Crash Course: A Hands-on, Project-based Introduction to Programming》（Python编程：从入门到实践），孩子的第一本编程书，让孩子一边拿着书，一边对着电脑敲敲敲，敲敲敲，敲敲敲，&lt;br/&gt;&lt;br/&gt;python入门了以后，可以买《Thinking in Java》《C++ Primer》，挑着学Java和C++这两本书；&lt;br/&gt;&lt;br/&gt;b. 计算机三套经典，党哥都买了纸质版，党哥都没看完。&lt;br/&gt;&lt;br/&gt;- 计算机基础教材CSAPP《Computer Systems A Programmers Perspective》（CSAPP）&lt;br/&gt;&lt;br/&gt;- 算法和数据结构圣经《introduction to algorithms》（算法导论）&lt;br/&gt;&lt;br/&gt;- 可以陪伴到50岁、几代人读的圣经大套装《The Art of Computer Programming》（TAOCP）&lt;br/&gt;&lt;br/&gt;记住，党哥没看完是因为岁数太大了（算法导论看得最多，其他两本进度很少），你的孩子只有6~18岁，如果激发了巨大的兴趣，你的孩子是完完全全有精力看完的。&lt;br/&gt;&lt;br/&gt;如果18岁之前能扎扎实实看完这三本书，可以说比Google和Meta里面90%的员工要强。&lt;br/&gt;&lt;br/&gt;c. 全球公认的计算机其余主要专业教材&lt;br/&gt;&lt;br/&gt;操作系统《Operating Systems Concepts》（操作系统概念，恐龙书）&lt;br/&gt;&lt;br/&gt;编译原理《Compilers: Principles, Techniques, and Tools》（编译原理，龙书）&lt;br/&gt;《Modern Compiler Implementation in C》（现代编译原理，虎书）&lt;br/&gt;《Advanced Compiler Design and Implementation》（编译器设计与实现，鲸书）&lt;br/&gt;&lt;br/&gt;数据库《Database System Concepts》（数据库概念）&lt;br/&gt;&lt;br/&gt;计算机网络《Computer Networks》Andrew S. Tanenbaum&lt;br/&gt;&lt;br/&gt;计算机图形学《Fundamentals of Computer Graphics》（图形学虎书）&lt;br/&gt;&lt;br/&gt;机器学习和深度学习《Pattern Recognition and Machine Learning》(PRML）和《Deep Learning》 by MIT Press&lt;br/&gt;&lt;br/&gt;党哥不是拉书单，党哥给你推荐图书是非常谨慎小心的，已经砍到不能再砍，精简到不能再精简了，精简到再砍掉任何一本就会出现大问题了，&lt;br/&gt;&lt;br/&gt;记住，这些计算机科学computer science书籍，要买全，买齐，在中国大陆就买影印版、翻译版，在美国就买二手，把这些书整整齐齐放在孩子书架上，&lt;br/&gt;&lt;br/&gt;孩子靠兴趣驱动学习时，是跳跃的、离散的、冲动的，也许孩子感兴趣两个月看完一本书，也许两年翻不了三页，也许一本书只看零星两三章，&lt;br/&gt;&lt;br/&gt;但是一定要给孩子买齐、买全、买完整，放在卧室书架上，吃饭看、拉屎看、无聊看、闲着看、呆着看、随机翻看、边看边敲、边看边在claude code里实现，&lt;br/&gt;&lt;br/&gt;一定要买齐，在家里置办“党哥家庭图书馆”，孩子对知识的欲望和冲动，远比对抖音直播间大美女的冲动要强烈得多，当冲动来临的时候，一定要做好图书、知识、教材的准备，让孩子凭借一腔热血和兴趣，选择随机翻阅和学习。&lt;br/&gt;&lt;br/&gt;当然，另一件重要的事情，就是听党哥的话，围绕北京、上海、深圳、bay area全球四大科技中心，每个月至少带孩子逛一次电子展、科技展会、技术大会、学术会议、路演日、融资大会、技术沙龙、AI线下沙龙、技术公开课、产业大会、学校技术论坛、学校学术展览，逐步建立世界观，认识技术，认识产业，认识各行各业，形成自己的价值观，并且开始接触一些各行各业的“大朋友”，&lt;br/&gt;&lt;br/&gt;当这些大朋友给孩子一些启发的时候，孩子就会立刻回家，闷头去翻这些教材，继续去补充营养，带着白天开会时满脑子的小问号，回到自己的“党哥家庭图书馆”，去狠狠恶补自己欠缺的知识。&lt;br/&gt;&lt;br/&gt;记住，除了买mac mini+大显示器+人体工程学座椅+订阅coding plan，除了开会，家长首先要做到的，就是买书，买书，买书，买书，买书，买书，买书，买书，买书。&lt;br/&gt;&lt;br/&gt;如果要看视频课程，可以按照csdiy wiki上面课程去学习，可以上B站上中文平替，&lt;br/&gt;&lt;br/&gt;先从哈佛CS50起，接下来看UC Berkeley CS61A、CS61B、CS61C，然后按照csdiy wiki上面对应的视频课程自己去学习，一般youtube有原版，B站有翻译版本。&lt;br/&gt;&lt;br/&gt;让孩子自己自由随机去挑感兴趣的视频去跟着学。&lt;br/&gt;&lt;br/&gt;但是一定他妈给我把这些书给孩子买齐，买全，加起来没有几千块钱，能改变你的孩子一辈子的命运，让他获得一个9位数的人生。&lt;br/&gt;&lt;br/&gt;现在就给我去京东天猫拼多多闲鱼去下单，给我买！！！！&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2132829825664463120</guid>
+      <pubDate>Tue, 15 Dec 2026 13:27:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>RT @changwei1006: 我不知道国外怎么样 但是我知道台湾也有类似的问题，就是台湾岛内的顶尖大学文科生就</title>
+      <link>https://x.com/changwei1006/status/2132825593188417633</link>
+      <description>&lt;p&gt;我不知道国外怎么样&lt;br/&gt;但是我知道台湾也有类似的问题，就是台湾岛内的顶尖大学文科生就业情况不如普通高职科大的理工科学生&lt;br/&gt;例如逢甲、高科的电子电机系学生去台积电修机台去电子五哥甚至去各种中小fab(less)做FAE，年薪可能都比台大政大师大去做保险，助理，管培生的待遇要好一点&lt;br/&gt;而且台湾还有一个是大&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/changwei1006/status/2132706913297289260"&gt;@changwei1006&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@lidangzzz 第二个回复属实是表演欲爆棚的嘉豪言论&lt;br/&gt;其实大部分理科生歧视文科的点并不是『文科生不为面包而低头』&lt;br/&gt;而是歧视『因为理科太难学不会才选文科，但是却包装成自己因为理想而选择文科』的嘉豪行为&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;我不知道国外怎么样&lt;br/&gt;但是我知道台湾也有类似的问题，就是台湾岛内的顶尖大学文科生就业情况不如普通高职科大的理工科学生&lt;br/&gt;例如逢甲、高科的电子电机系学生去台积电修机台去电子五哥甚至去各种中小fab(less)做FAE，年薪可能都比台大政大师大去做保险，助理，管培生的待遇要好一点&lt;br/&gt;而且台湾还有一个是大&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/changwei1006/status/2132706913297289260"&gt;@changwei1006&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@lidangzzz 第二个回复属实是表演欲爆棚的嘉豪言论&lt;br/&gt;其实大部分理科生歧视文科的点并不是『文科生不为面包而低头』&lt;br/&gt;而是歧视『因为理科太难学不会才选文科，但是却包装成自己因为理想而选择文科』的嘉豪行为&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/changwei1006/status/2132825593188417633</guid>
+      <pubDate>Tue, 15 Dec 2026 13:10:22 +0000</pubDate>
+    </item>
     <item>
       <title>隔壁大批文科生正在讨论我的《上岸》观后感， 上千名文科生已经彻底急哭，开始给我扣</title>
       <link>https://x.com/lidangzzz/status/2132697668543783279</link>
