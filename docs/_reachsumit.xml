@@ -6,7 +6,55 @@
     <description>Posts from x.com/_reachsumit</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 16 Dec 2026 00:53:46 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 07:12:54 +0000</lastBuildDate>
+    <item>
+      <title>jina-decision-v1：来自语言模型从未生成的令牌的高效决策 @tonylittlewine 等人。 Ji</title>
+      <link>https://x.com/_reachsumit/status/2133098022347428345</link>
+      <description>&lt;p&gt;jina-decision-v1：来自语言模型从未生成的令牌的高效决策&lt;br/&gt;&lt;br/&gt;@tonylittlewine 等人。 JinaAI 提出了一种决策模型，可以直接根据提示对呼叫者定义的答案进行评分，而无需生成文本。&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.23866&lt;br/&gt;🤗https://huggingface.co/jinaai/jina-decision-v1&lt;/p&gt;&lt;p&gt;jina-decision-v1: Efficient Decisions from a Token the Language Model Never Generates&lt;br/&gt;&lt;br/&gt;@tonylittlewine et al. at JinaAI propose a decision model that scores caller-defined answers directly from a prompt without generating text.&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.23866&lt;br/&gt;🤗https://huggingface.co/jinaai/jina-decision-v1&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;jina-decision-v1：来自语言模型从未生成的令牌的高效决策&lt;br/&gt;&lt;br/&gt;@tonylittlewine 等人。 JinaAI 提出了一种决策模型，可以直接根据提示对呼叫者定义的答案进行评分，而无需生成文本。&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.23866&lt;br/&gt;🤗https://huggingface.co/jinaai/jina-decision-v1&lt;/p&gt;&lt;p&gt;jina-decision-v1: Efficient Decisions from a Token the Language Model Never Generates&lt;br/&gt;&lt;br/&gt;@tonylittlewine et al. at JinaAI propose a decision model that scores caller-defined answers directly from a prompt without generating text.&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.23866&lt;br/&gt;🤗https://huggingface.co/jinaai/jina-decision-v1&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2133098022347428345</guid>
+      <pubDate>Wed, 16 Dec 2026 07:12:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>通过因果推理释放 MLLM 的嵌入潜力 引入因果干预框架，修剪低效推理步骤并重新分配令</title>
+      <link>https://x.com/_reachsumit/status/2133097763353358387</link>
+      <description>&lt;p&gt;通过因果推理释放 MLLM 的嵌入潜力&lt;br/&gt;&lt;br/&gt;引入因果干预框架，修剪低效推理步骤并重新分配令牌级信用以提高多模式嵌入质量。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.24726&lt;/p&gt;&lt;p&gt;Unlocking the Embedding Potential of MLLMs through Causal Reasoning&lt;br/&gt;&lt;br/&gt;Introduces a causal-intervention framework that prunes low-utility reasoning steps and redistributes token-level credit to improve multimodal embedding quality.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.24726&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;通过因果推理释放 MLLM 的嵌入潜力&lt;br/&gt;&lt;br/&gt;引入因果干预框架，修剪低效推理步骤并重新分配令牌级信用以提高多模式嵌入质量。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.24726&lt;/p&gt;&lt;p&gt;Unlocking the Embedding Potential of MLLMs through Causal Reasoning&lt;br/&gt;&lt;br/&gt;Introduces a causal-intervention framework that prunes low-utility reasoning steps and redistributes token-level credit to improve multimodal embedding quality.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.24726&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2133097763353358387</guid>
+      <pubDate>Wed, 16 Dec 2026 07:11:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>信息检索和 RAG 中的形式偏差：偏好、机制、缓解措施和挑战 审查检索器根据作者、长度</title>
+      <link>https://x.com/_reachsumit/status/2133097664644616602</link>
+      <description>&lt;p&gt;信息检索和 RAG 中的形式偏差：偏好、机制、缓解措施和挑战&lt;br/&gt;&lt;br/&gt;审查检索器根据作者、长度和位置等呈现线索（而不仅仅是内容）对文档进行排名的证据。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.24877&lt;br/&gt;👨🏽‍💻 https://github.com/sarendis56/Awesome-Form-Bias-IR-RAG&lt;/p&gt;&lt;p&gt;Form Bias in Information Retrieval and RAG: Preferences, Mechanisms, Mitigations, and Challenges&lt;br/&gt;&lt;br/&gt;Reviews evidence that retrievers rank documents by presentation cues like author, length, and position, not just content.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.24877&lt;br/&gt;👨🏽‍💻 https://github.com/sarendis56/Awesome-Form-Bias-IR-RAG&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;信息检索和 RAG 中的形式偏差：偏好、机制、缓解措施和挑战&lt;br/&gt;&lt;br/&gt;审查检索器根据作者、长度和位置等呈现线索（而不仅仅是内容）对文档进行排名的证据。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.24877&lt;br/&gt;👨🏽‍💻 https://github.com/sarendis56/Awesome-Form-Bias-IR-RAG&lt;/p&gt;&lt;p&gt;Form Bias in Information Retrieval and RAG: Preferences, Mechanisms, Mitigations, and Challenges&lt;br/&gt;&lt;br/&gt;Reviews evidence that retrievers rank documents by presentation cues like author, length, and position, not just content.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.24877&lt;br/&gt;👨🏽‍💻 https://github.com/sarendis56/Awesome-Form-Bias-IR-RAG&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2133097664644616602</guid>
+      <pubDate>Wed, 16 Dec 2026 07:11:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>如果推荐系统是电路会怎样？ @MattAttimonelli 等人。建议用电路头替换基于因式分解的</title>
+      <link>https://x.com/_reachsumit/status/2133097513377046871</link>
+      <description>&lt;p&gt;如果推荐系统是电路会怎样？&lt;br/&gt;&lt;br/&gt;@MattAttimonelli 等人。建议用电路头替换基于因式分解的推荐器中的点积，从而无需负采样即可进行最大似然训练。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.22996&lt;br/&gt;👨🏽‍💻 https://anonymous.4open.science/r/CiRe-2B56&lt;/p&gt;&lt;p&gt;What If Recommender Systems Were Circuits?&lt;br/&gt;&lt;br/&gt;@MattAttimonelli et al. propose replacing the dot product in factorisation-based recommenders with a circuit head that enables maximum-likelihood training without negative sampling.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.22996&lt;br/&gt;👨🏽‍💻 https://anonymous.4open.science/r/CiRe-2B56&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;如果推荐系统是电路会怎样？&lt;br/&gt;&lt;br/&gt;@MattAttimonelli 等人。建议用电路头替换基于因式分解的推荐器中的点积，从而无需负采样即可进行最大似然训练。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.22996&lt;br/&gt;👨🏽‍💻 https://anonymous.4open.science/r/CiRe-2B56&lt;/p&gt;&lt;p&gt;What If Recommender Systems Were Circuits?&lt;br/&gt;&lt;br/&gt;@MattAttimonelli et al. propose replacing the dot product in factorisation-based recommenders with a circuit head that enables maximum-likelihood training without negative sampling.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.22996&lt;br/&gt;👨🏽‍💻 https://anonymous.4open.science/r/CiRe-2B56&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2133097513377046871</guid>
+      <pubDate>Wed, 16 Dec 2026 07:10:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>三十年后的查询可能性 @nour_jedidi 等人。建议使用仅针对下一个标记预测进行预训练的</title>
+      <link>https://x.com/_reachsumit/status/2133097289925407137</link>
+      <description>&lt;p&gt;三十年后的查询可能性&lt;br/&gt;&lt;br/&gt;@nour_jedidi 等人。建议使用仅针对下一个标记预测进行预训练的 0.6B 仅解码器变压器 LM 来估计查询可能性，改进基于相关性的模型并充当无监督重排序器。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.25077&lt;/p&gt;&lt;p&gt;Query Likelihood, Three Decades Later&lt;br/&gt;&lt;br/&gt;@nour_jedidi et al. propose estimating query likelihood with a 0.6B decoder-only transformer LM pre-trained only on next-token prediction, improving relevance-based models and serving as an unsupervised reranker.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.25077&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;三十年后的查询可能性&lt;br/&gt;&lt;br/&gt;@nour_jedidi 等人。建议使用仅针对下一个标记预测进行预训练的 0.6B 仅解码器变压器 LM 来估计查询可能性，改进基于相关性的模型并充当无监督重排序器。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.25077&lt;/p&gt;&lt;p&gt;Query Likelihood, Three Decades Later&lt;br/&gt;&lt;br/&gt;@nour_jedidi et al. propose estimating query likelihood with a 0.6B decoder-only transformer LM pre-trained only on next-token prediction, improving relevance-based models and serving as an unsupervised reranker.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.25077&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2133097289925407137</guid>
+      <pubDate>Wed, 16 Dec 2026 07:09:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>一次理解，多次检索：SAADI 用于单遍检索长文档中的分布式证据 @zeinabTaghavi 等人。</title>
+      <link>https://x.com/_reachsumit/status/2133097030323208531</link>
+      <description>&lt;p&gt;一次理解，多次检索：SAADI 用于单遍检索长文档中的分布式证据&lt;br/&gt;&lt;br/&gt;@zeinabTaghavi 等人。在索引时构建文档状态，以便单遍检索分布式证据。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.23014&lt;br/&gt;👨🏽‍💻 https://github.com/ZeinabTaghavi/SAADI&lt;/p&gt;&lt;p&gt;Understand Once, Retrieve Many Times: SAADI for Single-Pass Retrieval of Distributed Evidence in Long Documents&lt;br/&gt;&lt;br/&gt;@zeinabTaghavi et al. build document state at index time for single-pass retrieval of distributed evidence.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.23014&lt;br/&gt;👨🏽‍💻 https://github.com/ZeinabTaghavi/SAADI&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;一次理解，多次检索：SAADI 用于单遍检索长文档中的分布式证据&lt;br/&gt;&lt;br/&gt;@zeinabTaghavi 等人。在索引时构建文档状态，以便单遍检索分布式证据。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.23014&lt;br/&gt;👨🏽‍💻 https://github.com/ZeinabTaghavi/SAADI&lt;/p&gt;&lt;p&gt;Understand Once, Retrieve Many Times: SAADI for Single-Pass Retrieval of Distributed Evidence in Long Documents&lt;br/&gt;&lt;br/&gt;@zeinabTaghavi et al. build document state at index time for single-pass retrieval of distributed evidence.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.23014&lt;br/&gt;👨🏽‍💻 https://github.com/ZeinabTaghavi/SAADI&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2133097030323208531</guid>
+      <pubDate>Wed, 16 Dec 2026 07:08:57 +0000</pubDate>
+    </item>
     <item>
       <title>Valen-Decision-1.5 技术报告 发布五个开放决策模型 (0.8B–27B)，一次性返回文本、图</title>
       <link>https://x.com/_reachsumit/status/2133002609506337092</link>
