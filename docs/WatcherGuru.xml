@@ -6,7 +6,15 @@
     <description>Posts from x.com/WatcherGuru</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 16 Dec 2026 18:55:51 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 19:14:57 +0000</lastBuildDate>
+    <item>
+      <title>最新消息：Meta 计划销毁多达 20,000,000 本书来训练其人工智能。</title>
+      <link>https://x.com/WatcherGuru/status/2133279731848237541</link>
+      <description>&lt;p&gt;最新消息：Meta 计划销毁多达 20,000,000 本书来训练其人工智能。&lt;/p&gt;&lt;p&gt;JUST IN: Meta planned to destroy up to 20,000,000 books to train its AI.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;最新消息：Meta 计划销毁多达 20,000,000 本书来训练其人工智能。&lt;/p&gt;&lt;p&gt;JUST IN: Meta planned to destroy up to 20,000,000 books to train its AI.&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/WatcherGuru/status/2133279731848237541</guid>
+      <pubDate>Wed, 16 Dec 2026 19:14:57 +0000</pubDate>
+    </item>
     <item>
       <title>https://watcherguru.com/alert/pXoEOpF</title>
       <link>https://x.com/WatcherGuru/status/2133274926979186800</link>
@@ -898,14 +906,6 @@
       <content:encoded>&lt;p&gt;刚刚：🇺🇸 美国社会保障管理局在网络攻击后切断了州失业系统的数据访问，扰乱了失业救济金。&lt;/p&gt;&lt;p&gt;JUST IN: 🇺🇸 US Social Security Administration cuts off data access for state unemployment systems following cyberattacks, disrupting unemployment benefits.&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/WatcherGuru/status/2131934420403892692</guid>
       <pubDate>Sun, 13 Dec 2026 02:09:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>https://watcherguru.com/alert/XAwckLR</title>
-      <link>https://x.com/WatcherGuru/status/2131911823670882422</link>
-      <description>&lt;p&gt;https://watcherguru.com/alert/XAwckLR&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;https://watcherguru.com/alert/XAwckLR&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/WatcherGuru/status/2131911823670882422</guid>
-      <pubDate>Sun, 13 Dec 2026 00:39:22 +0000</pubDate>
     </item>
   </channel>
 </rss>

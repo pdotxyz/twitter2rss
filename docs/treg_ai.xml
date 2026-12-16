@@ -6,7 +6,19 @@
     <description>Posts from x.com/treg_ai</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 16 Dec 2026 12:01:26 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 18:33:05 +0000</lastBuildDate>
+    <item>
+      <title>RT @tomosman: 一个领域进来，一家公司的整个剧本出去。 我们刚刚推出了 Treg Company API。 我给了</title>
+      <link>https://x.com/tomosman/status/2133269197912424561</link>
+      <description>&lt;p&gt;一个领域进来，一家公司的整个剧本出去。&lt;br/&gt;&lt;br/&gt;我们刚刚推出了 Treg Company API。&lt;br/&gt;&lt;br/&gt;我给了它@Lovable。我的经纪人找到了 5 轮融资、79 个空缺职位、技术堆栈、谁负责增长以及哪些广告实际上是他们的。&lt;br/&gt;&lt;br/&gt;DM 我这个视频作为提示。&lt;/p&gt;&lt;p&gt;One domain in. A company’s entire playbook out.&lt;br/&gt;&lt;br/&gt;We just launched the Treg Company API.&lt;br/&gt;&lt;br/&gt;I gave it @Lovable. My agent found 5 funding rounds, 79 open roles, the tech stack, who runs growth and which ads were actually theirs.&lt;br/&gt;&lt;br/&gt;DM me this video for the prompt.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2133268475066126336/img/pAWRSKC0PQDAiviN.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/treg_ai/status/2133170631655264474"&gt;@treg_ai&lt;/a&gt;&lt;/p&gt;&lt;p&gt;介绍公司API&lt;br/&gt;&lt;br/&gt;以 10 倍的价格和更快的速度获取任何公司的经过验证的信息&lt;br/&gt;&lt;br/&gt;请在 http://treg.to/company-api 尝试一下&lt;br/&gt;&lt;br/&gt;→ 每家公司 0.05 美元，而不是 PitchBook 每年约 2.5 万美元&lt;br/&gt;→ 已验证的公司记录：技术堆栈、决策者、招聘......&lt;br/&gt;→ 按行业、规模、位置和技术搜索&lt;br/&gt;&lt;br/&gt;开源，0% 标记，由 @typesafeai 提供支持 &lt;br/&gt;&lt;br/&gt;尝试一下 Claude 的做法：“纽约有 50-500 名员工的公司正在招聘并拥有一名首席技术官”&lt;br/&gt;&lt;br/&gt;下面的 Git 存储库👇&lt;/p&gt;&lt;p&gt;Introducing Company API&lt;br/&gt;&lt;br/&gt;Get verified info of any company 10x cheaper &amp;amp; faster&lt;br/&gt;&lt;br/&gt;Try it at http://treg.to/company-api&lt;br/&gt;&lt;br/&gt;→ $0.05 per company, instead of ~$25K/yr for PitchBook&lt;br/&gt;→ Verified company records: tech stack, decision makers, hiring...&lt;br/&gt;→ Search by industry, size, location and tech&lt;br/&gt;&lt;br/&gt;Open source, 0% markup, powered by @typesafeai &lt;br/&gt;&lt;br/&gt;Try it in Claude: &amp;quot;50–500 person companies in New York that are hiring now and have a CTO&amp;quot;&lt;br/&gt;&lt;br/&gt;Git repo below 👇&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2133134386015207424/img/ixV6cyLzt-BZuY5X.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;一个领域进来，一家公司的整个剧本出去。&lt;br/&gt;&lt;br/&gt;我们刚刚推出了 Treg Company API。&lt;br/&gt;&lt;br/&gt;我给了它@Lovable。我的经纪人找到了 5 轮融资、79 个空缺职位、技术堆栈、谁负责增长以及哪些广告实际上是他们的。&lt;br/&gt;&lt;br/&gt;DM 我这个视频作为提示。&lt;/p&gt;&lt;p&gt;One domain in. A company’s entire playbook out.&lt;br/&gt;&lt;br/&gt;We just launched the Treg Company API.&lt;br/&gt;&lt;br/&gt;I gave it @Lovable. My agent found 5 funding rounds, 79 open roles, the tech stack, who runs growth and which ads were actually theirs.&lt;br/&gt;&lt;br/&gt;DM me this video for the prompt.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2133268475066126336/img/pAWRSKC0PQDAiviN.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/treg_ai/status/2133170631655264474"&gt;@treg_ai&lt;/a&gt;&lt;/p&gt;&lt;p&gt;介绍公司API&lt;br/&gt;&lt;br/&gt;以 10 倍的价格和更快的速度获取任何公司的经过验证的信息&lt;br/&gt;&lt;br/&gt;请在 http://treg.to/company-api 尝试一下&lt;br/&gt;&lt;br/&gt;→ 每家公司 0.05 美元，而不是 PitchBook 每年约 2.5 万美元&lt;br/&gt;→ 已验证的公司记录：技术堆栈、决策者、招聘......&lt;br/&gt;→ 按行业、规模、位置和技术搜索&lt;br/&gt;&lt;br/&gt;开源，0% 标记，由 @typesafeai 提供支持 &lt;br/&gt;&lt;br/&gt;尝试一下 Claude 的做法：“纽约有 50-500 名员工的公司正在招聘并拥有一名首席技术官”&lt;br/&gt;&lt;br/&gt;下面的 Git 存储库👇&lt;/p&gt;&lt;p&gt;Introducing Company API&lt;br/&gt;&lt;br/&gt;Get verified info of any company 10x cheaper &amp;amp; faster&lt;br/&gt;&lt;br/&gt;Try it at http://treg.to/company-api&lt;br/&gt;&lt;br/&gt;→ $0.05 per company, instead of ~$25K/yr for PitchBook&lt;br/&gt;→ Verified company records: tech stack, decision makers, hiring...&lt;br/&gt;→ Search by industry, size, location and tech&lt;br/&gt;&lt;br/&gt;Open source, 0% markup, powered by @typesafeai &lt;br/&gt;&lt;br/&gt;Try it in Claude: &amp;quot;50–500 person companies in New York that are hiring now and have a CTO&amp;quot;&lt;br/&gt;&lt;br/&gt;Git repo below 👇&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2133134386015207424/img/ixV6cyLzt-BZuY5X.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/tomosman/status/2133269197912424561</guid>
+      <pubDate>Wed, 16 Dec 2026 18:33:05 +0000</pubDate>
+    </item>
     <item>
       <title>Github 存储库（🌟 为更新加星标）： https://github.com/superdesigndev/treg 与 @_F</title>
       <link>https://x.com/treg_ai/status/2133170634373115976</link>
@@ -24,6 +36,16 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2133134386015207424/img/ixV6cyLzt-BZuY5X.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/treg_ai/status/2133170631655264474</guid>
       <pubDate>Wed, 16 Dec 2026 12:01:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>RT @bridgerto: 我当前的代理堆栈 T3 代码 — 本地代理 Grok Bot — 云代理 除了浏览器之外——互联网 Gui</title>
+      <link>https://x.com/bridgerto/status/2132904941958365276</link>
+      <description>&lt;p&gt;我当前的代理堆栈&lt;br/&gt;&lt;br/&gt;T3 代码 — 本地代理&lt;br/&gt;Grok Bot — 云代理&lt;br/&gt;除了浏览器之外——互联网&lt;br/&gt;Gui — 设计&lt;br/&gt;Bodo — 任务管理&lt;br/&gt;船——沙箱&lt;br/&gt;形状 — 文件&lt;br/&gt;Treg — GTM / AEO / SEO&lt;br/&gt;&lt;br/&gt;世界大学？我缺少什么？&lt;/p&gt;&lt;p&gt;My current agent stack&lt;br/&gt;&lt;br/&gt;T3 Code — Local Agents&lt;br/&gt;Grok Bot — Cloud Agents&lt;br/&gt;Aside Browser — Internet&lt;br/&gt;Gui — Design&lt;br/&gt;Bodo — Task Management&lt;br/&gt;Boat — Sandboxes&lt;br/&gt;Shape — Files&lt;br/&gt;Treg — GTM / AEO / SEO&lt;br/&gt;&lt;br/&gt;wbu? what am I missing?&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZmZvWQawAA8JuV.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;我当前的代理堆栈&lt;br/&gt;&lt;br/&gt;T3 代码 — 本地代理&lt;br/&gt;Grok Bot — 云代理&lt;br/&gt;除了浏览器之外——互联网&lt;br/&gt;Gui — 设计&lt;br/&gt;Bodo — 任务管理&lt;br/&gt;船——沙箱&lt;br/&gt;形状 — 文件&lt;br/&gt;Treg — GTM / AEO / SEO&lt;br/&gt;&lt;br/&gt;世界大学？我缺少什么？&lt;/p&gt;&lt;p&gt;My current agent stack&lt;br/&gt;&lt;br/&gt;T3 Code — Local Agents&lt;br/&gt;Grok Bot — Cloud Agents&lt;br/&gt;Aside Browser — Internet&lt;br/&gt;Gui — Design&lt;br/&gt;Bodo — Task Management&lt;br/&gt;Boat — Sandboxes&lt;br/&gt;Shape — Files&lt;br/&gt;Treg — GTM / AEO / SEO&lt;br/&gt;&lt;br/&gt;wbu? what am I missing?&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZmZvWQawAA8JuV.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bridgerto/status/2132904941958365276</guid>
+      <pubDate>Tue, 15 Dec 2026 18:25:40 +0000</pubDate>
     </item>
     <item>
       <title>目前正在 Treg 上构建 10 个异常工作流程 🤯</title>
