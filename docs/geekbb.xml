@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 16 Dec 2026 00:40:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 02:46:27 +0000</lastBuildDate>
+    <item>
+      <title>我去，让一加平板 2 Pro（骁龙 8 至尊版）直接通过 XNU 内核原生运行 macOS，替代虚拟</title>
+      <link>https://x.com/geekbb/status/2133030967690576124</link>
+      <description>&lt;p&gt;我去，让一加平板 2 Pro（骁龙 8 至尊版）直接通过 XNU 内核原生运行 macOS，替代虚拟化方案。&lt;br/&gt;&lt;br/&gt;https://github.com/yzddmr6/onepluspad-2pro-macos&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZoMMX5bIAAclae.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;我去，让一加平板 2 Pro（骁龙 8 至尊版）直接通过 XNU 内核原生运行 macOS，替代虚拟化方案。&lt;br/&gt;&lt;br/&gt;https://github.com/yzddmr6/onepluspad-2pro-macos&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZoMMX5bIAAclae.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2133030967690576124</guid>
+      <pubDate>Wed, 16 Dec 2026 02:46:27 +0000</pubDate>
+    </item>
     <item>
       <title>这个 Pi 扩展专门翻看你本地存下来的 Pi 历史会话，找出 Agent 以前顺手装过的全局工</title>
       <link>https://x.com/geekbb/status/2132999145892057336</link>
