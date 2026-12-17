@@ -28,6 +28,14 @@
       <pubDate>Thu, 17 Dec 2026 07:26:25 +0000</pubDate>
     </item>
     <item>
+      <title>RT @majewskizby: 感谢中国和 @deepseek_ai 把这么强的开源模型带给全世界！🙏 作为一点小小的回礼，我</title>
+      <link>https://x.com/majewskizby/status/2133431228682408375</link>
+      <description>&lt;p&gt;感谢中国和 @deepseek_ai 把这么强的开源模型带给全世界！🙏&lt;br/&gt;&lt;br/&gt;作为一点小小的回礼，我从零写了一个面向 4× NVIDIA DGX Spark 的 100% 无损开源推理引擎 ds41-fast，希望能帮大家把 DeepSeek-V4.1-Flash 跑得飞起 🚀&lt;br/&gt;&lt;br/&gt;原生权重、支持无交换机直连（switchless）、原生视觉与前缀缓存： https://github.com/knapcio/ds41-fast&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;感谢中国和 @deepseek_ai 把这么强的开源模型带给全世界！🙏&lt;br/&gt;&lt;br/&gt;作为一点小小的回礼，我从零写了一个面向 4× NVIDIA DGX Spark 的 100% 无损开源推理引擎 ds41-fast，希望能帮大家把 DeepSeek-V4.1-Flash 跑得飞起 🚀&lt;br/&gt;&lt;br/&gt;原生权重、支持无交换机直连（switchless）、原生视觉与前缀缓存： https://github.com/knapcio/ds41-fast&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/majewskizby/status/2133431228682408375</guid>
+      <pubDate>Thu, 17 Dec 2026 05:16:56 +0000</pubDate>
+    </item>
+    <item>
       <title>一个用 Rust 编写的轻量级网速测试工具 https://github.com/picogeeks/blip</title>
       <link>https://x.com/geekbb/status/2133426767138636200</link>
       <description>&lt;p&gt;一个用 Rust 编写的轻量级网速测试工具&lt;br/&gt;&lt;br/&gt;https://github.com/picogeeks/blip&lt;/p&gt;

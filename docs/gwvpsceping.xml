@@ -6,7 +6,41 @@
     <description>Posts from x.com/gwvpsceping</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 17 Dec 2026 10:04:02 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:00:40 +0000</lastBuildDate>
+    <item>
+      <title>台湾机房里，移动相对更好的，站内实测对得上的主要是下面两台。测评都有几个月了，线</title>
+      <link>https://x.com/gwvpsceping/status/2133517728938119487</link>
+      <description>&lt;p&gt;台湾机房里，移动相对更好的，站内实测对得上的主要是下面两台。测评都有几个月了，线路可能变，下单前最好再看一眼。&lt;br/&gt;&lt;br/&gt;1. WePC 台湾 TikTok 直播 / 中转机&lt;br/&gt;· 4 月测评：移动去程、回程都是经香港直连，三网里移动最好；电信回程部分绕日本，联通去程绕日本。&lt;br/&gt;· 台湾原生 IP，但是 IDC 机房 IP，不是双 ISP / 住宅。&lt;br/&gt;· 当时套餐：TikTok 直播专用 2核512MB / 200Mbps / 1.5TB，18.9澳元/月；台湾中转机 200Mbps / 2TB，24.9澳元/月。台湾机房不支持优惠码。&lt;br/&gt;· 注意：国内部分节点有丢包。另一款 3 月测的 WePC 台湾普通款，移动是经东京绕过去的，大陆直连一般，别和这款直播款混了。&lt;br/&gt;· WePC 台湾 TikTok 直播 VPS 测评 (https://www.gwvpsceping.com/12186.html)&lt;br/&gt;&lt;br/&gt;2. 荫云 YinNet 台湾原生 IP&lt;br/&gt;· 2 月测评：移动去程经日本，回程直连回国，三网里移动延迟最好；电信回程绕欧洲，明显更差。&lt;br/&gt;· 11 月底整理仍是台湾原生 IP，1核1GB / 10GB / 1TB 月流量 / 200Mbps。11-27 公开动态写的是国际线路，月付 $10 起。黑五那篇列出的 $5/月是五折新购价，现在不一定还在。&lt;br/&gt;· 荫云台湾原生 IP VPS 测评 (https://www.gwvpsceping.com/9741.html)&lt;br/&gt;· 荫云 2026 黑五套餐整理 (https://www.gwvpsceping.com/20790.html)&lt;br/&gt;&lt;br/&gt;不太对口的&lt;br/&gt;· 丽萨主机台湾原生：近期口径是 BGP，站内写明不是大陆优化线路，别当移动优化买。&lt;br/&gt;· 智贸云虽然写大陆优化，但测评里移动约 159ms、经香港，电信联通反而更好（大约 47–49ms）。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;台湾机房里，移动相对更好的，站内实测对得上的主要是下面两台。测评都有几个月了，线路可能变，下单前最好再看一眼。&lt;br/&gt;&lt;br/&gt;1. WePC 台湾 TikTok 直播 / 中转机&lt;br/&gt;· 4 月测评：移动去程、回程都是经香港直连，三网里移动最好；电信回程部分绕日本，联通去程绕日本。&lt;br/&gt;· 台湾原生 IP，但是 IDC 机房 IP，不是双 ISP / 住宅。&lt;br/&gt;· 当时套餐：TikTok 直播专用 2核512MB / 200Mbps / 1.5TB，18.9澳元/月；台湾中转机 200Mbps / 2TB，24.9澳元/月。台湾机房不支持优惠码。&lt;br/&gt;· 注意：国内部分节点有丢包。另一款 3 月测的 WePC 台湾普通款，移动是经东京绕过去的，大陆直连一般，别和这款直播款混了。&lt;br/&gt;· WePC 台湾 TikTok 直播 VPS 测评 (https://www.gwvpsceping.com/12186.html)&lt;br/&gt;&lt;br/&gt;2. 荫云 YinNet 台湾原生 IP&lt;br/&gt;· 2 月测评：移动去程经日本，回程直连回国，三网里移动延迟最好；电信回程绕欧洲，明显更差。&lt;br/&gt;· 11 月底整理仍是台湾原生 IP，1核1GB / 10GB / 1TB 月流量 / 200Mbps。11-27 公开动态写的是国际线路，月付 $10 起。黑五那篇列出的 $5/月是五折新购价，现在不一定还在。&lt;br/&gt;· 荫云台湾原生 IP VPS 测评 (https://www.gwvpsceping.com/9741.html)&lt;br/&gt;· 荫云 2026 黑五套餐整理 (https://www.gwvpsceping.com/20790.html)&lt;br/&gt;&lt;br/&gt;不太对口的&lt;br/&gt;· 丽萨主机台湾原生：近期口径是 BGP，站内写明不是大陆优化线路，别当移动优化买。&lt;br/&gt;· 智贸云虽然写大陆优化，但测评里移动约 159ms、经香港，电信联通反而更好（大约 47–49ms）。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2133517728938119487</guid>
+      <pubDate>Thu, 17 Dec 2026 11:00:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>假设你现在想找“台湾 移动优化”VPS，本喵有如下推荐👇</title>
+      <link>https://x.com/gwvpsceping/status/2133517687863250976</link>
+      <description>&lt;p&gt;假设你现在想找“台湾 移动优化”VPS，本喵有如下推荐👇&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZvG2l2bgAACGIH.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;假设你现在想找“台湾 移动优化”VPS，本喵有如下推荐👇&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZvG2l2bgAACGIH.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2133517687863250976</guid>
+      <pubDate>Thu, 17 Dec 2026 11:00:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>https://x.com/i/article/2133511898578763777</title>
+      <link>https://x.com/gwvpsceping/status/2133512854666191120</link>
+      <description>&lt;p&gt;https://x.com/i/article/2133511898578763777&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;https://x.com/i/article/2133511898578763777&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2133512854666191120</guid>
+      <pubDate>Thu, 17 Dec 2026 10:41:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>https://x.com/i/article/2133506464308244480</title>
+      <link>https://x.com/gwvpsceping/status/2133506756915732585</link>
+      <description>&lt;p&gt;https://x.com/i/article/2133506464308244480&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;https://x.com/i/article/2133506464308244480&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2133506756915732585</guid>
+      <pubDate>Thu, 17 Dec 2026 10:17:04 +0000</pubDate>
+    </item>
     <item>
       <title>现在还能找到有实时人工客服的商家真不多了， SurferCloud就是一家有在线客服的云服务</title>
       <link>https://x.com/gwvpsceping/status/2133503476512829683</link>
@@ -956,42 +990,6 @@
       <content:encoded>&lt;p&gt;https://x.com/i/article/2132888730684035072&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/gwvpsceping/status/2132889671923617978</guid>
       <pubDate>Tue, 15 Dec 2026 17:24:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>🔥 CSTserver 云服务器秒杀：4折优惠，三年付低至 $1.5/月起！ 香港、日本、美国洛杉</title>
-      <link>https://x.com/gwvpsceping/status/2132883398548947184</link>
-      <description>&lt;p&gt;🔥 CSTserver 云服务器秒杀：4折优惠，三年付低至 $1.5/月起！&lt;br/&gt;&lt;br/&gt;香港、日本、美国洛杉矶、德国法兰克福四大机房可选，提供 China Premium / China Optimized 优化线路，三档配置任选，支持续费同价。&lt;br/&gt;&lt;br/&gt;💰 三年付套餐价格（使用优惠码 CSTOU4）：&lt;br/&gt;&lt;br/&gt;• 2核2G / 50G SSD / 1TB月流量，$2.69/月&lt;br/&gt;• 2核4G / 70G SSD / 1.5TB月流量，$5.39/月&lt;br/&gt;• 4核8G / 90G SSD / 2TB月流量，$10.79/月&lt;br/&gt;&lt;br/&gt;📍 四大机房及线路：&lt;br/&gt;🇭🇰 香港：China Premium，测试IP：154.44.24.129&lt;br/&gt;🇯🇵 日本：China Optimized，测试IP：154.36.154.1&lt;br/&gt;🇺🇸 洛杉矶：China Premium，测试IP：154.12.35.2&lt;br/&gt;🇩🇪 法兰克福：China Premium，测试IP：189.24.81.88&lt;br/&gt;&lt;br/&gt;以上四个地区均提供三档配置，价格一致，支持续费同价。&lt;br/&gt;&lt;br/&gt;🎁 优惠码：**CSTOU4**&lt;br/&gt;&lt;br/&gt;📌 带宽及流量说明：&lt;br/&gt;• 下行一般约150Mbps，上行一般约30-50Mbps。&lt;br/&gt;• 流量超额后，机器暂停使用但保留数据，下个续费周期自动恢复，也可付费升级流量。&lt;br/&gt;• 超流量后可提交工单申请1Mbps带宽运行。&lt;br/&gt;&lt;br/&gt;🛒 各机房购买入口：&lt;br/&gt;&lt;br/&gt;🇭🇰 香港&lt;br/&gt;2核2G：https://cstserver.com/aff.php?aff=118&amp;amp;pid=223&lt;br/&gt;2核4G：https://cstserver.com/aff.php?aff=118&amp;amp;pid=224&lt;br/&gt;4核8G：https://cstserver.com/aff.php?aff=118&amp;amp;pid=225&lt;br/&gt;&lt;br/&gt;🇯🇵 日本&lt;br/&gt;2核2G：https://cstserver.com/aff.php?aff=118&amp;amp;pid=310&lt;br/&gt;2核4G：https://cstserver.com/aff.php?aff=118&amp;amp;pid=311&lt;br/&gt;4核8G：https://cstserver.com/aff.php?aff=118&amp;amp;pid=312&lt;br/&gt;&lt;br/&gt;🇺🇸 洛杉矶&lt;br/&gt;2核2G：https://cstserver.com/aff.php?aff=118&amp;amp;pid=276&lt;br/&gt;2核4G：https://cstserver.com/aff.php?aff=118&amp;amp;pid=277&lt;br/&gt;4核8G：https://cstserver.com/aff.php?aff=118&amp;amp;pid=278&lt;br/&gt;&lt;br/&gt;🇩🇪 法兰克福&lt;br/&gt;2核2G：https://cstserver.com/aff.php?aff=118&amp;amp;pid=337&lt;br/&gt;2核4G：https://cstserver.com/aff.php?aff=118&amp;amp;pid=338&lt;br/&gt;4核8G：https://cstserver.com/aff.php?aff=118&amp;amp;pid=339&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZllQAWbMAAjMLA.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;🔥 CSTserver 云服务器秒杀：4折优惠，三年付低至 $1.5/月起！&lt;br/&gt;&lt;br/&gt;香港、日本、美国洛杉矶、德国法兰克福四大机房可选，提供 China Premium / China Optimized 优化线路，三档配置任选，支持续费同价。&lt;br/&gt;&lt;br/&gt;💰 三年付套餐价格（使用优惠码 CSTOU4）：&lt;br/&gt;&lt;br/&gt;• 2核2G / 50G SSD / 1TB月流量，$2.69/月&lt;br/&gt;• 2核4G / 70G SSD / 1.5TB月流量，$5.39/月&lt;br/&gt;• 4核8G / 90G SSD / 2TB月流量，$10.79/月&lt;br/&gt;&lt;br/&gt;📍 四大机房及线路：&lt;br/&gt;🇭🇰 香港：China Premium，测试IP：154.44.24.129&lt;br/&gt;🇯🇵 日本：China Optimized，测试IP：154.36.154.1&lt;br/&gt;🇺🇸 洛杉矶：China Premium，测试IP：154.12.35.2&lt;br/&gt;🇩🇪 法兰克福：China Premium，测试IP：189.24.81.88&lt;br/&gt;&lt;br/&gt;以上四个地区均提供三档配置，价格一致，支持续费同价。&lt;br/&gt;&lt;br/&gt;🎁 优惠码：**CSTOU4**&lt;br/&gt;&lt;br/&gt;📌 带宽及流量说明：&lt;br/&gt;• 下行一般约150Mbps，上行一般约30-50Mbps。&lt;br/&gt;• 流量超额后，机器暂停使用但保留数据，下个续费周期自动恢复，也可付费升级流量。&lt;br/&gt;• 超流量后可提交工单申请1Mbps带宽运行。&lt;br/&gt;&lt;br/&gt;🛒 各机房购买入口：&lt;br/&gt;&lt;br/&gt;🇭🇰 香港&lt;br/&gt;2核2G：https://cstserver.com/aff.php?aff=118&amp;amp;pid=223&lt;br/&gt;2核4G：https://cstserver.com/aff.php?aff=118&amp;amp;pid=224&lt;br/&gt;4核8G：https://cstserver.com/aff.php?aff=118&amp;amp;pid=225&lt;br/&gt;&lt;br/&gt;🇯🇵 日本&lt;br/&gt;2核2G：https://cstserver.com/aff.php?aff=118&amp;amp;pid=310&lt;br/&gt;2核4G：https://cstserver.com/aff.php?aff=118&amp;amp;pid=311&lt;br/&gt;4核8G：https://cstserver.com/aff.php?aff=118&amp;amp;pid=312&lt;br/&gt;&lt;br/&gt;🇺🇸 洛杉矶&lt;br/&gt;2核2G：https://cstserver.com/aff.php?aff=118&amp;amp;pid=276&lt;br/&gt;2核4G：https://cstserver.com/aff.php?aff=118&amp;amp;pid=277&lt;br/&gt;4核8G：https://cstserver.com/aff.php?aff=118&amp;amp;pid=278&lt;br/&gt;&lt;br/&gt;🇩🇪 法兰克福&lt;br/&gt;2核2G：https://cstserver.com/aff.php?aff=118&amp;amp;pid=337&lt;br/&gt;2核4G：https://cstserver.com/aff.php?aff=118&amp;amp;pid=338&lt;br/&gt;4核8G：https://cstserver.com/aff.php?aff=118&amp;amp;pid=339&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZllQAWbMAAjMLA.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2132883398548947184</guid>
-      <pubDate>Tue, 15 Dec 2026 17:00:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>https://x.com/i/article/2132875776198635520</title>
-      <link>https://x.com/gwvpsceping/status/2132877361905635804</link>
-      <description>&lt;p&gt;https://x.com/i/article/2132875776198635520&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;https://x.com/i/article/2132875776198635520&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2132877361905635804</guid>
-      <pubDate>Tue, 15 Dec 2026 16:36:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>🇺🇸 丽萨主机美国精品网 9929 VPS 二期！ 洛杉矶机房，美国原生IP，小众206段，主打中</title>
-      <link>https://x.com/gwvpsceping/status/2132868285305627090</link>
-      <description>&lt;p&gt;🇺🇸 丽萨主机美国精品网 9929 VPS 二期！&lt;br/&gt;&lt;br/&gt;洛杉矶机房，美国原生IP，小众206段，主打中美精品网络，适合 TikTok 运营、跨境电商、海外社媒营销及美区流媒体解锁等场景。&lt;br/&gt;&lt;br/&gt;💰 三档配置（原价，季付）：&lt;br/&gt;&lt;br/&gt;• 基础版：1核1G / 20G SSD / 60Mbps / 2000GB流量，¥132/季&lt;br/&gt;• 进阶版：2核2G / 40G SSD / 80Mbps / 4000GB流量，¥223/季&lt;br/&gt;• 豪华版：4核4G / 80G SSD / 100Mbps / 8000GB流量，¥1797/季&lt;br/&gt;&lt;br/&gt;💎 套餐特点：&lt;br/&gt;• 美国洛杉矶机房，顶级精品网9929线路&lt;br/&gt;• 默认分配美国原生IPv4&lt;br/&gt;• KVM架构，自动开通&lt;br/&gt;• 支持美区 TikTok、ChatGPT、INS、FB、WhatsApp 等业务场景&lt;br/&gt;• 支持 Netflix、Hulu、Disney+、HBO Max 等流媒体解锁&lt;br/&gt;• 48小时内不满意无条件退款&lt;br/&gt;&lt;br/&gt;🎁 专属优惠码：TS-CBP205DQJE&lt;br/&gt;循环9折优惠，折后：&lt;br/&gt;基础版 ¥118.8/季，进阶版 ¥200.7/季，豪华版 ¥1617.3/季。&lt;br/&gt;&lt;br/&gt;👉 购买链接：https://lisahost.com/aff.php?aff=225&amp;amp;gid=31&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZliMXIasAAOTCI.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;🇺🇸 丽萨主机美国精品网 9929 VPS 二期！&lt;br/&gt;&lt;br/&gt;洛杉矶机房，美国原生IP，小众206段，主打中美精品网络，适合 TikTok 运营、跨境电商、海外社媒营销及美区流媒体解锁等场景。&lt;br/&gt;&lt;br/&gt;💰 三档配置（原价，季付）：&lt;br/&gt;&lt;br/&gt;• 基础版：1核1G / 20G SSD / 60Mbps / 2000GB流量，¥132/季&lt;br/&gt;• 进阶版：2核2G / 40G SSD / 80Mbps / 4000GB流量，¥223/季&lt;br/&gt;• 豪华版：4核4G / 80G SSD / 100Mbps / 8000GB流量，¥1797/季&lt;br/&gt;&lt;br/&gt;💎 套餐特点：&lt;br/&gt;• 美国洛杉矶机房，顶级精品网9929线路&lt;br/&gt;• 默认分配美国原生IPv4&lt;br/&gt;• KVM架构，自动开通&lt;br/&gt;• 支持美区 TikTok、ChatGPT、INS、FB、WhatsApp 等业务场景&lt;br/&gt;• 支持 Netflix、Hulu、Disney+、HBO Max 等流媒体解锁&lt;br/&gt;• 48小时内不满意无条件退款&lt;br/&gt;&lt;br/&gt;🎁 专属优惠码：TS-CBP205DQJE&lt;br/&gt;循环9折优惠，折后：&lt;br/&gt;基础版 ¥118.8/季，进阶版 ¥200.7/季，豪华版 ¥1617.3/季。&lt;br/&gt;&lt;br/&gt;👉 购买链接：https://lisahost.com/aff.php?aff=225&amp;amp;gid=31&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZliMXIasAAOTCI.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2132868285305627090</guid>
-      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>香港 + 电信 CN2 + 200M 以上 + 不丢包，站内 11-21 那篇「3 款 CN2 大带宽香港云服务</title>
-      <link>https://x.com/gwvpsceping/status/2132865138063724775</link>
-      <description>&lt;p&gt;香港 + 电信 CN2 + 200M 以上 + 不丢包，站内 11-21 那篇「3 款 CN2 大带宽香港云服务器」正好对口，优先看这两款：&lt;br/&gt;&lt;br/&gt;1. 烟火云 香港 500Mbps（性价比优先）&lt;br/&gt;· 全系列 500Mbps 上下行对等，入门 2核2G / 60G 盘 / 500GB 流量，38元/月起&lt;br/&gt;· 电信去程 CN2 优化，大陆网口直连香港；实测电信约 41ms，三网平均约 42ms&lt;br/&gt;· 近 100 个节点 Ping 基本不丢包；送 5Gbps 防御&lt;br/&gt;· 注意：入门只有 500GB 流量，500M 口跑起来消耗很快，流量大就上 1000GB 档（4核4G，70元/月）&lt;br/&gt;&lt;br/&gt;2. 华纳云 香港 200Mbps 独享（要稳、要独享）&lt;br/&gt;· 全系列 200Mbps 独享带宽 + 原生 IP，1核1G / 800GB 双向流量，月付 88元，季付折合月均 70.4元&lt;br/&gt;· 电信 CN2 优化，去回程都是大陆网口直连；实测电信约 46ms&lt;br/&gt;· 本地 Ping 全程无丢包，近 100 个节点（含大陆）都没丢包&lt;br/&gt;· 注意：800GB 按双向计流量；全系硬盘只有 50GB&lt;br/&gt;&lt;br/&gt;备选：DMIT 香港 Pro（三网 CN2 GIA）&lt;br/&gt;· 1G 带宽，AS3 Pro 入门 1核1G / 500G 流量 $39.90/月，线路档次更高，但价格也高一截，而且官方已预告涨价 10%–15%&lt;br/&gt;· DMIT 香港套餐整理 (https://www.gwvpsceping.com/20863.html)&lt;br/&gt;&lt;br/&gt;不太推荐：Jtti 香港 200M 虽然基本不丢包，但电信延迟约 76ms，电信用户不太划算；OneTechCloud、广东有云的香港 CN2 带宽只有几 M 到 50M，达不到 200M。&lt;br/&gt;&lt;br/&gt;价格和库存以下单页为准，买前最好先拿测试 IP 自己 ping 一下晚高峰。&lt;br/&gt;3 款 CN2 大带宽香港云服务器对比 (https://www.gwvpsceping.com/20751.html)&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;香港 + 电信 CN2 + 200M 以上 + 不丢包，站内 11-21 那篇「3 款 CN2 大带宽香港云服务器」正好对口，优先看这两款：&lt;br/&gt;&lt;br/&gt;1. 烟火云 香港 500Mbps（性价比优先）&lt;br/&gt;· 全系列 500Mbps 上下行对等，入门 2核2G / 60G 盘 / 500GB 流量，38元/月起&lt;br/&gt;· 电信去程 CN2 优化，大陆网口直连香港；实测电信约 41ms，三网平均约 42ms&lt;br/&gt;· 近 100 个节点 Ping 基本不丢包；送 5Gbps 防御&lt;br/&gt;· 注意：入门只有 500GB 流量，500M 口跑起来消耗很快，流量大就上 1000GB 档（4核4G，70元/月）&lt;br/&gt;&lt;br/&gt;2. 华纳云 香港 200Mbps 独享（要稳、要独享）&lt;br/&gt;· 全系列 200Mbps 独享带宽 + 原生 IP，1核1G / 800GB 双向流量，月付 88元，季付折合月均 70.4元&lt;br/&gt;· 电信 CN2 优化，去回程都是大陆网口直连；实测电信约 46ms&lt;br/&gt;· 本地 Ping 全程无丢包，近 100 个节点（含大陆）都没丢包&lt;br/&gt;· 注意：800GB 按双向计流量；全系硬盘只有 50GB&lt;br/&gt;&lt;br/&gt;备选：DMIT 香港 Pro（三网 CN2 GIA）&lt;br/&gt;· 1G 带宽，AS3 Pro 入门 1核1G / 500G 流量 $39.90/月，线路档次更高，但价格也高一截，而且官方已预告涨价 10%–15%&lt;br/&gt;· DMIT 香港套餐整理 (https://www.gwvpsceping.com/20863.html)&lt;br/&gt;&lt;br/&gt;不太推荐：Jtti 香港 200M 虽然基本不丢包，但电信延迟约 76ms，电信用户不太划算；OneTechCloud、广东有云的香港 CN2 带宽只有几 M 到 50M，达不到 200M。&lt;br/&gt;&lt;br/&gt;价格和库存以下单页为准，买前最好先拿测试 IP 自己 ping 一下晚高峰。&lt;br/&gt;3 款 CN2 大带宽香港云服务器对比 (https://www.gwvpsceping.com/20751.html)&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2132865138063724775</guid>
-      <pubDate>Tue, 15 Dec 2026 15:47:30 +0000</pubDate>
     </item>
   </channel>
 </rss>
