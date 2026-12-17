@@ -6,7 +6,17 @@
     <description>Posts from x.com/LabSpeculation</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 16 Dec 2026 11:53:46 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 02:11:13 +0000</lastBuildDate>
+    <item>
+      <title>这个 23 岁的交易员Gianluca有点强啊。 已经接连三个季度拿下世界交易锦标赛季度赛的</title>
+      <link>https://x.com/LabSpeculation/status/2133384491754512747</link>
+      <description>&lt;p&gt;这个 23 岁的交易员Gianluca有点强啊。&lt;br/&gt;&lt;br/&gt;已经接连三个季度拿下世界交易锦标赛季度赛的冠军，刚过去的二六年三季度他又排第一，收益率做到了 245%。&lt;br/&gt;&lt;br/&gt;他每天最先做的就是先测行情的状态，不去猜行情为什么涨跌，只在数据证明有优势的时候才出手。&lt;br/&gt;&lt;br/&gt;第一步测状态。&lt;br/&gt;&lt;br/&gt;波动大小看 ATR 百分位，参数用 14 和 200，每 25 一档分成低中高和极端，他这套在高波动最好，也就是 51 到 75。同一套方法到了极端波动可能就亏，所以回测时每一档要分开算期望值。&lt;br/&gt;&lt;br/&gt;持续多久看贝叶斯变点指标。30 根 K 线以内算新，新的时候最好做，60 根以内算成熟，再长就算老。&lt;br/&gt;&lt;br/&gt;第二步看趋势。&lt;br/&gt;&lt;br/&gt;今天正在形成的价值区，上沿和下沿都比前一天高，就只找做多，比前一天低就只找做空，再标出结构高点和结构低点。跌破前一天价值区的下沿不要紧，跌破结构低点这一轮就作废。&lt;br/&gt;&lt;br/&gt;第三步等信号。&lt;br/&gt;&lt;br/&gt;价格先回落到前一天的价值区里，影线碰到也算，然后等一根 K 线收盘重新站上上沿，纳指至少高出 6 跳，还要高过前一根的最高价同样的幅度。一路涨上去不回来，错过了也不追。&lt;br/&gt;&lt;br/&gt;量要比前一根小，或者在 20 根平均量下面。量比前一根大又在平均量上面就不进，非农和通胀这种大数据的日子一般也不做。&lt;br/&gt;&lt;br/&gt;第四步下单。&lt;br/&gt;&lt;br/&gt;这根 K 线收盘进场，止损放在它的最低点，目标是止损的 2 倍，到了目标，价格还没到结构高点，再出一根合格的吞没就再进一笔。&lt;br/&gt;&lt;br/&gt;第一笔必须是突破上沿那一笔，第一笔没有，后面再好看也不做，价格一到结构高点，手上的单子全部平掉。&lt;br/&gt;&lt;br/&gt;第五步定仓位。&lt;br/&gt;&lt;br/&gt;他这套赢了容易接着赢，输了容易接着输，所以上一个信号输了，这一笔就不做，能做的再打分。现在是不是高波动，上一个信号是不是连输后的第一笔赢，波动状态是不是新的。&lt;br/&gt;&lt;br/&gt;再看量是不是比前一根小，是不是在纽约盘。每答一个是就加 1 分。&lt;br/&gt;&lt;br/&gt;分越高冒得越大，比例用凯利公式算，5 分也只用一半凯利，这些参数都是他在自己的数据上测出来的，一定要先在自己常做的品种和周期上回测。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZtNvvKaUAETTST.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;这个 23 岁的交易员Gianluca有点强啊。&lt;br/&gt;&lt;br/&gt;已经接连三个季度拿下世界交易锦标赛季度赛的冠军，刚过去的二六年三季度他又排第一，收益率做到了 245%。&lt;br/&gt;&lt;br/&gt;他每天最先做的就是先测行情的状态，不去猜行情为什么涨跌，只在数据证明有优势的时候才出手。&lt;br/&gt;&lt;br/&gt;第一步测状态。&lt;br/&gt;&lt;br/&gt;波动大小看 ATR 百分位，参数用 14 和 200，每 25 一档分成低中高和极端，他这套在高波动最好，也就是 51 到 75。同一套方法到了极端波动可能就亏，所以回测时每一档要分开算期望值。&lt;br/&gt;&lt;br/&gt;持续多久看贝叶斯变点指标。30 根 K 线以内算新，新的时候最好做，60 根以内算成熟，再长就算老。&lt;br/&gt;&lt;br/&gt;第二步看趋势。&lt;br/&gt;&lt;br/&gt;今天正在形成的价值区，上沿和下沿都比前一天高，就只找做多，比前一天低就只找做空，再标出结构高点和结构低点。跌破前一天价值区的下沿不要紧，跌破结构低点这一轮就作废。&lt;br/&gt;&lt;br/&gt;第三步等信号。&lt;br/&gt;&lt;br/&gt;价格先回落到前一天的价值区里，影线碰到也算，然后等一根 K 线收盘重新站上上沿，纳指至少高出 6 跳，还要高过前一根的最高价同样的幅度。一路涨上去不回来，错过了也不追。&lt;br/&gt;&lt;br/&gt;量要比前一根小，或者在 20 根平均量下面。量比前一根大又在平均量上面就不进，非农和通胀这种大数据的日子一般也不做。&lt;br/&gt;&lt;br/&gt;第四步下单。&lt;br/&gt;&lt;br/&gt;这根 K 线收盘进场，止损放在它的最低点，目标是止损的 2 倍，到了目标，价格还没到结构高点，再出一根合格的吞没就再进一笔。&lt;br/&gt;&lt;br/&gt;第一笔必须是突破上沿那一笔，第一笔没有，后面再好看也不做，价格一到结构高点，手上的单子全部平掉。&lt;br/&gt;&lt;br/&gt;第五步定仓位。&lt;br/&gt;&lt;br/&gt;他这套赢了容易接着赢，输了容易接着输，所以上一个信号输了，这一笔就不做，能做的再打分。现在是不是高波动，上一个信号是不是连输后的第一笔赢，波动状态是不是新的。&lt;br/&gt;&lt;br/&gt;再看量是不是比前一根小，是不是在纽约盘。每答一个是就加 1 分。&lt;br/&gt;&lt;br/&gt;分越高冒得越大，比例用凯利公式算，5 分也只用一半凯利，这些参数都是他在自己的数据上测出来的，一定要先在自己常做的品种和周期上回测。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZtNvvKaUAETTST.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/LabSpeculation/status/2133384491754512747</guid>
+      <pubDate>Thu, 17 Dec 2026 02:11:13 +0000</pubDate>
+    </item>
     <item>
       <title>RT @star_okx: 谢谢佳佳「斥巨资」把我的长文做成了视频。😄 没时间读全文的朋友，可以先看这版。 从</title>
       <link>https://x.com/star_okx/status/2133168706083848649</link>
