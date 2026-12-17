@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 17 Dec 2026 07:26:25 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 08:09:12 +0000</lastBuildDate>
+    <item>
+      <title>这是啥，把吃灰的电视盒子刷成飞牛 NAS。 ophub 用 Shell 脚本和内核打包工具把基于 D</title>
+      <link>https://x.com/geekbb/status/2133474579561795811</link>
+      <description>&lt;p&gt;这是啥，把吃灰的电视盒子刷成飞牛 NAS。&lt;br/&gt;&lt;br/&gt;ophub 用 Shell 脚本和内核打包工具把基于 Debian 的 FnNAS 移植到 Arm64 盒子上，覆盖 Amlogic、Rockchip 和 Allwinner 三大平台。&lt;br/&gt;&lt;br/&gt;https://github.com/ophub/fnnas&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZufnLFb0AAu8p7.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;这是啥，把吃灰的电视盒子刷成飞牛 NAS。&lt;br/&gt;&lt;br/&gt;ophub 用 Shell 脚本和内核打包工具把基于 Debian 的 FnNAS 移植到 Arm64 盒子上，覆盖 Amlogic、Rockchip 和 Allwinner 三大平台。&lt;br/&gt;&lt;br/&gt;https://github.com/ophub/fnnas&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZufnLFb0AAu8p7.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2133474579561795811</guid>
+      <pubDate>Thu, 17 Dec 2026 08:09:12 +0000</pubDate>
+    </item>
     <item>
       <title>RT @aiandcloud: 之前我提了个需求，希望在 magpie 里面把 @getcontextdev 作为搜索引擎使用，前几天终</title>
       <link>https://x.com/aiandcloud/status/2133463811516743867</link>
