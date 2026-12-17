@@ -6,7 +6,47 @@
     <description>Posts from x.com/_reachsumit</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 16 Dec 2026 07:12:54 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 07:04:21 +0000</lastBuildDate>
+    <item>
+      <title>TRIDENT：代币高效 RAG 的选择后证据问责 引入了一个框架，用于在选择证据的检索策略</title>
+      <link>https://x.com/_reachsumit/status/2133458260288209143</link>
+      <description>&lt;p&gt;TRIDENT：代币高效 RAG 的选择后证据问责&lt;br/&gt;&lt;br/&gt;引入了一个框架，用于在选择证据的检索策略下校准 RAG 引文验证。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.25259&lt;br/&gt;👨🏽‍💻 https://github.com/tomzhang97/trident&lt;/p&gt;&lt;p&gt;TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG&lt;br/&gt;&lt;br/&gt;Introduces a framework that calibrates RAG citation verification under the retrieval policy that selected the evidence.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.25259&lt;br/&gt;👨🏽‍💻 https://github.com/tomzhang97/trident&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;TRIDENT：代币高效 RAG 的选择后证据问责&lt;br/&gt;&lt;br/&gt;引入了一个框架，用于在选择证据的检索策略下校准 RAG 引文验证。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.25259&lt;br/&gt;👨🏽‍💻 https://github.com/tomzhang97/trident&lt;/p&gt;&lt;p&gt;TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG&lt;br/&gt;&lt;br/&gt;Introduces a framework that calibrates RAG citation verification under the retrieval policy that selected the evidence.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.25259&lt;br/&gt;👨🏽‍💻 https://github.com/tomzhang97/trident&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2133458260288209143</guid>
+      <pubDate>Thu, 17 Dec 2026 07:04:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>EnterpriseSaga：针对不断发展的企业知识进行证据检索和推理的十亿代币基准 Microsoft</title>
+      <link>https://x.com/_reachsumit/status/2133458189102485862</link>
+      <description>&lt;p&gt;EnterpriseSaga：针对不断发展的企业知识进行证据检索和推理的十亿代币基准&lt;br/&gt;&lt;br/&gt;Microsoft 推出了一个包含 10 亿代币的基准，用于对 12 个企业系统进行证据检索和推理。&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.25235&lt;br/&gt;👨🏽‍💻https://enterprisesaga-leaderboard.onrender.com/&lt;/p&gt;&lt;p&gt;EnterpriseSaga: A Billion-Token Benchmark for Evidence Retrieval and Reasoning over Evolving Enterprise Knowledge&lt;br/&gt;&lt;br/&gt;Microsoft introduces a billion-token benchmark for evidence retrieval and reasoning over 12 enterprise systems.&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.25235&lt;br/&gt;👨🏽‍💻https://enterprisesaga-leaderboard.onrender.com/&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;EnterpriseSaga：针对不断发展的企业知识进行证据检索和推理的十亿代币基准&lt;br/&gt;&lt;br/&gt;Microsoft 推出了一个包含 10 亿代币的基准，用于对 12 个企业系统进行证据检索和推理。&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.25235&lt;br/&gt;👨🏽‍💻https://enterprisesaga-leaderboard.onrender.com/&lt;/p&gt;&lt;p&gt;EnterpriseSaga: A Billion-Token Benchmark for Evidence Retrieval and Reasoning over Evolving Enterprise Knowledge&lt;br/&gt;&lt;br/&gt;Microsoft introduces a billion-token benchmark for evidence retrieval and reasoning over 12 enterprise systems.&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.25235&lt;br/&gt;👨🏽‍💻https://enterprisesaga-leaderboard.onrender.com/&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2133458189102485862</guid>
+      <pubDate>Thu, 17 Dec 2026 07:04:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>通过与制度相关的因果模型优化 RAG 性能 Amazon 引入了一个因果框架，该框架对 RAG 配</title>
+      <link>https://x.com/_reachsumit/status/2133457838827790439</link>
+      <description>&lt;p&gt;通过与制度相关的因果模型优化 RAG 性能&lt;br/&gt;&lt;br/&gt;Amazon 引入了一个因果框架，该框架对 RAG 配置进行建模，以确定哪些管道组件驱动下游性能。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.26285&lt;/p&gt;&lt;p&gt;Optimizing RAG Performance through Regime-Dependent Causal Modeling&lt;br/&gt;&lt;br/&gt;Amazon introduces a causal framework that models RAG configurations to identify which pipeline components drive downstream performance.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.26285&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;通过与制度相关的因果模型优化 RAG 性能&lt;br/&gt;&lt;br/&gt;Amazon 引入了一个因果框架，该框架对 RAG 配置进行建模，以确定哪些管道组件驱动下游性能。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.26285&lt;/p&gt;&lt;p&gt;Optimizing RAG Performance through Regime-Dependent Causal Modeling&lt;br/&gt;&lt;br/&gt;Amazon introduces a causal framework that models RAG configurations to identify which pipeline components drive downstream performance.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.26285&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2133457838827790439</guid>
+      <pubDate>Thu, 17 Dec 2026 07:02:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>MCHRAG：高效增量 RAG 的多质心分层索引 引入了增量 RAG 的分层语义路由框架，消除了</title>
+      <link>https://x.com/_reachsumit/status/2133457729440428223</link>
+      <description>&lt;p&gt;MCHRAG：高效增量 RAG 的多质心分层索引&lt;br/&gt;&lt;br/&gt;引入了增量 RAG 的分层语义路由框架，消除了基于 LLM 的索引和维护成本。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.25238&lt;/p&gt;&lt;p&gt;MCHRAG: Multi-Centroid Hierarchical Indexing for Efficient Incremental RAG&lt;br/&gt;&lt;br/&gt;Introduces a hierarchical semantic routing framework for incremental RAG that removes LLM-based indexing and maintenance costs.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.25238&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;MCHRAG：高效增量 RAG 的多质心分层索引&lt;br/&gt;&lt;br/&gt;引入了增量 RAG 的分层语义路由框架，消除了基于 LLM 的索引和维护成本。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.25238&lt;/p&gt;&lt;p&gt;MCHRAG: Multi-Centroid Hierarchical Indexing for Efficient Incremental RAG&lt;br/&gt;&lt;br/&gt;Introduces a hierarchical semantic routing framework for incremental RAG that removes LLM-based indexing and maintenance costs.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.25238&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2133457729440428223</guid>
+      <pubDate>Thu, 17 Dec 2026 07:02:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>生成上下文排名：推荐板的请求级全局优化 Meta 引入了一种生成排序方法，该方法可以自</title>
+      <link>https://x.com/_reachsumit/status/2133457548657488038</link>
+      <description>&lt;p&gt;生成上下文排名：推荐板的请求级全局优化&lt;br/&gt;&lt;br/&gt;Meta 引入了一种生成排序方法，该方法可以自回归地构建推荐板以捕获项目间的上下文和多样性。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.25623&lt;/p&gt;&lt;p&gt;Generative Contextual Ranking: Request-Level Global Optimization of Recommendation Slates&lt;br/&gt;&lt;br/&gt;Meta introduces a generative ranking method that builds recommendation slates autoregressively to capture inter-item context and diversity.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.25623&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;生成上下文排名：推荐板的请求级全局优化&lt;br/&gt;&lt;br/&gt;Meta 引入了一种生成排序方法，该方法可以自回归地构建推荐板以捕获项目间的上下文和多样性。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.25623&lt;/p&gt;&lt;p&gt;Generative Contextual Ranking: Request-Level Global Optimization of Recommendation Slates&lt;br/&gt;&lt;br/&gt;Meta introduces a generative ranking method that builds recommendation slates autoregressively to capture inter-item context and diversity.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.25623&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2133457548657488038</guid>
+      <pubDate>Thu, 17 Dec 2026 07:01:31 +0000</pubDate>
+    </item>
     <item>
       <title>jina-decision-v1：来自语言模型从未生成的令牌的高效决策 @tonylittlewine 等人。 Ji</title>
       <link>https://x.com/_reachsumit/status/2133098022347428345</link>
