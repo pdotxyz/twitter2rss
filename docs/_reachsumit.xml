@@ -6,7 +6,15 @@
     <description>Posts from x.com/_reachsumit</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 17 Dec 2026 07:04:21 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 07:04:58 +0000</lastBuildDate>
+    <item>
+      <title>RecFormer：从协同缩放到工业服务的统一特征交互和序列建模 腾讯推出了统一的编码器-</title>
+      <link>https://x.com/_reachsumit/status/2133458415104278831</link>
+      <description>&lt;p&gt;RecFormer：从协同缩放到工业服务的统一特征交互和序列建模&lt;br/&gt;&lt;br/&gt;腾讯推出了统一的编码器-解码器排名模型，该模型可共同缩放密集容量和序列长度，以实现工业规模的服务。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.26106&lt;/p&gt;&lt;p&gt;RecFormer: Unified Feature Interaction and Sequence Modeling from Co-Scaling to Industrial Serving&lt;br/&gt;&lt;br/&gt;Tencent introduces a unified encoder-decoder ranking model that co-scales dense capacity and sequence length for industrial-scale serving.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.26106&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;RecFormer：从协同缩放到工业服务的统一特征交互和序列建模&lt;br/&gt;&lt;br/&gt;腾讯推出了统一的编码器-解码器排名模型，该模型可共同缩放密集容量和序列长度，以实现工业规模的服务。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.26106&lt;/p&gt;&lt;p&gt;RecFormer: Unified Feature Interaction and Sequence Modeling from Co-Scaling to Industrial Serving&lt;br/&gt;&lt;br/&gt;Tencent introduces a unified encoder-decoder ranking model that co-scales dense capacity and sequence length for industrial-scale serving.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.26106&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2133458415104278831</guid>
+      <pubDate>Thu, 17 Dec 2026 07:04:58 +0000</pubDate>
+    </item>
     <item>
       <title>TRIDENT：代币高效 RAG 的选择后证据问责 引入了一个框架，用于在选择证据的检索策略</title>
       <link>https://x.com/_reachsumit/status/2133458260288209143</link>

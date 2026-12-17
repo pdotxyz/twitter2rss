@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 17 Dec 2026 04:59:13 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 07:26:25 +0000</lastBuildDate>
+    <item>
+      <title>RT @aiandcloud: 之前我提了个需求，希望在 magpie 里面把 @getcontextdev 作为搜索引擎使用，前几天终</title>
+      <link>https://x.com/aiandcloud/status/2133463811516743867</link>
+      <description>&lt;p&gt;之前我提了个需求，希望在 magpie 里面把 @getcontextdev 作为搜索引擎使用，前几天终于有时间升级了下，现在我已经用上了 😁 &lt;br/&gt;&lt;br/&gt;最近用下来感觉这个搜索引擎效果还不错，免费账户每月 1000 credits，也可以和其他几个产品一起搭配来用&lt;br/&gt;&lt;br/&gt;https://github.com/yetone/magpie/issues/9260&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZuT5AjbIAAzq_B.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;之前我提了个需求，希望在 magpie 里面把 @getcontextdev 作为搜索引擎使用，前几天终于有时间升级了下，现在我已经用上了 😁 &lt;br/&gt;&lt;br/&gt;最近用下来感觉这个搜索引擎效果还不错，免费账户每月 1000 credits，也可以和其他几个产品一起搭配来用&lt;br/&gt;&lt;br/&gt;https://github.com/yetone/magpie/issues/9260&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZuT5AjbIAAzq_B.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/aiandcloud/status/2133463811516743867</guid>
+      <pubDate>Thu, 17 Dec 2026 07:26:25 +0000</pubDate>
+    </item>
     <item>
       <title>一个用 Rust 编写的轻量级网速测试工具 https://github.com/picogeeks/blip</title>
       <link>https://x.com/geekbb/status/2133426767138636200</link>
