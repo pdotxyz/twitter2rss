@@ -6,7 +6,17 @@
     <description>Posts from x.com/tferriss</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 16 Dec 2026 22:11:54 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 13:21:31 +0000</lastBuildDate>
+    <item>
+      <title>RT @Sams_Antics: 哦天啊是的🥳</title>
+      <link>https://x.com/Sams_Antics/status/2133553177597456491</link>
+      <description>&lt;p&gt;哦天啊是的🥳&lt;/p&gt;&lt;p&gt;Oh hell yes 🥳&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/i/status/2133546554816397320"&gt;@&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;哦天啊是的🥳&lt;/p&gt;&lt;p&gt;Oh hell yes 🥳&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/i/status/2133546554816397320"&gt;@&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/Sams_Antics/status/2133553177597456491</guid>
+      <pubDate>Thu, 17 Dec 2026 13:21:31 +0000</pubDate>
+    </item>
     <item>
       <title>“练习时要柔和。把这个方法想象成一条细细的银色溪流，而不是汹涌的瀑布。跟随溪流，</title>
       <link>https://x.com/tferriss/status/2133324265894093012</link>
