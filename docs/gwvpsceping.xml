@@ -6,7 +6,93 @@
     <description>Posts from x.com/gwvpsceping</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 18 Dec 2026 14:59:34 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 15:47:14 +0000</lastBuildDate>
+    <item>
+      <title>韩国原生家宽 VPS 整体价格偏高，按站内近期在售、低价优先筛出 2 个主力选项： 1. 丽</title>
+      <link>https://x.com/gwvpsceping/status/2133952237152194862</link>
+      <description>&lt;p&gt;韩国原生家宽 VPS 整体价格偏高，按站内近期在售、低价优先筛出 2 个主力选项：&lt;br/&gt;&lt;br/&gt;1. 丽萨主机（LisaHost）韩国双 ISP 家宽静态住宅原生 IP（年付均价最低）&lt;br/&gt;- 价格：原价 ¥699/年，循环 9 折码 TS-CBP205DQJE 后 ¥629.10/年（折合约 ¥52.43/月，续费同价）&lt;br/&gt;- 配置：1核 / 1GB / 10GB NVMe / 50Mbps / 1000GB 月流量&lt;br/&gt;- 为什么推：近期站内韩国双 ISP 原生家宽里折算月均最低，50Mbps 带宽也更宽裕；12 月中旬 X 动态仍在推同批年付特价。&lt;br/&gt;- 注意点：需年付起步，侧重双 ISP 住宅 IP 属性（非大陆精品直连线路）；下单前看清库存与退款规则（普通套餐 48 小时可退，部分特殊住宅 IP 产品仅退余额）。&lt;br/&gt;- 站内文章：https://www.gwvpsceping.com/20770.html&lt;br/&gt;&lt;br/&gt;2. NCCK 韩国原生住宅 IP VPS（Starter / Standard）（月付门槛最低）&lt;br/&gt;- 价格：Starter $9.9/月（1核/1GB/20GB SSD/10Mbps 不限流量）；Standard $14.9/月（2核/2GB/40GB SSD/20Mbps 不限流量）&lt;br/&gt;- 为什么推：12-13 站内新发，韩国首尔 SEJONG（世宗电信）原生家宽 IP，独享带宽且不限流量，适合不想一次年付、先月付试水或轻量常驻的场景。&lt;br/&gt;- 注意点：低价两档带宽偏小（10–20Mbps），且不含 CN2 优化 IP（带额外 CN2 IP 的 Pro 档要 $49.9/月起），国内直连延迟与速度以实测为准。&lt;br/&gt;- 站内文章：https://www.gwvpsceping.com/21094.html&lt;br/&gt;&lt;br/&gt;维度速比&lt;br/&gt;- 月均成本：丽萨年付（约 ¥52.4/月）＜ NCCK Starter（$9.9/月）&lt;br/&gt;- 试水门槛：NCCK 支持月付更灵活；丽萨需年付&lt;br/&gt;- 带宽与流量：丽萨 50Mbps / 1TB 流量更适合突发跑量；NCCK 10–20Mbps 独享不限流量适合细水长流&lt;br/&gt;&lt;br/&gt;补充：如果只需要纯韩国静态住宅 IP、不需要独立 VPS，站内 11-08 提到过 IPDEEP 静态特价 IP 标价 $1.5/月起（非 VPS，且为双十一活动帖，实时价格以官网为准）：https://www.gwvpsceping.com/20614.html&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;韩国原生家宽 VPS 整体价格偏高，按站内近期在售、低价优先筛出 2 个主力选项：&lt;br/&gt;&lt;br/&gt;1. 丽萨主机（LisaHost）韩国双 ISP 家宽静态住宅原生 IP（年付均价最低）&lt;br/&gt;- 价格：原价 ¥699/年，循环 9 折码 TS-CBP205DQJE 后 ¥629.10/年（折合约 ¥52.43/月，续费同价）&lt;br/&gt;- 配置：1核 / 1GB / 10GB NVMe / 50Mbps / 1000GB 月流量&lt;br/&gt;- 为什么推：近期站内韩国双 ISP 原生家宽里折算月均最低，50Mbps 带宽也更宽裕；12 月中旬 X 动态仍在推同批年付特价。&lt;br/&gt;- 注意点：需年付起步，侧重双 ISP 住宅 IP 属性（非大陆精品直连线路）；下单前看清库存与退款规则（普通套餐 48 小时可退，部分特殊住宅 IP 产品仅退余额）。&lt;br/&gt;- 站内文章：https://www.gwvpsceping.com/20770.html&lt;br/&gt;&lt;br/&gt;2. NCCK 韩国原生住宅 IP VPS（Starter / Standard）（月付门槛最低）&lt;br/&gt;- 价格：Starter $9.9/月（1核/1GB/20GB SSD/10Mbps 不限流量）；Standard $14.9/月（2核/2GB/40GB SSD/20Mbps 不限流量）&lt;br/&gt;- 为什么推：12-13 站内新发，韩国首尔 SEJONG（世宗电信）原生家宽 IP，独享带宽且不限流量，适合不想一次年付、先月付试水或轻量常驻的场景。&lt;br/&gt;- 注意点：低价两档带宽偏小（10–20Mbps），且不含 CN2 优化 IP（带额外 CN2 IP 的 Pro 档要 $49.9/月起），国内直连延迟与速度以实测为准。&lt;br/&gt;- 站内文章：https://www.gwvpsceping.com/21094.html&lt;br/&gt;&lt;br/&gt;维度速比&lt;br/&gt;- 月均成本：丽萨年付（约 ¥52.4/月）＜ NCCK Starter（$9.9/月）&lt;br/&gt;- 试水门槛：NCCK 支持月付更灵活；丽萨需年付&lt;br/&gt;- 带宽与流量：丽萨 50Mbps / 1TB 流量更适合突发跑量；NCCK 10–20Mbps 独享不限流量适合细水长流&lt;br/&gt;&lt;br/&gt;补充：如果只需要纯韩国静态住宅 IP、不需要独立 VPS，站内 11-08 提到过 IPDEEP 静态特价 IP 标价 $1.5/月起（非 VPS，且为双十一活动帖，实时价格以官网为准）：https://www.gwvpsceping.com/20614.html&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2133952237152194862</guid>
+      <pubDate>Fri, 18 Dec 2026 15:47:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>有个喵群友想要个“韩国原生家宽，低价优先”VPS</title>
+      <link>https://x.com/gwvpsceping/status/2133952170726998060</link>
+      <description>&lt;p&gt;有个喵群友想要个“韩国原生家宽，低价优先”VPS&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ1SLzXbsAAwqth.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;有个喵群友想要个“韩国原生家宽，低价优先”VPS&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ1SLzXbsAAwqth.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2133952170726998060</guid>
+      <pubDate>Fri, 18 Dec 2026 15:46:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>https://x.com/i/article/2133946674452271104</title>
+      <link>https://x.com/gwvpsceping/status/2133947383893598455</link>
+      <description>&lt;p&gt;https://x.com/i/article/2133946674452271104&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;https://x.com/i/article/2133946674452271104&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2133947383893598455</guid>
+      <pubDate>Fri, 18 Dec 2026 15:27:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>🐧 腾讯云轻量服务器 + .cloud 域名，年付低至100元！ 个人建站、博客入门可以看看这</title>
+      <link>https://x.com/gwvpsceping/status/2133944146415231352</link>
+      <description>&lt;p&gt;🐧 腾讯云轻量服务器 + .cloud 域名，年付低至100元！&lt;br/&gt;&lt;br/&gt;个人建站、博客入门可以看看这次活动，不限新老用户，两款组合套餐可选，服务器和域名一起搞定。&lt;br/&gt;&lt;br/&gt;🔥 100元/年&lt;br/&gt;- 2核2G 4Mbps带宽&lt;br/&gt;- 50GB SSD&lt;br/&gt;- 300GB月流量&lt;br/&gt;- 附赠 .cloud 域名&lt;br/&gt;&lt;br/&gt;🚀 189元/年&lt;br/&gt;- 2核4G 5Mbps带宽&lt;br/&gt;- 60GB SSD&lt;br/&gt;- 500GB月流量&lt;br/&gt;- 附赠 .cloud 域名&lt;br/&gt;&lt;br/&gt;另外还有低至 1元/年 的域名优惠。&lt;br/&gt;&lt;br/&gt;每款组合套餐限购1个，不限新老用户。个人博客、企业展示站、轻量应用部署都能用，入门成本比较低。&lt;br/&gt;&lt;br/&gt;🔗 活动入口：https://curl.qcloud.com/2SLfcDUU&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ1KuUma0AAAo1E.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;🐧 腾讯云轻量服务器 + .cloud 域名，年付低至100元！&lt;br/&gt;&lt;br/&gt;个人建站、博客入门可以看看这次活动，不限新老用户，两款组合套餐可选，服务器和域名一起搞定。&lt;br/&gt;&lt;br/&gt;🔥 100元/年&lt;br/&gt;- 2核2G 4Mbps带宽&lt;br/&gt;- 50GB SSD&lt;br/&gt;- 300GB月流量&lt;br/&gt;- 附赠 .cloud 域名&lt;br/&gt;&lt;br/&gt;🚀 189元/年&lt;br/&gt;- 2核4G 5Mbps带宽&lt;br/&gt;- 60GB SSD&lt;br/&gt;- 500GB月流量&lt;br/&gt;- 附赠 .cloud 域名&lt;br/&gt;&lt;br/&gt;另外还有低至 1元/年 的域名优惠。&lt;br/&gt;&lt;br/&gt;每款组合套餐限购1个，不限新老用户。个人博客、企业展示站、轻量应用部署都能用，入门成本比较低。&lt;br/&gt;&lt;br/&gt;🔗 活动入口：https://curl.qcloud.com/2SLfcDUU&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ1KuUma0AAAo1E.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2133944146415231352</guid>
+      <pubDate>Fri, 18 Dec 2026 15:15:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>Geekbench测试结果</title>
+      <link>https://x.com/gwvpsceping/status/2133942752530637290</link>
+      <description>&lt;p&gt;Geekbench测试结果&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ1JmvTasAAzkyj.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Geekbench测试结果&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ1JmvTasAAzkyj.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2133942752530637290</guid>
+      <pubDate>Fri, 18 Dec 2026 15:09:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>IP质量报告</title>
+      <link>https://x.com/gwvpsceping/status/2133942441938210918</link>
+      <description>&lt;p&gt;IP质量报告&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ1JVkLaAAAeIez.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;IP质量报告&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ1JVkLaAAAeIez.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2133942441938210918</guid>
+      <pubDate>Fri, 18 Dec 2026 15:08:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>三网回程路由</title>
+      <link>https://x.com/gwvpsceping/status/2133941740063396143</link>
+      <description>&lt;p&gt;三网回程路由&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ1IsnhbcAEDHDx.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;三网回程路由&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ1IsnhbcAEDHDx.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2133941740063396143</guid>
+      <pubDate>Fri, 18 Dec 2026 15:05:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>网络测试报告</title>
+      <link>https://x.com/gwvpsceping/status/2133941442804641818</link>
+      <description>&lt;p&gt;网络测试报告&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ1IbHRbkAAxym4.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;网络测试报告&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ1IbHRbkAAxym4.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2133941442804641818</guid>
+      <pubDate>Fri, 18 Dec 2026 15:04:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>500GB 不够？1TB 不够？5TB 还是不够你用吗？ 现在好啦，这家32TB 月流量的洛杉矶 VPS</title>
+      <link>https://x.com/gwvpsceping/status/2133941103145730317</link>
+      <description>&lt;p&gt;500GB 不够？1TB 不够？5TB 还是不够你用吗？&lt;br/&gt;&lt;br/&gt;现在好啦，这家32TB 月流量的洛杉矶 VPS，月付只要 $4.5！&lt;br/&gt;&lt;br/&gt;🇺🇸 http://QQG.NET 洛杉矶 VPS 限时优惠，直接上 32TB 月流量，而且续费同价！&lt;br/&gt;&lt;br/&gt;🔥 套餐配置&lt;br/&gt;⚡ 4核 CPU&lt;br/&gt;🧠 4GB 内存&lt;br/&gt;💾 50GB NVMe 系统盘 + 50GB NVMe 数据盘&lt;br/&gt;🌐 200Mbps 国际 BGP&lt;br/&gt;📦 32TB 月流量&lt;br/&gt;🌍 1个 IPv4&lt;br/&gt;💰 优惠后仅 $4.5/月&lt;br/&gt;🔁 续费同价&lt;br/&gt;🎟️ 优惠码：QQGNETd55&lt;br/&gt;适合海外建站、大流量应用、下载与存储业务、国际网络节点部署等场景。&lt;br/&gt;&lt;br/&gt;🔗 优惠购买：&lt;br/&gt;https://qqg.net/recommend/QLYk6nT7TmUf447DZ2Aj?recommend_client_id=1734&lt;br/&gt;&lt;br/&gt;#VPS #洛杉矶VPS #云服务器 #大流量VPS&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ1IHGObIAA3iI2.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;500GB 不够？1TB 不够？5TB 还是不够你用吗？&lt;br/&gt;&lt;br/&gt;现在好啦，这家32TB 月流量的洛杉矶 VPS，月付只要 $4.5！&lt;br/&gt;&lt;br/&gt;🇺🇸 http://QQG.NET 洛杉矶 VPS 限时优惠，直接上 32TB 月流量，而且续费同价！&lt;br/&gt;&lt;br/&gt;🔥 套餐配置&lt;br/&gt;⚡ 4核 CPU&lt;br/&gt;🧠 4GB 内存&lt;br/&gt;💾 50GB NVMe 系统盘 + 50GB NVMe 数据盘&lt;br/&gt;🌐 200Mbps 国际 BGP&lt;br/&gt;📦 32TB 月流量&lt;br/&gt;🌍 1个 IPv4&lt;br/&gt;💰 优惠后仅 $4.5/月&lt;br/&gt;🔁 续费同价&lt;br/&gt;🎟️ 优惠码：QQGNETd55&lt;br/&gt;适合海外建站、大流量应用、下载与存储业务、国际网络节点部署等场景。&lt;br/&gt;&lt;br/&gt;🔗 优惠购买：&lt;br/&gt;https://qqg.net/recommend/QLYk6nT7TmUf447DZ2Aj?recommend_client_id=1734&lt;br/&gt;&lt;br/&gt;#VPS #洛杉矶VPS #云服务器 #大流量VPS&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ1IHGObIAA3iI2.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2133941103145730317</guid>
+      <pubDate>Fri, 18 Dec 2026 15:03:00 +0000</pubDate>
+    </item>
     <item>
       <title>🆕 六六云二手市场 · 新上架 #743 香港优化线路 🆕 六六云二手市场 · 新上架 #744 美</title>
       <link>https://x.com/gwvpsceping/status/2133940241073672199</link>
@@ -968,100 +1054,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZvv96MagAAH0Ex.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/gwvpsceping/status/2133562725255225449</guid>
       <pubDate>Thu, 17 Dec 2026 13:59:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>🇺🇸 当云美国优化线路云服务器：AMD高性能处理器，Ceph存储，联通4837优化线路，支持自</title>
-      <link>https://x.com/gwvpsceping/status/2133561724624388125</link>
-      <description>&lt;p&gt;🇺🇸 当云美国优化线路云服务器：AMD高性能处理器，Ceph存储，联通4837优化线路，支持自定义配置！&lt;br/&gt;&lt;br/&gt;提供故障切换机制，配置从1核1G到96核256G可选，支持按需增加CPU、内存、硬盘、带宽和IPv4。&lt;br/&gt;&lt;br/&gt;热门配置：&lt;br/&gt;&lt;br/&gt;- 1核1G / 10G硬盘 / 10Mbps带宽：$4.30/月&lt;br/&gt;- 2核2G / 20G硬盘 / 10Mbps带宽：$8.30/月&lt;br/&gt;- 4核4G / 40G硬盘 / 10Mbps带宽：$16.30/月&lt;br/&gt;- 8核8G / 50G硬盘 / 10Mbps带宽：$29.30/月&lt;br/&gt;- 16核16G / 50G硬盘 / 20Mbps带宽：$54.20/月&lt;br/&gt;- 32核32G / 50G硬盘 / 30Mbps带宽：$104.60/月&lt;br/&gt;- 64核64G / 50G硬盘 / 50Mbps带宽：$207/月&lt;br/&gt;- 96核256G / 50G硬盘 / 100Mbps带宽：$491/月&lt;br/&gt;&lt;br/&gt;自定义扩容价格：&lt;br/&gt;CPU：$2/核&lt;br/&gt;内存：$1/GB&lt;br/&gt;硬盘：$1/10GB&lt;br/&gt;独享带宽：$0.6/Mbps&lt;br/&gt;IPv4：$1/IP&lt;br/&gt;&lt;br/&gt;支持 Ubuntu、CentOS、Debian、Windows、Rocky、AlmaLinux、TencentOS、Fedora、OpenEuler 等系统。&lt;br/&gt;&lt;br/&gt;购买：https://13278.dangyun.com/cloud/359.html&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZvu-jObgAAGIjj.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;🇺🇸 当云美国优化线路云服务器：AMD高性能处理器，Ceph存储，联通4837优化线路，支持自定义配置！&lt;br/&gt;&lt;br/&gt;提供故障切换机制，配置从1核1G到96核256G可选，支持按需增加CPU、内存、硬盘、带宽和IPv4。&lt;br/&gt;&lt;br/&gt;热门配置：&lt;br/&gt;&lt;br/&gt;- 1核1G / 10G硬盘 / 10Mbps带宽：$4.30/月&lt;br/&gt;- 2核2G / 20G硬盘 / 10Mbps带宽：$8.30/月&lt;br/&gt;- 4核4G / 40G硬盘 / 10Mbps带宽：$16.30/月&lt;br/&gt;- 8核8G / 50G硬盘 / 10Mbps带宽：$29.30/月&lt;br/&gt;- 16核16G / 50G硬盘 / 20Mbps带宽：$54.20/月&lt;br/&gt;- 32核32G / 50G硬盘 / 30Mbps带宽：$104.60/月&lt;br/&gt;- 64核64G / 50G硬盘 / 50Mbps带宽：$207/月&lt;br/&gt;- 96核256G / 50G硬盘 / 100Mbps带宽：$491/月&lt;br/&gt;&lt;br/&gt;自定义扩容价格：&lt;br/&gt;CPU：$2/核&lt;br/&gt;内存：$1/GB&lt;br/&gt;硬盘：$1/10GB&lt;br/&gt;独享带宽：$0.6/Mbps&lt;br/&gt;IPv4：$1/IP&lt;br/&gt;&lt;br/&gt;支持 Ubuntu、CentOS、Debian、Windows、Rocky、AlmaLinux、TencentOS、Fedora、OpenEuler 等系统。&lt;br/&gt;&lt;br/&gt;购买：https://13278.dangyun.com/cloud/359.html&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZvu-jObgAAGIjj.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2133561724624388125</guid>
-      <pubDate>Thu, 17 Dec 2026 13:55:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>🔥 ColoCrossing 便宜 VPS 优惠码立减 58%，循环折扣，年付低至 $19.91！ 美国纽约、</title>
-      <link>https://x.com/gwvpsceping/status/2133560502366404929</link>
-      <description>&lt;p&gt;🔥 ColoCrossing 便宜 VPS 优惠码立减 58%，循环折扣，年付低至 $19.91！&lt;br/&gt;&lt;br/&gt;美国纽约、洛杉矶、芝加哥，以及加拿大多伦多，4 个机房可选。&lt;br/&gt;&lt;br/&gt;套餐配置（优惠码 CNY5824 后价格）：&lt;br/&gt;&lt;br/&gt;- 1核1G / 25GB SSD / 20TB流量 / 1Gbps，月付$1.66，年付$19.91&lt;br/&gt;https://cloud.colocrossing.com/aff.php?aff=498&amp;amp;pid=19&lt;br/&gt;- 2核2G / 50GB SSD / 20TB流量 / 1Gbps，月付$2.92，年付$35.03&lt;br/&gt;https://cloud.colocrossing.com/aff.php?aff=498&amp;amp;pid=20&lt;br/&gt;- 3核4G / 100GB SSD / 20TB流量 / 1Gbps，月付$5.86，年付$70.31&lt;br/&gt;https://cloud.colocrossing.com/aff.php?aff=498&amp;amp;pid=21&lt;br/&gt;- 4核8G / 165GB SSD / 20TB流量 / 1Gbps，月付$10.48，年付$125.75&lt;br/&gt;https://cloud.colocrossing.com/aff.php?aff=498&amp;amp;pid=22&lt;br/&gt;- 6核12G / 200GB SSD / 20TB流量 / 1Gbps，月付$16.38，年付$196.56&lt;br/&gt;https://cloud.colocrossing.com/aff.php?aff=498&amp;amp;pid=27&lt;br/&gt;&lt;br/&gt;所有套餐均含1个IPv4，支持月付、季付、半年付和年付，可选多种Linux系统及Windows试用版。&lt;br/&gt;&lt;br/&gt;优惠码： CNY5824（立减58%，循环优惠）&lt;br/&gt;&lt;br/&gt;Looking Glass：&lt;br/&gt;纽约：https://lg.buf.colocrossing.com/&lt;br/&gt;洛杉矶：https://lg.la.colocrossing.com/&lt;br/&gt;芝加哥：https://lg.chi.colocrossing.com/&lt;br/&gt;&lt;br/&gt;更多机房测试地址及套餐详情：&lt;br/&gt;https://www.gwvpsceping.com/19854.html&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZvtmTyasAAOVAI.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;🔥 ColoCrossing 便宜 VPS 优惠码立减 58%，循环折扣，年付低至 $19.91！&lt;br/&gt;&lt;br/&gt;美国纽约、洛杉矶、芝加哥，以及加拿大多伦多，4 个机房可选。&lt;br/&gt;&lt;br/&gt;套餐配置（优惠码 CNY5824 后价格）：&lt;br/&gt;&lt;br/&gt;- 1核1G / 25GB SSD / 20TB流量 / 1Gbps，月付$1.66，年付$19.91&lt;br/&gt;https://cloud.colocrossing.com/aff.php?aff=498&amp;amp;pid=19&lt;br/&gt;- 2核2G / 50GB SSD / 20TB流量 / 1Gbps，月付$2.92，年付$35.03&lt;br/&gt;https://cloud.colocrossing.com/aff.php?aff=498&amp;amp;pid=20&lt;br/&gt;- 3核4G / 100GB SSD / 20TB流量 / 1Gbps，月付$5.86，年付$70.31&lt;br/&gt;https://cloud.colocrossing.com/aff.php?aff=498&amp;amp;pid=21&lt;br/&gt;- 4核8G / 165GB SSD / 20TB流量 / 1Gbps，月付$10.48，年付$125.75&lt;br/&gt;https://cloud.colocrossing.com/aff.php?aff=498&amp;amp;pid=22&lt;br/&gt;- 6核12G / 200GB SSD / 20TB流量 / 1Gbps，月付$16.38，年付$196.56&lt;br/&gt;https://cloud.colocrossing.com/aff.php?aff=498&amp;amp;pid=27&lt;br/&gt;&lt;br/&gt;所有套餐均含1个IPv4，支持月付、季付、半年付和年付，可选多种Linux系统及Windows试用版。&lt;br/&gt;&lt;br/&gt;优惠码： CNY5824（立减58%，循环优惠）&lt;br/&gt;&lt;br/&gt;Looking Glass：&lt;br/&gt;纽约：https://lg.buf.colocrossing.com/&lt;br/&gt;洛杉矶：https://lg.la.colocrossing.com/&lt;br/&gt;芝加哥：https://lg.chi.colocrossing.com/&lt;br/&gt;&lt;br/&gt;更多机房测试地址及套餐详情：&lt;br/&gt;https://www.gwvpsceping.com/19854.html&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZvtmTyasAAOVAI.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2133560502366404929</guid>
-      <pubDate>Thu, 17 Dec 2026 13:50:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>🎮 伤心的云游戏云：¥5/月起，9950X高性能处理器，枣庄BGP高防游戏云！ 提供枣庄9950X</title>
-      <link>https://x.com/gwvpsceping/status/2133559297942679965</link>
-      <description>&lt;p&gt;🎮 伤心的云游戏云：¥5/月起，9950X高性能处理器，枣庄BGP高防游戏云！&lt;br/&gt;&lt;br/&gt;提供枣庄9950X游戏云和十堰E5游戏云，支持 Windows、Linux 系统，面向游戏开服场景，NAT 端口可用。&lt;br/&gt;&lt;br/&gt;枣庄 R9-9950X 游戏云&lt;br/&gt;&lt;br/&gt;A：2核 / 4G DDR5 / 30+20G SSD / 上行10Mbps、下行100Mbps / 10个NAT端口，¥60/月，库存1台&lt;br/&gt;B：2核 / 8G DDR5 / 40+20G SSD / 上行15Mbps、下行100Mbps / 10个NAT端口，¥85/月，库存2台&lt;br/&gt;C：4核 / 12G DDR5 / 70+30G SSD / 上行20Mbps、下行100Mbps / 20个NAT端口，¥140/月，库存4台&lt;br/&gt;D：4核 / 16G DDR5 / 80+30G SSD / 上行20Mbps、下行100Mbps / 20个NAT端口，¥175/月，库存1台&lt;br/&gt;E：6核 / 24G DDR5 / 100+40G SSD / 上行25Mbps、下行100Mbps / 20个NAT端口，¥240/月，库存3台&lt;br/&gt;F：8核 / 32G DDR5 / 120+50G SSD / 上行30Mbps、下行100Mbps / 20个NAT端口，¥350/月，库存3台&lt;br/&gt;&lt;br/&gt;枣庄 BGP 高防业务保障，支持 Windows、Linux 二十多种系统。&lt;br/&gt;&lt;br/&gt;购买：https://sadidc.com/cart?fid=3&amp;amp;gid=97&amp;amp;aff=FFWRPHOE&lt;br/&gt;&lt;br/&gt;十堰 E5 游戏云&lt;br/&gt;&lt;br/&gt;2核（E5-2680v4，睿频3.3GHz，性能100%）/ 2G内存 / 40G SSD / 上行15Mbps、下行30Mbps / 10个NAT端口，¥5/月，库存1台。&lt;br/&gt;&lt;br/&gt;三网BGP，适合预算有限的游戏开服需求，可联系技术客服获取搭建指导。&lt;br/&gt;&lt;br/&gt;购买：https://sadidc.com/cart?fid=3&amp;amp;gid=11&amp;amp;aff=FFWRPHOE&lt;br/&gt;&lt;br/&gt;客服 QQ：2459017867&lt;br/&gt;&lt;br/&gt;注：以上库存及价格以商家页面实时信息为准。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZvscvxbEAAFmsB.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;🎮 伤心的云游戏云：¥5/月起，9950X高性能处理器，枣庄BGP高防游戏云！&lt;br/&gt;&lt;br/&gt;提供枣庄9950X游戏云和十堰E5游戏云，支持 Windows、Linux 系统，面向游戏开服场景，NAT 端口可用。&lt;br/&gt;&lt;br/&gt;枣庄 R9-9950X 游戏云&lt;br/&gt;&lt;br/&gt;A：2核 / 4G DDR5 / 30+20G SSD / 上行10Mbps、下行100Mbps / 10个NAT端口，¥60/月，库存1台&lt;br/&gt;B：2核 / 8G DDR5 / 40+20G SSD / 上行15Mbps、下行100Mbps / 10个NAT端口，¥85/月，库存2台&lt;br/&gt;C：4核 / 12G DDR5 / 70+30G SSD / 上行20Mbps、下行100Mbps / 20个NAT端口，¥140/月，库存4台&lt;br/&gt;D：4核 / 16G DDR5 / 80+30G SSD / 上行20Mbps、下行100Mbps / 20个NAT端口，¥175/月，库存1台&lt;br/&gt;E：6核 / 24G DDR5 / 100+40G SSD / 上行25Mbps、下行100Mbps / 20个NAT端口，¥240/月，库存3台&lt;br/&gt;F：8核 / 32G DDR5 / 120+50G SSD / 上行30Mbps、下行100Mbps / 20个NAT端口，¥350/月，库存3台&lt;br/&gt;&lt;br/&gt;枣庄 BGP 高防业务保障，支持 Windows、Linux 二十多种系统。&lt;br/&gt;&lt;br/&gt;购买：https://sadidc.com/cart?fid=3&amp;amp;gid=97&amp;amp;aff=FFWRPHOE&lt;br/&gt;&lt;br/&gt;十堰 E5 游戏云&lt;br/&gt;&lt;br/&gt;2核（E5-2680v4，睿频3.3GHz，性能100%）/ 2G内存 / 40G SSD / 上行15Mbps、下行30Mbps / 10个NAT端口，¥5/月，库存1台。&lt;br/&gt;&lt;br/&gt;三网BGP，适合预算有限的游戏开服需求，可联系技术客服获取搭建指导。&lt;br/&gt;&lt;br/&gt;购买：https://sadidc.com/cart?fid=3&amp;amp;gid=11&amp;amp;aff=FFWRPHOE&lt;br/&gt;&lt;br/&gt;客服 QQ：2459017867&lt;br/&gt;&lt;br/&gt;注：以上库存及价格以商家页面实时信息为准。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZvscvxbEAAFmsB.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2133559297942679965</guid>
-      <pubDate>Thu, 17 Dec 2026 13:45:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>🇵🇭 六六云菲律宾双 ISP VPS：¥80/月起，最高 8核8G，200–500Mbps 带宽！ 菲律宾双 ISP</title>
-      <link>https://x.com/gwvpsceping/status/2133557762701627575</link>
-      <description>&lt;p&gt;🇵🇭 六六云菲律宾双 ISP VPS：¥80/月起，最高 8核8G，200–500Mbps 带宽！&lt;br/&gt;&lt;br/&gt;菲律宾双 ISP 线路，提供纯净 IP 池，4 档配置可选，库存情况如下：&lt;br/&gt;&lt;br/&gt;1核1G：15GB 系统盘、200Mbps 带宽、1TB 流量，¥80/月，库存不限&lt;br/&gt;&lt;br/&gt;2核2G：20GB 系统盘、300Mbps 带宽、4TB 流量，¥160/月，库存 377&lt;br/&gt;&lt;br/&gt;4核4G：60GB 系统盘、400Mbps 带宽、4TB 流量，¥320/月，库存 5&lt;br/&gt;&lt;br/&gt;8核8G：120GB 系统盘、500Mbps 带宽、8TB 流量，¥640/月，库存 5&lt;br/&gt;&lt;br/&gt;https://666clouds.com/aff.php?aff=233&amp;amp;pid=214&lt;br/&gt;&lt;br/&gt;所有套餐均提供 1 个 IP，按月付费。高配套餐库存较少，购买前注意确认。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZvrJmfbYAAJn2m.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;🇵🇭 六六云菲律宾双 ISP VPS：¥80/月起，最高 8核8G，200–500Mbps 带宽！&lt;br/&gt;&lt;br/&gt;菲律宾双 ISP 线路，提供纯净 IP 池，4 档配置可选，库存情况如下：&lt;br/&gt;&lt;br/&gt;1核1G：15GB 系统盘、200Mbps 带宽、1TB 流量，¥80/月，库存不限&lt;br/&gt;&lt;br/&gt;2核2G：20GB 系统盘、300Mbps 带宽、4TB 流量，¥160/月，库存 377&lt;br/&gt;&lt;br/&gt;4核4G：60GB 系统盘、400Mbps 带宽、4TB 流量，¥320/月，库存 5&lt;br/&gt;&lt;br/&gt;8核8G：120GB 系统盘、500Mbps 带宽、8TB 流量，¥640/月，库存 5&lt;br/&gt;&lt;br/&gt;https://666clouds.com/aff.php?aff=233&amp;amp;pid=214&lt;br/&gt;&lt;br/&gt;所有套餐均提供 1 个 IP，按月付费。高配套餐库存较少，购买前注意确认。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZvrJmfbYAAJn2m.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2133557762701627575</guid>
-      <pubDate>Thu, 17 Dec 2026 13:39:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>🇭🇰 云途香港优化 VPS：¥21/月起，双栈 IP、不限流量，优惠码享 9 折！ 云途推出香港优</title>
-      <link>https://x.com/gwvpsceping/status/2133556628620198312</link>
-      <description>&lt;p&gt;🇭🇰 云途香港优化 VPS：¥21/月起，双栈 IP、不限流量，优惠码享 9 折！&lt;br/&gt;&lt;br/&gt;云途推出香港优化网络 VPS，主打大陆方向优化线路，提供 IPv4 + IPv6 双栈地址，月流量不限。需要注意，官方标注为尽力而为的大陆优化，电信用户建议选择香港精品线路。&lt;br/&gt;&lt;br/&gt;📦 套餐一：HK.CLD.X&lt;br/&gt;2核2G / 30GB 硬盘 / 20Mbps / 不限流量 / IPv4 + IPv6，原价 ¥50/月，折后 ¥45/月。&lt;br/&gt;&lt;br/&gt;📦 套餐二：HK.CLD.X2&lt;br/&gt;4核4G / 40GB 硬盘 / 35Mbps / 不限流量 / IPv4 + IPv6，原价 ¥85/月，折后 ¥76.5/月。&lt;br/&gt;&lt;br/&gt;🎟 优惠码：GWVPSCEPING&lt;br/&gt;全场 9 折优惠。&lt;br/&gt;&lt;br/&gt;产品特点：&lt;br/&gt;- 香港机房&lt;br/&gt;- 大陆方向尽力优化&lt;br/&gt;- IPv4 + IPv6 双栈&lt;br/&gt;- 月流量不限&lt;br/&gt;- 20Mbps～35Mbps 带宽&lt;br/&gt;&lt;br/&gt;🛒 购买入口：https://cloud.yt.net/deploy/hk-vps?ref=12457&lt;br/&gt;&lt;br/&gt;#云途 #香港VPS #香港云服务器 #VPS优惠&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZvqR4maoAAzq8B.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;🇭🇰 云途香港优化 VPS：¥21/月起，双栈 IP、不限流量，优惠码享 9 折！&lt;br/&gt;&lt;br/&gt;云途推出香港优化网络 VPS，主打大陆方向优化线路，提供 IPv4 + IPv6 双栈地址，月流量不限。需要注意，官方标注为尽力而为的大陆优化，电信用户建议选择香港精品线路。&lt;br/&gt;&lt;br/&gt;📦 套餐一：HK.CLD.X&lt;br/&gt;2核2G / 30GB 硬盘 / 20Mbps / 不限流量 / IPv4 + IPv6，原价 ¥50/月，折后 ¥45/月。&lt;br/&gt;&lt;br/&gt;📦 套餐二：HK.CLD.X2&lt;br/&gt;4核4G / 40GB 硬盘 / 35Mbps / 不限流量 / IPv4 + IPv6，原价 ¥85/月，折后 ¥76.5/月。&lt;br/&gt;&lt;br/&gt;🎟 优惠码：GWVPSCEPING&lt;br/&gt;全场 9 折优惠。&lt;br/&gt;&lt;br/&gt;产品特点：&lt;br/&gt;- 香港机房&lt;br/&gt;- 大陆方向尽力优化&lt;br/&gt;- IPv4 + IPv6 双栈&lt;br/&gt;- 月流量不限&lt;br/&gt;- 20Mbps～35Mbps 带宽&lt;br/&gt;&lt;br/&gt;🛒 购买入口：https://cloud.yt.net/deploy/hk-vps?ref=12457&lt;br/&gt;&lt;br/&gt;#云途 #香港VPS #香港云服务器 #VPS优惠&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZvqR4maoAAzq8B.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2133556628620198312</guid>
-      <pubDate>Thu, 17 Dec 2026 13:35:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>🇺🇸 CloudCone 洛杉矶 VPS 年付 $23.99 起，最高 4核4G，1Gbps 带宽！ CloudCone 2026 </title>
-      <link>https://x.com/gwvpsceping/status/2133553579252396308</link>
-      <description>&lt;p&gt;🇺🇸 CloudCone 洛杉矶 VPS 年付 $23.99 起，最高 4核4G，1Gbps 带宽！&lt;br/&gt;&lt;br/&gt;CloudCone 2026 Cyber Monday 活动，洛杉矶 DC04 机房两款套餐仍可选择，采用 RAID-10 磁盘阵列，提供 IPv4 + IPv6，年付低至 $23.99。&lt;br/&gt;&lt;br/&gt;📦 套餐一：CM-26-SSD-VPS-2&lt;br/&gt;2核2G / 30GB 纯 SSD / 5TB月流量 / 1Gbps / 1 IPv4 + 3 IPv6，$23.99/年&lt;br/&gt;https://app.cloudcone.com/vps/555/create?token=cm-26-ssd-vps-2&amp;amp;ref=6680&lt;br/&gt;&lt;br/&gt;📦 套餐二：CM-26-SSD-VPS-3&lt;br/&gt;4核4G / 60GB 纯 SSD / 8TB月流量 / 1Gbps / 1 IPv4 + 3 IPv6，$42.99/年&lt;br/&gt;https://app.cloudcone.com/vps/556/create?token=cm-26-ssd-vps-3&amp;amp;ref=6680&lt;br/&gt;&lt;br/&gt;机房及网络：&lt;br/&gt;- 美国洛杉矶 DC04&lt;br/&gt;- RAID-10 磁盘阵列&lt;br/&gt;- 1Gbps 网络端口&lt;br/&gt;- 每台提供 1 个 IPv4、3 个 IPv6&lt;br/&gt;&lt;br/&gt;⚠️ 线路提醒： CloudCone 洛杉矶普通网络到中国大陆直连表现一般，不适合对大陆直连线路质量要求较高的用户。IPv6 表现尚可，可考虑搭配阿里云 ESA 加速，实际效果取决于运营商及节点调度。&lt;br/&gt;&lt;br/&gt;💡 套餐选择：&lt;br/&gt;- 预算有限：$23.99/年，2核2G&lt;br/&gt;- 需要更高配置和流量：$42.99/年，4核4G&lt;br/&gt;&lt;br/&gt;#CloudCone #洛杉矶VPS #美国VPS #VPS优惠&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZvnqvUbEAEblll.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;🇺🇸 CloudCone 洛杉矶 VPS 年付 $23.99 起，最高 4核4G，1Gbps 带宽！&lt;br/&gt;&lt;br/&gt;CloudCone 2026 Cyber Monday 活动，洛杉矶 DC04 机房两款套餐仍可选择，采用 RAID-10 磁盘阵列，提供 IPv4 + IPv6，年付低至 $23.99。&lt;br/&gt;&lt;br/&gt;📦 套餐一：CM-26-SSD-VPS-2&lt;br/&gt;2核2G / 30GB 纯 SSD / 5TB月流量 / 1Gbps / 1 IPv4 + 3 IPv6，$23.99/年&lt;br/&gt;https://app.cloudcone.com/vps/555/create?token=cm-26-ssd-vps-2&amp;amp;ref=6680&lt;br/&gt;&lt;br/&gt;📦 套餐二：CM-26-SSD-VPS-3&lt;br/&gt;4核4G / 60GB 纯 SSD / 8TB月流量 / 1Gbps / 1 IPv4 + 3 IPv6，$42.99/年&lt;br/&gt;https://app.cloudcone.com/vps/556/create?token=cm-26-ssd-vps-3&amp;amp;ref=6680&lt;br/&gt;&lt;br/&gt;机房及网络：&lt;br/&gt;- 美国洛杉矶 DC04&lt;br/&gt;- RAID-10 磁盘阵列&lt;br/&gt;- 1Gbps 网络端口&lt;br/&gt;- 每台提供 1 个 IPv4、3 个 IPv6&lt;br/&gt;&lt;br/&gt;⚠️ 线路提醒： CloudCone 洛杉矶普通网络到中国大陆直连表现一般，不适合对大陆直连线路质量要求较高的用户。IPv6 表现尚可，可考虑搭配阿里云 ESA 加速，实际效果取决于运营商及节点调度。&lt;br/&gt;&lt;br/&gt;💡 套餐选择：&lt;br/&gt;- 预算有限：$23.99/年，2核2G&lt;br/&gt;- 需要更高配置和流量：$42.99/年，4核4G&lt;br/&gt;&lt;br/&gt;#CloudCone #洛杉矶VPS #美国VPS #VPS优惠&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZvnqvUbEAEblll.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2133553579252396308</guid>
-      <pubDate>Thu, 17 Dec 2026 13:23:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>🇺🇸 丽萨主机 LisaHost 北卡罗来纳州 Spectrum/Charter 美国家宽 VDS：静态住宅 IP，年</title>
-      <link>https://x.com/gwvpsceping/status/2133552494873837929</link>
-      <description>&lt;p&gt;🇺🇸 丽萨主机 LisaHost 北卡罗来纳州 Spectrum/Charter 美国家宽 VDS：静态住宅 IP，年付约 ¥1719 起！&lt;br/&gt;&lt;br/&gt;LisaHost 推出美国北卡罗来纳州 Spectrum/Charter 家庭宽带静态住宅 IP VDS 基础版，采用真实家庭宽带接入，适合需要美国住宅 IP 环境的用户，可用于 Claude、Gemini、GPT 等 AI 服务。&lt;br/&gt;&lt;br/&gt;📦 基础版配置：&lt;br/&gt;- CPU：1核&lt;br/&gt;- 内存：1GB&lt;br/&gt;- 硬盘：20GB 高性能 NVMe&lt;br/&gt;- 带宽：100Mbps&lt;br/&gt;- 月流量：3TB&lt;br/&gt;- IP：美国静态住宅 IP&lt;br/&gt;- 位置：美国北卡罗来纳州&lt;br/&gt;&lt;br/&gt;💰 价格：&lt;br/&gt;- 月付：¥199&lt;br/&gt;- 年付：¥1910（约 ¥159.2/月）&lt;br/&gt;&lt;br/&gt;🎟 优惠码：TS-CBP205DQJE&lt;br/&gt;新客户循环优惠 10%，折后年付约 ¥1719，折合约 ¥143.3/月。&lt;br/&gt;&lt;br/&gt;其他说明：&lt;br/&gt;- 支持安装 Windows，需提交工单联系客服。&lt;br/&gt;- Windows 系统建议选择至少 2GB 内存配置。&lt;br/&gt;- 禁止用于违法违规业务及网络攻击等行为。&lt;br/&gt;&lt;br/&gt;🛒 购买链接：https://lisahost.com/aff.php?aff=225&amp;amp;pid=224&lt;br/&gt;&lt;br/&gt;#LisaHost #美国住宅VPS #美国家宽 #静态住宅IP&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZvmkM6a4AE3uPI.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;🇺🇸 丽萨主机 LisaHost 北卡罗来纳州 Spectrum/Charter 美国家宽 VDS：静态住宅 IP，年付约 ¥1719 起！&lt;br/&gt;&lt;br/&gt;LisaHost 推出美国北卡罗来纳州 Spectrum/Charter 家庭宽带静态住宅 IP VDS 基础版，采用真实家庭宽带接入，适合需要美国住宅 IP 环境的用户，可用于 Claude、Gemini、GPT 等 AI 服务。&lt;br/&gt;&lt;br/&gt;📦 基础版配置：&lt;br/&gt;- CPU：1核&lt;br/&gt;- 内存：1GB&lt;br/&gt;- 硬盘：20GB 高性能 NVMe&lt;br/&gt;- 带宽：100Mbps&lt;br/&gt;- 月流量：3TB&lt;br/&gt;- IP：美国静态住宅 IP&lt;br/&gt;- 位置：美国北卡罗来纳州&lt;br/&gt;&lt;br/&gt;💰 价格：&lt;br/&gt;- 月付：¥199&lt;br/&gt;- 年付：¥1910（约 ¥159.2/月）&lt;br/&gt;&lt;br/&gt;🎟 优惠码：TS-CBP205DQJE&lt;br/&gt;新客户循环优惠 10%，折后年付约 ¥1719，折合约 ¥143.3/月。&lt;br/&gt;&lt;br/&gt;其他说明：&lt;br/&gt;- 支持安装 Windows，需提交工单联系客服。&lt;br/&gt;- Windows 系统建议选择至少 2GB 内存配置。&lt;br/&gt;- 禁止用于违法违规业务及网络攻击等行为。&lt;br/&gt;&lt;br/&gt;🛒 购买链接：https://lisahost.com/aff.php?aff=225&amp;amp;pid=224&lt;br/&gt;&lt;br/&gt;#LisaHost #美国住宅VPS #美国家宽 #静态住宅IP&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZvmkM6a4AE3uPI.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2133552494873837929</guid>
-      <pubDate>Thu, 17 Dec 2026 13:18:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>🇺🇸 DediOne 特价 VPS 套餐更新：美国洛杉矶、密苏里年付低至 $20.99！ DediOne 推出多</title>
-      <link>https://x.com/gwvpsceping/status/2133551031560855911</link>
-      <description>&lt;p&gt;🇺🇸 DediOne 特价 VPS 套餐更新：美国洛杉矶、密苏里年付低至 $20.99！&lt;br/&gt;&lt;br/&gt;DediOne 推出多款 Special VPS 年付特惠，覆盖洛杉矶和密苏里机房，包含 CMIN2、CUII、中国三网直连优化及普通国际线路，部分套餐支持不限流量。&lt;br/&gt;&lt;br/&gt;📦 洛杉矶 VPS&lt;br/&gt;&lt;br/&gt;- CMIN2 + CUII：1核2G / 10GB SSD / 10Mbps / 不限流量 / 1 IPv4 + 2 IPv6，$39.99/年。AS58807、AS10099、AS9929。&lt;br/&gt;- 中国优化：2核2G / 40GB SSD / 200Mbps / 不限流量 / 1 IPv4 + 2 IPv6，$25.99/年。AS4134、AS4837、AS58453。&lt;br/&gt;&lt;br/&gt;📦 密苏里 VPS&lt;br/&gt;&lt;br/&gt;- 中国优化：2核2G / 50GB NVMe / 200Mbps / 不限流量 / 1 IPv4 + 2 IPv6，$25.99/年。AS4134、AS4837、AS58453。&lt;br/&gt;- 普通线路：1核2G / 40GB NVMe / 4TB月流量 / 1Gbps / 1 IPv4 + 2 IPv6，$20.99/年。&lt;br/&gt;- 普通线路：2核4G / 80GB NVMe / 8TB月流量 / 1Gbps / 1 IPv4 + 2 IPv6，$40.99/年。&lt;br/&gt;&lt;br/&gt;🔍 测试 IP：&lt;br/&gt;- 洛杉矶 CMIN2 + CUII：188.255.157.8&lt;br/&gt;- 洛杉矶中国优化：195.242.178.1&lt;br/&gt;- 密苏里中国优化：144.225.6.1&lt;br/&gt;- 密苏里普通线路：185.34.144.8&lt;br/&gt;&lt;br/&gt;⚡ 所有套餐均支持自动开通，部分套餐库存有限，适合需要低价美国 VPS 的用户。&lt;br/&gt;&lt;br/&gt;🛒 购买链接：https://dedione.com/aff.php?aff=204&amp;amp;gid=8&lt;br/&gt;&lt;br/&gt;#DediOne #美国VPS #洛杉矶VPS #密苏里VPS&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZvlMhSaIAAc5Hd.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;🇺🇸 DediOne 特价 VPS 套餐更新：美国洛杉矶、密苏里年付低至 $20.99！&lt;br/&gt;&lt;br/&gt;DediOne 推出多款 Special VPS 年付特惠，覆盖洛杉矶和密苏里机房，包含 CMIN2、CUII、中国三网直连优化及普通国际线路，部分套餐支持不限流量。&lt;br/&gt;&lt;br/&gt;📦 洛杉矶 VPS&lt;br/&gt;&lt;br/&gt;- CMIN2 + CUII：1核2G / 10GB SSD / 10Mbps / 不限流量 / 1 IPv4 + 2 IPv6，$39.99/年。AS58807、AS10099、AS9929。&lt;br/&gt;- 中国优化：2核2G / 40GB SSD / 200Mbps / 不限流量 / 1 IPv4 + 2 IPv6，$25.99/年。AS4134、AS4837、AS58453。&lt;br/&gt;&lt;br/&gt;📦 密苏里 VPS&lt;br/&gt;&lt;br/&gt;- 中国优化：2核2G / 50GB NVMe / 200Mbps / 不限流量 / 1 IPv4 + 2 IPv6，$25.99/年。AS4134、AS4837、AS58453。&lt;br/&gt;- 普通线路：1核2G / 40GB NVMe / 4TB月流量 / 1Gbps / 1 IPv4 + 2 IPv6，$20.99/年。&lt;br/&gt;- 普通线路：2核4G / 80GB NVMe / 8TB月流量 / 1Gbps / 1 IPv4 + 2 IPv6，$40.99/年。&lt;br/&gt;&lt;br/&gt;🔍 测试 IP：&lt;br/&gt;- 洛杉矶 CMIN2 + CUII：188.255.157.8&lt;br/&gt;- 洛杉矶中国优化：195.242.178.1&lt;br/&gt;- 密苏里中国优化：144.225.6.1&lt;br/&gt;- 密苏里普通线路：185.34.144.8&lt;br/&gt;&lt;br/&gt;⚡ 所有套餐均支持自动开通，部分套餐库存有限，适合需要低价美国 VPS 的用户。&lt;br/&gt;&lt;br/&gt;🛒 购买链接：https://dedione.com/aff.php?aff=204&amp;amp;gid=8&lt;br/&gt;&lt;br/&gt;#DediOne #美国VPS #洛杉矶VPS #密苏里VPS&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZvlMhSaIAAc5Hd.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2133551031560855911</guid>
-      <pubDate>Thu, 17 Dec 2026 13:13:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>手里的DMIT马上就要不香了！154段IP要下架了。。。</title>
-      <link>https://x.com/gwvpsceping/status/2133548004162641989</link>
-      <description>&lt;p&gt;手里的DMIT马上就要不香了！154段IP要下架了。。。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZviYnma8AAT12L.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZvijt8aMAEdi88.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/gwvpsceping/status/2122668310575906949"&gt;@gwvpsceping&lt;/a&gt;&lt;/p&gt;&lt;p&gt;DMIT提醒事项：12月1日起，154段IP将额外收取每月1USD/IPv4的费用，如还未更换的，可在截止日期前进行更换，避免产生不必要的账单。&lt;br/&gt;&lt;br/&gt;本喵的一台DMIT洛杉矶正是154段，真的是稳如老狗~&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HXU62O4agAEQG9P.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;手里的DMIT马上就要不香了！154段IP要下架了。。。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZviYnma8AAT12L.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZvijt8aMAEdi88.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/gwvpsceping/status/2122668310575906949"&gt;@gwvpsceping&lt;/a&gt;&lt;/p&gt;&lt;p&gt;DMIT提醒事项：12月1日起，154段IP将额外收取每月1USD/IPv4的费用，如还未更换的，可在截止日期前进行更换，避免产生不必要的账单。&lt;br/&gt;&lt;br/&gt;本喵的一台DMIT洛杉矶正是154段，真的是稳如老狗~&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HXU62O4agAEQG9P.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2133548004162641989</guid>
-      <pubDate>Thu, 17 Dec 2026 13:00:58 +0000</pubDate>
     </item>
   </channel>
 </rss>

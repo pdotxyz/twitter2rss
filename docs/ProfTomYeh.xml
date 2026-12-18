@@ -6,7 +6,17 @@
     <description>Posts from x.com/ProfTomYeh</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 17 Dec 2026 16:14:43 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 15:15:31 +0000</lastBuildDate>
+    <item>
+      <title>从头开始建立您的自定义注意力 👉 http://byhand.ai/attn 1. 一次投射到 Q、K 和 V 2.</title>
+      <link>https://x.com/ProfTomYeh/status/2133944253722087574</link>
+      <description>&lt;p&gt;从头开始建立您的自定义注意力 👉 http://byhand.ai/attn&lt;br/&gt;&lt;br/&gt;1. 一次投射到 Q、K 和 V&lt;br/&gt;2. 设计自定义注意力：将点积分数交换为 L1 或 L2，关闭缩放&lt;br/&gt;3.添加因果掩码，拆分为头，共享键值头（MHA，GQA，MQA），添加RoPE&lt;br/&gt;4. 放大到实际大小并获取 PyTorch 代码&lt;br/&gt;&lt;br/&gt;~ 叶通教授&lt;/p&gt;&lt;p&gt;Build your custom attention from scratch 👉 http://byhand.ai/attn&lt;br/&gt;&lt;br/&gt;1. Project to Q, K and V, one piece at a time&lt;br/&gt;2. Design custom attention: swap dot-product scores for L1 or L2, turn scaling off&lt;br/&gt;3. Add the causal mask, split into heads, share key-value heads (MHA, GQA, MQA), add RoPE&lt;br/&gt;4. Scale up to real size and get the PyTorch code&lt;br/&gt;&lt;br/&gt;~ Prof. Tom Yeh&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/ext_tw_video_thumb/2133944242363838464/pu/img/Gqj9xywlWLLxVyd9.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;从头开始建立您的自定义注意力 👉 http://byhand.ai/attn&lt;br/&gt;&lt;br/&gt;1. 一次投射到 Q、K 和 V&lt;br/&gt;2. 设计自定义注意力：将点积分数交换为 L1 或 L2，关闭缩放&lt;br/&gt;3.添加因果掩码，拆分为头，共享键值头（MHA，GQA，MQA），添加RoPE&lt;br/&gt;4. 放大到实际大小并获取 PyTorch 代码&lt;br/&gt;&lt;br/&gt;~ 叶通教授&lt;/p&gt;&lt;p&gt;Build your custom attention from scratch 👉 http://byhand.ai/attn&lt;br/&gt;&lt;br/&gt;1. Project to Q, K and V, one piece at a time&lt;br/&gt;2. Design custom attention: swap dot-product scores for L1 or L2, turn scaling off&lt;br/&gt;3. Add the causal mask, split into heads, share key-value heads (MHA, GQA, MQA), add RoPE&lt;br/&gt;4. Scale up to real size and get the PyTorch code&lt;br/&gt;&lt;br/&gt;~ Prof. Tom Yeh&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/ext_tw_video_thumb/2133944242363838464/pu/img/Gqj9xywlWLLxVyd9.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/ProfTomYeh/status/2133944253722087574</guid>
+      <pubDate>Fri, 18 Dec 2026 15:15:31 +0000</pubDate>
+    </item>
     <item>
       <title>使用此工作流程从头开始构建神经网络 👉 http://byhand.ai/nn 1. 选择输入、输出以及</title>
       <link>https://x.com/ProfTomYeh/status/2133596764485640630</link>
