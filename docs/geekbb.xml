@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 17 Dec 2026 14:46:53 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 02:09:14 +0000</lastBuildDate>
+    <item>
+      <title>密码管理软件 Vaultwarden 好像还没有更好的和 Aagent 配合办法，希望尽快支持多用户</title>
+      <link>https://x.com/geekbb/status/2133746381085168056</link>
+      <description>&lt;p&gt;密码管理软件 Vaultwarden 好像还没有更好的和 Aagent 配合办法，希望尽快支持多用户，个人主库与 Agent 只读库物理隔离，最小权限 SSH 按次弹窗确认，密码不进入对话最好。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZyWT7xaMAA49Wl.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;密码管理软件 Vaultwarden 好像还没有更好的和 Aagent 配合办法，希望尽快支持多用户，个人主库与 Agent 只读库物理隔离，最小权限 SSH 按次弹窗确认，密码不进入对话最好。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZyWT7xaMAA49Wl.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2133746381085168056</guid>
+      <pubDate>Fri, 18 Dec 2026 02:09:14 +0000</pubDate>
+    </item>
     <item>
       <title>RT @akokoi1: 出题白板——WeduBoard，第一版终于上线了，代码已开源，可以自行Clone下来编译，也可以</title>
       <link>https://x.com/akokoi1/status/2133574659170062826</link>
