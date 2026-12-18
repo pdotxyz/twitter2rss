@@ -6,7 +6,71 @@
     <description>Posts from x.com/_reachsumit</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 17 Dec 2026 07:04:58 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:15:12 +0000</lastBuildDate>
+    <item>
+      <title>J2List：使用 JEV 进行两级列表评分以进行长文档重新排序 提出了一种免训练的两级列表</title>
+      <link>https://x.com/_reachsumit/status/2133823378180218998</link>
+      <description>&lt;p&gt;J2List：使用 JEV 进行两级列表评分以进行长文档重新排序&lt;br/&gt;&lt;br/&gt;提出了一种免训练的两级列表重排序器，可以对每个文档中的块进行联合评分，并比较跨文档的选定证据，从而将请求减少 97%。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.29110&lt;/p&gt;&lt;p&gt;J2List: Two-Level Listwise Scoring with JEV for Long-Document Reranking&lt;br/&gt;&lt;br/&gt;Proposes a training-free two-level listwise reranker that jointly scores blocks within each document and compares selected evidence across documents, cutting requests by 97%.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.29110&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;J2List：使用 JEV 进行两级列表评分以进行长文档重新排序&lt;br/&gt;&lt;br/&gt;提出了一种免训练的两级列表重排序器，可以对每个文档中的块进行联合评分，并比较跨文档的选定证据，从而将请求减少 97%。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.29110&lt;/p&gt;&lt;p&gt;J2List: Two-Level Listwise Scoring with JEV for Long-Document Reranking&lt;br/&gt;&lt;br/&gt;Proposes a training-free two-level listwise reranker that jointly scores blocks within each document and compares selected evidence across documents, cutting requests by 97%.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.29110&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2133823378180218998</guid>
+      <pubDate>Fri, 18 Dec 2026 07:15:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>STOP：用于多任务推荐中受控共享的稀疏任务正交投影 沃尔玛提出了一种多任务推荐方法</title>
+      <link>https://x.com/_reachsumit/status/2133823245724045561</link>
+      <description>&lt;p&gt;STOP：用于多任务推荐中受控共享的稀疏任务正交投影&lt;br/&gt;&lt;br/&gt;沃尔玛提出了一种多任务推荐方法，该方法使用一个嵌入表和稀疏门控将梯度冲突限制在共享子空间中。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.27439&lt;/p&gt;&lt;p&gt;STOP: Sparse Task-Orthogonal Projections for Controlled Sharing in Multi-Task Recommendation&lt;br/&gt;&lt;br/&gt;Walmart presents a multi-task recommendation method that restricts gradient conflicts to a shared subspace using one embedding table and sparse gating.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.27439&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;STOP：用于多任务推荐中受控共享的稀疏任务正交投影&lt;br/&gt;&lt;br/&gt;沃尔玛提出了一种多任务推荐方法，该方法使用一个嵌入表和稀疏门控将梯度冲突限制在共享子空间中。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.27439&lt;/p&gt;&lt;p&gt;STOP: Sparse Task-Orthogonal Projections for Controlled Sharing in Multi-Task Recommendation&lt;br/&gt;&lt;br/&gt;Walmart presents a multi-task recommendation method that restricts gradient conflicts to a shared subspace using one embedding table and sparse gating.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.27439&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2133823245724045561</guid>
+      <pubDate>Fri, 18 Dec 2026 07:14:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>能力前沿的培训：通过策略引导的任务合成自我改进搜索代理 @siqim311 等人。谷歌提出</title>
+      <link>https://x.com/_reachsumit/status/2133823149036998876</link>
+      <description>&lt;p&gt;能力前沿的培训：通过策略引导的任务合成自我改进搜索代理&lt;br/&gt;&lt;br/&gt;@siqim311 等人。谷歌提出了一种自我改进的搜索代理，通过交替任务合成和策略更新进行训练。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.28290&lt;br/&gt;👨🏽‍💻 https://cirrus-agents.github.io/cirrus-search&lt;/p&gt;&lt;p&gt;Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis&lt;br/&gt;&lt;br/&gt;@siqim311 et al. at Google propose a self-improving search agent trained by alternating task synthesis with policy updates.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.28290&lt;br/&gt;👨🏽‍💻 https://cirrus-agents.github.io/cirrus-search&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;能力前沿的培训：通过策略引导的任务合成自我改进搜索代理&lt;br/&gt;&lt;br/&gt;@siqim311 等人。谷歌提出了一种自我改进的搜索代理，通过交替任务合成和策略更新进行训练。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.28290&lt;br/&gt;👨🏽‍💻 https://cirrus-agents.github.io/cirrus-search&lt;/p&gt;&lt;p&gt;Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis&lt;br/&gt;&lt;br/&gt;@siqim311 et al. at Google propose a self-improving search agent trained by alternating task synthesis with policy updates.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.28290&lt;br/&gt;👨🏽‍💻 https://cirrus-agents.github.io/cirrus-search&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2133823149036998876</guid>
+      <pubDate>Fri, 18 Dec 2026 07:14:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>读取时编译还是写入时编译？用于代理检索的混合上下文图 PayPal 提出了一种用于代理检</title>
+      <link>https://x.com/_reachsumit/status/2133822918396400020</link>
+      <description>&lt;p&gt;读取时编译还是写入时编译？用于代理检索的混合上下文图&lt;br/&gt;&lt;br/&gt;PayPal 提出了一种用于代理检索的混合内存架构，它将不可变的事件捕获与可再生的、带有出处注释的图形投影分开。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.27248&lt;/p&gt;&lt;p&gt;Compile-on-Read or Compile-on-Write? A Hybrid Context Graph for Agentic Retrieval&lt;br/&gt;&lt;br/&gt;PayPal presents a hybrid memory architecture for agentic retrieval that separates immutable event capture from a regenerable, provenance-annotated graph projection.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.27248&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;读取时编译还是写入时编译？用于代理检索的混合上下文图&lt;br/&gt;&lt;br/&gt;PayPal 提出了一种用于代理检索的混合内存架构，它将不可变的事件捕获与可再生的、带有出处注释的图形投影分开。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.27248&lt;/p&gt;&lt;p&gt;Compile-on-Read or Compile-on-Write? A Hybrid Context Graph for Agentic Retrieval&lt;br/&gt;&lt;br/&gt;PayPal presents a hybrid memory architecture for agentic retrieval that separates immutable event capture from a regenerable, provenance-annotated graph projection.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.27248&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2133822918396400020</guid>
+      <pubDate>Fri, 18 Dec 2026 07:13:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>用于抗噪声重新排序的共识锚定扩展 引入了一种重新排序方法，该方法可以识别稀疏和密</title>
+      <link>https://x.com/_reachsumit/status/2133822832509624517</link>
+      <description>&lt;p&gt;用于抗噪声重新排序的共识锚定扩展&lt;br/&gt;&lt;br/&gt;引入了一种重新排序方法，该方法可以识别稀疏和密集检索器一致的锚文档，通过它们扩展查询，并控制漂移。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.27849&lt;br/&gt;👨🏽‍💻 https://github.com/Nischal1011/agrerank-retrieval&lt;/p&gt;&lt;p&gt;Consensus-Anchored Expansion for Noise-Resilient Re-ranking&lt;br/&gt;&lt;br/&gt;Introduces a re-ranking method that identifies anchor documents where sparse and dense retrievers agree, expands the query through them, and gates drift.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.27849&lt;br/&gt;👨🏽‍💻 https://github.com/Nischal1011/agrerank-retrieval&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;用于抗噪声重新排序的共识锚定扩展&lt;br/&gt;&lt;br/&gt;引入了一种重新排序方法，该方法可以识别稀疏和密集检索器一致的锚文档，通过它们扩展查询，并控制漂移。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.27849&lt;br/&gt;👨🏽‍💻 https://github.com/Nischal1011/agrerank-retrieval&lt;/p&gt;&lt;p&gt;Consensus-Anchored Expansion for Noise-Resilient Re-ranking&lt;br/&gt;&lt;br/&gt;Introduces a re-ranking method that identifies anchor documents where sparse and dense retrievers agree, expands the query through them, and gates drift.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.27849&lt;br/&gt;👨🏽‍💻 https://github.com/Nischal1011/agrerank-retrieval&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2133822832509624517</guid>
+      <pubDate>Fri, 18 Dec 2026 07:13:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>通过具有阶段感知量化残差的碰撞分离进行生成检索的不同语义 ID @anjiefang等人。亚马</title>
+      <link>https://x.com/_reachsumit/status/2133822700003217480</link>
+      <description>&lt;p&gt;通过具有阶段感知量化残差的碰撞分离进行生成检索的不同语义 ID&lt;br/&gt;&lt;br/&gt;@anjiefang等人。亚马逊通过分离共享代码和按梯度更新代码本来减少生成检索中的语义 ID 冲突。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.27569&lt;/p&gt;&lt;p&gt;Distinct Semantic IDs for Generative Retrieval via Collision Separation with Stage-Aware Quantized Residuals&lt;br/&gt;&lt;br/&gt;@anjiefang et al. at Amazon reduce semantic-ID collisions in generative retrieval by separating shared codes &amp;amp; updating codebooks by gradient.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.27569&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;通过具有阶段感知量化残差的碰撞分离进行生成检索的不同语义 ID&lt;br/&gt;&lt;br/&gt;@anjiefang等人。亚马逊通过分离共享代码和按梯度更新代码本来减少生成检索中的语义 ID 冲突。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.27569&lt;/p&gt;&lt;p&gt;Distinct Semantic IDs for Generative Retrieval via Collision Separation with Stage-Aware Quantized Residuals&lt;br/&gt;&lt;br/&gt;@anjiefang et al. at Amazon reduce semantic-ID collisions in generative retrieval by separating shared codes &amp;amp; updating codebooks by gradient.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.27569&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2133822700003217480</guid>
+      <pubDate>Fri, 18 Dec 2026 07:12:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>用于语义 ID 生成检索的 N 最佳验证器 Meta 提出了一种参数高效的训练后验证器，它使</title>
+      <link>https://x.com/_reachsumit/status/2133822461292740805</link>
+      <description>&lt;p&gt;用于语义 ID 生成检索的 N 最佳验证器&lt;br/&gt;&lt;br/&gt;Meta 提出了一种参数高效的训练后验证器，它使用多正项目级监督对冻结语义 ID 生成检索器的接地候选池进行重新排序。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.27573&lt;/p&gt;&lt;p&gt;N-best Verifier for Semantic-ID Generative Retrieval&lt;br/&gt;&lt;br/&gt;Meta presents a parameter-efficient post-training verifier that reranks a frozen semantic-ID generative retriever&amp;#x27;s grounded candidate pool using multi-positive item-level supervision.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.27573&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;用于语义 ID 生成检索的 N 最佳验证器&lt;br/&gt;&lt;br/&gt;Meta 提出了一种参数高效的训练后验证器，它使用多正项目级监督对冻结语义 ID 生成检索器的接地候选池进行重新排序。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.27573&lt;/p&gt;&lt;p&gt;N-best Verifier for Semantic-ID Generative Retrieval&lt;br/&gt;&lt;br/&gt;Meta presents a parameter-efficient post-training verifier that reranks a frozen semantic-ID generative retriever&amp;#x27;s grounded candidate pool using multi-positive item-level supervision.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.27573&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2133822461292740805</guid>
+      <pubDate>Fri, 18 Dec 2026 07:11:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>概括还是记住？从以数据为中心的角度重新思考生成推荐 提出记忆专业教师的选择性自我</title>
+      <link>https://x.com/_reachsumit/status/2133822339037200538</link>
+      <description>&lt;p&gt;概括还是记住？从以数据为中心的角度重新思考生成推荐&lt;br/&gt;&lt;br/&gt;提出记忆专业教师的选择性自我蒸馏，以改进重复交互的生成推荐&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.28748&lt;br/&gt;👨🏽‍💻https://github.com/wangyu0627/MemOPSD&lt;/p&gt;&lt;p&gt;Generalize or Remember? Rethinking Generative Recommendation from a Data-Centric Perspective&lt;br/&gt;&lt;br/&gt;Proposes selective self-distillation from a memory-specialized teacher to improve generative recommendation on recurring interactions&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.28748&lt;br/&gt;👨🏽‍💻https://github.com/wangyu0627/MemOPSD&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;概括还是记住？从以数据为中心的角度重新思考生成推荐&lt;br/&gt;&lt;br/&gt;提出记忆专业教师的选择性自我蒸馏，以改进重复交互的生成推荐&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.28748&lt;br/&gt;👨🏽‍💻https://github.com/wangyu0627/MemOPSD&lt;/p&gt;&lt;p&gt;Generalize or Remember? Rethinking Generative Recommendation from a Data-Centric Perspective&lt;br/&gt;&lt;br/&gt;Proposes selective self-distillation from a memory-specialized teacher to improve generative recommendation on recurring interactions&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.28748&lt;br/&gt;👨🏽‍💻https://github.com/wangyu0627/MemOPSD&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2133822339037200538</guid>
+      <pubDate>Fri, 18 Dec 2026 07:11:04 +0000</pubDate>
+    </item>
     <item>
       <title>RecFormer：从协同缩放到工业服务的统一特征交互和序列建模 腾讯推出了统一的编码器-</title>
       <link>https://x.com/_reachsumit/status/2133458415104278831</link>

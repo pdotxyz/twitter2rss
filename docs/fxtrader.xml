@@ -6,7 +6,35 @@
     <description>Posts from x.com/fxtrader</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 18 Dec 2026 06:13:56 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:34:18 +0000</lastBuildDate>
+    <item>
+      <title>路透社曝光了一份内部备忘录，称美国国务院已将多个系统离线停用。如果最终确认为黑客</title>
+      <link>https://x.com/fxtrader/status/2133828184575709539</link>
+      <description>&lt;p&gt;路透社曝光了一份内部备忘录，称美国国务院已将多个系统离线停用。如果最终确认为黑客入侵，这将是美国国务院两周内曝出的第二起安全事故，而这刚好撞在微软NemesIIS漏洞席卷近80家美国政府机构的时点上。&lt;br/&gt;&lt;br/&gt;备忘录显示，因发现一起“潜在安全事件”，国务院已将部分系统下线，网络事件响应小组正在调查，受影响系统在调查与修复完成前将继续保持停用状态。&lt;br/&gt;&lt;br/&gt;不过，目前公开的信息仍高度克制。美国国务院既没有公布具体下线了哪些系统、涉及多少套工具、何时恢复，也没有直接承认遭到黑客攻破。ABC News援引一名知情官员称，这次停用属于预防性措施，尚未对国务院日常运转造成重大干扰，初步看起来也没有数据被不当访问。&lt;br/&gt;&lt;br/&gt;官方的回应耐人寻味。面对路透社和ABC News的追问，国务院发言人没有直接回答“到底有没有被黑”，而是主动把话题引向了上周的微软漏洞，“针对近期微软IIS/.NET软件的NemesIIS零日漏洞披露，国务院极其积极地打了补丁并加装了额外安全措施，保护了部门信息。”&lt;br/&gt;&lt;br/&gt;🗒️&lt;br/&gt;12月7日，NBC新闻曝光，美国国务院供驻外使馆支付海外员工薪资、住房、交通和学费的非密级支付平台SHIFTS在11月遭黑客入侵，一度被迫关闭。&lt;br/&gt;&lt;br/&gt;12月8日，微软披露广泛使用的IIS（Internet Information Services）/.NET框架高危零日漏洞NemesIIS，允许黑客无需认证远程执行代码，且迅速遭到在野批量利用。&lt;br/&gt;&lt;br/&gt;12月11日，在至少17个州的失业救济系统疑似遭AI辅助网络攻击、迫使部分州下线门户后，特朗普下令联邦民用机构审查网安防御、引入AI工具排查漏洞并淘汰老旧系统。&lt;br/&gt;&lt;br/&gt;12月14日至16日，路透社报道约80家美国联邦、州及地方政府机构因NemesIIS漏洞遭入侵，名单涵盖NASA、美国能源部、美国专利商标局；16日美国司法部也证实自己中招。&lt;br/&gt;&lt;br/&gt;12月17日，美国国务院内部备忘录曝光，部分系统离线排查。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZzgOxQakAAGdua.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZzg9sHaUAAcrv8.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;路透社曝光了一份内部备忘录，称美国国务院已将多个系统离线停用。如果最终确认为黑客入侵，这将是美国国务院两周内曝出的第二起安全事故，而这刚好撞在微软NemesIIS漏洞席卷近80家美国政府机构的时点上。&lt;br/&gt;&lt;br/&gt;备忘录显示，因发现一起“潜在安全事件”，国务院已将部分系统下线，网络事件响应小组正在调查，受影响系统在调查与修复完成前将继续保持停用状态。&lt;br/&gt;&lt;br/&gt;不过，目前公开的信息仍高度克制。美国国务院既没有公布具体下线了哪些系统、涉及多少套工具、何时恢复，也没有直接承认遭到黑客攻破。ABC News援引一名知情官员称，这次停用属于预防性措施，尚未对国务院日常运转造成重大干扰，初步看起来也没有数据被不当访问。&lt;br/&gt;&lt;br/&gt;官方的回应耐人寻味。面对路透社和ABC News的追问，国务院发言人没有直接回答“到底有没有被黑”，而是主动把话题引向了上周的微软漏洞，“针对近期微软IIS/.NET软件的NemesIIS零日漏洞披露，国务院极其积极地打了补丁并加装了额外安全措施，保护了部门信息。”&lt;br/&gt;&lt;br/&gt;🗒️&lt;br/&gt;12月7日，NBC新闻曝光，美国国务院供驻外使馆支付海外员工薪资、住房、交通和学费的非密级支付平台SHIFTS在11月遭黑客入侵，一度被迫关闭。&lt;br/&gt;&lt;br/&gt;12月8日，微软披露广泛使用的IIS（Internet Information Services）/.NET框架高危零日漏洞NemesIIS，允许黑客无需认证远程执行代码，且迅速遭到在野批量利用。&lt;br/&gt;&lt;br/&gt;12月11日，在至少17个州的失业救济系统疑似遭AI辅助网络攻击、迫使部分州下线门户后，特朗普下令联邦民用机构审查网安防御、引入AI工具排查漏洞并淘汰老旧系统。&lt;br/&gt;&lt;br/&gt;12月14日至16日，路透社报道约80家美国联邦、州及地方政府机构因NemesIIS漏洞遭入侵，名单涵盖NASA、美国能源部、美国专利商标局；16日美国司法部也证实自己中招。&lt;br/&gt;&lt;br/&gt;12月17日，美国国务院内部备忘录曝光，部分系统离线排查。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZzgOxQakAAGdua.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZzg9sHaUAAcrv8.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fxtrader/status/2133828184575709539</guid>
+      <pubDate>Fri, 18 Dec 2026 07:34:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>#观察 漏洞这么多的时代，一定要小心点开别人发出的链接地址，特别是X上的那种惊爆体</title>
+      <link>https://x.com/fxtrader/status/2133827485859303469</link>
+      <description>&lt;p&gt;#观察 漏洞这么多的时代，一定要小心点开别人发出的链接地址，特别是X上的那种惊爆体，一个不小心你可能就被偷家了。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;#观察 漏洞这么多的时代，一定要小心点开别人发出的链接地址，特别是X上的那种惊爆体，一个不小心你可能就被偷家了。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fxtrader/status/2133827485859303469</guid>
+      <pubDate>Fri, 18 Dec 2026 07:31:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>路透社记者提问，特朗普表示正与中国探讨一项协议，根据该协议，美国原油将运往中国进</title>
+      <link>https://x.com/fxtrader/status/2133826709812330833</link>
+      <description>&lt;p&gt;路透社记者提问，特朗普表示正与中国探讨一项协议，根据该协议，美国原油将运往中国进行提炼。请问能否提供更多关于这项拟议协议的细节，包括潜在的石油交易量以及该协议可能给两国带来的益处？&lt;br/&gt;&lt;br/&gt;外交部发言人郭嘉昆表示，开展互利合作、维护中美经贸关系稳定发展，符合两国共同利益。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;路透社记者提问，特朗普表示正与中国探讨一项协议，根据该协议，美国原油将运往中国进行提炼。请问能否提供更多关于这项拟议协议的细节，包括潜在的石油交易量以及该协议可能给两国带来的益处？&lt;br/&gt;&lt;br/&gt;外交部发言人郭嘉昆表示，开展互利合作、维护中美经贸关系稳定发展，符合两国共同利益。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fxtrader/status/2133826709812330833</guid>
+      <pubDate>Fri, 18 Dec 2026 07:28:26 +0000</pubDate>
+    </item>
     <item>
       <title>“我对这东西怕得要死。”说出这句话的不是普通人，而是美国大型区域银行PNC的CEO。《华</title>
       <link>https://x.com/fxtrader/status/2133807959281164690</link>
@@ -1026,50 +1054,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZOln1UbYAAtrkZ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fxtrader/status/2131229163080274029</guid>
       <pubDate>Fri, 11 Dec 2026 03:26:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>美国得克萨斯州出于对美国法币的不信任，动用应急储备基金购买334根、合共5亿美元的金</title>
-      <link>https://x.com/fxtrader/status/2131220249945239939</link>
-      <description>&lt;p&gt;美国得克萨斯州出于对美国法币的不信任，动用应急储备基金购买334根、合共5亿美元的金条。这也是得州在近代史上首次以本州名义持有实物黄金。&lt;br/&gt;&lt;br/&gt;得州财政主计长哈芬斯表示，“我不信任美国的法定货币，其他人也不应该信任。得克萨斯州需要一份保险，这些黄金将有助于在货币贬值时保护得克萨斯州居民。”&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZOb3kmbwAAgJE0.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;美国得克萨斯州出于对美国法币的不信任，动用应急储备基金购买334根、合共5亿美元的金条。这也是得州在近代史上首次以本州名义持有实物黄金。&lt;br/&gt;&lt;br/&gt;得州财政主计长哈芬斯表示，“我不信任美国的法定货币，其他人也不应该信任。得克萨斯州需要一份保险，这些黄金将有助于在货币贬值时保护得克萨斯州居民。”&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZOb3kmbwAAgJE0.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fxtrader/status/2131220249945239939</guid>
-      <pubDate>Fri, 11 Dec 2026 02:51:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>黄仁勋向美国众议院情报委员会提交了最新一份书面陈述，提出了英伟达保留AI计算系统所</title>
-      <link>https://x.com/fxtrader/status/2131213232950116448</link>
-      <description>&lt;p&gt;黄仁勋向美国众议院情报委员会提交了最新一份书面陈述，提出了英伟达保留AI计算系统所有权、监控GPU位置和身份的新商业模式。&lt;br/&gt;&lt;br/&gt;“对于区域云服务提供商，我们计划采用端到端合规商业模式提供英伟达AI基础设施。在这一模式下，英伟达将提供完整、集成的计算系统，并在其整个使用寿命内保留这些系统的所有权。”&lt;br/&gt;&lt;br/&gt;新机制还包括，定期对设备进行现场检查、部署NVIDIA Fleet Intelligence验证GPU身份和位置、要求云服务商必须向英伟达披露最终用户身份、向美国政府提供相关情报，协助识别未经授权的最终用途。&lt;br/&gt;&lt;br/&gt;而下一代的Vera Rubin计算系统，将只能通过这一新机制向下游云服务商提供。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZOV3qwaUAA-fum.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZOV4UObAAAwIJo.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZOV5JMakAIba_f.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZOV57_bEAAECyd.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZOV6wlakAE-cgm.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZOV7eIaYAAsR-T.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;黄仁勋向美国众议院情报委员会提交了最新一份书面陈述，提出了英伟达保留AI计算系统所有权、监控GPU位置和身份的新商业模式。&lt;br/&gt;&lt;br/&gt;“对于区域云服务提供商，我们计划采用端到端合规商业模式提供英伟达AI基础设施。在这一模式下，英伟达将提供完整、集成的计算系统，并在其整个使用寿命内保留这些系统的所有权。”&lt;br/&gt;&lt;br/&gt;新机制还包括，定期对设备进行现场检查、部署NVIDIA Fleet Intelligence验证GPU身份和位置、要求云服务商必须向英伟达披露最终用户身份、向美国政府提供相关情报，协助识别未经授权的最终用途。&lt;br/&gt;&lt;br/&gt;而下一代的Vera Rubin计算系统，将只能通过这一新机制向下游云服务商提供。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZOV3qwaUAA-fum.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZOV4UObAAAwIJo.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZOV5JMakAIba_f.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZOV57_bEAAECyd.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZOV6wlakAE-cgm.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZOV7eIaYAAsR-T.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fxtrader/status/2131213232950116448</guid>
-      <pubDate>Fri, 11 Dec 2026 02:23:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>FBI做背景审查，本来是为了找出可能被外国情报机构拿来要挟官员的把柄。 民主党议员拉</title>
-      <link>https://x.com/fxtrader/status/2131207664025960623</link>
-      <description>&lt;p&gt;FBI做背景审查，本来是为了找出可能被外国情报机构拿来要挟官员的把柄。&lt;br/&gt;民主党议员拉斯金披露，现在这些把柄本身被一个黑客勒索团伙偷走。被窃数据包括白宫工作人员、联邦法官和国会幕僚的“安全许可调查材料”，涉及行政、立法、司法三大分支，至少影响10万人。&lt;br/&gt;&lt;br/&gt;美国众议院司法委员会首席民主党议员杰米·拉斯金致信FBI局长帕特尔称，黑客组织ShinyHunters今年9月入侵FBI招聘门户网站，窃取了至少10万人的个人信息，最终人数“很可能显著更高”。拉斯金要求帕特尔在年底前到委员会作证。&lt;br/&gt;&lt;br/&gt;据报道，ShinyHunters利用了网站一个没有打补丁的漏洞，窃取的数据包括姓名、住址、职位和社会安全号码。该组织9月就声称拿走了2-3TB数据；当时还声称掌握几乎覆盖FBI约3.5万名员工的记录。黑客曾告诉媒体TechCrunch，他们没有向FBI索要赎金，而是要求FBI更正有关他们的“不实信息”。&lt;br/&gt;&lt;br/&gt;拉斯金称，11月FBI的国家犯罪信息中心（NCIC）也遭入侵，官员称是中国黑客所为。NCIC存有超过1800万条记录，包括与执法部门合作的线人和家暴受害者的姓名，供警察、检察官和法官使用。拉斯金指控帕特尔指示FBI人员“不要把调查写成书面材料”，还限制了对受影响的州和地方机构以及联邦检察官办公室的通报。&lt;br/&gt;&lt;br/&gt;拉斯金把问题归咎于“极端疏忽”，以及联邦网络安全人员被裁减、FBI把网络案件的探员抽调去做移民执法。&lt;br/&gt;&lt;br/&gt;#观察 FBI局长最近很忙，先是因为访俄和芯片ETF交易被追问，现在FBI自己的数据安全问题也被追责。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZOM35_bQAA8kSY.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZOM--KbQAALMxN.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZONJSmbwAAfWpX.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;FBI做背景审查，本来是为了找出可能被外国情报机构拿来要挟官员的把柄。&lt;br/&gt;民主党议员拉斯金披露，现在这些把柄本身被一个黑客勒索团伙偷走。被窃数据包括白宫工作人员、联邦法官和国会幕僚的“安全许可调查材料”，涉及行政、立法、司法三大分支，至少影响10万人。&lt;br/&gt;&lt;br/&gt;美国众议院司法委员会首席民主党议员杰米·拉斯金致信FBI局长帕特尔称，黑客组织ShinyHunters今年9月入侵FBI招聘门户网站，窃取了至少10万人的个人信息，最终人数“很可能显著更高”。拉斯金要求帕特尔在年底前到委员会作证。&lt;br/&gt;&lt;br/&gt;据报道，ShinyHunters利用了网站一个没有打补丁的漏洞，窃取的数据包括姓名、住址、职位和社会安全号码。该组织9月就声称拿走了2-3TB数据；当时还声称掌握几乎覆盖FBI约3.5万名员工的记录。黑客曾告诉媒体TechCrunch，他们没有向FBI索要赎金，而是要求FBI更正有关他们的“不实信息”。&lt;br/&gt;&lt;br/&gt;拉斯金称，11月FBI的国家犯罪信息中心（NCIC）也遭入侵，官员称是中国黑客所为。NCIC存有超过1800万条记录，包括与执法部门合作的线人和家暴受害者的姓名，供警察、检察官和法官使用。拉斯金指控帕特尔指示FBI人员“不要把调查写成书面材料”，还限制了对受影响的州和地方机构以及联邦检察官办公室的通报。&lt;br/&gt;&lt;br/&gt;拉斯金把问题归咎于“极端疏忽”，以及联邦网络安全人员被裁减、FBI把网络案件的探员抽调去做移民执法。&lt;br/&gt;&lt;br/&gt;#观察 FBI局长最近很忙，先是因为访俄和芯片ETF交易被追问，现在FBI自己的数据安全问题也被追责。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZOM35_bQAA8kSY.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZOM--KbQAALMxN.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZONJSmbwAAfWpX.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fxtrader/status/2131207664025960623</guid>
-      <pubDate>Fri, 11 Dec 2026 02:01:17 +0000</pubDate>
     </item>
   </channel>
 </rss>
