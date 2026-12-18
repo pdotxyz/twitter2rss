@@ -6,7 +6,17 @@
     <description>Posts from x.com/dharmatrade</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 16 Dec 2026 19:18:36 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 14:15:48 +0000</lastBuildDate>
+    <item>
+      <title>第一个 kremvax 用户已发布！ 感谢@MGasperowicz 帮助测试！</title>
+      <link>https://x.com/dharmatrade/status/2133929224683876448</link>
+      <description>&lt;p&gt;第一个 kremvax 用户已发布！&lt;br/&gt;&lt;br/&gt;感谢@MGasperowicz 帮助测试！&lt;/p&gt;&lt;p&gt;The first kremvax user has posted!&lt;br/&gt;&lt;br/&gt;Thank you @MGasperowicz for helping to test!&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ09IwIboAArv96.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;第一个 kremvax 用户已发布！&lt;br/&gt;&lt;br/&gt;感谢@MGasperowicz 帮助测试！&lt;/p&gt;&lt;p&gt;The first kremvax user has posted!&lt;br/&gt;&lt;br/&gt;Thank you @MGasperowicz for helping to test!&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ09IwIboAArv96.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/dharmatrade/status/2133929224683876448</guid>
+      <pubDate>Fri, 18 Dec 2026 14:15:48 +0000</pubDate>
+    </item>
     <item>
       <title>也许有一天我们会为 kremvax 提供 GNUS 后端 @larsmagne23 😅</title>
       <link>https://x.com/dharmatrade/status/2133280651050885428</link>

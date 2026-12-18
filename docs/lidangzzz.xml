@@ -6,7 +6,17 @@
     <description>Posts from x.com/lidangzzz</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 18 Dec 2026 13:22:52 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 14:42:04 +0000</lastBuildDate>
+    <item>
+      <title>你们东北家庭都这样吗，这家伙给我乐的</title>
+      <link>https://x.com/lidangzzz/status/2133935837675237722</link>
+      <description>&lt;p&gt;你们东北家庭都这样吗，这家伙给我乐的&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2133935795324993538/img/UWlWpd5d2AwxvUN0.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;你们东北家庭都这样吗，这家伙给我乐的&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2133935795324993538/img/UWlWpd5d2AwxvUN0.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2133935837675237722</guid>
+      <pubDate>Fri, 18 Dec 2026 14:42:04 +0000</pubDate>
+    </item>
     <item>
       <title>我反复讲过无数次， 最喜欢送孩子去国际学校的，基本都是民办三本文科+英国澳洲水硕这</title>
       <link>https://x.com/lidangzzz/status/2133915905738330130</link>
@@ -894,14 +904,6 @@
       <content:encoded>&lt;p&gt;黄仁勋上完听证会之后，下面该让吕总上听证会了，吕总应该认真交待问题，把事情讲清楚，气死我了&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/lidangzzz/status/2131611280251535554</guid>
       <pubDate>Sat, 12 Dec 2026 04:45:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>RT @fiapp_pro: 如果你知道如何设计或者如果引导的话，Astra 在设计方面可以抹平与其他模型的差距，这</title>
-      <link>https://x.com/fiapp_pro/status/2131607414885749131</link>
-      <description>&lt;p&gt;如果你知道如何设计或者如果引导的话，Astra 在设计方面可以抹平与其他模型的差距，这是 Astra 的唯一短板，&lt;br/&gt;&lt;br/&gt;同时特别的严谨、聪明，在后端方面是无敌的存在，&lt;br/&gt;&lt;br/&gt;token 效率极高，用量等于超级加倍，&lt;br/&gt;&lt;br/&gt;如果只能用一个模型，我只会选择 GPT 6.3 Astra&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;如果你知道如何设计或者如果引导的话，Astra 在设计方面可以抹平与其他模型的差距，这是 Astra 的唯一短板，&lt;br/&gt;&lt;br/&gt;同时特别的严谨、聪明，在后端方面是无敌的存在，&lt;br/&gt;&lt;br/&gt;token 效率极高，用量等于超级加倍，&lt;br/&gt;&lt;br/&gt;如果只能用一个模型，我只会选择 GPT 6.3 Astra&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fiapp_pro/status/2131607414885749131</guid>
-      <pubDate>Sat, 12 Dec 2026 04:29:45 +0000</pubDate>
     </item>
   </channel>
 </rss>
