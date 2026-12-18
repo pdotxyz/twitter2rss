@@ -6,7 +6,21 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 18 Dec 2026 05:40:21 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 09:39:03 +0000</lastBuildDate>
+    <item>
+      <title>电源白换了，三无产品 M2 转 2.5G 网卡的锅，拔了就好了。 还是老老实实买 USB 千兆网</title>
+      <link>https://x.com/geekbb/status/2133859578567946581</link>
+      <description>&lt;p&gt;电源白换了，三无产品 M2 转 2.5G 网卡的锅，拔了就好了。&lt;br/&gt;&lt;br/&gt;还是老老实实买 USB 千兆网卡吧，这玩意太不稳定了。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZz9ir2bwAAbtJX.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZz9mlfa0AAHVng.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/geekbb/status/2128826289692008839"&gt;@geekbb&lt;/a&gt;&lt;/p&gt;&lt;p&gt;家里的 HP 800 G4 DM 出问题了，一直重启，感觉像是电压不稳，交给 Gemini 4 Neon 分析，优先考虑电源适配器问题，在闲鱼选了几家，截图发给 Neon 它帮我挑了一款，看起来还不错，直接下单。&lt;br/&gt;&lt;br/&gt;其实淘宝、拼多多、闲鱼、京东，这些购物平台完全可以深度接入 DeepSeek，让 AI 帮助顾客挑选商品，省时又省力，也不用去猜型号，可以避免很多麻烦。&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYsasTEa4AAIw2V.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYsbRAwaQAAupdf.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;电源白换了，三无产品 M2 转 2.5G 网卡的锅，拔了就好了。&lt;br/&gt;&lt;br/&gt;还是老老实实买 USB 千兆网卡吧，这玩意太不稳定了。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZz9ir2bwAAbtJX.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZz9mlfa0AAHVng.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/geekbb/status/2128826289692008839"&gt;@geekbb&lt;/a&gt;&lt;/p&gt;&lt;p&gt;家里的 HP 800 G4 DM 出问题了，一直重启，感觉像是电压不稳，交给 Gemini 4 Neon 分析，优先考虑电源适配器问题，在闲鱼选了几家，截图发给 Neon 它帮我挑了一款，看起来还不错，直接下单。&lt;br/&gt;&lt;br/&gt;其实淘宝、拼多多、闲鱼、京东，这些购物平台完全可以深度接入 DeepSeek，让 AI 帮助顾客挑选商品，省时又省力，也不用去猜型号，可以避免很多麻烦。&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYsasTEa4AAIw2V.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYsbRAwaQAAupdf.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2133859578567946581</guid>
+      <pubDate>Fri, 18 Dec 2026 09:39:03 +0000</pubDate>
+    </item>
     <item>
       <title>我又在开始折腾 PassWall + AdGuard Home（Multi Normal + TIF），把 MosDNS 停了，拒</title>
       <link>https://x.com/geekbb/status/2133799508123459807</link>
