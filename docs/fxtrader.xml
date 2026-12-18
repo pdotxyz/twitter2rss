@@ -6,7 +6,15 @@
     <description>Posts from x.com/fxtrader</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 18 Dec 2026 09:21:38 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 10:48:58 +0000</lastBuildDate>
+    <item>
+      <title>多伦多大学公民实验室17日发布深度安全研究报告指出，商业间谍软件供应商Candiru针对</title>
+      <link>https://x.com/fxtrader/status/2133877174646038601</link>
+      <description>&lt;p&gt;多伦多大学公民实验室17日发布深度安全研究报告指出，商业间谍软件供应商Candiru针对安卓平台微信客户端开发了一套零点击远程代码执行（RCE）漏洞利用链。&lt;br/&gt;&lt;br/&gt;据悉，该漏洞利用链能够攻破中国广泛使用的微信应用程序的安卓版本，能在受害者毫无察觉、仅打开或将微信切换至前台的常规操作下，获取微信应用容器内的完整执行权限。&lt;br/&gt;&lt;br/&gt;微信安全团队今日回应称，团队于10月初收到Citizen Lab的漏洞报告，已快速完成全量修复，用户无需进行任何操作，请大家放心使用。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;多伦多大学公民实验室17日发布深度安全研究报告指出，商业间谍软件供应商Candiru针对安卓平台微信客户端开发了一套零点击远程代码执行（RCE）漏洞利用链。&lt;br/&gt;&lt;br/&gt;据悉，该漏洞利用链能够攻破中国广泛使用的微信应用程序的安卓版本，能在受害者毫无察觉、仅打开或将微信切换至前台的常规操作下，获取微信应用容器内的完整执行权限。&lt;br/&gt;&lt;br/&gt;微信安全团队今日回应称，团队于10月初收到Citizen Lab的漏洞报告，已快速完成全量修复，用户无需进行任何操作，请大家放心使用。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fxtrader/status/2133877174646038601</guid>
+      <pubDate>Fri, 18 Dec 2026 10:48:58 +0000</pubDate>
+    </item>
     <item>
       <title>日本政府提前修订三大国家安全文件，进行数十年来最重大的防务政策调整，体现日本正在</title>
       <link>https://x.com/fxtrader/status/2133855197860679933</link>
@@ -1044,14 +1052,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZPItOAbEAAcqwM.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fxtrader/status/2131268721540833426</guid>
       <pubDate>Fri, 11 Dec 2026 06:03:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>#行情 韩国KOSPI指数跌幅扩大至5%，SK海力士跌近8%，三星电子跌5.4%。</title>
-      <link>https://x.com/fxtrader/status/2131263357139431475</link>
-      <description>&lt;p&gt;#行情 韩国KOSPI指数跌幅扩大至5%，SK海力士跌近8%，三星电子跌5.4%。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;#行情 韩国KOSPI指数跌幅扩大至5%，SK海力士跌近8%，三星电子跌5.4%。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fxtrader/status/2131263357139431475</guid>
-      <pubDate>Fri, 11 Dec 2026 05:42:35 +0000</pubDate>
     </item>
   </channel>
 </rss>
