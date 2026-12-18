@@ -6,7 +6,17 @@
     <description>Posts from x.com/dotey</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 18 Dec 2026 08:12:07 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 15:45:00 +0000</lastBuildDate>
+    <item>
+      <title>RT @tianyi: 最近总有人问我：为啥 DeepSeek V4.1 Flash 1214 模型发布时报告的 benchmark 跑分是</title>
+      <link>https://x.com/tianyi/status/2133951673626144982</link>
+      <description>&lt;p&gt;最近总有人问我：为啥 DeepSeek V4.1 Flash 1214 模型发布时报告的 benchmark 跑分是用 Claude Code 跑的而不是用 DeepSeek Harness 跑的呢？&lt;br/&gt;&lt;br/&gt;答案很简单：其实分数没啥本质区别（可以自己测下）。但我们想要展示出模型在不同 Harness 上优异的泛化表现，我们的通用模型并不是只适配自家 Harness。&lt;br/&gt;&lt;br/&gt;我们认为，训练模型在不同 Harness 上泛化的能力，有助于训练出更好的模型。DeepSeek 模型会不断提升泛化性，始终支持所有的主流 Agent Harness，做可良好支持所有 AI 应用的通用模型，绝对不会像某些模型一样只适配自家的 Harness 产品。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ0_6eTaQAAcWLl.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;最近总有人问我：为啥 DeepSeek V4.1 Flash 1214 模型发布时报告的 benchmark 跑分是用 Claude Code 跑的而不是用 DeepSeek Harness 跑的呢？&lt;br/&gt;&lt;br/&gt;答案很简单：其实分数没啥本质区别（可以自己测下）。但我们想要展示出模型在不同 Harness 上优异的泛化表现，我们的通用模型并不是只适配自家 Harness。&lt;br/&gt;&lt;br/&gt;我们认为，训练模型在不同 Harness 上泛化的能力，有助于训练出更好的模型。DeepSeek 模型会不断提升泛化性，始终支持所有的主流 Agent Harness，做可良好支持所有 AI 应用的通用模型，绝对不会像某些模型一样只适配自家的 Harness 产品。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ0_6eTaQAAcWLl.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/tianyi/status/2133951673626144982</guid>
+      <pubDate>Fri, 18 Dec 2026 15:45:00 +0000</pubDate>
+    </item>
     <item>
       <title>GPT 6.3 Astra 翻译猫在说什么 只有猫知道对不对</title>
       <link>https://x.com/dotey/status/2133837701296124036</link>
@@ -56,6 +66,16 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/imjustnewatai/status/2133622099918881204"&gt;@imjustnewatai&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我将 GPT-6.3 和 Fable 5.2 置于最大推理上，并让他们下围棋&lt;br/&gt;&lt;br/&gt;他们花了24小时15分钟才完成一场比赛。&lt;/p&gt;&lt;p&gt;I put GPT-6.3 and Fable 5.2 on max reasoning and had them play Go&lt;br/&gt;&lt;br/&gt;It took them 24 hours and 15 minutes to finish one game.&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2133622037956452352/img/V_6LlDwL5A-YZIzq.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/dotey/status/2133779344426455392</guid>
       <pubDate>Fri, 18 Dec 2026 04:20:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>RT @purshow04: 我们可能逆向出了 GPT-6.3 Astra 的视频压缩算法： 从左到右，将相邻两帧贪心配对。第</title>
+      <link>https://x.com/purshow04/status/2133775729540342175</link>
+      <description>&lt;p&gt;我们可能逆向出了 GPT-6.3 Astra 的视频压缩算法：&lt;br/&gt;&lt;br/&gt;从左到右，将相邻两帧贪心配对。第一帧完整保留，第二帧以 32 × 32 为单位计算 SSIM，丢弃相似度高于 0.95 的图像块，同时强制保留左上角和右下角两块。&lt;br/&gt;&lt;br/&gt;我们用这套算法预测了测试视频的 token 用量，全部完美吻合。更有意思的是，我们还能反过来利用这套算法，构造出一些让 Astra 稳定误判的视频。&lt;br/&gt;&lt;br/&gt;具体的逆向过程、算法伪代码，以及一些有趣的 corner cases，都写在这篇 Blog 里了 👇&lt;br/&gt;&lt;br/&gt;https://www.lmms-lab.com/posts/openai-visual-token-compression/&lt;br/&gt;&lt;br/&gt;欢迎大家关注和讨论！&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/purshow04/status/2133628622401601651"&gt;@purshow04&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我可能对 GPT-6.3 Astra 的视频压缩进行了逆向工程。&lt;br/&gt;&lt;br/&gt;它贪婪地将相邻帧从左到右配对。第一帧保持完整。对于第二个，它在 32×32 个补丁上计算 SSIM，并丢弃那些高于 0.95 的补丁，始终保留左上角和右下角的补丁。&lt;br/&gt;&lt;br/&gt;与 DIVE-Bench 的 GRT 非常相似。 @wenhaocha1 @zowlonoak&lt;br/&gt;&lt;br/&gt;我的令牌预测与每个测试视频完全匹配。&lt;br/&gt;&lt;br/&gt;完整的博客、伪代码和一些有趣的极端案例👇&lt;br/&gt;&lt;br/&gt;链接：https://www.lmms-lab.com/posts/openai-visual-token-compression/&lt;/p&gt;&lt;p&gt;I may have reverse-engineered GPT-6.3 Astra’s video compression.&lt;br/&gt;&lt;br/&gt;It greedily pairs adjacent frames from left to right. The first frame is kept intact. For the second, it computes SSIM over 32×32 patches and drops those above 0.95, always keeping the top-left and bottom-right patches.&lt;br/&gt;&lt;br/&gt;Pretty similar to DIVE-Bench’s GRT. @wenhaocha1 @zowlonoak&lt;br/&gt;&lt;br/&gt;My token predictions matched every test video exactly.&lt;br/&gt;&lt;br/&gt;Full blog, pseudocode &amp;amp; some fun corner cases 👇&lt;br/&gt;&lt;br/&gt;Link: https://www.lmms-lab.com/posts/openai-visual-token-compression/&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2133628485373730816/img/XzsMTRvqIBcLpL41.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;我们可能逆向出了 GPT-6.3 Astra 的视频压缩算法：&lt;br/&gt;&lt;br/&gt;从左到右，将相邻两帧贪心配对。第一帧完整保留，第二帧以 32 × 32 为单位计算 SSIM，丢弃相似度高于 0.95 的图像块，同时强制保留左上角和右下角两块。&lt;br/&gt;&lt;br/&gt;我们用这套算法预测了测试视频的 token 用量，全部完美吻合。更有意思的是，我们还能反过来利用这套算法，构造出一些让 Astra 稳定误判的视频。&lt;br/&gt;&lt;br/&gt;具体的逆向过程、算法伪代码，以及一些有趣的 corner cases，都写在这篇 Blog 里了 👇&lt;br/&gt;&lt;br/&gt;https://www.lmms-lab.com/posts/openai-visual-token-compression/&lt;br/&gt;&lt;br/&gt;欢迎大家关注和讨论！&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/purshow04/status/2133628622401601651"&gt;@purshow04&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我可能对 GPT-6.3 Astra 的视频压缩进行了逆向工程。&lt;br/&gt;&lt;br/&gt;它贪婪地将相邻帧从左到右配对。第一帧保持完整。对于第二个，它在 32×32 个补丁上计算 SSIM，并丢弃那些高于 0.95 的补丁，始终保留左上角和右下角的补丁。&lt;br/&gt;&lt;br/&gt;与 DIVE-Bench 的 GRT 非常相似。 @wenhaocha1 @zowlonoak&lt;br/&gt;&lt;br/&gt;我的令牌预测与每个测试视频完全匹配。&lt;br/&gt;&lt;br/&gt;完整的博客、伪代码和一些有趣的极端案例👇&lt;br/&gt;&lt;br/&gt;链接：https://www.lmms-lab.com/posts/openai-visual-token-compression/&lt;/p&gt;&lt;p&gt;I may have reverse-engineered GPT-6.3 Astra’s video compression.&lt;br/&gt;&lt;br/&gt;It greedily pairs adjacent frames from left to right. The first frame is kept intact. For the second, it computes SSIM over 32×32 patches and drops those above 0.95, always keeping the top-left and bottom-right patches.&lt;br/&gt;&lt;br/&gt;Pretty similar to DIVE-Bench’s GRT. @wenhaocha1 @zowlonoak&lt;br/&gt;&lt;br/&gt;My token predictions matched every test video exactly.&lt;br/&gt;&lt;br/&gt;Full blog, pseudocode &amp;amp; some fun corner cases 👇&lt;br/&gt;&lt;br/&gt;Link: https://www.lmms-lab.com/posts/openai-visual-token-compression/&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2133628485373730816/img/XzsMTRvqIBcLpL41.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/purshow04/status/2133775729540342175</guid>
+      <pubDate>Fri, 18 Dec 2026 04:05:52 +0000</pubDate>
     </item>
     <item>
       <title>Thinking Machines 发布 Inkling Interaction：能边聊边同时干好几件事的实时 AI，美</title>
