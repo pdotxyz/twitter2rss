@@ -16,6 +16,18 @@
       <pubDate>Fri, 18 Dec 2026 17:42:08 +0000</pubDate>
     </item>
     <item>
+      <title>RT @RJDAIGOGO: 梁杰才的表弟吴继明刚刚在葬礼的演讲中，宣布成立名为“ We Are Jacky”的公益基金，用</title>
+      <link>https://x.com/RJDAIGOGO/status/2133979639815287161</link>
+      <description>&lt;p&gt;梁杰才的表弟吴继明刚刚在葬礼的演讲中，宣布成立名为“ We Are Jacky”的公益基金，用来帮助那些遇到困难的人。&lt;br/&gt;&lt;br/&gt;他的演讲大部分用中文完成。几次说到动情处，身后懂中文的人无不掩面而泣。&lt;br/&gt;&lt;br/&gt;在演讲中，他向所有承担公共责任的领袖们提出一个诘问：作为一个如此成功的国家，如果他的普通民众无法安全的上班下班，那么这个国家的成功，对于普通人来说到底有什么意义呢？&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2133978287794008064/img/ioeCA0tRvv-NcswW.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/RJDAIGOGO/status/2133964824422089017"&gt;@RJDAIGOGO&lt;/a&gt;&lt;/p&gt;&lt;p&gt;马姆达尼在悼词的最后，用中文向梁杰财的家属说：“请节哀！” 然后他退回到人群中，与梁杰财的表弟吴继明站在一起，并与他手握手，表达慰问。&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2133964766062469120/img/i5voHav2TCvUzXAT.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;梁杰才的表弟吴继明刚刚在葬礼的演讲中，宣布成立名为“ We Are Jacky”的公益基金，用来帮助那些遇到困难的人。&lt;br/&gt;&lt;br/&gt;他的演讲大部分用中文完成。几次说到动情处，身后懂中文的人无不掩面而泣。&lt;br/&gt;&lt;br/&gt;在演讲中，他向所有承担公共责任的领袖们提出一个诘问：作为一个如此成功的国家，如果他的普通民众无法安全的上班下班，那么这个国家的成功，对于普通人来说到底有什么意义呢？&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2133978287794008064/img/ioeCA0tRvv-NcswW.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/RJDAIGOGO/status/2133964824422089017"&gt;@RJDAIGOGO&lt;/a&gt;&lt;/p&gt;&lt;p&gt;马姆达尼在悼词的最后，用中文向梁杰财的家属说：“请节哀！” 然后他退回到人群中，与梁杰财的表弟吴继明站在一起，并与他手握手，表达慰问。&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2133964766062469120/img/i5voHav2TCvUzXAT.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/RJDAIGOGO/status/2133979639815287161</guid>
+      <pubDate>Fri, 18 Dec 2026 17:36:08 +0000</pubDate>
+    </item>
+    <item>
       <title>Google 发布 Gemini Helium 接替 Hydrogen：API 价格不变、分数更高、Token 更省，Gem</title>
       <link>https://x.com/dotey/status/2133971856021434780</link>
       <description>&lt;p&gt;Google 发布 Gemini Helium 接替 Hydrogen：API 价格不变、分数更高、Token 更省，Gemini App 免费用户也能用到&lt;br/&gt;&lt;br/&gt;Google 12 月 18 日发布 Gemini Helium，接替一个多月前的 Gemini 4 Hydrogen，定位还是 Gemini 家族里便宜、快、适合大批量调用的那一档。Google 发布时拿来比的是 Claude Sonnet 5.5 和 GPT-6.1 Terra。&lt;br/&gt;&lt;br/&gt;自家分工照旧是“大模型规划、小模型干活”：Neon 或 Carbon 负责拆任务、定方案，Helium 负责改代码、跑测试，或者当并行的子 agent 去查资料、翻文件。只做分类、路由这类简单高频活的，Google 建议继续用 3.5 Flash-Lite。&lt;br/&gt;&lt;br/&gt;【多少钱、谁能用】&lt;br/&gt;&lt;br/&gt;API 每百万 Token 输入 1.5 美元、输出 7.5 美元，和 Hydrogen 一样；批量和 Flex 档半价，缓存命中的输入 0.075 美元，免费层也能调。对手的价格：Sonnet 5.5 是 2 / 10 美元，Terra 是 1 / 5 美元。&lt;br/&gt;&lt;br/&gt;单价没变，实际花费会降。Google 说 Helium 用默认档就能拿到 Hydrogen 最高档的分数，输出 Token 少 40% 以上；在 Google 内部的编程测试里，medium 档的预估成本低 20% 到 30%。&lt;br/&gt;&lt;br/&gt;Gemini App 里，模型列表上的 Hydrogen 已经换成 Helium。免费用户不能手选，自动模式会在 Helium 和一款轻量模型之间分配，Tasks 用的是 Helium；Plus、Pro、Ultra 可以手选。本周一上线的新版 Gemini agent，默认模型也换成了 Helium。Google 搜索的 AI Mode 只给 Pro 和 Ultra 订阅用户。&lt;br/&gt;&lt;br/&gt;开发者今天就能在 Gemini API 和 AI Studio 里用。Antigravity 的桌面 App、命令行和 IDE 插件对所有用户开放，Orchestrator 可以让 Neon 或 Carbon 规划、Helium 执行。企业通过 Gemini for business 的 API 使用。&lt;br/&gt;&lt;br/&gt;【强在哪】&lt;br/&gt;&lt;br/&gt;Google 跑分表里，Artificial Analysis 综合指数 v5.1 上 Helium 最高档 55 分，Hydrogen 50，Sonnet 5.5 52，Terra 47。表里 11 项评测 Helium 拿了 10 项第一，只有命令行任务 Terminal-Bench 4.1 输给 Sonnet 5.5（60.0% 对 63.9%）。&lt;br/&gt;&lt;br/&gt;进步最大的是超长材料。GraphWalks 测的是在 25.6 万到 100 万 Token 的内容里顺着线索来回查找，Helium 86.8%，Hydrogen 只有 58.5%，Sonnet 5.5 是 77.9%。把几百页的合同或一整个代码仓库丢进去、要它前后对照着找东西，Helium 比 Hydrogen 强了一大截。&lt;br/&gt;&lt;br/&gt;能在第三方网站核对的一项：Zapier 的办公自动化测试 AutomationBench v1.5，Helium 最高档 52%，排第三，前两名是 Neon 的两档；GPT-6.3 Astra、Claude Fable 5.2 都是 45%。Helium 每个任务花 0.83 美元，Neon 最高档要 2.15 美元。&lt;br/&gt;&lt;br/&gt;改代码也更守规矩。Google 内部评测里，跟 Hydrogen 比，Helium 做没被要求的操作少了一半以上，编造的说法少了近一半，重复读同一个文件少 54%，开发者撤销或回滚它改动的次数少 40%。遇到网页、文件里藏的恶意指令（提示词注入），Gray Swan 测试中攻击成功率 1.3%，Hydrogen 是 3.7%。&lt;br/&gt;&lt;br/&gt;API 还加回了 minimal 档，几乎不思考、延迟最低，方便把原来跑在 Flash 上的高频小任务迁过来。&lt;br/&gt;&lt;br/&gt;来源：&lt;br/&gt;Google 官方博客《Introducing Gemini Helium》（Koray Kavukcuoglu，2026-12-18）&lt;br/&gt;https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/&lt;/p&gt;
@@ -64,6 +76,26 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2133811319208083456/img/A3MaeuWPRQ0kEr8O.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/ring_hyacinth/status/2133825599965909496</guid>
       <pubDate>Fri, 18 Dec 2026 07:24:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>RT @yangyi: 如何写出好故事</title>
+      <link>https://x.com/yangyi/status/2133817610664133099</link>
+      <description>&lt;p&gt;如何写出好故事&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZzXjoaagAAUhtj.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZzXqoHboAAx9Uc.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZzXrrCbsAAQBqq.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZzXsmyaIAADp6_.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZzXtuaaYAANwqF.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZzXuiYbgAATfIC.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;如何写出好故事&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZzXjoaagAAUhtj.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZzXqoHboAAx9Uc.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZzXrrCbsAAQBqq.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZzXsmyaIAADp6_.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZzXtuaaYAANwqF.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZzXuiYbgAATfIC.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/yangyi/status/2133817610664133099</guid>
+      <pubDate>Fri, 18 Dec 2026 06:52:17 +0000</pubDate>
     </item>
     <item>
       <title>斯坦福学生用 GPT-6.3 Astra 拼回爱泼斯坦案碎纸：FBI 当年只拼回四分之一碎片，这次</title>
