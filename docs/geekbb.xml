@@ -6,7 +6,21 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 18 Dec 2026 02:09:14 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 05:40:21 +0000</lastBuildDate>
+    <item>
+      <title>我又在开始折腾 PassWall + AdGuard Home（Multi Normal + TIF），把 MosDNS 停了，拒</title>
+      <link>https://x.com/geekbb/status/2133799508123459807</link>
+      <description>&lt;p&gt;我又在开始折腾 PassWall + AdGuard Home（Multi Normal + TIF），把 MosDNS 停了，拒绝无限套娃，这次应该调得比较好吧。&lt;br/&gt;&lt;br/&gt;有很多年没有用 AdGuard Home，现在界面变得好简洁，上了开源 DNS 拦截规则库集合 HaGeZi DNS Blocklists：&lt;br/&gt;&lt;br/&gt;Multi Normal：全面均衡防护，误杀率低，适合无人维护白名单的普通家庭网络。&lt;br/&gt;+&lt;br/&gt;Threat Intelligence Feeds（TIF，威胁情报列表），纯安全向的附加列表，同样推荐配合 Multi 使用。&lt;br/&gt;&lt;br/&gt;官方默认是推荐 Multi PRO + Threat Intelligence Feeds (TIF)，Normal 也够我用了。&lt;br/&gt;&lt;br/&gt;https://github.com/hagezi/dns-blocklists&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZzE-sJa8AAiczm.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZzFpMZa8AA2IQI.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZzGgYVbwAAkCPL.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;我又在开始折腾 PassWall + AdGuard Home（Multi Normal + TIF），把 MosDNS 停了，拒绝无限套娃，这次应该调得比较好吧。&lt;br/&gt;&lt;br/&gt;有很多年没有用 AdGuard Home，现在界面变得好简洁，上了开源 DNS 拦截规则库集合 HaGeZi DNS Blocklists：&lt;br/&gt;&lt;br/&gt;Multi Normal：全面均衡防护，误杀率低，适合无人维护白名单的普通家庭网络。&lt;br/&gt;+&lt;br/&gt;Threat Intelligence Feeds（TIF，威胁情报列表），纯安全向的附加列表，同样推荐配合 Multi 使用。&lt;br/&gt;&lt;br/&gt;官方默认是推荐 Multi PRO + Threat Intelligence Feeds (TIF)，Normal 也够我用了。&lt;br/&gt;&lt;br/&gt;https://github.com/hagezi/dns-blocklists&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZzE-sJa8AAiczm.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZzFpMZa8AA2IQI.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZzGgYVbwAAkCPL.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2133799508123459807</guid>
+      <pubDate>Fri, 18 Dec 2026 05:40:21 +0000</pubDate>
+    </item>
     <item>
       <title>密码管理软件 Vaultwarden 好像还没有更好的和 Aagent 配合办法，希望尽快支持多用户</title>
       <link>https://x.com/geekbb/status/2133746381085168056</link>
