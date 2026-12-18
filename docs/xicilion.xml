@@ -6,7 +6,45 @@
     <description>Posts from x.com/xicilion</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 18 Dec 2026 06:43:19 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 13:00:45 +0000</lastBuildDate>
+    <item>
+      <title>我还在用 vscode 呢，关键代码还会逐个查看变更。</title>
+      <link>https://x.com/xicilion/status/2133910340509610107</link>
+      <description>&lt;p&gt;我还在用 vscode 呢，关键代码还会逐个查看变更。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/dotey/status/2132331712168210781"&gt;@dotey&lt;/a&gt;&lt;/p&gt;&lt;p&gt;有朋友问我用啥 ADE（Agentic Development Environment），我不用 ADE，真没太有必要。&lt;br/&gt;&lt;br/&gt;我用的最多的是 Claude App、Codex App，有时配合 Cursor 和 GitHub Copilot，都是 Desktop App。&lt;br/&gt;&lt;br/&gt;简单任务直接用 Opus 5.5，Gemini 4 Neno，这两天也用 GPT 6.3 Astra，刚开始还挺耐用。&lt;br/&gt;&lt;br/&gt;复杂一点任务，我会让 Fable 5.2、GPT 6.3 Astra 各做一个，通常 Fable 做的更好，基于好的那个方案，我自己提点意见，再把另一个方案给它，让它查漏补缺。&lt;br/&gt;&lt;br/&gt;方案定了就实施，如果是 Fable，我通常会加一句：&lt;br/&gt;&amp;gt; 按照方案完整实施，注意你的职责是编排设计和验收，具体执行让 opus subagent 去做&lt;br/&gt;&lt;br/&gt;这样可以节约一点成本。&lt;br/&gt;&lt;br/&gt;偶尔也会遇到跨 Session 的任务，如果是 Codex，只要在 Session 上点邮件，Copy deeplink，把复制出来的链接发给新的 Session 即可，无论哪个 Agent 都可以正常读取对话内容。&lt;br/&gt;&lt;br/&gt;如果是 Claude 的 Session，我一般只是把 Session 在任务列表的名字复制出来，让 Agent 自己去找：&lt;br/&gt;&amp;gt; Claude code 有一个 Session “【Session 在列表的名字】”，你读取一下&lt;br/&gt;&lt;br/&gt;（如果你有更好的找 Claude Session 的方法请告知）&lt;br/&gt;&lt;br/&gt;或者有时候让 Agent 自己写交接文档：&lt;br/&gt;&amp;gt; 把你手头的任务写一个 Handoff 文档交接一下，我要交给另一个 Agent，确保它能从你没做完的地方接手，能快速了解上下文。&lt;br/&gt;&lt;br/&gt;对我来说真没太有理由去用各种 ADE，我不太爱折腾，官方 Agent 都挺好用（Antigravity 还要努力，不过也凑合，也不担心封号）。&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZeO_v5XEAAjDdU.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZePfMyXUAEzRYB.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;我还在用 vscode 呢，关键代码还会逐个查看变更。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/dotey/status/2132331712168210781"&gt;@dotey&lt;/a&gt;&lt;/p&gt;&lt;p&gt;有朋友问我用啥 ADE（Agentic Development Environment），我不用 ADE，真没太有必要。&lt;br/&gt;&lt;br/&gt;我用的最多的是 Claude App、Codex App，有时配合 Cursor 和 GitHub Copilot，都是 Desktop App。&lt;br/&gt;&lt;br/&gt;简单任务直接用 Opus 5.5，Gemini 4 Neno，这两天也用 GPT 6.3 Astra，刚开始还挺耐用。&lt;br/&gt;&lt;br/&gt;复杂一点任务，我会让 Fable 5.2、GPT 6.3 Astra 各做一个，通常 Fable 做的更好，基于好的那个方案，我自己提点意见，再把另一个方案给它，让它查漏补缺。&lt;br/&gt;&lt;br/&gt;方案定了就实施，如果是 Fable，我通常会加一句：&lt;br/&gt;&amp;gt; 按照方案完整实施，注意你的职责是编排设计和验收，具体执行让 opus subagent 去做&lt;br/&gt;&lt;br/&gt;这样可以节约一点成本。&lt;br/&gt;&lt;br/&gt;偶尔也会遇到跨 Session 的任务，如果是 Codex，只要在 Session 上点邮件，Copy deeplink，把复制出来的链接发给新的 Session 即可，无论哪个 Agent 都可以正常读取对话内容。&lt;br/&gt;&lt;br/&gt;如果是 Claude 的 Session，我一般只是把 Session 在任务列表的名字复制出来，让 Agent 自己去找：&lt;br/&gt;&amp;gt; Claude code 有一个 Session “【Session 在列表的名字】”，你读取一下&lt;br/&gt;&lt;br/&gt;（如果你有更好的找 Claude Session 的方法请告知）&lt;br/&gt;&lt;br/&gt;或者有时候让 Agent 自己写交接文档：&lt;br/&gt;&amp;gt; 把你手头的任务写一个 Handoff 文档交接一下，我要交给另一个 Agent，确保它能从你没做完的地方接手，能快速了解上下文。&lt;br/&gt;&lt;br/&gt;对我来说真没太有理由去用各种 ADE，我不太爱折腾，官方 Agent 都挺好用（Antigravity 还要努力，不过也凑合，也不担心封号）。&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZeO_v5XEAAjDdU.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZePfMyXUAEzRYB.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/xicilion/status/2133910340509610107</guid>
+      <pubDate>Fri, 18 Dec 2026 13:00:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>高三发错课本，发了一本微积分，高考也不考，我没事拿了看着玩，大一就混过去了。</title>
+      <link>https://x.com/xicilion/status/2133908271270695374</link>
+      <description>&lt;p&gt;高三发错课本，发了一本微积分，高考也不考，我没事拿了看着玩，大一就混过去了。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/geniusvczh/status/2133888672298856828"&gt;@geniusvczh&lt;/a&gt;&lt;/p&gt;&lt;p&gt;应付大学考试的微积分我也是高三上课的时候顺便看的，也是花了几个月，后面一直吃老本。这又不是跟高考一样一定要冲着拿满分第一名，是可以跳过很多浪费时间的计算技巧的积累上，而且现在都有wolframalpha了🤪&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;高三发错课本，发了一本微积分，高考也不考，我没事拿了看着玩，大一就混过去了。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/geniusvczh/status/2133888672298856828"&gt;@geniusvczh&lt;/a&gt;&lt;/p&gt;&lt;p&gt;应付大学考试的微积分我也是高三上课的时候顺便看的，也是花了几个月，后面一直吃老本。这又不是跟高考一样一定要冲着拿满分第一名，是可以跳过很多浪费时间的计算技巧的积累上，而且现在都有wolframalpha了🤪&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/xicilion/status/2133908271270695374</guid>
+      <pubDate>Fri, 18 Dec 2026 12:52:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>已经连续两个月早上五点到七点起床，按照以前的作息习惯，这个时间我应该才睡觉。</title>
+      <link>https://x.com/xicilion/status/2133902597153230941</link>
+      <description>&lt;p&gt;已经连续两个月早上五点到七点起床，按照以前的作息习惯，这个时间我应该才睡觉。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;已经连续两个月早上五点到七点起床，按照以前的作息习惯，这个时间我应该才睡觉。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/xicilion/status/2133902597153230941</guid>
+      <pubDate>Fri, 18 Dec 2026 12:29:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>【这种可能性在可见的未来，至少已经不是零了】，可是以前也从来不是零啊😂</title>
+      <link>https://x.com/xicilion/status/2133902160652046556</link>
+      <description>&lt;p&gt;【这种可能性在可见的未来，至少已经不是零了】，可是以前也从来不是零啊😂&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/evilcos/status/2133875056656933062"&gt;@evilcos&lt;/a&gt;&lt;/p&gt;&lt;p&gt;腾讯科技的人与 MiniMax 安全负责人这段关于“AI 对比特币威胁”的问答，就很有水平。&lt;br/&gt;&lt;br/&gt;https://mp.weixin.qq.com/s/JtCNOGn8FXO8bN8_IxqiMA&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ0MDEEbMAAdsiG.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;【这种可能性在可见的未来，至少已经不是零了】，可是以前也从来不是零啊😂&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/evilcos/status/2133875056656933062"&gt;@evilcos&lt;/a&gt;&lt;/p&gt;&lt;p&gt;腾讯科技的人与 MiniMax 安全负责人这段关于“AI 对比特币威胁”的问答，就很有水平。&lt;br/&gt;&lt;br/&gt;https://mp.weixin.qq.com/s/JtCNOGn8FXO8bN8_IxqiMA&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ0MDEEbMAAdsiG.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/xicilion/status/2133902160652046556</guid>
+      <pubDate>Fri, 18 Dec 2026 12:28:15 +0000</pubDate>
+    </item>
     <item>
       <title>所以我定期删除社交媒体的吐槽，就是不想别人没事来扒我过去说过什么。😂</title>
       <link>https://x.com/xicilion/status/2133815352807379304</link>
