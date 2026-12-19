@@ -6,7 +6,15 @@
     <description>Posts from x.com/WatcherGuru</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 18 Dec 2026 21:15:16 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 23:31:59 +0000</lastBuildDate>
+    <item>
+      <title>刚刚：🇺🇸 SEC 废除了 21 年来的规定，要求股票交易遵循其他交易所提供的更优惠价格。</title>
+      <link>https://x.com/WatcherGuru/status/2134069192890470432</link>
+      <description>&lt;p&gt;刚刚：🇺🇸 SEC 废除了 21 年来的规定，要求股票交易遵循其他交易所提供的更优惠价格。&lt;/p&gt;&lt;p&gt;JUST IN: 🇺🇸 SEC rescinds 21-year-old rule requiring stock trades to honor better prices available on other exchanges.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;刚刚：🇺🇸 SEC 废除了 21 年来的规定，要求股票交易遵循其他交易所提供的更优惠价格。&lt;/p&gt;&lt;p&gt;JUST IN: 🇺🇸 SEC rescinds 21-year-old rule requiring stock trades to honor better prices available on other exchanges.&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/WatcherGuru/status/2134069192890470432</guid>
+      <pubDate>Fri, 18 Dec 2026 23:31:59 +0000</pubDate>
+    </item>
     <item>
       <title>刚刚：🇺🇸 今天美国股市增加了 1.1 万亿美元。</title>
       <link>https://x.com/WatcherGuru/status/2134034786679431556</link>
@@ -912,14 +920,6 @@
       <content:encoded>&lt;p&gt;https://watcherguru.com/alert/T556Cll&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/WatcherGuru/status/2132862137395793955</guid>
       <pubDate>Tue, 15 Dec 2026 15:35:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>刚刚：休眠的比特币钱包自 2011 年以来首次转移了 1,000 美元 BTC，价值 4580 万美元</title>
-      <link>https://x.com/WatcherGuru/status/2132859764975468679</link>
-      <description>&lt;p&gt;刚刚：休眠的比特币钱包自 2011 年以来首次转移了 1,000 美元 BTC，价值 4580 万美元。&lt;/p&gt;&lt;p&gt;JUST IN: Dormant Bitcoin wallet moves 1,000 $BTC worth $45.8 million for the first time since 2011.&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;刚刚：休眠的比特币钱包自 2011 年以来首次转移了 1,000 美元 BTC，价值 4580 万美元。&lt;/p&gt;&lt;p&gt;JUST IN: Dormant Bitcoin wallet moves 1,000 $BTC worth $45.8 million for the first time since 2011.&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/WatcherGuru/status/2132859764975468679</guid>
-      <pubDate>Tue, 15 Dec 2026 15:26:09 +0000</pubDate>
     </item>
   </channel>
 </rss>
