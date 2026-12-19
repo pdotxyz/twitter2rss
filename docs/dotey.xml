@@ -6,7 +6,39 @@
     <description>Posts from x.com/dotey</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 18 Dec 2026 20:11:36 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:51:08 +0000</lastBuildDate>
+    <item>
+      <title>我家 7 岁的娃跟 ChatGPT 聊天做了个网页游戏，想给 同学玩，自己找 Amazon Alexa 请</title>
+      <link>https://x.com/dotey/status/2134089113523355815</link>
+      <description>&lt;p&gt;我家 7 岁的娃跟 ChatGPT 聊天做了个网页游戏，想给 同学玩，自己找 Amazon Alexa 请教了，Alexa 告诉他要发布到 App Store，他找我帮忙，他那游戏只能网页玩我确实没办法给他放到 App Store。&lt;br/&gt;&lt;br/&gt;当时也隐隐觉得现在真的是开发游戏的人比玩游戏的人还多，也许需要有平台专门给大家放 AI 做的游戏，满足一下发布游戏的快乐，可能比玩游戏还让人上瘾。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ3OtYfW4AAtroZ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/zkyo/status/2133917637629665437"&gt;@zkyo&lt;/a&gt;&lt;/p&gt;&lt;p&gt;TapTap Play 终于可以公布了，一个没有广告，完全由AI打造的游戏平台，每个人即是玩家，又是创作者。&lt;br/&gt;https://play.taptap.com/g/m84upc-caravan-atlas&lt;br/&gt;这是我之前说过，我想做一款马车版的欧卡的一个梦想，在平台上实现了。&lt;br/&gt;这段时间一边搭建平台，一边用AI做了不少游戏，希望你喜欢：&lt;br/&gt;https://play.taptap.com/@zkyo&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;我家 7 岁的娃跟 ChatGPT 聊天做了个网页游戏，想给 同学玩，自己找 Amazon Alexa 请教了，Alexa 告诉他要发布到 App Store，他找我帮忙，他那游戏只能网页玩我确实没办法给他放到 App Store。&lt;br/&gt;&lt;br/&gt;当时也隐隐觉得现在真的是开发游戏的人比玩游戏的人还多，也许需要有平台专门给大家放 AI 做的游戏，满足一下发布游戏的快乐，可能比玩游戏还让人上瘾。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ3OtYfW4AAtroZ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/zkyo/status/2133917637629665437"&gt;@zkyo&lt;/a&gt;&lt;/p&gt;&lt;p&gt;TapTap Play 终于可以公布了，一个没有广告，完全由AI打造的游戏平台，每个人即是玩家，又是创作者。&lt;br/&gt;https://play.taptap.com/g/m84upc-caravan-atlas&lt;br/&gt;这是我之前说过，我想做一款马车版的欧卡的一个梦想，在平台上实现了。&lt;br/&gt;这段时间一边搭建平台，一边用AI做了不少游戏，希望你喜欢：&lt;br/&gt;https://play.taptap.com/@zkyo&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/dotey/status/2134089113523355815</guid>
+      <pubDate>Sat, 19 Dec 2026 00:51:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>https://x.com/jetha/status/2133871610126057968?a=nA38q5OlONZtM8nC9SQ&amp;s=20</title>
+      <link>https://x.com/dotey/status/2134082672439754934</link>
+      <description>&lt;p&gt;https://x.com/jetha/status/2133871610126057968?a=nA38q5OlONZtM8nC9SQ&amp;amp;s=20&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/jetha/status/2133871610126057968"&gt;@jetha&lt;/a&gt;&lt;/p&gt;&lt;p&gt;360°-JEPA 今天发布——证明平面 ViT 可以纯粹通过光线对齐的潜在预测来学习 SO(3) 全景几何，并且零球面自定义操作。&lt;br/&gt;&lt;br/&gt;有一个问题：仅发送了 304M ViT-L .pth 文件。&lt;br/&gt;&lt;br/&gt;因此，我从 @runpod 租用了 1× NVIDIA B300 35 分钟（5.46 美元），提取了 21M/86M + MIT V-JEPA 2 权重，并将推理移植到 Vulkan WMMA、Strix Halo XDNA2 NPU、Static ONNX 和 GGUF。&lt;/p&gt;&lt;p&gt;360°-JEPA dropped today — proving a plain planar ViT can learn SO(3) panoramic geometry purely via ray-aligned latent prediction, with zero spherical custom ops.&lt;br/&gt;&lt;br/&gt;One catch: only 304M ViT-L .pth files shipped.&lt;br/&gt;&lt;br/&gt;So I rented 1× NVIDIA B300 from @runpod for 35 min ($5.46), distilled 21M/86M + MIT V-JEPA 2 weights, and ported inference to Vulkan WMMA, Strix Halo XDNA2 NPU, Static ONNX &amp;amp; GGUF.&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2133871580245893120/img/JqjdREsZQI6k5OH9.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;https://x.com/jetha/status/2133871610126057968?a=nA38q5OlONZtM8nC9SQ&amp;amp;s=20&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/jetha/status/2133871610126057968"&gt;@jetha&lt;/a&gt;&lt;/p&gt;&lt;p&gt;360°-JEPA 今天发布——证明平面 ViT 可以纯粹通过光线对齐的潜在预测来学习 SO(3) 全景几何，并且零球面自定义操作。&lt;br/&gt;&lt;br/&gt;有一个问题：仅发送了 304M ViT-L .pth 文件。&lt;br/&gt;&lt;br/&gt;因此，我从 @runpod 租用了 1× NVIDIA B300 35 分钟（5.46 美元），提取了 21M/86M + MIT V-JEPA 2 权重，并将推理移植到 Vulkan WMMA、Strix Halo XDNA2 NPU、Static ONNX 和 GGUF。&lt;/p&gt;&lt;p&gt;360°-JEPA dropped today — proving a plain planar ViT can learn SO(3) panoramic geometry purely via ray-aligned latent prediction, with zero spherical custom ops.&lt;br/&gt;&lt;br/&gt;One catch: only 304M ViT-L .pth files shipped.&lt;br/&gt;&lt;br/&gt;So I rented 1× NVIDIA B300 from @runpod for 35 min ($5.46), distilled 21M/86M + MIT V-JEPA 2 weights, and ported inference to Vulkan WMMA, Strix Halo XDNA2 NPU, Static ONNX &amp;amp; GGUF.&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2133871580245893120/img/JqjdREsZQI6k5OH9.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/dotey/status/2134082672439754934</guid>
+      <pubDate>Sat, 19 Dec 2026 00:25:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>最近“解决了 JEPA”的热度很大，这是又一篇“彻底解决了 JEPA”，不过只是个英文双关：“</title>
+      <link>https://x.com/dotey/status/2134079752650502547</link>
+      <description>&lt;p&gt;最近“解决了 JEPA”的热度很大，这是又一篇“彻底解决了 JEPA”，不过只是个英文双关：“我们从每个角度彻底解决了 JEPA，字面意义上的 360 度”。&lt;br/&gt;&lt;br/&gt;它针对的是 360 度全景图的视觉识别，刚登上 Hugging Face 当日论文榜首，本身有实用价值，但别误以为真把 JEPA 这条技术路线给攻克了。&lt;br/&gt;&lt;br/&gt;之前浙大博士生孙俊涵在 X 上发帖称“我已经彻底解决了 JEPA”，随后群聊里传出“只用 1800 万参数、纯看画面就能直接控制真机器人”的视频和说法，但至今没有放出论文与代码。&lt;br/&gt;&lt;br/&gt;连 Yann LeCun 都跑去围观，但随后提醒大家先等证据。&lt;br/&gt;&lt;br/&gt;还是让子弹飞一会。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Sofilyzia_1/status/2133824603223105571"&gt;@Sofilyzia_1&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我们从各个可能的角度彻底解决了 JEPA。&lt;br/&gt;&lt;br/&gt;字面上地。全部 360°。&lt;br/&gt;&lt;br/&gt;代码和权重现已公开。&lt;/p&gt;&lt;p&gt;We&amp;#x27;ve completely solved JEPA from every possible angle.&lt;br/&gt;&lt;br/&gt;Literally. All 360°.&lt;br/&gt;&lt;br/&gt;Code and weights are now public.&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;最近“解决了 JEPA”的热度很大，这是又一篇“彻底解决了 JEPA”，不过只是个英文双关：“我们从每个角度彻底解决了 JEPA，字面意义上的 360 度”。&lt;br/&gt;&lt;br/&gt;它针对的是 360 度全景图的视觉识别，刚登上 Hugging Face 当日论文榜首，本身有实用价值，但别误以为真把 JEPA 这条技术路线给攻克了。&lt;br/&gt;&lt;br/&gt;之前浙大博士生孙俊涵在 X 上发帖称“我已经彻底解决了 JEPA”，随后群聊里传出“只用 1800 万参数、纯看画面就能直接控制真机器人”的视频和说法，但至今没有放出论文与代码。&lt;br/&gt;&lt;br/&gt;连 Yann LeCun 都跑去围观，但随后提醒大家先等证据。&lt;br/&gt;&lt;br/&gt;还是让子弹飞一会。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Sofilyzia_1/status/2133824603223105571"&gt;@Sofilyzia_1&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我们从各个可能的角度彻底解决了 JEPA。&lt;br/&gt;&lt;br/&gt;字面上地。全部 360°。&lt;br/&gt;&lt;br/&gt;代码和权重现已公开。&lt;/p&gt;&lt;p&gt;We&amp;#x27;ve completely solved JEPA from every possible angle.&lt;br/&gt;&lt;br/&gt;Literally. All 360°.&lt;br/&gt;&lt;br/&gt;Code and weights are now public.&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/dotey/status/2134079752650502547</guid>
+      <pubDate>Sat, 19 Dec 2026 00:13:56 +0000</pubDate>
+    </item>
     <item>
       <title>Gemini Helium 用来做翻译相当不错，便宜速度快质量好。配合 Antigravity + Open Arti</title>
       <link>https://x.com/dotey/status/2134018767328100826</link>

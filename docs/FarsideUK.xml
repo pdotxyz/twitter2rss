@@ -6,7 +6,43 @@
     <description>Posts from x.com/FarsideUK</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 19 Dec 2026 00:00:16 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:38:41 +0000</lastBuildDate>
+    <item>
+      <title>比特币 ETF 每日流量 - 美元 富兰克林 ($EZBC)：0 百万</title>
+      <link>https://x.com/FarsideUK/status/2134085977740304398</link>
+      <description>&lt;p&gt;比特币 ETF 每日流量 - 美元&lt;br/&gt;&lt;br/&gt;富兰克林 ($EZBC)：0 百万&lt;/p&gt;&lt;p&gt;Bitcoin ETF Daily Flow - US$&lt;br/&gt;&lt;br/&gt;Franklin ($EZBC): 0 million&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ3L4z9aIAED8XW.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;比特币 ETF 每日流量 - 美元&lt;br/&gt;&lt;br/&gt;富兰克林 ($EZBC)：0 百万&lt;/p&gt;&lt;p&gt;Bitcoin ETF Daily Flow - US$&lt;br/&gt;&lt;br/&gt;Franklin ($EZBC): 0 million&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ3L4z9aIAED8XW.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/FarsideUK/status/2134085977740304398</guid>
+      <pubDate>Sat, 19 Dec 2026 00:38:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>以太坊 ETF 每日流量 - 美元 富兰克林 ($EZET): 0 百万</title>
+      <link>https://x.com/FarsideUK/status/2134085912648946111</link>
+      <description>&lt;p&gt;以太坊 ETF 每日流量 - 美元&lt;br/&gt;&lt;br/&gt;富兰克林 ($EZET): 0 百万&lt;/p&gt;&lt;p&gt;Ethereum ETF Daily Flow - US$&lt;br/&gt;&lt;br/&gt;Franklin ($EZET): 0 million&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;以太坊 ETF 每日流量 - 美元&lt;br/&gt;&lt;br/&gt;富兰克林 ($EZET): 0 百万&lt;/p&gt;&lt;p&gt;Ethereum ETF Daily Flow - US$&lt;br/&gt;&lt;br/&gt;Franklin ($EZET): 0 million&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/FarsideUK/status/2134085912648946111</guid>
+      <pubDate>Sat, 19 Dec 2026 00:38:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>Solana ETF 每日流量 - 美元 富兰克林 ($SOEZ)：0 百万</title>
+      <link>https://x.com/FarsideUK/status/2134085908366307700</link>
+      <description>&lt;p&gt;Solana ETF 每日流量 - 美元&lt;br/&gt;&lt;br/&gt;富兰克林 ($SOEZ)：0 百万&lt;/p&gt;&lt;p&gt;Solana ETF Daily Flow - US$&lt;br/&gt;&lt;br/&gt;Franklin ($SOEZ): 0 million&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Solana ETF 每日流量 - 美元&lt;br/&gt;&lt;br/&gt;富兰克林 ($SOEZ)：0 百万&lt;/p&gt;&lt;p&gt;Solana ETF Daily Flow - US$&lt;br/&gt;&lt;br/&gt;Franklin ($SOEZ): 0 million&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/FarsideUK/status/2134085908366307700</guid>
+      <pubDate>Sat, 19 Dec 2026 00:38:24 +0000</pubDate>
+    </item>
+    <item>
+      <title>&gt; 您担心允许独立的 k1 会导致太多比特币用户继续依赖它。 &gt; 我担心排除它会导致太多</title>
+      <link>https://x.com/FarsideUK/status/2134078548344262686</link>
+      <description>&lt;p&gt;&amp;gt; 您担心允许独立的 k1 会导致太多比特币用户继续依赖它。&lt;br/&gt;&lt;br/&gt;&amp;gt; 我担心排除它会导致太多比特币爱好者完全放弃升级。&lt;br/&gt;&lt;br/&gt;我也不是特别关心&lt;/p&gt;&lt;p&gt;&amp;gt; You’re concerned that allowing standalone k1 will result in too many Bitcoiners continuing to rely on it.&lt;br/&gt;&lt;br/&gt;&amp;gt; I’m concerned that excluding it will result in too many Bitcoiners forgoing the upgrade altogether.&lt;br/&gt;&lt;br/&gt;I&amp;#x27;m not especially concerned about either&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/CorySwan/status/2134039867210215643"&gt;@CorySwan&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我认为如果 P2MR 中没有独立的 k1，这次升级就不会完成，而且我发现 Matt 的以下几个前提存在问题。 &lt;br/&gt;&lt;br/&gt;1) 即使您拥有我的公钥，我今天也非常放心地依赖 k1 的加密安全性。&lt;br/&gt;&lt;br/&gt;如果有一天我对 k1 失去信心，我还希望有一个独立的 SHRINCS 支出路径，这可能是几年后的事，也可能永远不会发生。&lt;br/&gt;&lt;br/&gt;2) 您担心允许独立的 k1 会导致太多比特币用户继续依赖它。&lt;br/&gt;&lt;br/&gt;我担心排除它会导致太多比特币爱好者完全放弃升级。&lt;br/&gt;&lt;br/&gt;双方都有系统性风险的争论。&lt;br/&gt;&lt;br/&gt;3）即使我们同意各种签名方案的相对风险，我们仍然不同意比特币的共识规则应该在多大程度上限制个人安全选择，以维持对系统的总体信心。&lt;br/&gt;&lt;br/&gt;个人主权是我对比特币充满信心的一个重要原因。  它也是比特币货币溢价的重要组成部分。&lt;/p&gt;&lt;p&gt;I don’t think this upgrade will go through without standalone k1 in P2MR, and I see issues with several of Matt’s premises below. &lt;br/&gt;&lt;br/&gt;1) I’m perfectly comfortable relying on the cryptographic security of k1 today even if you have my public key.&lt;br/&gt;&lt;br/&gt;I’d also like to have an independent SHRINCS spending path available to me if the day comes when I lose confidence in k1, which could be years from now or never.&lt;br/&gt;&lt;br/&gt;2) You’re concerned that allowing standalone k1 will result in too many Bitcoiners continuing to rely on it.&lt;br/&gt;&lt;br/&gt;I’m concerned that excluding it will result in too many Bitcoiners forgoing the upgrade altogether.&lt;br/&gt;&lt;br/&gt;There’s a systemic risk argument on both sides.&lt;br/&gt;&lt;br/&gt;3) Even if we agreed on the relative risks of the various signature schemes, we’d still disagree on the extent to which Bitcoin’s consensus rules should constrain individual security choices in the interest of maintaining aggregate confidence in the system.&lt;br/&gt;&lt;br/&gt;Individual sovereignty is a big part of why I have confidence in Bitcoin in the first place.  It’s also an enormous component of Bitcoin’s monetary premium.&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;&amp;gt; 您担心允许独立的 k1 会导致太多比特币用户继续依赖它。&lt;br/&gt;&lt;br/&gt;&amp;gt; 我担心排除它会导致太多比特币爱好者完全放弃升级。&lt;br/&gt;&lt;br/&gt;我也不是特别关心&lt;/p&gt;&lt;p&gt;&amp;gt; You’re concerned that allowing standalone k1 will result in too many Bitcoiners continuing to rely on it.&lt;br/&gt;&lt;br/&gt;&amp;gt; I’m concerned that excluding it will result in too many Bitcoiners forgoing the upgrade altogether.&lt;br/&gt;&lt;br/&gt;I&amp;#x27;m not especially concerned about either&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/CorySwan/status/2134039867210215643"&gt;@CorySwan&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我认为如果 P2MR 中没有独立的 k1，这次升级就不会完成，而且我发现 Matt 的以下几个前提存在问题。 &lt;br/&gt;&lt;br/&gt;1) 即使您拥有我的公钥，我今天也非常放心地依赖 k1 的加密安全性。&lt;br/&gt;&lt;br/&gt;如果有一天我对 k1 失去信心，我还希望有一个独立的 SHRINCS 支出路径，这可能是几年后的事，也可能永远不会发生。&lt;br/&gt;&lt;br/&gt;2) 您担心允许独立的 k1 会导致太多比特币用户继续依赖它。&lt;br/&gt;&lt;br/&gt;我担心排除它会导致太多比特币爱好者完全放弃升级。&lt;br/&gt;&lt;br/&gt;双方都有系统性风险的争论。&lt;br/&gt;&lt;br/&gt;3）即使我们同意各种签名方案的相对风险，我们仍然不同意比特币的共识规则应该在多大程度上限制个人安全选择，以维持对系统的总体信心。&lt;br/&gt;&lt;br/&gt;个人主权是我对比特币充满信心的一个重要原因。  它也是比特币货币溢价的重要组成部分。&lt;/p&gt;&lt;p&gt;I don’t think this upgrade will go through without standalone k1 in P2MR, and I see issues with several of Matt’s premises below. &lt;br/&gt;&lt;br/&gt;1) I’m perfectly comfortable relying on the cryptographic security of k1 today even if you have my public key.&lt;br/&gt;&lt;br/&gt;I’d also like to have an independent SHRINCS spending path available to me if the day comes when I lose confidence in k1, which could be years from now or never.&lt;br/&gt;&lt;br/&gt;2) You’re concerned that allowing standalone k1 will result in too many Bitcoiners continuing to rely on it.&lt;br/&gt;&lt;br/&gt;I’m concerned that excluding it will result in too many Bitcoiners forgoing the upgrade altogether.&lt;br/&gt;&lt;br/&gt;There’s a systemic risk argument on both sides.&lt;br/&gt;&lt;br/&gt;3) Even if we agreed on the relative risks of the various signature schemes, we’d still disagree on the extent to which Bitcoin’s consensus rules should constrain individual security choices in the interest of maintaining aggregate confidence in the system.&lt;br/&gt;&lt;br/&gt;Individual sovereignty is a big part of why I have confidence in Bitcoin in the first place.  It’s also an enormous component of Bitcoin’s monetary premium.&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/FarsideUK/status/2134078548344262686</guid>
+      <pubDate>Sat, 19 Dec 2026 00:09:09 +0000</pubDate>
+    </item>
     <item>
       <title>比特币 ETF 每日流量 - 美元 摩根士丹利 ($MSBT)：0 百万</title>
       <link>https://x.com/FarsideUK/status/2134076311857446977</link>
@@ -848,40 +884,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZn238jXgAAW25n.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/FarsideUK/status/2133007341565992989</guid>
       <pubDate>Wed, 16 Dec 2026 01:12:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>以太坊 ETF 每日流量 - 美元 VanEck ($ETHV): 0 百万</title>
-      <link>https://x.com/FarsideUK/status/2133007278227730667</link>
-      <description>&lt;p&gt;以太坊 ETF 每日流量 - 美元&lt;br/&gt;&lt;br/&gt;VanEck ($ETHV): 0 百万&lt;/p&gt;&lt;p&gt;Ethereum ETF Daily Flow - US$&lt;br/&gt;&lt;br/&gt;VanEck ($ETHV): 0 million&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;以太坊 ETF 每日流量 - 美元&lt;br/&gt;&lt;br/&gt;VanEck ($ETHV): 0 百万&lt;/p&gt;&lt;p&gt;Ethereum ETF Daily Flow - US$&lt;br/&gt;&lt;br/&gt;VanEck ($ETHV): 0 million&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/FarsideUK/status/2133007278227730667</guid>
-      <pubDate>Wed, 16 Dec 2026 01:12:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>Solana ETF 每日流量 - 美元 VanEck (VSOL): 0 百万</title>
-      <link>https://x.com/FarsideUK/status/2133007276612989323</link>
-      <description>&lt;p&gt;Solana ETF 每日流量 - 美元&lt;br/&gt;&lt;br/&gt;VanEck (VSOL): 0 百万&lt;/p&gt;&lt;p&gt;Solana ETF Daily Flow - US$&lt;br/&gt;&lt;br/&gt;VanEck (VSOL): 0 million&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Solana ETF 每日流量 - 美元&lt;br/&gt;&lt;br/&gt;VanEck (VSOL): 0 百万&lt;/p&gt;&lt;p&gt;Solana ETF Daily Flow - US$&lt;br/&gt;&lt;br/&gt;VanEck (VSOL): 0 million&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/FarsideUK/status/2133007276612989323</guid>
-      <pubDate>Wed, 16 Dec 2026 01:12:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>比特币 ETF 每日流量 - 美元 富兰克林 ($EZBC)：0 百万</title>
-      <link>https://x.com/FarsideUK/status/2133006490281693263</link>
-      <description>&lt;p&gt;比特币 ETF 每日流量 - 美元&lt;br/&gt;&lt;br/&gt;富兰克林 ($EZBC)：0 百万&lt;/p&gt;&lt;p&gt;Bitcoin ETF Daily Flow - US$&lt;br/&gt;&lt;br/&gt;Franklin ($EZBC): 0 million&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZn2GYMWsAAF_Aa.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;比特币 ETF 每日流量 - 美元&lt;br/&gt;&lt;br/&gt;富兰克林 ($EZBC)：0 百万&lt;/p&gt;&lt;p&gt;Bitcoin ETF Daily Flow - US$&lt;br/&gt;&lt;br/&gt;Franklin ($EZBC): 0 million&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZn2GYMWsAAF_Aa.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/FarsideUK/status/2133006490281693263</guid>
-      <pubDate>Wed, 16 Dec 2026 01:09:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>以太坊 ETF 每日流量 - 美元 富兰克林 ($EZET): 0 百万</title>
-      <link>https://x.com/FarsideUK/status/2133006426192617492</link>
-      <description>&lt;p&gt;以太坊 ETF 每日流量 - 美元&lt;br/&gt;&lt;br/&gt;富兰克林 ($EZET): 0 百万&lt;/p&gt;&lt;p&gt;Ethereum ETF Daily Flow - US$&lt;br/&gt;&lt;br/&gt;Franklin ($EZET): 0 million&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;以太坊 ETF 每日流量 - 美元&lt;br/&gt;&lt;br/&gt;富兰克林 ($EZET): 0 百万&lt;/p&gt;&lt;p&gt;Ethereum ETF Daily Flow - US$&lt;br/&gt;&lt;br/&gt;Franklin ($EZET): 0 million&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/FarsideUK/status/2133006426192617492</guid>
-      <pubDate>Wed, 16 Dec 2026 01:08:56 +0000</pubDate>
     </item>
   </channel>
 </rss>
