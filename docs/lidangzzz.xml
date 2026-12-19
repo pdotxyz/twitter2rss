@@ -6,7 +6,15 @@
     <description>Posts from x.com/lidangzzz</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 19 Dec 2026 01:37:50 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 09:32:55 +0000</lastBuildDate>
+    <item>
+      <title>解答世间万物（不要用蓝牙耳机） https://x.com/i/spaces/1ZBJRWKVoVZvRB</title>
+      <link>https://x.com/lidangzzz/status/2134220424456142981</link>
+      <description>&lt;p&gt;解答世间万物（不要用蓝牙耳机） https://x.com/i/spaces/1ZBJRWKVoVZvRB&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;解答世间万物（不要用蓝牙耳机） https://x.com/i/spaces/1ZBJRWKVoVZvRB&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2134220424456142981</guid>
+      <pubDate>Sat, 19 Dec 2026 09:32:55 +0000</pubDate>
+    </item>
     <item>
       <title>牛不牛逼，说话</title>
       <link>https://x.com/lidangzzz/status/2134100864612876569</link>
@@ -48,6 +56,14 @@
       <content:encoded>&lt;p&gt;我也是操他血妈了，我几周前在设计的一个saqima（萨其马） programming language，跟anthropic中午开源的那个rattle的思路基本一致。&lt;br/&gt;&lt;br/&gt;我整个人现在处于抽风状态。&lt;br/&gt;&lt;br/&gt;https://github.com/RSI-Labs/saqima&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/lidangzzz/status/2134067947790291138</guid>
       <pubDate>Fri, 18 Dec 2026 23:27:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>RT @bunjavascript: 包子v1.5 - `buncompile` 提前将 JavaScript 和 TypeScript 编译为机器代码 - `bun li</title>
+      <link>https://x.com/bunjavascript/status/2134049880582865239</link>
+      <description>&lt;p&gt;包子v1.5&lt;br/&gt;- `buncompile` 提前将 JavaScript 和 TypeScript 编译为机器代码&lt;br/&gt;- `bun lint` 是一个非常快的 ESLint 兼容 linter&lt;br/&gt;- `bun check` 目标为 TypeScript 7.1&lt;br/&gt;- 空闲 CPU 使用率降低 71% - 91%&lt;br/&gt;- Bun.Archive 中的 .zip&lt;br/&gt;+ 还有更多&lt;br/&gt;&lt;br/&gt;https://bun.com/blog/bun-v1.5&lt;/p&gt;&lt;p&gt;Bun v1.5&lt;br/&gt;- `bun compile` compiles JavaScript &amp;amp; TypeScript to machine code ahead of time&lt;br/&gt;- `bun lint` is an incredibly fast ESLint-compatible linter&lt;br/&gt;- `bun check` targets TypeScript 7.1&lt;br/&gt;- 71% - 91% lower idle CPU usage&lt;br/&gt;- .zip in Bun.Archive&lt;br/&gt;+ so much more&lt;br/&gt;&lt;br/&gt;https://bun.com/blog/bun-v1.5&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;包子v1.5&lt;br/&gt;- `buncompile` 提前将 JavaScript 和 TypeScript 编译为机器代码&lt;br/&gt;- `bun lint` 是一个非常快的 ESLint 兼容 linter&lt;br/&gt;- `bun check` 目标为 TypeScript 7.1&lt;br/&gt;- 空闲 CPU 使用率降低 71% - 91%&lt;br/&gt;- Bun.Archive 中的 .zip&lt;br/&gt;+ 还有更多&lt;br/&gt;&lt;br/&gt;https://bun.com/blog/bun-v1.5&lt;/p&gt;&lt;p&gt;Bun v1.5&lt;br/&gt;- `bun compile` compiles JavaScript &amp;amp; TypeScript to machine code ahead of time&lt;br/&gt;- `bun lint` is an incredibly fast ESLint-compatible linter&lt;br/&gt;- `bun check` targets TypeScript 7.1&lt;br/&gt;- 71% - 91% lower idle CPU usage&lt;br/&gt;- .zip in Bun.Archive&lt;br/&gt;+ so much more&lt;br/&gt;&lt;br/&gt;https://bun.com/blog/bun-v1.5&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bunjavascript/status/2134049880582865239</guid>
+      <pubDate>Fri, 18 Dec 2026 22:15:14 +0000</pubDate>
     </item>
     <item>
       <title>你们东北家庭都这样吗，这家伙给我乐的</title>
@@ -886,24 +902,6 @@
       <content:encoded>&lt;p&gt;我们仍未知道在推特民间组织部的嘴里胡海峰同志到底是去当上海市委副书记还是去当兰州市委书记兼任甘肃省委副书记&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/lidangzzz/status/2131788271504265356</guid>
       <pubDate>Sat, 12 Dec 2026 16:28:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>LeCun实在是太软蛋了，就是个后期的汪精卫，只会无脑反对，没有任何新的建设和贡献，</title>
-      <link>https://x.com/lidangzzz/status/2131737623681241332</link>
-      <description>&lt;p&gt;LeCun实在是太软蛋了，就是个后期的汪精卫，只会无脑反对，没有任何新的建设和贡献，最终把自己赔进去了。&lt;br/&gt;&lt;br/&gt;为了反对，拉拢一切可以用的资源，不惜一切代价，去执行自己的“反对路线”，最终就是为了反对而反对，自己异化成一个“反对机器”。&lt;br/&gt;&lt;br/&gt;跟着LeCun路线的这批人，一个个也是陈公博周佛海的投机思维。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/immortal_00994/status/2131701818828972438"&gt;@immortal_00994&lt;/a&gt;&lt;/p&gt;&lt;p&gt;难道 Yann LeCun，真的要在这次路线斗争中，惨败涂地了吗？&lt;br/&gt;&lt;br/&gt;大语言模型真的要，一统天下了？&lt;br/&gt;&lt;br/&gt;看来人类完蛋的日子，确实不远了&lt;br/&gt;&lt;br/&gt;害&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;LeCun实在是太软蛋了，就是个后期的汪精卫，只会无脑反对，没有任何新的建设和贡献，最终把自己赔进去了。&lt;br/&gt;&lt;br/&gt;为了反对，拉拢一切可以用的资源，不惜一切代价，去执行自己的“反对路线”，最终就是为了反对而反对，自己异化成一个“反对机器”。&lt;br/&gt;&lt;br/&gt;跟着LeCun路线的这批人，一个个也是陈公博周佛海的投机思维。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/immortal_00994/status/2131701818828972438"&gt;@immortal_00994&lt;/a&gt;&lt;/p&gt;&lt;p&gt;难道 Yann LeCun，真的要在这次路线斗争中，惨败涂地了吗？&lt;br/&gt;&lt;br/&gt;大语言模型真的要，一统天下了？&lt;br/&gt;&lt;br/&gt;看来人类完蛋的日子，确实不远了&lt;br/&gt;&lt;br/&gt;害&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2131737623681241332</guid>
-      <pubDate>Sat, 12 Dec 2026 13:07:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>党哥这七八年一直在强调，不知道为什么大家又开始复读起来了。党哥认为真正的技术和商</title>
-      <link>https://x.com/lidangzzz/status/2131731529856438624</link>
-      <description>&lt;p&gt;党哥这七八年一直在强调，不知道为什么大家又开始复读起来了。党哥认为真正的技术和商业革命分成三个档次，&lt;br/&gt;&lt;br/&gt;第一档是开山立派的工作，彻底挖掘一个新领域，定义一个新问题，站住脚跟，&lt;br/&gt;&lt;br/&gt;第二档是效率和速度提高10~100倍的工作，能够通过激发巨大的量变引起质变，但肯定没有第一档价值高和影响巨大，&lt;br/&gt;&lt;br/&gt;第三档是提高30%以下的工作，肯定有价值，但几乎可以忽略不计，绝大多数人也根本不关心。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;党哥这七八年一直在强调，不知道为什么大家又开始复读起来了。党哥认为真正的技术和商业革命分成三个档次，&lt;br/&gt;&lt;br/&gt;第一档是开山立派的工作，彻底挖掘一个新领域，定义一个新问题，站住脚跟，&lt;br/&gt;&lt;br/&gt;第二档是效率和速度提高10~100倍的工作，能够通过激发巨大的量变引起质变，但肯定没有第一档价值高和影响巨大，&lt;br/&gt;&lt;br/&gt;第三档是提高30%以下的工作，肯定有价值，但几乎可以忽略不计，绝大多数人也根本不关心。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2131731529856438624</guid>
-      <pubDate>Sat, 12 Dec 2026 12:42:57 +0000</pubDate>
     </item>
   </channel>
 </rss>
