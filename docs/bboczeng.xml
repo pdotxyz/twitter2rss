@@ -6,7 +6,67 @@
     <description>Posts from x.com/bboczeng</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 18 Dec 2026 23:21:59 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 17:00:36 +0000</lastBuildDate>
+    <item>
+      <title>厉害了，明年4月份要去日本好好炫，大吃特吃，大买特买！</title>
+      <link>https://x.com/bboczeng/status/2134333088096481401</link>
+      <description>&lt;p&gt;厉害了，明年4月份要去日本好好炫，大吃特吃，大买特买！&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Japan_Emb_inCN/status/2134181942392168738"&gt;@Japan_Emb_inCN&lt;/a&gt;&lt;/p&gt;&lt;p&gt;自2027年4月1日起至2029年11月31日，#食品饮料的消费税 税率 将从现行的8%下调至1%。详情请浏览国税厅专题网站。&lt;br/&gt;https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/0026008-127_leaflet.pdf&lt;br/&gt;https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/zeiritsuhikisage.htm#douga&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;厉害了，明年4月份要去日本好好炫，大吃特吃，大买特买！&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Japan_Emb_inCN/status/2134181942392168738"&gt;@Japan_Emb_inCN&lt;/a&gt;&lt;/p&gt;&lt;p&gt;自2027年4月1日起至2029年11月31日，#食品饮料的消费税 税率 将从现行的8%下调至1%。详情请浏览国税厅专题网站。&lt;br/&gt;https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/0026008-127_leaflet.pdf&lt;br/&gt;https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/zeiritsuhikisage.htm#douga&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2134333088096481401</guid>
+      <pubDate>Sat, 19 Dec 2026 17:00:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude现在将直接拒绝对大语言模型的预训练帮助 RSI实现之后，中国模型的落后落差将从</title>
+      <link>https://x.com/bboczeng/status/2134332682008150152</link>
+      <description>&lt;p&gt;Claude现在将直接拒绝对大语言模型的预训练帮助&lt;br/&gt;&lt;br/&gt;RSI实现之后，中国模型的落后落差将从几个月， 迅速提高到几年以上&lt;br/&gt;&lt;br/&gt;完了，这下子真的锁死了&lt;br/&gt;&lt;br/&gt;刘慈欣果然还是高瞻远瞩。可惜三体描述的不是地球和外星人的故事&lt;br/&gt;&lt;br/&gt;而仅仅是中国&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Sam_McCandlish/status/2134118897267728668"&gt;@Sam_McCandlish&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我们正在扩大对使用 Claude 进行人工智能研究的保障措施。从我们的下一个 Opus 模型开始，我们将阻止对 LLM 预训练的研究。这些块将是可见的，并且被阻止的工作将在我们的应用程序中自动回退到早期的 Claude 模型。 API 开发人员可以选择加入该后备方案。自 Fable 5.2 以来，我们还对训练进行了更改，从而减慢了我们公开发布的模型在法学硕士研究中的改进速度。&lt;br/&gt;&lt;br/&gt;这两项措施旨在防止这些模型在该领域的性能大幅超出 Opus 5.5 的能力。&lt;br/&gt;&lt;br/&gt;我不会轻易做出这个决定，我知道它不会受欢迎。一些合法的研究将被阻止，有时不相关的工作也会被阻止。我们正在努力使这些区块随着时间的推移变得更加准确并减少误报。但人工智能发展的步伐正在加快，我认为这需要我们采取行动。&lt;br/&gt;&lt;br/&gt;特别是，模型在发现计算乘数方面的能力越来越强：允许开发人员使用相同的计算量构建更强大的模型的算法。&lt;br/&gt;&lt;br/&gt;如果计算乘数变得微不足道，那么强大的人工智能的风险就会迅速蔓延。  我不希望克劳德在没有保障措施的情况下帮助构建危险的模型，而其他人可以利用这些模型来制造生物武器或发起网络攻击。我不希望克劳德助长人类无法控制的情报爆炸，或者帮助独裁政府缩小与民主国家的差距。&lt;br/&gt;&lt;br/&gt;需要明确的是，我们并没有阻止所有人工智能研究。日常编码没有针对性，金融、推荐系统或欺诈预防等领域的非法学硕士机器学习也没有针对性。&lt;br/&gt;&lt;br/&gt;我们自己的研究模型没有这些限制。同样的风险也适用于我们，但是当我们的模型帮助我们找到计算乘数时，我们会尽力保护它，测试我们用它构建的内容，并在需要时放慢速度。当发布的模型帮助其他人找到模型时，我们无能为力。&lt;br/&gt;&lt;br/&gt;与此同时，我们正在采取措施管理我们自己的风险，将下一次主要预训练运行至少推迟六周，在我们使用下一个前沿模型进行能力工作之前测试两周的等待期，并嵌入外部评估人员来帮助评估我们的安全和保障。我们希望此类步骤得到适用于包括我们在内的每个前沿开发商的法律的支持。&lt;br/&gt;&lt;br/&gt;我希望克劳德继续变得更加有用，我也希望人工智能的发展能够跟上人工智能安全的步伐。这是我们两者兼而有之的尝试。我认为，如果每个开发人员都正面解决这些问题，加速人工智能开发的风险就会低得多。我在这里阐述了我的更多想法：https://www.anthropic.com/news/expanding-safeguards-ai-research&lt;/p&gt;&lt;p&gt;We’re expanding our safeguards on the use of Claude for AI research. Starting with our next Opus model, we’ll block research on LLM pretraining. These blocks will be visible, and blocked work will fall back to an earlier Claude model automatically in our apps. API developers can opt in to that fallback. Since Fable 5.2, we’ve also made training changes that slow how quickly our publicly released models improve at LLM research.&lt;br/&gt;&lt;br/&gt;Both measures are designed to keep these models from advancing substantially beyond the capabilities of Opus 5.5 in this area.&lt;br/&gt;&lt;br/&gt;I don’t take this decision lightly, and I know it won’t be popular. Some legitimate research will be blocked, and sometimes unrelated work, too. We’re working hard to make these blocks more accurate over time and reduce false positives. But the pace of AI development is accelerating, and I think that requires us to act.&lt;br/&gt;&lt;br/&gt;In particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute.&lt;br/&gt;&lt;br/&gt;If compute multipliers became trivial to discover, the risks of powerful AI would spread fast.  I don’t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don’t want Claude to feed an intelligence explosion that humans can’t control, or help authoritarian governments close the gap with democracies.&lt;br/&gt;&lt;br/&gt;To be clear, we aren’t blocking all AI research. Everyday coding isn’t targeted, and neither is non-LLM machine learning in areas like finance, recommendation systems, or fraud prevention.&lt;br/&gt;&lt;br/&gt;Our own research models don’t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to. When a released model helps someone else find one, we can&amp;#x27;t do any of that.&lt;br/&gt;&lt;br/&gt;In parallel, we’re taking steps to manage our own risks, delaying our next major pretraining run by at least six weeks, testing a two-week waiting period before we use our next frontier models on capabilities work, and embedding external evaluators to help assess our safety and security. We would prefer that steps like these are backed by laws that apply to every frontier developer, including us.&lt;br/&gt;&lt;br/&gt;I want Claude to keep getting more useful, and I also want AI development to move at a pace that AI safety can keep up with. This is our attempt to do both. I think the risks of accelerating AI development will be much lower if each developer tackles these concerns head-on. I’ve set out more of my thinking here: https://www.anthropic.com/news/expanding-safeguards-ai-research&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;Claude现在将直接拒绝对大语言模型的预训练帮助&lt;br/&gt;&lt;br/&gt;RSI实现之后，中国模型的落后落差将从几个月， 迅速提高到几年以上&lt;br/&gt;&lt;br/&gt;完了，这下子真的锁死了&lt;br/&gt;&lt;br/&gt;刘慈欣果然还是高瞻远瞩。可惜三体描述的不是地球和外星人的故事&lt;br/&gt;&lt;br/&gt;而仅仅是中国&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Sam_McCandlish/status/2134118897267728668"&gt;@Sam_McCandlish&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我们正在扩大对使用 Claude 进行人工智能研究的保障措施。从我们的下一个 Opus 模型开始，我们将阻止对 LLM 预训练的研究。这些块将是可见的，并且被阻止的工作将在我们的应用程序中自动回退到早期的 Claude 模型。 API 开发人员可以选择加入该后备方案。自 Fable 5.2 以来，我们还对训练进行了更改，从而减慢了我们公开发布的模型在法学硕士研究中的改进速度。&lt;br/&gt;&lt;br/&gt;这两项措施旨在防止这些模型在该领域的性能大幅超出 Opus 5.5 的能力。&lt;br/&gt;&lt;br/&gt;我不会轻易做出这个决定，我知道它不会受欢迎。一些合法的研究将被阻止，有时不相关的工作也会被阻止。我们正在努力使这些区块随着时间的推移变得更加准确并减少误报。但人工智能发展的步伐正在加快，我认为这需要我们采取行动。&lt;br/&gt;&lt;br/&gt;特别是，模型在发现计算乘数方面的能力越来越强：允许开发人员使用相同的计算量构建更强大的模型的算法。&lt;br/&gt;&lt;br/&gt;如果计算乘数变得微不足道，那么强大的人工智能的风险就会迅速蔓延。  我不希望克劳德在没有保障措施的情况下帮助构建危险的模型，而其他人可以利用这些模型来制造生物武器或发起网络攻击。我不希望克劳德助长人类无法控制的情报爆炸，或者帮助独裁政府缩小与民主国家的差距。&lt;br/&gt;&lt;br/&gt;需要明确的是，我们并没有阻止所有人工智能研究。日常编码没有针对性，金融、推荐系统或欺诈预防等领域的非法学硕士机器学习也没有针对性。&lt;br/&gt;&lt;br/&gt;我们自己的研究模型没有这些限制。同样的风险也适用于我们，但是当我们的模型帮助我们找到计算乘数时，我们会尽力保护它，测试我们用它构建的内容，并在需要时放慢速度。当发布的模型帮助其他人找到模型时，我们无能为力。&lt;br/&gt;&lt;br/&gt;与此同时，我们正在采取措施管理我们自己的风险，将下一次主要预训练运行至少推迟六周，在我们使用下一个前沿模型进行能力工作之前测试两周的等待期，并嵌入外部评估人员来帮助评估我们的安全和保障。我们希望此类步骤得到适用于包括我们在内的每个前沿开发商的法律的支持。&lt;br/&gt;&lt;br/&gt;我希望克劳德继续变得更加有用，我也希望人工智能的发展能够跟上人工智能安全的步伐。这是我们两者兼而有之的尝试。我认为，如果每个开发人员都正面解决这些问题，加速人工智能开发的风险就会低得多。我在这里阐述了我的更多想法：https://www.anthropic.com/news/expanding-safeguards-ai-research&lt;/p&gt;&lt;p&gt;We’re expanding our safeguards on the use of Claude for AI research. Starting with our next Opus model, we’ll block research on LLM pretraining. These blocks will be visible, and blocked work will fall back to an earlier Claude model automatically in our apps. API developers can opt in to that fallback. Since Fable 5.2, we’ve also made training changes that slow how quickly our publicly released models improve at LLM research.&lt;br/&gt;&lt;br/&gt;Both measures are designed to keep these models from advancing substantially beyond the capabilities of Opus 5.5 in this area.&lt;br/&gt;&lt;br/&gt;I don’t take this decision lightly, and I know it won’t be popular. Some legitimate research will be blocked, and sometimes unrelated work, too. We’re working hard to make these blocks more accurate over time and reduce false positives. But the pace of AI development is accelerating, and I think that requires us to act.&lt;br/&gt;&lt;br/&gt;In particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute.&lt;br/&gt;&lt;br/&gt;If compute multipliers became trivial to discover, the risks of powerful AI would spread fast.  I don’t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don’t want Claude to feed an intelligence explosion that humans can’t control, or help authoritarian governments close the gap with democracies.&lt;br/&gt;&lt;br/&gt;To be clear, we aren’t blocking all AI research. Everyday coding isn’t targeted, and neither is non-LLM machine learning in areas like finance, recommendation systems, or fraud prevention.&lt;br/&gt;&lt;br/&gt;Our own research models don’t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to. When a released model helps someone else find one, we can&amp;#x27;t do any of that.&lt;br/&gt;&lt;br/&gt;In parallel, we’re taking steps to manage our own risks, delaying our next major pretraining run by at least six weeks, testing a two-week waiting period before we use our next frontier models on capabilities work, and embedding external evaluators to help assess our safety and security. We would prefer that steps like these are backed by laws that apply to every frontier developer, including us.&lt;br/&gt;&lt;br/&gt;I want Claude to keep getting more useful, and I also want AI development to move at a pace that AI safety can keep up with. This is our attempt to do both. I think the risks of accelerating AI development will be much lower if each developer tackles these concerns head-on. I’ve set out more of my thinking here: https://www.anthropic.com/news/expanding-safeguards-ai-research&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2134332682008150152</guid>
+      <pubDate>Sat, 19 Dec 2026 16:59:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>熊市并没有结束，比特币方面我也看3万5，这是长期回归线的位置 现在只是反弹 下面是我</title>
+      <link>https://x.com/bboczeng/status/2134331791209312384</link>
+      <description>&lt;p&gt;熊市并没有结束，比特币方面我也看3万5，这是长期回归线的位置&lt;br/&gt;&lt;br/&gt;现在只是反弹&lt;br/&gt;&lt;br/&gt;下面是我2个星期前画的图：&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ6rdDCaAAA11Hq.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/zengying1107/status/2134164596277821727"&gt;@zengying1107&lt;/a&gt;&lt;/p&gt;&lt;p&gt;曾经预测比特币从8.7万美金掉入5万美金的加密货币博主 Raphael Crypto ，刚刚又发表了一个值得关注的观点：比特币本轮熊市的底部，可能出现在3万至3.5万美元之间，而下一轮牛市的乐观目标，是2030年达到28.5万美元。&lt;br/&gt;&lt;br/&gt;他认为，量子计算只是此次比特币暴跌的导火索，真正的问题在于，上一轮牛市中推动比特币上涨的主力买家，正在逐渐成为卖家。&lt;br/&gt;&lt;br/&gt;美国比特币现货ETF短期内遭遇数十亿美元的资金流出；特朗普旗下传媒公司被要求追加2500万美元的保证金；Michael Saylor旗下的Strategy虽然仍持有超过85万枚比特币，但账面浮亏已达约260亿美元，今年前三季度也曾出售6947枚比特币。与此同时，美联储仍在加息，市场流动性持续承压。&lt;br/&gt;&lt;br/&gt;那么，下一轮能够承接如此庞大抛压的买家，究竟是谁？&lt;br/&gt;&lt;br/&gt;Raphael根据过去三轮比特币熊市的最大回撤进行推算：&lt;br/&gt;2015年：87% &lt;br/&gt;2018年：84% &lt;br/&gt;2022年：78%&lt;br/&gt;&lt;br/&gt;如果熊市回撤幅度逐渐收窄的趋势延续，本轮最大回撤可能在72%至76%之间。以12.6万美元的历史最高点计算，底部大约在3万至3.5万美元。&lt;br/&gt;&lt;br/&gt;他目前不打算入场，短期关注3.8万美元，计划在3万至3.5万美元区间建仓。&lt;br/&gt;&lt;br/&gt;我个人认为，相比具体的价格预测，更值得关注的是比特币供需结构正在发生的变化。机构化曾经是比特币最大的利好，如今却也可能成为放大其下跌风险的因素。&lt;br/&gt;仅分享一种市场分析视角，不构成投资建议。&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;熊市并没有结束，比特币方面我也看3万5，这是长期回归线的位置&lt;br/&gt;&lt;br/&gt;现在只是反弹&lt;br/&gt;&lt;br/&gt;下面是我2个星期前画的图：&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ6rdDCaAAA11Hq.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/zengying1107/status/2134164596277821727"&gt;@zengying1107&lt;/a&gt;&lt;/p&gt;&lt;p&gt;曾经预测比特币从8.7万美金掉入5万美金的加密货币博主 Raphael Crypto ，刚刚又发表了一个值得关注的观点：比特币本轮熊市的底部，可能出现在3万至3.5万美元之间，而下一轮牛市的乐观目标，是2030年达到28.5万美元。&lt;br/&gt;&lt;br/&gt;他认为，量子计算只是此次比特币暴跌的导火索，真正的问题在于，上一轮牛市中推动比特币上涨的主力买家，正在逐渐成为卖家。&lt;br/&gt;&lt;br/&gt;美国比特币现货ETF短期内遭遇数十亿美元的资金流出；特朗普旗下传媒公司被要求追加2500万美元的保证金；Michael Saylor旗下的Strategy虽然仍持有超过85万枚比特币，但账面浮亏已达约260亿美元，今年前三季度也曾出售6947枚比特币。与此同时，美联储仍在加息，市场流动性持续承压。&lt;br/&gt;&lt;br/&gt;那么，下一轮能够承接如此庞大抛压的买家，究竟是谁？&lt;br/&gt;&lt;br/&gt;Raphael根据过去三轮比特币熊市的最大回撤进行推算：&lt;br/&gt;2015年：87% &lt;br/&gt;2018年：84% &lt;br/&gt;2022年：78%&lt;br/&gt;&lt;br/&gt;如果熊市回撤幅度逐渐收窄的趋势延续，本轮最大回撤可能在72%至76%之间。以12.6万美元的历史最高点计算，底部大约在3万至3.5万美元。&lt;br/&gt;&lt;br/&gt;他目前不打算入场，短期关注3.8万美元，计划在3万至3.5万美元区间建仓。&lt;br/&gt;&lt;br/&gt;我个人认为，相比具体的价格预测，更值得关注的是比特币供需结构正在发生的变化。机构化曾经是比特币最大的利好，如今却也可能成为放大其下跌风险的因素。&lt;br/&gt;仅分享一种市场分析视角，不构成投资建议。&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2134331791209312384</guid>
+      <pubDate>Sat, 19 Dec 2026 16:55:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>按照这篇文章的说法，27年AI估计要创造10倍以上的价值，那你现在直接去买Anthropic就</title>
+      <link>https://x.com/bboczeng/status/2134331406600015986</link>
+      <description>&lt;p&gt;按照这篇文章的说法，27年AI估计要创造10倍以上的价值，那你现在直接去买Anthropic就好，还能翻10倍&lt;br/&gt;&lt;br/&gt;不过我为什么不买呢&lt;br/&gt;&lt;br/&gt;因为存储就是很好的前车之鉴&lt;br/&gt;&lt;br/&gt;牛市可不是你赚钱的地方，牛市其实是散户绞肉机&lt;br/&gt;&lt;br/&gt;纵观历史，每年赚钱的股票都不一样&lt;br/&gt;&lt;br/&gt;那么每年炒股的人，又有几个有善终呢？&lt;br/&gt;&lt;br/&gt;大家都想玩一把，改变命运之后再也不碰，&lt;br/&gt;&lt;br/&gt;结果却是玩一把，彻底失去了上桌机会&lt;br/&gt;&lt;br/&gt;好不容易说服自己All in，最后套在山顶的才是绝大多数&lt;br/&gt;&lt;br/&gt;因为机构在跑路之前，绝对不会告诉你——今年七月&lt;br/&gt;&lt;br/&gt;机构就算告诉你了，你也不会信——今年10月&lt;br/&gt;&lt;br/&gt;等到你最喜欢的KOL投降，你基本也亏完了——今年12月&lt;br/&gt;&lt;br/&gt;这就是人性，也是绝大多数人注定出局的根本原因&lt;br/&gt;&lt;br/&gt;be，nbis，nok，cbrs，aehr等等，都是很好的例子&lt;br/&gt;&lt;br/&gt;之前的例子包括asts，rklb太空股，量子股，以及2021年的中概股和小盘股，&lt;br/&gt;&lt;br/&gt;我们都应该把它写进自己的记事本中，这辈子好好的记住&lt;br/&gt;&lt;br/&gt;“炒股炒股”，炒股这个游戏之所以存在，是因为他通过“快速回报”的诱饵，把财富从没有脑子的散户手中，在一次与一次的牛熊转换中，转移到大盘&lt;br/&gt;&lt;br/&gt;这是一场仅次于纳税的合法抢劫，而人性的错误永远无法抵抗&lt;br/&gt;&lt;br/&gt;和你的所谓经验，财富，水平都无关。这点，你去问问Herman下半年为什么没跑就知道&lt;br/&gt;&lt;br/&gt;想明白这个道理，我就再也不会碰个股&lt;br/&gt;&lt;br/&gt;谢谢大家&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/eladgil/status/2133665154470683001"&gt;@eladgil&lt;/a&gt;&lt;/p&gt;&lt;p&gt;人工智能领域正在发生如此多的事情。一些随机的思考，很多可能是错误的https://x.com/i/article/2133660391771426816&lt;/p&gt;&lt;p&gt;So much is happening in AI. Some random musings, many probably wrong https://x.com/i/article/2133660391771426816&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;按照这篇文章的说法，27年AI估计要创造10倍以上的价值，那你现在直接去买Anthropic就好，还能翻10倍&lt;br/&gt;&lt;br/&gt;不过我为什么不买呢&lt;br/&gt;&lt;br/&gt;因为存储就是很好的前车之鉴&lt;br/&gt;&lt;br/&gt;牛市可不是你赚钱的地方，牛市其实是散户绞肉机&lt;br/&gt;&lt;br/&gt;纵观历史，每年赚钱的股票都不一样&lt;br/&gt;&lt;br/&gt;那么每年炒股的人，又有几个有善终呢？&lt;br/&gt;&lt;br/&gt;大家都想玩一把，改变命运之后再也不碰，&lt;br/&gt;&lt;br/&gt;结果却是玩一把，彻底失去了上桌机会&lt;br/&gt;&lt;br/&gt;好不容易说服自己All in，最后套在山顶的才是绝大多数&lt;br/&gt;&lt;br/&gt;因为机构在跑路之前，绝对不会告诉你——今年七月&lt;br/&gt;&lt;br/&gt;机构就算告诉你了，你也不会信——今年10月&lt;br/&gt;&lt;br/&gt;等到你最喜欢的KOL投降，你基本也亏完了——今年12月&lt;br/&gt;&lt;br/&gt;这就是人性，也是绝大多数人注定出局的根本原因&lt;br/&gt;&lt;br/&gt;be，nbis，nok，cbrs，aehr等等，都是很好的例子&lt;br/&gt;&lt;br/&gt;之前的例子包括asts，rklb太空股，量子股，以及2021年的中概股和小盘股，&lt;br/&gt;&lt;br/&gt;我们都应该把它写进自己的记事本中，这辈子好好的记住&lt;br/&gt;&lt;br/&gt;“炒股炒股”，炒股这个游戏之所以存在，是因为他通过“快速回报”的诱饵，把财富从没有脑子的散户手中，在一次与一次的牛熊转换中，转移到大盘&lt;br/&gt;&lt;br/&gt;这是一场仅次于纳税的合法抢劫，而人性的错误永远无法抵抗&lt;br/&gt;&lt;br/&gt;和你的所谓经验，财富，水平都无关。这点，你去问问Herman下半年为什么没跑就知道&lt;br/&gt;&lt;br/&gt;想明白这个道理，我就再也不会碰个股&lt;br/&gt;&lt;br/&gt;谢谢大家&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/eladgil/status/2133665154470683001"&gt;@eladgil&lt;/a&gt;&lt;/p&gt;&lt;p&gt;人工智能领域正在发生如此多的事情。一些随机的思考，很多可能是错误的https://x.com/i/article/2133660391771426816&lt;/p&gt;&lt;p&gt;So much is happening in AI. Some random musings, many probably wrong https://x.com/i/article/2133660391771426816&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2134331406600015986</guid>
+      <pubDate>Sat, 19 Dec 2026 16:53:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>RSI，AGI已经实现了 我现在已经彻底躺平，直接变成AI的奴隶</title>
+      <link>https://x.com/bboczeng/status/2134327745241043279</link>
+      <description>&lt;p&gt;RSI，AGI已经实现了&lt;br/&gt;&lt;br/&gt;我现在已经彻底躺平，直接变成AI的奴隶&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/leo114119/status/2134121559271014480"&gt;@leo114119&lt;/a&gt;&lt;/p&gt;&lt;p&gt;突发！Dario 亲口承认，Claude 模型将在 14 天内完全自主地构建出下一代 Claude 模型，无需人工干预。&lt;br/&gt;&lt;br/&gt;14 天迭代一次的大模型，想想确实有点可怕。。。。。。但历史的脚步谁都无法阻挡。。。。&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2134108300929282048/img/6gEHhiz7zEBSggA7.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;RSI，AGI已经实现了&lt;br/&gt;&lt;br/&gt;我现在已经彻底躺平，直接变成AI的奴隶&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/leo114119/status/2134121559271014480"&gt;@leo114119&lt;/a&gt;&lt;/p&gt;&lt;p&gt;突发！Dario 亲口承认，Claude 模型将在 14 天内完全自主地构建出下一代 Claude 模型，无需人工干预。&lt;br/&gt;&lt;br/&gt;14 天迭代一次的大模型，想想确实有点可怕。。。。。。但历史的脚步谁都无法阻挡。。。。&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2134108300929282048/img/6gEHhiz7zEBSggA7.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2134327745241043279</guid>
+      <pubDate>Sat, 19 Dec 2026 16:39:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>如果不破产，也不需要翻身</title>
+      <link>https://x.com/bboczeng/status/2134326825996398853</link>
+      <description>&lt;p&gt;如果不破产，也不需要翻身&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;如果不破产，也不需要翻身&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2134326825996398853</guid>
+      <pubDate>Sat, 19 Dec 2026 16:35:43 +0000</pubDate>
+    </item>
     <item>
       <title>你这个思路就是错的 人为什么要翻身？ 人只是一个多细胞动物 这个宇宙也只是一个大型</title>
       <link>https://x.com/bboczeng/status/2134066675897209128</link>
@@ -870,62 +930,6 @@
       <content:encoded>&lt;p&gt;我发现一个bug，如果我在之前的CHPY上再加点仓，现在每个星期能领到$1000的分红&lt;br/&gt;&lt;br/&gt;基本生活是绝对够了&lt;br/&gt;&lt;br/&gt;我应该这样做吗&lt;br/&gt;&lt;br/&gt;对于那些认为美股已经见底，AI马上要“涨到你妈都不认识”的人来说&lt;br/&gt;&lt;br/&gt;你们为什么没有或者不建议这么做？&lt;br/&gt;&lt;br/&gt;难道，其实连你们自己都不相信已经见底了吗？&lt;br/&gt;&lt;br/&gt;请在评论区告诉我不买入CHPY的理由，&lt;br/&gt;&lt;br/&gt;谢谢！&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/bboczeng/status/2133619170998894983</guid>
       <pubDate>Thu, 17 Dec 2026 17:43:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>希望参议院议员们做个人，让我们全世界人民一起看一看，特朗普到底上了多少女人，哦不</title>
-      <link>https://x.com/bboczeng/status/2133609103205564484</link>
-      <description>&lt;p&gt;希望参议院议员们做个人，让我们全世界人民一起看一看，特朗普到底上了多少女人，哦不，小女孩！&lt;br/&gt;&lt;br/&gt;共和党最大的大统领竟然是这样的道德，共和党的支持者情何以堪？&lt;br/&gt;&lt;br/&gt;谢谢&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/__Inty__/status/2133595438187978838"&gt;@__Inty__&lt;/a&gt;&lt;/p&gt;&lt;p&gt;美国众议院已投票推翻总统川普对爱泼斯坦文件公开法案的否决。法案要求释放更多相关文件，下一步交由参议院表决。&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;希望参议院议员们做个人，让我们全世界人民一起看一看，特朗普到底上了多少女人，哦不，小女孩！&lt;br/&gt;&lt;br/&gt;共和党最大的大统领竟然是这样的道德，共和党的支持者情何以堪？&lt;br/&gt;&lt;br/&gt;谢谢&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/__Inty__/status/2133595438187978838"&gt;@__Inty__&lt;/a&gt;&lt;/p&gt;&lt;p&gt;美国众议院已投票推翻总统川普对爱泼斯坦文件公开法案的否决。法案要求释放更多相关文件，下一步交由参议院表决。&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2133609103205564484</guid>
-      <pubDate>Thu, 17 Dec 2026 17:03:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>这位是真的看明白了，恭喜 对啊，如果想赚钱，为什么不去追今天涨得最多的个股呢？ 那</title>
-      <link>https://x.com/bboczeng/status/2133608305901838410</link>
-      <description>&lt;p&gt;这位是真的看明白了，恭喜&lt;br/&gt;&lt;br/&gt;对啊，如果想赚钱，为什么不去追今天涨得最多的个股呢？&lt;br/&gt;&lt;br/&gt;那你就去追嘛，追追看，试试看&lt;br/&gt;&lt;br/&gt;这个答案是如此的简单，就作为课后习题给大家思考吧&lt;br/&gt;&lt;br/&gt;对评论区套牢盘们说一句真心话：&lt;br/&gt;&lt;br/&gt;面对今天这样的逼空和暴力反弹的行情，&lt;br/&gt;&lt;br/&gt;可以跑一点了，至少也算是高位止损吧&lt;br/&gt;&lt;br/&gt;10月份很多人问我，11月底很多人问我，今天估计也会有很多人怀疑，“转牛”了吗？&lt;br/&gt;&lt;br/&gt;只要不到新高，都不是牛市，这是基本常识&lt;br/&gt;&lt;br/&gt;没啥好说的&lt;br/&gt;&lt;br/&gt;谢谢&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZwZIwUboAAmiHk.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;这位是真的看明白了，恭喜&lt;br/&gt;&lt;br/&gt;对啊，如果想赚钱，为什么不去追今天涨得最多的个股呢？&lt;br/&gt;&lt;br/&gt;那你就去追嘛，追追看，试试看&lt;br/&gt;&lt;br/&gt;这个答案是如此的简单，就作为课后习题给大家思考吧&lt;br/&gt;&lt;br/&gt;对评论区套牢盘们说一句真心话：&lt;br/&gt;&lt;br/&gt;面对今天这样的逼空和暴力反弹的行情，&lt;br/&gt;&lt;br/&gt;可以跑一点了，至少也算是高位止损吧&lt;br/&gt;&lt;br/&gt;10月份很多人问我，11月底很多人问我，今天估计也会有很多人怀疑，“转牛”了吗？&lt;br/&gt;&lt;br/&gt;只要不到新高，都不是牛市，这是基本常识&lt;br/&gt;&lt;br/&gt;没啥好说的&lt;br/&gt;&lt;br/&gt;谢谢&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZwZIwUboAAmiHk.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2133608305901838410</guid>
-      <pubDate>Thu, 17 Dec 2026 17:00:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>我发现一个bug，如果我在之前的CHPY上再加点仓，现在每个星期能领到$1000的分红 基本</title>
-      <link>https://x.com/bboczeng/status/2133607276619681796</link>
-      <description>&lt;p&gt;我发现一个bug，如果我在之前的CHPY上再加点仓，现在每个星期能领到$1000的分红&lt;br/&gt;&lt;br/&gt;基本生活是绝对够了&lt;br/&gt;&lt;br/&gt;我应该这样做吗&lt;br/&gt;&lt;br/&gt;对于那些认为美股已经见底的人来说，AI马上要涨到你妈都不认识的人来说&lt;br/&gt;&lt;br/&gt;你们为什么没有这么做？&lt;br/&gt;&lt;br/&gt;难道其实连你们自己都不相信见底了吗？&lt;br/&gt;&lt;br/&gt;请告诉我你们的理由，谢谢！&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;我发现一个bug，如果我在之前的CHPY上再加点仓，现在每个星期能领到$1000的分红&lt;br/&gt;&lt;br/&gt;基本生活是绝对够了&lt;br/&gt;&lt;br/&gt;我应该这样做吗&lt;br/&gt;&lt;br/&gt;对于那些认为美股已经见底的人来说，AI马上要涨到你妈都不认识的人来说&lt;br/&gt;&lt;br/&gt;你们为什么没有这么做？&lt;br/&gt;&lt;br/&gt;难道其实连你们自己都不相信见底了吗？&lt;br/&gt;&lt;br/&gt;请告诉我你们的理由，谢谢！&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2133607276619681796</guid>
-      <pubDate>Thu, 17 Dec 2026 16:56:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>RT @bboczeng: 我从不虚与委蛇，真话假说，我不是太监。。 错了欢迎打脸，我反正没有套牢盘，我现在</title>
-      <link>https://x.com/bboczeng/status/2133605780746338617</link>
-      <description>&lt;p&gt;我从不虚与委蛇，真话假说，我不是太监。。&lt;br/&gt;&lt;br/&gt;错了欢迎打脸，我反正没有套牢盘，我现在也没有个股&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;我从不虚与委蛇，真话假说，我不是太监。。&lt;br/&gt;&lt;br/&gt;错了欢迎打脸，我反正没有套牢盘，我现在也没有个股&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2133605780746338617</guid>
-      <pubDate>Thu, 17 Dec 2026 16:50:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>我觉得其实可以弹劾了。 即便是梁杰才的死都被共和党人拿来做政治文章，企图颠覆民主</title>
-      <link>https://x.com/bboczeng/status/2133605575258972532</link>
-      <description>&lt;p&gt;我觉得其实可以弹劾了。&lt;br/&gt;&lt;br/&gt;即便是梁杰才的死都被共和党人拿来做政治文章，企图颠覆民主党的选举优势&lt;br/&gt;&lt;br/&gt;这群人真的没有良心&lt;br/&gt;&lt;br/&gt;我希望美国未来10000年没有共和党&lt;br/&gt;&lt;br/&gt;谢谢🙏&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Iiizysw/status/2133602992402440355"&gt;@Iiizysw&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@bboczeng 有两个版本 一 不会弹劾他 让他继续。第二 把万斯拖下水 让众议长上。 第一种可能信更大&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;我觉得其实可以弹劾了。&lt;br/&gt;&lt;br/&gt;即便是梁杰才的死都被共和党人拿来做政治文章，企图颠覆民主党的选举优势&lt;br/&gt;&lt;br/&gt;这群人真的没有良心&lt;br/&gt;&lt;br/&gt;我希望美国未来10000年没有共和党&lt;br/&gt;&lt;br/&gt;谢谢🙏&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Iiizysw/status/2133602992402440355"&gt;@Iiizysw&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@bboczeng 有两个版本 一 不会弹劾他 让他继续。第二 把万斯拖下水 让众议长上。 第一种可能信更大&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2133605575258972532</guid>
-      <pubDate>Thu, 17 Dec 2026 16:49:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>Helen，就是那个扬言要起诉王志安，驱逐二大爷，方舟子，并找梁杰才家人起诉我的精神</title>
-      <link>https://x.com/bboczeng/status/2133605171490075095</link>
-      <description>&lt;p&gt;Helen，就是那个扬言要起诉王志安，驱逐二大爷，方舟子，并找梁杰才家人起诉我的精神病？&lt;br/&gt;&lt;br/&gt;她大脑是不是有些毛病，怎么感觉她的行为自恋到好像是是什么部位糜烂了，简直臭不可闻&lt;br/&gt;&lt;br/&gt;要不要派人去帮他治疗一下？&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/lw_sde7068/status/2133566180703310247"&gt;@lw_sde7068&lt;/a&gt;&lt;/p&gt;&lt;p&gt;川粉这洗的让人以为Thomas Massie是民主党的&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZvzHccaMAAwtpC.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;Helen，就是那个扬言要起诉王志安，驱逐二大爷，方舟子，并找梁杰才家人起诉我的精神病？&lt;br/&gt;&lt;br/&gt;她大脑是不是有些毛病，怎么感觉她的行为自恋到好像是是什么部位糜烂了，简直臭不可闻&lt;br/&gt;&lt;br/&gt;要不要派人去帮他治疗一下？&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/lw_sde7068/status/2133566180703310247"&gt;@lw_sde7068&lt;/a&gt;&lt;/p&gt;&lt;p&gt;川粉这洗的让人以为Thomas Massie是民主党的&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZvzHccaMAAwtpC.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2133605171490075095</guid>
-      <pubDate>Thu, 17 Dec 2026 16:48:08 +0000</pubDate>
     </item>
   </channel>
 </rss>

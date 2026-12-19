@@ -6,7 +6,15 @@
     <description>Posts from x.com/gwvpsceping</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 19 Dec 2026 12:33:34 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 16:58:03 +0000</lastBuildDate>
+    <item>
+      <title>https://x.com/i/article/2134331330767069184</title>
+      <link>https://x.com/gwvpsceping/status/2134332443947909624</link>
+      <description>&lt;p&gt;https://x.com/i/article/2134331330767069184&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;https://x.com/i/article/2134331330767069184&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2134332443947909624</guid>
+      <pubDate>Sat, 19 Dec 2026 16:58:03 +0000</pubDate>
+    </item>
     <item>
       <title>🔥 DediRock Intel i9-14900K VPS年付仅$24.88起！ 全新 The i9 Dream™ VPS 系列，采</title>
       <link>https://x.com/gwvpsceping/status/2134265887213670836</link>
@@ -966,16 +974,6 @@
       <content:encoded>&lt;p&gt;韩国原生家宽 VPS 整体价格偏高，按站内近期在售、低价优先筛出 2 个主力选项：&lt;br/&gt;&lt;br/&gt;1. 丽萨主机（LisaHost）韩国双 ISP 家宽静态住宅原生 IP（年付均价最低）&lt;br/&gt;- 价格：原价 ¥699/年，循环 9 折码 TS-CBP205DQJE 后 ¥629.10/年（折合约 ¥52.43/月，续费同价）&lt;br/&gt;- 配置：1核 / 1GB / 10GB NVMe / 50Mbps / 1000GB 月流量&lt;br/&gt;- 为什么推：近期站内韩国双 ISP 原生家宽里折算月均最低，50Mbps 带宽也更宽裕；12 月中旬 X 动态仍在推同批年付特价。&lt;br/&gt;- 注意点：需年付起步，侧重双 ISP 住宅 IP 属性（非大陆精品直连线路）；下单前看清库存与退款规则（普通套餐 48 小时可退，部分特殊住宅 IP 产品仅退余额）。&lt;br/&gt;- 站内文章：https://www.gwvpsceping.com/20770.html&lt;br/&gt;&lt;br/&gt;2. NCCK 韩国原生住宅 IP VPS（Starter / Standard）（月付门槛最低）&lt;br/&gt;- 价格：Starter $9.9/月（1核/1GB/20GB SSD/10Mbps 不限流量）；Standard $14.9/月（2核/2GB/40GB SSD/20Mbps 不限流量）&lt;br/&gt;- 为什么推：12-13 站内新发，韩国首尔 SEJONG（世宗电信）原生家宽 IP，独享带宽且不限流量，适合不想一次年付、先月付试水或轻量常驻的场景。&lt;br/&gt;- 注意点：低价两档带宽偏小（10–20Mbps），且不含 CN2 优化 IP（带额外 CN2 IP 的 Pro 档要 $49.9/月起），国内直连延迟与速度以实测为准。&lt;br/&gt;- 站内文章：https://www.gwvpsceping.com/21094.html&lt;br/&gt;&lt;br/&gt;维度速比&lt;br/&gt;- 月均成本：丽萨年付（约 ¥52.4/月）＜ NCCK Starter（$9.9/月）&lt;br/&gt;- 试水门槛：NCCK 支持月付更灵活；丽萨需年付&lt;br/&gt;- 带宽与流量：丽萨 50Mbps / 1TB 流量更适合突发跑量；NCCK 10–20Mbps 独享不限流量适合细水长流&lt;br/&gt;&lt;br/&gt;补充：如果只需要纯韩国静态住宅 IP、不需要独立 VPS，站内 11-08 提到过 IPDEEP 静态特价 IP 标价 $1.5/月起（非 VPS，且为双十一活动帖，实时价格以官网为准）：https://www.gwvpsceping.com/20614.html&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/gwvpsceping/status/2133952237152194862</guid>
       <pubDate>Fri, 18 Dec 2026 15:47:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>有个喵群友想要个“韩国原生家宽，低价优先”VPS</title>
-      <link>https://x.com/gwvpsceping/status/2133952170726998060</link>
-      <description>&lt;p&gt;有个喵群友想要个“韩国原生家宽，低价优先”VPS&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ1SLzXbsAAwqth.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;有个喵群友想要个“韩国原生家宽，低价优先”VPS&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ1SLzXbsAAwqth.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2133952170726998060</guid>
-      <pubDate>Fri, 18 Dec 2026 15:46:59 +0000</pubDate>
     </item>
   </channel>
 </rss>
