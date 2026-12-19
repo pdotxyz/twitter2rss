@@ -6,7 +6,17 @@
     <description>Posts from x.com/turingou</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 19 Dec 2026 00:25:10 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 01:35:24 +0000</lastBuildDate>
+    <item>
+      <title>wtf… 那岂不是可以直接用 Grok bot 来跑构建？？</title>
+      <link>https://x.com/turingou/status/2134100250591912423</link>
+      <description>&lt;p&gt;wtf… 那岂不是可以直接用 Grok bot 来跑构建？？&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/build/status/2133990381687918854"&gt;@build&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我们给了 Grok Build 一台 Mac。&lt;br/&gt;&lt;br/&gt;云代理现在可以在每个操作系统上并行运行。他们可以在 Xcode 中构建 iOS 应用程序，在模拟器中测试它们，并为您的 PR 录制演示。&lt;/p&gt;&lt;p&gt;We gave Grok Build a Mac.&lt;br/&gt;&lt;br/&gt;Cloud Agents can now run in parallel across every OS. They can build iOS apps in Xcode, test them in the Simulator, and record demos for your PRs.&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2133987275319255040/img/UnpLwHVrXLEW6vPa.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;wtf… 那岂不是可以直接用 Grok bot 来跑构建？？&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/build/status/2133990381687918854"&gt;@build&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我们给了 Grok Build 一台 Mac。&lt;br/&gt;&lt;br/&gt;云代理现在可以在每个操作系统上并行运行。他们可以在 Xcode 中构建 iOS 应用程序，在模拟器中测试它们，并为您的 PR 录制演示。&lt;/p&gt;&lt;p&gt;We gave Grok Build a Mac.&lt;br/&gt;&lt;br/&gt;Cloud Agents can now run in parallel across every OS. They can build iOS apps in Xcode, test them in the Simulator, and record demos for your PRs.&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2133987275319255040/img/UnpLwHVrXLEW6vPa.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/turingou/status/2134100250591912423</guid>
+      <pubDate>Sat, 19 Dec 2026 01:35:24 +0000</pubDate>
+    </item>
     <item>
       <title>北国之冬❄️</title>
       <link>https://x.com/turingou/status/2134082579318157813</link>
