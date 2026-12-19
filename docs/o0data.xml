@@ -6,7 +6,15 @@
     <description>Posts from x.com/o0data</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 19 Dec 2026 10:43:37 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 15:26:44 +0000</lastBuildDate>
+    <item>
+      <title>兑换+6 https://t.me/ooapps/12890</title>
+      <link>https://x.com/o0data/status/2134309466397098280</link>
+      <description>&lt;p&gt;兑换+6&lt;br/&gt;https://t.me/ooapps/12890&lt;/p&gt;&lt;p&gt;Redeem +6&lt;br/&gt;https://t.me/ooapps/12890&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;兑换+6&lt;br/&gt;https://t.me/ooapps/12890&lt;/p&gt;&lt;p&gt;Redeem +6&lt;br/&gt;https://t.me/ooapps/12890&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/o0data/status/2134309466397098280</guid>
+      <pubDate>Sat, 19 Dec 2026 15:26:44 +0000</pubDate>
+    </item>
     <item>
       <title>ThinkSync - Less to remember 每周任务规划器 #IAP #内购限免 https://apps.apple.co</title>
       <link>https://x.com/o0data/status/2134238214848450814</link>
@@ -980,16 +988,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZps6rYXcAAaveV.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/o0data/status/2133137133346951247</guid>
       <pubDate>Wed, 16 Dec 2026 09:48:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>Pafta - Multi-Pane File Manager 多窗格文件管理器 [macOS] #IAP #内购限免 https://</title>
-      <link>https://x.com/o0data/status/2133116109666566481</link>
-      <description>&lt;p&gt;Pafta - Multi-Pane File Manager&lt;br/&gt;多窗格文件管理器 [macOS]&lt;br/&gt;&lt;br/&gt;#IAP #内购限免&lt;br/&gt;&lt;br/&gt;https://apps.apple.com/app/id6831796808&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZpZy-NWIAAw8tq.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Pafta - Multi-Pane File Manager&lt;br/&gt;多窗格文件管理器 [macOS]&lt;br/&gt;&lt;br/&gt;#IAP #内购限免&lt;br/&gt;&lt;br/&gt;https://apps.apple.com/app/id6831796808&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZpZy-NWIAAw8tq.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/o0data/status/2133116109666566481</guid>
-      <pubDate>Wed, 16 Dec 2026 08:24:46 +0000</pubDate>
     </item>
   </channel>
 </rss>

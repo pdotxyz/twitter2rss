@@ -6,7 +6,17 @@
     <description>Posts from x.com/ProfTomYeh</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 18 Dec 2026 15:15:31 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 15:15:11 +0000</lastBuildDate>
+    <item>
+      <title>看看 @MistralAI 的 Mistral 5 Nano 内部：一个内存、一个选择器和三个流，所有 40 层</title>
+      <link>https://x.com/ProfTomYeh/status/2134306556149744012</link>
+      <description>&lt;p&gt;看看 @MistralAI 的 Mistral 5 Nano 内部：一个内存、一个选择器和三个流，所有 40 层逐个框绘制 👉 http://byhand.ai/mistral5&lt;br/&gt;&lt;br/&gt;1. 全部 40 层一目了然：哪些保留记忆，哪些使用注意力，哪些有专家&lt;br/&gt;2. 打开内存：DeltaProduct 每个 token 写入 3 次&lt;br/&gt;3. 打开选择器：一个小型索引器选择 2,048 个过去的标记进行查看&lt;br/&gt;4. 打开三个流来替换通常的流&lt;br/&gt;&lt;br/&gt;~ 叶通教授&lt;/p&gt;&lt;p&gt;Look inside Mistral 5 Nano from @MistralAI: a memory, a picker and three streams, all 40 layers drawn box by box 👉 http://byhand.ai/mistral5&lt;br/&gt;&lt;br/&gt;1. See all 40 layers at a glance: which keep a memory, which use attention, which have experts&lt;br/&gt;2. Open the memory: DeltaProduct writes to it three times per token&lt;br/&gt;3. Open the picker: a small indexer chooses 2,048 past tokens to look at&lt;br/&gt;4. Open the three streams that replace the usual one&lt;br/&gt;&lt;br/&gt;~ Prof. Tom Yeh&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/ext_tw_video_thumb/2134306544867004417/pu/img/Wax24eSEPAMth43l.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;看看 @MistralAI 的 Mistral 5 Nano 内部：一个内存、一个选择器和三个流，所有 40 层逐个框绘制 👉 http://byhand.ai/mistral5&lt;br/&gt;&lt;br/&gt;1. 全部 40 层一目了然：哪些保留记忆，哪些使用注意力，哪些有专家&lt;br/&gt;2. 打开内存：DeltaProduct 每个 token 写入 3 次&lt;br/&gt;3. 打开选择器：一个小型索引器选择 2,048 个过去的标记进行查看&lt;br/&gt;4. 打开三个流来替换通常的流&lt;br/&gt;&lt;br/&gt;~ 叶通教授&lt;/p&gt;&lt;p&gt;Look inside Mistral 5 Nano from @MistralAI: a memory, a picker and three streams, all 40 layers drawn box by box 👉 http://byhand.ai/mistral5&lt;br/&gt;&lt;br/&gt;1. See all 40 layers at a glance: which keep a memory, which use attention, which have experts&lt;br/&gt;2. Open the memory: DeltaProduct writes to it three times per token&lt;br/&gt;3. Open the picker: a small indexer chooses 2,048 past tokens to look at&lt;br/&gt;4. Open the three streams that replace the usual one&lt;br/&gt;&lt;br/&gt;~ Prof. Tom Yeh&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/ext_tw_video_thumb/2134306544867004417/pu/img/Wax24eSEPAMth43l.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/ProfTomYeh/status/2134306556149744012</guid>
+      <pubDate>Sat, 19 Dec 2026 15:15:11 +0000</pubDate>
+    </item>
     <item>
       <title>从头开始建立您的自定义注意力 👉 http://byhand.ai/attn 1. 一次投射到 Q、K 和 V 2.</title>
       <link>https://x.com/ProfTomYeh/status/2133944253722087574</link>
