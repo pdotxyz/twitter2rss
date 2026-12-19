@@ -6,7 +6,31 @@
     <description>Posts from x.com/FarsideUK</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 19 Dec 2026 02:51:43 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 05:01:04 +0000</lastBuildDate>
+    <item>
+      <title>𝗘𝘁𝗵𝗲𝗿𝗲𝘂𝗺 𝗘𝗧𝗙 𝗙𝗹𝗼𝘄 (𝗨𝗦$ 𝗺𝗶𝗹𝗹𝗶𝗼𝗻) – 2026-12-18 TOTAL NET FLOW: 43 ETHA: 37.9 ETHB:</title>
+      <link>https://x.com/FarsideUK/status/2134152008726655250</link>
+      <description>&lt;p&gt;𝗘𝘁𝗵𝗲𝗿𝗲𝘂𝗺 𝗘𝗧𝗙 𝗙𝗹𝗼𝘄 (𝗨𝗦$ 𝗺𝗶𝗹𝗹𝗶𝗼𝗻) – 2026-12-18&lt;br/&gt;&lt;br/&gt;TOTAL NET FLOW: 43&lt;br/&gt;&lt;br/&gt;ETHA: 37.9&lt;br/&gt;ETHB: 0&lt;br/&gt;FETH: -4.5&lt;br/&gt;ETHW: 0&lt;br/&gt;TETH: 0&lt;br/&gt;ETHV: 0&lt;br/&gt;QETH: 0&lt;br/&gt;EZET: 0&lt;br/&gt;MSSE: 0&lt;br/&gt;ETHE: 9.6&lt;br/&gt;ETH: 0&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;𝗘𝘁𝗵𝗲𝗿𝗲𝘂𝗺 𝗘𝗧𝗙 𝗙𝗹𝗼𝘄 (𝗨𝗦$ 𝗺𝗶𝗹𝗹𝗶𝗼𝗻) – 2026-12-18&lt;br/&gt;&lt;br/&gt;TOTAL NET FLOW: 43&lt;br/&gt;&lt;br/&gt;ETHA: 37.9&lt;br/&gt;ETHB: 0&lt;br/&gt;FETH: -4.5&lt;br/&gt;ETHW: 0&lt;br/&gt;TETH: 0&lt;br/&gt;ETHV: 0&lt;br/&gt;QETH: 0&lt;br/&gt;EZET: 0&lt;br/&gt;MSSE: 0&lt;br/&gt;ETHE: 9.6&lt;br/&gt;ETH: 0&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/FarsideUK/status/2134152008726655250</guid>
+      <pubDate>Sat, 19 Dec 2026 05:01:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>以太坊 ETF 每日流量 - 美元 贝莱德 ($ETHB)：0 百万</title>
+      <link>https://x.com/FarsideUK/status/2134151985607663645</link>
+      <description>&lt;p&gt;以太坊 ETF 每日流量 - 美元&lt;br/&gt;&lt;br/&gt;贝莱德 ($ETHB)：0 百万&lt;/p&gt;&lt;p&gt;Ethereum ETF Daily Flow - US$&lt;br/&gt;&lt;br/&gt;Blackrock ($ETHB): 0 million&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;以太坊 ETF 每日流量 - 美元&lt;br/&gt;&lt;br/&gt;贝莱德 ($ETHB)：0 百万&lt;/p&gt;&lt;p&gt;Ethereum ETF Daily Flow - US$&lt;br/&gt;&lt;br/&gt;Blackrock ($ETHB): 0 million&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/FarsideUK/status/2134151985607663645</guid>
+      <pubDate>Sat, 19 Dec 2026 05:00:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>以太坊 ETF 每日流量 - 美元 贝莱德 ($ETHA)：3790 万</title>
+      <link>https://x.com/FarsideUK/status/2134151985410576861</link>
+      <description>&lt;p&gt;以太坊 ETF 每日流量 - 美元&lt;br/&gt;&lt;br/&gt;贝莱德 ($ETHA)：3790 万&lt;/p&gt;&lt;p&gt;Ethereum ETF Daily Flow - US$&lt;br/&gt;&lt;br/&gt;Blackrock ($ETHA): 37.9 million&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;以太坊 ETF 每日流量 - 美元&lt;br/&gt;&lt;br/&gt;贝莱德 ($ETHA)：3790 万&lt;/p&gt;&lt;p&gt;Ethereum ETF Daily Flow - US$&lt;br/&gt;&lt;br/&gt;Blackrock ($ETHA): 37.9 million&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/FarsideUK/status/2134151985410576861</guid>
+      <pubDate>Sat, 19 Dec 2026 05:00:58 +0000</pubDate>
+    </item>
     <item>
       <title>比特币 ETF 每日流量 - 美元 景顺 ($BTCO)：0 百万</title>
       <link>https://x.com/FarsideUK/status/2134119457307947170</link>
@@ -858,30 +882,6 @@
       <content:encoded>&lt;p&gt;以太坊 ETF 每日流量 - 美元&lt;br/&gt;&lt;br/&gt;灰度（$ETHE）：-1080 万&lt;/p&gt;&lt;p&gt;Ethereum ETF Daily Flow - US$&lt;br/&gt;&lt;br/&gt;Grayscale ($ETHE): -10.8 million&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/FarsideUK/status/2133347560630718707</guid>
       <pubDate>Wed, 16 Dec 2026 23:44:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>以太坊 ETF 每日流量 - 美元 灰度迷你（ETH）：-120万</title>
-      <link>https://x.com/FarsideUK/status/2133347557245935815</link>
-      <description>&lt;p&gt;以太坊 ETF 每日流量 - 美元&lt;br/&gt;&lt;br/&gt;灰度迷你（ETH）：-120万&lt;/p&gt;&lt;p&gt;Ethereum ETF Daily Flow - US$&lt;br/&gt;&lt;br/&gt;Grayscale Mini (ETH): -1.2 million&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;以太坊 ETF 每日流量 - 美元&lt;br/&gt;&lt;br/&gt;灰度迷你（ETH）：-120万&lt;/p&gt;&lt;p&gt;Ethereum ETF Daily Flow - US$&lt;br/&gt;&lt;br/&gt;Grayscale Mini (ETH): -1.2 million&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/FarsideUK/status/2133347557245935815</guid>
-      <pubDate>Wed, 16 Dec 2026 23:44:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>Solana ETF 每日流量 - 美元 灰度 ($GSOL)：0 百万</title>
-      <link>https://x.com/FarsideUK/status/2133347555563954219</link>
-      <description>&lt;p&gt;Solana ETF 每日流量 - 美元&lt;br/&gt;&lt;br/&gt;灰度 ($GSOL)：0 百万&lt;/p&gt;&lt;p&gt;Solana ETF Daily Flow - US$&lt;br/&gt;&lt;br/&gt;Grayscale ($GSOL): 0 million&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Solana ETF 每日流量 - 美元&lt;br/&gt;&lt;br/&gt;灰度 ($GSOL)：0 百万&lt;/p&gt;&lt;p&gt;Solana ETF Daily Flow - US$&lt;br/&gt;&lt;br/&gt;Grayscale ($GSOL): 0 million&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/FarsideUK/status/2133347555563954219</guid>
-      <pubDate>Wed, 16 Dec 2026 23:44:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>Hyperliquid ETF 每日流量 - 美元 灰度 ($HYPG)：0 百万</title>
-      <link>https://x.com/FarsideUK/status/2133347554427330796</link>
-      <description>&lt;p&gt;Hyperliquid ETF 每日流量 - 美元&lt;br/&gt;&lt;br/&gt;灰度 ($HYPG)：0 百万&lt;/p&gt;&lt;p&gt;Hyperliquid ETF Daily Flow - US$&lt;br/&gt;&lt;br/&gt;Grayscale ($HYPG): 0 million&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Hyperliquid ETF 每日流量 - 美元&lt;br/&gt;&lt;br/&gt;灰度 ($HYPG)：0 百万&lt;/p&gt;&lt;p&gt;Hyperliquid ETF Daily Flow - US$&lt;br/&gt;&lt;br/&gt;Grayscale ($HYPG): 0 million&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/FarsideUK/status/2133347554427330796</guid>
-      <pubDate>Wed, 16 Dec 2026 23:44:27 +0000</pubDate>
     </item>
   </channel>
 </rss>
