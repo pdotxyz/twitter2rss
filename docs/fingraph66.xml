@@ -6,7 +6,17 @@
     <description>Posts from x.com/fingraph66</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 19 Dec 2026 04:34:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 06:33:39 +0000</lastBuildDate>
+    <item>
+      <title>Media post</title>
+      <link>https://x.com/fingraph66/status/2134175309155197398</link>
+      <description>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ4dH7SaIAAW-AN.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ4dH7SaIAAW-AN.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fingraph66/status/2134175309155197398</guid>
+      <pubDate>Sat, 19 Dec 2026 06:33:39 +0000</pubDate>
+    </item>
     <item>
       <title>自1990年以来，日本的经通胀调整后实际工资增长近乎停滞，三十余年间累计增幅接近于零</title>
       <link>https://x.com/fingraph66/status/2134145197885775947</link>
@@ -1000,16 +1010,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZi-fS3aQAAL_zS.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fingraph66/status/2132717293050179720</guid>
       <pubDate>Tue, 15 Dec 2026 06:00:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>亚洲的实物黄金需求近期已经明显回暖：作为全球最大黄金出口国，瑞士10月对印度出口黄</title>
-      <link>https://x.com/fingraph66/status/2132708732156993564</link>
-      <description>&lt;p&gt;亚洲的实物黄金需求近期已经明显回暖：作为全球最大黄金出口国，瑞士10月对印度出口黄金量跃升至至少14年来最高水平，即便剔除婚礼季与排灯节因素仍远高于均值；中国过去12个月的黄金进口量亦逼近十年高点。&lt;br/&gt;来源：Bloomberg&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZi-UUdakAAMMdi.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;亚洲的实物黄金需求近期已经明显回暖：作为全球最大黄金出口国，瑞士10月对印度出口黄金量跃升至至少14年来最高水平，即便剔除婚礼季与排灯节因素仍远高于均值；中国过去12个月的黄金进口量亦逼近十年高点。&lt;br/&gt;来源：Bloomberg&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZi-UUdakAAMMdi.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fingraph66/status/2132708732156993564</guid>
-      <pubDate>Tue, 15 Dec 2026 05:26:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
