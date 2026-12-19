@@ -6,7 +6,17 @@
     <description>Posts from x.com/xicilion</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 18 Dec 2026 13:00:45 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 10:36:45 +0000</lastBuildDate>
+    <item>
+      <title>你漏掉了白帽子也可以读取每一行源代码这个事实。</title>
+      <link>https://x.com/xicilion/status/2134236489362084273</link>
+      <description>&lt;p&gt;你漏掉了白帽子也可以读取每一行源代码这个事实。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Inaya_twts/status/2133902738090004791"&gt;@Inaya_twts&lt;/a&gt;&lt;/p&gt;&lt;p&gt;愚蠢的问题：&lt;br/&gt;&lt;br/&gt;Linux 是开源的。黑客可以读取 Linux 源代码的每一行。&lt;br/&gt;&lt;br/&gt;他们无法阅读Windows。&lt;br/&gt;&lt;br/&gt;然而，人们普遍认为 Linux 更安全。我缺少什么？&lt;/p&gt;&lt;p&gt;Dumb question:&lt;br/&gt;&lt;br/&gt;Linux is open source. Hackers can read every single line of Linux&amp;#x27;s source code.&lt;br/&gt;&lt;br/&gt;They can&amp;#x27;t read Windows&amp;#x27;.&lt;br/&gt;&lt;br/&gt;Yet Linux is widely considered more secure. What am I missing?&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;你漏掉了白帽子也可以读取每一行源代码这个事实。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Inaya_twts/status/2133902738090004791"&gt;@Inaya_twts&lt;/a&gt;&lt;/p&gt;&lt;p&gt;愚蠢的问题：&lt;br/&gt;&lt;br/&gt;Linux 是开源的。黑客可以读取 Linux 源代码的每一行。&lt;br/&gt;&lt;br/&gt;他们无法阅读Windows。&lt;br/&gt;&lt;br/&gt;然而，人们普遍认为 Linux 更安全。我缺少什么？&lt;/p&gt;&lt;p&gt;Dumb question:&lt;br/&gt;&lt;br/&gt;Linux is open source. Hackers can read every single line of Linux&amp;#x27;s source code.&lt;br/&gt;&lt;br/&gt;They can&amp;#x27;t read Windows&amp;#x27;.&lt;br/&gt;&lt;br/&gt;Yet Linux is widely considered more secure. What am I missing?&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/xicilion/status/2134236489362084273</guid>
+      <pubDate>Sat, 19 Dec 2026 10:36:45 +0000</pubDate>
+    </item>
     <item>
       <title>我还在用 vscode 呢，关键代码还会逐个查看变更。</title>
       <link>https://x.com/xicilion/status/2133910340509610107</link>
