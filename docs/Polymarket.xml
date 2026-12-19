@@ -6,7 +6,15 @@
     <description>Posts from x.com/Polymarket</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 19 Dec 2026 06:19:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 07:36:00 +0000</lastBuildDate>
+    <item>
+      <title>最新消息：全球投资基金越来越多地转向印度，寻找人工智能以外的增长机会。 — 彭博社</title>
+      <link>https://x.com/Polymarket/status/2134190999224172573</link>
+      <description>&lt;p&gt;最新消息：全球投资基金越来越多地转向印度，寻找人工智能以外的增长机会。 — 彭博社&lt;/p&gt;&lt;p&gt;JUST IN: Global investment funds are increasingly turning to India in search of growth opportunities beyond AI. — Bloomberg&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;最新消息：全球投资基金越来越多地转向印度，寻找人工智能以外的增长机会。 — 彭博社&lt;/p&gt;&lt;p&gt;JUST IN: Global investment funds are increasingly turning to India in search of growth opportunities beyond AI. — Bloomberg&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/Polymarket/status/2134190999224172573</guid>
+      <pubDate>Sat, 19 Dec 2026 07:36:00 +0000</pubDate>
+    </item>
     <item>
       <title>🚨 新 POLYMARKET：OpenAI 会通过……收购 Pinterest 吗？ https://polymarket.com/r/70</title>
       <link>https://x.com/Polymarket/status/2134171622009380975</link>
@@ -858,14 +866,6 @@
       <content:encoded>&lt;p&gt;下一个 Mythos 型号有 14% 的机会在年底上市。&lt;br/&gt;&lt;br/&gt;https://poly.market/xQlLaFM&lt;/p&gt;&lt;p&gt;14% chance the next Mythos model is made available by year-end.&lt;br/&gt;&lt;br/&gt;https://poly.market/xQlLaFM&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/Polymarket/status/2133938757040566499</guid>
       <pubDate>Fri, 18 Dec 2026 14:53:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>上一篇：Dario Amodei 声称 Anthropic 本来可以利用 Mythos 来“粉碎”其竞争对手，但他</title>
-      <link>https://x.com/Polymarket/status/2133938522151071856</link>
-      <description>&lt;p&gt;上一篇：Dario Amodei 声称 Anthropic 本来可以利用 Mythos 来“粉碎”其竞争对手，但他选择不这么做。&lt;/p&gt;&lt;p&gt;JUST IN: Dario Amodei claims Anthropic could have used Mythos to “crush” its competitors but chose not to.&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;上一篇：Dario Amodei 声称 Anthropic 本来可以利用 Mythos 来“粉碎”其竞争对手，但他选择不这么做。&lt;/p&gt;&lt;p&gt;JUST IN: Dario Amodei claims Anthropic could have used Mythos to “crush” its competitors but chose not to.&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/Polymarket/status/2133938522151071856</guid>
-      <pubDate>Fri, 18 Dec 2026 14:52:44 +0000</pubDate>
     </item>
   </channel>
 </rss>

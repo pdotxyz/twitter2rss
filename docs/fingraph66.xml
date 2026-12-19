@@ -6,7 +6,17 @@
     <description>Posts from x.com/fingraph66</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 19 Dec 2026 06:33:39 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 07:34:00 +0000</lastBuildDate>
+    <item>
+      <title>Media post</title>
+      <link>https://x.com/fingraph66/status/2134190496092426481</link>
+      <description>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ4dLcBbQAAHuNx.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ4dLcBbQAAHuNx.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fingraph66/status/2134190496092426481</guid>
+      <pubDate>Sat, 19 Dec 2026 07:34:00 +0000</pubDate>
+    </item>
     <item>
       <title>Media post</title>
       <link>https://x.com/fingraph66/status/2134175309155197398</link>
@@ -1000,16 +1010,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZi-ridbMAA-VQQ.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fingraph66/status/2132724335022346460</guid>
       <pubDate>Tue, 15 Dec 2026 06:28:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>OpenRouter的报告数据显示，AI智能体已取代人类成为绝对的算力消耗主力。智能体周度To</title>
-      <link>https://x.com/fingraph66/status/2132717293050179720</link>
-      <description>&lt;p&gt;OpenRouter的报告数据显示，AI智能体已取代人类成为绝对的算力消耗主力。智能体周度Token消耗量早在2月便超越人类用户，并于7月底迎来爆发拐点——在不到一个月内从人类消耗量的约3倍跃升至7倍；截至11月底，智能体周度Token消耗量高达203万亿（203T），而人类用户为24.4万亿，智能体消耗量已接近人类用户的10倍。&lt;br/&gt;来源：A16z&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZi-fS3aQAAL_zS.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;OpenRouter的报告数据显示，AI智能体已取代人类成为绝对的算力消耗主力。智能体周度Token消耗量早在2月便超越人类用户，并于7月底迎来爆发拐点——在不到一个月内从人类消耗量的约3倍跃升至7倍；截至11月底，智能体周度Token消耗量高达203万亿（203T），而人类用户为24.4万亿，智能体消耗量已接近人类用户的10倍。&lt;br/&gt;来源：A16z&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZi-fS3aQAAL_zS.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fingraph66/status/2132717293050179720</guid>
-      <pubDate>Tue, 15 Dec 2026 06:00:01 +0000</pubDate>
     </item>
   </channel>
 </rss>
