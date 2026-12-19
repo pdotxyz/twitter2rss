@@ -6,7 +6,17 @@
     <description>Posts from x.com/dotey</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 19 Dec 2026 00:51:08 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 02:12:11 +0000</lastBuildDate>
+    <item>
+      <title>Antigravity 新的编排模式（Orchestrator）不错的，让更聪明的推理模型负责读代码、定</title>
+      <link>https://x.com/dotey/status/2134109507827511644</link>
+      <description>&lt;p&gt;Antigravity 新的编排模式（Orchestrator）不错的，让更聪明的推理模型负责读代码、定计划和验收，让轻量高速模型负责搜文件、改代码、跑构建与测试。&lt;br/&gt;&lt;br/&gt;如果你不想一直开 Orchestrator，也可以主对话直接选 Gemini 4 Neon，在提示词里明确要求它把子任务委派给指定使用 Helium 的 Subagent。&lt;br/&gt;&lt;br/&gt;官方介绍：&lt;br/&gt;&amp;gt; 在单次执行轨迹的推进过程中，Orchestrator 在 Carbon 和 Gemini 4 Hydrogen 之间采用动态、双向的协同方式。例如，Carbon 可以先在只读阶段探索依赖关系、厘清模糊之处，并构建带有明确重规划触发条件的具体计划。随后由 Hydrogen 接手，负责编写修改、更新软件包并运行测试。如果 Hydrogen 遇到阻碍，会将控制权交还给 Carbon，由其检查状态、修复计划并恢复执行。这使 Orchestrator 在实现接近 Carbon 的任务成功率的同时，速度更快、配额利用效率更高。在 Terminal-Bench 4.1 测试中，Orchestrator 达到了接近 Carbon 的任务成功率，同时平均减少 24% 的配额消耗，完成速度提升 19%。&lt;br/&gt;&lt;br/&gt;https://antigravity.google/blog/gemini-4-hydrogen-in-google-antigravity/&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2134109480501538817/img/cOt4FfhAimZS51O8.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Antigravity 新的编排模式（Orchestrator）不错的，让更聪明的推理模型负责读代码、定计划和验收，让轻量高速模型负责搜文件、改代码、跑构建与测试。&lt;br/&gt;&lt;br/&gt;如果你不想一直开 Orchestrator，也可以主对话直接选 Gemini 4 Neon，在提示词里明确要求它把子任务委派给指定使用 Helium 的 Subagent。&lt;br/&gt;&lt;br/&gt;官方介绍：&lt;br/&gt;&amp;gt; 在单次执行轨迹的推进过程中，Orchestrator 在 Carbon 和 Gemini 4 Hydrogen 之间采用动态、双向的协同方式。例如，Carbon 可以先在只读阶段探索依赖关系、厘清模糊之处，并构建带有明确重规划触发条件的具体计划。随后由 Hydrogen 接手，负责编写修改、更新软件包并运行测试。如果 Hydrogen 遇到阻碍，会将控制权交还给 Carbon，由其检查状态、修复计划并恢复执行。这使 Orchestrator 在实现接近 Carbon 的任务成功率的同时，速度更快、配额利用效率更高。在 Terminal-Bench 4.1 测试中，Orchestrator 达到了接近 Carbon 的任务成功率，同时平均减少 24% 的配额消耗，完成速度提升 19%。&lt;br/&gt;&lt;br/&gt;https://antigravity.google/blog/gemini-4-hydrogen-in-google-antigravity/&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2134109480501538817/img/cOt4FfhAimZS51O8.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/dotey/status/2134109507827511644</guid>
+      <pubDate>Sat, 19 Dec 2026 02:12:11 +0000</pubDate>
+    </item>
     <item>
       <title>我家 7 岁的娃跟 ChatGPT 聊天做了个网页游戏，想给 同学玩，自己找 Amazon Alexa 请</title>
       <link>https://x.com/dotey/status/2134089113523355815</link>
