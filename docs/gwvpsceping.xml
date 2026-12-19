@@ -6,7 +6,47 @@
     <description>Posts from x.com/gwvpsceping</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 19 Dec 2026 18:57:56 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 19:45:31 +0000</lastBuildDate>
+    <item>
+      <title>整理了近期站内实测与 @gwvpsceping 动态里 香港 CMIN2 关注度较高的 3 款： 1. VmShe</title>
+      <link>https://x.com/gwvpsceping/status/2134374590285807847</link>
+      <description>&lt;p&gt;整理了近期站内实测与 @gwvpsceping 动态里 香港 CMIN2 关注度较高的 3 款：&lt;br/&gt;&lt;br/&gt;1. VmShell 香港 CMIN2 VPS（大带宽 / 原生 IP / 年付特价）&lt;br/&gt;- 价格：限时 4.5 折，优惠码 VmSHK63 折后 $63/年（循环折扣、续费同价）&lt;br/&gt;- 配置：1核 / 512MB 内存 / 8GB 存储 / 500Mbps 带宽 / 800GB 月流量 / 香港原生 IP&lt;br/&gt;- 注意点：带宽大且带原生 IP，对移动用户友好；但 512MB 内存与 8GB 硬盘偏紧凑，适合轻量场景，且限时码需下单前确认是否仍有效。&lt;br/&gt;- 动态：https://x.com/gwvpsceping/status/2133972126181068888&lt;br/&gt;&lt;br/&gt;2. 六六云（666Clouds）香港优化线路 VPS（支持月付 / 有站内实测）&lt;br/&gt;- 价格：¥55/月 起（支持月付，试错成本低）&lt;br/&gt;- 配置：起步 1核1G / 15GB 硬盘 / 150Mbps 带宽 / 820GB 月流量（高配最高 300Mbps）&lt;br/&gt;- 实测与注意点：站内实测移动去程 CMI、回程 CMIN2，电信回程 CN2 GIA（去程 163）、联通 4837+10099，国内平均延迟约 45ms（移动约 49ms）。注意并非三网双向精品，硬件为 E5-2680 v4。&lt;br/&gt;- 测评：https://www.gwvpsceping.com/20766.html&lt;br/&gt;&lt;br/&gt;3. 丽萨主机 香港三网直连 VPS（三网去程优化 / 全新 IP 段）&lt;br/&gt;- 价格：特价年付 ¥566/年，月付 ¥88/月 起&lt;br/&gt;- 配置：特价年付版 1核 / 1GB 内存 / 10GB 硬盘起&lt;br/&gt;- 注意点：标注电信 CN2、联通 9929、移动 CMIN2 三网去程优化，三网回程大陆优化（标称大陆平均延迟约 50ms）；下单前建议再核对对应套餐的回程说明。&lt;br/&gt;- 动态：https://x.com/gwvpsceping/status/2133917029166129237&lt;br/&gt;&lt;br/&gt;快速对比怎么选&lt;br/&gt;- 要大带宽 + 香港原生 IP + 年付性价比：优先 VmShell（$63/年，注意内存小）&lt;br/&gt;- 想月付试水 + 看重实测回程数据：优先 六六云（¥55/月，1G 内存更宽裕）&lt;br/&gt;- 想兼顾三网直连 + 1G 起步：看 丽萨主机（年付 ¥566 / 月付 ¥88 起）&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/gwvpsceping/status/2133917029166129237"&gt;@gwvpsceping&lt;/a&gt;&lt;/p&gt;&lt;p&gt;🇭🇰 丽萨主机香港三网直连 VPS：年付仅 ¥566，月付 ¥88 起！&lt;br/&gt;&lt;br/&gt;香港精品优化线路，全新 IP 段，电信 CN2、联通 9929、移动 CMIN2 三网去程优化，三网回程大陆优化，官方标称大陆平均延迟约 50ms。&lt;br/&gt;&lt;br/&gt;📦 套餐配置（原价）：&lt;br/&gt;&lt;br/&gt;• 特价年付版： 1核 / 1GB / 10GB NVMe / 50Mbps / 600GB月流量，¥566/年（折合约 ¥47/月）&lt;br/&gt;• 基础版： 1核 / 1GB / 20GB NVMe / 30Mbps / 1000GB流量，¥88/月&lt;br/&gt;• 进阶版： 2核 / 2GB / 40GB NVMe / 50Mbps / 2000GB流量，¥188/月&lt;br/&gt;• 不限流量Lite： 2核 / 2GB / 40GB NVMe / 30Mbps / 不限流量，¥998/月&lt;br/&gt;• 不限流量Pro： 4核 / 4GB / 80GB NVMe / 50Mbps / 不限流量，¥1988/月&lt;br/&gt;&lt;br/&gt;🎁 专属优惠：&lt;br/&gt;使用优惠码 TS-CBP205DQJE，享受 9折循环优惠，续费同样有效。&lt;br/&gt;&lt;br/&gt;✨ 产品特点：&lt;br/&gt;&lt;br/&gt;- 电信 CN2、联通 9929、移动 CMIN2 精品线路&lt;br/&gt;- 三网回程大陆优化&lt;br/&gt;- 香港 ISP IP，支持解锁香港本土服务及流媒体&lt;br/&gt;- NVMe 高性能固态硬盘&lt;br/&gt;- 支持 Windows 安装&lt;br/&gt;- KVM 虚拟化架构&lt;br/&gt;- 自动开通，48小时不满意无条件退款&lt;br/&gt;&lt;br/&gt;🛒 https://lisahost.com/aff.php?aff=225&amp;amp;gid=11&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ0xy0DbQAAUyMB.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;整理了近期站内实测与 @gwvpsceping 动态里 香港 CMIN2 关注度较高的 3 款：&lt;br/&gt;&lt;br/&gt;1. VmShell 香港 CMIN2 VPS（大带宽 / 原生 IP / 年付特价）&lt;br/&gt;- 价格：限时 4.5 折，优惠码 VmSHK63 折后 $63/年（循环折扣、续费同价）&lt;br/&gt;- 配置：1核 / 512MB 内存 / 8GB 存储 / 500Mbps 带宽 / 800GB 月流量 / 香港原生 IP&lt;br/&gt;- 注意点：带宽大且带原生 IP，对移动用户友好；但 512MB 内存与 8GB 硬盘偏紧凑，适合轻量场景，且限时码需下单前确认是否仍有效。&lt;br/&gt;- 动态：https://x.com/gwvpsceping/status/2133972126181068888&lt;br/&gt;&lt;br/&gt;2. 六六云（666Clouds）香港优化线路 VPS（支持月付 / 有站内实测）&lt;br/&gt;- 价格：¥55/月 起（支持月付，试错成本低）&lt;br/&gt;- 配置：起步 1核1G / 15GB 硬盘 / 150Mbps 带宽 / 820GB 月流量（高配最高 300Mbps）&lt;br/&gt;- 实测与注意点：站内实测移动去程 CMI、回程 CMIN2，电信回程 CN2 GIA（去程 163）、联通 4837+10099，国内平均延迟约 45ms（移动约 49ms）。注意并非三网双向精品，硬件为 E5-2680 v4。&lt;br/&gt;- 测评：https://www.gwvpsceping.com/20766.html&lt;br/&gt;&lt;br/&gt;3. 丽萨主机 香港三网直连 VPS（三网去程优化 / 全新 IP 段）&lt;br/&gt;- 价格：特价年付 ¥566/年，月付 ¥88/月 起&lt;br/&gt;- 配置：特价年付版 1核 / 1GB 内存 / 10GB 硬盘起&lt;br/&gt;- 注意点：标注电信 CN2、联通 9929、移动 CMIN2 三网去程优化，三网回程大陆优化（标称大陆平均延迟约 50ms）；下单前建议再核对对应套餐的回程说明。&lt;br/&gt;- 动态：https://x.com/gwvpsceping/status/2133917029166129237&lt;br/&gt;&lt;br/&gt;快速对比怎么选&lt;br/&gt;- 要大带宽 + 香港原生 IP + 年付性价比：优先 VmShell（$63/年，注意内存小）&lt;br/&gt;- 想月付试水 + 看重实测回程数据：优先 六六云（¥55/月，1G 内存更宽裕）&lt;br/&gt;- 想兼顾三网直连 + 1G 起步：看 丽萨主机（年付 ¥566 / 月付 ¥88 起）&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/gwvpsceping/status/2133917029166129237"&gt;@gwvpsceping&lt;/a&gt;&lt;/p&gt;&lt;p&gt;🇭🇰 丽萨主机香港三网直连 VPS：年付仅 ¥566，月付 ¥88 起！&lt;br/&gt;&lt;br/&gt;香港精品优化线路，全新 IP 段，电信 CN2、联通 9929、移动 CMIN2 三网去程优化，三网回程大陆优化，官方标称大陆平均延迟约 50ms。&lt;br/&gt;&lt;br/&gt;📦 套餐配置（原价）：&lt;br/&gt;&lt;br/&gt;• 特价年付版： 1核 / 1GB / 10GB NVMe / 50Mbps / 600GB月流量，¥566/年（折合约 ¥47/月）&lt;br/&gt;• 基础版： 1核 / 1GB / 20GB NVMe / 30Mbps / 1000GB流量，¥88/月&lt;br/&gt;• 进阶版： 2核 / 2GB / 40GB NVMe / 50Mbps / 2000GB流量，¥188/月&lt;br/&gt;• 不限流量Lite： 2核 / 2GB / 40GB NVMe / 30Mbps / 不限流量，¥998/月&lt;br/&gt;• 不限流量Pro： 4核 / 4GB / 80GB NVMe / 50Mbps / 不限流量，¥1988/月&lt;br/&gt;&lt;br/&gt;🎁 专属优惠：&lt;br/&gt;使用优惠码 TS-CBP205DQJE，享受 9折循环优惠，续费同样有效。&lt;br/&gt;&lt;br/&gt;✨ 产品特点：&lt;br/&gt;&lt;br/&gt;- 电信 CN2、联通 9929、移动 CMIN2 精品线路&lt;br/&gt;- 三网回程大陆优化&lt;br/&gt;- 香港 ISP IP，支持解锁香港本土服务及流媒体&lt;br/&gt;- NVMe 高性能固态硬盘&lt;br/&gt;- 支持 Windows 安装&lt;br/&gt;- KVM 虚拟化架构&lt;br/&gt;- 自动开通，48小时不满意无条件退款&lt;br/&gt;&lt;br/&gt;🛒 https://lisahost.com/aff.php?aff=225&amp;amp;gid=11&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ0xy0DbQAAUyMB.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2134374590285807847</guid>
+      <pubDate>Sat, 19 Dec 2026 19:45:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>群喵友说想找香港 cmin2 VPS👇</title>
+      <link>https://x.com/gwvpsceping/status/2134374494437589137</link>
+      <description>&lt;p&gt;群喵友说想找香港 cmin2 VPS👇&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ7SST5asAAleto.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;群喵友说想找香港 cmin2 VPS👇&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ7SST5asAAleto.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2134374494437589137</guid>
+      <pubDate>Sat, 19 Dec 2026 19:45:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>🔥 DMIT 香港 Eyeball VPS：AMD EPYC 7003，$39.9/月起 🇭🇰 DMIT 香港 HKG Eyeball 系</title>
+      <link>https://x.com/gwvpsceping/status/2134369927633203513</link>
+      <description>&lt;p&gt;🔥 DMIT 香港 Eyeball VPS：AMD EPYC 7003，$39.9/月起&lt;br/&gt;&lt;br/&gt;🇭🇰 DMIT 香港 HKG Eyeball 系列，采用 AMD EPYC 7003（AS3）处理器，提供 Tier 1 网络及面向中国方向的合理路由优化（Reasonable Effort For China Routing）。&lt;br/&gt;&lt;br/&gt;💰 套餐配置：&lt;br/&gt;• TINY：1核 / 1GB RAM / 20GB SSD / 1Gbps / 800GB双向流量，$39.90/月&lt;br/&gt;• STARTER：1核 / 2GB RAM / 40GB SSD / 1Gbps / 1500GB双向流量，$79.90/月&lt;br/&gt;&lt;br/&gt;✅ 1个 IPv4 + 1个 IPv6 /64&lt;br/&gt;✅ 标准 DDoS 防护&lt;br/&gt;✅ 支持自定义 RAM 和 SSD&lt;br/&gt;✅ 免设置费，流量超额暂停&lt;br/&gt;&lt;br/&gt;⚠️ 注意： HKG Eyeball 目前仍处于 Beta 测试阶段，产品和网络路由持续调整优化，性能及路由可能发生变化，暂不建议用于对稳定性要求较高的生产环境。&lt;br/&gt;&lt;br/&gt;LG：https://lg.dmit.sh/?server=hkg-t1 / 191.223.210.210 / 2403:18c0:5:1fa:702d:bfff:fed6:84e4&lt;br/&gt;&lt;br/&gt;🛒 购买链接：https://www.dmit.io/cart.php?region=hong-kong&amp;amp;network=eyeball&amp;amp;generation=as3&amp;amp;aff=2292&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ7NwzhbkAA0LlD.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;🔥 DMIT 香港 Eyeball VPS：AMD EPYC 7003，$39.9/月起&lt;br/&gt;&lt;br/&gt;🇭🇰 DMIT 香港 HKG Eyeball 系列，采用 AMD EPYC 7003（AS3）处理器，提供 Tier 1 网络及面向中国方向的合理路由优化（Reasonable Effort For China Routing）。&lt;br/&gt;&lt;br/&gt;💰 套餐配置：&lt;br/&gt;• TINY：1核 / 1GB RAM / 20GB SSD / 1Gbps / 800GB双向流量，$39.90/月&lt;br/&gt;• STARTER：1核 / 2GB RAM / 40GB SSD / 1Gbps / 1500GB双向流量，$79.90/月&lt;br/&gt;&lt;br/&gt;✅ 1个 IPv4 + 1个 IPv6 /64&lt;br/&gt;✅ 标准 DDoS 防护&lt;br/&gt;✅ 支持自定义 RAM 和 SSD&lt;br/&gt;✅ 免设置费，流量超额暂停&lt;br/&gt;&lt;br/&gt;⚠️ 注意： HKG Eyeball 目前仍处于 Beta 测试阶段，产品和网络路由持续调整优化，性能及路由可能发生变化，暂不建议用于对稳定性要求较高的生产环境。&lt;br/&gt;&lt;br/&gt;LG：https://lg.dmit.sh/?server=hkg-t1 / 191.223.210.210 / 2403:18c0:5:1fa:702d:bfff:fed6:84e4&lt;br/&gt;&lt;br/&gt;🛒 购买链接：https://www.dmit.io/cart.php?region=hong-kong&amp;amp;network=eyeball&amp;amp;generation=as3&amp;amp;aff=2292&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ7NwzhbkAA0LlD.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2134369927633203513</guid>
+      <pubDate>Sat, 19 Dec 2026 19:27:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>🔥 VMISS 香港国际线路 VPS ！$30 CAD/年起 🇭🇰 VMISS CN - HongKong - INTL 系列提供 </title>
+      <link>https://x.com/gwvpsceping/status/2134368554489421952</link>
+      <description>&lt;p&gt;🔥 VMISS 香港国际线路 VPS ！$30 CAD/年起&lt;br/&gt;&lt;br/&gt;🇭🇰 VMISS CN - HongKong - INTL 系列提供 5 款套餐，覆盖轻量入门到高性能需求，采用 500Mbps～1Gbps 端口，最高 8GB 内存、4 核 CPU。&lt;br/&gt;&lt;br/&gt;💰 套餐配置：&lt;br/&gt;• Basic：1核 / 1GB / 10GB SSD / 500Mbps / 1TB流量，$30 CAD/年&lt;br/&gt;https://app.vmiss.com/aff.php?aff=6&amp;amp;pid=38&lt;br/&gt;• Core：1核 / 1GB / 15GB SSD / 500Mbps / 2TB流量，$60 CAD/年&lt;br/&gt;https://app.vmiss.com/aff.php?aff=6&amp;amp;pid=39&lt;br/&gt;• Pro：1核 / 2GB / 20GB SSD / 800Mbps / 3TB流量，$54 CAD/半年&lt;br/&gt;https://app.vmiss.com/aff.php?aff=6&amp;amp;pid=40&lt;br/&gt;• Elite：2核 / 4GB / 40GB SSD / 1Gbps / 4TB流量，$72 CAD/半年&lt;br/&gt;https://app.vmiss.com/aff.php?aff=6&amp;amp;pid=42&lt;br/&gt;• Ultra：4核 / 8GB / 80GB SSD / 1Gbps / 5TB流量，$18 CAD/月&lt;br/&gt;https://app.vmiss.com/aff.php?aff=6&amp;amp;pid=43&lt;br/&gt;&lt;br/&gt;✅ 全部套餐包含 1 个 IPv4 地址。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ7MnadaQAA4ZcE.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;🔥 VMISS 香港国际线路 VPS ！$30 CAD/年起&lt;br/&gt;&lt;br/&gt;🇭🇰 VMISS CN - HongKong - INTL 系列提供 5 款套餐，覆盖轻量入门到高性能需求，采用 500Mbps～1Gbps 端口，最高 8GB 内存、4 核 CPU。&lt;br/&gt;&lt;br/&gt;💰 套餐配置：&lt;br/&gt;• Basic：1核 / 1GB / 10GB SSD / 500Mbps / 1TB流量，$30 CAD/年&lt;br/&gt;https://app.vmiss.com/aff.php?aff=6&amp;amp;pid=38&lt;br/&gt;• Core：1核 / 1GB / 15GB SSD / 500Mbps / 2TB流量，$60 CAD/年&lt;br/&gt;https://app.vmiss.com/aff.php?aff=6&amp;amp;pid=39&lt;br/&gt;• Pro：1核 / 2GB / 20GB SSD / 800Mbps / 3TB流量，$54 CAD/半年&lt;br/&gt;https://app.vmiss.com/aff.php?aff=6&amp;amp;pid=40&lt;br/&gt;• Elite：2核 / 4GB / 40GB SSD / 1Gbps / 4TB流量，$72 CAD/半年&lt;br/&gt;https://app.vmiss.com/aff.php?aff=6&amp;amp;pid=42&lt;br/&gt;• Ultra：4核 / 8GB / 80GB SSD / 1Gbps / 5TB流量，$18 CAD/月&lt;br/&gt;https://app.vmiss.com/aff.php?aff=6&amp;amp;pid=43&lt;br/&gt;&lt;br/&gt;✅ 全部套餐包含 1 个 IPv4 地址。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ7MnadaQAA4ZcE.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2134368554489421952</guid>
+      <pubDate>Sat, 19 Dec 2026 19:21:32 +0000</pubDate>
+    </item>
     <item>
       <title>🎄 圣诞前买搬瓦工（BandwagonHost）怎么选？这几款值得关注！ 官网价格为原价，暂未</title>
       <link>https://x.com/gwvpsceping/status/2134362616013476187</link>
@@ -946,38 +986,6 @@
       <content:encoded>&lt;p&gt;🇭🇰 https://HK.ST.Nano&lt;br/&gt;💰 ¥68/月&lt;br/&gt;• CPU：1 vCPU&lt;br/&gt;• 内存：1GB&lt;br/&gt;• 硬盘：1000GB&lt;br/&gt;• 带宽：1000Mbps&lt;br/&gt;• 月流量：2000GB&lt;br/&gt;• IPv4：1个&lt;br/&gt;&lt;br/&gt;库存：少量&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/gwvpsceping/status/2134133107683168578</guid>
       <pubDate>Sat, 19 Dec 2026 03:45:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>🇭🇰 HK.IX.Turbo 💰 ¥198/月 • CPU：4 vCPU • 内存：4GB • 硬盘：25GB • 带宽：2000Mbp</title>
-      <link>https://x.com/gwvpsceping/status/2134133089270137052</link>
-      <description>&lt;p&gt;🇭🇰 HK.IX.Turbo&lt;br/&gt;💰 ¥198/月&lt;br/&gt;• CPU：4 vCPU&lt;br/&gt;• 内存：4GB&lt;br/&gt;• 硬盘：25GB&lt;br/&gt;• 带宽：2000Mbps&lt;br/&gt;• 月流量：5TB&lt;br/&gt;• IPv4：1个&lt;br/&gt;&lt;br/&gt;库存：充足&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;🇭🇰 HK.IX.Turbo&lt;br/&gt;💰 ¥198/月&lt;br/&gt;• CPU：4 vCPU&lt;br/&gt;• 内存：4GB&lt;br/&gt;• 硬盘：25GB&lt;br/&gt;• 带宽：2000Mbps&lt;br/&gt;• 月流量：5TB&lt;br/&gt;• IPv4：1个&lt;br/&gt;&lt;br/&gt;库存：充足&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2134133089270137052</guid>
-      <pubDate>Sat, 19 Dec 2026 03:45:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>🇭🇰 HK.IX.Core 💰 ¥68/月 • CPU：2 vCPU • 内存：2GB • 硬盘：20GB • 带宽：1500Mbps </title>
-      <link>https://x.com/gwvpsceping/status/2134133070366384506</link>
-      <description>&lt;p&gt;🇭🇰 HK.IX.Core&lt;br/&gt;💰 ¥68/月&lt;br/&gt;• CPU：2 vCPU&lt;br/&gt;• 内存：2GB&lt;br/&gt;• 硬盘：20GB&lt;br/&gt;• 带宽：1500Mbps&lt;br/&gt;• 月流量：2TB&lt;br/&gt;• IPv4：1个&lt;br/&gt;&lt;br/&gt;库存：充足&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;🇭🇰 HK.IX.Core&lt;br/&gt;💰 ¥68/月&lt;br/&gt;• CPU：2 vCPU&lt;br/&gt;• 内存：2GB&lt;br/&gt;• 硬盘：20GB&lt;br/&gt;• 带宽：1500Mbps&lt;br/&gt;• 月流量：2TB&lt;br/&gt;• IPv4：1个&lt;br/&gt;&lt;br/&gt;库存：充足&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2134133070366384506</guid>
-      <pubDate>Sat, 19 Dec 2026 03:45:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>🇭🇰 HK.IX.Nano 💰 ¥25/月 • CPU：1 vCPU • 内存：1GB • 硬盘：15GB • 带宽：1Gbps • </title>
-      <link>https://x.com/gwvpsceping/status/2134133047918485998</link>
-      <description>&lt;p&gt;🇭🇰 HK.IX.Nano&lt;br/&gt;💰 ¥25/月&lt;br/&gt;• CPU：1 vCPU&lt;br/&gt;• 内存：1GB&lt;br/&gt;• 硬盘：15GB&lt;br/&gt;• 带宽：1Gbps&lt;br/&gt;• 月流量：650GB&lt;br/&gt;• IPv4：1个&lt;br/&gt;&lt;br/&gt;库存：充足&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;🇭🇰 HK.IX.Nano&lt;br/&gt;💰 ¥25/月&lt;br/&gt;• CPU：1 vCPU&lt;br/&gt;• 内存：1GB&lt;br/&gt;• 硬盘：15GB&lt;br/&gt;• 带宽：1Gbps&lt;br/&gt;• 月流量：650GB&lt;br/&gt;• IPv4：1个&lt;br/&gt;&lt;br/&gt;库存：充足&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2134133047918485998</guid>
-      <pubDate>Sat, 19 Dec 2026 03:45:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>香港国际BGP网络</title>
-      <link>https://x.com/gwvpsceping/status/2134133032709915021</link>
-      <description>&lt;p&gt;香港国际BGP网络&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;香港国际BGP网络&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2134133032709915021</guid>
-      <pubDate>Sat, 19 Dec 2026 03:45:39 +0000</pubDate>
     </item>
   </channel>
 </rss>

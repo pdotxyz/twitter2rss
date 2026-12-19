@@ -6,7 +6,17 @@
     <description>Posts from x.com/fingraph66</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 19 Dec 2026 18:08:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 19:08:00 +0000</lastBuildDate>
+    <item>
+      <title>Media post</title>
+      <link>https://x.com/fingraph66/status/2134365146688663562</link>
+      <description>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ4yz72bkAA8Fk7.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ4yz72bkAA8Fk7.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fingraph66/status/2134365146688663562</guid>
+      <pubDate>Sat, 19 Dec 2026 19:08:00 +0000</pubDate>
+    </item>
     <item>
       <title>Media post</title>
       <link>https://x.com/fingraph66/status/2134350047454351418</link>
@@ -998,16 +1008,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZn-PTbbAAAq5q7.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fingraph66/status/2133090749264826831</guid>
       <pubDate>Wed, 16 Dec 2026 06:44:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>据边际Lab × FinGraph财经图集团队测算，当月反映企业结汇意愿的结汇率为63.14%，较上</title>
-      <link>https://x.com/fingraph66/status/2133075649984188840</link>
-      <description>&lt;p&gt;据边际Lab × FinGraph财经图集团队测算，当月反映企业结汇意愿的结汇率为63.14%，较上月回落0.21个百分点；与此同时，衡量购汇意愿的售汇率则明显攀升1.79个百分点至61.11%。&lt;br/&gt;来源：边际Lab x FinGraph财经图集&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZn9_DWbgAAvx4w.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;据边际Lab × FinGraph财经图集团队测算，当月反映企业结汇意愿的结汇率为63.14%，较上月回落0.21个百分点；与此同时，衡量购汇意愿的售汇率则明显攀升1.79个百分点至61.11%。&lt;br/&gt;来源：边际Lab x FinGraph财经图集&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZn9_DWbgAAvx4w.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fingraph66/status/2133075649984188840</guid>
-      <pubDate>Wed, 16 Dec 2026 05:44:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
