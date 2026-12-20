@@ -6,7 +6,17 @@
     <description>Posts from x.com/fingraph66</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 19 Dec 2026 22:09:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 23:08:00 +0000</lastBuildDate>
+    <item>
+      <title>Media post</title>
+      <link>https://x.com/fingraph66/status/2134425544876036528</link>
+      <description>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ5LATWbYAAF0qR.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ5LATWbYAAF0qR.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fingraph66/status/2134425544876036528</guid>
+      <pubDate>Sat, 19 Dec 2026 23:08:00 +0000</pubDate>
+    </item>
     <item>
       <title>Media post</title>
       <link>https://x.com/fingraph66/status/2134410696943448186</link>
@@ -998,16 +1008,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZn-2fBa8AAqfQ3.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fingraph66/status/2133136802999624123</guid>
       <pubDate>Wed, 16 Dec 2026 09:47:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>尽管AI相关企业债的绝对买卖价差明显更宽，但高盛进一步发现，这并非意味着该板块出现</title>
-      <link>https://x.com/fingraph66/status/2133124220162806257</link>
-      <description>&lt;p&gt;尽管AI相关企业债的绝对买卖价差明显更宽，但高盛进一步发现，这并非意味着该板块出现了脱离基本面的流动性问题；在将买卖价差按过去一个月已实现利差波动率进行标准化后，无论是在投资级还是高收益级市场，AI相关债券的“每单位波动率交易成本”均与非AI债券基本一致（高收益AI债在今年多数时间甚至低于非AI债）。AI债券确实需要更高的边际交易成本与新发折价，但这主要是对更高利差波动率、买方基数较窄以及庞大发债管线的合理风险定价。&lt;br/&gt;来源：高盛&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZoBEHcaMAADt6B.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;尽管AI相关企业债的绝对买卖价差明显更宽，但高盛进一步发现，这并非意味着该板块出现了脱离基本面的流动性问题；在将买卖价差按过去一个月已实现利差波动率进行标准化后，无论是在投资级还是高收益级市场，AI相关债券的“每单位波动率交易成本”均与非AI债券基本一致（高收益AI债在今年多数时间甚至低于非AI债）。AI债券确实需要更高的边际交易成本与新发折价，但这主要是对更高利差波动率、买方基数较窄以及庞大发债管线的合理风险定价。&lt;br/&gt;来源：高盛&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZoBEHcaMAADt6B.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fingraph66/status/2133124220162806257</guid>
-      <pubDate>Wed, 16 Dec 2026 08:57:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
