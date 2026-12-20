@@ -6,7 +6,17 @@
     <description>Posts from x.com/ProfTomYeh</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 19 Dec 2026 15:15:11 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 18:34:18 +0000</lastBuildDate>
+    <item>
+      <title>在浏览器中从头开始构建矢量数据库 👉 http://byhand.ai/vdb 1. 从文档或您自己的文件</title>
+      <link>https://x.com/ProfTomYeh/status/2134719054061420697</link>
+      <description>&lt;p&gt;在浏览器中从头开始构建矢量数据库 👉 http://byhand.ai/vdb&lt;br/&gt;&lt;br/&gt;1. 从文档或您自己的文件开始：它永远不会离开您的计算机&lt;br/&gt;2.将其切成块，并选择大小和重叠&lt;br/&gt;3. 使用 MiniLM 或 MPNet 嵌入每个块，并将数据库视为数字行&lt;br/&gt;4.问一个问题：每一行有一个点积，同样的一个注意力&lt;br/&gt;&lt;br/&gt;~ 叶通教授&lt;/p&gt;&lt;p&gt;Build a vector database from scratch, in your browser 👉 http://byhand.ai/vdb&lt;br/&gt;&lt;br/&gt;1. Start with a document, or your own file: it never leaves your computer&lt;br/&gt;2. Cut it into chunks, and choose the size and the overlap&lt;br/&gt;3. Embed every chunk with MiniLM or MPNet, and see the database as rows of numbers&lt;br/&gt;4. Ask a question: one dot product with every row, the same one attention does&lt;br/&gt;&lt;br/&gt;~ Prof. Tom Yeh&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/ext_tw_video_thumb/2134719038588682240/pu/img/sXLe1KNa7m57IWlw.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;在浏览器中从头开始构建矢量数据库 👉 http://byhand.ai/vdb&lt;br/&gt;&lt;br/&gt;1. 从文档或您自己的文件开始：它永远不会离开您的计算机&lt;br/&gt;2.将其切成块，并选择大小和重叠&lt;br/&gt;3. 使用 MiniLM 或 MPNet 嵌入每个块，并将数据库视为数字行&lt;br/&gt;4.问一个问题：每一行有一个点积，同样的一个注意力&lt;br/&gt;&lt;br/&gt;~ 叶通教授&lt;/p&gt;&lt;p&gt;Build a vector database from scratch, in your browser 👉 http://byhand.ai/vdb&lt;br/&gt;&lt;br/&gt;1. Start with a document, or your own file: it never leaves your computer&lt;br/&gt;2. Cut it into chunks, and choose the size and the overlap&lt;br/&gt;3. Embed every chunk with MiniLM or MPNet, and see the database as rows of numbers&lt;br/&gt;4. Ask a question: one dot product with every row, the same one attention does&lt;br/&gt;&lt;br/&gt;~ Prof. Tom Yeh&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/ext_tw_video_thumb/2134719038588682240/pu/img/sXLe1KNa7m57IWlw.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/ProfTomYeh/status/2134719054061420697</guid>
+      <pubDate>Sun, 20 Dec 2026 18:34:18 +0000</pubDate>
+    </item>
     <item>
       <title>看看 @MistralAI 的 Mistral 5 Nano 内部：一个内存、一个选择器和三个流，所有 40 层</title>
       <link>https://x.com/ProfTomYeh/status/2134306556149744012</link>
