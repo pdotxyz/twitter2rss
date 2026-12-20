@@ -6,7 +6,15 @@
     <description>Posts from x.com/WatcherGuru</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 20 Dec 2026 20:42:47 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 22:26:12 +0000</lastBuildDate>
+    <item>
+      <title>https://watcherguru.com/alert/2YEpkGl</title>
+      <link>https://x.com/WatcherGuru/status/2134777413334716896</link>
+      <description>&lt;p&gt;https://watcherguru.com/alert/2YEpkGl&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;https://watcherguru.com/alert/2YEpkGl&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/WatcherGuru/status/2134777413334716896</guid>
+      <pubDate>Sun, 20 Dec 2026 22:26:12 +0000</pubDate>
+    </item>
     <item>
       <title>如果您点击帖子，您仍然可以看到参与度指标，但不能在主提要中看到。 Elon 的推理是：</title>
       <link>https://x.com/WatcherGuru/status/2134751386977935847</link>
@@ -916,14 +924,6 @@
       <content:encoded>&lt;p&gt;刚刚：🇨🇳 美国银行警告中国可能出现衰退。&lt;/p&gt;&lt;p&gt;JUST IN: 🇨🇳 Bank of America warns of potential recession in China.&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/WatcherGuru/status/2133081256556384449</guid>
       <pubDate>Wed, 16 Dec 2026 06:06:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>https://watcherguru.com/alert/ufkU8qL</title>
-      <link>https://x.com/WatcherGuru/status/2133043497745944872</link>
-      <description>&lt;p&gt;https://watcherguru.com/alert/ufkU8qL&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;https://watcherguru.com/alert/ufkU8qL&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/WatcherGuru/status/2133043497745944872</guid>
-      <pubDate>Wed, 16 Dec 2026 03:36:14 +0000</pubDate>
     </item>
   </channel>
 </rss>

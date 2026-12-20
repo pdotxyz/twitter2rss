@@ -6,7 +6,17 @@
     <description>Posts from x.com/dotey</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 20 Dec 2026 21:12:55 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 22:28:51 +0000</lastBuildDate>
+    <item>
+      <title>如果你的 Agent 需要访问 Twitter 内容，包括 X Article 都可以，可以试试 fxtwitter </title>
+      <link>https://x.com/dotey/status/2134778081307173318</link>
+      <description>&lt;p&gt;如果你的 Agent 需要访问 Twitter 内容，包括 X Article 都可以，可以试试 fxtwitter API，开源免费，API 限制是每个 IP 地址每分钟 1000 次请求，普通用途足够了。&lt;br/&gt;&lt;br/&gt;只要告诉你的 Agent 用 fxtwitter 请求即可。&lt;br/&gt;&lt;br/&gt;相关文档：https://docs.fxembed.com/api/introduction/&lt;br/&gt;&lt;br/&gt;顺便说一下，其实我本来都不知道还可以这么做，之前把 X 链接扔给 Antigravity，居然直接给我抓下来了，回头看了下会话历史，原来是主动用了 fxtwitter 的 API。&lt;br/&gt;&lt;br/&gt;不过有的模型并不知道，可能需要主动说一下。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaBBAyPW0AAK3FU.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;如果你的 Agent 需要访问 Twitter 内容，包括 X Article 都可以，可以试试 fxtwitter API，开源免费，API 限制是每个 IP 地址每分钟 1000 次请求，普通用途足够了。&lt;br/&gt;&lt;br/&gt;只要告诉你的 Agent 用 fxtwitter 请求即可。&lt;br/&gt;&lt;br/&gt;相关文档：https://docs.fxembed.com/api/introduction/&lt;br/&gt;&lt;br/&gt;顺便说一下，其实我本来都不知道还可以这么做，之前把 X 链接扔给 Antigravity，居然直接给我抓下来了，回头看了下会话历史，原来是主动用了 fxtwitter 的 API。&lt;br/&gt;&lt;br/&gt;不过有的模型并不知道，可能需要主动说一下。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaBBAyPW0AAK3FU.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/dotey/status/2134778081307173318</guid>
+      <pubDate>Sun, 20 Dec 2026 22:28:51 +0000</pubDate>
+    </item>
     <item>
       <title>这比喻绝了： “向头部 AI 实验室购买网络安全防御服务，就好比向纵火犯买灭火器” --- </title>
       <link>https://x.com/dotey/status/2134758973353886068</link>
