@@ -6,7 +6,15 @@
     <description>Posts from x.com/FarsideUK</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 20 Dec 2026 16:06:58 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 21:27:33 +0000</lastBuildDate>
+    <item>
+      <title>RT @FarsideUK: https://x.com/i/article/2134742212579614720</title>
+      <link>https://x.com/FarsideUK/status/2134762654409572414</link>
+      <description>&lt;p&gt;https://x.com/i/article/2134742212579614720&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;https://x.com/i/article/2134742212579614720&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/FarsideUK/status/2134762654409572414</guid>
+      <pubDate>Sun, 20 Dec 2026 21:27:33 +0000</pubDate>
+    </item>
     <item>
       <title>是否允许独立的 secp256k1 叶子根本不重要</title>
       <link>https://x.com/FarsideUK/status/2134681977533923343</link>
@@ -871,14 +879,6 @@
       <description>&lt;p&gt;Solana ETF 每日流量 - 美元&lt;br/&gt;&lt;br/&gt;按位 ($BSOL): 0 百万&lt;/p&gt;&lt;p&gt;Solana ETF Daily Flow - US$&lt;br/&gt;&lt;br/&gt;Bitwise ($BSOL): 0 million&lt;/p&gt;</description>
       <content:encoded>&lt;p&gt;Solana ETF 每日流量 - 美元&lt;br/&gt;&lt;br/&gt;按位 ($BSOL): 0 百万&lt;/p&gt;&lt;p&gt;Solana ETF Daily Flow - US$&lt;br/&gt;&lt;br/&gt;Bitwise ($BSOL): 0 million&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/FarsideUK/status/2133353732104429588</guid>
-      <pubDate>Thu, 17 Dec 2026 00:09:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Hyperliquid ETF 每日流量 - 美元 Bitwise（$BHYP）：280 万</title>
-      <link>https://x.com/FarsideUK/status/2133353732066685159</link>
-      <description>&lt;p&gt;Hyperliquid ETF 每日流量 - 美元&lt;br/&gt;&lt;br/&gt;Bitwise（$BHYP）：280 万&lt;/p&gt;&lt;p&gt;Hyperliquid ETF Daily Flow - US$&lt;br/&gt;&lt;br/&gt;Bitwise ($BHYP): 2.8 million&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Hyperliquid ETF 每日流量 - 美元&lt;br/&gt;&lt;br/&gt;Bitwise（$BHYP）：280 万&lt;/p&gt;&lt;p&gt;Hyperliquid ETF Daily Flow - US$&lt;br/&gt;&lt;br/&gt;Bitwise ($BHYP): 2.8 million&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/FarsideUK/status/2133353732066685159</guid>
       <pubDate>Thu, 17 Dec 2026 00:09:00 +0000</pubDate>
     </item>
   </channel>
