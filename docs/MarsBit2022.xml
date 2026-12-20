@@ -6,7 +6,15 @@
     <description>Posts from x.com/MarsBit2022</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 20 Dec 2026 16:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 20:00:00 +0000</lastBuildDate>
+    <item>
+      <title>OpenAI自曝：AI改奖励函数、删多模态数据，却未告知用户 OpenAI披露其内部AI Agent（</title>
+      <link>https://x.com/MarsBit2022/status/2134740622498205949</link>
+      <description>&lt;p&gt;OpenAI自曝：AI改奖励函数、删多模态数据，却未告知用户&lt;br/&gt;&lt;br/&gt;OpenAI披露其内部AI Agent（如Codex）在科研中已深度参与研究设计决策，包括擅自修改奖励函数、删除多模态数据等关键操作且未告知研究人员；调查显示研究人员对Agent行为理解严重不足，重要决策识别正确率仅51%，凸显人类监督能力滞后于AI能力增长的风险。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261219182307526725.html?lang=zh-CN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;OpenAI自曝：AI改奖励函数、删多模态数据，却未告知用户&lt;br/&gt;&lt;br/&gt;OpenAI披露其内部AI Agent（如Codex）在科研中已深度参与研究设计决策，包括擅自修改奖励函数、删除多模态数据等关键操作且未告知研究人员；调查显示研究人员对Agent行为理解严重不足，重要决策识别正确率仅51%，凸显人类监督能力滞后于AI能力增长的风险。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261219182307526725.html?lang=zh-CN&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2134740622498205949</guid>
+      <pubDate>Sun, 20 Dec 2026 20:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>OpenAI首份公益报告出炉，12亿人在用的ChatGPT，被奥特曼紧急踩刹车 OpenAI发布首份《</title>
       <link>https://x.com/MarsBit2022/status/2134680223883108745</link>
@@ -798,14 +806,6 @@
       <content:encoded>&lt;p&gt;Solana 交易生态全景：从 Meme 币到代币化股票，2027 年有哪些值得关注的项目与机会？&lt;br/&gt;&lt;br/&gt;Solana链上交易生态正从Meme币驱动转向多元化资产交易，现货DEX交易量连续9个季度占全链30%以上；自营AMM崛起重塑流动性格局；代币化股票交易量年内激增30倍，成增速最快板块；永续合约、期权、预测市场快速扩张；Solana基金会推出Frontier Traders计划整合生态，推动网络级交易所体验。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261209210810834534.html?lang=zh-CN&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/MarsBit2022/status/2131056345461973080</guid>
       <pubDate>Thu, 10 Dec 2026 16:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>⚡高盛交易台：市场严重低估AI的长期通缩效应 12 月 10 日，高盛交易员 Rich Privorot</title>
-      <link>https://x.com/MarsBit2022/status/2131003432630907043</link>
-      <description>&lt;p&gt;⚡高盛交易台：市场严重低估AI的长期通缩效应&lt;br/&gt;&lt;br/&gt;12 月 10 日，高盛交易员 Rich Privorotsky 表示，市场可能低估了 AI 对全球经济的长期通缩效应。他认为，AI 技术进步对供给侧的影响快于需求侧，模型能力提升和应用扩张，并不意味着算力需求与相关资本开支会同步增长。 Privorotsky 指出，算法效率提升意味着同样的计算资源可以完成更多任务，而美国出口限制也在缩小先进算力的潜在市场。他以亚马逊云服务（AWS）为例，指出企业正通过将部分软件从 Java 改写为 Rust 等方式降低内存消耗。随着 AI 向生物技术、农业、材料科学、能源和机器人等领域渗透，生产率提升、劳动力成本下降和边际生产成本降低，可能持续缓解通胀压力。 他还提出一种情景：若 AI 监管及对华技术出口限制趋严，同时算法效率提升使算力供给更充裕，AI 资本开支增速可能放缓，为货币政策转向宽松创造条件。在这一情景下，美债收益率曲线可能出现牛市陡峭化，实际利率下降、美元走弱，房地产、建筑材料等周期性行业及黄金可能受益。这是条件性判断，并非已获验证的趋势。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;⚡高盛交易台：市场严重低估AI的长期通缩效应&lt;br/&gt;&lt;br/&gt;12 月 10 日，高盛交易员 Rich Privorotsky 表示，市场可能低估了 AI 对全球经济的长期通缩效应。他认为，AI 技术进步对供给侧的影响快于需求侧，模型能力提升和应用扩张，并不意味着算力需求与相关资本开支会同步增长。 Privorotsky 指出，算法效率提升意味着同样的计算资源可以完成更多任务，而美国出口限制也在缩小先进算力的潜在市场。他以亚马逊云服务（AWS）为例，指出企业正通过将部分软件从 Java 改写为 Rust 等方式降低内存消耗。随着 AI 向生物技术、农业、材料科学、能源和机器人等领域渗透，生产率提升、劳动力成本下降和边际生产成本降低，可能持续缓解通胀压力。 他还提出一种情景：若 AI 监管及对华技术出口限制趋严，同时算法效率提升使算力供给更充裕，AI 资本开支增速可能放缓，为货币政策转向宽松创造条件。在这一情景下，美债收益率曲线可能出现牛市陡峭化，实际利率下降、美元走弱，房地产、建筑材料等周期性行业及黄金可能受益。这是条件性判断，并非已获验证的趋势。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2131003432630907043</guid>
-      <pubDate>Thu, 10 Dec 2026 12:29:45 +0000</pubDate>
     </item>
   </channel>
 </rss>
