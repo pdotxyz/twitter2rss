@@ -6,7 +6,15 @@
     <description>Posts from x.com/Polymarket</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 20 Dec 2026 10:22:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 11:16:00 +0000</lastBuildDate>
+    <item>
+      <title>最新消息：特斯拉透露，该公司目前雇佣了超过 25,000 名德克萨斯人，仅 2026 年就支付</title>
+      <link>https://x.com/Polymarket/status/2134608752036708381</link>
+      <description>&lt;p&gt;最新消息：特斯拉透露，该公司目前雇佣了超过 25,000 名德克萨斯人，仅 2026 年就支付了 24 亿美元的工资。&lt;/p&gt;&lt;p&gt;JUST IN: Tesla reveals it now employs over 25,000 Texans, paying $2.4 billion in wages in 2026 alone.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;最新消息：特斯拉透露，该公司目前雇佣了超过 25,000 名德克萨斯人，仅 2026 年就支付了 24 亿美元的工资。&lt;/p&gt;&lt;p&gt;JUST IN: Tesla reveals it now employs over 25,000 Texans, paying $2.4 billion in wages in 2026 alone.&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/Polymarket/status/2134608752036708381</guid>
+      <pubDate>Sun, 20 Dec 2026 11:16:00 +0000</pubDate>
+    </item>
     <item>
       <title>刚刚：日本将向乌克兰提供额外 3,500,000,000.00 美元的财政援助。</title>
       <link>https://x.com/Polymarket/status/2134595162307547501</link>
@@ -834,14 +842,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ2cmjtWQAAZ6u_.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/Polymarket/status/2134034720220651795</guid>
       <pubDate>Fri, 18 Dec 2026 21:15:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>末日上映周末票房预测： https://polymarket.com/r/yfIQnzK</title>
-      <link>https://x.com/Polymarket/status/2134032899494367701</link>
-      <description>&lt;p&gt;末日上映周末票房预测：&lt;br/&gt;https://polymarket.com/r/yfIQnzK&lt;/p&gt;&lt;p&gt;Doomsday opening weekend box office forecast:&lt;br/&gt;https://polymarket.com/r/yfIQnzK&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;末日上映周末票房预测：&lt;br/&gt;https://polymarket.com/r/yfIQnzK&lt;/p&gt;&lt;p&gt;Doomsday opening weekend box office forecast:&lt;br/&gt;https://polymarket.com/r/yfIQnzK&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/Polymarket/status/2134032899494367701</guid>
-      <pubDate>Fri, 18 Dec 2026 21:07:46 +0000</pubDate>
     </item>
   </channel>
 </rss>
