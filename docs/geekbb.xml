@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 20 Dec 2026 01:12:27 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 03:39:52 +0000</lastBuildDate>
+    <item>
+      <title>终于统计到自己 30 天的 AI 用量了。以前用得太散，不管什么模型，哪里能白嫖就去哪，</title>
+      <link>https://x.com/geekbb/status/2134493964640416058</link>
+      <description>&lt;p&gt;终于统计到自己 30 天的 AI 用量了。以前用得太散，不管什么模型，哪里能白嫖就去哪，哪里便宜就用哪，一直算不清总数。&lt;br/&gt;&lt;br/&gt;最近把用量全切到了 Gemini，一个月跑了 5.5 亿 Token，跟大佬们比算小巫见大巫。&lt;br/&gt;&lt;br/&gt;如果按 Gemini API 计费，账单是 $237.23，约合人民币 1,591 元。要不是缓存命中率高，总额得超过 $1,400，约合人民币 9,387 元。&lt;br/&gt;&lt;br/&gt;没有订阅的话，这谁用得起。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ88pREbAAANo-Y.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;终于统计到自己 30 天的 AI 用量了。以前用得太散，不管什么模型，哪里能白嫖就去哪，哪里便宜就用哪，一直算不清总数。&lt;br/&gt;&lt;br/&gt;最近把用量全切到了 Gemini，一个月跑了 5.5 亿 Token，跟大佬们比算小巫见大巫。&lt;br/&gt;&lt;br/&gt;如果按 Gemini API 计费，账单是 $237.23，约合人民币 1,591 元。要不是缓存命中率高，总额得超过 $1,400，约合人民币 9,387 元。&lt;br/&gt;&lt;br/&gt;没有订阅的话，这谁用得起。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ88pREbAAANo-Y.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2134493964640416058</guid>
+      <pubDate>Sun, 20 Dec 2026 03:39:52 +0000</pubDate>
+    </item>
     <item>
       <title>云黑苹果🤣 世界发展的太快，我跟不上了。</title>
       <link>https://x.com/geekbb/status/2134456866432495814</link>

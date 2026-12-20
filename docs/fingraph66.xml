@@ -6,7 +6,17 @@
     <description>Posts from x.com/fingraph66</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 20 Dec 2026 02:55:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 03:56:00 +0000</lastBuildDate>
+    <item>
+      <title>Media post</title>
+      <link>https://x.com/fingraph66/status/2134498022180680133</link>
+      <description>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ5LfJobwAAypzY.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ5LfJobwAAypzY.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fingraph66/status/2134498022180680133</guid>
+      <pubDate>Sun, 20 Dec 2026 03:56:00 +0000</pubDate>
+    </item>
     <item>
       <title>Media post</title>
       <link>https://x.com/fingraph66/status/2134482671208181797</link>
@@ -998,16 +1008,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZn_wuAbIAAV3D4.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fingraph66/status/2133198207706611856</guid>
       <pubDate>Wed, 16 Dec 2026 13:51:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>彭博新能源财经预测，假设霍尔木兹海峡于2027年4月全面重开，全球原油市场将从2026年</title>
-      <link>https://x.com/fingraph66/status/2133191412762194033</link>
-      <description>&lt;p&gt;彭博新能源财经预测，假设霍尔木兹海峡于2027年4月全面重开，全球原油市场将从2026年二、三季度日均短缺约250万至400万桶的极端紧缺状态，在四季度迅速转为日均过剩逾100万桶，且2027年四季度过剩规模可能扩大至近400万桶/日。除伊朗外，几乎所有中东产油国目前出口量均已高于3月水平，高油价同时刺激了全球其他地区增产并抑制需求。若不再出现重大供应中断，2027年油价或下探每桶50美元（基准预测为80美元），这将有助于缓解战争引发的通胀冲击，为美联储等央行降息腾出空间。&lt;br/&gt;来源：Bloomberg&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZoHZD-a8AA__U3.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;彭博新能源财经预测，假设霍尔木兹海峡于2027年4月全面重开，全球原油市场将从2026年二、三季度日均短缺约250万至400万桶的极端紧缺状态，在四季度迅速转为日均过剩逾100万桶，且2027年四季度过剩规模可能扩大至近400万桶/日。除伊朗外，几乎所有中东产油国目前出口量均已高于3月水平，高油价同时刺激了全球其他地区增产并抑制需求。若不再出现重大供应中断，2027年油价或下探每桶50美元（基准预测为80美元），这将有助于缓解战争引发的通胀冲击，为美联储等央行降息腾出空间。&lt;br/&gt;来源：Bloomberg&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZoHZD-a8AA__U3.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fingraph66/status/2133191412762194033</guid>
-      <pubDate>Wed, 16 Dec 2026 13:24:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

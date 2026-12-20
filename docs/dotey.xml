@@ -6,7 +6,15 @@
     <description>Posts from x.com/dotey</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 19 Dec 2026 23:34:57 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 01:56:00 +0000</lastBuildDate>
+    <item>
+      <title>RT @dingyi: OpenCode 的母公司 Anomaly 刚开源了一个叫 Darkline 的免费 PDF 阅读和编辑器，用 Ru</title>
+      <link>https://x.com/dingyi/status/2134467824014004471</link>
+      <description>&lt;p&gt;OpenCode 的母公司 Anomaly 刚开源了一个叫 Darkline 的免费 PDF 阅读和编辑器，用 Rust 写的原生应用，支持 macOS、Windows、Linux，甚至能直接在网页里打开用。&lt;br/&gt;&lt;br/&gt;https://anoma.ly/darkline/&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;OpenCode 的母公司 Anomaly 刚开源了一个叫 Darkline 的免费 PDF 阅读和编辑器，用 Rust 写的原生应用，支持 macOS、Windows、Linux，甚至能直接在网页里打开用。&lt;br/&gt;&lt;br/&gt;https://anoma.ly/darkline/&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/dingyi/status/2134467824014004471</guid>
+      <pubDate>Sun, 20 Dec 2026 01:56:00 +0000</pubDate>
+    </item>
     <item>
       <title>RT @chunxiangai: 具身智能行业的兄弟们，你们辛苦了！现在，在游戏中实现人物的动作骨骼绑定和姿态开发</title>
       <link>https://x.com/chunxiangai/status/2134432327845704079</link>
