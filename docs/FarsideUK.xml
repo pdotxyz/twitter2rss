@@ -6,7 +6,15 @@
     <description>Posts from x.com/FarsideUK</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 19 Dec 2026 09:00:23 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 16:06:58 +0000</lastBuildDate>
+    <item>
+      <title>是否允许独立的 secp256k1 叶子根本不重要</title>
+      <link>https://x.com/FarsideUK/status/2134681977533923343</link>
+      <description>&lt;p&gt;是否允许独立的 secp256k1 叶子根本不重要&lt;/p&gt;&lt;p&gt;Whether a standalone secp256k1 leaf is allowed or not, is not at all important&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;是否允许独立的 secp256k1 叶子根本不重要&lt;/p&gt;&lt;p&gt;Whether a standalone secp256k1 leaf is allowed or not, is not at all important&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/FarsideUK/status/2134681977533923343</guid>
+      <pubDate>Sun, 20 Dec 2026 16:06:58 +0000</pubDate>
+    </item>
     <item>
       <title>𝗕𝗶𝘁𝗰𝗼𝗶𝗻 𝗘𝗧𝗙 𝗙𝗹𝗼𝘄 (𝗨𝗦$ 𝗺𝗶𝗹𝗹𝗶𝗼𝗻) – 每周总结 总净流量：-902.4 IBIT：-433.2 比特币：</title>
       <link>https://x.com/FarsideUK/status/2134212236050853934</link>
@@ -872,16 +880,6 @@
       <content:encoded>&lt;p&gt;Hyperliquid ETF 每日流量 - 美元&lt;br/&gt;&lt;br/&gt;Bitwise（$BHYP）：280 万&lt;/p&gt;&lt;p&gt;Hyperliquid ETF Daily Flow - US$&lt;br/&gt;&lt;br/&gt;Bitwise ($BHYP): 2.8 million&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/FarsideUK/status/2133353732066685159</guid>
       <pubDate>Thu, 17 Dec 2026 00:09:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>比特币 ETF 每日流量 - 美元 灰度（$GBTC）：-2290 万</title>
-      <link>https://x.com/FarsideUK/status/2133347623566299332</link>
-      <description>&lt;p&gt;比特币 ETF 每日流量 - 美元&lt;br/&gt;&lt;br/&gt;灰度（$GBTC）：-2290 万&lt;/p&gt;&lt;p&gt;Bitcoin ETF Daily Flow - US$&lt;br/&gt;&lt;br/&gt;Grayscale ($GBTC): -22.9 million&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZssW9yWsAETBA7.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;比特币 ETF 每日流量 - 美元&lt;br/&gt;&lt;br/&gt;灰度（$GBTC）：-2290 万&lt;/p&gt;&lt;p&gt;Bitcoin ETF Daily Flow - US$&lt;br/&gt;&lt;br/&gt;Grayscale ($GBTC): -22.9 million&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZssW9yWsAETBA7.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/FarsideUK/status/2133347623566299332</guid>
-      <pubDate>Wed, 16 Dec 2026 23:44:43 +0000</pubDate>
     </item>
   </channel>
 </rss>
