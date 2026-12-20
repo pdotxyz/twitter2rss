@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 20 Dec 2026 03:39:52 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 12:23:58 +0000</lastBuildDate>
+    <item>
+      <title>Fences 免费、开源平替，适用于 Windows 11 和 10。 用 Rust 写的 Windows 桌面整理器</title>
+      <link>https://x.com/geekbb/status/2134625855456637175</link>
+      <description>&lt;p&gt;Fences 免费、开源平替，适用于 Windows 11 和 10。&lt;br/&gt;&lt;br/&gt;用 Rust 写的 Windows 桌面整理器，任务管理器里静置只吃 2 到 5 MB 内存，带 11 国语言和便携模式。&lt;br/&gt;&lt;br/&gt;把桌面做成 Fluent/Liquid Glass 风格的分区栅栏，能嵌实时文件夹、合多标签页、建智能筛选栏，按 Ctrl + Alt + Space 还能顶层呼出 Peek 并用拼音或 Everything 搜文件。&lt;br/&gt;&lt;br/&gt;https://github.com/DayuanJiang/PecoFence&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2134625617966755840/img/TJRvcLmap2MB5FQe.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Fences 免费、开源平替，适用于 Windows 11 和 10。&lt;br/&gt;&lt;br/&gt;用 Rust 写的 Windows 桌面整理器，任务管理器里静置只吃 2 到 5 MB 内存，带 11 国语言和便携模式。&lt;br/&gt;&lt;br/&gt;把桌面做成 Fluent/Liquid Glass 风格的分区栅栏，能嵌实时文件夹、合多标签页、建智能筛选栏，按 Ctrl + Alt + Space 还能顶层呼出 Peek 并用拼音或 Everything 搜文件。&lt;br/&gt;&lt;br/&gt;https://github.com/DayuanJiang/PecoFence&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2134625617966755840/img/TJRvcLmap2MB5FQe.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2134625855456637175</guid>
+      <pubDate>Sun, 20 Dec 2026 12:23:58 +0000</pubDate>
+    </item>
     <item>
       <title>终于统计到自己 30 天的 AI 用量了。以前用得太散，不管什么模型，哪里能白嫖就去哪，</title>
       <link>https://x.com/geekbb/status/2134493964640416058</link>
