@@ -6,7 +6,15 @@
     <description>Posts from x.com/Polymarket</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 19 Dec 2026 23:12:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 00:02:00 +0000</lastBuildDate>
+    <item>
+      <title>最新报道：Signal 总裁警告称，由于人工智能代理的兴起，该消息应用程序可能无法在 1-</title>
+      <link>https://x.com/Polymarket/status/2134439134731374861</link>
+      <description>&lt;p&gt;最新报道：Signal 总裁警告称，由于人工智能代理的兴起，该消息应用程序可能无法在 1-2 年内保证私人对话。&lt;/p&gt;&lt;p&gt;JUST IN: Signal’s president warns the messaging app may no longer be able to guarantee private conversations within 1–2 years due to the rise of AI agents.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;最新报道：Signal 总裁警告称，由于人工智能代理的兴起，该消息应用程序可能无法在 1-2 年内保证私人对话。&lt;/p&gt;&lt;p&gt;JUST IN: Signal’s president warns the messaging app may no longer be able to guarantee private conversations within 1–2 years due to the rise of AI agents.&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/Polymarket/status/2134439134731374861</guid>
+      <pubDate>Sun, 20 Dec 2026 00:02:00 +0000</pubDate>
+    </item>
     <item>
       <title>突发新闻：法国部署了 7 万名警察，当局在全国反政府抗议活动中发射催泪瓦斯并逮捕了</title>
       <link>https://x.com/Polymarket/status/2134426551295037744</link>
@@ -832,14 +840,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ16Rb6WIAAffXh.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/Polymarket/status/2133996971081797788</guid>
       <pubDate>Fri, 18 Dec 2026 18:45:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>马可有 60% 的机会在 2028 年参选。 https://poly.market/DCDHIa8</title>
-      <link>https://x.com/Polymarket/status/2133995407055188140</link>
-      <description>&lt;p&gt;马可有 60% 的机会在 2028 年参选。&lt;br/&gt;&lt;br/&gt;https://poly.market/DCDHIa8&lt;/p&gt;&lt;p&gt;60% chance Marco runs in 2028.&lt;br/&gt;&lt;br/&gt;https://poly.market/DCDhIa8&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;马可有 60% 的机会在 2028 年参选。&lt;br/&gt;&lt;br/&gt;https://poly.market/DCDHIa8&lt;/p&gt;&lt;p&gt;60% chance Marco runs in 2028.&lt;br/&gt;&lt;br/&gt;https://poly.market/DCDhIa8&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/Polymarket/status/2133995407055188140</guid>
-      <pubDate>Fri, 18 Dec 2026 18:38:47 +0000</pubDate>
     </item>
   </channel>
 </rss>
