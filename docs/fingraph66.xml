@@ -6,7 +6,17 @@
     <description>Posts from x.com/fingraph66</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 20 Dec 2026 04:56:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 05:56:00 +0000</lastBuildDate>
+    <item>
+      <title>Media post</title>
+      <link>https://x.com/fingraph66/status/2134528221181817122</link>
+      <description>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ5Lpt0agAAIWtx.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ5Lpt0agAAIWtx.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fingraph66/status/2134528221181817122</guid>
+      <pubDate>Sun, 20 Dec 2026 05:56:00 +0000</pubDate>
+    </item>
     <item>
       <title>Media post</title>
       <link>https://x.com/fingraph66/status/2134513121783959757</link>
@@ -998,16 +1008,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZoADFkbMAEo7ON.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fingraph66/status/2133228658244329735</guid>
       <pubDate>Wed, 16 Dec 2026 15:52:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>标普500信息技术板块相对MSCI美国防御指数的季度超额收益已跌至约负27个百分点，创下2</title>
-      <link>https://x.com/fingraph66/status/2133213559014228213</link>
-      <description>&lt;p&gt;标普500信息技术板块相对MSCI美国防御指数的季度超额收益已跌至约负27个百分点，创下2000年代初以来罕见差距。按照历史规律，如此极端的板块分化往往在随后三个月引发剧烈反转，但摩根大通交易台指出，临近年末客户普遍不愿在12月轻易加仓。不过，由于对冲基金已大幅降杠杆，且养老金及主权基金季末再平衡预计将带来约1000亿美元股票净买盘，年底前仍存在技术性修复的契机。&lt;br/&gt;来源：Bloomberg&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZn_6w-b0AAlXXb.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;标普500信息技术板块相对MSCI美国防御指数的季度超额收益已跌至约负27个百分点，创下2000年代初以来罕见差距。按照历史规律，如此极端的板块分化往往在随后三个月引发剧烈反转，但摩根大通交易台指出，临近年末客户普遍不愿在12月轻易加仓。不过，由于对冲基金已大幅降杠杆，且养老金及主权基金季末再平衡预计将带来约1000亿美元股票净买盘，年底前仍存在技术性修复的契机。&lt;br/&gt;来源：Bloomberg&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZn_6w-b0AAlXXb.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fingraph66/status/2133213559014228213</guid>
-      <pubDate>Wed, 16 Dec 2026 14:52:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
