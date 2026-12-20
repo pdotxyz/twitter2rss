@@ -6,7 +6,17 @@
     <description>Posts from x.com/fingraph66</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 20 Dec 2026 00:55:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 01:55:00 +0000</lastBuildDate>
+    <item>
+      <title>Media post</title>
+      <link>https://x.com/fingraph66/status/2134467571739234751</link>
+      <description>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ5LYHrbAAA0QeE.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ5LYHrbAAA0QeE.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fingraph66/status/2134467571739234751</guid>
+      <pubDate>Sun, 20 Dec 2026 01:55:00 +0000</pubDate>
+    </item>
     <item>
       <title>Media post</title>
       <link>https://x.com/fingraph66/status/2134452472106151948</link>
@@ -998,16 +1008,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZoHDc4bcAAMUiv.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fingraph66/status/2133176061848408213</guid>
       <pubDate>Wed, 16 Dec 2026 12:23:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>2026年11月境外投资者在银行间市场开展的债券回购交易活跃度显著回升，全月回购交易结</title>
-      <link>https://x.com/fingraph66/status/2133167505564721342</link>
-      <description>&lt;p&gt;2026年11月境外投资者在银行间市场开展的债券回购交易活跃度显著回升，全月回购交易结算总量合计达到1.09万亿元人民币，扭转了10月受假期因素影响的短暂回落。其中，质押式回购交易结算量为6760亿元，较10月大幅增加3727亿元；买断式回购交易结算量攀升至4156亿元，较10月继续增加1020亿元并再创近年高位。&lt;br/&gt;来源：边际Lab x FinGraph财经图集&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZn_afYbQAAESV_.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;2026年11月境外投资者在银行间市场开展的债券回购交易活跃度显著回升，全月回购交易结算总量合计达到1.09万亿元人民币，扭转了10月受假期因素影响的短暂回落。其中，质押式回购交易结算量为6760亿元，较10月大幅增加3727亿元；买断式回购交易结算量攀升至4156亿元，较10月继续增加1020亿元并再创近年高位。&lt;br/&gt;来源：边际Lab x FinGraph财经图集&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZn_afYbQAAESV_.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fingraph66/status/2133167505564721342</guid>
-      <pubDate>Wed, 16 Dec 2026 11:49:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
