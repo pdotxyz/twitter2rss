@@ -6,7 +6,17 @@
     <description>Posts from x.com/dotey</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 20 Dec 2026 01:56:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 06:09:33 +0000</lastBuildDate>
+    <item>
+      <title>看这条 C++ 3D 做的视频和当年 Sora 的官方宣传视频的对比，已经很接近了。如果最终通</title>
+      <link>https://x.com/dotey/status/2134531631582941345</link>
+      <description>&lt;p&gt;看这条 C++ 3D 做的视频和当年 Sora 的官方宣传视频的对比，已经很接近了。如果最终通过代码也能做出高质量的视频而不需要抽卡，那么可以解锁很多视频制作场景。&lt;br/&gt;&lt;br/&gt;C++ 3D 视频，就是让 AI 写一段 C++ 代码，用数学公式直接算出 3D 场景的每一帧画面和配乐，再拼成一段 MP4 视频。&lt;br/&gt;&lt;br/&gt;整个过程不用打开 Blender 这类专业 3D 建模软件，也不靠视频大模型去逐像素生成画面。&lt;br/&gt;&lt;br/&gt;这种纯代码做 3D 视频现阶段也有明显局限。它不擅长表现高度写实的人脸、细微情绪和复杂的毛发衣物。&lt;br/&gt;&lt;br/&gt;人物效果不行也是当前 AI 做 3D 视频的通病，感觉随着模型进化可以很快解决这个问题。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/petergostev/status/2134444426130755726"&gt;@petergostev&lt;/a&gt;&lt;/p&gt;&lt;p&gt;他们试图消灭它，但我们把它带回来了 - 有了 Astra 6.3 和 C++，我们现在有了 Sora&lt;/p&gt;&lt;p&gt;They tried to kill it but we brought it back - with Astra 6.3 &amp;amp; C++ we now have Sora at home&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2134444259814064128/img/Ll4zQxABvuiMDN0d.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;看这条 C++ 3D 做的视频和当年 Sora 的官方宣传视频的对比，已经很接近了。如果最终通过代码也能做出高质量的视频而不需要抽卡，那么可以解锁很多视频制作场景。&lt;br/&gt;&lt;br/&gt;C++ 3D 视频，就是让 AI 写一段 C++ 代码，用数学公式直接算出 3D 场景的每一帧画面和配乐，再拼成一段 MP4 视频。&lt;br/&gt;&lt;br/&gt;整个过程不用打开 Blender 这类专业 3D 建模软件，也不靠视频大模型去逐像素生成画面。&lt;br/&gt;&lt;br/&gt;这种纯代码做 3D 视频现阶段也有明显局限。它不擅长表现高度写实的人脸、细微情绪和复杂的毛发衣物。&lt;br/&gt;&lt;br/&gt;人物效果不行也是当前 AI 做 3D 视频的通病，感觉随着模型进化可以很快解决这个问题。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/petergostev/status/2134444426130755726"&gt;@petergostev&lt;/a&gt;&lt;/p&gt;&lt;p&gt;他们试图消灭它，但我们把它带回来了 - 有了 Astra 6.3 和 C++，我们现在有了 Sora&lt;/p&gt;&lt;p&gt;They tried to kill it but we brought it back - with Astra 6.3 &amp;amp; C++ we now have Sora at home&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2134444259814064128/img/Ll4zQxABvuiMDN0d.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/dotey/status/2134531631582941345</guid>
+      <pubDate>Sun, 20 Dec 2026 06:09:33 +0000</pubDate>
+    </item>
     <item>
       <title>RT @dingyi: OpenCode 的母公司 Anomaly 刚开源了一个叫 Darkline 的免费 PDF 阅读和编辑器，用 Ru</title>
       <link>https://x.com/dingyi/status/2134467824014004471</link>
