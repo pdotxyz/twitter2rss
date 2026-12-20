@@ -6,7 +6,17 @@
     <description>Posts from x.com/xicilion</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 20 Dec 2026 08:11:17 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 09:22:58 +0000</lastBuildDate>
+    <item>
+      <title>我相信再过一个月，写 agent 相关的代码，都会被降级。</title>
+      <link>https://x.com/xicilion/status/2134580309186494545</link>
+      <description>&lt;p&gt;我相信再过一个月，写 agent 相关的代码，都会被降级。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Balder13946731/status/2134459324412141971"&gt;@Balder13946731&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Anthropic就等着ARR暴跌吧，今天我已经听到很多人的反馈，Opus的safeguard已经生效了，果然不出所料，囊括的远远不止大模型的预训练和RL等，甚至包括Agent，语言模型的训练，甚至排序检索的embedding等等在传统MLE和SDE常用的步骤都会触发降级。而且不是research，而是普通的代码工作。&lt;br/&gt;&lt;br/&gt;这就相当于大批企业不再能使用Opus最好的模型，这些token全部被换成了劣质产品。所以现在你用Claude，所有产品的性能都严格低于Neon，Astra，Sol和Deepseek。&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;我相信再过一个月，写 agent 相关的代码，都会被降级。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Balder13946731/status/2134459324412141971"&gt;@Balder13946731&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Anthropic就等着ARR暴跌吧，今天我已经听到很多人的反馈，Opus的safeguard已经生效了，果然不出所料，囊括的远远不止大模型的预训练和RL等，甚至包括Agent，语言模型的训练，甚至排序检索的embedding等等在传统MLE和SDE常用的步骤都会触发降级。而且不是research，而是普通的代码工作。&lt;br/&gt;&lt;br/&gt;这就相当于大批企业不再能使用Opus最好的模型，这些token全部被换成了劣质产品。所以现在你用Claude，所有产品的性能都严格低于Neon，Astra，Sol和Deepseek。&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/xicilion/status/2134580309186494545</guid>
+      <pubDate>Sun, 20 Dec 2026 09:22:58 +0000</pubDate>
+    </item>
     <item>
       <title>今天 deepseek 有些奇怪。</title>
       <link>https://x.com/xicilion/status/2134562267429794142</link>

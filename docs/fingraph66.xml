@@ -6,7 +6,17 @@
     <description>Posts from x.com/fingraph66</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 20 Dec 2026 08:57:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 09:58:00 +0000</lastBuildDate>
+    <item>
+      <title>Media post</title>
+      <link>https://x.com/fingraph66/status/2134589122467471686</link>
+      <description>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ5MFHCbUAArMHJ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ5MFHCbUAArMHJ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fingraph66/status/2134589122467471686</guid>
+      <pubDate>Sun, 20 Dec 2026 09:58:00 +0000</pubDate>
+    </item>
     <item>
       <title>Media post</title>
       <link>https://x.com/fingraph66/status/2134573771583545661</link>
@@ -998,16 +1008,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZoA4B_aYAAvc17.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fingraph66/status/2133290062549053707</guid>
       <pubDate>Wed, 16 Dec 2026 19:56:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>3十四研究表示，市场一致预期2027年标普500总销售额将同比增长14.6%，对应EPS达407美</title>
-      <link>https://x.com/fingraph66/status/2133274711693853005</link>
-      <description>&lt;p&gt;3十四研究表示，市场一致预期2027年标普500总销售额将同比增长14.6%，对应EPS达407美元、指数目标8638点；然而结构性拆解显示，这14.6个百分点的盈利增长中，有多达9.8个百分点完全来自半导体板块——其中仅英伟达一家就贡献5.0个百分点、美光2.5个百分点、博通1.2个百分点，其余所有非半导体行业合计仅贡献4.8个百分点。在半导体驱动近七成增长下，若要标普500个整体扩估值，实际上是要求半导体行业继续扩估值，这在当前环境下恐怕难度高。&lt;br/&gt;来源：34研究&lt;/p&gt;&lt;p&gt;3Fourteen Research表示，市场一致预期2027年标普500总净利润将同比增长14.6%，对应EPS达407美元、指数目标8638点；然而结构拆解显示，这14.6个百分点的盈利增长中，有高达9.8个百分点完全来自半导体板块——其中仅英伟达一家就贡献5.0个百分点、美光2.5个百分点、博通1.2个百分点，其余所有非半导体行业合计仅贡献4.8个百分点。在半导体驱动近七成增长下，若要标普500整体扩估值，实际上是要求半导体行业继续扩估值，这在当前环境下恐怕难度颇高。&lt;br/&gt;来源：3Fourteen Research&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZoAujDasAAquGd.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;3十四研究表示，市场一致预期2027年标普500总销售额将同比增长14.6%，对应EPS达407美元、指数目标8638点；然而结构性拆解显示，这14.6个百分点的盈利增长中，有多达9.8个百分点完全来自半导体板块——其中仅英伟达一家就贡献5.0个百分点、美光2.5个百分点、博通1.2个百分点，其余所有非半导体行业合计仅贡献4.8个百分点。在半导体驱动近七成增长下，若要标普500个整体扩估值，实际上是要求半导体行业继续扩估值，这在当前环境下恐怕难度高。&lt;br/&gt;来源：34研究&lt;/p&gt;&lt;p&gt;3Fourteen Research表示，市场一致预期2027年标普500总净利润将同比增长14.6%，对应EPS达407美元、指数目标8638点；然而结构拆解显示，这14.6个百分点的盈利增长中，有高达9.8个百分点完全来自半导体板块——其中仅英伟达一家就贡献5.0个百分点、美光2.5个百分点、博通1.2个百分点，其余所有非半导体行业合计仅贡献4.8个百分点。在半导体驱动近七成增长下，若要标普500整体扩估值，实际上是要求半导体行业继续扩估值，这在当前环境下恐怕难度颇高。&lt;br/&gt;来源：3Fourteen Research&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZoAujDasAAquGd.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fingraph66/status/2133274711693853005</guid>
-      <pubDate>Wed, 16 Dec 2026 18:55:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
