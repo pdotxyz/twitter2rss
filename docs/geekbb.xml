@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 20 Dec 2026 12:23:58 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 15:02:54 +0000</lastBuildDate>
+    <item>
+      <title>GitHub 有些库应该还是不能访问吧😏</title>
+      <link>https://x.com/geekbb/status/2134665853761458314</link>
+      <description>&lt;p&gt;GitHub 有些库应该还是不能访问吧😏&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/EvanWritesX/status/2134637020228010030"&gt;@EvanWritesX&lt;/a&gt;&lt;/p&gt;&lt;p&gt;国内多所高校开始允许访问 Google、Gmail、维基百科、YouTube 等网站了！&lt;br/&gt;&lt;br/&gt;我扒了一下，目前公开渠道发布了相关通知的高校一共有10所，最早发布的是江苏科技大学。&lt;br/&gt;&lt;br/&gt;12.18 东南大学&lt;br/&gt;12.18 广东技术师范大学&lt;br/&gt;12.18 广州新华学院&lt;br/&gt;12.15 集宁师范学院&lt;br/&gt;12.09 南京航空航天大学&lt;br/&gt;12.04 内蒙古工业大学&lt;br/&gt;12.01 中国石油大学（华东）&lt;br/&gt;11.04 江苏海洋大学&lt;br/&gt;10.29 山东农业大学&lt;br/&gt;09.24 江苏科技大学&lt;br/&gt;&lt;br/&gt;目前实行实名认证、校园网接入、专用浏览器和白名单管理，各校开放范围有所不同。&lt;br/&gt;&lt;br/&gt;这确实是一个值得关注的信号。&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ_A-3GagAAmw7v.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;GitHub 有些库应该还是不能访问吧😏&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/EvanWritesX/status/2134637020228010030"&gt;@EvanWritesX&lt;/a&gt;&lt;/p&gt;&lt;p&gt;国内多所高校开始允许访问 Google、Gmail、维基百科、YouTube 等网站了！&lt;br/&gt;&lt;br/&gt;我扒了一下，目前公开渠道发布了相关通知的高校一共有10所，最早发布的是江苏科技大学。&lt;br/&gt;&lt;br/&gt;12.18 东南大学&lt;br/&gt;12.18 广东技术师范大学&lt;br/&gt;12.18 广州新华学院&lt;br/&gt;12.15 集宁师范学院&lt;br/&gt;12.09 南京航空航天大学&lt;br/&gt;12.04 内蒙古工业大学&lt;br/&gt;12.01 中国石油大学（华东）&lt;br/&gt;11.04 江苏海洋大学&lt;br/&gt;10.29 山东农业大学&lt;br/&gt;09.24 江苏科技大学&lt;br/&gt;&lt;br/&gt;目前实行实名认证、校园网接入、专用浏览器和白名单管理，各校开放范围有所不同。&lt;br/&gt;&lt;br/&gt;这确实是一个值得关注的信号。&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ_A-3GagAAmw7v.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2134665853761458314</guid>
+      <pubDate>Sun, 20 Dec 2026 15:02:54 +0000</pubDate>
+    </item>
     <item>
       <title>Fences 免费、开源平替，适用于 Windows 11 和 10。 用 Rust 写的 Windows 桌面整理器</title>
       <link>https://x.com/geekbb/status/2134625855456637175</link>
