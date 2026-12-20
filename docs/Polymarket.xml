@@ -6,7 +6,15 @@
     <description>Posts from x.com/Polymarket</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 20 Dec 2026 06:27:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 07:24:00 +0000</lastBuildDate>
+    <item>
+      <title>刚刚：伊朗警告美国，如果冲突再次爆发，将面临“更大”的风险。</title>
+      <link>https://x.com/Polymarket/status/2134550367216308674</link>
+      <description>&lt;p&gt;刚刚：伊朗警告美国，如果冲突再次爆发，将面临“更大”的风险。&lt;/p&gt;&lt;p&gt;JUST IN: Iran warns U.S. of “greater” risks if the conflict resumes.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;刚刚：伊朗警告美国，如果冲突再次爆发，将面临“更大”的风险。&lt;/p&gt;&lt;p&gt;JUST IN: Iran warns U.S. of “greater” risks if the conflict resumes.&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/Polymarket/status/2134550367216308674</guid>
+      <pubDate>Sun, 20 Dec 2026 07:24:00 +0000</pubDate>
+    </item>
     <item>
       <title>突发事件：尼日利亚国家电网本周第二次崩溃，引发全国停电。</title>
       <link>https://x.com/Polymarket/status/2134536022583054409</link>
@@ -834,14 +842,6 @@
       <content:encoded>&lt;p&gt;突发新闻：Solana 在 2027 年底前实施抗量子签名升级的可能性飙升至历史新高。&lt;br/&gt;&lt;br/&gt;84%的机会。 &lt;br/&gt;https://polymarket.com/r/yAkr5RR&lt;/p&gt;&lt;p&gt;BREAKING: Solana’s odds of implementing a quantum-resistant signature upgrade by the end of 2027 surge to all-time high.&lt;br/&gt;&lt;br/&gt;84% chance. &lt;br/&gt;https://polymarket.com/r/yAkr5RR&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/Polymarket/status/2134028506942017691</guid>
       <pubDate>Fri, 18 Dec 2026 20:50:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>最新消息：据报道，以色列新总理将在下周于佛罗里达州举行的会议上要求特朗普将美国的</title>
-      <link>https://x.com/Polymarket/status/2134024401519567218</link>
-      <description>&lt;p&gt;最新消息：据报道，以色列新总理将在下周于佛罗里达州举行的会议上要求特朗普将美国的军事援助延长 10 年。&lt;/p&gt;&lt;p&gt;JUST IN: Israel’s new prime minister will reportedly ask Trump for a 10-year extension of U.S. military aid during their meeting in Florida next week.&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;最新消息：据报道，以色列新总理将在下周于佛罗里达州举行的会议上要求特朗普将美国的军事援助延长 10 年。&lt;/p&gt;&lt;p&gt;JUST IN: Israel’s new prime minister will reportedly ask Trump for a 10-year extension of U.S. military aid during their meeting in Florida next week.&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/Polymarket/status/2134024401519567218</guid>
-      <pubDate>Fri, 18 Dec 2026 20:34:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
