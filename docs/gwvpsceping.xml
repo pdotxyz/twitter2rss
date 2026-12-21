@@ -6,7 +6,27 @@
     <description>Posts from x.com/gwvpsceping</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 21 Dec 2026 05:45:29 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 06:02:31 +0000</lastBuildDate>
+    <item>
+      <title>丽萨主机（LisaHost）线路很多，先分清自己是要大陆直连速度还是要住宅/家宽 IP 属性</title>
+      <link>https://x.com/gwvpsceping/status/2134892250534715478</link>
+      <description>&lt;p&gt;丽萨主机（LisaHost）线路很多，先分清自己是要大陆直连速度还是要住宅/家宽 IP 属性，再按地区挑：&lt;br/&gt;&lt;br/&gt;1. 美国直连怎么选：9929 vs 4837&lt;br/&gt;- 洛杉矶 9929 精品网（稳字优先）：走联通 9929 回程，晚高峰相对稳，带宽多为 50Mbps 起。预算低选非原生 IP（年付 ¥179.1 起），需要美区解锁选原生 IP（¥269.1/年起），兼顾直连 + 美区风控/AI/社媒选 9929 双 ISP 住宅 IP（¥449.1/年起，12 月也刚上了 NTT 9929 双 ISP 新段）。&lt;br/&gt;- 洛杉矶 4837 三网优化 + 双 ISP（性价比/大口子）：100Mbps 带宽、600GB 月流量，年付 ¥359.1 起。比 9929 便宜且口子更大，但晚高峰稳定性通常略逊于 9929。&lt;br/&gt;- 纽约 / 芝加哥双 ISP：同为 ¥359.1/年起，但非大陆优化，更适合配合中转做落地。&lt;br/&gt;&lt;br/&gt;2. 亚太低延迟直连：香港 / 日本&lt;br/&gt;- 香港三网直连（CN2 / 9929 / CMIN2）：电信 CN2、联通 9929、移动 CMIN2 三网去程优化、三网回程大陆优化，官方标称大陆平均延迟约 50ms，年付 ¥509.4 起（原价 ¥566/年，近期刚更新 IP 段）。&lt;br/&gt;- 香港双 ISP 住宅 IP：香港 HGC 带三网优化（¥719.1/年起），香港 iCable 偏纯住宅 IP 属性（¥629.1/年起）。&lt;br/&gt;- 日本原生 IP（三网优化）：100Mbps 带宽，年付 ¥449.1 起；需要更纯家宽还有日本 ISP / IIJ 静态住宅 VDS（¥809.1–¥899.1/年起）。&lt;br/&gt;&lt;br/&gt;3. 欧洲 / 东南亚 / 真实美国家宽 VDS&lt;br/&gt;- 德国 9929 双栈双原生 IP（¥449.1/年起）：少数带大陆优化的欧洲线路。&lt;br/&gt;- 新加坡 / 台湾 / 英国 / 韩国 / 越南：基本走普通 BGP（非大陆优化），联通和部分移动直连尚可、电信容易绕，官方也建议香港或日本中转做落地，主要买的是当地原生/双 ISP IP。&lt;br/&gt;- 真实美国家宽 VDS（洛杉矶 Astound、西雅图 Atlas、北卡 Spectrum/Charter 等，年付 ¥809.1 起）：真实家庭宽带静态住宅 IP，适合对 IP 纯净度要求极高的 TikTok、跨境电商或 AI 业务，不主打大陆直连。&lt;br/&gt;&lt;br/&gt;注意点：&lt;br/&gt;- 站内常用循环 9 折码：TS-CBP205DQJE（以上折后价按站内近期文章口径，实时库存与价格以官网为准）。&lt;br/&gt;- 普通 VPS 站内注明支持 48 小时无条件退款，但住宅 IP VDS 属于特殊产品，仅退网站余额，下单前留意条款。&lt;br/&gt;&lt;br/&gt;参考文章：&lt;br/&gt;- 丽萨主机多地区线路与年付汇总：https://www.gwvpsceping.com/20770.html&lt;br/&gt;- 美国 NTT 9929 双 ISP 新段介绍：https://www.gwvpsceping.com/20982.html&lt;br/&gt;- 香港三网直连动态：https://x.com/gwvpsceping/status/2133917029166129237&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/gwvpsceping/status/2133917029166129237"&gt;@gwvpsceping&lt;/a&gt;&lt;/p&gt;&lt;p&gt;🇭🇰 丽萨主机香港三网直连 VPS：年付仅 ¥566，月付 ¥88 起！&lt;br/&gt;&lt;br/&gt;香港精品优化线路，全新 IP 段，电信 CN2、联通 9929、移动 CMIN2 三网去程优化，三网回程大陆优化，官方标称大陆平均延迟约 50ms。&lt;br/&gt;&lt;br/&gt;📦 套餐配置（原价）：&lt;br/&gt;&lt;br/&gt;• 特价年付版： 1核 / 1GB / 10GB NVMe / 50Mbps / 600GB月流量，¥566/年（折合约 ¥47/月）&lt;br/&gt;• 基础版： 1核 / 1GB / 20GB NVMe / 30Mbps / 1000GB流量，¥88/月&lt;br/&gt;• 进阶版： 2核 / 2GB / 40GB NVMe / 50Mbps / 2000GB流量，¥188/月&lt;br/&gt;• 不限流量Lite： 2核 / 2GB / 40GB NVMe / 30Mbps / 不限流量，¥998/月&lt;br/&gt;• 不限流量Pro： 4核 / 4GB / 80GB NVMe / 50Mbps / 不限流量，¥1988/月&lt;br/&gt;&lt;br/&gt;🎁 专属优惠：&lt;br/&gt;使用优惠码 TS-CBP205DQJE，享受 9折循环优惠，续费同样有效。&lt;br/&gt;&lt;br/&gt;✨ 产品特点：&lt;br/&gt;&lt;br/&gt;- 电信 CN2、联通 9929、移动 CMIN2 精品线路&lt;br/&gt;- 三网回程大陆优化&lt;br/&gt;- 香港 ISP IP，支持解锁香港本土服务及流媒体&lt;br/&gt;- NVMe 高性能固态硬盘&lt;br/&gt;- 支持 Windows 安装&lt;br/&gt;- KVM 虚拟化架构&lt;br/&gt;- 自动开通，48小时不满意无条件退款&lt;br/&gt;&lt;br/&gt;🛒 https://lisahost.com/aff.php?aff=225&amp;amp;gid=11&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ0xy0DbQAAUyMB.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;丽萨主机（LisaHost）线路很多，先分清自己是要大陆直连速度还是要住宅/家宽 IP 属性，再按地区挑：&lt;br/&gt;&lt;br/&gt;1. 美国直连怎么选：9929 vs 4837&lt;br/&gt;- 洛杉矶 9929 精品网（稳字优先）：走联通 9929 回程，晚高峰相对稳，带宽多为 50Mbps 起。预算低选非原生 IP（年付 ¥179.1 起），需要美区解锁选原生 IP（¥269.1/年起），兼顾直连 + 美区风控/AI/社媒选 9929 双 ISP 住宅 IP（¥449.1/年起，12 月也刚上了 NTT 9929 双 ISP 新段）。&lt;br/&gt;- 洛杉矶 4837 三网优化 + 双 ISP（性价比/大口子）：100Mbps 带宽、600GB 月流量，年付 ¥359.1 起。比 9929 便宜且口子更大，但晚高峰稳定性通常略逊于 9929。&lt;br/&gt;- 纽约 / 芝加哥双 ISP：同为 ¥359.1/年起，但非大陆优化，更适合配合中转做落地。&lt;br/&gt;&lt;br/&gt;2. 亚太低延迟直连：香港 / 日本&lt;br/&gt;- 香港三网直连（CN2 / 9929 / CMIN2）：电信 CN2、联通 9929、移动 CMIN2 三网去程优化、三网回程大陆优化，官方标称大陆平均延迟约 50ms，年付 ¥509.4 起（原价 ¥566/年，近期刚更新 IP 段）。&lt;br/&gt;- 香港双 ISP 住宅 IP：香港 HGC 带三网优化（¥719.1/年起），香港 iCable 偏纯住宅 IP 属性（¥629.1/年起）。&lt;br/&gt;- 日本原生 IP（三网优化）：100Mbps 带宽，年付 ¥449.1 起；需要更纯家宽还有日本 ISP / IIJ 静态住宅 VDS（¥809.1–¥899.1/年起）。&lt;br/&gt;&lt;br/&gt;3. 欧洲 / 东南亚 / 真实美国家宽 VDS&lt;br/&gt;- 德国 9929 双栈双原生 IP（¥449.1/年起）：少数带大陆优化的欧洲线路。&lt;br/&gt;- 新加坡 / 台湾 / 英国 / 韩国 / 越南：基本走普通 BGP（非大陆优化），联通和部分移动直连尚可、电信容易绕，官方也建议香港或日本中转做落地，主要买的是当地原生/双 ISP IP。&lt;br/&gt;- 真实美国家宽 VDS（洛杉矶 Astound、西雅图 Atlas、北卡 Spectrum/Charter 等，年付 ¥809.1 起）：真实家庭宽带静态住宅 IP，适合对 IP 纯净度要求极高的 TikTok、跨境电商或 AI 业务，不主打大陆直连。&lt;br/&gt;&lt;br/&gt;注意点：&lt;br/&gt;- 站内常用循环 9 折码：TS-CBP205DQJE（以上折后价按站内近期文章口径，实时库存与价格以官网为准）。&lt;br/&gt;- 普通 VPS 站内注明支持 48 小时无条件退款，但住宅 IP VDS 属于特殊产品，仅退网站余额，下单前留意条款。&lt;br/&gt;&lt;br/&gt;参考文章：&lt;br/&gt;- 丽萨主机多地区线路与年付汇总：https://www.gwvpsceping.com/20770.html&lt;br/&gt;- 美国 NTT 9929 双 ISP 新段介绍：https://www.gwvpsceping.com/20982.html&lt;br/&gt;- 香港三网直连动态：https://x.com/gwvpsceping/status/2133917029166129237&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/gwvpsceping/status/2133917029166129237"&gt;@gwvpsceping&lt;/a&gt;&lt;/p&gt;&lt;p&gt;🇭🇰 丽萨主机香港三网直连 VPS：年付仅 ¥566，月付 ¥88 起！&lt;br/&gt;&lt;br/&gt;香港精品优化线路，全新 IP 段，电信 CN2、联通 9929、移动 CMIN2 三网去程优化，三网回程大陆优化，官方标称大陆平均延迟约 50ms。&lt;br/&gt;&lt;br/&gt;📦 套餐配置（原价）：&lt;br/&gt;&lt;br/&gt;• 特价年付版： 1核 / 1GB / 10GB NVMe / 50Mbps / 600GB月流量，¥566/年（折合约 ¥47/月）&lt;br/&gt;• 基础版： 1核 / 1GB / 20GB NVMe / 30Mbps / 1000GB流量，¥88/月&lt;br/&gt;• 进阶版： 2核 / 2GB / 40GB NVMe / 50Mbps / 2000GB流量，¥188/月&lt;br/&gt;• 不限流量Lite： 2核 / 2GB / 40GB NVMe / 30Mbps / 不限流量，¥998/月&lt;br/&gt;• 不限流量Pro： 4核 / 4GB / 80GB NVMe / 50Mbps / 不限流量，¥1988/月&lt;br/&gt;&lt;br/&gt;🎁 专属优惠：&lt;br/&gt;使用优惠码 TS-CBP205DQJE，享受 9折循环优惠，续费同样有效。&lt;br/&gt;&lt;br/&gt;✨ 产品特点：&lt;br/&gt;&lt;br/&gt;- 电信 CN2、联通 9929、移动 CMIN2 精品线路&lt;br/&gt;- 三网回程大陆优化&lt;br/&gt;- 香港 ISP IP，支持解锁香港本土服务及流媒体&lt;br/&gt;- NVMe 高性能固态硬盘&lt;br/&gt;- 支持 Windows 安装&lt;br/&gt;- KVM 虚拟化架构&lt;br/&gt;- 自动开通，48小时不满意无条件退款&lt;br/&gt;&lt;br/&gt;🛒 https://lisahost.com/aff.php?aff=225&amp;amp;gid=11&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ0xy0DbQAAUyMB.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2134892250534715478</guid>
+      <pubDate>Mon, 21 Dec 2026 06:02:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>丽萨主机的线路怎么选</title>
+      <link>https://x.com/gwvpsceping/status/2134892204795867643</link>
+      <description>&lt;p&gt;丽萨主机的线路怎么选&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaCpFT6a8AAK8iS.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;丽萨主机的线路怎么选&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaCpFT6a8AAK8iS.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2134892204795867643</guid>
+      <pubDate>Mon, 21 Dec 2026 06:02:20 +0000</pubDate>
+    </item>
     <item>
       <title>先纠正一个小拼写，你说的 gbp 应该是指 BGP。这四种线路你可以直接用「公路等级」来</title>
       <link>https://x.com/gwvpsceping/status/2134887965390500314</link>
@@ -990,24 +1010,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ9kjrGbYAAuUh1.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/gwvpsceping/status/2134535355408044337</guid>
       <pubDate>Sun, 20 Dec 2026 06:24:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>🆕 六六云二手市场 · 新上架 #750 美国原生IP三网CN2 GIA大带宽</title>
-      <link>https://x.com/gwvpsceping/status/2134534175252422838</link>
-      <description>&lt;p&gt;🆕 六六云二手市场 · 新上架 #750&lt;br/&gt;美国原生IP三网CN2 GIA大带宽&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ9jhAIawAArRE4.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;🆕 六六云二手市场 · 新上架 #750&lt;br/&gt;美国原生IP三网CN2 GIA大带宽&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ9jhAIawAArRE4.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2134534175252422838</guid>
-      <pubDate>Sun, 20 Dec 2026 06:19:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>https://x.com/i/article/2134532238322839552</title>
-      <link>https://x.com/gwvpsceping/status/2134533494143692979</link>
-      <description>&lt;p&gt;https://x.com/i/article/2134532238322839552&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;https://x.com/i/article/2134532238322839552&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2134533494143692979</guid>
-      <pubDate>Sun, 20 Dec 2026 06:16:57 +0000</pubDate>
     </item>
   </channel>
 </rss>

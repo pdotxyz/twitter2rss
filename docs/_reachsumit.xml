@@ -6,7 +6,95 @@
     <description>Posts from x.com/_reachsumit</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 20 Dec 2026 22:14:59 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 06:44:08 +0000</lastBuildDate>
+    <item>
+      <title>通过分阶段并行推测实现检索增强生成的免训练加速 提出了一种免训练的 RAG 框架，该框</title>
+      <link>https://x.com/_reachsumit/status/2134902723120337274</link>
+      <description>&lt;p&gt;通过分阶段并行推测实现检索增强生成的免训练加速&lt;br/&gt;&lt;br/&gt;提出了一种免训练的 RAG 框架，该框架将检索与生成分阶段重叠，并通过基于嵌入的自一致性选择答案。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.30830&lt;/p&gt;&lt;p&gt;Training-Free Speedup for Retrieval-Augmented Generation with Staged Parallel Speculation&lt;br/&gt;&lt;br/&gt;Proposes a training-free RAG framework that overlaps retrieval with generation in stages and selects answers via embedding-based self-consistency.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.30830&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;通过分阶段并行推测实现检索增强生成的免训练加速&lt;br/&gt;&lt;br/&gt;提出了一种免训练的 RAG 框架，该框架将检索与生成分阶段重叠，并通过基于嵌入的自一致性选择答案。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.30830&lt;/p&gt;&lt;p&gt;Training-Free Speedup for Retrieval-Augmented Generation with Staged Parallel Speculation&lt;br/&gt;&lt;br/&gt;Proposes a training-free RAG framework that overlaps retrieval with generation in stages and selects answers via embedding-based self-consistency.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.30830&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2134902723120337274</guid>
+      <pubDate>Mon, 21 Dec 2026 06:44:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>快速、廉价且可靠：用于自治 RecSys 研究的区域沙箱 谷歌推出了一个区域沙箱，可以根</title>
+      <link>https://x.com/_reachsumit/status/2134902546577887685</link>
+      <description>&lt;p&gt;快速、廉价且可靠：用于自治 RecSys 研究的区域沙箱&lt;br/&gt;&lt;br/&gt;谷歌推出了一个区域沙箱，可以根据一个小区域的所有数据训练生产推荐模型，以一小部分成本保留密集的交互。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.30146&lt;/p&gt;&lt;p&gt;Fast, Cheap, and Faithful: A Regional Sandbox for Autonomous RecSys Research&lt;br/&gt;&lt;br/&gt;Google introduces a regional sandbox that trains production recommender models on all data from one small region, preserving dense interactions at a fraction of the cost.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.30146&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;快速、廉价且可靠：用于自治 RecSys 研究的区域沙箱&lt;br/&gt;&lt;br/&gt;谷歌推出了一个区域沙箱，可以根据一个小区域的所有数据训练生产推荐模型，以一小部分成本保留密集的交互。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.30146&lt;/p&gt;&lt;p&gt;Fast, Cheap, and Faithful: A Regional Sandbox for Autonomous RecSys Research&lt;br/&gt;&lt;br/&gt;Google introduces a regional sandbox that trains production recommender models on all data from one small region, preserving dense interactions at a fraction of the cost.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.30146&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2134902546577887685</guid>
+      <pubDate>Mon, 21 Dec 2026 06:43:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>EvoLog：使用日志跟踪知识演变以进行检索增强生成 提出了一种日志驱动的 RAG 框架，该</title>
+      <link>https://x.com/_reachsumit/status/2134902455922249877</link>
+      <description>&lt;p&gt;EvoLog：使用日志跟踪知识演变以进行检索增强生成&lt;br/&gt;&lt;br/&gt;提出了一种日志驱动的 RAG 框架，该框架在演化日志中记录源状态更改，从而无需重建完整索引即可实现有效性感知检索。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.30707&lt;/p&gt;&lt;p&gt;EvoLog: Tracking Knowledge Evolution with Logs for Retrieval-Augmented Generation&lt;br/&gt;&lt;br/&gt;Proposes a log-driven RAG framework that records source-state changes in evolution logs, enabling validity-aware retrieval without full index rebuilding.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.30707&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;EvoLog：使用日志跟踪知识演变以进行检索增强生成&lt;br/&gt;&lt;br/&gt;提出了一种日志驱动的 RAG 框架，该框架在演化日志中记录源状态更改，从而无需重建完整索引即可实现有效性感知检索。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.30707&lt;/p&gt;&lt;p&gt;EvoLog: Tracking Knowledge Evolution with Logs for Retrieval-Augmented Generation&lt;br/&gt;&lt;br/&gt;Proposes a log-driven RAG framework that records source-state changes in evolution logs, enabling validity-aware retrieval without full index rebuilding.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.30707&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2134902455922249877</guid>
+      <pubDate>Mon, 21 Dec 2026 06:43:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>LLM2VM：将 LLM 推荐器约束蒸馏为价值模型 Meta 引入了一个框架，该框架将训练后的 LL</title>
+      <link>https://x.com/_reachsumit/status/2134902365744668985</link>
+      <description>&lt;p&gt;LLM2VM：将 LLM 推荐器约束蒸馏为价值模型&lt;br/&gt;&lt;br/&gt;Meta 引入了一个框架，该框架将训练后的 LLM 推荐器提炼为轻量级、可解释的价值模型，在 CPU 上以微秒的速度运行。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.30726&lt;/p&gt;&lt;p&gt;LLM2VM: Constrained Distillation of LLM Recommenders into Value Models&lt;br/&gt;&lt;br/&gt;Meta introduces a framework that distills a post-trained LLM recommender into a lightweight, interpretable value model serving in microseconds on CPU.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.30726&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;LLM2VM：将 LLM 推荐器约束蒸馏为价值模型&lt;br/&gt;&lt;br/&gt;Meta 引入了一个框架，该框架将训练后的 LLM 推荐器提炼为轻量级、可解释的价值模型，在 CPU 上以微秒的速度运行。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.30726&lt;/p&gt;&lt;p&gt;LLM2VM: Constrained Distillation of LLM Recommenders into Value Models&lt;br/&gt;&lt;br/&gt;Meta introduces a framework that distills a post-trained LLM recommender into a lightweight, interpretable value model serving in microseconds on CPU.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.30726&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2134902365744668985</guid>
+      <pubDate>Mon, 21 Dec 2026 06:42:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>重要分支：用于高效代理搜索的自适应波束搜索 亚马逊提出了自适应波束搜索方法，可以</title>
+      <link>https://x.com/_reachsumit/status/2134902297063018667</link>
+      <description>&lt;p&gt;重要分支：用于高效代理搜索的自适应波束搜索&lt;br/&gt;&lt;br/&gt;亚马逊提出了自适应波束搜索方法，可以灵活地分配计算，与标准波束搜索相匹配，而其代币成本只是其一小部分。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.30423&lt;/p&gt;&lt;p&gt;Branch where it Matters: Adaptive Beam Search for Efficient Agentic Search&lt;br/&gt;&lt;br/&gt;Amazon presents adaptive beam search methods that allocate compute flexibly, matching standard beam search at a fraction of its token cost.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.30423&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;重要分支：用于高效代理搜索的自适应波束搜索&lt;br/&gt;&lt;br/&gt;亚马逊提出了自适应波束搜索方法，可以灵活地分配计算，与标准波束搜索相匹配，而其代币成本只是其一小部分。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.30423&lt;/p&gt;&lt;p&gt;Branch where it Matters: Adaptive Beam Search for Efficient Agentic Search&lt;br/&gt;&lt;br/&gt;Amazon presents adaptive beam search methods that allocate compute flexibly, matching standard beam search at a fraction of its token cost.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.30423&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2134902297063018667</guid>
+      <pubDate>Mon, 21 Dec 2026 06:42:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>神经检索中的设计债：编码器应该像 BM25 一样读取 Linkup 提出了在标准化文本上训练的</title>
+      <link>https://x.com/_reachsumit/status/2134902210039513384</link>
+      <description>&lt;p&gt;神经检索中的设计债：编码器应该像 BM25 一样读取&lt;br/&gt;&lt;br/&gt;Linkup 提出了在标准化文本上训练的检索编码器，发布了 17M 和 150M 参数的模型，用于密集和后期交互检索。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.31336&lt;br/&gt;🤗 https://huggingface.co/collections/Linkup-Platform/racine&lt;/p&gt;&lt;p&gt;Design Debt in Neural Retrieval: Encoders Should Read Like BM25&lt;br/&gt;&lt;br/&gt;Linkup presents retrieval encoders trained on normalized text, releasing models at 17M and 150M parameters for dense and late-interaction retrieval.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.31336&lt;br/&gt;🤗 https://huggingface.co/collections/Linkup-Platform/racine&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;神经检索中的设计债：编码器应该像 BM25 一样读取&lt;br/&gt;&lt;br/&gt;Linkup 提出了在标准化文本上训练的检索编码器，发布了 17M 和 150M 参数的模型，用于密集和后期交互检索。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.31336&lt;br/&gt;🤗 https://huggingface.co/collections/Linkup-Platform/racine&lt;/p&gt;&lt;p&gt;Design Debt in Neural Retrieval: Encoders Should Read Like BM25&lt;br/&gt;&lt;br/&gt;Linkup presents retrieval encoders trained on normalized text, releasing models at 17M and 150M parameters for dense and late-interaction retrieval.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.31336&lt;br/&gt;🤗 https://huggingface.co/collections/Linkup-Platform/racine&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2134902210039513384</guid>
+      <pubDate>Mon, 21 Dec 2026 06:42:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>TRIM：从中间模型状态进行免训练检索 引入了一个免训练的管道，该管道通过模型自身的</title>
+      <link>https://x.com/_reachsumit/status/2134902088962658459</link>
+      <description>&lt;p&gt;TRIM：从中间模型状态进行免训练检索&lt;br/&gt;&lt;br/&gt;引入了一个免训练的管道，该管道通过模型自身的注意力重新聚合令牌状态，并应用几何校准来恢复中间层的检索质量。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.29933&lt;/p&gt;&lt;p&gt;TRIM: Training-Free Retrieval from Intermediate Model States&lt;br/&gt;&lt;br/&gt;Introduces a training-free pipeline that re-aggregates token states via the model&amp;#x27;s own attention and applies geometric calibration to recover retrieval quality at intermediate layers.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.29933&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;TRIM：从中间模型状态进行免训练检索&lt;br/&gt;&lt;br/&gt;引入了一个免训练的管道，该管道通过模型自身的注意力重新聚合令牌状态，并应用几何校准来恢复中间层的检索质量。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.29933&lt;/p&gt;&lt;p&gt;TRIM: Training-Free Retrieval from Intermediate Model States&lt;br/&gt;&lt;br/&gt;Introduces a training-free pipeline that re-aggregates token states via the model&amp;#x27;s own attention and applies geometric calibration to recover retrieval quality at intermediate layers.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.29933&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2134902088962658459</guid>
+      <pubDate>Mon, 21 Dec 2026 06:41:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>超越密码本一致性：用于生成检索的三元组级度量和三元组驱动的语义 ID 引入基于三元组</title>
+      <link>https://x.com/_reachsumit/status/2134901933433606483</link>
+      <description>&lt;p&gt;超越密码本一致性：用于生成检索的三元组级度量和三元组驱动的语义 ID&lt;br/&gt;&lt;br/&gt;引入基于三元组的指标来评估语义 ID 码本，并引入可微损失来优化它们以进行生成检索。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.30455&lt;/p&gt;&lt;p&gt;Beyond Codebook Uniformity: Triplet-Level Metrics and Triplet-Driven Semantic IDs for Generative Retrieval&lt;br/&gt;&lt;br/&gt;Introduces triplet-based metrics for evaluating semantic ID codebooks and a differentiable loss that optimizes them for generative retrieval.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.30455&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;超越密码本一致性：用于生成检索的三元组级度量和三元组驱动的语义 ID&lt;br/&gt;&lt;br/&gt;引入基于三元组的指标来评估语义 ID 码本，并引入可微损失来优化它们以进行生成检索。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.30455&lt;/p&gt;&lt;p&gt;Beyond Codebook Uniformity: Triplet-Level Metrics and Triplet-Driven Semantic IDs for Generative Retrieval&lt;br/&gt;&lt;br/&gt;Introduces triplet-based metrics for evaluating semantic ID codebooks and a differentiable loss that optimizes them for generative retrieval.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.30455&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2134901933433606483</guid>
+      <pubDate>Mon, 21 Dec 2026 06:41:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>通过渐进迁移将密集推荐知识内化为生成推荐 引入了一种分阶段转移方法，将密集的推荐</title>
+      <link>https://x.com/_reachsumit/status/2134901828710207729</link>
+      <description>&lt;p&gt;通过渐进迁移将密集推荐知识内化为生成推荐&lt;br/&gt;&lt;br/&gt;引入了一种分阶段转移方法，将密集的推荐知识内化到生成检索中。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.29601&lt;br/&gt;👨🏽‍💻 https://github.com/yxhuang-Jade/DEGET&lt;/p&gt;&lt;p&gt;Internalizing Dense Recommendation Knowledge for Generative Recommendation via Progressive Transfer&lt;br/&gt;&lt;br/&gt;Introduces a staged transfer approach that internalizes dense recommendation knowledge into generative retrieval.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.29601&lt;br/&gt;👨🏽‍💻 https://github.com/yxhuang-Jade/DEGET&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;通过渐进迁移将密集推荐知识内化为生成推荐&lt;br/&gt;&lt;br/&gt;引入了一种分阶段转移方法，将密集的推荐知识内化到生成检索中。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.29601&lt;br/&gt;👨🏽‍💻 https://github.com/yxhuang-Jade/DEGET&lt;/p&gt;&lt;p&gt;Internalizing Dense Recommendation Knowledge for Generative Recommendation via Progressive Transfer&lt;br/&gt;&lt;br/&gt;Introduces a staged transfer approach that internalizes dense recommendation knowledge into generative retrieval.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.29601&lt;br/&gt;👨🏽‍💻 https://github.com/yxhuang-Jade/DEGET&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2134901828710207729</guid>
+      <pubDate>Mon, 21 Dec 2026 06:40:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>生成推荐不是语言处理：在生成检索中将项目序列与离散标记解耦 Meta 引入了一种生成检</title>
+      <link>https://x.com/_reachsumit/status/2134901637357678739</link>
+      <description>&lt;p&gt;生成推荐不是语言处理：在生成检索中将项目序列与离散标记解耦&lt;br/&gt;&lt;br/&gt;Meta 引入了一种生成检索架构，该架构将项目序列与离散标记分离。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.29693&lt;/p&gt;&lt;p&gt;Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval&lt;br/&gt;&lt;br/&gt;Meta introduces a generative retrieval architecture that decouples item sequences from discrete tokens.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.29693&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;生成推荐不是语言处理：在生成检索中将项目序列与离散标记解耦&lt;br/&gt;&lt;br/&gt;Meta 引入了一种生成检索架构，该架构将项目序列与离散标记分离。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.29693&lt;/p&gt;&lt;p&gt;Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval&lt;br/&gt;&lt;br/&gt;Meta introduces a generative retrieval architecture that decouples item sequences from discrete tokens.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.29693&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2134901637357678739</guid>
+      <pubDate>Mon, 21 Dec 2026 06:39:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>jina-embeddings-v5.1-omni：改进跨任务和模式的嵌入 @弗洛里安霍尼克等人。 Jina AI</title>
+      <link>https://x.com/_reachsumit/status/2134901534840459470</link>
+      <description>&lt;p&gt;jina-embeddings-v5.1-omni：改进跨任务和模式的嵌入&lt;br/&gt;&lt;br/&gt;@弗洛里安霍尼克等人。 Jina AI发布了两个涵盖文本、图像、文档、视频和音频的全模态嵌入模型（0.95B和1.56B）。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.31221&lt;br/&gt;🤗 https://huggingface.co/jinaai/jina-embeddings-v5.1-omni-nano&lt;/p&gt;&lt;p&gt;jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities&lt;br/&gt;&lt;br/&gt;@florianhoenicke et al. at Jina AI release two omni-modal embedding models (0.95B and 1.56B) covering text, images, documents, video, and audio.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.31221&lt;br/&gt;🤗 https://huggingface.co/jinaai/jina-embeddings-v5.1-omni-nano&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;jina-embeddings-v5.1-omni：改进跨任务和模式的嵌入&lt;br/&gt;&lt;br/&gt;@弗洛里安霍尼克等人。 Jina AI发布了两个涵盖文本、图像、文档、视频和音频的全模态嵌入模型（0.95B和1.56B）。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.31221&lt;br/&gt;🤗 https://huggingface.co/jinaai/jina-embeddings-v5.1-omni-nano&lt;/p&gt;&lt;p&gt;jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities&lt;br/&gt;&lt;br/&gt;@florianhoenicke et al. at Jina AI release two omni-modal embedding models (0.95B and 1.56B) covering text, images, documents, video, and audio.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.31221&lt;br/&gt;🤗 https://huggingface.co/jinaai/jina-embeddings-v5.1-omni-nano&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2134901534840459470</guid>
+      <pubDate>Mon, 21 Dec 2026 06:39:25 +0000</pubDate>
+    </item>
     <item>
       <title>I published Vol. Substack 上“本周热门信息检索论文”的第 187 篇。 🔗 https://recsy</title>
       <link>https://x.com/_reachsumit/status/2134774591721726259</link>
