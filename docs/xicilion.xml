@@ -6,7 +6,17 @@
     <description>Posts from x.com/xicilion</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 21 Dec 2026 00:16:12 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 08:19:25 +0000</lastBuildDate>
+    <item>
+      <title>哈哈哈哈哈哈哈哈，太牛逼了</title>
+      <link>https://x.com/xicilion/status/2134926700995658162</link>
+      <description>&lt;p&gt;哈哈哈哈哈哈哈哈，太牛逼了&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/edwinarbus/status/2134350677040374067"&gt;@edwinarbus&lt;/a&gt;&lt;/p&gt;&lt;p&gt;希望你不介意，但我浏览了你的网站。您应该能够继续使用 Claude for AI Toolkit。对于下一个 Opus 模型，我们的这些限制并不是为了微调现有模型。&lt;br/&gt;&lt;br/&gt;我需要了解图像标记器/混合模型工作的确切方法，但我想澄清的是，新块仅用于研究下一个 Opus 模型的 LLM 预训练。并且您可以继续使用 Opus 5.5。&lt;/p&gt;&lt;p&gt;Hope you don&amp;#x27;t mind, but I took a peek at your site. You should be able to keep using Claude for AI Toolkit. For the next Opus model, we aren&amp;#x27;t aiming these restrictions at fine-tuning existing models.&lt;br/&gt;&lt;br/&gt;I&amp;#x27;d need to see the exact methods for your image tokenizer / hybrid model work, but I want to make clear that the new block is only for research on LLM pretraining, with the next Opus model. And you can continue to use Opus 5.5.&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;哈哈哈哈哈哈哈哈，太牛逼了&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/edwinarbus/status/2134350677040374067"&gt;@edwinarbus&lt;/a&gt;&lt;/p&gt;&lt;p&gt;希望你不介意，但我浏览了你的网站。您应该能够继续使用 Claude for AI Toolkit。对于下一个 Opus 模型，我们的这些限制并不是为了微调现有模型。&lt;br/&gt;&lt;br/&gt;我需要了解图像标记器/混合模型工作的确切方法，但我想澄清的是，新块仅用于研究下一个 Opus 模型的 LLM 预训练。并且您可以继续使用 Opus 5.5。&lt;/p&gt;&lt;p&gt;Hope you don&amp;#x27;t mind, but I took a peek at your site. You should be able to keep using Claude for AI Toolkit. For the next Opus model, we aren&amp;#x27;t aiming these restrictions at fine-tuning existing models.&lt;br/&gt;&lt;br/&gt;I&amp;#x27;d need to see the exact methods for your image tokenizer / hybrid model work, but I want to make clear that the new block is only for research on LLM pretraining, with the next Opus model. And you can continue to use Opus 5.5.&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/xicilion/status/2134926700995658162</guid>
+      <pubDate>Mon, 21 Dec 2026 08:19:25 +0000</pubDate>
+    </item>
     <item>
       <title>天下大势，分久必合，合久必分。天下苦 ant 够久了，该去中心化了。</title>
       <link>https://x.com/xicilion/status/2134805094856302661</link>

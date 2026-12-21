@@ -6,7 +6,41 @@
     <description>Posts from x.com/fxtrader</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 21 Dec 2026 07:51:47 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 08:37:41 +0000</lastBuildDate>
+    <item>
+      <title>一会儿就增加了300多个star</title>
+      <link>https://x.com/fxtrader/status/2134931298552873264</link>
+      <description>&lt;p&gt;一会儿就增加了300多个star&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;一会儿就增加了300多个star&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fxtrader/status/2134931298552873264</guid>
+      <pubDate>Mon, 21 Dec 2026 08:37:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>OPPO-Pad-Mini-macOS项目Github https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS</title>
+      <link>https://x.com/fxtrader/status/2134929477566427570</link>
+      <description>&lt;p&gt;OPPO-Pad-Mini-macOS项目Github&lt;br/&gt;https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;OPPO-Pad-Mini-macOS项目Github&lt;br/&gt;https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fxtrader/status/2134929477566427570</guid>
+      <pubDate>Mon, 21 Dec 2026 08:30:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>中国团队将macOS刷入安卓平板，实现了Apple多年来不肯打造的终极形态 今日一个项目在</title>
+      <link>https://x.com/fxtrader/status/2134927768932475087</link>
+      <description>&lt;p&gt;中国团队将macOS刷入安卓平板，实现了Apple多年来不肯打造的终极形态&lt;br/&gt;今日一个项目在极客圈迅速刷屏，将OPPO Pad Mini平板，直接裸金属（不走传统虚拟化层）刷入原生macOS 27.3，不仅实现144Hz OLED、Metal显卡加速、AirDrop、手写笔、双摄全能用，连双槽OTA更新和无损双系统都做出来了。&lt;br/&gt;&lt;br/&gt;这个项目之所以引爆关注，是因为它既不是远程桌面/VNC，也不是虚拟机或模拟器，而是直接在高通ARM芯片上裸金属跑起了原生ARM64e架构的macOS 27.3，并且完成度高得不像常规“能亮屏就算成功”的玩具，实现了底层硬件全栈打通。&lt;br/&gt;&lt;br/&gt;“等级森严”的苹果多年以来都未曾运行macOS的平板，而这个项目还给macOS硬生生补出“类iPadOS”触控体验：2520×1680 OLED屏幕支持60/90/120/144Hz Retina HiDPI高刷、原彩显示、Display P3广色域与原生亮度调节；适配五点触控、解锁11项macOS多指手势，自研了支持横竖屏切换和Rime中文输入法的Liquid Glass虚拟键盘，连ADSP 6轴陀螺仪四向自动旋屏和OPPO Pencil 3主动笔都能用。&lt;br/&gt;&lt;br/&gt;支持脱离电脑线的Android和macOS无损双系统，仓库甚至内置了AGENTS.md，允许用户用Claude Code、Cursor、Codex等AI编程工具“一句话自动体检并引导装机”。&lt;br/&gt;&lt;br/&gt;项目不包含苹果官方的内容，仓库只有引导器、XNU内核和驱动，macOS系统本体需要执行准备，尽可能隔离法律风险。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/tweet_video_thumb/HaDI9IbaQAA5w3A.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaDI-1_aQAAKJFy.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaDJHJkbsAABOz8.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaDJSYZbQAA0Mt0.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/fxtrader/status/2130223511755227190"&gt;@fxtrader&lt;/a&gt;&lt;/p&gt;&lt;p&gt;#观察 AI正在降低软件开发、逆向工程、跨平台移植和底层系统适配的成本，改变传统技术创新的参与者结构：&lt;br/&gt;macOS原生运行安卓APK、iPod Nano7运行iOS/watchOS、Apple Silicon运行Switch游戏、PC移植GTA6......异彩纷呈&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;中国团队将macOS刷入安卓平板，实现了Apple多年来不肯打造的终极形态&lt;br/&gt;今日一个项目在极客圈迅速刷屏，将OPPO Pad Mini平板，直接裸金属（不走传统虚拟化层）刷入原生macOS 27.3，不仅实现144Hz OLED、Metal显卡加速、AirDrop、手写笔、双摄全能用，连双槽OTA更新和无损双系统都做出来了。&lt;br/&gt;&lt;br/&gt;这个项目之所以引爆关注，是因为它既不是远程桌面/VNC，也不是虚拟机或模拟器，而是直接在高通ARM芯片上裸金属跑起了原生ARM64e架构的macOS 27.3，并且完成度高得不像常规“能亮屏就算成功”的玩具，实现了底层硬件全栈打通。&lt;br/&gt;&lt;br/&gt;“等级森严”的苹果多年以来都未曾运行macOS的平板，而这个项目还给macOS硬生生补出“类iPadOS”触控体验：2520×1680 OLED屏幕支持60/90/120/144Hz Retina HiDPI高刷、原彩显示、Display P3广色域与原生亮度调节；适配五点触控、解锁11项macOS多指手势，自研了支持横竖屏切换和Rime中文输入法的Liquid Glass虚拟键盘，连ADSP 6轴陀螺仪四向自动旋屏和OPPO Pencil 3主动笔都能用。&lt;br/&gt;&lt;br/&gt;支持脱离电脑线的Android和macOS无损双系统，仓库甚至内置了AGENTS.md，允许用户用Claude Code、Cursor、Codex等AI编程工具“一句话自动体检并引导装机”。&lt;br/&gt;&lt;br/&gt;项目不包含苹果官方的内容，仓库只有引导器、XNU内核和驱动，macOS系统本体需要执行准备，尽可能隔离法律风险。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/tweet_video_thumb/HaDI9IbaQAA5w3A.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaDI-1_aQAAKJFy.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaDJHJkbsAABOz8.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaDJSYZbQAA0Mt0.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/fxtrader/status/2130223511755227190"&gt;@fxtrader&lt;/a&gt;&lt;/p&gt;&lt;p&gt;#观察 AI正在降低软件开发、逆向工程、跨平台移植和底层系统适配的成本，改变传统技术创新的参与者结构：&lt;br/&gt;macOS原生运行安卓APK、iPod Nano7运行iOS/watchOS、Apple Silicon运行Switch游戏、PC移植GTA6......异彩纷呈&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fxtrader/status/2134927768932475087</guid>
+      <pubDate>Mon, 21 Dec 2026 08:23:39 +0000</pubDate>
+    </item>
     <item>
       <title>OpenAI Codex负责人： “我从未见过像GPT-6.3 Astra这样需求增长如此迅猛的产品。仅在</title>
       <link>https://x.com/fxtrader/status/2134919746164609248</link>
@@ -1032,32 +1066,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZdx3HGaQAEsE5X.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fxtrader/status/2132298937818374629</guid>
       <pubDate>Mon, 14 Dec 2026 02:17:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>中国商务部：中方经审查评估后，决定将辛德豪瑟材料有限公司移出出口管制管控名单。后</title>
-      <link>https://x.com/fxtrader/status/2132294824858620062</link>
-      <description>&lt;p&gt;中国商务部：中方经审查评估后，决定将辛德豪瑟材料有限公司移出出口管制管控名单。后续出口经营者向该实体出口两用物项，可根据出口管制相关法律法规，依法向商务部提出申请。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;中国商务部：中方经审查评估后，决定将辛德豪瑟材料有限公司移出出口管制管控名单。后续出口经营者向该实体出口两用物项，可根据出口管制相关法律法规，依法向商务部提出申请。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fxtrader/status/2132294824858620062</guid>
-      <pubDate>Mon, 14 Dec 2026 02:01:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>造了12年车、烧了近40亿美元，贾跃亭的造车梦，最终还是破灭了。 法拉第未来发布公告</title>
-      <link>https://x.com/fxtrader/status/2132292524584870209</link>
-      <description>&lt;p&gt;造了12年车、烧了近40亿美元，贾跃亭的造车梦，最终还是破灭了。&lt;br/&gt;&lt;br/&gt;法拉第未来发布公告表示，计划出售汽车业务及相关资产，退出AI电动汽车制造业务。&lt;br/&gt;&lt;br/&gt;公司未来重点转向机器人产业链AI技术、AI VisiCabin应用，以及Physical AI投资控股业务。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZdpXO7a8AA9Hzj.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;造了12年车、烧了近40亿美元，贾跃亭的造车梦，最终还是破灭了。&lt;br/&gt;&lt;br/&gt;法拉第未来发布公告表示，计划出售汽车业务及相关资产，退出AI电动汽车制造业务。&lt;br/&gt;&lt;br/&gt;公司未来重点转向机器人产业链AI技术、AI VisiCabin应用，以及Physical AI投资控股业务。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZdpXO7a8AA9Hzj.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fxtrader/status/2132292524584870209</guid>
-      <pubDate>Mon, 14 Dec 2026 01:52:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>#行情 日经225指数高开近1%，韩国首尔综指高开2%。</title>
-      <link>https://x.com/fxtrader/status/2132271512350851384</link>
-      <description>&lt;p&gt;#行情 日经225指数高开近1%，韩国首尔综指高开2%。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;#行情 日经225指数高开近1%，韩国首尔综指高开2%。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fxtrader/status/2132271512350851384</guid>
-      <pubDate>Mon, 14 Dec 2026 00:28:38 +0000</pubDate>
     </item>
   </channel>
 </rss>
