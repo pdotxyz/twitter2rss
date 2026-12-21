@@ -6,7 +6,15 @@
     <description>Posts from x.com/fxtrader</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 20 Dec 2026 08:56:19 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:27:32 +0000</lastBuildDate>
+    <item>
+      <title>星岛日报：香港金融管理局在近期发生一系列网络攻击和数据泄露事件后，已下令所有银行</title>
+      <link>https://x.com/fxtrader/status/2134807948199411977</link>
+      <description>&lt;p&gt;星岛日报：香港金融管理局在近期发生一系列网络攻击和数据泄露事件后，已下令所有银行立即重新进行网络安全检查。&lt;br/&gt;金管局还计划最早于周一宣布成立“后量子专家小组”，推动银行业向后量子密码学过渡。小组成员将包括银行业代表、大学科研团队及两家电信公司。小组预计于今年底至明年1月期间举行首次会议。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;星岛日报：香港金融管理局在近期发生一系列网络攻击和数据泄露事件后，已下令所有银行立即重新进行网络安全检查。&lt;br/&gt;金管局还计划最早于周一宣布成立“后量子专家小组”，推动银行业向后量子密码学过渡。小组成员将包括银行业代表、大学科研团队及两家电信公司。小组预计于今年底至明年1月期间举行首次会议。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fxtrader/status/2134807948199411977</guid>
+      <pubDate>Mon, 21 Dec 2026 00:27:32 +0000</pubDate>
+    </item>
     <item>
       <title>中国社科院：基准情形下明年GDP增速约为4.5%-4.6% 中国社会科学院副院长、中国国际经</title>
       <link>https://x.com/fxtrader/status/2134573601777197458</link>
@@ -1046,14 +1054,6 @@
       <content:encoded>&lt;p&gt;国常会：要靠前发力保持明年经济平稳运行，对已经明确的举措抓紧推动实施，能往前赶的尽量往前赶&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fxtrader/status/2131341813629976823</guid>
       <pubDate>Fri, 11 Dec 2026 10:54:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>中国人民银行、澳门金融管理局共同推动开展内地与澳门快速支付系统互联互通合作。</title>
-      <link>https://x.com/fxtrader/status/2131313671158792573</link>
-      <description>&lt;p&gt;中国人民银行、澳门金融管理局共同推动开展内地与澳门快速支付系统互联互通合作。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;中国人民银行、澳门金融管理局共同推动开展内地与澳门快速支付系统互联互通合作。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fxtrader/status/2131313671158792573</guid>
-      <pubDate>Fri, 11 Dec 2026 09:02:31 +0000</pubDate>
     </item>
   </channel>
 </rss>
