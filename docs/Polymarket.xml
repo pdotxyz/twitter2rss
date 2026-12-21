@@ -6,7 +6,15 @@
     <description>Posts from x.com/Polymarket</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 21 Dec 2026 01:32:33 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 02:08:08 +0000</lastBuildDate>
+    <item>
+      <title>突发事件：网络攻击袭击了利比亚政府服务器，导致多个政府网站的访问中断。</title>
+      <link>https://x.com/Polymarket/status/2134833267522076994</link>
+      <description>&lt;p&gt;突发事件：网络攻击袭击了利比亚政府服务器，导致多个政府网站的访问中断。&lt;/p&gt;&lt;p&gt;BREAKING: Cyberattack hits Libyan government servers, disrupting access to multiple government websites.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;突发事件：网络攻击袭击了利比亚政府服务器，导致多个政府网站的访问中断。&lt;/p&gt;&lt;p&gt;BREAKING: Cyberattack hits Libyan government servers, disrupting access to multiple government websites.&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/Polymarket/status/2134833267522076994</guid>
+      <pubDate>Mon, 21 Dec 2026 02:08:08 +0000</pubDate>
+    </item>
     <item>
       <title>Nikkei 225 forecast: https://poly.market/jYwclks</title>
       <link>https://x.com/Polymarket/status/2134824311139828062</link>
@@ -844,14 +852,6 @@
       <content:encoded>&lt;p&gt;🚨 新多元市场：以色列将通过哪项国家预算？&lt;br/&gt;&lt;br/&gt;https://polymarket.com/r/u6Ptrqs&lt;/p&gt;&lt;p&gt;🚨 NEW POLYMARKET: Which national budget will Israel pass?&lt;br/&gt;&lt;br/&gt;https://polymarket.com/r/u6Ptrqs&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/Polymarket/status/2134218178213343478</guid>
       <pubDate>Sat, 19 Dec 2026 09:24:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>突发事件：在大规模网络攻击导致 3 个国家的加油站支付中断后，波兰提高了网络警报级</title>
-      <link>https://x.com/Polymarket/status/2134209370200428925</link>
-      <description>&lt;p&gt;突发事件：在大规模网络攻击导致 3 个国家的加油站支付中断后，波兰提高了网络警报级别。&lt;/p&gt;&lt;p&gt;BREAKING: Poland raises its cyber alert level following a massive cyberattack that disrupted gas station payments across 3 countries.&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;突发事件：在大规模网络攻击导致 3 个国家的加油站支付中断后，波兰提高了网络警报级别。&lt;/p&gt;&lt;p&gt;BREAKING: Poland raises its cyber alert level following a massive cyberattack that disrupted gas station payments across 3 countries.&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/Polymarket/status/2134209370200428925</guid>
-      <pubDate>Sat, 19 Dec 2026 08:49:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
