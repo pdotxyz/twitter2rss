@@ -6,7 +6,17 @@
     <description>Posts from x.com/ProfTomYeh</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 20 Dec 2026 18:34:18 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 20:29:04 +0000</lastBuildDate>
+    <item>
+      <title>看看 @Alibaba_Qwen 的 Qwen4 内部：超过三分之一的权重是 Engram 短语手册 👉 http:/</title>
+      <link>https://x.com/ProfTomYeh/status/2135110325116518767</link>
+      <description>&lt;p&gt;看看 @Alibaba_Qwen 的 Qwen4 内部：超过三分之一的权重是 Engram 短语手册 👉 http://byhand.ai/qwen4&lt;br/&gt;&lt;br/&gt;1. 架构：40层一览&lt;br/&gt;2. Engram：短语手册，由最后几个标记打开&lt;br/&gt;3. Gated DeltaNet：一个只记录错误内容的笔记本&lt;br/&gt;4. 注意：只重读值得重读的2048个token&lt;br/&gt;&lt;br/&gt;~ 叶通教授&lt;/p&gt;&lt;p&gt;Look inside Qwen4 from @Alibaba_Qwen: over a third of its weights are an Engram phrasebook 👉 http://byhand.ai/qwen4&lt;br/&gt;&lt;br/&gt;1. Architecture: all 40 layers at a glance&lt;br/&gt;2. Engram: the phrasebook, opened by the last few tokens&lt;br/&gt;3. Gated DeltaNet: a notebook that writes in only what it got wrong&lt;br/&gt;4. Attention: rereads only the 2,048 tokens worth rereading&lt;br/&gt;&lt;br/&gt;~ Prof. Tom Yeh&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/ext_tw_video_thumb/2135110313993220097/pu/img/GmSBRnk2fQ2zf1gF.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;看看 @Alibaba_Qwen 的 Qwen4 内部：超过三分之一的权重是 Engram 短语手册 👉 http://byhand.ai/qwen4&lt;br/&gt;&lt;br/&gt;1. 架构：40层一览&lt;br/&gt;2. Engram：短语手册，由最后几个标记打开&lt;br/&gt;3. Gated DeltaNet：一个只记录错误内容的笔记本&lt;br/&gt;4. 注意：只重读值得重读的2048个token&lt;br/&gt;&lt;br/&gt;~ 叶通教授&lt;/p&gt;&lt;p&gt;Look inside Qwen4 from @Alibaba_Qwen: over a third of its weights are an Engram phrasebook 👉 http://byhand.ai/qwen4&lt;br/&gt;&lt;br/&gt;1. Architecture: all 40 layers at a glance&lt;br/&gt;2. Engram: the phrasebook, opened by the last few tokens&lt;br/&gt;3. Gated DeltaNet: a notebook that writes in only what it got wrong&lt;br/&gt;4. Attention: rereads only the 2,048 tokens worth rereading&lt;br/&gt;&lt;br/&gt;~ Prof. Tom Yeh&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/ext_tw_video_thumb/2135110313993220097/pu/img/GmSBRnk2fQ2zf1gF.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/ProfTomYeh/status/2135110325116518767</guid>
+      <pubDate>Mon, 21 Dec 2026 20:29:04 +0000</pubDate>
+    </item>
     <item>
       <title>在浏览器中从头开始构建矢量数据库 👉 http://byhand.ai/vdb 1. 从文档或您自己的文件</title>
       <link>https://x.com/ProfTomYeh/status/2134719054061420697</link>

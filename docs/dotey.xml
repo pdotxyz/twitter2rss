@@ -6,7 +6,37 @@
     <description>Posts from x.com/dotey</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 21 Dec 2026 19:57:17 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 20:43:53 +0000</lastBuildDate>
+    <item>
+      <title>Claude 新添加了 3D 建模工具，直接在 Claude 上就可以用，可以输入照片或者提示词生</title>
+      <link>https://x.com/dotey/status/2135114055119769848</link>
+      <description>&lt;p&gt;Claude 新添加了 3D 建模工具，直接在 Claude 上就可以用，可以输入照片或者提示词生成调整。&lt;br/&gt;&lt;br/&gt;https://claude.ai/new/3d-builds&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/markletree/status/2135099137729478805"&gt;@markletree&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我们刚刚推出了测试版 Claude 3D Builds。我在自行车上一次性拍摄了 @simonw 的鹈鹕，作为真正的 3D 打印。&lt;br/&gt;&lt;br/&gt;事情是这样的：&lt;/p&gt;&lt;p&gt;We just launched Claude 3D Builds in beta. I one-shotted @simonw&amp;#x27;s pelican on a bicycle as a real 3D print.&lt;br/&gt;&lt;br/&gt;Here’s how it went:&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2135098514237722624/img/4CPWab-aCZhURDyL.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;Claude 新添加了 3D 建模工具，直接在 Claude 上就可以用，可以输入照片或者提示词生成调整。&lt;br/&gt;&lt;br/&gt;https://claude.ai/new/3d-builds&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/markletree/status/2135099137729478805"&gt;@markletree&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我们刚刚推出了测试版 Claude 3D Builds。我在自行车上一次性拍摄了 @simonw 的鹈鹕，作为真正的 3D 打印。&lt;br/&gt;&lt;br/&gt;事情是这样的：&lt;/p&gt;&lt;p&gt;We just launched Claude 3D Builds in beta. I one-shotted @simonw&amp;#x27;s pelican on a bicycle as a real 3D print.&lt;br/&gt;&lt;br/&gt;Here’s how it went:&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2135098514237722624/img/4CPWab-aCZhURDyL.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/dotey/status/2135114055119769848</guid>
+      <pubDate>Mon, 21 Dec 2026 20:43:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Code 送贴纸，在 Claude CLI （Desktop 好像不行），更新到最新版本，输入 /le</title>
+      <link>https://x.com/dotey/status/2135108731801100329</link>
+      <description>&lt;p&gt;Claude Code 送贴纸，在 Claude CLI （Desktop 好像不行），更新到最新版本，输入 /letter，按照提示（先输入回车，然后按 s ），可以打开个网页输入地址就可以。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaFtvpHXQAAKGne.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Claude Code 送贴纸，在 Claude CLI （Desktop 好像不行），更新到最新版本，输入 /letter，按照提示（先输入回车，然后按 s ），可以打开个网页输入地址就可以。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaFtvpHXQAAKGne.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/dotey/status/2135108731801100329</guid>
+      <pubDate>Mon, 21 Dec 2026 20:22:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>Opus 5.6 做的鹈鹕骑自行车不错 提示词： "A pelican riding a bicycle. Take it as f</title>
+      <link>https://x.com/dotey/status/2135106621420548388</link>
+      <description>&lt;p&gt;Opus 5.6 做的鹈鹕骑自行车不错&lt;br/&gt;&lt;br/&gt;提示词：&lt;br/&gt;&amp;quot;A pelican riding a bicycle. Take it as far as it can possibly go.&amp;quot;&lt;br/&gt;&lt;br/&gt;加上 Blender 之类的工具配合&lt;br/&gt;&lt;br/&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2135100249622691840/img/-Zwm7FojHKHNn7dJ.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Opus 5.6 做的鹈鹕骑自行车不错&lt;br/&gt;&lt;br/&gt;提示词：&lt;br/&gt;&amp;quot;A pelican riding a bicycle. Take it as far as it can possibly go.&amp;quot;&lt;br/&gt;&lt;br/&gt;加上 Blender 之类的工具配合&lt;br/&gt;&lt;br/&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2135100249622691840/img/-Zwm7FojHKHNn7dJ.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/dotey/status/2135106621420548388</guid>
+      <pubDate>Mon, 21 Dec 2026 20:14:21 +0000</pubDate>
+    </item>
     <item>
       <title>Anthropic 发布了 Claude Opus 5.6 和 Claude Sonnet 5.6，API 定价和上一代一致（Opu</title>
       <link>https://x.com/dotey/status/2135102325597598023</link>
@@ -110,6 +140,16 @@
       <content:encoded>&lt;p&gt;https://x.com/i/article/2134863904601698304&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/dotey/status/2134869334040215862</guid>
       <pubDate>Mon, 21 Dec 2026 04:31:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>RT @op7418: 6.3 Astra、37 小时持续模式、20 亿 Token 做的游戏《雾隐山门》 包含 108 种初始武器</title>
+      <link>https://x.com/op7418/status/2134840940666003521</link>
+      <description>&lt;p&gt;6.3 Astra、37 小时持续模式、20 亿 Token 做的游戏《雾隐山门》&lt;br/&gt;&lt;br/&gt;包含 108 种初始武器和绝招组合，27 个独立的地图关卡、5 个难度、21 种道决、3 个二阶段 Boss&lt;br/&gt;&lt;br/&gt;Three.js + WebGL 2 + 手写 GLSL + Web Audio，整包 57M&lt;br/&gt;&lt;br/&gt;https://wuyin-shanmen.op7418.chatgpt.site&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2134840802262351872/img/nwwYuVechEJSutEP.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;6.3 Astra、37 小时持续模式、20 亿 Token 做的游戏《雾隐山门》&lt;br/&gt;&lt;br/&gt;包含 108 种初始武器和绝招组合，27 个独立的地图关卡、5 个难度、21 种道决、3 个二阶段 Boss&lt;br/&gt;&lt;br/&gt;Three.js + WebGL 2 + 手写 GLSL + Web Audio，整包 57M&lt;br/&gt;&lt;br/&gt;https://wuyin-shanmen.op7418.chatgpt.site&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2134840802262351872/img/nwwYuVechEJSutEP.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/op7418/status/2134840940666003521</guid>
+      <pubDate>Mon, 21 Dec 2026 02:38:38 +0000</pubDate>
     </item>
     <item>
       <title>这个功能其实早就有了，使用习惯改过来需要一点时间 https://x.com/howie_serious/sta</title>
