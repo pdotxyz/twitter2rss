@@ -6,7 +6,15 @@
     <description>Posts from x.com/MarsBit2022</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 21 Dec 2026 16:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 20:00:00 +0000</lastBuildDate>
+    <item>
+      <title>DeepSeek为什么缓存保留72小时？梁文锋：打工人也要过周末 DeepSeek开源分布式文件系</title>
+      <link>https://x.com/MarsBit2022/status/2135103009646690631</link>
+      <description>&lt;p&gt;DeepSeek为什么缓存保留72小时？梁文锋：打工人也要过周末&lt;br/&gt;&lt;br/&gt;DeepSeek开源分布式文件系统3FS，专为大模型推理缓存优化，通过KV Cache机制显著提升响应效率；其缓存策略设定Agent任务缓存保留72小时以覆盖周末，兼顾用户连续性与存储成本；该系统源于幻方量化超算实践，支撑高并发、低延迟的AI服务。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261220125009872115.html?lang=zh-CN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;DeepSeek为什么缓存保留72小时？梁文锋：打工人也要过周末&lt;br/&gt;&lt;br/&gt;DeepSeek开源分布式文件系统3FS，专为大模型推理缓存优化，通过KV Cache机制显著提升响应效率；其缓存策略设定Agent任务缓存保留72小时以覆盖周末，兼顾用户连续性与存储成本；该系统源于幻方量化超算实践，支撑高并发、低延迟的AI服务。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261220125009872115.html?lang=zh-CN&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2135103009646690631</guid>
+      <pubDate>Mon, 21 Dec 2026 20:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>拆解有望在2027年生存并增长的9大DeFi趋势 文章分析2027年DeFi领域有望生存并增长的九</title>
       <link>https://x.com/MarsBit2022/status/2135042611882955150</link>
@@ -798,14 +806,6 @@
       <content:encoded>&lt;p&gt;⚡美银：AI资本开支温和放缓或推动美国经济迈向「金发姑娘」，建议买入科技巨头、避开硬件供应商&lt;br/&gt;&lt;br/&gt;12 月 11 日，美银量化团队认为，美国经济距离进入「金发姑娘」区间（经济增长温和、通胀受控）仅差 20 个基点的 GDP 增速，而 AI 资本开支温和放缓而非骤降，可能成为推动这一情景实现的关键催化剂。美银最新基金经理调查显示，仅 4% 的受访者预计未来 12 个月美国经济将进入「金发姑娘」状态，47% 预计滞胀，41% 预计经济过热。 美银指出，AI 资本开支周期适度拉长，有助于维持经济增长、降低数据中心过度建设风险并缓解通胀压力。高盛预计，超大规模云服务商资本开支将从 2026 年的 8870 亿美元增至 2027 年的 1.395 万亿美元，2028 年进一步增至 1.482 万亿美元，但增速将放缓至 6%。美银警告，若 AI 资本开支削减 20%，将对市场 14% 的盈利预期构成重大风险。 历史数据显示，自 1948 年以来，「金发姑娘」是美国战后最常见的经济形态，期间标普 500 指数平均当期及未来 12 个月回报率分别达到 16.3% 和 13.4%。 投资策略方面，美银将通信服务和非必需消费品板块评级从低配上调至超配，认为资本开支放缓环境下，Alphabet、Meta 和亚马逊等大型科技公司将比下游硬件供应商更具优势。同时，美银维持标普 500 指数 2027 年底 7800 点的目标位。&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/MarsBit2022/status/2131282024673710286</guid>
       <pubDate>Fri, 11 Dec 2026 06:56:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>刚刚，OpenAI被曝解散了数学团队 OpenAI数学团队被大幅降级，核心成员被调离，仅余两</title>
-      <link>https://x.com/MarsBit2022/status/2131237539143131576</link>
-      <description>&lt;p&gt;刚刚，OpenAI被曝解散了数学团队&lt;br/&gt;&lt;br/&gt;OpenAI数学团队被大幅降级，核心成员被调离，仅余两三人维持运转，主因是数学研究边际收益下降、商业化压力增大、Anthropic在形式化证明领域形成竞争对比，以及公司整体战略收缩、回归通用模型主线。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261210161509626806.html?lang=zh-CN&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;刚刚，OpenAI被曝解散了数学团队&lt;br/&gt;&lt;br/&gt;OpenAI数学团队被大幅降级，核心成员被调离，仅余两三人维持运转，主因是数学研究边际收益下降、商业化压力增大、Anthropic在形式化证明领域形成竞争对比，以及公司整体战略收缩、回归通用模型主线。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261210161509626806.html?lang=zh-CN&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2131237539143131576</guid>
-      <pubDate>Fri, 11 Dec 2026 04:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
