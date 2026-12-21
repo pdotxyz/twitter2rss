@@ -6,7 +6,17 @@
     <description>Posts from x.com/_reachsumit</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 21 Dec 2026 06:44:08 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:05:20 +0000</lastBuildDate>
+    <item>
+      <title>RT @thibault_formal: RACINE 简介：像 BM25 一样读取文本的检索编码器。小写、词干、无停用词、无标点符号</title>
+      <link>https://x.com/thibault_formal/status/2134983557638414557</link>
+      <description>&lt;p&gt;RACINE 简介：像 BM25 一样读取文本的检索编码器。小写、词干、无停用词、无标点符号，从分词器训练到微调。&lt;br/&gt;&lt;br/&gt;17M &amp;amp; 150M，密集/后期交互/稀疏。 RACINE-late-150M：BEIR-15 上为 58.7 nDCG@10（比 LateOn 多 1.5），设计时索引较小 2.5。&lt;br/&gt;&lt;br/&gt;论文：https://arxiv.org/abs/2612.31336&lt;br/&gt;模型：https://huggingface.co/collections/Linkup-Platform/racine（Apache 2.0，使用它们！）&lt;/p&gt;&lt;p&gt;Introducing RACINE: retrieval encoders that read text like BM25 does. Lowercased, stemmed, no stopwords, no punctuation, from tokenizer training to fine-tuning.&lt;br/&gt;&lt;br/&gt;17M &amp;amp; 150M, dense / late-interaction / sparse. RACINE-late-150M: 58.7 nDCG@10 on BEIR-15 (+1.5 over LateOn), with 2.5 smaller indexes by design.&lt;br/&gt;&lt;br/&gt;Paper: https://arxiv.org/abs/2612.31336&lt;br/&gt;Models: https://huggingface.co/collections/Linkup-Platform/racine (Apache 2.0, use them!)&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaD2Lx7WcAA8p12.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;RACINE 简介：像 BM25 一样读取文本的检索编码器。小写、词干、无停用词、无标点符号，从分词器训练到微调。&lt;br/&gt;&lt;br/&gt;17M &amp;amp; 150M，密集/后期交互/稀疏。 RACINE-late-150M：BEIR-15 上为 58.7 nDCG@10（比 LateOn 多 1.5），设计时索引较小 2.5。&lt;br/&gt;&lt;br/&gt;论文：https://arxiv.org/abs/2612.31336&lt;br/&gt;模型：https://huggingface.co/collections/Linkup-Platform/racine（Apache 2.0，使用它们！）&lt;/p&gt;&lt;p&gt;Introducing RACINE: retrieval encoders that read text like BM25 does. Lowercased, stemmed, no stopwords, no punctuation, from tokenizer training to fine-tuning.&lt;br/&gt;&lt;br/&gt;17M &amp;amp; 150M, dense / late-interaction / sparse. RACINE-late-150M: 58.7 nDCG@10 on BEIR-15 (+1.5 over LateOn), with 2.5 smaller indexes by design.&lt;br/&gt;&lt;br/&gt;Paper: https://arxiv.org/abs/2612.31336&lt;br/&gt;Models: https://huggingface.co/collections/Linkup-Platform/racine (Apache 2.0, use them!)&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaD2Lx7WcAA8p12.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/thibault_formal/status/2134983557638414557</guid>
+      <pubDate>Mon, 21 Dec 2026 12:05:20 +0000</pubDate>
+    </item>
     <item>
       <title>通过分阶段并行推测实现检索增强生成的免训练加速 提出了一种免训练的 RAG 框架，该框</title>
       <link>https://x.com/_reachsumit/status/2134902723120337274</link>

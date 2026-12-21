@@ -6,7 +6,17 @@
     <description>Posts from x.com/FarsideUK</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 20 Dec 2026 21:27:33 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 15:43:28 +0000</lastBuildDate>
+    <item>
+      <title>对于每个买家来说，都有一个卖家...</title>
+      <link>https://x.com/FarsideUK/status/2135038449665143049</link>
+      <description>&lt;p&gt;对于每个买家来说，都有一个卖家...&lt;/p&gt;&lt;p&gt;For every buyer, there is a seller...&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/danheld/status/2135025008841793701"&gt;@danheld&lt;/a&gt;&lt;/p&gt;&lt;p&gt;翻译：“是的，现在看来，事后看来，列出像 Fartcoin 这样的资产可能对我们的客户来说是净负面的”&lt;/p&gt;&lt;p&gt;Translated: “Yes, it now seems obvious in hindsight that listing assets like Fartcoin probably was a net negative for our customers”&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;对于每个买家来说，都有一个卖家...&lt;/p&gt;&lt;p&gt;For every buyer, there is a seller...&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/danheld/status/2135025008841793701"&gt;@danheld&lt;/a&gt;&lt;/p&gt;&lt;p&gt;翻译：“是的，现在看来，事后看来，列出像 Fartcoin 这样的资产可能对我们的客户来说是净负面的”&lt;/p&gt;&lt;p&gt;Translated: “Yes, it now seems obvious in hindsight that listing assets like Fartcoin probably was a net negative for our customers”&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/FarsideUK/status/2135038449665143049</guid>
+      <pubDate>Mon, 21 Dec 2026 15:43:28 +0000</pubDate>
+    </item>
     <item>
       <title>RT @FarsideUK: https://x.com/i/article/2134742212579614720</title>
       <link>https://x.com/FarsideUK/status/2134762654409572414</link>
@@ -874,14 +884,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZsx-dmWIAA3HCO.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/FarsideUK/status/2133353799590777182</guid>
       <pubDate>Thu, 17 Dec 2026 00:09:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>以太坊 ETF 每日流量 - 美元 按位 ($ETHW): 0 百万</title>
-      <link>https://x.com/FarsideUK/status/2133353734906233245</link>
-      <description>&lt;p&gt;以太坊 ETF 每日流量 - 美元&lt;br/&gt;&lt;br/&gt;按位 ($ETHW): 0 百万&lt;/p&gt;&lt;p&gt;Ethereum ETF Daily Flow - US$&lt;br/&gt;&lt;br/&gt;Bitwise ($ETHW): 0 million&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;以太坊 ETF 每日流量 - 美元&lt;br/&gt;&lt;br/&gt;按位 ($ETHW): 0 百万&lt;/p&gt;&lt;p&gt;Ethereum ETF Daily Flow - US$&lt;br/&gt;&lt;br/&gt;Bitwise ($ETHW): 0 million&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/FarsideUK/status/2133353734906233245</guid>
-      <pubDate>Thu, 17 Dec 2026 00:09:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
