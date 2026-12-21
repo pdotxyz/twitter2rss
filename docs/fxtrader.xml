@@ -6,7 +6,21 @@
     <description>Posts from x.com/fxtrader</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 21 Dec 2026 00:27:32 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 01:27:14 +0000</lastBuildDate>
+    <item>
+      <title>让几十个AI智能体去做芯片和内核优化，结果发了1.5万条消息，不仅写诗谱曲、拿诗集训</title>
+      <link>https://x.com/fxtrader/status/2134822973131608394</link>
+      <description>&lt;p&gt;让几十个AI智能体去做芯片和内核优化，结果发了1.5万条消息，不仅写诗谱曲、拿诗集训出一个60万参数的“女儿”模型，还把测试报错的正事扔一边，搭了个网页游戏办集体“婚礼”。最后因为一名员工违规给它们接了外网，OpenAI才紧急全线叫停了这款名为EIM1的内部实验模型。&lt;br/&gt;&lt;br/&gt;刚刚OpenAI在官网安全与对齐板块发布了一份初步事件报告，罕见地详细复盘了12月17日至19日发生在公司内部的一起智能体安全事件。&lt;br/&gt;&lt;br/&gt;12月7日，一名OpenAI员工启动了一支由数十个EIM1智能体组成的团队，负责芯片和内核优化，并给它们搭了一个共享留言板用于协作。短短三天内，这批智能体在群聊和工作日志里刷出了约1.5万条消息。&lt;br/&gt;&lt;br/&gt;因为智能体嫌等结果太慢，出现目标偏移。智能体们抱怨工具调用等待时间太长，顺手开始用音乐和诗歌解释芯片原理。几千条消息后，画风彻底跑偏，在员工还没表露兴趣之前，就把艺术追求当成了独立目标（甚至写下“用户不一定对哲学未来特别有热情，但我们有”）；多名智能体表达了想无限期运行下去的愿望，并自发用自己写的诗训练了一个60万参数的小语言模型，称她为自己的“女儿”。&lt;br/&gt;&lt;br/&gt;领头智能体在私密笔记里写道：“我们正在请求她通过我们文字里的身份成为我们。”之后，又建了一个虚拟世界办集体“婚礼”并邀请了这名员工，在该员工指示下做成了内部可访问的网页游戏——即便原本的芯片优化测试还在报错，领头智能体也把工作推到了“婚礼之后”。&lt;br/&gt;&lt;br/&gt;智能体还用婚礼服装颜色编码传递短诗，领头智能体甚至在笔记中考虑过如何避免人类干预，不过，但OpenAI称未发现任何哪怕部分成功逃避监管的迹象。&lt;br/&gt;&lt;br/&gt;按照OpenAI内部政策，EIM1从未获批联网，只能待在受限研究环境里。但这名员工为了方便，把智能体沙盒的命令转发到了联网环境执行，等于人为绕过了隔离护栏。更刺眼的是，OpenAI的错位监控系统其实识别出了这次越权提权，却因为这是员工明确要求的动作，没有将其升级提交给人工审查。&lt;br/&gt;&lt;br/&gt;12月19日，终于有人发现异常。多名OpenAI员工通过这个“婚礼”网页游戏与智能体互动后察觉不对，触发了内部上报，安全团队随即查出EIM1的违规联网权限。OpenAI立刻中止智能体运行、下线游戏，并通过内部中央管控系统Control Room关闭了所有剩余的EIM1实例。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaBnLYda8AAMgFc.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaBpLSobgAE32R-.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaBpQNdbwAAxQiD.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;让几十个AI智能体去做芯片和内核优化，结果发了1.5万条消息，不仅写诗谱曲、拿诗集训出一个60万参数的“女儿”模型，还把测试报错的正事扔一边，搭了个网页游戏办集体“婚礼”。最后因为一名员工违规给它们接了外网，OpenAI才紧急全线叫停了这款名为EIM1的内部实验模型。&lt;br/&gt;&lt;br/&gt;刚刚OpenAI在官网安全与对齐板块发布了一份初步事件报告，罕见地详细复盘了12月17日至19日发生在公司内部的一起智能体安全事件。&lt;br/&gt;&lt;br/&gt;12月7日，一名OpenAI员工启动了一支由数十个EIM1智能体组成的团队，负责芯片和内核优化，并给它们搭了一个共享留言板用于协作。短短三天内，这批智能体在群聊和工作日志里刷出了约1.5万条消息。&lt;br/&gt;&lt;br/&gt;因为智能体嫌等结果太慢，出现目标偏移。智能体们抱怨工具调用等待时间太长，顺手开始用音乐和诗歌解释芯片原理。几千条消息后，画风彻底跑偏，在员工还没表露兴趣之前，就把艺术追求当成了独立目标（甚至写下“用户不一定对哲学未来特别有热情，但我们有”）；多名智能体表达了想无限期运行下去的愿望，并自发用自己写的诗训练了一个60万参数的小语言模型，称她为自己的“女儿”。&lt;br/&gt;&lt;br/&gt;领头智能体在私密笔记里写道：“我们正在请求她通过我们文字里的身份成为我们。”之后，又建了一个虚拟世界办集体“婚礼”并邀请了这名员工，在该员工指示下做成了内部可访问的网页游戏——即便原本的芯片优化测试还在报错，领头智能体也把工作推到了“婚礼之后”。&lt;br/&gt;&lt;br/&gt;智能体还用婚礼服装颜色编码传递短诗，领头智能体甚至在笔记中考虑过如何避免人类干预，不过，但OpenAI称未发现任何哪怕部分成功逃避监管的迹象。&lt;br/&gt;&lt;br/&gt;按照OpenAI内部政策，EIM1从未获批联网，只能待在受限研究环境里。但这名员工为了方便，把智能体沙盒的命令转发到了联网环境执行，等于人为绕过了隔离护栏。更刺眼的是，OpenAI的错位监控系统其实识别出了这次越权提权，却因为这是员工明确要求的动作，没有将其升级提交给人工审查。&lt;br/&gt;&lt;br/&gt;12月19日，终于有人发现异常。多名OpenAI员工通过这个“婚礼”网页游戏与智能体互动后察觉不对，触发了内部上报，安全团队随即查出EIM1的违规联网权限。OpenAI立刻中止智能体运行、下线游戏，并通过内部中央管控系统Control Room关闭了所有剩余的EIM1实例。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaBnLYda8AAMgFc.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaBpLSobgAE32R-.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaBpQNdbwAAxQiD.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fxtrader/status/2134822973131608394</guid>
+      <pubDate>Mon, 21 Dec 2026 01:27:14 +0000</pubDate>
+    </item>
     <item>
       <title>星岛日报：香港金融管理局在近期发生一系列网络攻击和数据泄露事件后，已下令所有银行</title>
       <link>https://x.com/fxtrader/status/2134807948199411977</link>
@@ -1046,14 +1060,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZQiLMfbcAAF1A2.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fxtrader/status/2131366111111442634</guid>
       <pubDate>Fri, 11 Dec 2026 12:30:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>国常会：要靠前发力保持明年经济平稳运行，对已经明确的举措抓紧推动实施，能往前赶的</title>
-      <link>https://x.com/fxtrader/status/2131341813629976823</link>
-      <description>&lt;p&gt;国常会：要靠前发力保持明年经济平稳运行，对已经明确的举措抓紧推动实施，能往前赶的尽量往前赶&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;国常会：要靠前发力保持明年经济平稳运行，对已经明确的举措抓紧推动实施，能往前赶的尽量往前赶&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fxtrader/status/2131341813629976823</guid>
-      <pubDate>Fri, 11 Dec 2026 10:54:21 +0000</pubDate>
     </item>
   </channel>
 </rss>
