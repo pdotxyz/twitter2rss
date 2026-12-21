@@ -6,7 +6,27 @@
     <description>Posts from x.com/dotey</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 21 Dec 2026 00:49:35 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 04:36:18 +0000</lastBuildDate>
+    <item>
+      <title>开源版的 Artifacts，可以应用于任何 Agent Harness 和模型： https://github.com/ope</title>
+      <link>https://x.com/dotey/status/2134870554838733004</link>
+      <description>&lt;p&gt;开源版的 Artifacts，可以应用于任何 Agent Harness 和模型：&lt;br/&gt;https://github.com/openartifactsai/open-artifacts&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaCVbamWgAAylhP.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/jasonzhou1993/status/2134826893325316234"&gt;@jasonzhou1993&lt;/a&gt;&lt;/p&gt;&lt;p&gt;文物是我无法从 Claude 切换到 Codex 的主要原因之一&lt;br/&gt;&lt;br/&gt;我正在考虑切换到 CodeX，然后意识到 Codex 无法有效访问/修改任何工件&lt;br/&gt;&lt;br/&gt;也不敢相信@OpenAI 仍然没有工件功能？&lt;/p&gt;&lt;p&gt;Artifacts is one of the key reasons I cant switch to Codex from  Claude&lt;br/&gt;&lt;br/&gt;I was thinking of switching to CodeX, then realise none of artifact can be access/modified by codex effectively&lt;br/&gt;&lt;br/&gt;Also cant believe @OpenAI still doesnt have artifacts feature?&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;开源版的 Artifacts，可以应用于任何 Agent Harness 和模型：&lt;br/&gt;https://github.com/openartifactsai/open-artifacts&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaCVbamWgAAylhP.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/jasonzhou1993/status/2134826893325316234"&gt;@jasonzhou1993&lt;/a&gt;&lt;/p&gt;&lt;p&gt;文物是我无法从 Claude 切换到 Codex 的主要原因之一&lt;br/&gt;&lt;br/&gt;我正在考虑切换到 CodeX，然后意识到 Codex 无法有效访问/修改任何工件&lt;br/&gt;&lt;br/&gt;也不敢相信@OpenAI 仍然没有工件功能？&lt;/p&gt;&lt;p&gt;Artifacts is one of the key reasons I cant switch to Codex from  Claude&lt;br/&gt;&lt;br/&gt;I was thinking of switching to CodeX, then realise none of artifact can be access/modified by codex effectively&lt;br/&gt;&lt;br/&gt;Also cant believe @OpenAI still doesnt have artifacts feature?&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/dotey/status/2134870554838733004</guid>
+      <pubDate>Mon, 21 Dec 2026 04:36:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>https://x.com/i/article/2134863904601698304</title>
+      <link>https://x.com/dotey/status/2134869334040215862</link>
+      <description>&lt;p&gt;https://x.com/i/article/2134863904601698304&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;https://x.com/i/article/2134863904601698304&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/dotey/status/2134869334040215862</guid>
+      <pubDate>Mon, 21 Dec 2026 04:31:27 +0000</pubDate>
+    </item>
     <item>
       <title>这个功能其实早就有了，使用习惯改过来需要一点时间 https://x.com/howie_serious/sta</title>
       <link>https://x.com/dotey/status/2134813498555392303</link>

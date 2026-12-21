@@ -6,7 +6,17 @@
     <description>Posts from x.com/reddit_lies</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 21 Dec 2026 03:06:50 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 04:08:57 +0000</lastBuildDate>
+    <item>
+      <title>🤮 🤮</title>
+      <link>https://x.com/reddit_lies/status/2134863669770981551</link>
+      <description>&lt;p&gt;🤮 🤮&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaCPMdkXMAEJ6Bd.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;🤮 🤮&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaCPMdkXMAEJ6Bd.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/reddit_lies/status/2134863669770981551</guid>
+      <pubDate>Mon, 21 Dec 2026 04:08:57 +0000</pubDate>
+    </item>
     <item>
       <title>“查理·柯克是纳粹分子”</title>
       <link>https://x.com/reddit_lies/status/2134848039269618051</link>
@@ -1018,16 +1028,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZx6hO-W8AAShu6.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/reddit_lies/status/2133715037076251013</guid>
       <pubDate>Fri, 18 Dec 2026 00:04:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>“抱歉，该帖子已被 r/TooAfraidToAsk 的版主删除。”</title>
-      <link>https://x.com/reddit_lies/status/2133699943894266312</link>
-      <description>&lt;p&gt;“抱歉，该帖子已被 r/TooAfraidToAsk 的版主删除。”&lt;/p&gt;&lt;p&gt;&amp;quot;Sorry, this post has been removed by the moderators of r/TooAfraidToAsk.&amp;quot;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZxsytYWgAARiCF.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;“抱歉，该帖子已被 r/TooAfraidToAsk 的版主删除。”&lt;/p&gt;&lt;p&gt;&amp;quot;Sorry, this post has been removed by the moderators of r/TooAfraidToAsk.&amp;quot;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZxsytYWgAARiCF.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/reddit_lies/status/2133699943894266312</guid>
-      <pubDate>Thu, 17 Dec 2026 23:04:43 +0000</pubDate>
     </item>
   </channel>
 </rss>
