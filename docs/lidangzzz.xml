@@ -6,7 +6,15 @@
     <description>Posts from x.com/lidangzzz</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 21 Dec 2026 11:02:20 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:30:42 +0000</lastBuildDate>
+    <item>
+      <title>我经常讲，学计算机就一定有工作。 现在绝大多数二三本的学生最大的问题，就是他妈根</title>
+      <link>https://x.com/lidangzzz/status/2134989938852581409</link>
+      <description>&lt;p&gt;我经常讲，学计算机就一定有工作。&lt;br/&gt;&lt;br/&gt;现在绝大多数二三本的学生最大的问题，就是他妈根本不学，从来不学，作业全靠抄，考试靠混过去，大学四年全部手写code加起来不超过5000行，现在有了claude code和codex更是如鱼得水，天天打游戏刷抖音。&lt;br/&gt;&lt;br/&gt;我之前当面批评过某个北方民办三本大学校长，理由非常简单，&lt;br/&gt;&lt;br/&gt;三本不仅学生水平不行，高考400多分，爱打游戏，爱刷抖音，爱旷课，连你们招的老师都不行，全是韩国泰国马来西亚留学回来的野鸡硕士博士和国内211这个级别的硕士，老师的脑子堪比一条成年边牧，是不愿意好好上课的。&lt;br/&gt;&lt;br/&gt;我说，现在绝大多数三本如果想从学校角度实现教育自救，学生自救，拯救就业率和出路，不要想什么任何高大上的办法，就老老实实落实四件事：&lt;br/&gt;&lt;br/&gt;1. 所有课程改革，50%以上的专业课全都在阿里云、AWS、微软Azure上跑，包括操作系统、数据库、分布式、各种web开发、游戏开发、php之类的专业课和技能课，全部拿电棍架脖子上，逼着孩子们给我每学期至少2门课的所有作业和大项目，全给我在阿里云、AWS、微软Azure上，亲手折腾一遍，mysql、postgresql、redis、mongodb、各种linux发行版、docker和kubernetes、各种datalake，手动给我部署几个LLM和DiT到GPU instance上，给我会vllm和几个inference框架，会搭comfyUI，会在阿里云超级大菜单上给我老老实实拼全一套LLM infra，全给我按照文字一步步机械操作四年，反复学，反复练，练不会就拿电棍电腰窝上的痒痒肉，拿绣花针扎脚底板，直到自己按照教程全部搭一遍为止；&lt;br/&gt;&lt;br/&gt;2. 暑假就给我对接培训班，或者学校组织老师内部办暑期学校，要求孩子们毕业之前除了四六级以外，给我拿到阿里云、AWS、Azure、华为网络工程师、cisco网络工程师至少5个以上证书，一遍遍考，考不过不允许毕业，给我全部写简历上，找阿里、华为、Azure、AWS官方的人来学校定期讲座，定期宣传；&lt;br/&gt;&lt;br/&gt;3. 把数电模电电路（可以合并成一个大号电工基础）和单片机的课程开全，让孩子上手嵌入式，高考400分的计算机专业的孩子们至少能吃一碗嵌入式的饭，哪怕是去干测试，至少中国众多消费电子汽车智能家居以及各种工业小芯片小控制器容纳的密密麻麻几百万的工作岗位，能让孩子容纳个就业，至少会调试，能看明白示波器，手算得明白boolean algebra，知道正负极，能分辨红绿灯，知道焊锡和松香不能舔，知道手不能摸电门；&lt;br/&gt;&lt;br/&gt;4. 实在是什么都学不进去的，高考400分还天天刷抖音打游戏的，就老老实实指导他们去中西部考编制，当中小学计算机老师，进事业单位和国企老老实实干IT运维、考计算机对口的公务员，全都往云贵川、西藏、新疆这些转移支付目标省份考，考上一个算一个。&lt;br/&gt;&lt;br/&gt;党哥其他一切花里胡哨的教程系列，全别让孩子看，没有任何用。&lt;br/&gt;&lt;br/&gt;这对于国内很多二本三本计算机专业的学生来说，就是最实际最靠谱的培养方案。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;我经常讲，学计算机就一定有工作。&lt;br/&gt;&lt;br/&gt;现在绝大多数二三本的学生最大的问题，就是他妈根本不学，从来不学，作业全靠抄，考试靠混过去，大学四年全部手写code加起来不超过5000行，现在有了claude code和codex更是如鱼得水，天天打游戏刷抖音。&lt;br/&gt;&lt;br/&gt;我之前当面批评过某个北方民办三本大学校长，理由非常简单，&lt;br/&gt;&lt;br/&gt;三本不仅学生水平不行，高考400多分，爱打游戏，爱刷抖音，爱旷课，连你们招的老师都不行，全是韩国泰国马来西亚留学回来的野鸡硕士博士和国内211这个级别的硕士，老师的脑子堪比一条成年边牧，是不愿意好好上课的。&lt;br/&gt;&lt;br/&gt;我说，现在绝大多数三本如果想从学校角度实现教育自救，学生自救，拯救就业率和出路，不要想什么任何高大上的办法，就老老实实落实四件事：&lt;br/&gt;&lt;br/&gt;1. 所有课程改革，50%以上的专业课全都在阿里云、AWS、微软Azure上跑，包括操作系统、数据库、分布式、各种web开发、游戏开发、php之类的专业课和技能课，全部拿电棍架脖子上，逼着孩子们给我每学期至少2门课的所有作业和大项目，全给我在阿里云、AWS、微软Azure上，亲手折腾一遍，mysql、postgresql、redis、mongodb、各种linux发行版、docker和kubernetes、各种datalake，手动给我部署几个LLM和DiT到GPU instance上，给我会vllm和几个inference框架，会搭comfyUI，会在阿里云超级大菜单上给我老老实实拼全一套LLM infra，全给我按照文字一步步机械操作四年，反复学，反复练，练不会就拿电棍电腰窝上的痒痒肉，拿绣花针扎脚底板，直到自己按照教程全部搭一遍为止；&lt;br/&gt;&lt;br/&gt;2. 暑假就给我对接培训班，或者学校组织老师内部办暑期学校，要求孩子们毕业之前除了四六级以外，给我拿到阿里云、AWS、Azure、华为网络工程师、cisco网络工程师至少5个以上证书，一遍遍考，考不过不允许毕业，给我全部写简历上，找阿里、华为、Azure、AWS官方的人来学校定期讲座，定期宣传；&lt;br/&gt;&lt;br/&gt;3. 把数电模电电路（可以合并成一个大号电工基础）和单片机的课程开全，让孩子上手嵌入式，高考400分的计算机专业的孩子们至少能吃一碗嵌入式的饭，哪怕是去干测试，至少中国众多消费电子汽车智能家居以及各种工业小芯片小控制器容纳的密密麻麻几百万的工作岗位，能让孩子容纳个就业，至少会调试，能看明白示波器，手算得明白boolean algebra，知道正负极，能分辨红绿灯，知道焊锡和松香不能舔，知道手不能摸电门；&lt;br/&gt;&lt;br/&gt;4. 实在是什么都学不进去的，高考400分还天天刷抖音打游戏的，就老老实实指导他们去中西部考编制，当中小学计算机老师，进事业单位和国企老老实实干IT运维、考计算机对口的公务员，全都往云贵川、西藏、新疆这些转移支付目标省份考，考上一个算一个。&lt;br/&gt;&lt;br/&gt;党哥其他一切花里胡哨的教程系列，全别让孩子看，没有任何用。&lt;br/&gt;&lt;br/&gt;这对于国内很多二本三本计算机专业的学生来说，就是最实际最靠谱的培养方案。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2134989938852581409</guid>
+      <pubDate>Mon, 21 Dec 2026 12:30:42 +0000</pubDate>
+    </item>
     <item>
       <title>土地财政腰斩是第四个原因，也是其中最小的原因。 第三大原因是地方债利息太高，杠杆</title>
       <link>https://x.com/lidangzzz/status/2134967700963119135</link>
@@ -892,18 +900,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZirdAoWgAA4ASo.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/lidangzzz/status/2132643144797671509</guid>
       <pubDate>Tue, 15 Dec 2026 01:05:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>我为什么说现在计算机还是他妈太好找工作了？ 北航纯机械本科（机器人工程=0.8机械+0.</title>
-      <link>https://x.com/lidangzzz/status/2132617889073283178</link>
-      <description>&lt;p&gt;我为什么说现在计算机还是他妈太好找工作了？&lt;br/&gt;&lt;br/&gt;北航纯机械本科（机器人工程=0.8机械+0.2 EE），南洋理工大学机械master，到处水实习，0 paper，蹭LLM，还能拿到阿里字节快手美团面试，因为自己一道leetcode没刷裸考裸面直接面挂了。&lt;br/&gt;&lt;br/&gt;国内tech圈子的工作还是他妈太好找了，这种背景的人都能拿到面试。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZiTjGtXMAAEM8h.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZiTkGgXsAApJJe.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;我为什么说现在计算机还是他妈太好找工作了？&lt;br/&gt;&lt;br/&gt;北航纯机械本科（机器人工程=0.8机械+0.2 EE），南洋理工大学机械master，到处水实习，0 paper，蹭LLM，还能拿到阿里字节快手美团面试，因为自己一道leetcode没刷裸考裸面直接面挂了。&lt;br/&gt;&lt;br/&gt;国内tech圈子的工作还是他妈太好找了，这种背景的人都能拿到面试。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZiTjGtXMAAEM8h.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZiTkGgXsAApJJe.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2132617889073283178</guid>
-      <pubDate>Mon, 14 Dec 2026 23:25:01 +0000</pubDate>
     </item>
   </channel>
 </rss>
