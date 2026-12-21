@@ -6,7 +6,17 @@
     <description>Posts from x.com/dotey</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 20 Dec 2026 22:28:51 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 23:49:15 +0000</lastBuildDate>
+    <item>
+      <title>以后 X 信息流看不到阅读数、点赞数、转发数等数字互动指标，点开都可以看到。这样挺</title>
+      <link>https://x.com/dotey/status/2134798315673796919</link>
+      <description>&lt;p&gt;以后 X 信息流看不到阅读数、点赞数、转发数等数字互动指标，点开都可以看到。这样挺好的，可以更多关注内容本身。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/elonmusk/status/2134748394442694681"&gt;@elonmusk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@BillAckman @X 当您点击帖子时，您仍然可以看到它们。 &lt;br/&gt;&lt;br/&gt;如果您不喜欢这一点，那么您真的不会喜欢从主提要中删除所有参与度指标。 &lt;br/&gt;&lt;br/&gt;但我的预测是，减少主馈送中的像素噪声是值得的。&lt;/p&gt;&lt;p&gt;@BillAckman @X You can still see them when you tap in the post. &lt;br/&gt;&lt;br/&gt;If you didn’t like this, you really won’t like when take all engagement metrics out of the main feed. &lt;br/&gt;&lt;br/&gt;But my prediction is that the reduction in pixel noise in the main feed is worth it.&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;以后 X 信息流看不到阅读数、点赞数、转发数等数字互动指标，点开都可以看到。这样挺好的，可以更多关注内容本身。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/elonmusk/status/2134748394442694681"&gt;@elonmusk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@BillAckman @X 当您点击帖子时，您仍然可以看到它们。 &lt;br/&gt;&lt;br/&gt;如果您不喜欢这一点，那么您真的不会喜欢从主提要中删除所有参与度指标。 &lt;br/&gt;&lt;br/&gt;但我的预测是，减少主馈送中的像素噪声是值得的。&lt;/p&gt;&lt;p&gt;@BillAckman @X You can still see them when you tap in the post. &lt;br/&gt;&lt;br/&gt;If you didn’t like this, you really won’t like when take all engagement metrics out of the main feed. &lt;br/&gt;&lt;br/&gt;But my prediction is that the reduction in pixel noise in the main feed is worth it.&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/dotey/status/2134798315673796919</guid>
+      <pubDate>Sun, 20 Dec 2026 23:49:15 +0000</pubDate>
+    </item>
     <item>
       <title>如果你的 Agent 需要访问 Twitter 内容，包括 X Article 都可以，可以试试 fxtwitter </title>
       <link>https://x.com/dotey/status/2134778081307173318</link>
