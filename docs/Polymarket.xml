@@ -6,7 +6,15 @@
     <description>Posts from x.com/Polymarket</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 21 Dec 2026 05:22:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 07:21:00 +0000</lastBuildDate>
+    <item>
+      <title>刚刚：伊拉克和库尔德当局同意建立联合军事指挥部来协调边境安全。</title>
+      <link>https://x.com/Polymarket/status/2134911999989399797</link>
+      <description>&lt;p&gt;刚刚：伊拉克和库尔德当局同意建立联合军事指挥部来协调边境安全。&lt;/p&gt;&lt;p&gt;JUST IN: Iraq &amp;amp; Kurdish authorities agree to establish a joint military command to coordinate border security.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;刚刚：伊拉克和库尔德当局同意建立联合军事指挥部来协调边境安全。&lt;/p&gt;&lt;p&gt;JUST IN: Iraq &amp;amp; Kurdish authorities agree to establish a joint military command to coordinate border security.&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/Polymarket/status/2134911999989399797</guid>
+      <pubDate>Mon, 21 Dec 2026 07:21:00 +0000</pubDate>
+    </item>
     <item>
       <title>最新消息：以色列给哈马斯 3 个月的时间解除武装，或“采取一切手段”解除武装。</title>
       <link>https://x.com/Polymarket/status/2134882052734394526</link>
@@ -844,14 +852,6 @@
       <content:encoded>&lt;p&gt;刚刚：在预期的生活费抗议活动之前，法国在全国部署了数万名警察。&lt;/p&gt;&lt;p&gt;JUST IN: France deploys tens of thousands of police nationwide ahead of expected cost-of-living protests.&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/Polymarket/status/2134293965595947115</guid>
       <pubDate>Sat, 19 Dec 2026 14:25:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>上一篇：Anthropic 宣布将阻止 Claude 协助 LLM 预训练研究，因为担心“人类无法控制的</title>
-      <link>https://x.com/Polymarket/status/2134278073197478338</link>
-      <description>&lt;p&gt;上一篇：Anthropic 宣布将阻止 Claude 协助 LLM 预训练研究，因为担心“人类无法控制的智力爆炸”。&lt;/p&gt;&lt;p&gt;JUST IN: Anthropic announces it will block Claude from assisting with LLM pretraining research over fears of “an intelligence explosion that humans can’t control.”&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;上一篇：Anthropic 宣布将阻止 Claude 协助 LLM 预训练研究，因为担心“人类无法控制的智力爆炸”。&lt;/p&gt;&lt;p&gt;JUST IN: Anthropic announces it will block Claude from assisting with LLM pretraining research over fears of “an intelligence explosion that humans can’t control.”&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/Polymarket/status/2134278073197478338</guid>
-      <pubDate>Sat, 19 Dec 2026 13:22:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -6,7 +6,19 @@
     <description>Posts from x.com/dotey</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 21 Dec 2026 06:34:04 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 07:09:05 +0000</lastBuildDate>
+    <item>
+      <title>今天的热门开源项目，OPPO Pad Mini 平板上运行 macOS 27.3 作者 GuangYiDing 联合 hi</title>
+      <link>https://x.com/dotey/status/2134909002387427686</link>
+      <description>&lt;p&gt;今天的热门开源项目，OPPO Pad Mini 平板上运行 macOS 27.3&lt;br/&gt;&lt;br/&gt;作者 GuangYiDing 联合 hikkiflove、NEORUAA 开源了 OPPO-Pad-Mini-macOS-Release，让 8.8 英寸的骁龙安卓平板 OPPO Pad Mini 直接跑起了原生桌面版 macOS 27.3。&lt;br/&gt;&lt;br/&gt;系统跳过虚拟机，直接运行在平板本地的骁龙 8 Gen 5 芯片上，144Hz 高刷、原彩显示、手写笔、隔空投送和 67W 快充都能正常使用。&lt;br/&gt;&lt;br/&gt;这套移植基于开源的 UniXNU 体系，底层主要解决了五个问题：&lt;br/&gt;&lt;br/&gt;1. 换开机引导：解锁后换上类似电脑的 UEFI 启动流程，把平板硬件信息转译给苹果内核。做好准备后，连电脑一行命令就能把 45 MB 镜像载入内存试玩，重启回到安卓，也支持装成安卓和 macOS 双系统。&lt;br/&gt;&lt;br/&gt;2. 对齐内存规格：苹果内核按 16 KB 一页管理内存，高通外设按 4 KB 工作。项目通过 ArmSmmu4K 在底层做对齐转换，避免显卡和外设读写内存时死机。&lt;br/&gt;&lt;br/&gt;3. 翻译显卡指令：通过 AdrenoMetal 把 macOS 的 Metal 图形指令转成高通 Adreno 829 显卡能执行的命令，跑通硬件图形加速。&lt;br/&gt;&lt;br/&gt;4. 复用原厂固件：用脚本直接从原安卓分区提取无线芯片、视频解码等高通官方固件，交给 macOS 侧驱动调用。&lt;br/&gt;&lt;br/&gt;5. 补齐触控交互：底层加入手掌防误触，用配套工具把手势和手写笔信号转成 macOS 原生触控板操作，四指双击就能把整块屏幕变成大号 MacBook 触控板，出门不带键鼠也能操作。&lt;br/&gt;&lt;br/&gt;目前仅完整适配 OPPO Pad Mini（OPD2515），外接显示和深度休眠还在完善。想深入了解底层移植思路，可以顺着 UniXNU、ArmSmmu4K、AdrenoMetal 和仓库里的 docs 文档继续看。&lt;br/&gt;&lt;br/&gt;项目地址：https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/tweet_video_thumb/HaC4aJ-XIAE9loK.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/thedavidweng/status/2134499014766993426"&gt;@thedavidweng&lt;/a&gt;&lt;/p&gt;&lt;p&gt;OPPO Pad Mini可以运行macOS，这让选择变得更加困难&lt;br/&gt;https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release&lt;/p&gt;&lt;p&gt;OPPO Pad Mini can run macOS, that makes the choice even harder&lt;br/&gt;https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;今天的热门开源项目，OPPO Pad Mini 平板上运行 macOS 27.3&lt;br/&gt;&lt;br/&gt;作者 GuangYiDing 联合 hikkiflove、NEORUAA 开源了 OPPO-Pad-Mini-macOS-Release，让 8.8 英寸的骁龙安卓平板 OPPO Pad Mini 直接跑起了原生桌面版 macOS 27.3。&lt;br/&gt;&lt;br/&gt;系统跳过虚拟机，直接运行在平板本地的骁龙 8 Gen 5 芯片上，144Hz 高刷、原彩显示、手写笔、隔空投送和 67W 快充都能正常使用。&lt;br/&gt;&lt;br/&gt;这套移植基于开源的 UniXNU 体系，底层主要解决了五个问题：&lt;br/&gt;&lt;br/&gt;1. 换开机引导：解锁后换上类似电脑的 UEFI 启动流程，把平板硬件信息转译给苹果内核。做好准备后，连电脑一行命令就能把 45 MB 镜像载入内存试玩，重启回到安卓，也支持装成安卓和 macOS 双系统。&lt;br/&gt;&lt;br/&gt;2. 对齐内存规格：苹果内核按 16 KB 一页管理内存，高通外设按 4 KB 工作。项目通过 ArmSmmu4K 在底层做对齐转换，避免显卡和外设读写内存时死机。&lt;br/&gt;&lt;br/&gt;3. 翻译显卡指令：通过 AdrenoMetal 把 macOS 的 Metal 图形指令转成高通 Adreno 829 显卡能执行的命令，跑通硬件图形加速。&lt;br/&gt;&lt;br/&gt;4. 复用原厂固件：用脚本直接从原安卓分区提取无线芯片、视频解码等高通官方固件，交给 macOS 侧驱动调用。&lt;br/&gt;&lt;br/&gt;5. 补齐触控交互：底层加入手掌防误触，用配套工具把手势和手写笔信号转成 macOS 原生触控板操作，四指双击就能把整块屏幕变成大号 MacBook 触控板，出门不带键鼠也能操作。&lt;br/&gt;&lt;br/&gt;目前仅完整适配 OPPO Pad Mini（OPD2515），外接显示和深度休眠还在完善。想深入了解底层移植思路，可以顺着 UniXNU、ArmSmmu4K、AdrenoMetal 和仓库里的 docs 文档继续看。&lt;br/&gt;&lt;br/&gt;项目地址：https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/tweet_video_thumb/HaC4aJ-XIAE9loK.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/thedavidweng/status/2134499014766993426"&gt;@thedavidweng&lt;/a&gt;&lt;/p&gt;&lt;p&gt;OPPO Pad Mini可以运行macOS，这让选择变得更加困难&lt;br/&gt;https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release&lt;/p&gt;&lt;p&gt;OPPO Pad Mini can run macOS, that makes the choice even harder&lt;br/&gt;https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/dotey/status/2134909002387427686</guid>
+      <pubDate>Mon, 21 Dec 2026 07:09:05 +0000</pubDate>
+    </item>
     <item>
       <title>斯坦福新课 CS329Z《Engineering AI Agents》刚结课，全部课件、18 节课堂录像和开源</title>
       <link>https://x.com/dotey/status/2134900191434096957</link>
