@@ -6,7 +6,17 @@
     <description>Posts from x.com/lidangzzz</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 21 Dec 2026 10:49:57 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 11:02:20 +0000</lastBuildDate>
+    <item>
+      <title>土地财政腰斩是第四个原因，也是其中最小的原因。 第三大原因是地方债利息太高，杠杆</title>
+      <link>https://x.com/lidangzzz/status/2134967700963119135</link>
+      <description>&lt;p&gt;土地财政腰斩是第四个原因，也是其中最小的原因。&lt;br/&gt;&lt;br/&gt;第三大原因是地方债利息太高，杠杆太大，光利息已经压死很多市级财政了，省级财政到处救火，让各级财政都开始捉襟见肘，&lt;br/&gt;&lt;br/&gt;第二大原因是分税制改革，中央拿到了50%的钱，承担了0%的地方责任，地方拿到了50%的钱，承担了100%的责任，&lt;br/&gt;&lt;br/&gt;中央财政既不发全民养老金和福利，不支持省级市级的医疗教育资源，仅仅做地方转移支付和核心中央职能，这对于一个发展中国家而言，是个非常不恰当的财政政策，&lt;br/&gt;&lt;br/&gt;第一大原因就是各级财政的预算失控膨胀，砍也砍不下来，一个县城几亿几亿地烧钱做工程项目，一个省里各级大学、中小学、机关单位、其他事业单位、几十上百个国企、城投企业里到处都是合规利益转移，垄断了采购和投资建设的核心渠道，全部都安插着关系户、领导的老婆、领导的小姨子，靠自身能力永远也砍不干净，只能一直维持运转。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/williamlong/status/2134956107093487866"&gt;@williamlong&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我觉得，地方财政紧张的核心原因，是房地产崩盘之后，地方财政失去了土地出让收入，中央把部分税收（比如消费税）下放给地方，才能缓解这一困境。&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;土地财政腰斩是第四个原因，也是其中最小的原因。&lt;br/&gt;&lt;br/&gt;第三大原因是地方债利息太高，杠杆太大，光利息已经压死很多市级财政了，省级财政到处救火，让各级财政都开始捉襟见肘，&lt;br/&gt;&lt;br/&gt;第二大原因是分税制改革，中央拿到了50%的钱，承担了0%的地方责任，地方拿到了50%的钱，承担了100%的责任，&lt;br/&gt;&lt;br/&gt;中央财政既不发全民养老金和福利，不支持省级市级的医疗教育资源，仅仅做地方转移支付和核心中央职能，这对于一个发展中国家而言，是个非常不恰当的财政政策，&lt;br/&gt;&lt;br/&gt;第一大原因就是各级财政的预算失控膨胀，砍也砍不下来，一个县城几亿几亿地烧钱做工程项目，一个省里各级大学、中小学、机关单位、其他事业单位、几十上百个国企、城投企业里到处都是合规利益转移，垄断了采购和投资建设的核心渠道，全部都安插着关系户、领导的老婆、领导的小姨子，靠自身能力永远也砍不干净，只能一直维持运转。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/williamlong/status/2134956107093487866"&gt;@williamlong&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我觉得，地方财政紧张的核心原因，是房地产崩盘之后，地方财政失去了土地出让收入，中央把部分税收（比如消费税）下放给地方，才能缓解这一困境。&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2134967700963119135</guid>
+      <pubDate>Mon, 21 Dec 2026 11:02:20 +0000</pubDate>
+    </item>
     <item>
       <title>中国人为什么能撑起这么大的智商税级蛋白粉市场？ 我理解蛋白粉的核心成分很简单，就</title>
       <link>https://x.com/lidangzzz/status/2134964586071687668</link>
@@ -894,14 +904,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZiTkGgXsAApJJe.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/lidangzzz/status/2132617889073283178</guid>
       <pubDate>Mon, 14 Dec 2026 23:25:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>我说一遍我目前的最终结论。 OpenAI和Anthropic已经搭建起巨大的数学formal proof mul</title>
-      <link>https://x.com/lidangzzz/status/2132511037148557694</link>
-      <description>&lt;p&gt;我说一遍我目前的最终结论。&lt;br/&gt;&lt;br/&gt;OpenAI和Anthropic已经搭建起巨大的数学formal proof multi agent infra，并且已经证明了可以用来爆破黎曼猜想级别的难题，对于大规模拆分数学lemma爆破跑lean4已经彻底工业化，&lt;br/&gt;&lt;br/&gt;那么到今天为止，他们依然没有公布对RSA的正式破解，只有两个可能性，&lt;br/&gt;&lt;br/&gt;A. 他们全都找到了破解RSA的终极办法，但是全都不告诉你，为了安全；&lt;br/&gt;&lt;br/&gt;B. 他们已经尝试过攻击RSA，给出RSA的某一种碰撞或者构造，或者极端情况下碰撞一些弱化的RSA，但是全都失败了。&lt;br/&gt;&lt;br/&gt;从我目前的思考和观察来看，RSA这个东西非常简单，非常单向，没有任何可以碰撞或者构造的可能性，我个人到目前为止想不到任何有可能攻击或者构造碰撞的可能性。&lt;br/&gt;&lt;br/&gt;我个人的结论是，目前在已经能大规模批量攻克pure math重大猜想的OpenAI和Anthropic的长期攻击和攻破的尝试下，RSA依然没有攻破，已经被证明是足够安全的方法。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;我说一遍我目前的最终结论。&lt;br/&gt;&lt;br/&gt;OpenAI和Anthropic已经搭建起巨大的数学formal proof multi agent infra，并且已经证明了可以用来爆破黎曼猜想级别的难题，对于大规模拆分数学lemma爆破跑lean4已经彻底工业化，&lt;br/&gt;&lt;br/&gt;那么到今天为止，他们依然没有公布对RSA的正式破解，只有两个可能性，&lt;br/&gt;&lt;br/&gt;A. 他们全都找到了破解RSA的终极办法，但是全都不告诉你，为了安全；&lt;br/&gt;&lt;br/&gt;B. 他们已经尝试过攻击RSA，给出RSA的某一种碰撞或者构造，或者极端情况下碰撞一些弱化的RSA，但是全都失败了。&lt;br/&gt;&lt;br/&gt;从我目前的思考和观察来看，RSA这个东西非常简单，非常单向，没有任何可以碰撞或者构造的可能性，我个人到目前为止想不到任何有可能攻击或者构造碰撞的可能性。&lt;br/&gt;&lt;br/&gt;我个人的结论是，目前在已经能大规模批量攻克pure math重大猜想的OpenAI和Anthropic的长期攻击和攻破的尝试下，RSA依然没有攻破，已经被证明是足够安全的方法。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2132511037148557694</guid>
-      <pubDate>Mon, 14 Dec 2026 16:20:26 +0000</pubDate>
     </item>
   </channel>
 </rss>

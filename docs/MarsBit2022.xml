@@ -6,7 +6,15 @@
     <description>Posts from x.com/MarsBit2022</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 21 Dec 2026 08:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Seedance 2.6更强了，但HappyWan更香？ 文章对比字节跳动新发布的Seedance 2.6与阿里</title>
+      <link>https://x.com/MarsBit2022/status/2134982214765179017</link>
+      <description>&lt;p&gt;Seedance 2.6更强了，但HappyWan更香？&lt;br/&gt;&lt;br/&gt;文章对比字节跳动新发布的Seedance 2.6与阿里新推出的HappyWan两款AI视频生成模型，在创意动画、动作大片、春晚小品、末世短剧四类任务中测试其演技、镜头调度、画面审美、指令理解、生成速度及价格表现，指出Seedance 2.6强在情绪刻画与导演能力，HappyWan胜在性价比与视觉冲击力。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261220031809330981.html?lang=zh-CN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Seedance 2.6更强了，但HappyWan更香？&lt;br/&gt;&lt;br/&gt;文章对比字节跳动新发布的Seedance 2.6与阿里新推出的HappyWan两款AI视频生成模型，在创意动画、动作大片、春晚小品、末世短剧四类任务中测试其演技、镜头调度、画面审美、指令理解、生成速度及价格表现，指出Seedance 2.6强在情绪刻画与导演能力，HappyWan胜在性价比与视觉冲击力。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261220031809330981.html?lang=zh-CN&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2134982214765179017</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Edge AI Daily 早报（12月20日） 美国加强AI算力出口管制，将远程访问纳入监管；英伟</title>
       <link>https://x.com/MarsBit2022/status/2134921815659261970</link>
@@ -798,14 +806,6 @@
       <content:encoded>&lt;p&gt;⚡Anthropic首席执行官：黄仁勋、扎克伯格不了解AI的复杂性&lt;br/&gt;&lt;br/&gt;12月11日，据相关报道，Anthropic首席执行官达里奥·阿莫代伊当地时间12月10日表示，那些出身于传统软件和芯片行业的科技领袖，并不了解人工智能所具有的不可预测性。 阿莫代伊称：“我认为他们并不了解这类系统的本质，即问题并非源于某个具体的程序错误（bug）。问题的核心在于，这是一种更为复杂且不可预测的技术。” 当被追问这些“科技领袖”是否“假设性地”包括Meta首席执行官马克·扎克伯格和英伟达首席执行官黄仁勋时，阿莫代伊回答道：“就是这类人。”（广角观察）&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/MarsBit2022/status/2131221789430968682</guid>
       <pubDate>Fri, 11 Dec 2026 02:57:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>⚡Anthropic将人工智能研发风险评级从“低”上调至“不确定” 12月11日，Anthropic将人工</title>
-      <link>https://x.com/MarsBit2022/status/2131187480527564803</link>
-      <description>&lt;p&gt;⚡Anthropic将人工智能研发风险评级从“低”上调至“不确定”&lt;br/&gt;&lt;br/&gt;12月11日，Anthropic将人工智能研发风险评级从“低”上调至“不确定”。（广角观察）&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;⚡Anthropic将人工智能研发风险评级从“低”上调至“不确定”&lt;br/&gt;&lt;br/&gt;12月11日，Anthropic将人工智能研发风险评级从“低”上调至“不确定”。（广角观察）&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2131187480527564803</guid>
-      <pubDate>Fri, 11 Dec 2026 00:41:05 +0000</pubDate>
     </item>
   </channel>
 </rss>
