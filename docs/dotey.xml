@@ -6,7 +6,23 @@
     <description>Posts from x.com/dotey</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 21 Dec 2026 04:36:18 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:08:18 +0000</lastBuildDate>
+    <item>
+      <title>RT @vista8: 一个神级开源项目叫 OpenMAIC （GitHub 已 48.2k Stars），团队来自清华。 近水楼台先</title>
+      <link>https://x.com/vista8/status/2134878607633965515</link>
+      <description>&lt;p&gt;一个神级开源项目叫 OpenMAIC （GitHub 已 48.2k Stars），团队来自清华。&lt;br/&gt;&lt;br/&gt;近水楼台先得月，他们把清华大学刘知远教授的 AI 通识课改编成了一门免费互动课，里面有大量案例和实操。&lt;br/&gt;&lt;br/&gt;课程叫 TAGI《迈向通用的人工智能》，一共两讲， 12 小节、学完约两小时。&lt;br/&gt;&lt;br/&gt;看了第一节《1.1 Harness：为大模型拓宽边界》，内容很专业，但又通俗易懂。&lt;br/&gt;&lt;br/&gt;比如用让 Agent  “帮我点杯奶茶”，讲清模型和 Harness 怎么分工。&lt;br/&gt;&lt;br/&gt;甚至课程还提供了一个“Harness 模拟器” 来帮大家理解 Harness 工作原理。&lt;br/&gt;&lt;br/&gt;不仅支持语音输入跟 AI 教授对话，也支持点选问题追问，学习体验跟传统录播课完全不一样。&lt;br/&gt;&lt;br/&gt;大家都知道，光听老师讲，学的会比较浅，最好的学习方法应该是 PBL 项目制学习。&lt;br/&gt;&lt;br/&gt;当看到第一节课程最后提供了项目实战，就知道这个团队是深入研究过教育方法论的。&lt;br/&gt;&lt;br/&gt;下面有视频教大家如何用这个工具。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaCcWNjbsAES2TC.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaCcX4RbAAAv94z.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaCcaHebgAEcmbA.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaCccNJa0AAd-zX.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;一个神级开源项目叫 OpenMAIC （GitHub 已 48.2k Stars），团队来自清华。&lt;br/&gt;&lt;br/&gt;近水楼台先得月，他们把清华大学刘知远教授的 AI 通识课改编成了一门免费互动课，里面有大量案例和实操。&lt;br/&gt;&lt;br/&gt;课程叫 TAGI《迈向通用的人工智能》，一共两讲， 12 小节、学完约两小时。&lt;br/&gt;&lt;br/&gt;看了第一节《1.1 Harness：为大模型拓宽边界》，内容很专业，但又通俗易懂。&lt;br/&gt;&lt;br/&gt;比如用让 Agent  “帮我点杯奶茶”，讲清模型和 Harness 怎么分工。&lt;br/&gt;&lt;br/&gt;甚至课程还提供了一个“Harness 模拟器” 来帮大家理解 Harness 工作原理。&lt;br/&gt;&lt;br/&gt;不仅支持语音输入跟 AI 教授对话，也支持点选问题追问，学习体验跟传统录播课完全不一样。&lt;br/&gt;&lt;br/&gt;大家都知道，光听老师讲，学的会比较浅，最好的学习方法应该是 PBL 项目制学习。&lt;br/&gt;&lt;br/&gt;当看到第一节课程最后提供了项目实战，就知道这个团队是深入研究过教育方法论的。&lt;br/&gt;&lt;br/&gt;下面有视频教大家如何用这个工具。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaCcWNjbsAES2TC.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaCcX4RbAAAv94z.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaCcaHebgAEcmbA.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaCccNJa0AAd-zX.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/vista8/status/2134878607633965515</guid>
+      <pubDate>Mon, 21 Dec 2026 05:08:18 +0000</pubDate>
+    </item>
     <item>
       <title>开源版的 Artifacts，可以应用于任何 Agent Harness 和模型： https://github.com/ope</title>
       <link>https://x.com/dotey/status/2134870554838733004</link>

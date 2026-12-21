@@ -6,7 +6,21 @@
     <description>Posts from x.com/OtherSideBJ</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 21 Dec 2026 04:08:36 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:12:52 +0000</lastBuildDate>
+    <item>
+      <title>1987 年黑色星期一的前一个交易日，华尔街传奇交易员维克多·斯波朗迪做空标普 500 期</title>
+      <link>https://x.com/OtherSideBJ/status/2134879756256719039</link>
+      <description>&lt;p&gt;1987 年黑色星期一的前一个交易日，华尔街传奇交易员维克多·斯波朗迪做空标普 500 期货，账户一天涨了 300%。&lt;br/&gt;&lt;br/&gt;他判断涨势有没有到头，最看重的一条叫 2B 法则。&lt;br/&gt;&lt;br/&gt;TradingView 上有个免费指标，能自动把它标在图上。搜索 2B Reversal Pattern，直接添加就可以使用。&lt;br/&gt;&lt;br/&gt;英伟达 10 月 6 日创下历史最高价，两天后，图上就出现了一个向下的红箭头，后来最多跌了 49%。去年纳指和 Palantir 见顶，也都是两天后出的红箭头。&lt;br/&gt;&lt;br/&gt;2B 法则写在斯波朗迪的《专业投机原理》里，看的是突破以后站不站得住。&lt;br/&gt;股价冲过前一个高点，没有接着涨，几天之内又跌了回来，涨势就很可能要掉头。反过来，跌破前一个低点，又很快收回来，跌势也很可能要掉头。&lt;br/&gt;&lt;br/&gt;图上只有两种箭头：&lt;br/&gt;&lt;br/&gt;红色向下 ：冲过前高，没站住&lt;br/&gt;绿色向上 ：跌破前低，又收回来&lt;br/&gt;&lt;br/&gt;虚线连着的，就是它找到的前高或者前低。&lt;br/&gt;&lt;br/&gt;图 1 是英伟达。前高是 5 月 14 日的 236.54 美元，10 月 5 日收盘冲了过去，第二天最高到 243.37。10 月 8 日收在 230.48，跌到了 10 月 5 日的最低价 235.15 下面，红箭头就打在这天。12 月 16 日，最低到过 118.25。&lt;br/&gt;&lt;br/&gt;图 2 的 Palantir，两种箭头都有。去年 11 月 3 日最高 207.52 美元，5 日出了红箭头。&lt;br/&gt;今年 6 月 25 日最低跌到 106.37，7 月 2 日收了回来，出了绿箭头，那天收在 129.3。到 12 月 18 日，已经涨到 204.26，高了 58%。&lt;br/&gt;&lt;br/&gt;图 3 是纳指 100。&lt;br/&gt;去年 2 月 19 日见顶，21 日出红箭头，4 月 7 日关税暴跌，最低到了 16542 点。&lt;br/&gt;&lt;br/&gt;到 1990 年，斯波朗迪连着 18 年没有一年亏钱。他说，用 2B 最要紧的是认赔。&lt;br/&gt;照红箭头做空的，股价一旦又创新高，就要马上离场。苹果 11 月 2 日也出过红箭头，两天后最高涨到 354.5 美元，超过了前面的高点 351.73，照他的规矩，这时候就该走了。&lt;br/&gt;&lt;br/&gt;设置里的 Period 默认是 20，找的是前后各 20 根 K 线里的最高点和最低点。改成 10，它会看更近的高低点，10 月那个红箭头会不见，英伟达 12 月 17 日会多出一个绿箭头。12 月 14 日收盘跌破了 11 月 20 日的低点 124.5，17 日收在 137.77，又回来了。&lt;br/&gt;&lt;br/&gt;照同样的规矩，再跌破这次的最低价 118.25，就该认赔。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaCd0ndaEAA6EmA.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaCd0ngaoAEiN1A.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaCd0nmbQAEkr_9.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;1987 年黑色星期一的前一个交易日，华尔街传奇交易员维克多·斯波朗迪做空标普 500 期货，账户一天涨了 300%。&lt;br/&gt;&lt;br/&gt;他判断涨势有没有到头，最看重的一条叫 2B 法则。&lt;br/&gt;&lt;br/&gt;TradingView 上有个免费指标，能自动把它标在图上。搜索 2B Reversal Pattern，直接添加就可以使用。&lt;br/&gt;&lt;br/&gt;英伟达 10 月 6 日创下历史最高价，两天后，图上就出现了一个向下的红箭头，后来最多跌了 49%。去年纳指和 Palantir 见顶，也都是两天后出的红箭头。&lt;br/&gt;&lt;br/&gt;2B 法则写在斯波朗迪的《专业投机原理》里，看的是突破以后站不站得住。&lt;br/&gt;股价冲过前一个高点，没有接着涨，几天之内又跌了回来，涨势就很可能要掉头。反过来，跌破前一个低点，又很快收回来，跌势也很可能要掉头。&lt;br/&gt;&lt;br/&gt;图上只有两种箭头：&lt;br/&gt;&lt;br/&gt;红色向下 ：冲过前高，没站住&lt;br/&gt;绿色向上 ：跌破前低，又收回来&lt;br/&gt;&lt;br/&gt;虚线连着的，就是它找到的前高或者前低。&lt;br/&gt;&lt;br/&gt;图 1 是英伟达。前高是 5 月 14 日的 236.54 美元，10 月 5 日收盘冲了过去，第二天最高到 243.37。10 月 8 日收在 230.48，跌到了 10 月 5 日的最低价 235.15 下面，红箭头就打在这天。12 月 16 日，最低到过 118.25。&lt;br/&gt;&lt;br/&gt;图 2 的 Palantir，两种箭头都有。去年 11 月 3 日最高 207.52 美元，5 日出了红箭头。&lt;br/&gt;今年 6 月 25 日最低跌到 106.37，7 月 2 日收了回来，出了绿箭头，那天收在 129.3。到 12 月 18 日，已经涨到 204.26，高了 58%。&lt;br/&gt;&lt;br/&gt;图 3 是纳指 100。&lt;br/&gt;去年 2 月 19 日见顶，21 日出红箭头，4 月 7 日关税暴跌，最低到了 16542 点。&lt;br/&gt;&lt;br/&gt;到 1990 年，斯波朗迪连着 18 年没有一年亏钱。他说，用 2B 最要紧的是认赔。&lt;br/&gt;照红箭头做空的，股价一旦又创新高，就要马上离场。苹果 11 月 2 日也出过红箭头，两天后最高涨到 354.5 美元，超过了前面的高点 351.73，照他的规矩，这时候就该走了。&lt;br/&gt;&lt;br/&gt;设置里的 Period 默认是 20，找的是前后各 20 根 K 线里的最高点和最低点。改成 10，它会看更近的高低点，10 月那个红箭头会不见，英伟达 12 月 17 日会多出一个绿箭头。12 月 14 日收盘跌破了 11 月 20 日的低点 124.5，17 日收在 137.77，又回来了。&lt;br/&gt;&lt;br/&gt;照同样的规矩，再跌破这次的最低价 118.25，就该认赔。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaCd0ndaEAA6EmA.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaCd0ngaoAEiN1A.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaCd0nmbQAEkr_9.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/OtherSideBJ/status/2134879756256719039</guid>
+      <pubDate>Mon, 21 Dec 2026 05:12:52 +0000</pubDate>
+    </item>
     <item>
       <title>Dan Zanger用18个月，把1万美元做到了1800万美元。 他只买放量突破的股票，股价涨过前</title>
       <link>https://x.com/OtherSideBJ/status/2134863582060003735</link>
@@ -968,14 +982,6 @@
       <content:encoded>&lt;p&gt;FBI局长帕特尔今年7月买了一笔SOXL，那天128美元一股，现在只有30美元😢&lt;br/&gt;&lt;br/&gt;最绝的是，他最近还因为另一笔SOXL交易倒了霉。&lt;br/&gt;&lt;br/&gt;美国媒体扒出来，特朗普宣布暂停关税那天，他买了10万到25万美元的SOXL，当天就涨了55%。&lt;br/&gt;所以大家现在都怀疑，他当时提前知道了些内幕消息。&lt;br/&gt;&lt;br/&gt;但是今年7月这笔，就没人管他是不是提前知道了😂&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/OtherSideBJ/status/2131297627455320325</guid>
       <pubDate>Fri, 11 Dec 2026 07:58:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>三周前大家都在笑木头姐把英伟达卖在了地板上，昨天英伟达跌回了她卖的价。 黄仁勋复</title>
-      <link>https://x.com/OtherSideBJ/status/2131291768343982150</link>
-      <description>&lt;p&gt;三周前大家都在笑木头姐把英伟达卖在了地板上，昨天英伟达跌回了她卖的价。&lt;br/&gt;&lt;br/&gt;黄仁勋复职前一周，她连着卖了71万股英伟达，最后一批卖在11月20日，是一年半来的最低价。&lt;br/&gt;&lt;br/&gt;下一个交易日黄仁勋就复职了，英伟达一天涨了31%。&lt;br/&gt;&lt;br/&gt;昨天英伟达收在125.6美元，跟11月20日几乎一样，这31%全跌了回去。&lt;br/&gt;&lt;br/&gt;她卖完一股也没买回来。现在回头看，那几天她其实没卖错。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;三周前大家都在笑木头姐把英伟达卖在了地板上，昨天英伟达跌回了她卖的价。&lt;br/&gt;&lt;br/&gt;黄仁勋复职前一周，她连着卖了71万股英伟达，最后一批卖在11月20日，是一年半来的最低价。&lt;br/&gt;&lt;br/&gt;下一个交易日黄仁勋就复职了，英伟达一天涨了31%。&lt;br/&gt;&lt;br/&gt;昨天英伟达收在125.6美元，跟11月20日几乎一样，这31%全跌了回去。&lt;br/&gt;&lt;br/&gt;她卖完一股也没买回来。现在回头看，那几天她其实没卖错。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/OtherSideBJ/status/2131291768343982150</guid>
-      <pubDate>Fri, 11 Dec 2026 07:35:29 +0000</pubDate>
     </item>
   </channel>
 </rss>
