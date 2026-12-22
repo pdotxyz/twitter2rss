@@ -6,7 +6,35 @@
     <description>Posts from x.com/bboczeng</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 10:27:30 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 11:27:32 +0000</lastBuildDate>
+    <item>
+      <title>据知情人士透露的内部预测，Anthropic 预计最早在明年夏天实现相当程度的递归自我改进</title>
+      <link>https://x.com/bboczeng/status/2135336429547074019</link>
+      <description>&lt;p&gt;据知情人士透露的内部预测，Anthropic 预计最早在明年夏天实现相当程度的递归自我改进（recursive self-improvement），即 AI 系统无需人类干预就能构建并改进自身。&lt;br/&gt;&lt;br/&gt;多位了解这些目标的人士称，这家总部位于旧金山的公司在内部设定的预期是：到明年年中，所谓的 RSI 在技术上将能够打造出可胜任经济价值最高的工作的模型。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;据知情人士透露的内部预测，Anthropic 预计最早在明年夏天实现相当程度的递归自我改进（recursive self-improvement），即 AI 系统无需人类干预就能构建并改进自身。&lt;br/&gt;&lt;br/&gt;多位了解这些目标的人士称，这家总部位于旧金山的公司在内部设定的预期是：到明年年中，所谓的 RSI 在技术上将能够打造出可胜任经济价值最高的工作的模型。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2135336429547074019</guid>
+      <pubDate>Tue, 22 Dec 2026 11:27:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>浙江大学那个号称解决了JEPA的Demo呢？ 和Ada相比，就这么拉完了？</title>
+      <link>https://x.com/bboczeng/status/2135336284558389544</link>
+      <description>&lt;p&gt;浙江大学那个号称解决了JEPA的Demo呢？&lt;br/&gt;&lt;br/&gt;和Ada相比，就这么拉完了？&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/OpenAI/status/2135014457265009092"&gt;@OpenAI&lt;/a&gt;&lt;/p&gt;&lt;p&gt;GPT-Ada 控制机器人执行家务和制造任务。&lt;br/&gt;&lt;br/&gt;我们对它处理训练期间从未见过的任务和物体的能力感到惊讶。&lt;/p&gt;&lt;p&gt;GPT-Ada controlled a robot doing household and manufacturing tasks.&lt;br/&gt;&lt;br/&gt;We were surprised at how well it handled tasks and objects it had never seen during training.&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2135011539891683328/img/06OEGCaJq395tpe4.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;浙江大学那个号称解决了JEPA的Demo呢？&lt;br/&gt;&lt;br/&gt;和Ada相比，就这么拉完了？&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/OpenAI/status/2135014457265009092"&gt;@OpenAI&lt;/a&gt;&lt;/p&gt;&lt;p&gt;GPT-Ada 控制机器人执行家务和制造任务。&lt;br/&gt;&lt;br/&gt;我们对它处理训练期间从未见过的任务和物体的能力感到惊讶。&lt;/p&gt;&lt;p&gt;GPT-Ada controlled a robot doing household and manufacturing tasks.&lt;br/&gt;&lt;br/&gt;We were surprised at how well it handled tasks and objects it had never seen during training.&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2135011539891683328/img/06OEGCaJq395tpe4.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2135336284558389544</guid>
+      <pubDate>Tue, 22 Dec 2026 11:26:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>Anthropic 刚刚证实，Model 8 已经训练完成，比他们几小时前发布的 Opus 5.6 整整领先</title>
+      <link>https://x.com/bboczeng/status/2135332477229265358</link>
+      <description>&lt;p&gt;Anthropic 刚刚证实，Model 8 已经训练完成，比他们几小时前发布的 Opus 5.6 整整领先两代&lt;br/&gt;&lt;br/&gt;Opus 5.6 在内部只是 Model 6，而 Anthropic 早在 12 月 3 日就完成了 Model 8 的训练&lt;br/&gt;&lt;br/&gt;• 它在 AI 研究上已经超过 Model 7，编写 AI 芯片代码的能力更是强出一大截&lt;br/&gt;&lt;br/&gt;• Anthropic 曾设下 14 天的限制期，禁止自家研究人员用它来开发下一代 Claude，甚至动用 AI 智能体监督员工是否违规&lt;br/&gt;&lt;br/&gt;AI指数级超越人类的时刻，已经到来&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/LuminaBench/status/2135165845961847023"&gt;@LuminaBench&lt;/a&gt;&lt;/p&gt;&lt;p&gt;🚨 突发新闻：Anthropic 刚刚确认 Model 8 已经接受过训练，比他们几小时前发布的 Opus 5.6 提前了整整两代&lt;br/&gt;&lt;br/&gt;Opus 5.6 内部只是 Model 6，Anthropic 早在 12 月 3 日就完成了 Model 8 的训练&lt;br/&gt;&lt;br/&gt;• 它已经在人工智能研究方面击败了 Model 7，并且在为人工智能芯片编写代码方面表现得更好&lt;br/&gt;&lt;br/&gt;• Anthropic 设置了 14 天的限制，阻止他们自己的研究人员使用它来构建下一个克劳德，甚至使用人工智能代理来警察违规行为&lt;br/&gt;&lt;br/&gt;14 天的等待期已经结束，我们正在做饭&lt;/p&gt;&lt;p&gt;🚨 BREAKING: Anthropic just confirmed Model 8 is already trained, two full generations ahead of the Opus 5.6 they released hours ago&lt;br/&gt;&lt;br/&gt;Opus 5.6 was only Model 6 internally, and Anthropic finished training Model 8 back on December 3&lt;br/&gt;&lt;br/&gt;• It already beats Model 7 at AI research and is way better at writing code for AI chips&lt;br/&gt;&lt;br/&gt;• Anthropic put a 14 day limit in place stopping their own researchers from using it to build the next Claude, and even used AI agents to police staff for violations&lt;br/&gt;&lt;br/&gt;And that 14 day waiting period is already over, we are COOKING&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaGhzRKXwAALuMR.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;Anthropic 刚刚证实，Model 8 已经训练完成，比他们几小时前发布的 Opus 5.6 整整领先两代&lt;br/&gt;&lt;br/&gt;Opus 5.6 在内部只是 Model 6，而 Anthropic 早在 12 月 3 日就完成了 Model 8 的训练&lt;br/&gt;&lt;br/&gt;• 它在 AI 研究上已经超过 Model 7，编写 AI 芯片代码的能力更是强出一大截&lt;br/&gt;&lt;br/&gt;• Anthropic 曾设下 14 天的限制期，禁止自家研究人员用它来开发下一代 Claude，甚至动用 AI 智能体监督员工是否违规&lt;br/&gt;&lt;br/&gt;AI指数级超越人类的时刻，已经到来&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/LuminaBench/status/2135165845961847023"&gt;@LuminaBench&lt;/a&gt;&lt;/p&gt;&lt;p&gt;🚨 突发新闻：Anthropic 刚刚确认 Model 8 已经接受过训练，比他们几小时前发布的 Opus 5.6 提前了整整两代&lt;br/&gt;&lt;br/&gt;Opus 5.6 内部只是 Model 6，Anthropic 早在 12 月 3 日就完成了 Model 8 的训练&lt;br/&gt;&lt;br/&gt;• 它已经在人工智能研究方面击败了 Model 7，并且在为人工智能芯片编写代码方面表现得更好&lt;br/&gt;&lt;br/&gt;• Anthropic 设置了 14 天的限制，阻止他们自己的研究人员使用它来构建下一个克劳德，甚至使用人工智能代理来警察违规行为&lt;br/&gt;&lt;br/&gt;14 天的等待期已经结束，我们正在做饭&lt;/p&gt;&lt;p&gt;🚨 BREAKING: Anthropic just confirmed Model 8 is already trained, two full generations ahead of the Opus 5.6 they released hours ago&lt;br/&gt;&lt;br/&gt;Opus 5.6 was only Model 6 internally, and Anthropic finished training Model 8 back on December 3&lt;br/&gt;&lt;br/&gt;• It already beats Model 7 at AI research and is way better at writing code for AI chips&lt;br/&gt;&lt;br/&gt;• Anthropic put a 14 day limit in place stopping their own researchers from using it to build the next Claude, and even used AI agents to police staff for violations&lt;br/&gt;&lt;br/&gt;And that 14 day waiting period is already over, we are COOKING&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaGhzRKXwAALuMR.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2135332477229265358</guid>
+      <pubDate>Tue, 22 Dec 2026 11:11:49 +0000</pubDate>
+    </item>
     <item>
       <title>图文版网站地址： https://boist.org/2026/12/2026%e5%b9%b4%e5%9c%a3%e8%af%9e%e7%89</title>
       <link>https://x.com/bboczeng/status/2135321322792370316</link>
@@ -918,36 +946,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/surpr164/status/2133950124363784558"&gt;@surpr164&lt;/a&gt;&lt;/p&gt;&lt;p&gt;凉兮吃1块钱挂面的时候，是不是也觉得第二次回到A8遥遥无期了。&lt;br/&gt;&lt;br/&gt;CZ卖掉上海房子买入BTC，币价从600美元跌到200美元的时候，是不是也觉得自己做错了。&lt;br/&gt;&lt;br/&gt;何一16岁做饮料促销，一个月赚不到1000元的时候，是不是也觉得这辈子就这样了。&lt;br/&gt;&lt;br/&gt;李笑来看着BTC从30美元跌到2美元的时候，是不是也想过，自己等不到下一轮了。&lt;br/&gt;&lt;br/&gt;Vitalik面对The DAO被盗、以太坊社区彻底撕裂的时候，是不是也觉得这个项目要散了。&lt;br/&gt;&lt;br/&gt;Saylor在互联网泡沫里一天蒸发60亿美元的时候，是不是也觉得再也翻不了身了。&lt;br/&gt;&lt;br/&gt;沈阳万象城的陈景福做了8年保洁，54岁时或许也以为自己会一直干到退休。谁知道一段开清洁车的视频，让他突然爆火，直播间涌进8万人，还接到了瑞幸的广告。&lt;br/&gt;&lt;br/&gt;人在最难的时候，谁也不知道那是不是翻身的前夜。&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/bboczeng/status/2134066675897209128</guid>
       <pubDate>Fri, 18 Dec 2026 23:21:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>想不到这些基金真的这么蠢，在最高价接盘了 还是那句话，只要钱不是自己的，就可以随</title>
-      <link>https://x.com/bboczeng/status/2134065208528380236</link>
-      <description>&lt;p&gt;想不到这些基金真的这么蠢，在最高价接盘了&lt;br/&gt;&lt;br/&gt;还是那句话，只要钱不是自己的，就可以随便玩&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/BidaoOfficial/status/2133949972189950322"&gt;@BidaoOfficial&lt;/a&gt;&lt;/p&gt;&lt;p&gt;再说一遍： $ANT 那 120 亿–127 亿美元的纳指 100 被动基金刚性买盘，要到今晚收盘竞价最后一刻才真正进场。&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;想不到这些基金真的这么蠢，在最高价接盘了&lt;br/&gt;&lt;br/&gt;还是那句话，只要钱不是自己的，就可以随便玩&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/BidaoOfficial/status/2133949972189950322"&gt;@BidaoOfficial&lt;/a&gt;&lt;/p&gt;&lt;p&gt;再说一遍： $ANT 那 120 亿–127 亿美元的纳指 100 被动基金刚性买盘，要到今晚收盘竞价最后一刻才真正进场。&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2134065208528380236</guid>
-      <pubDate>Fri, 18 Dec 2026 23:16:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>建立基金会是好事，也是我一开始就倡导并要求的 当然，能够迈出这一步，已经是值得表</title>
-      <link>https://x.com/bboczeng/status/2134050733091913777</link>
-      <description>&lt;p&gt;建立基金会是好事，也是我一开始就倡导并要求的&lt;br/&gt;&lt;br/&gt;当然，能够迈出这一步，已经是值得表扬了，总比自己独吞了好&lt;br/&gt;&lt;br/&gt;吴吉明，我敬你是条汉子&lt;br/&gt;&lt;br/&gt;虽然这个所谓“非盈利”基金会，到底会如何编制多少管理费，未来的管理成本会有多少&lt;br/&gt;&lt;br/&gt;以及会把1200万善款中的多少部分作为基金的启动资金，&lt;br/&gt;&lt;br/&gt;那就不得而知了，不会还要大家继续捐款吧？&lt;br/&gt;&lt;br/&gt;太阳底下没有新鲜事&lt;br/&gt;&lt;br/&gt;冠冕堂皇的外表之下&lt;br/&gt;&lt;br/&gt;往往都是人类丑恶的内心&lt;br/&gt;&lt;br/&gt;华尔街就是个很好的例子&lt;br/&gt;&lt;br/&gt;你应该一点也不要意外&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/VOAChinese/status/2134031515486990353"&gt;@VOAChinese&lt;/a&gt;&lt;/p&gt;&lt;p&gt;【百城声援、千万善款：梁杰财表弟宣布推动成立公益基金 “ We Are Jacky”】 &lt;br/&gt;“肤色可以不同，权利必须平等；正义不分种族，尊严属于每一个人。” &lt;br/&gt;&lt;br/&gt;12月18日，在纽约地铁遇袭身亡的华裔厨师梁杰财的葬礼上，其表弟、美国陆军中士吴继明发表讲话。他说，全球超过100个城市响应声援倡议，逾16万笔捐款汇聚成超过1200万美元的善款，证明一个平凡人的生命能够唤起无数人的善意与良知。 &lt;br/&gt;&lt;br/&gt;吴继明宣布将推动成立名为“ We Are Jacky”的非营利公益基金，帮助遭遇暴力、歧视和不公的个人与家庭，将这场跨越国界的声援转化为持续的公益行动。 &lt;br/&gt;&lt;br/&gt;在演讲中，他向所有承担公共责任的领袖们提出一个诘问：作为一个如此成功的国家，如果他的普通民众无法安全的上班下班，那么这个国家的成功，对于普通人来说到底有什么意义呢？&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ2YpklWYAAlIuM.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;建立基金会是好事，也是我一开始就倡导并要求的&lt;br/&gt;&lt;br/&gt;当然，能够迈出这一步，已经是值得表扬了，总比自己独吞了好&lt;br/&gt;&lt;br/&gt;吴吉明，我敬你是条汉子&lt;br/&gt;&lt;br/&gt;虽然这个所谓“非盈利”基金会，到底会如何编制多少管理费，未来的管理成本会有多少&lt;br/&gt;&lt;br/&gt;以及会把1200万善款中的多少部分作为基金的启动资金，&lt;br/&gt;&lt;br/&gt;那就不得而知了，不会还要大家继续捐款吧？&lt;br/&gt;&lt;br/&gt;太阳底下没有新鲜事&lt;br/&gt;&lt;br/&gt;冠冕堂皇的外表之下&lt;br/&gt;&lt;br/&gt;往往都是人类丑恶的内心&lt;br/&gt;&lt;br/&gt;华尔街就是个很好的例子&lt;br/&gt;&lt;br/&gt;你应该一点也不要意外&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/VOAChinese/status/2134031515486990353"&gt;@VOAChinese&lt;/a&gt;&lt;/p&gt;&lt;p&gt;【百城声援、千万善款：梁杰财表弟宣布推动成立公益基金 “ We Are Jacky”】 &lt;br/&gt;“肤色可以不同，权利必须平等；正义不分种族，尊严属于每一个人。” &lt;br/&gt;&lt;br/&gt;12月18日，在纽约地铁遇袭身亡的华裔厨师梁杰财的葬礼上，其表弟、美国陆军中士吴继明发表讲话。他说，全球超过100个城市响应声援倡议，逾16万笔捐款汇聚成超过1200万美元的善款，证明一个平凡人的生命能够唤起无数人的善意与良知。 &lt;br/&gt;&lt;br/&gt;吴继明宣布将推动成立名为“ We Are Jacky”的非营利公益基金，帮助遭遇暴力、歧视和不公的个人与家庭，将这场跨越国界的声援转化为持续的公益行动。 &lt;br/&gt;&lt;br/&gt;在演讲中，他向所有承担公共责任的领袖们提出一个诘问：作为一个如此成功的国家，如果他的普通民众无法安全的上班下班，那么这个国家的成功，对于普通人来说到底有什么意义呢？&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ2YpklWYAAlIuM.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2134050733091913777</guid>
-      <pubDate>Fri, 18 Dec 2026 22:18:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>卖出倒是不必要， 因为我不打算买个股，价格不到特别低我是不会动手的 何况VOO里，本</title>
-      <link>https://x.com/bboczeng/status/2134050220875141402</link>
-      <description>&lt;p&gt;卖出倒是不必要，&lt;br/&gt;&lt;br/&gt;因为我不打算买个股，价格不到特别低我是不会动手的&lt;br/&gt;&lt;br/&gt;何况VOO里，本来就包含了NVDA&lt;br/&gt;&lt;br/&gt;我会继续等$100&lt;br/&gt;&lt;br/&gt;等到天荒地老也无所谓&lt;br/&gt;&lt;br/&gt;抄底和套牢的心态是不一样的&lt;br/&gt;&lt;br/&gt;千万不要互相参考&lt;br/&gt;&lt;br/&gt;我认为NVDA是不应该卖的，拿着就好&lt;br/&gt;&lt;br/&gt;当然，这几天华尔街反弹这么快，这么不要脸&lt;br/&gt;&lt;br/&gt;谁又能预料到呢？&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/TradingThomas3/status/2132896801925603357"&gt;@TradingThomas3&lt;/a&gt;&lt;/p&gt;&lt;p&gt;$NVDA 底部&lt;/p&gt;&lt;p&gt;$NVDA BOTTOM&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZmSVluXAAARrju.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;卖出倒是不必要，&lt;br/&gt;&lt;br/&gt;因为我不打算买个股，价格不到特别低我是不会动手的&lt;br/&gt;&lt;br/&gt;何况VOO里，本来就包含了NVDA&lt;br/&gt;&lt;br/&gt;我会继续等$100&lt;br/&gt;&lt;br/&gt;等到天荒地老也无所谓&lt;br/&gt;&lt;br/&gt;抄底和套牢的心态是不一样的&lt;br/&gt;&lt;br/&gt;千万不要互相参考&lt;br/&gt;&lt;br/&gt;我认为NVDA是不应该卖的，拿着就好&lt;br/&gt;&lt;br/&gt;当然，这几天华尔街反弹这么快，这么不要脸&lt;br/&gt;&lt;br/&gt;谁又能预料到呢？&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/TradingThomas3/status/2132896801925603357"&gt;@TradingThomas3&lt;/a&gt;&lt;/p&gt;&lt;p&gt;$NVDA 底部&lt;/p&gt;&lt;p&gt;$NVDA BOTTOM&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZmSVluXAAARrju.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2134050220875141402</guid>
-      <pubDate>Fri, 18 Dec 2026 22:16:36 +0000</pubDate>
     </item>
   </channel>
 </rss>

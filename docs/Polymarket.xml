@@ -6,7 +6,15 @@
     <description>Posts from x.com/Polymarket</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 10:14:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 11:07:00 +0000</lastBuildDate>
+    <item>
+      <title>刚刚报道：英国考虑征收“代币税”，以抵消人工智能取代人类工人带来的税收损失。</title>
+      <link>https://x.com/Polymarket/status/2135331262915342813</link>
+      <description>&lt;p&gt;刚刚报道：英国考虑征收“代币税”，以抵消人工智能取代人类工人带来的税收损失。&lt;/p&gt;&lt;p&gt;JUST IN: UK considers a &amp;quot;tax on tokens&amp;quot; to offset lost tax revenue as artificial intelligence replaces human workers.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;刚刚报道：英国考虑征收“代币税”，以抵消人工智能取代人类工人带来的税收损失。&lt;/p&gt;&lt;p&gt;JUST IN: UK considers a &amp;quot;tax on tokens&amp;quot; to offset lost tax revenue as artificial intelligence replaces human workers.&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/Polymarket/status/2135331262915342813</guid>
+      <pubDate>Tue, 22 Dec 2026 11:07:00 +0000</pubDate>
+    </item>
     <item>
       <title>刚刚：剑桥大学校长因不当行为指控而要求辞职。</title>
       <link>https://x.com/Polymarket/status/2135317925137387923</link>
@@ -846,18 +854,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2135052049284845568/img/QXWVOQImisBosG_C.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/Polymarket/status/2135052299282387413</guid>
       <pubDate>Mon, 21 Dec 2026 16:38:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>突发新闻：随着 AI 社区“赞美”运动的加剧，Anthropic 股价暴跌超过 6%。</title>
-      <link>https://x.com/Polymarket/status/2135047247385796842</link>
-      <description>&lt;p&gt;突发新闻：随着 AI 社区“赞美”运动的加剧，Anthropic 股价暴跌超过 6%。&lt;/p&gt;&lt;p&gt;BREAKING: Anthropic shares plunge over 6% as the “declaude” movement intensifies across the AI community.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaEz9YtXUAAf-Eo.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaE11zMXgAArJjd.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;突发新闻：随着 AI 社区“赞美”运动的加剧，Anthropic 股价暴跌超过 6%。&lt;/p&gt;&lt;p&gt;BREAKING: Anthropic shares plunge over 6% as the “declaude” movement intensifies across the AI community.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaEz9YtXUAAf-Eo.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaE11zMXgAArJjd.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/Polymarket/status/2135047247385796842</guid>
-      <pubDate>Mon, 21 Dec 2026 16:18:25 +0000</pubDate>
     </item>
   </channel>
 </rss>
