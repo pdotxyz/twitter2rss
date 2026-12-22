@@ -6,7 +6,15 @@
     <description>Posts from x.com/SpermCapital</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 21 Dec 2026 22:03:20 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:06:42 +0000</lastBuildDate>
+    <item>
+      <title>一觉醒来，OpenAI和Anthropic同时亮出了自己的新模型 OpenAI推出GPT-Ada，Anthropic发</title>
+      <link>https://x.com/SpermCapital/status/2135165092593602872</link>
+      <description>&lt;p&gt;一觉醒来，OpenAI和Anthropic同时亮出了自己的新模型&lt;br/&gt;&lt;br/&gt;OpenAI推出GPT-Ada，Anthropic发布Claude Opus 5.6和Sonnet 5.6&lt;br/&gt;&lt;br/&gt;但两家公司都在收紧最前沿AI能力的对外开放。&lt;br/&gt;&lt;br/&gt;一、OpenAI：GPT-Ada&lt;br/&gt;&lt;br/&gt;-具备自主芯片设计、机器人控制和复杂软件开发能力。&lt;br/&gt;-能够通过算法及软件优化，大幅提升现有硬件的计算效率。&lt;br/&gt;-通过Voyager计划，仅向经过筛选的企业和研究机构开放，普通付费用户也无法使用。&lt;br/&gt;-另推出GPT-6.2 Cyber，仅向获批的安全研究人员开放。&lt;br/&gt;&lt;br/&gt;二、Anthropic：Claude 5.6&lt;br/&gt;&lt;br/&gt;除了编程、视觉推理和Agent能力提升，Anthropic开始对四大前沿领域实施更严格的限制：&lt;br/&gt;&lt;br/&gt;-AI研发：大模型预训练、模型架构、优化器及Scaling研究。&lt;br/&gt;-生物学：部分病毒学、毒理学及分子设计研究。&lt;br/&gt;-密码学：部分数论、量子算法及高等数学研究。&lt;br/&gt;-网络安全：漏洞分析、逆向工程及渗透测试。&lt;br/&gt;&lt;br/&gt;触发限制后，部分请求将自动降级至旧模型。&lt;br/&gt;&lt;br/&gt;Anthropic不仅在输出端设置限制，还在训练阶段主动限制公开模型在部分AI研发领域的知识和能力提升。&lt;br/&gt;&lt;br/&gt;而其内部AI研究模型并不受同样的能力限制。&lt;br/&gt;&lt;br/&gt;一个很清晰的趋势：我们花钱买到的AI，和头部AI公司内部真正使用的AI，可能完全是两个世界。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;一觉醒来，OpenAI和Anthropic同时亮出了自己的新模型&lt;br/&gt;&lt;br/&gt;OpenAI推出GPT-Ada，Anthropic发布Claude Opus 5.6和Sonnet 5.6&lt;br/&gt;&lt;br/&gt;但两家公司都在收紧最前沿AI能力的对外开放。&lt;br/&gt;&lt;br/&gt;一、OpenAI：GPT-Ada&lt;br/&gt;&lt;br/&gt;-具备自主芯片设计、机器人控制和复杂软件开发能力。&lt;br/&gt;-能够通过算法及软件优化，大幅提升现有硬件的计算效率。&lt;br/&gt;-通过Voyager计划，仅向经过筛选的企业和研究机构开放，普通付费用户也无法使用。&lt;br/&gt;-另推出GPT-6.2 Cyber，仅向获批的安全研究人员开放。&lt;br/&gt;&lt;br/&gt;二、Anthropic：Claude 5.6&lt;br/&gt;&lt;br/&gt;除了编程、视觉推理和Agent能力提升，Anthropic开始对四大前沿领域实施更严格的限制：&lt;br/&gt;&lt;br/&gt;-AI研发：大模型预训练、模型架构、优化器及Scaling研究。&lt;br/&gt;-生物学：部分病毒学、毒理学及分子设计研究。&lt;br/&gt;-密码学：部分数论、量子算法及高等数学研究。&lt;br/&gt;-网络安全：漏洞分析、逆向工程及渗透测试。&lt;br/&gt;&lt;br/&gt;触发限制后，部分请求将自动降级至旧模型。&lt;br/&gt;&lt;br/&gt;Anthropic不仅在输出端设置限制，还在训练阶段主动限制公开模型在部分AI研发领域的知识和能力提升。&lt;br/&gt;&lt;br/&gt;而其内部AI研究模型并不受同样的能力限制。&lt;br/&gt;&lt;br/&gt;一个很清晰的趋势：我们花钱买到的AI，和头部AI公司内部真正使用的AI，可能完全是两个世界。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/SpermCapital/status/2135165092593602872</guid>
+      <pubDate>Tue, 22 Dec 2026 00:06:42 +0000</pubDate>
+    </item>
     <item>
       <title>黄仁勋终于正式道歉了。 12月21日，黄仁勋向英伟达全体员工发送内部年终信： “我让你</title>
       <link>https://x.com/SpermCapital/status/2135134048678764953</link>
