@@ -6,7 +6,17 @@
     <description>Posts from x.com/BlockBeatsAsia</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 11:07:44 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:32:00 +0000</lastBuildDate>
+    <item>
+      <title>Claude Code 之父已经一年没手写代码了，Anthropic 甚至取消了传统编程面试。 在 Lex </title>
+      <link>https://x.com/BlockBeatsAsia/status/2135352654125760692</link>
+      <description>&lt;p&gt;Claude Code 之父已经一年没手写代码了，Anthropic 甚至取消了传统编程面试。&lt;br/&gt;&lt;br/&gt;在 Lex Fridman @lexfridman 最新一期播客中，Claude Code 创始人 Boris Cherny @bcherny 透露，过去约一年，Claude Code 的代码已经 100% 由 Claude 自己编写。&lt;br/&gt;&lt;br/&gt;如今，他甚至可以在散步、开车时，通过语音让 Claude 开发软件。&lt;br/&gt;&lt;br/&gt;今年以来，@AnthropicAI 内部的代码产出增长了约 10 倍，生产环境事故反而减少了。&lt;br/&gt;&lt;br/&gt;与此同时，Anthropic 平台工程负责人 Katelyn Lesse @katelyn_lesse 透露，公司已经取消传统编程面试，转而考察候选人如何与 AI 协作解决复杂问题。&lt;br/&gt;&lt;br/&gt;但代码写得越来越快，Boris 却越来越忙。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2135316268442062848/img/3YJXYbVA7Dr2x1vW.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Claude Code 之父已经一年没手写代码了，Anthropic 甚至取消了传统编程面试。&lt;br/&gt;&lt;br/&gt;在 Lex Fridman @lexfridman 最新一期播客中，Claude Code 创始人 Boris Cherny @bcherny 透露，过去约一年，Claude Code 的代码已经 100% 由 Claude 自己编写。&lt;br/&gt;&lt;br/&gt;如今，他甚至可以在散步、开车时，通过语音让 Claude 开发软件。&lt;br/&gt;&lt;br/&gt;今年以来，@AnthropicAI 内部的代码产出增长了约 10 倍，生产环境事故反而减少了。&lt;br/&gt;&lt;br/&gt;与此同时，Anthropic 平台工程负责人 Katelyn Lesse @katelyn_lesse 透露，公司已经取消传统编程面试，转而考察候选人如何与 AI 协作解决复杂问题。&lt;br/&gt;&lt;br/&gt;但代码写得越来越快，Boris 却越来越忙。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2135316268442062848/img/3YJXYbVA7Dr2x1vW.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2135352654125760692</guid>
+      <pubDate>Tue, 22 Dec 2026 12:32:00 +0000</pubDate>
+    </item>
     <item>
       <title>上个月 @AnthropicAI 登陆纳斯达克，是 2026 年 AI 产业最受瞩目的资本事件之一。 传</title>
       <link>https://x.com/BlockBeatsAsia/status/2135331450358730798</link>
@@ -1036,16 +1046,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2131230705648820224/img/BNh8QniTPpQwEO5m.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2131292903087682047</guid>
       <pubDate>Fri, 11 Dec 2026 07:40:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>今天才知道，原来养鸡也是硅谷精英的一种身份象征。 Anthropic CEO @DarioAmodei 在最</title>
-      <link>https://x.com/BlockBeatsAsia/status/2131276545381614006</link>
-      <description>&lt;p&gt;今天才知道，原来养鸡也是硅谷精英的一种身份象征。&lt;br/&gt;&lt;br/&gt;Anthropic CEO @DarioAmodei 在最新《时代》专访中透露，自己每天早上都会给家里的4只鸡喂食。&lt;br/&gt;&lt;br/&gt;翻了一下资料发现，早在2018年，《华盛顿邮报》就专门写过一篇报道，标题叫《硅谷精英们最新的身份象征：鸡》。&lt;br/&gt;&lt;br/&gt;- 一只稀有品种的鸡售价超过350美元&lt;br/&gt;- 一座高科技鸡舍造价高达2万美元&lt;br/&gt;- 私人养鸡顾问每小时收费225美元&lt;br/&gt;- 有的鸡穿着尿布，甚至有私人厨师准备食物&lt;br/&gt;- 有人参加晚宴，已经从送红酒变成送自家母鸡下的蛋&lt;br/&gt;&lt;br/&gt;这些科技精英还会用 Excel 统计母鸡产蛋量的同比增速，用 Gen 1、Gen 2、Gen 3 给鸡群划分版本。&lt;br/&gt;&lt;br/&gt;至于为什么养鸡能成为身份象征，报道里有一个很直白的解释。&lt;br/&gt;&lt;br/&gt;在硅谷，养得起鸡意味着你有后院，有后院意味着你拥有足够的私人空间，而在全球房价最昂贵的地区之一，空间本身就是财富。&lt;br/&gt;&lt;br/&gt;八年前，硅谷精英靠养鸡逃离互联网。&lt;br/&gt;&lt;br/&gt;八年后，全世界最先进的 AI 公司之一的 CEO，依然靠养鸡解压。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZPITItbsAAjBco.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;今天才知道，原来养鸡也是硅谷精英的一种身份象征。&lt;br/&gt;&lt;br/&gt;Anthropic CEO @DarioAmodei 在最新《时代》专访中透露，自己每天早上都会给家里的4只鸡喂食。&lt;br/&gt;&lt;br/&gt;翻了一下资料发现，早在2018年，《华盛顿邮报》就专门写过一篇报道，标题叫《硅谷精英们最新的身份象征：鸡》。&lt;br/&gt;&lt;br/&gt;- 一只稀有品种的鸡售价超过350美元&lt;br/&gt;- 一座高科技鸡舍造价高达2万美元&lt;br/&gt;- 私人养鸡顾问每小时收费225美元&lt;br/&gt;- 有的鸡穿着尿布，甚至有私人厨师准备食物&lt;br/&gt;- 有人参加晚宴，已经从送红酒变成送自家母鸡下的蛋&lt;br/&gt;&lt;br/&gt;这些科技精英还会用 Excel 统计母鸡产蛋量的同比增速，用 Gen 1、Gen 2、Gen 3 给鸡群划分版本。&lt;br/&gt;&lt;br/&gt;至于为什么养鸡能成为身份象征，报道里有一个很直白的解释。&lt;br/&gt;&lt;br/&gt;在硅谷，养得起鸡意味着你有后院，有后院意味着你拥有足够的私人空间，而在全球房价最昂贵的地区之一，空间本身就是财富。&lt;br/&gt;&lt;br/&gt;八年前，硅谷精英靠养鸡逃离互联网。&lt;br/&gt;&lt;br/&gt;八年后，全世界最先进的 AI 公司之一的 CEO，依然靠养鸡解压。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZPITItbsAAjBco.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2131276545381614006</guid>
-      <pubDate>Fri, 11 Dec 2026 06:35:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
