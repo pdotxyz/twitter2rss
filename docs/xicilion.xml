@@ -6,7 +6,27 @@
     <description>Posts from x.com/xicilion</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 21 Dec 2026 12:37:05 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 23:39:44 +0000</lastBuildDate>
+    <item>
+      <title>Anthropic 声称的模型，和你们使用的模型，不是同一个。这算不算欺诈？</title>
+      <link>https://x.com/xicilion/status/2135158307371589927</link>
+      <description>&lt;p&gt;Anthropic 声称的模型，和你们使用的模型，不是同一个。这算不算欺诈？&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/dongxi_nlp/status/2135140993783709849"&gt;@dongxi_nlp&lt;/a&gt;&lt;/p&gt;&lt;p&gt;离了大谱。&lt;br/&gt;&lt;br/&gt;在  Claude 5.6 System Card 里面关于 Alignment 的评测，默认是把 safeguards 和 fallbacks 关掉的。&lt;br/&gt;&lt;br/&gt;侧面就是说，Anthropic 自己都承认 safeguards 就是垃圾，严重影响 alignment 表现。&lt;br/&gt;&lt;br/&gt;那么这口狗屎，为什么要强行塞进用户的嘴里？&lt;br/&gt;&lt;br/&gt;@DarioAmodei @AnthropicAI @claudeai&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaGJ0_EWoAA4KrE.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;Anthropic 声称的模型，和你们使用的模型，不是同一个。这算不算欺诈？&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/dongxi_nlp/status/2135140993783709849"&gt;@dongxi_nlp&lt;/a&gt;&lt;/p&gt;&lt;p&gt;离了大谱。&lt;br/&gt;&lt;br/&gt;在  Claude 5.6 System Card 里面关于 Alignment 的评测，默认是把 safeguards 和 fallbacks 关掉的。&lt;br/&gt;&lt;br/&gt;侧面就是说，Anthropic 自己都承认 safeguards 就是垃圾，严重影响 alignment 表现。&lt;br/&gt;&lt;br/&gt;那么这口狗屎，为什么要强行塞进用户的嘴里？&lt;br/&gt;&lt;br/&gt;@DarioAmodei @AnthropicAI @claudeai&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaGJ0_EWoAA4KrE.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/xicilion/status/2135158307371589927</guid>
+      <pubDate>Mon, 21 Dec 2026 23:39:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>Anthropic 搅乱市场和绞杀自由是有阵营、有战略、有预谋的对全人类的犯罪。</title>
+      <link>https://x.com/xicilion/status/2135155756341313649</link>
+      <description>&lt;p&gt;Anthropic 搅乱市场和绞杀自由是有阵营、有战略、有预谋的对全人类的犯罪。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/SenWarren/status/2135022576888123876"&gt;@SenWarren&lt;/a&gt;&lt;/p&gt;&lt;p&gt;NVIDIA 已经在 AI 芯片市场占据主导地位。现在它想收购 Hugging Face，这是一个开源模型的主要平台。&lt;br/&gt;&lt;br/&gt;这笔交易可能会让 NVIDIA 更有能力操纵市场，使其对自己有利。&lt;br/&gt;&lt;br/&gt;我呼吁司法部仔细审查这笔交易。&lt;/p&gt;&lt;p&gt;NVIDIA already dominates the AI chip market. Now it wants to buy Hugging Face, a major platform for open-source models.&lt;br/&gt;&lt;br/&gt;This deal could give NVIDIA even more power to rig the marketplace in its favor.&lt;br/&gt;&lt;br/&gt;I’m calling on DOJ to closely scrutinize this deal.&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;Anthropic 搅乱市场和绞杀自由是有阵营、有战略、有预谋的对全人类的犯罪。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/SenWarren/status/2135022576888123876"&gt;@SenWarren&lt;/a&gt;&lt;/p&gt;&lt;p&gt;NVIDIA 已经在 AI 芯片市场占据主导地位。现在它想收购 Hugging Face，这是一个开源模型的主要平台。&lt;br/&gt;&lt;br/&gt;这笔交易可能会让 NVIDIA 更有能力操纵市场，使其对自己有利。&lt;br/&gt;&lt;br/&gt;我呼吁司法部仔细审查这笔交易。&lt;/p&gt;&lt;p&gt;NVIDIA already dominates the AI chip market. Now it wants to buy Hugging Face, a major platform for open-source models.&lt;br/&gt;&lt;br/&gt;This deal could give NVIDIA even more power to rig the marketplace in its favor.&lt;br/&gt;&lt;br/&gt;I’m calling on DOJ to closely scrutinize this deal.&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/xicilion/status/2135155756341313649</guid>
+      <pubDate>Mon, 21 Dec 2026 23:29:36 +0000</pubDate>
+    </item>
     <item>
       <title>Anthropic 倒闭是必然的，不论大模型的能效比有没有跃迁提升，它都不可避免地需要面对</title>
       <link>https://x.com/xicilion/status/2134991547334803602</link>
