@@ -6,7 +6,23 @@
     <description>Posts from x.com/dotey</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 05:48:37 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:50:49 +0000</lastBuildDate>
+    <item>
+      <title>https://x.com/i/article/2135265722074816512</title>
+      <link>https://x.com/dotey/status/2135266792629055938</link>
+      <description>&lt;p&gt;https://x.com/i/article/2135265722074816512&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;https://x.com/i/article/2135265722074816512&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/dotey/status/2135266792629055938</guid>
+      <pubDate>Tue, 22 Dec 2026 06:50:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>https://x.com/i/article/2135259768881127425</title>
+      <link>https://x.com/dotey/status/2135264166793322924</link>
+      <description>&lt;p&gt;https://x.com/i/article/2135259768881127425&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;https://x.com/i/article/2135259768881127425&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/dotey/status/2135264166793322924</guid>
+      <pubDate>Tue, 22 Dec 2026 06:40:23 +0000</pubDate>
+    </item>
     <item>
       <title>https://x.com/i/article/2135249968092921856</title>
       <link>https://x.com/dotey/status/2135251139629101296</link>

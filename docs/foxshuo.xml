@@ -6,7 +6,23 @@
     <description>Posts from x.com/foxshuo</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 02:15:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:45:16 +0000</lastBuildDate>
+    <item>
+      <title>来源：https://www.theinformation.com/newsletters/ai-infrastruct/washingtons-chin</title>
+      <link>https://x.com/foxshuo/status/2135265394646757564</link>
+      <description>&lt;p&gt;来源：https://www.theinformation.com/newsletters/ai-infrastruct/washingtons-china-crackdown- throws-asian-data-centers-chaos?rc=prliib&lt;/p&gt;&lt;p&gt;source:https://www.theinformation.com/newsletters/ai-infrastructure/washingtons-china-crackdown-throws-asian-data-centers-chaos?rc=prliib&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;来源：https://www.theinformation.com/newsletters/ai-infrastruct/washingtons-china-crackdown- throws-asian-data-centers-chaos?rc=prliib&lt;/p&gt;&lt;p&gt;source:https://www.theinformation.com/newsletters/ai-infrastructure/washingtons-china-crackdown-throws-asian-data-centers-chaos?rc=prliib&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/foxshuo/status/2135265394646757564</guid>
+      <pubDate>Tue, 22 Dec 2026 06:45:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Information： 美国的长臂政策已经扰乱了整个东南亚的数据中心产业。 上个月，美</title>
+      <link>https://x.com/foxshuo/status/2135264511376658691</link>
+      <description>&lt;p&gt;The Information：&lt;br/&gt;&lt;br/&gt;美国的长臂政策已经扰乱了整个东南亚的数据中心产业。&lt;br/&gt;&lt;br/&gt;上个月，美国商务部表示，美国境外的任何数据中心都必须前获得美国授权，才能继续向中国企业提供哪怕AI算力。&lt;br/&gt;&lt;br/&gt;同一规定还要求，向包括新加坡在内的东南亚主要国家以及巴西出口人工智能服务器，必须取得许可证。&lt;br/&gt;&lt;br/&gt;根据估算，中国互联网公司消费了东南亚大约60%的算力，是最大的买单者，尽管东南亚的算力不到全球总量的10%。&lt;br/&gt;&lt;br/&gt;新规出台后的几天内，月之暗面取消了一笔1.5亿美金的交易，原计划在印尼租用英伟达的B300芯片。&lt;br/&gt;&lt;br/&gt;英伟达的供应商也暂停了发往东南亚的货物，等待合规审查。&lt;br/&gt;&lt;br/&gt;这将改变数据中心运营商的自我定位，它们历来将自己视为重资产租赁公司，并不负责留意机房里的芯片是用来做什么的，或者说是终端客户是谁。&lt;br/&gt;&lt;br/&gt;现在，华盛顿扩大了它们的合规义务，却没有明确说明该如何履行这些义务：&lt;br/&gt;&lt;br/&gt;根据这些规定，数据中心企业必须仔细审查客户的所有权结构；查明中国企业是否可能通过租用数据中心的客户使用相关硬件；并追踪租户向其自身客户提供了多少算力，以及这些算力的用途。&lt;br/&gt;&lt;br/&gt;云服务商也面临同样的压力，如无批准，它们也不得擅自接下来自中国的订单。&lt;br/&gt;&lt;br/&gt;一些云服务商尝试打擦边球，表示自己的中国客户是在用算力支持电商这种普通业务，但律师认为够呛的，因为商务部会追问证据，并要求跟踪客户是否会改变算力用途。&lt;br/&gt;&lt;br/&gt;华盛顿的新规实际上要求数据中心企业具备与金融机构同等成熟的合规能力，而金融机构为建立此类合规实践已耗费数十年。&lt;br/&gt;&lt;br/&gt;因为目前遭受监管干预较少，日本和韩国成了部分中国公司部署算力的新目标，在这里设立空壳公司，可以更不显眼的拿到芯片。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;The Information：&lt;br/&gt;&lt;br/&gt;美国的长臂政策已经扰乱了整个东南亚的数据中心产业。&lt;br/&gt;&lt;br/&gt;上个月，美国商务部表示，美国境外的任何数据中心都必须前获得美国授权，才能继续向中国企业提供哪怕AI算力。&lt;br/&gt;&lt;br/&gt;同一规定还要求，向包括新加坡在内的东南亚主要国家以及巴西出口人工智能服务器，必须取得许可证。&lt;br/&gt;&lt;br/&gt;根据估算，中国互联网公司消费了东南亚大约60%的算力，是最大的买单者，尽管东南亚的算力不到全球总量的10%。&lt;br/&gt;&lt;br/&gt;新规出台后的几天内，月之暗面取消了一笔1.5亿美金的交易，原计划在印尼租用英伟达的B300芯片。&lt;br/&gt;&lt;br/&gt;英伟达的供应商也暂停了发往东南亚的货物，等待合规审查。&lt;br/&gt;&lt;br/&gt;这将改变数据中心运营商的自我定位，它们历来将自己视为重资产租赁公司，并不负责留意机房里的芯片是用来做什么的，或者说是终端客户是谁。&lt;br/&gt;&lt;br/&gt;现在，华盛顿扩大了它们的合规义务，却没有明确说明该如何履行这些义务：&lt;br/&gt;&lt;br/&gt;根据这些规定，数据中心企业必须仔细审查客户的所有权结构；查明中国企业是否可能通过租用数据中心的客户使用相关硬件；并追踪租户向其自身客户提供了多少算力，以及这些算力的用途。&lt;br/&gt;&lt;br/&gt;云服务商也面临同样的压力，如无批准，它们也不得擅自接下来自中国的订单。&lt;br/&gt;&lt;br/&gt;一些云服务商尝试打擦边球，表示自己的中国客户是在用算力支持电商这种普通业务，但律师认为够呛的，因为商务部会追问证据，并要求跟踪客户是否会改变算力用途。&lt;br/&gt;&lt;br/&gt;华盛顿的新规实际上要求数据中心企业具备与金融机构同等成熟的合规能力，而金融机构为建立此类合规实践已耗费数十年。&lt;br/&gt;&lt;br/&gt;因为目前遭受监管干预较少，日本和韩国成了部分中国公司部署算力的新目标，在这里设立空壳公司，可以更不显眼的拿到芯片。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/foxshuo/status/2135264511376658691</guid>
+      <pubDate>Tue, 22 Dec 2026 06:41:45 +0000</pubDate>
+    </item>
     <item>
       <title>这也太尬了……</title>
       <link>https://x.com/foxshuo/status/2135197380614271317</link>
