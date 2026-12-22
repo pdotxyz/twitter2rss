@@ -6,7 +6,25 @@
     <description>Posts from x.com/dotey</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 02:05:59 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 05:48:37 +0000</lastBuildDate>
+    <item>
+      <title>https://x.com/i/article/2135249968092921856</title>
+      <link>https://x.com/dotey/status/2135251139629101296</link>
+      <description>&lt;p&gt;https://x.com/i/article/2135249968092921856&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;https://x.com/i/article/2135249968092921856&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/dotey/status/2135251139629101296</guid>
+      <pubDate>Tue, 22 Dec 2026 05:48:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>RT @jimnox: 我最近已经在一个项目里把我的所有 Figma 设计稿全部迁移到了 Open Artifacts。 除了</title>
+      <link>https://x.com/jimnox/status/2135250388760789060</link>
+      <description>&lt;p&gt;我最近已经在一个项目里把我的所有 Figma 设计稿全部迁移到了 Open Artifacts。&lt;br/&gt;除了图片以外，它几乎所有设计稿都是文本格式的文件，所以对 Git 非常友好。另一方面，Figma 和 Agent 之间的互操作说起来已经很成熟但实际用起来还是一言难尽。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/dotey/status/2134870554838733004"&gt;@dotey&lt;/a&gt;&lt;/p&gt;&lt;p&gt;开源版的 Artifacts，可以应用于任何 Agent Harness 和模型：&lt;br/&gt;https://github.com/openartifactsai/open-artifacts&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaCVbamWgAAylhP.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;我最近已经在一个项目里把我的所有 Figma 设计稿全部迁移到了 Open Artifacts。&lt;br/&gt;除了图片以外，它几乎所有设计稿都是文本格式的文件，所以对 Git 非常友好。另一方面，Figma 和 Agent 之间的互操作说起来已经很成熟但实际用起来还是一言难尽。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/dotey/status/2134870554838733004"&gt;@dotey&lt;/a&gt;&lt;/p&gt;&lt;p&gt;开源版的 Artifacts，可以应用于任何 Agent Harness 和模型：&lt;br/&gt;https://github.com/openartifactsai/open-artifacts&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaCVbamWgAAylhP.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/jimnox/status/2135250388760789060</guid>
+      <pubDate>Tue, 22 Dec 2026 05:45:38 +0000</pubDate>
+    </item>
     <item>
       <title>RT @noahatwhere: 任何架构在巅峰期，看起来都像“历史的终结”。 十年前，CNN 几乎等同于深度学习本身。</title>
       <link>https://x.com/noahatwhere/status/2135195112900841888</link>

@@ -6,7 +6,15 @@
     <description>Posts from x.com/Polymarket</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 04:59:56 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 05:21:00 +0000</lastBuildDate>
+    <item>
+      <title>刚刚：乌克兰炼油厂遭受一波袭击后，俄罗斯石油产量跌至 23 年来的最低点。</title>
+      <link>https://x.com/Polymarket/status/2135244188904271969</link>
+      <description>&lt;p&gt;刚刚：乌克兰炼油厂遭受一波袭击后，俄罗斯石油产量跌至 23 年来的最低点。&lt;/p&gt;&lt;p&gt;JUST IN: Russian oil production crashes to a 23-year low following a wave of Ukrainian attacks on its refineries.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;刚刚：乌克兰炼油厂遭受一波袭击后，俄罗斯石油产量跌至 23 年来的最低点。&lt;/p&gt;&lt;p&gt;JUST IN: Russian oil production crashes to a 23-year low following a wave of Ukrainian attacks on its refineries.&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/Polymarket/status/2135244188904271969</guid>
+      <pubDate>Tue, 22 Dec 2026 05:21:00 +0000</pubDate>
+    </item>
     <item>
       <title>上一篇：去年全球新开展的创新药临床试验中，中国占45%。</title>
       <link>https://x.com/Polymarket/status/2135238888784330836</link>
@@ -854,14 +862,6 @@
       <content:encoded>&lt;p&gt;最新消息：Anthropic 警告人工智能可能“侵蚀”学生和早期职业工作者的思维能力。&lt;/p&gt;&lt;p&gt;JUST IN: Anthropic warns AI can “erode” the thinking skills of students &amp;amp; early-career workers.&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/Polymarket/status/2135024997500686790</guid>
       <pubDate>Mon, 21 Dec 2026 14:50:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>OpenAI 的下一个 Astra 模型有 54% 的机会在一月底发布。 https://polymarket.com/r/K</title>
-      <link>https://x.com/Polymarket/status/2135021618631987696</link>
-      <description>&lt;p&gt;OpenAI 的下一个 Astra 模型有 54% 的机会在一月底发布。 &lt;br/&gt;https://polymarket.com/r/KWSITPC&lt;/p&gt;&lt;p&gt;54% chance OpenAI&amp;#x27;s next Astra model is released by end of January. &lt;br/&gt;https://polymarket.com/r/KWSITPC&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;OpenAI 的下一个 Astra 模型有 54% 的机会在一月底发布。 &lt;br/&gt;https://polymarket.com/r/KWSITPC&lt;/p&gt;&lt;p&gt;54% chance OpenAI&amp;#x27;s next Astra model is released by end of January. &lt;br/&gt;https://polymarket.com/r/KWSITPC&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/Polymarket/status/2135021618631987696</guid>
-      <pubDate>Mon, 21 Dec 2026 14:36:35 +0000</pubDate>
     </item>
   </channel>
 </rss>
