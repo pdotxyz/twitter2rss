@@ -6,7 +6,15 @@
     <description>Posts from x.com/BlockBeatsAsia</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 03:09:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 04:36:49 +0000</lastBuildDate>
+    <item>
+      <title>https://x.com/i/article/2135230003319296000</title>
+      <link>https://x.com/BlockBeatsAsia/status/2135233073071694309</link>
+      <description>&lt;p&gt;https://x.com/i/article/2135230003319296000&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;https://x.com/i/article/2135230003319296000&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2135233073071694309</guid>
+      <pubDate>Tue, 22 Dec 2026 04:36:49 +0000</pubDate>
+    </item>
     <item>
       <title>刚刚披露买入英伟达看涨期权，5 天后，「大空头」Michael Burry 又宣布清仓了。 12 月</title>
       <link>https://x.com/BlockBeatsAsia/status/2135210970402173353</link>
@@ -1040,16 +1048,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/BeatingOfficial/status/2130972563518181397"&gt;@BeatingOfficial&lt;/a&gt;&lt;/p&gt;&lt;p&gt;https://x.com/i/article/2130971973601927168&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2130975853689626821</guid>
       <pubDate>Thu, 10 Dec 2026 10:40:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>Phantom 正在成为链上永续合约交易的重要入口。 据 @TradingBeatsX 最新 30 天 Termin</title>
-      <link>https://x.com/BlockBeatsAsia/status/2130964732077338661</link>
-      <description>&lt;p&gt;Phantom 正在成为链上永续合约交易的重要入口。&lt;br/&gt;&lt;br/&gt;据 @TradingBeatsX 最新 30 天 Terminal 榜单，@phantom 在 111 款 App 中综合指数排名第二：&lt;br/&gt;&lt;br/&gt;- 成交额达 36.4 亿美元，增长 20.4%&lt;br/&gt;- Builder 手续费收入达 202 万美元&lt;br/&gt;- 活跃头部用户达 3,629 人，增长 52.7%&lt;br/&gt;- 盈利用户占比达 47.2%&lt;br/&gt;- App 下载量达 26 万次&lt;br/&gt;&lt;br/&gt;Phantom 团队成员 @0xAnvit 披露，自去年接入 @HyperliquidX 以来，已有超过 22.6 万名用户通过 Phantom 开始交易，仅过去 30 天就有 44,207 名用户参与永续合约交易，位居 Builder 交易用户数榜首。&lt;br/&gt;&lt;br/&gt;近期，Phantom 还上线了订单簿、顶尖交易员持仓、TWAP 订单、分批限价单、追踪止损等专业交易功能，资金结算和订单执行速度提升至原来的 3 倍。&lt;br/&gt;&lt;br/&gt;Hyperliquid 将流动性和撮合能力变成了可以共享的基础设施，也让各家 App 能够将更多精力投入产品设计和交易体验。&lt;br/&gt;&lt;br/&gt;当大家共享同一套底层流动性，谁能让用户交易得更方便、更快捷，谁就更有机会拿下交易入口。&lt;br/&gt;&lt;br/&gt;链上交易的竞争，正在从底层协议走向产品层。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/TradingBeatsX/status/2130944906634088797"&gt;@TradingBeatsX&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Phantom 产品老哥表示，去年他们在app中接入Hyperliquid 交易，有超过22.6w人通过使用这个功能，仅过去30天，有44,207人在Phantom上开单了&lt;br/&gt;&lt;br/&gt;APP还是主流交易必不可少的产品，拼UI拼技术水平&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZKhHvxbUAA5Vsm.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;Phantom 正在成为链上永续合约交易的重要入口。&lt;br/&gt;&lt;br/&gt;据 @TradingBeatsX 最新 30 天 Terminal 榜单，@phantom 在 111 款 App 中综合指数排名第二：&lt;br/&gt;&lt;br/&gt;- 成交额达 36.4 亿美元，增长 20.4%&lt;br/&gt;- Builder 手续费收入达 202 万美元&lt;br/&gt;- 活跃头部用户达 3,629 人，增长 52.7%&lt;br/&gt;- 盈利用户占比达 47.2%&lt;br/&gt;- App 下载量达 26 万次&lt;br/&gt;&lt;br/&gt;Phantom 团队成员 @0xAnvit 披露，自去年接入 @HyperliquidX 以来，已有超过 22.6 万名用户通过 Phantom 开始交易，仅过去 30 天就有 44,207 名用户参与永续合约交易，位居 Builder 交易用户数榜首。&lt;br/&gt;&lt;br/&gt;近期，Phantom 还上线了订单簿、顶尖交易员持仓、TWAP 订单、分批限价单、追踪止损等专业交易功能，资金结算和订单执行速度提升至原来的 3 倍。&lt;br/&gt;&lt;br/&gt;Hyperliquid 将流动性和撮合能力变成了可以共享的基础设施，也让各家 App 能够将更多精力投入产品设计和交易体验。&lt;br/&gt;&lt;br/&gt;当大家共享同一套底层流动性，谁能让用户交易得更方便、更快捷，谁就更有机会拿下交易入口。&lt;br/&gt;&lt;br/&gt;链上交易的竞争，正在从底层协议走向产品层。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/TradingBeatsX/status/2130944906634088797"&gt;@TradingBeatsX&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Phantom 产品老哥表示，去年他们在app中接入Hyperliquid 交易，有超过22.6w人通过使用这个功能，仅过去30天，有44,207人在Phantom上开单了&lt;br/&gt;&lt;br/&gt;APP还是主流交易必不可少的产品，拼UI拼技术水平&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZKhHvxbUAA5Vsm.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2130964732077338661</guid>
-      <pubDate>Thu, 10 Dec 2026 09:55:58 +0000</pubDate>
     </item>
   </channel>
 </rss>
