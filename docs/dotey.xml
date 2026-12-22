@@ -6,7 +6,17 @@
     <description>Posts from x.com/dotey</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 00:16:08 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 01:59:13 +0000</lastBuildDate>
+    <item>
+      <title>干货推荐，相当的有技术含量，需要反复阅读才能消化吸收，不过如果你想了解 MCP 和 Ag</title>
+      <link>https://x.com/dotey/status/2135193408327340427</link>
+      <description>&lt;p&gt;干货推荐，相当的有技术含量，需要反复阅读才能消化吸收，不过如果你想了解 MCP 和 Agent 工具值得仔细看看&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/yan5xu/status/2134976432480944478"&gt;@yan5xu&lt;/a&gt;&lt;/p&gt;&lt;p&gt;年初被小龙虾🦞嫌弃的 MCP，为什么现在生态反而越做越好了？今天我们该如何理解并设计给 Agent 用的工具。 https://x.com/i/article/2134962092793114624&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;干货推荐，相当的有技术含量，需要反复阅读才能消化吸收，不过如果你想了解 MCP 和 Agent 工具值得仔细看看&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/yan5xu/status/2134976432480944478"&gt;@yan5xu&lt;/a&gt;&lt;/p&gt;&lt;p&gt;年初被小龙虾🦞嫌弃的 MCP，为什么现在生态反而越做越好了？今天我们该如何理解并设计给 Agent 用的工具。 https://x.com/i/article/2134962092793114624&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/dotey/status/2135193408327340427</guid>
+      <pubDate>Tue, 22 Dec 2026 01:59:13 +0000</pubDate>
+    </item>
     <item>
       <title>推荐阅读 Boris 这篇《我们正在进入软件奇点》 部分内容摘录： 我越来越觉得，做软件</title>
       <link>https://x.com/dotey/status/2135167469924872431</link>

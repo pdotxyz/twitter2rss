@@ -6,7 +6,17 @@
     <description>Posts from x.com/BlockBeatsAsia</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 21 Dec 2026 13:23:21 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 01:41:32 +0000</lastBuildDate>
+    <item>
+      <title>Claude 5.6 开始封堵同行训练，@AnthropicAI 为何惹怒半个 AI 圈？ 一场名为「#declau</title>
+      <link>https://x.com/BlockBeatsAsia/status/2135188958258848060</link>
+      <description>&lt;p&gt;Claude 5.6 开始封堵同行训练，@AnthropicAI 为何惹怒半个 AI 圈？&lt;br/&gt;&lt;br/&gt;一场名为「#declaude」（去 @claudeai 化）的抵制运动，正在席卷硅谷。英伟达、马斯克、杨立昆以及开源社区纷纷下场。&lt;br/&gt;&lt;br/&gt;事情的起因是，12 月 18 日，Anthropic 联合创始人宣布，将限制外部用户使用 Claude 开展大语言模型预训练研究，但自家内部研究模型不受限制。&lt;br/&gt;&lt;br/&gt;简单来说，Anthropic 可以用最先进的 AI 研发下一代 AI，但不希望其他人借助它做同样的事情。&lt;br/&gt;&lt;br/&gt;Anthropic 给出的理由是防止「算力倍增器」扩散。通过算法优化，原本需要 10 万张 GPU 训练的模型，理论上经过三次算力需求减半的突破，只需 1.25 万张 GPU。&lt;br/&gt;&lt;br/&gt;公司甚至明确表示，不希望中国实验室借助 Claude 缩小与美国的技术差距。&lt;br/&gt;&lt;br/&gt;这一决定迅速引发众怒：&lt;br/&gt;&lt;br/&gt;🔹 杨立昆发文「Time to declaude」&lt;br/&gt;&lt;br/&gt;🔹 英伟达官号发布黄仁勋支持开源的采访片段，配文「试图限制研究让我们感到困惑」，马斯克随即表示赞同&lt;br/&gt;&lt;br/&gt;🔹 Hugging Face CEO 批评此举将使极端权力集中在少数人手中&lt;br/&gt;&lt;br/&gt;🔹 开发者推出「MIT + NO CLAUDE」许可证，允许所有人使用自己的代码，唯独将 Anthropic 排除在外，不到两天斩获近万颗 Star&lt;br/&gt;&lt;br/&gt;🔹 抵制者甚至搭建了 dumpclaude-com，专门统计用户退订 Claude 的情况&lt;br/&gt;&lt;br/&gt;然而，面对铺天盖地的质疑，Anthropic 并未退让。&lt;br/&gt;&lt;br/&gt;12 月 21 日，Claude Opus 5.6 正式上线，预训练研究限制如期生效，争议也进一步延伸至反垄断层面。&lt;br/&gt;&lt;br/&gt;一家依靠全球开源技术成长起来的 AI 巨头，如今却开始限制其他人借助它进行技术创新。&lt;br/&gt;&lt;br/&gt;当 AI 已经能够研发下一代 AI，最先登顶的公司，是否有权抽走后来者的梯子？&lt;br/&gt;&lt;br/&gt;一图看懂 #declaude 事件始末👇&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaG3CAwaQAAv-SK.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Claude 5.6 开始封堵同行训练，@AnthropicAI 为何惹怒半个 AI 圈？&lt;br/&gt;&lt;br/&gt;一场名为「#declaude」（去 @claudeai 化）的抵制运动，正在席卷硅谷。英伟达、马斯克、杨立昆以及开源社区纷纷下场。&lt;br/&gt;&lt;br/&gt;事情的起因是，12 月 18 日，Anthropic 联合创始人宣布，将限制外部用户使用 Claude 开展大语言模型预训练研究，但自家内部研究模型不受限制。&lt;br/&gt;&lt;br/&gt;简单来说，Anthropic 可以用最先进的 AI 研发下一代 AI，但不希望其他人借助它做同样的事情。&lt;br/&gt;&lt;br/&gt;Anthropic 给出的理由是防止「算力倍增器」扩散。通过算法优化，原本需要 10 万张 GPU 训练的模型，理论上经过三次算力需求减半的突破，只需 1.25 万张 GPU。&lt;br/&gt;&lt;br/&gt;公司甚至明确表示，不希望中国实验室借助 Claude 缩小与美国的技术差距。&lt;br/&gt;&lt;br/&gt;这一决定迅速引发众怒：&lt;br/&gt;&lt;br/&gt;🔹 杨立昆发文「Time to declaude」&lt;br/&gt;&lt;br/&gt;🔹 英伟达官号发布黄仁勋支持开源的采访片段，配文「试图限制研究让我们感到困惑」，马斯克随即表示赞同&lt;br/&gt;&lt;br/&gt;🔹 Hugging Face CEO 批评此举将使极端权力集中在少数人手中&lt;br/&gt;&lt;br/&gt;🔹 开发者推出「MIT + NO CLAUDE」许可证，允许所有人使用自己的代码，唯独将 Anthropic 排除在外，不到两天斩获近万颗 Star&lt;br/&gt;&lt;br/&gt;🔹 抵制者甚至搭建了 dumpclaude-com，专门统计用户退订 Claude 的情况&lt;br/&gt;&lt;br/&gt;然而，面对铺天盖地的质疑，Anthropic 并未退让。&lt;br/&gt;&lt;br/&gt;12 月 21 日，Claude Opus 5.6 正式上线，预训练研究限制如期生效，争议也进一步延伸至反垄断层面。&lt;br/&gt;&lt;br/&gt;一家依靠全球开源技术成长起来的 AI 巨头，如今却开始限制其他人借助它进行技术创新。&lt;br/&gt;&lt;br/&gt;当 AI 已经能够研发下一代 AI，最先登顶的公司，是否有权抽走后来者的梯子？&lt;br/&gt;&lt;br/&gt;一图看懂 #declaude 事件始末👇&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaG3CAwaQAAv-SK.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2135188958258848060</guid>
+      <pubDate>Tue, 22 Dec 2026 01:41:32 +0000</pubDate>
+    </item>
     <item>
       <title>.@saylor 今年增持了 18.25 万枚 BTC，但每股 $MSTR 对应的比特币反而少了 8.7%。 12 </title>
       <link>https://x.com/BlockBeatsAsia/status/2135003188810154260</link>
@@ -1036,16 +1046,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/BlockBeatsAsia/status/2130524555013964262"&gt;@BlockBeatsAsia&lt;/a&gt;&lt;/p&gt;&lt;p&gt;DeepSeek 拿下用量第一，但谁拿走了 AI 编程的钱？&lt;br/&gt;&lt;br/&gt;@OpenRouter 最新发布的 2026 年度报告中，有一个值得关注的变化：中国 AI 模型正在从争夺流量，走向争夺用户的付费预算。&lt;br/&gt;&lt;br/&gt;不到一年，月之暗面 @Kimi_Moonshot、智谱和 DeepSeek @deepseek_ai 三家的编程支出份额从 4% 升至 34%，一度距离 @AnthropicAI 仅差 5 个百分点。&lt;br/&gt;&lt;br/&gt;DeepSeek 拿下了编程 Token 用量第一，但三家中国厂商中，获得最多编程预算的却是月之暗面。&lt;br/&gt;&lt;br/&gt;与此同时，整个 AI 行业也面临一个商业化难题：今年以来，OpenRouter 付费 Token 用量增长至年初的 52 倍，用户支出却仅增长至 8.4 倍。&lt;br/&gt;&lt;br/&gt;模型越来越便宜，开发者越来越倾向于混合使用多个模型，跑分领先也不再意味着能够获得更多用户。&lt;br/&gt;&lt;br/&gt;过去一年，国产 AI 模型已经证明了自己在性能和性价比上的竞争力。接下来，更值得关注的是它们能否将庞大的流量优势转化为持续的商业回报。&lt;br/&gt;&lt;br/&gt;注：数据仅覆盖 OpenRouter 平台，用户模型调用支出不等同于模型厂商实际营收。&lt;br/&gt;&lt;br/&gt;报告原文：https://openrouter.ai/state-of-ai/2026&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZEWMQHbUAArAFa.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2130958566525931765</guid>
       <pubDate>Thu, 10 Dec 2026 09:31:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>最近 Upbit @Official_Upbit 疯狂上币，动不动就是几倍甚至十几倍的涨幅，不少人以为</title>
-      <link>https://x.com/BlockBeatsAsia/status/2130944433034351093</link>
-      <description>&lt;p&gt;最近 Upbit @Official_Upbit 疯狂上币，动不动就是几倍甚至十几倍的涨幅，不少人以为韩国市场的造富效应又回来了。&lt;br/&gt;&lt;br/&gt;但翻开 Upbit 母公司 Dunamu 的财报，你会发现完全不同的故事。&lt;br/&gt;&lt;br/&gt;- 三季度营收同比暴跌 60.7%，创立九年来首次出现单季营业亏损；&lt;br/&gt;- 联合创始人、第二大股东金亨年于 12 月 3 日辞职；&lt;br/&gt;- 与 Naver 的合并计划一再延期，纳斯达克上市前景不明；&lt;br/&gt;- 公司估值较 2021 年高峰缩水约 70%；&lt;br/&gt;- 最近 30 天上线 22 个独立代币，上币频率达到年初的 3.5 倍以上。&lt;br/&gt;&lt;br/&gt;更值得关注的是，整个交易所行业的商业逻辑已经发生了变化。&lt;br/&gt;&lt;br/&gt;当币安、OKX、Bybit 和 Hyperliquid 都在争夺美股、黄金等传统金融资产的交易流量时，Upbit 却受制于韩国监管，既不能开展永续合约业务，也无法直接上线代币化美股。&lt;br/&gt;&lt;br/&gt;海外同行正在把交易所变成金融大超市，而 Upbit 只能继续在加密现货市场里寻找增量。&lt;br/&gt;&lt;br/&gt;频繁上币、制造财富效应，或许已经成为它为数不多的流量增长手段。&lt;br/&gt;&lt;br/&gt;文章里有一句话写得很好：&lt;br/&gt;&lt;br/&gt;「外面看到的是烟花。屋子里面，其实已经着火了。」&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/BlockBeatsAsia/status/2130932475862122923"&gt;@BlockBeatsAsia&lt;/a&gt;&lt;/p&gt;&lt;p&gt;https://x.com/i/article/2130915876648222720&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;最近 Upbit @Official_Upbit 疯狂上币，动不动就是几倍甚至十几倍的涨幅，不少人以为韩国市场的造富效应又回来了。&lt;br/&gt;&lt;br/&gt;但翻开 Upbit 母公司 Dunamu 的财报，你会发现完全不同的故事。&lt;br/&gt;&lt;br/&gt;- 三季度营收同比暴跌 60.7%，创立九年来首次出现单季营业亏损；&lt;br/&gt;- 联合创始人、第二大股东金亨年于 12 月 3 日辞职；&lt;br/&gt;- 与 Naver 的合并计划一再延期，纳斯达克上市前景不明；&lt;br/&gt;- 公司估值较 2021 年高峰缩水约 70%；&lt;br/&gt;- 最近 30 天上线 22 个独立代币，上币频率达到年初的 3.5 倍以上。&lt;br/&gt;&lt;br/&gt;更值得关注的是，整个交易所行业的商业逻辑已经发生了变化。&lt;br/&gt;&lt;br/&gt;当币安、OKX、Bybit 和 Hyperliquid 都在争夺美股、黄金等传统金融资产的交易流量时，Upbit 却受制于韩国监管，既不能开展永续合约业务，也无法直接上线代币化美股。&lt;br/&gt;&lt;br/&gt;海外同行正在把交易所变成金融大超市，而 Upbit 只能继续在加密现货市场里寻找增量。&lt;br/&gt;&lt;br/&gt;频繁上币、制造财富效应，或许已经成为它为数不多的流量增长手段。&lt;br/&gt;&lt;br/&gt;文章里有一句话写得很好：&lt;br/&gt;&lt;br/&gt;「外面看到的是烟花。屋子里面，其实已经着火了。」&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/BlockBeatsAsia/status/2130932475862122923"&gt;@BlockBeatsAsia&lt;/a&gt;&lt;/p&gt;&lt;p&gt;https://x.com/i/article/2130915876648222720&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2130944433034351093</guid>
-      <pubDate>Thu, 10 Dec 2026 08:35:18 +0000</pubDate>
     </item>
   </channel>
 </rss>
