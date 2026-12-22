@@ -6,7 +6,17 @@
     <description>Posts from x.com/ProfTomYeh</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 21 Dec 2026 20:29:04 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 19:44:05 +0000</lastBuildDate>
+    <item>
+      <title>如果人工智能学错了怎么办？ @ylecun 押注于预测含义，而不是像素。查看来自 @AIatMet</title>
+      <link>https://x.com/ProfTomYeh/status/2135461390475276732</link>
+      <description>&lt;p&gt;如果人工智能学错了怎么办？ @ylecun 押注于预测含义，而不是像素。查看来自 @AIatMeta 的 I-JEPA，在浏览器中实时运行 👉 http://byhand.ai/ijepa&lt;br/&gt;&lt;br/&gt;1. 架构：两个编码器，一个预测器，损失中任何地方都没有像素&lt;br/&gt;2. 目标编码器：整张照片，每一个补丁都变成了意义&lt;br/&gt;3.隐藏：遮住狗的头，上下文编码器永远看不到它&lt;br/&gt;4. 比较：预测器用意义来填补漏洞，而不是绘画&lt;br/&gt;&lt;br/&gt;~ 叶通教授&lt;/p&gt;&lt;p&gt;What if AI is learning the wrong thing? @ylecun bets on predicting meaning, not pixels. Look inside I-JEPA from @AIatMeta, running live in your browser 👉 http://byhand.ai/ijepa&lt;br/&gt;&lt;br/&gt;1. Architecture: two encoders, one predictor, and no pixels anywhere in the loss&lt;br/&gt;2. Target encoder: the whole photo, every patch turned into meaning&lt;br/&gt;3. Hide: cover the dog&amp;#x27;s head, and the context encoder never sees it&lt;br/&gt;4. Compare: the predictor fills the holes with meanings, not paint&lt;br/&gt;&lt;br/&gt;~ Prof. Tom Yeh&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/ext_tw_video_thumb/2135461375031832577/pu/img/5BHkf8l4c5MpSjye.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;如果人工智能学错了怎么办？ @ylecun 押注于预测含义，而不是像素。查看来自 @AIatMeta 的 I-JEPA，在浏览器中实时运行 👉 http://byhand.ai/ijepa&lt;br/&gt;&lt;br/&gt;1. 架构：两个编码器，一个预测器，损失中任何地方都没有像素&lt;br/&gt;2. 目标编码器：整张照片，每一个补丁都变成了意义&lt;br/&gt;3.隐藏：遮住狗的头，上下文编码器永远看不到它&lt;br/&gt;4. 比较：预测器用意义来填补漏洞，而不是绘画&lt;br/&gt;&lt;br/&gt;~ 叶通教授&lt;/p&gt;&lt;p&gt;What if AI is learning the wrong thing? @ylecun bets on predicting meaning, not pixels. Look inside I-JEPA from @AIatMeta, running live in your browser 👉 http://byhand.ai/ijepa&lt;br/&gt;&lt;br/&gt;1. Architecture: two encoders, one predictor, and no pixels anywhere in the loss&lt;br/&gt;2. Target encoder: the whole photo, every patch turned into meaning&lt;br/&gt;3. Hide: cover the dog&amp;#x27;s head, and the context encoder never sees it&lt;br/&gt;4. Compare: the predictor fills the holes with meanings, not paint&lt;br/&gt;&lt;br/&gt;~ Prof. Tom Yeh&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/ext_tw_video_thumb/2135461375031832577/pu/img/5BHkf8l4c5MpSjye.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/ProfTomYeh/status/2135461390475276732</guid>
+      <pubDate>Tue, 22 Dec 2026 19:44:05 +0000</pubDate>
+    </item>
     <item>
       <title>看看 @Alibaba_Qwen 的 Qwen4 内部：超过三分之一的权重是 Engram 短语手册 👉 http:/</title>
       <link>https://x.com/ProfTomYeh/status/2135110325116518767</link>

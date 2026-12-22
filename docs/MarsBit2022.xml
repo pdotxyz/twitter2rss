@@ -6,7 +6,15 @@
     <description>Posts from x.com/MarsBit2022</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 16:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:00:00 +0000</lastBuildDate>
+    <item>
+      <title>KuCoin 内部信引发热议：被欧盟制裁后，交易所该如何应对？ KuCoin因被欧盟第22轮对俄</title>
+      <link>https://x.com/MarsBit2022/status/2135465397654892944</link>
+      <description>&lt;p&gt;KuCoin 内部信引发热议：被欧盟制裁后，交易所该如何应对？&lt;br/&gt;&lt;br/&gt;KuCoin因被欧盟第22轮对俄制裁列入交易禁令名单，导致经营受阻，随即发布内部信宣布取消年终奖、高管降薪30%、暂停非必要支出；Binance、Bybit、Hyperliquid等多家交易所随之限制与其资金往来，用户资产转出受限，合规与流动性风险加剧。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261221210109257659.html?lang=zh-CN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;KuCoin 内部信引发热议：被欧盟制裁后，交易所该如何应对？&lt;br/&gt;&lt;br/&gt;KuCoin因被欧盟第22轮对俄制裁列入交易禁令名单，导致经营受阻，随即发布内部信宣布取消年终奖、高管降薪30%、暂停非必要支出；Binance、Bybit、Hyperliquid等多家交易所随之限制与其资金往来，用户资产转出受限，合规与流动性风险加剧。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261221210109257659.html?lang=zh-CN&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2135465397654892944</guid>
+      <pubDate>Tue, 22 Dec 2026 20:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>一位海归投资人的一线复盘：为什么中国 VC 只投共识不赌异类？ 文章深度剖析中国风险</title>
       <link>https://x.com/MarsBit2022/status/2135404999941489114</link>
@@ -798,14 +806,6 @@
       <content:encoded>&lt;p&gt;BTC多空大分歧：12位大佬的最新观点，谁在买入，谁在卖出？&lt;br/&gt;&lt;br/&gt;比特币因AI与量子计算引发的安全担忧持续下跌，市场多空分歧加剧：Michael Saylor、CZ、Cathie Wood等持续买入BTC或相关资产；Michael Burry、Peter Schiff、Willy Woo等人则大幅减仓或看空，分歧焦点从宏观周期转向密码学安全风险。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261210180409521270.html?lang=zh-CN&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/MarsBit2022/status/2131479131040989236</guid>
       <pubDate>Fri, 11 Dec 2026 20:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>不等比特币完成抗量子升级，Coinbase 决定先换掉钱包架构 Coinbase为应对量子计算潜在</title>
-      <link>https://x.com/MarsBit2022/status/2131418733189201934</link>
-      <description>&lt;p&gt;不等比特币完成抗量子升级，Coinbase 决定先换掉钱包架构&lt;br/&gt;&lt;br/&gt;Coinbase为应对量子计算潜在威胁，提前启动钱包架构升级，将传统可重复使用钱包替换为一次性密钥架构，以减少公钥长期暴露风险；计划2027年1月完成全部托管BTC迁移，2月底覆盖85%托管资产，年底达近100%，升级属风险缓解措施，不依赖底层公链抗量子算法落地。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261210220007605291.html?lang=zh-CN&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;不等比特币完成抗量子升级，Coinbase 决定先换掉钱包架构&lt;br/&gt;&lt;br/&gt;Coinbase为应对量子计算潜在威胁，提前启动钱包架构升级，将传统可重复使用钱包替换为一次性密钥架构，以减少公钥长期暴露风险；计划2027年1月完成全部托管BTC迁移，2月底覆盖85%托管资产，年底达近100%，升级属风险缓解措施，不依赖底层公链抗量子算法落地。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261210220007605291.html?lang=zh-CN&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2131418733189201934</guid>
-      <pubDate>Fri, 11 Dec 2026 16:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
