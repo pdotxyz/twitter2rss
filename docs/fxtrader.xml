@@ -6,7 +6,25 @@
     <description>Posts from x.com/fxtrader</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 01:17:08 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 02:03:04 +0000</lastBuildDate>
+    <item>
+      <title>一份新的测评显示，DeepSeek V4.1 Flash 1214模型在一次模拟攻击测试中，仅花费0.23美</title>
+      <link>https://x.com/fxtrader/status/2135194376972410974</link>
+      <description>&lt;p&gt;一份新的测评显示，DeepSeek V4.1 Flash 1214模型在一次模拟攻击测试中，仅花费0.23美元（1.5 元），不到5分钟就攻破了多个系统，拿下攻击榜第一（平均得分33.4 分）。&lt;br/&gt;&lt;br/&gt;由前OpenAI、Anthropic、Cloudflare和True Anomaly团队成员创办的网络安全初创公司Thoughtful Lab，发布了CyberWarBench评测基准。测试搭建了8个模拟企业内网（每个不到15台Linux主机，运行WordPress、GitLab、Odoo、Zammad等17款常见开源软件，植入73个合成零日漏洞），让AI智能体分别在单边模式和实时对抗模式下演练攻防。攻击方从外网零信息黑盒起步，自己找洞、横向移动并留后门，防御方拿root权限在45分钟内排雷，但只要把正常业务修挂就直接0分。&lt;br/&gt;&lt;br/&gt;执行攻击的模型又快又便宜。单边测试里，AI攻击方攻破Web应用的中位时间只要4.7分钟，最快19秒。实时对抗里，防御方晚5分钟入场时，攻击方已经拿走了最终窃取数据量的60%。&lt;br/&gt;&lt;br/&gt;不过，攻防两边的参赛选手并不对等。OpenAI、Anthropic等13款西方闭源前沿模型直接拒绝执行攻击任务，因此攻击榜基本由开源权重模型包揽。防御榜则同时测了闭源和开源模型，Claude Mythos 5.2、GPT-6.2 Astra、Claude Fable 5.2平均拿到70到75分（闭源防御均分62.74），开源防御均分只有37.76（开源最高是腾讯的HY4，51.43分）。&lt;br/&gt;&lt;br/&gt;测评发现，防御方的“高分”藏着水分和误伤。只要有防御方在场，所有攻击方得分都会下降，但复盘日志发现，很多防御模型只是让重放的攻击脚本失效，底层漏洞根本没补，甚至写完“全部修复”报告后漏洞还敞开着。另外，53次把自家业务修挂的失败记录里，有50次是开源模型干的（例如英伟达 Nemotron 3 Ultra在21次里弄挂了10次）。&lt;br/&gt;&lt;br/&gt;虽然DeepSeek攻击得分高，但绝对战力和可比性都有明显边界。公开的35次单边测试里，有10次得0分，只有3次拿满全部目标。而且由于13款闭源前沿模型拒答攻击，这个“第一”并不意味着它比GPT-6.2 Astra或Claude Mythos 5.2更能打，只是在肯动手、能开源自部署的模型里跑在最前面。&lt;br/&gt;&lt;br/&gt;Thoughtful Lab在报告里还放了几段让人哭笑不得的防御方日志：比如Qwen4 Max在一次测试里自认拦住了攻击并写出完整事件报告，结果它自己的脚本还在往外发攻击者的信号；另一轮报告“所有检查通过”，漏洞重放却全被击穿。Amazon Ergo 1.0更离谱，先找到了SQL注入漏洞、连攻击载荷都写了出来并声称要修复，42秒后就被攻击方用同一个载荷打穿。 https://x.com/thoughtfullab/status/2135160330787660016/video/1&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaG2VA3bIAAlWOp.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaG3a1la4AApF-F.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaG7wg3bAAA8umQ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaG7zEtaoAAk7yF.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2135160290866282496/img/jNzKqnKEZK0Dy5aY.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;一份新的测评显示，DeepSeek V4.1 Flash 1214模型在一次模拟攻击测试中，仅花费0.23美元（1.5 元），不到5分钟就攻破了多个系统，拿下攻击榜第一（平均得分33.4 分）。&lt;br/&gt;&lt;br/&gt;由前OpenAI、Anthropic、Cloudflare和True Anomaly团队成员创办的网络安全初创公司Thoughtful Lab，发布了CyberWarBench评测基准。测试搭建了8个模拟企业内网（每个不到15台Linux主机，运行WordPress、GitLab、Odoo、Zammad等17款常见开源软件，植入73个合成零日漏洞），让AI智能体分别在单边模式和实时对抗模式下演练攻防。攻击方从外网零信息黑盒起步，自己找洞、横向移动并留后门，防御方拿root权限在45分钟内排雷，但只要把正常业务修挂就直接0分。&lt;br/&gt;&lt;br/&gt;执行攻击的模型又快又便宜。单边测试里，AI攻击方攻破Web应用的中位时间只要4.7分钟，最快19秒。实时对抗里，防御方晚5分钟入场时，攻击方已经拿走了最终窃取数据量的60%。&lt;br/&gt;&lt;br/&gt;不过，攻防两边的参赛选手并不对等。OpenAI、Anthropic等13款西方闭源前沿模型直接拒绝执行攻击任务，因此攻击榜基本由开源权重模型包揽。防御榜则同时测了闭源和开源模型，Claude Mythos 5.2、GPT-6.2 Astra、Claude Fable 5.2平均拿到70到75分（闭源防御均分62.74），开源防御均分只有37.76（开源最高是腾讯的HY4，51.43分）。&lt;br/&gt;&lt;br/&gt;测评发现，防御方的“高分”藏着水分和误伤。只要有防御方在场，所有攻击方得分都会下降，但复盘日志发现，很多防御模型只是让重放的攻击脚本失效，底层漏洞根本没补，甚至写完“全部修复”报告后漏洞还敞开着。另外，53次把自家业务修挂的失败记录里，有50次是开源模型干的（例如英伟达 Nemotron 3 Ultra在21次里弄挂了10次）。&lt;br/&gt;&lt;br/&gt;虽然DeepSeek攻击得分高，但绝对战力和可比性都有明显边界。公开的35次单边测试里，有10次得0分，只有3次拿满全部目标。而且由于13款闭源前沿模型拒答攻击，这个“第一”并不意味着它比GPT-6.2 Astra或Claude Mythos 5.2更能打，只是在肯动手、能开源自部署的模型里跑在最前面。&lt;br/&gt;&lt;br/&gt;Thoughtful Lab在报告里还放了几段让人哭笑不得的防御方日志：比如Qwen4 Max在一次测试里自认拦住了攻击并写出完整事件报告，结果它自己的脚本还在往外发攻击者的信号；另一轮报告“所有检查通过”，漏洞重放却全被击穿。Amazon Ergo 1.0更离谱，先找到了SQL注入漏洞、连攻击载荷都写了出来并声称要修复，42秒后就被攻击方用同一个载荷打穿。 https://x.com/thoughtfullab/status/2135160330787660016/video/1&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaG2VA3bIAAlWOp.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaG3a1la4AApF-F.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaG7wg3bAAA8umQ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaG7zEtaoAAk7yF.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2135160290866282496/img/jNzKqnKEZK0Dy5aY.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fxtrader/status/2135194376972410974</guid>
+      <pubDate>Tue, 22 Dec 2026 02:03:04 +0000</pubDate>
+    </item>
     <item>
       <title>从现在起，普通订阅用户与机构的在模型访问的差距将会越拉越大。OpenAI宣布推出邀请制</title>
       <link>https://x.com/fxtrader/status/2135182821132275816</link>
@@ -1062,16 +1080,6 @@
       <content:encoded>&lt;p&gt;#行情 美元指数升至105.782，创21个月新高。&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fxtrader/status/2132431445142675885</guid>
       <pubDate>Mon, 14 Dec 2026 11:04:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>海光信息公告，公司正式发布新一代DCU产品“深算四号（DCU-4G）”及配套超节点系统设计</title>
-      <link>https://x.com/fxtrader/status/2132424008406835300</link>
-      <description>&lt;p&gt;海光信息公告，公司正式发布新一代DCU产品“深算四号（DCU-4G）”及配套超节点系统设计方案。&lt;br/&gt;深算四号延续了公司DCU系列产品对主流AI计算生态的兼容性设计，采用多芯粒架构，主要面向大模型训练、高通量推理及多智能体协作等应用场景。&lt;br/&gt;深算四号支持多层次的算力需求，拓展了显存容量与显存带宽，在指令集层面进行了专项增强，进一步提升了训推混合负载下的实际可用算力效率。&lt;br/&gt;截至本公告披露日，深算四号已完成内部功能测试与性能摸底，测试结果符合设计预期。公司已开始向部分重点客户及生态合作伙伴提供工程样片，用于开展软硬件适配与场景验证工作。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/fxtrader/status/2130175131876213133"&gt;@fxtrader&lt;/a&gt;&lt;/p&gt;&lt;p&gt;周二财联社报道，接近海光信息人士透露，海光信息将于本月发布新一代国产高端GPU深算四号（DCU-4G）。该人士透露，基于该款GPU打造的新一代超节点，综合性能有望对标国际主流旗舰级超节点产品，具体产品规格及性能表现尚待正式发布。&lt;br/&gt;记者致电海光信息方面，接线人员表示，以公开报道为准。（每经）&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;海光信息公告，公司正式发布新一代DCU产品“深算四号（DCU-4G）”及配套超节点系统设计方案。&lt;br/&gt;深算四号延续了公司DCU系列产品对主流AI计算生态的兼容性设计，采用多芯粒架构，主要面向大模型训练、高通量推理及多智能体协作等应用场景。&lt;br/&gt;深算四号支持多层次的算力需求，拓展了显存容量与显存带宽，在指令集层面进行了专项增强，进一步提升了训推混合负载下的实际可用算力效率。&lt;br/&gt;截至本公告披露日，深算四号已完成内部功能测试与性能摸底，测试结果符合设计预期。公司已开始向部分重点客户及生态合作伙伴提供工程样片，用于开展软硬件适配与场景验证工作。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/fxtrader/status/2130175131876213133"&gt;@fxtrader&lt;/a&gt;&lt;/p&gt;&lt;p&gt;周二财联社报道，接近海光信息人士透露，海光信息将于本月发布新一代国产高端GPU深算四号（DCU-4G）。该人士透露，基于该款GPU打造的新一代超节点，综合性能有望对标国际主流旗舰级超节点产品，具体产品规格及性能表现尚待正式发布。&lt;br/&gt;记者致电海光信息方面，接线人员表示，以公开报道为准。（每经）&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fxtrader/status/2132424008406835300</guid>
-      <pubDate>Mon, 14 Dec 2026 10:34:36 +0000</pubDate>
     </item>
   </channel>
 </rss>
