@@ -6,7 +6,17 @@
     <description>Posts from x.com/reddit_lies</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 14:07:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 15:09:12 +0000</lastBuildDate>
+    <item>
+      <title>这个问题是 Reddit 的氪石。</title>
+      <link>https://x.com/reddit_lies/status/2135392216696652262</link>
+      <description>&lt;p&gt;这个问题是 Reddit 的氪石。&lt;/p&gt;&lt;p&gt;This question is a Redditors kryptonite .&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaJv58ZXkAADQih.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;这个问题是 Reddit 的氪石。&lt;/p&gt;&lt;p&gt;This question is a Redditors kryptonite .&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaJv58ZXkAADQih.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/reddit_lies/status/2135392216696652262</guid>
+      <pubDate>Tue, 22 Dec 2026 15:09:12 +0000</pubDate>
+    </item>
     <item>
       <title>请不要穿得邋遢，比尔。</title>
       <link>https://x.com/reddit_lies/status/2135376560865579316</link>
@@ -1008,16 +1018,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ5bMXBXQAApjcb.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/reddit_lies/status/2134243543203868805</guid>
       <pubDate>Sat, 19 Dec 2026 11:04:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>这充分说明了基督教音乐的需求量与娱乐业实际创造的量之间的关系。</title>
-      <link>https://x.com/reddit_lies/status/2134228236225695997</link>
-      <description>&lt;p&gt;这充分说明了基督教音乐的需求量与娱乐业实际创造的量之间的关系。&lt;/p&gt;&lt;p&gt;This speaks volumes about how much demand there is for Christian music vs how much the entertainment industry actually creates.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ5NRYUWcAEhx_r.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;这充分说明了基督教音乐的需求量与娱乐业实际创造的量之间的关系。&lt;/p&gt;&lt;p&gt;This speaks volumes about how much demand there is for Christian music vs how much the entertainment industry actually creates.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ5NRYUWcAEhx_r.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/reddit_lies/status/2134228236225695997</guid>
-      <pubDate>Sat, 19 Dec 2026 10:03:58 +0000</pubDate>
     </item>
   </channel>
 </rss>

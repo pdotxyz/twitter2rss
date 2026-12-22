@@ -6,7 +6,17 @@
     <description>Posts from x.com/lidangzzz</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 13:25:37 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 15:41:33 +0000</lastBuildDate>
+    <item>
+      <title>来，我们给这条消息72小时验证一下</title>
+      <link>https://x.com/lidangzzz/status/2135400357681361104</link>
+      <description>&lt;p&gt;来，我们给这条消息72小时验证一下&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/ua_kvm/status/2135367799736578422"&gt;@ua_kvm&lt;/a&gt;&lt;/p&gt;&lt;p&gt;陈良宇🕯️&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;来，我们给这条消息72小时验证一下&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/ua_kvm/status/2135367799736578422"&gt;@ua_kvm&lt;/a&gt;&lt;/p&gt;&lt;p&gt;陈良宇🕯️&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2135400357681361104</guid>
+      <pubDate>Tue, 22 Dec 2026 15:41:33 +0000</pubDate>
+    </item>
     <item>
       <title>解答世间万物（不要用蓝牙耳机） https://x.com/i/spaces/1XyWqJpKZnLJzz</title>
       <link>https://x.com/lidangzzz/status/2135366148648824885</link>
@@ -898,16 +908,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZlwFLYWgAE8ut_.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/lidangzzz/status/2132861395955851601</guid>
       <pubDate>Tue, 15 Dec 2026 15:32:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>工业流水线在30年前就已经能100%高速准确灌装可乐了，而且所有瑕疵错误全自动挑出来，</title>
-      <link>https://x.com/lidangzzz/status/2132851477362229717</link>
-      <description>&lt;p&gt;工业流水线在30年前就已经能100%高速准确灌装可乐了，而且所有瑕疵错误全自动挑出来，全智能控制+统计+可视化，如果机械臂做不到这一点，那就隔绝了99%场景，只能找一些非常细分的场景，&lt;br/&gt;&lt;br/&gt;VLM Agent+机械臂手柄controller+摄像头+机械臂能解决的问题，必须是非常精细的非标化场景。&lt;br/&gt;&lt;br/&gt;我最开始预想的是手术机器人，全民切包皮，全民光子嫩肤，全民急救创伤缝合，还有高定蛋糕、玉石雕刻、打银镯子、切割钻石、镶嵌宝石等等，&lt;br/&gt;&lt;br/&gt;perplexity给我找了三十个场景，&lt;br/&gt;&lt;br/&gt;我个人感觉，如果这轮robot use机械臂能进军高定服装、高定婚礼、高级化妆，会是非常棒的场景，&lt;br/&gt;&lt;br/&gt;还有门诊社区医院的咽拭子采样，定制助听器，定制假牙，定制假腿假胳膊中间的人工步骤，&lt;br/&gt;&lt;br/&gt;还有大型非标准化工业品比如飞机、轮船、高铁的喷漆和检验，核电站的检修和操作之类的。&lt;br/&gt;&lt;br/&gt;还有一种我能想到的，就是远郊、森林、荒野的那些交通、物流、光伏、电力设备维护。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZlnWqFWAAAxuQI.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;工业流水线在30年前就已经能100%高速准确灌装可乐了，而且所有瑕疵错误全自动挑出来，全智能控制+统计+可视化，如果机械臂做不到这一点，那就隔绝了99%场景，只能找一些非常细分的场景，&lt;br/&gt;&lt;br/&gt;VLM Agent+机械臂手柄controller+摄像头+机械臂能解决的问题，必须是非常精细的非标化场景。&lt;br/&gt;&lt;br/&gt;我最开始预想的是手术机器人，全民切包皮，全民光子嫩肤，全民急救创伤缝合，还有高定蛋糕、玉石雕刻、打银镯子、切割钻石、镶嵌宝石等等，&lt;br/&gt;&lt;br/&gt;perplexity给我找了三十个场景，&lt;br/&gt;&lt;br/&gt;我个人感觉，如果这轮robot use机械臂能进军高定服装、高定婚礼、高级化妆，会是非常棒的场景，&lt;br/&gt;&lt;br/&gt;还有门诊社区医院的咽拭子采样，定制助听器，定制假牙，定制假腿假胳膊中间的人工步骤，&lt;br/&gt;&lt;br/&gt;还有大型非标准化工业品比如飞机、轮船、高铁的喷漆和检验，核电站的检修和操作之类的。&lt;br/&gt;&lt;br/&gt;还有一种我能想到的，就是远郊、森林、荒野的那些交通、物流、光伏、电力设备维护。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZlnWqFWAAAxuQI.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2132851477362229717</guid>
-      <pubDate>Tue, 15 Dec 2026 14:53:13 +0000</pubDate>
     </item>
   </channel>
 </rss>

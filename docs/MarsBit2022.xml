@@ -6,7 +6,15 @@
     <description>Posts from x.com/MarsBit2022</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 12:48:05 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 16:00:00 +0000</lastBuildDate>
+    <item>
+      <title>一位海归投资人的一线复盘：为什么中国 VC 只投共识不赌异类？ 文章深度剖析中国风险</title>
+      <link>https://x.com/MarsBit2022/status/2135404999941489114</link>
+      <description>&lt;p&gt;一位海归投资人的一线复盘：为什么中国 VC 只投共识不赌异类？&lt;br/&gt;&lt;br/&gt;文章深度剖析中国风险投资生态的系统性困境：内部激励失效导致初级投资人缺乏Carry动力，中层晋升受阻，决策权高度集中；机构普遍追逐头部共识项目而非非共识Alpha，依赖FA掮客制造信息不对称与估值泡沫；美元LP因地缘政治退潮，人民币LP附带严苛返投要求；并购与IPO退出通道收窄，监管干预加剧，回购条款将投资风险转嫁创始人。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261222104408947309.html?lang=zh-CN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;一位海归投资人的一线复盘：为什么中国 VC 只投共识不赌异类？&lt;br/&gt;&lt;br/&gt;文章深度剖析中国风险投资生态的系统性困境：内部激励失效导致初级投资人缺乏Carry动力，中层晋升受阻，决策权高度集中；机构普遍追逐头部共识项目而非非共识Alpha，依赖FA掮客制造信息不对称与估值泡沫；美元LP因地缘政治退潮，人民币LP附带严苛返投要求；并购与IPO退出通道收窄，监管干预加剧，回购条款将投资风险转嫁创始人。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261222104408947309.html?lang=zh-CN&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2135404999941489114</guid>
+      <pubDate>Tue, 22 Dec 2026 16:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>⚡Tom Lee：标普500指数明年5月有望升至8500点，正逢低买入AI相关资产 12 月 22 日，B</title>
       <link>https://x.com/MarsBit2022/status/2135356703881544046</link>
@@ -798,14 +806,6 @@
       <content:encoded>&lt;p&gt;不等比特币完成抗量子升级，Coinbase 决定先换掉钱包架构&lt;br/&gt;&lt;br/&gt;Coinbase为应对量子计算潜在威胁，提前启动钱包架构升级，将传统可重复使用钱包替换为一次性密钥架构，以减少公钥长期暴露风险；计划2027年1月完成全部托管BTC迁移，2月底覆盖85%托管资产，年底达近100%，升级属风险缓解措施，不依赖底层公链抗量子算法落地。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261210220007605291.html?lang=zh-CN&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/MarsBit2022/status/2131418733189201934</guid>
       <pubDate>Fri, 11 Dec 2026 16:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>⚡高盛：AI越强「卖铲人」越危险，看空软件与算力基建，看好头部模型公司 12 月 11 日</title>
-      <link>https://x.com/MarsBit2022/status/2131393757153255648</link>
-      <description>&lt;p&gt;⚡高盛：AI越强「卖铲人」越危险，看空软件与算力基建，看好头部模型公司&lt;br/&gt;&lt;br/&gt;12 月 11 日，高盛交易员 Rich Privorotsky 在最新报告中指出，本轮抛售的根源在于 AI 能力的指数级提升，市场正在重新定价成本承担者。高盛认为，企业软件与 AI 算力基建这两类「卖铲人」资产首当其冲。企业软件正遭受双重挤压：一方面，前沿 AI 实验室正从出售 Token 转向提供完整软件解决方案，直接威胁 SaaS 终端的价值；另一方面，网络攻击频发迫使 CIO 们将有限的 IT 预算转向安全刷新，导致传统软件续约面临巨大压力。同时 AI 算力基建的融资模式正承受重压，Nscale、Rowan 等数据中心项目接连暂停建设或终止合同，暴露出行业存在严重的「过度订购」问题，部分买家根本无力付款。 在宏观与交易策略上，高盛指出，真正的赢家可能是驱动支出的前沿 AI 实验室。由于智能持续指数级改进且对蒸馏限制有效，前沿模型与开源模型的差距可能再度拉大，定价权随之恢复。数据显示，LLM Token 支出加权价格指数已在 11 月底见底并反弹约 42%。面对美联储释放鹰派信号与债市定价降息的对立，高盛建议做多债券（利用久期对冲），维持均衡股票账簿，同时做空软件，对网络安全责任方与 AI 基建保持谨慎，偏好航空航天等长期成长主题及部分防御板块。高盛强调，非 AI 类周期股的最佳布局时机，将出现在加息预期彻底从概率分布中消失的时刻。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;⚡高盛：AI越强「卖铲人」越危险，看空软件与算力基建，看好头部模型公司&lt;br/&gt;&lt;br/&gt;12 月 11 日，高盛交易员 Rich Privorotsky 在最新报告中指出，本轮抛售的根源在于 AI 能力的指数级提升，市场正在重新定价成本承担者。高盛认为，企业软件与 AI 算力基建这两类「卖铲人」资产首当其冲。企业软件正遭受双重挤压：一方面，前沿 AI 实验室正从出售 Token 转向提供完整软件解决方案，直接威胁 SaaS 终端的价值；另一方面，网络攻击频发迫使 CIO 们将有限的 IT 预算转向安全刷新，导致传统软件续约面临巨大压力。同时 AI 算力基建的融资模式正承受重压，Nscale、Rowan 等数据中心项目接连暂停建设或终止合同，暴露出行业存在严重的「过度订购」问题，部分买家根本无力付款。 在宏观与交易策略上，高盛指出，真正的赢家可能是驱动支出的前沿 AI 实验室。由于智能持续指数级改进且对蒸馏限制有效，前沿模型与开源模型的差距可能再度拉大，定价权随之恢复。数据显示，LLM Token 支出加权价格指数已在 11 月底见底并反弹约 42%。面对美联储释放鹰派信号与债市定价降息的对立，高盛建议做多债券（利用久期对冲），维持均衡股票账簿，同时做空软件，对网络安全责任方与 AI 基建保持谨慎，偏好航空航天等长期成长主题及部分防御板块。高盛强调，非 AI 类周期股的最佳布局时机，将出现在加息预期彻底从概率分布中消失的时刻。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2131393757153255648</guid>
-      <pubDate>Fri, 11 Dec 2026 14:20:45 +0000</pubDate>
     </item>
   </channel>
 </rss>
