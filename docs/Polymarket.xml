@@ -6,7 +6,15 @@
     <description>Posts from x.com/Polymarket</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 09:17:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:14:00 +0000</lastBuildDate>
+    <item>
+      <title>刚刚：剑桥大学校长因不当行为指控而要求辞职。</title>
+      <link>https://x.com/Polymarket/status/2135317925137387923</link>
+      <description>&lt;p&gt;刚刚：剑桥大学校长因不当行为指控而要求辞职。&lt;/p&gt;&lt;p&gt;JUST IN: University of Cambridge chancellor asked to step down following allegations of misconduct.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;刚刚：剑桥大学校长因不当行为指控而要求辞职。&lt;/p&gt;&lt;p&gt;JUST IN: University of Cambridge chancellor asked to step down following allegations of misconduct.&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/Polymarket/status/2135317925137387923</guid>
+      <pubDate>Tue, 22 Dec 2026 10:14:00 +0000</pubDate>
+    </item>
     <item>
       <title>刚刚：玛丽娜·勒庞推翻了切断对乌克兰援助的承诺，并发誓如果当选法国总统，将继续提</title>
       <link>https://x.com/Polymarket/status/2135303580433482157</link>
@@ -850,14 +858,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaE11zMXgAArJjd.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/Polymarket/status/2135047247385796842</guid>
       <pubDate>Mon, 21 Dec 2026 16:18:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>上一篇：Costco 在收回近 4.9 亿美元的关税退款后，宣布计划大幅削减热门产品的价格。</title>
-      <link>https://x.com/Polymarket/status/2135040772634562605</link>
-      <description>&lt;p&gt;上一篇：Costco 在收回近 4.9 亿美元的关税退款后，宣布计划大幅削减热门产品的价格。&lt;/p&gt;&lt;p&gt;JUST IN: Costco announces plans to slash prices on popular products after recovering nearly $490 million in tariff refunds.&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;上一篇：Costco 在收回近 4.9 亿美元的关税退款后，宣布计划大幅削减热门产品的价格。&lt;/p&gt;&lt;p&gt;JUST IN: Costco announces plans to slash prices on popular products after recovering nearly $490 million in tariff refunds.&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/Polymarket/status/2135040772634562605</guid>
-      <pubDate>Mon, 21 Dec 2026 15:52:41 +0000</pubDate>
     </item>
   </channel>
 </rss>
