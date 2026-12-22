@@ -6,7 +6,27 @@
     <description>Posts from x.com/lidangzzz</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 20:35:11 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:55:22 +0000</lastBuildDate>
+    <item>
+      <title>🤣</title>
+      <link>https://x.com/lidangzzz/status/2135494428651331746</link>
+      <description>&lt;p&gt;🤣&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaLM3YhWcAA59h4.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;🤣&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaLM3YhWcAA59h4.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2135494428651331746</guid>
+      <pubDate>Tue, 22 Dec 2026 21:55:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>你跟零一万物的李开复的认知是完全一样的。 李开复在2022年就说过，中国的数据量吊打</title>
+      <link>https://x.com/lidangzzz/status/2135489573517946976</link>
+      <description>&lt;p&gt;你跟零一万物的李开复的认知是完全一样的。&lt;br/&gt;&lt;br/&gt;李开复在2022年就说过，中国的数据量吊打美国，中国随便一个移动联通的数据，是美国几辈子都训练不完的，中国的AI一定碾压美国，OpenAI最终只有死路一条。&lt;br/&gt;&lt;br/&gt;后来零一万物果然抢先跑出来了，领先智谱、月之暗面、deepseek、OpenAI等杂牌厂商整整一个身位。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/ShanghaoJin/status/2135209396481454486"&gt;@ShanghaoJin&lt;/a&gt;&lt;/p&gt;&lt;p&gt;其实我觉得相反&lt;br/&gt;&lt;br/&gt;没那么简单粗暴，更强、更大的模型做科研不能取代“知道要做什么的人”+AI&lt;br/&gt;&lt;br/&gt;中国在工程、制造业上有大量数据，脱离这些谈模型预训是纸上谈兵。更重要的是，中国AI adoption很高，企业个人接受度高&lt;br/&gt;&lt;br/&gt;数据和人才，两个飞轮，我觉得模型会助力中国而不是被拉开差距&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;你跟零一万物的李开复的认知是完全一样的。&lt;br/&gt;&lt;br/&gt;李开复在2022年就说过，中国的数据量吊打美国，中国随便一个移动联通的数据，是美国几辈子都训练不完的，中国的AI一定碾压美国，OpenAI最终只有死路一条。&lt;br/&gt;&lt;br/&gt;后来零一万物果然抢先跑出来了，领先智谱、月之暗面、deepseek、OpenAI等杂牌厂商整整一个身位。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/ShanghaoJin/status/2135209396481454486"&gt;@ShanghaoJin&lt;/a&gt;&lt;/p&gt;&lt;p&gt;其实我觉得相反&lt;br/&gt;&lt;br/&gt;没那么简单粗暴，更强、更大的模型做科研不能取代“知道要做什么的人”+AI&lt;br/&gt;&lt;br/&gt;中国在工程、制造业上有大量数据，脱离这些谈模型预训是纸上谈兵。更重要的是，中国AI adoption很高，企业个人接受度高&lt;br/&gt;&lt;br/&gt;数据和人才，两个飞轮，我觉得模型会助力中国而不是被拉开差距&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2135489573517946976</guid>
+      <pubDate>Tue, 22 Dec 2026 21:36:04 +0000</pubDate>
+    </item>
     <item>
       <title>名票传送门</title>
       <link>https://x.com/lidangzzz/status/2135474253764194498</link>
@@ -888,26 +908,6 @@
       <content:encoded>&lt;p&gt;能不能考虑做个标准化实体robot use benchmark，&lt;br/&gt;&lt;br/&gt;包括苹果pick and place 100次，26个字母游戏排序，PC内存CPU硬盘显卡在主板插拔，100件衣服裤子叠起来，计算器输入20个数字加法，一罐子维生素片一粒粒装进去，&lt;br/&gt;&lt;br/&gt;找50个任务，组成一个玩具大套装，2000刀一套，给全世界公司和大学推销？&lt;br/&gt;&lt;br/&gt;这样就像相机评测标准色卡一样，设计一套有工业化标准的实体benchmark，告诉他们“你们不要在simulation里面再打了，都买一套设备，现场把这些任务一个个完成，录成视频给我看”。&lt;br/&gt;&lt;br/&gt;教学版2000刀一套，商业版2万刀一套，买回家去直接拆开，里面是一包一包的玩具套装，直接让他们拿标准化的benchmark产品现场比划，&lt;br/&gt;&lt;br/&gt;然后做个leaderboard，要求约个时间，直接全程一道趟完成，按照所有tasks的成功数量计算分数，&lt;br/&gt;&lt;br/&gt;benchmark官方找个人一直全程监考，直接开视频会议，就跟考托福和GRE、SAT一样，雇个深职院的大学生在镜头前面，从头到尾一直盯着，最终考试成功，直接给你上传数据到leaderboard上面。&lt;br/&gt;&lt;br/&gt; @xdotli @wenhaocha1 @ktwu01&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/lidangzzz/status/2133049446367732178</guid>
       <pubDate>Wed, 16 Dec 2026 03:59:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>文科庞氏骗局传销最常见、最傻逼、最洗脑的话术： 理工科是硬技术，只会做题、考试、</title>
-      <link>https://x.com/lidangzzz/status/2133041282045907329</link>
-      <description>&lt;p&gt;文科庞氏骗局传销最常见、最傻逼、最洗脑的话术：&lt;br/&gt;&lt;br/&gt;理工科是硬技术，只会做题、考试、推公式、写代码、做仿真，&lt;br/&gt;&lt;br/&gt;文科生全是软技能，大学四年精通沟通、管理、思维、传播、媒体、增长、分析、认知——这些吊打理工科学生，理工科学生一辈子学不会，所以文科生进入社会后可以管着理工科。&lt;br/&gt;&lt;br/&gt;我可操他妈的。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZoU3hMXoAAVC6z.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;文科庞氏骗局传销最常见、最傻逼、最洗脑的话术：&lt;br/&gt;&lt;br/&gt;理工科是硬技术，只会做题、考试、推公式、写代码、做仿真，&lt;br/&gt;&lt;br/&gt;文科生全是软技能，大学四年精通沟通、管理、思维、传播、媒体、增长、分析、认知——这些吊打理工科学生，理工科学生一辈子学不会，所以文科生进入社会后可以管着理工科。&lt;br/&gt;&lt;br/&gt;我可操他妈的。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZoU3hMXoAAVC6z.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2133041282045907329</guid>
-      <pubDate>Wed, 16 Dec 2026 03:27:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>做不了，中国的食品安全是个管理成本问题， 因为基层农民和养殖户全部多少都有点农药</title>
-      <link>https://x.com/lidangzzz/status/2133037337114218888</link>
-      <description>&lt;p&gt;做不了，中国的食品安全是个管理成本问题，&lt;br/&gt;&lt;br/&gt;因为基层农民和养殖户全部多少都有点农药和安全问题，你要是往死里严抓，就是逼他们上绝路，一个村子农户就敢团结起来跟你玩命，这在基层治理上是惹天大的祸，&lt;br/&gt;&lt;br/&gt;所以只能抓大放小，大电商大连锁大餐饮给你定期检测，基层农业种植养殖和餐饮只要不惹出大事，基本放开不管。&lt;br/&gt;&lt;br/&gt;你想吃得便宜，就随便吃不用管，因为哪怕病死猪肉也不是毒药，碰上一次也不会当场癌变，&lt;br/&gt;&lt;br/&gt;你想吃得健康，就无脑吃山姆、costco、盒马、七鲜，完事。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/zhuguangyi4/status/2133033181620437020"&gt;@zhuguangyi4&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@lidangzzz 党哥，能不能专门做个视频，讲讲食品安全问题？最近哈尔滨病猪肉挺火的&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;做不了，中国的食品安全是个管理成本问题，&lt;br/&gt;&lt;br/&gt;因为基层农民和养殖户全部多少都有点农药和安全问题，你要是往死里严抓，就是逼他们上绝路，一个村子农户就敢团结起来跟你玩命，这在基层治理上是惹天大的祸，&lt;br/&gt;&lt;br/&gt;所以只能抓大放小，大电商大连锁大餐饮给你定期检测，基层农业种植养殖和餐饮只要不惹出大事，基本放开不管。&lt;br/&gt;&lt;br/&gt;你想吃得便宜，就随便吃不用管，因为哪怕病死猪肉也不是毒药，碰上一次也不会当场癌变，&lt;br/&gt;&lt;br/&gt;你想吃得健康，就无脑吃山姆、costco、盒马、七鲜，完事。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/zhuguangyi4/status/2133033181620437020"&gt;@zhuguangyi4&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@lidangzzz 党哥，能不能专门做个视频，讲讲食品安全问题？最近哈尔滨病猪肉挺火的&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2133037337114218888</guid>
-      <pubDate>Wed, 16 Dec 2026 03:11:45 +0000</pubDate>
     </item>
   </channel>
 </rss>
