@@ -6,7 +6,23 @@
     <description>Posts from x.com/lidangzzz</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 23 Dec 2026 03:12:27 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 04:47:55 +0000</lastBuildDate>
+    <item>
+      <title>姓吕的没一个好东西，你们说对不对？</title>
+      <link>https://x.com/lidangzzz/status/2135598252384715172</link>
+      <description>&lt;p&gt;姓吕的没一个好东西，你们说对不对？&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;姓吕的没一个好东西，你们说对不对？&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2135598252384715172</guid>
+      <pubDate>Wed, 23 Dec 2026 04:47:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>我最近一个月一直警告，就我个人的观察，PEVC已经对所谓具身智能、通用机器人、robot </title>
+      <link>https://x.com/lidangzzz/status/2135592371328831893</link>
+      <description>&lt;p&gt;我最近一个月一直警告，就我个人的观察，PEVC已经对所谓具身智能、通用机器人、robot use agent逐渐彻底失去耐心了。&lt;br/&gt;&lt;br/&gt;如果继续画超级、无敌、万能、通用的超级灵巧手和通用机器人的大饼，一级市场已经彻底不吃这一套了。&lt;br/&gt;&lt;br/&gt;如果不在一个细分小小领域垂直制造业领域以可重复高成功率可盈利设备落地，&lt;br/&gt;&lt;br/&gt;VC圈子马上就要彻彻底底失去全部耐心了。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;我最近一个月一直警告，就我个人的观察，PEVC已经对所谓具身智能、通用机器人、robot use agent逐渐彻底失去耐心了。&lt;br/&gt;&lt;br/&gt;如果继续画超级、无敌、万能、通用的超级灵巧手和通用机器人的大饼，一级市场已经彻底不吃这一套了。&lt;br/&gt;&lt;br/&gt;如果不在一个细分小小领域垂直制造业领域以可重复高成功率可盈利设备落地，&lt;br/&gt;&lt;br/&gt;VC圈子马上就要彻彻底底失去全部耐心了。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2135592371328831893</guid>
+      <pubDate>Wed, 23 Dec 2026 04:24:33 +0000</pubDate>
+    </item>
     <item>
       <title>难道你以为OpenAI、Anthropic、deepseek、智谱、moonshot、GLM、minimax、google gemi</title>
       <link>https://x.com/lidangzzz/status/2135574226019000454</link>
@@ -892,26 +908,6 @@
       <content:encoded>&lt;p&gt;各位北漂们，你们能不能别再去武清买房子落户了，多来市区尤其是和平区接盘房子？&lt;br/&gt;&lt;br/&gt;600年前明太宗朱棣建立天津城的时候，就亲口说过“宁交十个王八蛋，不交一个武清县”，时至今日天津人依然信奉这句话为圭臬。&lt;br/&gt;&lt;br/&gt;北漂们这么有钱，就应该来和平区接盘房子，买最好的学区，改善生活，别去跟武清人做朋友。&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/lidangzzz/status/2133220529360261126</guid>
       <pubDate>Wed, 16 Dec 2026 15:19:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>错了， 这种乱七八糟信号不经过modeling是没有任何物理和因果意义的，gemini这种strea</title>
-      <link>https://x.com/lidangzzz/status/2133194730049864170</link>
-      <description>&lt;p&gt;错了，&lt;br/&gt;&lt;br/&gt;这种乱七八糟信号不经过modeling是没有任何物理和因果意义的，gemini这种streaming塞进去Live API，解决这种问题，只能是garbage in garbage out是错误的，也压根不是可解释的路线，&lt;br/&gt;&lt;br/&gt;正确的方式是一层层抽象，一层层建模，一层层分析，这才是VLM Agent彻底击败VLA的正确路径。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/ikun10043/status/2133121943872393687"&gt;@ikun10043&lt;/a&gt;&lt;/p&gt;&lt;p&gt;因为学术界都是鸵鸟思维。&lt;br/&gt;一个冷知识：真正爆掉VLA具身智能的，不是昨天GPT的Skydive，反而是已经开放两星期的Gemini 4流式调用api。这是真正意义上能把各种力、力矩、传感器数据进行输入输出、完全实现机器人控制。&lt;br/&gt;可惜学术界因为沉没成本，还在当鸵鸟坚持VLA。直到Skydive出圈声量太大了，才认输。&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;错了，&lt;br/&gt;&lt;br/&gt;这种乱七八糟信号不经过modeling是没有任何物理和因果意义的，gemini这种streaming塞进去Live API，解决这种问题，只能是garbage in garbage out是错误的，也压根不是可解释的路线，&lt;br/&gt;&lt;br/&gt;正确的方式是一层层抽象，一层层建模，一层层分析，这才是VLM Agent彻底击败VLA的正确路径。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/ikun10043/status/2133121943872393687"&gt;@ikun10043&lt;/a&gt;&lt;/p&gt;&lt;p&gt;因为学术界都是鸵鸟思维。&lt;br/&gt;一个冷知识：真正爆掉VLA具身智能的，不是昨天GPT的Skydive，反而是已经开放两星期的Gemini 4流式调用api。这是真正意义上能把各种力、力矩、传感器数据进行输入输出、完全实现机器人控制。&lt;br/&gt;可惜学术界因为沉没成本，还在当鸵鸟坚持VLA。直到Skydive出圈声量太大了，才认输。&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2133194730049864170</guid>
-      <pubDate>Wed, 16 Dec 2026 13:37:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>坏了，已经有了</title>
-      <link>https://x.com/lidangzzz/status/2133092275118821668</link>
-      <description>&lt;p&gt;坏了，已经有了&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZpEHGlXwAAUDeo.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;坏了，已经有了&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZpEHGlXwAAUDeo.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2133092275118821668</guid>
-      <pubDate>Wed, 16 Dec 2026 06:50:03 +0000</pubDate>
     </item>
   </channel>
 </rss>

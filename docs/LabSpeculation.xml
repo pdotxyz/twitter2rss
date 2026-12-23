@@ -6,7 +6,33 @@
     <description>Posts from x.com/LabSpeculation</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 15:13:59 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 04:42:22 +0000</lastBuildDate>
+    <item>
+      <title>https://x.com/i/article/2135595445967794176</title>
+      <link>https://x.com/LabSpeculation/status/2135596854352261208</link>
+      <description>&lt;p&gt;https://x.com/i/article/2135595445967794176&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;https://x.com/i/article/2135595445967794176&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/LabSpeculation/status/2135596854352261208</guid>
+      <pubDate>Wed, 23 Dec 2026 04:42:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>我用Claude 最新模型Opus5.6，一行代码没写，就把几个典型的币圈大户直接放到了监控桌</title>
+      <link>https://x.com/LabSpeculation/status/2135593165969371602</link>
+      <description>&lt;p&gt;我用Claude 最新模型Opus5.6，一行代码没写，就把几个典型的币圈大户直接放到了监控桌面上。&lt;br/&gt;&lt;br/&gt;谁在做多谁在做空、赚了多少、离爆仓还有百分之几，抬手看一眼就知道。里面就有圈子里叫上币内幕巨鲸的那位，比如Robinhood官宣上线HYPE前37分钟，他的多单已经加到4000万美元，到现在这张单子有9000多万美元，一直没平。&lt;br/&gt;&lt;br/&gt;看这种人的交易比看其他信号好用多了。&lt;br/&gt;&lt;br/&gt;这6个大户是谁、盯他们要看哪三样、小组件怎么一步一步做出来，我全部告诉给各位。&lt;br/&gt;&lt;br/&gt;六段提示词都在下面，一段一段发给Claude，等它改好再发下一段，地址换成自己想盯的人就行，不会编程也没关系。但是再强的大户也不能闭着眼睛跟，这只是一种参考信号，只是比其他的信号强而已，不能作为投资建议。&lt;br/&gt;&lt;br/&gt;第一段｜盯6个大户：&lt;br/&gt;帮我做一个 iPhone 桌面小组件，盯 6 个 Hyperliquid 大户。每个人显示做多还是做空、仓位多大、浮盈浮亏、离强平还有百分之几，离强平最近的排第一。全部用中文。&lt;br/&gt;HYPE头号 0x082e843a431aef031264dc232693dd710aedca88&lt;br/&gt;BTC空头 0x218a65e21eddeece7a9df38c6bbdd89f692b7da2&lt;br/&gt;BTC抄底 0x5d2822d7cf7f3aeefa3b92826645b5838b75caca&lt;br/&gt;ETH新户 0xeeade075ad49c18774e0aee2443633389226ec4d&lt;br/&gt;BTC反手 0xf17ee7727b73d356efcca6156f96e0be27de1332&lt;br/&gt;麻吉 0x020ca66c30bec2c4fe3861a94e4db4a498a35872&lt;br/&gt;&lt;br/&gt;第二段｜改成苹果「股市」的样子：&lt;br/&gt;样子换一下，照苹果自带的「股市」小组件来，用白色背景。一人一行，细线隔开：左边是名字，下面小字写多空和仓位；中间一条近 7 天的盈亏曲线，现在赚的是绿色，亏的是红色；右边是离强平的百分比，下面小字写浮盈浮亏。字细一点、小一点，别塞太满。&lt;br/&gt;预览里全是空仓，看不出样子，先放几个示例的数。手机上只显示真的，读不到就写读不到。&lt;br/&gt;&lt;br/&gt;第三段｜记住谁加仓谁减仓：&lt;br/&gt;再加两样。标题旁边写几点几分读到的，再数一下最近 24 小时自己更新了几次、最长隔了多久。还有，记住每次读到的仓位，谁加仓、减仓、清仓、反手了，就在名字旁边写出来，保留 24 小时。&lt;br/&gt;&lt;br/&gt;第四段｜补钱和抽钱也写出来：&lt;br/&gt;谁往账户里补钱、抽钱，也写在名字旁边，带上金额，一样保留 24 小时。&lt;br/&gt;&lt;br/&gt;第五段｜别漏掉转账：&lt;br/&gt;send 和 spotTransfer 这两种转账都要算，钱从这个地址出去是转出，进来是转入，自己转给自己的不算。&lt;br/&gt;&lt;br/&gt;第六段｜大号放上去是空的，就发这段：&lt;br/&gt;我把它放到手机桌面上了，中号能显示，大号和超大号显示不出来。应该是一次画六条盈亏曲线太重，手机给小组件的内存不够。把每行的曲线换成轻一点的画法，别用 Chart，直接用 Path 画一条线，样子跟现在一样：赚的绿色，亏的红色，跨过零的时候那条虚线也留着。别的都别动。&lt;br/&gt;&lt;br/&gt;小组件还是测试版，要Claude付费套餐，iPhone要iOS 26.4以上。&lt;br/&gt;&lt;br/&gt;多久更新一次由iPhone决定，一般15到60分钟，不会响也不会推送，不要拿它当爆仓提醒。&lt;br/&gt;&lt;br/&gt;本频道和Anthropic、Hyperliquid没有关系，Hyperliquid在香港证监会和新加坡金管局的警示名单上，这里只看公开的仓位，不是叫各位去开户和开单⚠😂&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;我用Claude 最新模型Opus5.6，一行代码没写，就把几个典型的币圈大户直接放到了监控桌面上。&lt;br/&gt;&lt;br/&gt;谁在做多谁在做空、赚了多少、离爆仓还有百分之几，抬手看一眼就知道。里面就有圈子里叫上币内幕巨鲸的那位，比如Robinhood官宣上线HYPE前37分钟，他的多单已经加到4000万美元，到现在这张单子有9000多万美元，一直没平。&lt;br/&gt;&lt;br/&gt;看这种人的交易比看其他信号好用多了。&lt;br/&gt;&lt;br/&gt;这6个大户是谁、盯他们要看哪三样、小组件怎么一步一步做出来，我全部告诉给各位。&lt;br/&gt;&lt;br/&gt;六段提示词都在下面，一段一段发给Claude，等它改好再发下一段，地址换成自己想盯的人就行，不会编程也没关系。但是再强的大户也不能闭着眼睛跟，这只是一种参考信号，只是比其他的信号强而已，不能作为投资建议。&lt;br/&gt;&lt;br/&gt;第一段｜盯6个大户：&lt;br/&gt;帮我做一个 iPhone 桌面小组件，盯 6 个 Hyperliquid 大户。每个人显示做多还是做空、仓位多大、浮盈浮亏、离强平还有百分之几，离强平最近的排第一。全部用中文。&lt;br/&gt;HYPE头号 0x082e843a431aef031264dc232693dd710aedca88&lt;br/&gt;BTC空头 0x218a65e21eddeece7a9df38c6bbdd89f692b7da2&lt;br/&gt;BTC抄底 0x5d2822d7cf7f3aeefa3b92826645b5838b75caca&lt;br/&gt;ETH新户 0xeeade075ad49c18774e0aee2443633389226ec4d&lt;br/&gt;BTC反手 0xf17ee7727b73d356efcca6156f96e0be27de1332&lt;br/&gt;麻吉 0x020ca66c30bec2c4fe3861a94e4db4a498a35872&lt;br/&gt;&lt;br/&gt;第二段｜改成苹果「股市」的样子：&lt;br/&gt;样子换一下，照苹果自带的「股市」小组件来，用白色背景。一人一行，细线隔开：左边是名字，下面小字写多空和仓位；中间一条近 7 天的盈亏曲线，现在赚的是绿色，亏的是红色；右边是离强平的百分比，下面小字写浮盈浮亏。字细一点、小一点，别塞太满。&lt;br/&gt;预览里全是空仓，看不出样子，先放几个示例的数。手机上只显示真的，读不到就写读不到。&lt;br/&gt;&lt;br/&gt;第三段｜记住谁加仓谁减仓：&lt;br/&gt;再加两样。标题旁边写几点几分读到的，再数一下最近 24 小时自己更新了几次、最长隔了多久。还有，记住每次读到的仓位，谁加仓、减仓、清仓、反手了，就在名字旁边写出来，保留 24 小时。&lt;br/&gt;&lt;br/&gt;第四段｜补钱和抽钱也写出来：&lt;br/&gt;谁往账户里补钱、抽钱，也写在名字旁边，带上金额，一样保留 24 小时。&lt;br/&gt;&lt;br/&gt;第五段｜别漏掉转账：&lt;br/&gt;send 和 spotTransfer 这两种转账都要算，钱从这个地址出去是转出，进来是转入，自己转给自己的不算。&lt;br/&gt;&lt;br/&gt;第六段｜大号放上去是空的，就发这段：&lt;br/&gt;我把它放到手机桌面上了，中号能显示，大号和超大号显示不出来。应该是一次画六条盈亏曲线太重，手机给小组件的内存不够。把每行的曲线换成轻一点的画法，别用 Chart，直接用 Path 画一条线，样子跟现在一样：赚的绿色，亏的红色，跨过零的时候那条虚线也留着。别的都别动。&lt;br/&gt;&lt;br/&gt;小组件还是测试版，要Claude付费套餐，iPhone要iOS 26.4以上。&lt;br/&gt;&lt;br/&gt;多久更新一次由iPhone决定，一般15到60分钟，不会响也不会推送，不要拿它当爆仓提醒。&lt;br/&gt;&lt;br/&gt;本频道和Anthropic、Hyperliquid没有关系，Hyperliquid在香港证监会和新加坡金管局的警示名单上，这里只看公开的仓位，不是叫各位去开户和开单⚠😂&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/LabSpeculation/status/2135593165969371602</guid>
+      <pubDate>Wed, 23 Dec 2026 04:27:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>速看恐删。 用Claude最新模型Opus5.6，做个能内幕交易的监控工具吧，这是一个可以监控</title>
+      <link>https://x.com/LabSpeculation/status/2135592204953591993</link>
+      <description>&lt;p&gt;速看恐删。&lt;br/&gt;&lt;br/&gt;用Claude最新模型Opus5.6，做个能内幕交易的监控工具吧，这是一个可以监控全网币圈巨鲸的详细工具教程。&lt;br/&gt;&lt;br/&gt;应该是能拿去卖钱的东西😘🤑&lt;br/&gt;&lt;br/&gt;提示词我放下面了。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2135581815884976128/img/odzfv_MoWGuEreW9.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;速看恐删。&lt;br/&gt;&lt;br/&gt;用Claude最新模型Opus5.6，做个能内幕交易的监控工具吧，这是一个可以监控全网币圈巨鲸的详细工具教程。&lt;br/&gt;&lt;br/&gt;应该是能拿去卖钱的东西😘🤑&lt;br/&gt;&lt;br/&gt;提示词我放下面了。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2135581815884976128/img/odzfv_MoWGuEreW9.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/LabSpeculation/status/2135592204953591993</guid>
+      <pubDate>Wed, 23 Dec 2026 04:23:53 +0000</pubDate>
+    </item>
     <item>
       <title>拔刀吧。 帮我照顾好我七舅姥爷。</title>
       <link>https://x.com/LabSpeculation/status/2135393421233885357</link>
