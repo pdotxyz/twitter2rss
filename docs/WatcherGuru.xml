@@ -6,7 +6,15 @@
     <description>Posts from x.com/WatcherGuru</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 23 Dec 2026 04:48:18 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 10:55:35 +0000</lastBuildDate>
+    <item>
+      <title>据《纽约时报》报道，埃隆·马斯克 (Elon Musk) 的 SpaceX $SPCX 将占英伟达 2027 年预</title>
+      <link>https://x.com/WatcherGuru/status/2135690779767210350</link>
+      <description>&lt;p&gt;据《纽约时报》报道，埃隆·马斯克 (Elon Musk) 的 SpaceX $SPCX 将占英伟达 2027 年预计销售额 7000 亿美元的 35%。&lt;/p&gt;&lt;p&gt;JUST IN: Elon Musk&amp;#x27;s SpaceX $SPCX to account for 35% of Nvidia&amp;#x27;s $700 billion in projected 2027 sales, NYT reports.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;据《纽约时报》报道，埃隆·马斯克 (Elon Musk) 的 SpaceX $SPCX 将占英伟达 2027 年预计销售额 7000 亿美元的 35%。&lt;/p&gt;&lt;p&gt;JUST IN: Elon Musk&amp;#x27;s SpaceX $SPCX to account for 35% of Nvidia&amp;#x27;s $700 billion in projected 2027 sales, NYT reports.&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/WatcherGuru/status/2135690779767210350</guid>
+      <pubDate>Wed, 23 Dec 2026 10:55:35 +0000</pubDate>
+    </item>
     <item>
       <title>https://watcherguru.com/alert/rnz61mM</title>
       <link>https://x.com/WatcherGuru/status/2135598347453169843</link>
@@ -908,14 +916,6 @@
       <content:encoded>&lt;p&gt;刚刚：🇯🇵日本加息 25 个基点至 1.50%，创 31 年来最高水平。&lt;/p&gt;&lt;p&gt;JUST IN: 🇯🇵 Japan hikes interest rates by 25bps to 1.50%, highest level in 31 years.&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/WatcherGuru/status/2133759460539609361</guid>
       <pubDate>Fri, 18 Dec 2026 03:01:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>最新消息：今年加密货币盗窃案超过 90 亿美元，创下历史新高。</title>
-      <link>https://x.com/WatcherGuru/status/2133750145447792781</link>
-      <description>&lt;p&gt;最新消息：今年加密货币盗窃案超过 90 亿美元，创下历史新高。&lt;/p&gt;&lt;p&gt;JUST IN: Crypto thefts surpass $9,000,000,000 this year, a new all-time high.&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;最新消息：今年加密货币盗窃案超过 90 亿美元，创下历史新高。&lt;/p&gt;&lt;p&gt;JUST IN: Crypto thefts surpass $9,000,000,000 this year, a new all-time high.&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/WatcherGuru/status/2133750145447792781</guid>
-      <pubDate>Fri, 18 Dec 2026 02:24:12 +0000</pubDate>
     </item>
   </channel>
 </rss>
