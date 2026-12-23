@@ -6,7 +6,27 @@
     <description>Posts from x.com/fingraph66</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 23 Dec 2026 07:00:02 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:00:03 +0000</lastBuildDate>
+    <item>
+      <title>Media post</title>
+      <link>https://x.com/fingraph66/status/2135646605051367451</link>
+      <description>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaJaLSwacAABReR.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaJaLSwacAABReR.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fingraph66/status/2135646605051367451</guid>
+      <pubDate>Wed, 23 Dec 2026 08:00:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>2026年，印度并购交易总额达约680亿美元，同比增长27%，创下仅次于2022年（近1000亿美</title>
+      <link>https://x.com/fingraph66/status/2135638537425076546</link>
+      <description>&lt;p&gt;2026年，印度并购交易总额达约680亿美元，同比增长27%，创下仅次于2022年（近1000亿美元）的历史第二高纪录。印度年内大型跨境交易频现，包括太阳药业以120亿美元收购美国女性健康公司Organon，以及阿达尼港口斥资29亿美元收购欧洲液体仓储运营商Evos。花旗预计2027年印度并购及股权资本市场交易量将再增25%。&lt;br/&gt;来源：Bloomberg&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaJY3y9b0AAlcft.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;2026年，印度并购交易总额达约680亿美元，同比增长27%，创下仅次于2022年（近1000亿美元）的历史第二高纪录。印度年内大型跨境交易频现，包括太阳药业以120亿美元收购美国女性健康公司Organon，以及阿达尼港口斥资29亿美元收购欧洲液体仓储运营商Evos。花旗预计2027年印度并购及股权资本市场交易量将再增25%。&lt;br/&gt;来源：Bloomberg&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaJY3y9b0AAlcft.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fingraph66/status/2135638537425076546</guid>
+      <pubDate>Wed, 23 Dec 2026 07:28:00 +0000</pubDate>
+    </item>
     <item>
       <title>Media post</title>
       <link>https://x.com/fingraph66/status/2135631501383414192</link>
@@ -986,26 +1006,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ4y2goboAASyc-.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fingraph66/status/2134380246300336266</guid>
       <pubDate>Sat, 19 Dec 2026 20:08:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Media post</title>
-      <link>https://x.com/fingraph66/status/2134365146688663562</link>
-      <description>&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ4yz72bkAA8Fk7.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ4yz72bkAA8Fk7.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fingraph66/status/2134365146688663562</guid>
-      <pubDate>Sat, 19 Dec 2026 19:08:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Media post</title>
-      <link>https://x.com/fingraph66/status/2134350047454351418</link>
-      <description>&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ4ywFwa0AA7AZy.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ4ywFwa0AA7AZy.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fingraph66/status/2134350047454351418</guid>
-      <pubDate>Sat, 19 Dec 2026 18:08:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

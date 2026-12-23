@@ -6,7 +6,47 @@
     <description>Posts from x.com/_reachsumit</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 23 Dec 2026 02:13:20 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 07:19:28 +0000</lastBuildDate>
+    <item>
+      <title>Supernova：将矢量搜索评估扩展到 100 亿个矢量 引入了用于分布式嵌入生成和可扩展精</title>
+      <link>https://x.com/_reachsumit/status/2135636391002616073</link>
+      <description>&lt;p&gt;Supernova：将矢量搜索评估扩展到 100 亿个矢量&lt;br/&gt;&lt;br/&gt;引入了用于分布式嵌入生成和可扩展精确搜索的开源工具包。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.37646&lt;br/&gt;👨🏽‍💻 https://github.com/qdrant-labs/supernova&lt;br/&gt;🤗 https://huggingface.co/datasets/Qdrant/FineWeb-10B&lt;/p&gt;&lt;p&gt;Supernova: Scaling Vector Search Evaluation to 10 Billion Vectors&lt;br/&gt;&lt;br/&gt;Introduces an open-source toolkit for distributed embedding generation and scalable exact search.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.37646&lt;br/&gt;👨🏽‍💻 https://github.com/qdrant-labs/supernova&lt;br/&gt;🤗 https://huggingface.co/datasets/Qdrant/FineWeb-10B&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Supernova：将矢量搜索评估扩展到 100 亿个矢量&lt;br/&gt;&lt;br/&gt;引入了用于分布式嵌入生成和可扩展精确搜索的开源工具包。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.37646&lt;br/&gt;👨🏽‍💻 https://github.com/qdrant-labs/supernova&lt;br/&gt;🤗 https://huggingface.co/datasets/Qdrant/FineWeb-10B&lt;/p&gt;&lt;p&gt;Supernova: Scaling Vector Search Evaluation to 10 Billion Vectors&lt;br/&gt;&lt;br/&gt;Introduces an open-source toolkit for distributed embedding generation and scalable exact search.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.37646&lt;br/&gt;👨🏽‍💻 https://github.com/qdrant-labs/supernova&lt;br/&gt;🤗 https://huggingface.co/datasets/Qdrant/FineWeb-10B&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2135636391002616073</guid>
+      <pubDate>Wed, 23 Dec 2026 07:19:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>我们已经完成了多跳 RAG 了吗？对五个 QA 基准的证据阶梯审核 微软通过仅改变读者固定</title>
+      <link>https://x.com/_reachsumit/status/2135636306164371792</link>
+      <description>&lt;p&gt;我们已经完成了多跳 RAG 了吗？对五个 QA 基准的证据阶梯审核&lt;br/&gt;&lt;br/&gt;微软通过仅改变读者固定的证据来审核五个质量保证基准，发现大多数问题不再衡量检索质量。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.35738&lt;/p&gt;&lt;p&gt;Are We Done with Multi-Hop RAG? An Evidence-Ladder Audit of Five QA Benchmarks&lt;br/&gt;&lt;br/&gt;Microsoft audits five QA benchmarks by varying only evidence with the reader fixed, finding most questions no longer measure retrieval quality.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.35738&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;我们已经完成了多跳 RAG 了吗？对五个 QA 基准的证据阶梯审核&lt;br/&gt;&lt;br/&gt;微软通过仅改变读者固定的证据来审核五个质量保证基准，发现大多数问题不再衡量检索质量。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.35738&lt;/p&gt;&lt;p&gt;Are We Done with Multi-Hop RAG? An Evidence-Ladder Audit of Five QA Benchmarks&lt;br/&gt;&lt;br/&gt;Microsoft audits five QA benchmarks by varying only evidence with the reader fixed, finding most questions no longer measure retrieval quality.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.35738&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2135636306164371792</guid>
+      <pubDate>Wed, 23 Dec 2026 07:19:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>大型决策模型和 JEV 作为推荐系统：诊断视角 将三个大型决策模型诊断为跨顺序任务、会</title>
+      <link>https://x.com/_reachsumit/status/2135636209267556726</link>
+      <description>&lt;p&gt;大型决策模型和 JEV 作为推荐系统：诊断视角&lt;br/&gt;&lt;br/&gt;将三个大型决策模型诊断为跨顺序任务、会话任务和生成任务的零样本推荐器，显示它们在哪些方面有帮助，在哪些方面失败。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.36042&lt;/p&gt;&lt;p&gt;Large Decision Model and JEV as Recommender System: A Diagnostic Perspective&lt;br/&gt;&lt;br/&gt;Diagnoses three large decision models as zero-shot recommenders across sequential, conversational, and generative tasks, showing where they help and where they fail.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.36042&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;大型决策模型和 JEV 作为推荐系统：诊断视角&lt;br/&gt;&lt;br/&gt;将三个大型决策模型诊断为跨顺序任务、会话任务和生成任务的零样本推荐器，显示它们在哪些方面有帮助，在哪些方面失败。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.36042&lt;/p&gt;&lt;p&gt;Large Decision Model and JEV as Recommender System: A Diagnostic Perspective&lt;br/&gt;&lt;br/&gt;Diagnoses three large decision models as zero-shot recommenders across sequential, conversational, and generative tasks, showing where they help and where they fail.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.36042&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2135636209267556726</guid>
+      <pubDate>Wed, 23 Dec 2026 07:18:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>MAG：通过共享参数统一检索、重新排序和搜索规划 引入单一 4B 模型，用于处理检索、过</title>
+      <link>https://x.com/_reachsumit/status/2135636076928934187</link>
+      <description>&lt;p&gt;MAG：通过共享参数统一检索、重新排序和搜索规划&lt;br/&gt;&lt;br/&gt;引入单一 4B 模型，用于处理检索、过滤、重新排名和共享权重规划。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.37124&lt;br/&gt;👨🏽‍💻 https://github.com/deeplethe/mag&lt;br/&gt;🤗 https://huggingface.co/DeepLethe/MAG-4B&lt;/p&gt;&lt;p&gt;MAG: Unifying Retrieval, Reranking, and Search Planning through Shared Parameters&lt;br/&gt;&lt;br/&gt;Introduces a single 4B model that handles retrieval, filtering, reranking, and planning with shared weights.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.37124&lt;br/&gt;👨🏽‍💻 https://github.com/deeplethe/mag&lt;br/&gt;🤗 https://huggingface.co/DeepLethe/MAG-4B&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;MAG：通过共享参数统一检索、重新排序和搜索规划&lt;br/&gt;&lt;br/&gt;引入单一 4B 模型，用于处理检索、过滤、重新排名和共享权重规划。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.37124&lt;br/&gt;👨🏽‍💻 https://github.com/deeplethe/mag&lt;br/&gt;🤗 https://huggingface.co/DeepLethe/MAG-4B&lt;/p&gt;&lt;p&gt;MAG: Unifying Retrieval, Reranking, and Search Planning through Shared Parameters&lt;br/&gt;&lt;br/&gt;Introduces a single 4B model that handles retrieval, filtering, reranking, and planning with shared weights.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.37124&lt;br/&gt;👨🏽‍💻 https://github.com/deeplethe/mag&lt;br/&gt;🤗 https://huggingface.co/DeepLethe/MAG-4B&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2135636076928934187</guid>
+      <pubDate>Wed, 23 Dec 2026 07:18:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>用于生成推荐的规模感知标识符 Amazon 引入了用于生成推荐的尺度感知语义标识符，该标</title>
+      <link>https://x.com/_reachsumit/status/2135635983974707434</link>
+      <description>&lt;p&gt;用于生成推荐的规模感知标识符&lt;br/&gt;&lt;br/&gt;Amazon 引入了用于生成推荐的尺度感知语义标识符，该标识符记录码字方向和投影幅度，以减少冗余残差分解。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.36146&lt;/p&gt;&lt;p&gt;Scale-aware Identifiers for Generative Recommendation&lt;br/&gt;&lt;br/&gt;Amazon introduces scale-aware semantic identifiers for generative recommendation that record both codeword direction and projection magnitude to reduce redundant residual decomposition.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.36146&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;用于生成推荐的规模感知标识符&lt;br/&gt;&lt;br/&gt;Amazon 引入了用于生成推荐的尺度感知语义标识符，该标识符记录码字方向和投影幅度，以减少冗余残差分解。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.36146&lt;/p&gt;&lt;p&gt;Scale-aware Identifiers for Generative Recommendation&lt;br/&gt;&lt;br/&gt;Amazon introduces scale-aware semantic identifiers for generative recommendation that record both codeword direction and projection magnitude to reduce redundant residual decomposition.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.36146&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2135635983974707434</guid>
+      <pubDate>Wed, 23 Dec 2026 07:17:51 +0000</pubDate>
+    </item>
     <item>
       <title>为什么缩小模态差距会损害跨模态检索 表明缩小文本和图像嵌入之间的模态差距放大了跨</title>
       <link>https://x.com/_reachsumit/status/2135559350311895115</link>
@@ -774,22 +814,6 @@
       <content:encoded>&lt;p&gt;Loop2Vec：深度循环法学硕士作为推理检索器&lt;br/&gt;&lt;br/&gt;通过使用循环传递作为推理步骤，将循环 LLM 转换为密集检索器。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.07682&lt;/p&gt;&lt;p&gt;Loop2Vec: Depth-Recurrent LLMs as Reasoning Retrievers&lt;br/&gt;&lt;br/&gt;Converts looped LLMs into dense retrievers by using the loop passes as the reasoning step.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.07682&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/_reachsumit/status/2129847969063301144</guid>
       <pubDate>Mon, 07 Dec 2026 07:58:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>重新排序错过了桥：通过接地桥重新排序诊断多跳 RAG 故障 发现重排序器会丢弃多跳证据</title>
-      <link>https://x.com/_reachsumit/status/2129847798095098266</link>
-      <description>&lt;p&gt;重新排序错过了桥：通过接地桥重新排序诊断多跳 RAG 故障&lt;br/&gt;&lt;br/&gt;发现重排序器会丢弃多跳证据，因为查询中缺少桥接实体，并提出了免训练修复方案。&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.06892&lt;br/&gt;👨🏽‍💻https://github.com/jeewooyoon-raondata/GBR-AAAI27&lt;/p&gt;&lt;p&gt;Reranking Misses the Bridge: Diagnosing Multi-Hop RAG Failures with Grounded-Bridge Reranking&lt;br/&gt;&lt;br/&gt;Finds that rerankers drop multi-hop evidence because the bridge entity is missing from the query, and proposes a training-free fix.&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.06892&lt;br/&gt;👨🏽‍💻https://github.com/jeewooyoon-raondata/GBR-AAAI27&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;重新排序错过了桥：通过接地桥重新排序诊断多跳 RAG 故障&lt;br/&gt;&lt;br/&gt;发现重排序器会丢弃多跳证据，因为查询中缺少桥接实体，并提出了免训练修复方案。&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.06892&lt;br/&gt;👨🏽‍💻https://github.com/jeewooyoon-raondata/GBR-AAAI27&lt;/p&gt;&lt;p&gt;Reranking Misses the Bridge: Diagnosing Multi-Hop RAG Failures with Grounded-Bridge Reranking&lt;br/&gt;&lt;br/&gt;Finds that rerankers drop multi-hop evidence because the bridge entity is missing from the query, and proposes a training-free fix.&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.06892&lt;br/&gt;👨🏽‍💻https://github.com/jeewooyoon-raondata/GBR-AAAI27&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2129847798095098266</guid>
-      <pubDate>Mon, 07 Dec 2026 07:57:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>ChunkingVDR：使用结构化页面块桥接页面级和标记级视觉文档检索 嵌入多尺度页面块（每</title>
-      <link>https://x.com/_reachsumit/status/2129847568943444329</link>
-      <description>&lt;p&gt;ChunkingVDR：使用结构化页面块桥接页面级和标记级视觉文档检索&lt;br/&gt;&lt;br/&gt;嵌入多尺度页面块（每个一个向量），以低得多的存储和延迟获得接近令牌级别的质量。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.07150&lt;br/&gt;👨🏽‍💻 https://github.com/zellee1998/ChunkingVDR&lt;/p&gt;&lt;p&gt;ChunkingVDR: Bridging Page-Level and Token-Level Visual Document Retrieval with Structured Page Chunks&lt;br/&gt;&lt;br/&gt;Embeds multi-scale page chunks (one vector each) to get near token-level quality at far lower storage and latency.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.07150&lt;br/&gt;👨🏽‍💻 https://github.com/zellee1998/ChunkingVDR&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;ChunkingVDR：使用结构化页面块桥接页面级和标记级视觉文档检索&lt;br/&gt;&lt;br/&gt;嵌入多尺度页面块（每个一个向量），以低得多的存储和延迟获得接近令牌级别的质量。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.07150&lt;br/&gt;👨🏽‍💻 https://github.com/zellee1998/ChunkingVDR&lt;/p&gt;&lt;p&gt;ChunkingVDR: Bridging Page-Level and Token-Level Visual Document Retrieval with Structured Page Chunks&lt;br/&gt;&lt;br/&gt;Embeds multi-scale page chunks (one vector each) to get near token-level quality at far lower storage and latency.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.07150&lt;br/&gt;👨🏽‍💻 https://github.com/zellee1998/ChunkingVDR&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2129847568943444329</guid>
-      <pubDate>Mon, 07 Dec 2026 07:56:45 +0000</pubDate>
     </item>
   </channel>
 </rss>
