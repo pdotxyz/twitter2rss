@@ -6,7 +6,15 @@
     <description>Posts from x.com/lidangzzz</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 23 Dec 2026 19:08:53 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:23:53 +0000</lastBuildDate>
+    <item>
+      <title>他妈的，刚看了个大傻逼鼓吹rattle写的某个json parser中间手写了一段avx 512，跑了一</title>
+      <link>https://x.com/lidangzzz/status/2135848893753524453</link>
+      <description>&lt;p&gt;他妈的，刚看了个大傻逼鼓吹rattle写的某个json parser中间手写了一段avx 512，跑了一段benchmark比纯rust快一大截，然后说rattle太牛逼了果然是AI才该用的语言。&lt;br/&gt;&lt;br/&gt;然后刷一下子就划过去了，没来得及给这个臭傻逼当场拉黑，气死我了。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;他妈的，刚看了个大傻逼鼓吹rattle写的某个json parser中间手写了一段avx 512，跑了一段benchmark比纯rust快一大截，然后说rattle太牛逼了果然是AI才该用的语言。&lt;br/&gt;&lt;br/&gt;然后刷一下子就划过去了，没来得及给这个臭傻逼当场拉黑，气死我了。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2135848893753524453</guid>
+      <pubDate>Wed, 23 Dec 2026 21:23:53 +0000</pubDate>
+    </item>
     <item>
       <title>我在2024年就在我的立党第一期视频里讲过这个问题， https://youtu.be/x0OpbrNsepw 全</title>
       <link>https://x.com/lidangzzz/status/2135814920033993026</link>
@@ -898,16 +906,6 @@
       <content:encoded>&lt;p&gt;今年是德云社成立30周年，下半年按照规矩应该有至少十几场几万超大体育馆的超级大型商演，就是那种郭德纲于谦岳云鹏高峰孟鹤堂全员到场、每场票价平均一千的那种。&lt;br/&gt;&lt;br/&gt;可惜因为封杀原因，一场都没开，全部取消了。&lt;br/&gt;&lt;br/&gt;德云社今年的营收应该会有一个巨大幅度的下滑，可能会猛猛下滑，甚至会下滑一大半。&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/lidangzzz/status/2133459455488524753</guid>
       <pubDate>Thu, 17 Dec 2026 07:09:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>RT @tangjinzhou: 联合 即梦 &amp; GPT &amp; Claude &amp; DeepSeek &amp; WorkBuddy 全新 Pireel 上线了 接入原厂即梦</title>
-      <link>https://x.com/tangjinzhou/status/2133415831812092070</link>
-      <description>&lt;p&gt;联合 即梦 &amp;amp; GPT &amp;amp; Claude &amp;amp; DeepSeek &amp;amp; WorkBuddy&lt;br/&gt;&lt;br/&gt;全新 Pireel 上线了&lt;br/&gt;&lt;br/&gt;接入原厂即梦，Seedance 每秒低至 0.15 人民币&lt;br/&gt;&lt;br/&gt;用原厂抖音、TikTok不限流.......   懂得都懂&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2133212648049422336/img/vUOEr_bIaWGVD6OO.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;联合 即梦 &amp;amp; GPT &amp;amp; Claude &amp;amp; DeepSeek &amp;amp; WorkBuddy&lt;br/&gt;&lt;br/&gt;全新 Pireel 上线了&lt;br/&gt;&lt;br/&gt;接入原厂即梦，Seedance 每秒低至 0.15 人民币&lt;br/&gt;&lt;br/&gt;用原厂抖音、TikTok不限流.......   懂得都懂&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2133212648049422336/img/vUOEr_bIaWGVD6OO.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/tangjinzhou/status/2133415831812092070</guid>
-      <pubDate>Thu, 17 Dec 2026 04:15:45 +0000</pubDate>
     </item>
   </channel>
 </rss>
