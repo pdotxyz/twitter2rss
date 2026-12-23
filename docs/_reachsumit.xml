@@ -6,7 +6,87 @@
     <description>Posts from x.com/_reachsumit</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 21 Dec 2026 12:05:20 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 02:13:20 +0000</lastBuildDate>
+    <item>
+      <title>为什么缩小模态差距会损害跨模态检索 表明缩小文本和图像嵌入之间的模态差距放大了跨</title>
+      <link>https://x.com/_reachsumit/status/2135559350311895115</link>
+      <description>&lt;p&gt;为什么缩小模态差距会损害跨模态检索&lt;br/&gt;&lt;br/&gt;表明缩小文本和图像嵌入之间的模态差距放大了跨模态检索的中心性，并引入了一种无需训练的方法，可以将查询引导到最佳角度。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.33336&lt;/p&gt;&lt;p&gt;Why Closing the Modality Gap Hurts Cross-Modal Retrieval&lt;br/&gt;&lt;br/&gt;Shows that closing the modality gap between text and image embeddings amplifies hubness in cross-modal retrieval, and introduces a training-free method that steers queries to the optimal angle.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.33336&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;为什么缩小模态差距会损害跨模态检索&lt;br/&gt;&lt;br/&gt;表明缩小文本和图像嵌入之间的模态差距放大了跨模态检索的中心性，并引入了一种无需训练的方法，可以将查询引导到最佳角度。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.33336&lt;/p&gt;&lt;p&gt;Why Closing the Modality Gap Hurts Cross-Modal Retrieval&lt;br/&gt;&lt;br/&gt;Shows that closing the modality gap between text and image embeddings amplifies hubness in cross-modal retrieval, and introduces a training-free method that steers queries to the optimal angle.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.33336&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2135559350311895115</guid>
+      <pubDate>Wed, 23 Dec 2026 02:13:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>Constella：降低冻结索引上的密集检索成本 @DylanCouzon 等人。 Qdrant 提出了蒸馏和</title>
+      <link>https://x.com/_reachsumit/status/2135559216932995274</link>
+      <description>&lt;p&gt;Constella：降低冻结索引上的密集检索成本&lt;br/&gt;&lt;br/&gt;@DylanCouzon 等人。 Qdrant 提出了蒸馏和查找表查询编码器，可以以较低的成本重用现有的密集索引。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.32363&lt;br/&gt;🤗 https://huggingface.co/Qdrant/constella-zero&lt;/p&gt;&lt;p&gt;Constella: Reducing the Cost of Dense Retrieval on a Frozen Index&lt;br/&gt;&lt;br/&gt;@DylanCouzon et al. at Qdrant propose distilled and lookup-table query encoders that reuse an existing dense index at lower cost.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.32363&lt;br/&gt;🤗 https://huggingface.co/Qdrant/constella-zero&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Constella：降低冻结索引上的密集检索成本&lt;br/&gt;&lt;br/&gt;@DylanCouzon 等人。 Qdrant 提出了蒸馏和查找表查询编码器，可以以较低的成本重用现有的密集索引。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.32363&lt;br/&gt;🤗 https://huggingface.co/Qdrant/constella-zero&lt;/p&gt;&lt;p&gt;Constella: Reducing the Cost of Dense Retrieval on a Frozen Index&lt;br/&gt;&lt;br/&gt;@DylanCouzon et al. at Qdrant propose distilled and lookup-table query encoders that reuse an existing dense index at lower cost.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.32363&lt;br/&gt;🤗 https://huggingface.co/Qdrant/constella-zero&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2135559216932995274</guid>
+      <pubDate>Wed, 23 Dec 2026 02:12:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>UniMixer-V2：推荐器中的协同缩放特征交互和序列建模 快手引入了一个统一的模块，可以</title>
+      <link>https://x.com/_reachsumit/status/2135559133877448774</link>
+      <description>&lt;p&gt;UniMixer-V2：推荐器中的协同缩放特征交互和序列建模&lt;br/&gt;&lt;br/&gt;快手引入了一个统一的模块，可以在排名中共同缩放特征交互和序列建模，并提供用户-项目解耦变体以实现高效服务。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.34300&lt;/p&gt;&lt;p&gt;UniMixer-V2: Co-Scaling Feature Interaction and Sequence Modeling in Recommenders&lt;br/&gt;&lt;br/&gt;Kuaishou introduces a unified module that co-scales feature interaction and sequence modeling in ranking, with a user-item decoupled variant for efficient serving.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.34300&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;UniMixer-V2：推荐器中的协同缩放特征交互和序列建模&lt;br/&gt;&lt;br/&gt;快手引入了一个统一的模块，可以在排名中共同缩放特征交互和序列建模，并提供用户-项目解耦变体以实现高效服务。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.34300&lt;/p&gt;&lt;p&gt;UniMixer-V2: Co-Scaling Feature Interaction and Sequence Modeling in Recommenders&lt;br/&gt;&lt;br/&gt;Kuaishou introduces a unified module that co-scales feature interaction and sequence modeling in ranking, with a user-item decoupled variant for efficient serving.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.34300&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2135559133877448774</guid>
+      <pubDate>Wed, 23 Dec 2026 02:12:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>PocketGraph：高效 RAG 的即时知识图 @senem_ashak 等人。提出了一种轻量级的 GraphRA</title>
+      <link>https://x.com/_reachsumit/status/2135559032027091227</link>
+      <description>&lt;p&gt;PocketGraph：高效 RAG 的即时知识图&lt;br/&gt;&lt;br/&gt;@senem_ashak 等人。提出了一种轻量级的 GraphRAG 方法，该方法以查询频率和图中心性为指导，按需构建紧凑的知识图。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.31845&lt;br/&gt;👨🏽‍💻 https://github.com/senemashak/pocketgraph&lt;/p&gt;&lt;p&gt;PocketGraph: Just-in-Time Knowledge Graphs for Efficient RAG&lt;br/&gt;&lt;br/&gt;@senem_ashak et al. propose a lightweight GraphRAG method that builds a compact knowledge graph on demand, guided by query frequency and graph centrality.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.31845&lt;br/&gt;👨🏽‍💻 https://github.com/senemashak/pocketgraph&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;PocketGraph：高效 RAG 的即时知识图&lt;br/&gt;&lt;br/&gt;@senem_ashak 等人。提出了一种轻量级的 GraphRAG 方法，该方法以查询频率和图中心性为指导，按需构建紧凑的知识图。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.31845&lt;br/&gt;👨🏽‍💻 https://github.com/senemashak/pocketgraph&lt;/p&gt;&lt;p&gt;PocketGraph: Just-in-Time Knowledge Graphs for Efficient RAG&lt;br/&gt;&lt;br/&gt;@senem_ashak et al. propose a lightweight GraphRAG method that builds a compact knowledge graph on demand, guided by query frequency and graph centrality.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.31845&lt;br/&gt;👨🏽‍💻 https://github.com/senemashak/pocketgraph&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2135559032027091227</guid>
+      <pubDate>Wed, 23 Dec 2026 02:12:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>LLM-原生音乐推荐偏好优化 Meta 提出了一项对极端奖励稀疏下 LLM 原生音乐推荐的三种</title>
+      <link>https://x.com/_reachsumit/status/2135558949198041095</link>
+      <description>&lt;p&gt;LLM-原生音乐推荐偏好优化&lt;br/&gt;&lt;br/&gt;Meta 提出了一项对极端奖励稀疏下 LLM 原生音乐推荐的三种训练后配方（DPO、GRPO 和 SDPO）的研究，发现只有 DPO 有帮助。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.34227&lt;/p&gt;&lt;p&gt;Preference Optimization for LLM-Native Music Recommendation&lt;br/&gt;&lt;br/&gt;Meta presents a study of three post-training recipes (DPO, GRPO, and SDPO) for LLM-native music recommendation under extreme reward sparsity, finding only DPO helps.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.34227&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;LLM-原生音乐推荐偏好优化&lt;br/&gt;&lt;br/&gt;Meta 提出了一项对极端奖励稀疏下 LLM 原生音乐推荐的三种训练后配方（DPO、GRPO 和 SDPO）的研究，发现只有 DPO 有帮助。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.34227&lt;/p&gt;&lt;p&gt;Preference Optimization for LLM-Native Music Recommendation&lt;br/&gt;&lt;br/&gt;Meta presents a study of three post-training recipes (DPO, GRPO, and SDPO) for LLM-native music recommendation under extreme reward sparsity, finding only DPO helps.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.34227&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2135558949198041095</guid>
+      <pubDate>Wed, 23 Dec 2026 02:11:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>通过重要性重采样负样本将顺序推荐扩展到大型目录 亚马逊引入了一种训练方法，可以对</title>
+      <link>https://x.com/_reachsumit/status/2135558755001758014</link>
+      <description>&lt;p&gt;通过重要性重采样负样本将顺序推荐扩展到大型目录&lt;br/&gt;&lt;br/&gt;亚马逊引入了一种训练方法，可以对大型候选池进行评分，然后对大型目录上的顺序推荐器进行重要性重新采样。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.31943&lt;/p&gt;&lt;p&gt;Scaling Sequential Recommendation to Large Catalogs via Importance-Resampled Negatives&lt;br/&gt;&lt;br/&gt;Amazon introduces a training method that scores a large candidate pool, then importance-resamples negatives for sequential recommenders on large catalogs.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.31943&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;通过重要性重采样负样本将顺序推荐扩展到大型目录&lt;br/&gt;&lt;br/&gt;亚马逊引入了一种训练方法，可以对大型候选池进行评分，然后对大型目录上的顺序推荐器进行重要性重新采样。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.31943&lt;/p&gt;&lt;p&gt;Scaling Sequential Recommendation to Large Catalogs via Importance-Resampled Negatives&lt;br/&gt;&lt;br/&gt;Amazon introduces a training method that scores a large candidate pool, then importance-resamples negatives for sequential recommenders on large catalogs.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.31943&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2135558755001758014</guid>
+      <pubDate>Wed, 23 Dec 2026 02:10:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>从会话到代币：用户长期参与生成推荐的路径信用分配 为生成推荐中的代币级决策提出路</title>
+      <link>https://x.com/_reachsumit/status/2135558657731612993</link>
+      <description>&lt;p&gt;从会话到代币：用户长期参与生成推荐的路径信用分配&lt;br/&gt;&lt;br/&gt;为生成推荐中的代币级决策提出路径信用分配。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.35210&lt;br/&gt;👨🏽‍💻 https://github.com/Applied-Machine-Learning-Lab/KDD2027-S2TPO&lt;/p&gt;&lt;p&gt;From Sessions to Tokens: Pathwise Credit Assignment for Long-Term User Engagement in Generative Recommendation&lt;br/&gt;&lt;br/&gt;Proposes pathwise credit assignment for token-level decisions in generative recommendation.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.35210&lt;br/&gt;👨🏽‍💻 https://github.com/Applied-Machine-Learning-Lab/KDD2027-S2TPO&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;从会话到代币：用户长期参与生成推荐的路径信用分配&lt;br/&gt;&lt;br/&gt;为生成推荐中的代币级决策提出路径信用分配。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.35210&lt;br/&gt;👨🏽‍💻 https://github.com/Applied-Machine-Learning-Lab/KDD2027-S2TPO&lt;/p&gt;&lt;p&gt;From Sessions to Tokens: Pathwise Credit Assignment for Long-Term User Engagement in Generative Recommendation&lt;br/&gt;&lt;br/&gt;Proposes pathwise credit assignment for token-level decisions in generative recommendation.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.35210&lt;br/&gt;👨🏽‍💻 https://github.com/Applied-Machine-Learning-Lab/KDD2027-S2TPO&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2135558657731612993</guid>
+      <pubDate>Wed, 23 Dec 2026 02:10:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>观看并非使用：通过 OV-Circuit 归因进行免培训 LLM 重新排名 @zoeeeyooo 等人。提出</title>
+      <link>https://x.com/_reachsumit/status/2135558565800939664</link>
+      <description>&lt;p&gt;观看并非使用：通过 OV-Circuit 归因进行免培训 LLM 重新排名&lt;br/&gt;&lt;br/&gt;@zoeeeyooo 等人。提出一个免训练的 LLM 重新排序器，通过 OV 电路对答案的贡献对段落进行评分。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.34997&lt;br/&gt;👨🏽‍💻 https://github.com/yixuantt/OVHead&lt;/p&gt;&lt;p&gt;Looking Is Not Using: Training-Free LLM Reranking via OV-Circuit Attribution&lt;br/&gt;&lt;br/&gt;@zoeeeyooo et al. propose a training-free LLM reranker that scores passages by OV-circuit contributions to the answer.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.34997&lt;br/&gt;👨🏽‍💻 https://github.com/yixuantt/OVHead&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;观看并非使用：通过 OV-Circuit 归因进行免培训 LLM 重新排名&lt;br/&gt;&lt;br/&gt;@zoeeeyooo 等人。提出一个免训练的 LLM 重新排序器，通过 OV 电路对答案的贡献对段落进行评分。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.34997&lt;br/&gt;👨🏽‍💻 https://github.com/yixuantt/OVHead&lt;/p&gt;&lt;p&gt;Looking Is Not Using: Training-Free LLM Reranking via OV-Circuit Attribution&lt;br/&gt;&lt;br/&gt;@zoeeeyooo et al. propose a training-free LLM reranker that scores passages by OV-circuit contributions to the answer.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.34997&lt;br/&gt;👨🏽‍💻 https://github.com/yixuantt/OVHead&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2135558565800939664</guid>
+      <pubDate>Wed, 23 Dec 2026 02:10:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>DG-HCA：用于生成推荐的双粒度分层信用分配 提出双粒度信用分配，使强化学习与推荐中</title>
+      <link>https://x.com/_reachsumit/status/2135558450394628148</link>
+      <description>&lt;p&gt;DG-HCA：用于生成推荐的双粒度分层信用分配&lt;br/&gt;&lt;br/&gt;提出双粒度信用分配，使强化学习与推荐中的结构化语义 ID 生成保持一致。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.34367&lt;br/&gt;👨🏽‍💻 https://github.com/happystander/DG-HCA--official&lt;/p&gt;&lt;p&gt;DG-HCA: Dual-Granularity Hierarchical Credit Assignment for Generative Recommendation&lt;br/&gt;&lt;br/&gt;Proposes dual-granularity credit assignment to align reinforcement learning with structured semantic ID generation in recommendation.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.34367&lt;br/&gt;👨🏽‍💻 https://github.com/happystander/DG-HCA--official&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;DG-HCA：用于生成推荐的双粒度分层信用分配&lt;br/&gt;&lt;br/&gt;提出双粒度信用分配，使强化学习与推荐中的结构化语义 ID 生成保持一致。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.34367&lt;br/&gt;👨🏽‍💻 https://github.com/happystander/DG-HCA--official&lt;/p&gt;&lt;p&gt;DG-HCA: Dual-Granularity Hierarchical Credit Assignment for Generative Recommendation&lt;br/&gt;&lt;br/&gt;Proposes dual-granularity credit assignment to align reinforcement learning with structured semantic ID generation in recommendation.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.34367&lt;br/&gt;👨🏽‍💻 https://github.com/happystander/DG-HCA--official&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2135558450394628148</guid>
+      <pubDate>Wed, 23 Dec 2026 02:09:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>JevRerank：类型化决策模型作为信息检索中的重新排序代理 介绍了信息检索中类型化决策</title>
+      <link>https://x.com/_reachsumit/status/2135558355552969108</link>
+      <description>&lt;p&gt;JevRerank：类型化决策模型作为信息检索中的重新排序代理&lt;br/&gt;&lt;br/&gt;介绍了信息检索中类型化决策模型的三种重新排序公式（逐点、成对和列表）。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.33328&lt;/p&gt;&lt;p&gt;JevRerank: Typed Decision Models as Reranking Agents in Information Retrieval&lt;br/&gt;&lt;br/&gt;Introduces three reranking formulations (pointwise, pairwise, and listwise) for typed decision models in information retrieval.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.33328&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;JevRerank：类型化决策模型作为信息检索中的重新排序代理&lt;br/&gt;&lt;br/&gt;介绍了信息检索中类型化决策模型的三种重新排序公式（逐点、成对和列表）。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.33328&lt;/p&gt;&lt;p&gt;JevRerank: Typed Decision Models as Reranking Agents in Information Retrieval&lt;br/&gt;&lt;br/&gt;Introduces three reranking formulations (pointwise, pairwise, and listwise) for typed decision models in information retrieval.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.33328&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2135558355552969108</guid>
+      <pubDate>Wed, 23 Dec 2026 02:09:23 +0000</pubDate>
+    </item>
     <item>
       <title>RT @thibault_formal: RACINE 简介：像 BM25 一样读取文本的检索编码器。小写、词干、无停用词、无标点符号</title>
       <link>https://x.com/thibault_formal/status/2134983557638414557</link>

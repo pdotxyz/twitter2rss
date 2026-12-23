@@ -6,7 +6,27 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 14:47:41 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 02:40:21 +0000</lastBuildDate>
+    <item>
+      <title>……</title>
+      <link>https://x.com/geekbb/status/2135566147311566956</link>
+      <description>&lt;p&gt;……&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaMOEyNb0AAeApZ.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;……&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaMOEyNb0AAeApZ.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2135566147311566956</guid>
+      <pubDate>Wed, 23 Dec 2026 02:40:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>Android 手机里装一个普通 App，不到一分钟直接点进 iPhone 主屏幕。 https://github.</title>
+      <link>https://x.com/geekbb/status/2135559328379863045</link>
+      <description>&lt;p&gt;Android 手机里装一个普通 App，不到一分钟直接点进 iPhone 主屏幕。&lt;br/&gt;&lt;br/&gt;https://github.com/tiann/idroid&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/weishu1024/status/2135380208152686748"&gt;@weishu1024&lt;/a&gt;&lt;/p&gt;&lt;p&gt;将任何 Android 手机变成 Apple TV！&lt;br/&gt;&lt;br/&gt;iDroid 现在支持带有 USB 外部显示输出的 tvOS。只需将您的 Android 手机插入显示器，在 iDroid 内启动 tvOS，您的手机就会立即变成 Siri Remote 触控板。&lt;br/&gt;&lt;br/&gt;无需越狱，无需额外硬件，只需 Android 上的纯原生 tvOS 27.3。&lt;/p&gt;&lt;p&gt;Turn any Android phone into an Apple TV!&lt;br/&gt;&lt;br/&gt;iDroid now supports tvOS with USB external display output. Just plug your Android phone into a monitor, boot tvOS inside iDroid, and your phone instantly becomes a Siri Remote trackpad.&lt;br/&gt;&lt;br/&gt;No jailbreak, no extra hardware, just pure native tvOS 27.3 on Android.&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2135379897065586689/img/WGIFH7ukc5W56YEw.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;Android 手机里装一个普通 App，不到一分钟直接点进 iPhone 主屏幕。&lt;br/&gt;&lt;br/&gt;https://github.com/tiann/idroid&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/weishu1024/status/2135380208152686748"&gt;@weishu1024&lt;/a&gt;&lt;/p&gt;&lt;p&gt;将任何 Android 手机变成 Apple TV！&lt;br/&gt;&lt;br/&gt;iDroid 现在支持带有 USB 外部显示输出的 tvOS。只需将您的 Android 手机插入显示器，在 iDroid 内启动 tvOS，您的手机就会立即变成 Siri Remote 触控板。&lt;br/&gt;&lt;br/&gt;无需越狱，无需额外硬件，只需 Android 上的纯原生 tvOS 27.3。&lt;/p&gt;&lt;p&gt;Turn any Android phone into an Apple TV!&lt;br/&gt;&lt;br/&gt;iDroid now supports tvOS with USB external display output. Just plug your Android phone into a monitor, boot tvOS inside iDroid, and your phone instantly becomes a Siri Remote trackpad.&lt;br/&gt;&lt;br/&gt;No jailbreak, no extra hardware, just pure native tvOS 27.3 on Android.&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2135379897065586689/img/WGIFH7ukc5W56YEw.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2135559328379863045</guid>
+      <pubDate>Wed, 23 Dec 2026 02:13:15 +0000</pubDate>
+    </item>
     <item>
       <title>要真原因，中国 AI 用户妥妥的三等公民，啥都别用了。</title>
       <link>https://x.com/geekbb/status/2135386801569481043</link>
@@ -26,6 +46,16 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/1024DevHub/status/2135315267534393371"&gt;@1024DevHub&lt;/a&gt;&lt;/p&gt;&lt;p&gt;是不是有部分黑五订阅了 99 刀 Google AI Pro 的用户被强制退款？&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2135330976423383246</guid>
       <pubDate>Tue, 22 Dec 2026 11:05:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>RT @Ion_Mio_: 纯 Go 的 JS 引擎 moejs 更新到 v0.2.0-alpha.5 了 增加了可选 JIT，V8 v7 跑分翻了 2</title>
+      <link>https://x.com/Ion_Mio_/status/2135289992239038904</link>
+      <description>&lt;p&gt;纯 Go 的 JS 引擎 moejs 更新到 v0.2.0-alpha.5 了&lt;br/&gt;&lt;br/&gt;增加了可选 JIT，V8 v7 跑分翻了 2.4 倍&lt;br/&gt;&lt;br/&gt;更好嵌进 Go 服务：结构体直传 JS 快 40%&lt;br/&gt;&lt;br/&gt;进一步降低冷启动内存，修复了一个长时间运行时候会出现的崩溃问题&lt;br/&gt;&lt;br/&gt;https://github.com/MoeForge/moejs&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaISxRla8AApHIG.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;纯 Go 的 JS 引擎 moejs 更新到 v0.2.0-alpha.5 了&lt;br/&gt;&lt;br/&gt;增加了可选 JIT，V8 v7 跑分翻了 2.4 倍&lt;br/&gt;&lt;br/&gt;更好嵌进 Go 服务：结构体直传 JS 快 40%&lt;br/&gt;&lt;br/&gt;进一步降低冷启动内存，修复了一个长时间运行时候会出现的崩溃问题&lt;br/&gt;&lt;br/&gt;https://github.com/MoeForge/moejs&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaISxRla8AApHIG.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/Ion_Mio_/status/2135289992239038904</guid>
+      <pubDate>Tue, 22 Dec 2026 08:23:00 +0000</pubDate>
     </item>
     <item>
       <title>我几元买了 10 斤沙子，这真是从沙漠给我运过来呀，沙子要多少有多少免费，就赚个运费</title>

@@ -6,7 +6,19 @@
     <description>Posts from x.com/OtherSideBJ</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 23 Dec 2026 00:54:09 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 02:18:33 +0000</lastBuildDate>
+    <item>
+      <title>上周四美股大涨，七巨头里有 6 只出现买入信号，但按欧奈尔两位弟子的规则，其中 4 只</title>
+      <link>https://x.com/OtherSideBJ/status/2135560662638289145</link>
+      <description>&lt;p&gt;上周四美股大涨，七巨头里有 6 只出现买入信号，但按欧奈尔两位弟子的规则，其中 4 只不能买。&lt;br/&gt;&lt;br/&gt;这个信号叫口袋支点，TradingView 上有免费指标，搜索 Simple Volume with Pocket Pivots，直接添加就可以使用。&lt;br/&gt;&lt;br/&gt;提出它的是 Gil Morales 和 Chris Kacher，两人都曾在欧奈尔的公司担任基金经理，判断标准有两条。&lt;br/&gt;&lt;br/&gt;第一条看成交量。上涨当天的成交量，要超过前 10 个交易日里任何一个下跌日。符合条件的成交量柱，指标会标成蓝色。这里的涨跌按 K 线判断，收盘价高于开盘价就算上涨。&lt;br/&gt;&lt;br/&gt;第二条看位置。股价要在 50 日均线上方，如果在均线下方，成交量再大也不买。这个信号主要用在上升趋势的回调和整理阶段。&lt;br/&gt;&lt;br/&gt;以谷歌为例，最近几个月两种情况都出现过。&lt;br/&gt;&lt;br/&gt;9 月 14 日出现蓝柱，收盘 349.39，股价在均线上方，9 月 22 日最高涨到 364.17。&lt;br/&gt;&lt;br/&gt;10 月 28 日再次出现蓝柱，成交量更大，但股价在均线下方，11 月 25 日最低跌到 262.73。&lt;br/&gt;&lt;br/&gt;11 月 30 日单日上涨 7.3%，同样是蓝柱，股价仍在均线下方，12 月 16 日最低跌到 259。&lt;br/&gt;&lt;br/&gt;上周四，英伟达，苹果，微软，谷歌都出现了蓝柱，但股价都在 50 日均线下方，在均线上方的只有 Meta 和亚马逊。特斯拉当天成交量不够，没有出现信号。到本周一收盘，这 6 只都继续上涨，但均线下方的 4 只，还没有一只站上 50 日均线。&lt;br/&gt;&lt;br/&gt;50 日均线需要另外添加，搜索 Simple moving average，把长度改成 50。&lt;br/&gt;&lt;br/&gt;其他颜色的含义：红柱是放量下跌，绿柱是放量上涨，但没有达到口袋支点的标准，橙柱是极度缩量，灰柱是普通成交量。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaMJGpPb0AAwZqc.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaMJGpVb0AAc2Cq.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;上周四美股大涨，七巨头里有 6 只出现买入信号，但按欧奈尔两位弟子的规则，其中 4 只不能买。&lt;br/&gt;&lt;br/&gt;这个信号叫口袋支点，TradingView 上有免费指标，搜索 Simple Volume with Pocket Pivots，直接添加就可以使用。&lt;br/&gt;&lt;br/&gt;提出它的是 Gil Morales 和 Chris Kacher，两人都曾在欧奈尔的公司担任基金经理，判断标准有两条。&lt;br/&gt;&lt;br/&gt;第一条看成交量。上涨当天的成交量，要超过前 10 个交易日里任何一个下跌日。符合条件的成交量柱，指标会标成蓝色。这里的涨跌按 K 线判断，收盘价高于开盘价就算上涨。&lt;br/&gt;&lt;br/&gt;第二条看位置。股价要在 50 日均线上方，如果在均线下方，成交量再大也不买。这个信号主要用在上升趋势的回调和整理阶段。&lt;br/&gt;&lt;br/&gt;以谷歌为例，最近几个月两种情况都出现过。&lt;br/&gt;&lt;br/&gt;9 月 14 日出现蓝柱，收盘 349.39，股价在均线上方，9 月 22 日最高涨到 364.17。&lt;br/&gt;&lt;br/&gt;10 月 28 日再次出现蓝柱，成交量更大，但股价在均线下方，11 月 25 日最低跌到 262.73。&lt;br/&gt;&lt;br/&gt;11 月 30 日单日上涨 7.3%，同样是蓝柱，股价仍在均线下方，12 月 16 日最低跌到 259。&lt;br/&gt;&lt;br/&gt;上周四，英伟达，苹果，微软，谷歌都出现了蓝柱，但股价都在 50 日均线下方，在均线上方的只有 Meta 和亚马逊。特斯拉当天成交量不够，没有出现信号。到本周一收盘，这 6 只都继续上涨，但均线下方的 4 只，还没有一只站上 50 日均线。&lt;br/&gt;&lt;br/&gt;50 日均线需要另外添加，搜索 Simple moving average，把长度改成 50。&lt;br/&gt;&lt;br/&gt;其他颜色的含义：红柱是放量下跌，绿柱是放量上涨，但没有达到口袋支点的标准，橙柱是极度缩量，灰柱是普通成交量。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaMJGpPb0AAwZqc.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaMJGpVb0AAc2Cq.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/OtherSideBJ/status/2135560662638289145</guid>
+      <pubDate>Wed, 23 Dec 2026 02:18:33 +0000</pubDate>
+    </item>
     <item>
       <title>它的长处是条件清楚，买卖位置都能提前定好，手里的股数也不用变。 短处是赚得薄，救</title>
       <link>https://x.com/OtherSideBJ/status/2135539421638488252</link>
@@ -976,16 +988,6 @@
       <content:encoded>&lt;p&gt;龙头尾盘抄底法的好处，是不用判断底部，买点和卖点都提前定好，每笔只拿一夜。&lt;br/&gt;资金分三笔，又不加杠杆，判断错了手里还有资金，也不会被强制平仓。&lt;br/&gt;&lt;br/&gt;缺点是只拿一夜，赚不到之后的大行情。&lt;br/&gt;&lt;br/&gt;3月31日之后海力士一路涨到5月底的237万韩元，接近当天收盘价的3倍，按规则只赚到其中的9.5%。&lt;br/&gt;第二天也不一定会反弹，11月6日收盘前买入，下一个交易日海力士开盘反而低了一点，只能按规则补仓或者止损。&lt;br/&gt;&lt;br/&gt;另外，收盘前必须有时间看盘下单，符合条件的急跌也不常出现，没有合适的股票，就只能空仓等待。&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/OtherSideBJ/status/2131927605494649260</guid>
       <pubDate>Sun, 13 Dec 2026 01:42:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>以上是按规则的做法。 3月31日金亨俊本人的实际操作，和上面的规则有不少出入。当天上</title>
-      <link>https://x.com/OtherSideBJ/status/2131927597810696349</link>
-      <description>&lt;p&gt;以上是按规则的做法。&lt;br/&gt;3月31日金亨俊本人的实际操作，和上面的规则有不少出入。当天上午，他在接近盘中最高价的位置买入第一笔，海力士继续下跌后又补了两次，均价约80万4000韩元。&lt;br/&gt;&lt;br/&gt;收盘前他想着这笔做成，之后就能加大仓位，于是把杠杆加满，当天账户一共买入19亿多韩元。&lt;br/&gt;&lt;br/&gt;晚上7点50多分，朋友打来电话说盘后交易中个股都在下跌，他在7点59分卖出了三分之二。&lt;br/&gt;&lt;br/&gt;剩下的三分之一在第二天早上上涨8%左右时卖出，这笔交易最终仍然盈利，但前一晚卖出的三分之二如果留到第二天早上，可以多赚近10%。&lt;br/&gt;&lt;br/&gt;第二天，金亨俊把加了杠杆绝不过夜定为自己的原则。&lt;br/&gt;&lt;br/&gt;11月韩国股市暴跌，金亨俊关注的仍是三星电子和SK海力士。&lt;br/&gt;11月6日KOSPI盘中一度下跌9%，他判断恐慌性抛售已经出现，可以先买入一部分，如果下周一继续下跌，还要留出补仓的资金。&lt;br/&gt;之后三个交易日，海力士上涨了近13%。&lt;br/&gt;&lt;br/&gt;一年赚过45亿韩元的金亨俊，今年50多岁，现在做交易只用2亿到5亿韩元。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZYg0-WbgAAfdcj.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;以上是按规则的做法。&lt;br/&gt;3月31日金亨俊本人的实际操作，和上面的规则有不少出入。当天上午，他在接近盘中最高价的位置买入第一笔，海力士继续下跌后又补了两次，均价约80万4000韩元。&lt;br/&gt;&lt;br/&gt;收盘前他想着这笔做成，之后就能加大仓位，于是把杠杆加满，当天账户一共买入19亿多韩元。&lt;br/&gt;&lt;br/&gt;晚上7点50多分，朋友打来电话说盘后交易中个股都在下跌，他在7点59分卖出了三分之二。&lt;br/&gt;&lt;br/&gt;剩下的三分之一在第二天早上上涨8%左右时卖出，这笔交易最终仍然盈利，但前一晚卖出的三分之二如果留到第二天早上，可以多赚近10%。&lt;br/&gt;&lt;br/&gt;第二天，金亨俊把加了杠杆绝不过夜定为自己的原则。&lt;br/&gt;&lt;br/&gt;11月韩国股市暴跌，金亨俊关注的仍是三星电子和SK海力士。&lt;br/&gt;11月6日KOSPI盘中一度下跌9%，他判断恐慌性抛售已经出现，可以先买入一部分，如果下周一继续下跌，还要留出补仓的资金。&lt;br/&gt;之后三个交易日，海力士上涨了近13%。&lt;br/&gt;&lt;br/&gt;一年赚过45亿韩元的金亨俊，今年50多岁，现在做交易只用2亿到5亿韩元。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZYg0-WbgAAfdcj.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/OtherSideBJ/status/2131927597810696349</guid>
-      <pubDate>Sun, 13 Dec 2026 01:42:03 +0000</pubDate>
     </item>
   </channel>
 </rss>
