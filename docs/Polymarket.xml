@@ -6,7 +6,15 @@
     <description>Posts from x.com/Polymarket</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 23:36:10 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:09:00 +0000</lastBuildDate>
+    <item>
+      <title>刚刚：黑客利用其第三方 IT 提供商的漏洞后，法国银行遭受了 2.35 亿美元的数字盗窃。</title>
+      <link>https://x.com/Polymarket/status/2135528059448992208</link>
+      <description>&lt;p&gt;刚刚：黑客利用其第三方 IT 提供商的漏洞后，法国银行遭受了 2.35 亿美元的数字盗窃。&lt;/p&gt;&lt;p&gt;JUST IN: French bank suffers a $235 million digital heist after hackers exploited a vulnerability in its third-party IT provider.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;刚刚：黑客利用其第三方 IT 提供商的漏洞后，法国银行遭受了 2.35 亿美元的数字盗窃。&lt;/p&gt;&lt;p&gt;JUST IN: French bank suffers a $235 million digital heist after hackers exploited a vulnerability in its third-party IT provider.&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/Polymarket/status/2135528059448992208</guid>
+      <pubDate>Wed, 23 Dec 2026 00:09:00 +0000</pubDate>
+    </item>
     <item>
       <title>上一篇：黄仁勋透露，英伟达已经制定了紧急继任计划，以防他“被公共汽车撞倒”。</title>
       <link>https://x.com/Polymarket/status/2135519799107072364</link>
@@ -848,14 +856,6 @@
       <content:encoded>&lt;p&gt;刚刚：乌克兰炼油厂遭受一波袭击后，俄罗斯石油产量跌至 23 年来的最低点。&lt;/p&gt;&lt;p&gt;JUST IN: Russian oil production crashes to a 23-year low following a wave of Ukrainian attacks on its refineries.&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/Polymarket/status/2135244188904271969</guid>
       <pubDate>Tue, 22 Dec 2026 05:21:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>上一篇：去年全球新开展的创新药临床试验中，中国占45%。</title>
-      <link>https://x.com/Polymarket/status/2135238888784330836</link>
-      <description>&lt;p&gt;上一篇：去年全球新开展的创新药临床试验中，中国占45%。&lt;/p&gt;&lt;p&gt;JUST IN: China accounted for 45% of the world’s newly launched clinical trials for innovative drugs last year.&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;上一篇：去年全球新开展的创新药临床试验中，中国占45%。&lt;/p&gt;&lt;p&gt;JUST IN: China accounted for 45% of the world’s newly launched clinical trials for innovative drugs last year.&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/Polymarket/status/2135238888784330836</guid>
-      <pubDate>Tue, 22 Dec 2026 04:59:56 +0000</pubDate>
     </item>
   </channel>
 </rss>
