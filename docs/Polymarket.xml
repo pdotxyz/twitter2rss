@@ -6,7 +6,15 @@
     <description>Posts from x.com/Polymarket</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 23 Dec 2026 07:26:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:19:00 +0000</lastBuildDate>
+    <item>
+      <title>刚刚：土耳其将 2027 年最低工资提高 30%。</title>
+      <link>https://x.com/Polymarket/status/2135651372045365257</link>
+      <description>&lt;p&gt;刚刚：土耳其将 2027 年最低工资提高 30%。&lt;/p&gt;&lt;p&gt;JUST IN: Turkey raises its minimum wage by 30% for 2027.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;刚刚：土耳其将 2027 年最低工资提高 30%。&lt;/p&gt;&lt;p&gt;JUST IN: Turkey raises its minimum wage by 30% for 2027.&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/Polymarket/status/2135651372045365257</guid>
+      <pubDate>Wed, 23 Dec 2026 08:19:00 +0000</pubDate>
+    </item>
     <item>
       <title>刚刚：由于尼罗河水源使用权争端不断升级，埃塞俄比亚要求埃及赔偿超过 22,500,000,00</title>
       <link>https://x.com/Polymarket/status/2135638034188243390</link>
@@ -850,14 +858,6 @@
       <content:encoded>&lt;p&gt;刚刚：圣诞节前几天，Xbox 发生重大故障，导致数千名玩家无法登录或玩数字游戏。&lt;/p&gt;&lt;p&gt;JUST IN: Major Xbox outage leaves thousands of gamers unable to sign in or play digital games just days before Christmas.&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/Polymarket/status/2135368752648581399</guid>
       <pubDate>Tue, 22 Dec 2026 13:35:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>🚨 新 POLYMARKET：Anthropic (ANT) 2028 财年收入？ https://polymarket.com/r/l07c2</title>
-      <link>https://x.com/Polymarket/status/2135355170234175713</link>
-      <description>&lt;p&gt;🚨 新 POLYMARKET：Anthropic (ANT) 2028 财年收入？&lt;br/&gt;&lt;br/&gt;https://polymarket.com/r/l07c2dv&lt;/p&gt;&lt;p&gt;🚨 NEW POLYMARKET: Anthropic (ANT) FY2028 revenue?&lt;br/&gt;&lt;br/&gt;https://polymarket.com/r/l07c2dv&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;🚨 新 POLYMARKET：Anthropic (ANT) 2028 财年收入？&lt;br/&gt;&lt;br/&gt;https://polymarket.com/r/l07c2dv&lt;/p&gt;&lt;p&gt;🚨 NEW POLYMARKET: Anthropic (ANT) FY2028 revenue?&lt;br/&gt;&lt;br/&gt;https://polymarket.com/r/l07c2dv&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/Polymarket/status/2135355170234175713</guid>
-      <pubDate>Tue, 22 Dec 2026 12:42:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

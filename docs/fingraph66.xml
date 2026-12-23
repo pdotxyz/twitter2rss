@@ -6,7 +6,27 @@
     <description>Posts from x.com/fingraph66</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 23 Dec 2026 08:00:03 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 09:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Media post</title>
+      <link>https://x.com/fingraph66/status/2135661691509826005</link>
+      <description>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaJanPOa4AAnD8s.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaJanPOa4AAnD8s.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fingraph66/status/2135661691509826005</guid>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>在过去一年俄罗斯获准的OPEC+原油产量配额上调约50万桶/日的同时，其实际产量却持续滑</title>
+      <link>https://x.com/fingraph66/status/2135654392242278651</link>
+      <description>&lt;p&gt;在过去一年俄罗斯获准的OPEC+原油产量配额上调约50万桶/日的同时，其实际产量却持续滑坡，导致11月产出比OPEC+允许配额低了近150万桶/日。过去两年钻井放缓影响有限，主要症结在于乌克兰打击炼厂和港口以及制裁下的销售瓶颈。Kasatkin Consulting预测，若袭击停止且需求稳定，俄日产量可在3至7个月内恢复至900万至930万桶；但若要彻底追平OPEC+配额上限则需加大钻探，耗时恐长达一年以上。&lt;br/&gt;来源：Bloomberg&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaJZaM-bwAAicV4.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;在过去一年俄罗斯获准的OPEC+原油产量配额上调约50万桶/日的同时，其实际产量却持续滑坡，导致11月产出比OPEC+允许配额低了近150万桶/日。过去两年钻井放缓影响有限，主要症结在于乌克兰打击炼厂和港口以及制裁下的销售瓶颈。Kasatkin Consulting预测，若袭击停止且需求稳定，俄日产量可在3至7个月内恢复至900万至930万桶；但若要彻底追平OPEC+配额上限则需加大钻探，耗时恐长达一年以上。&lt;br/&gt;来源：Bloomberg&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaJZaM-bwAAicV4.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fingraph66/status/2135654392242278651</guid>
+      <pubDate>Wed, 23 Dec 2026 08:31:00 +0000</pubDate>
+    </item>
     <item>
       <title>Media post</title>
       <link>https://x.com/fingraph66/status/2135646605051367451</link>
@@ -986,26 +1006,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ4zEKuaoAAVUxW.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fingraph66/status/2134410696943448186</guid>
       <pubDate>Sat, 19 Dec 2026 22:09:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Media post</title>
-      <link>https://x.com/fingraph66/status/2134395597327052979</link>
-      <description>&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ4zBWeaoAEUUdU.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ4zBWeaoAEUUdU.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fingraph66/status/2134395597327052979</guid>
-      <pubDate>Sat, 19 Dec 2026 21:09:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Media post</title>
-      <link>https://x.com/fingraph66/status/2134380246300336266</link>
-      <description>&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ4y2goboAASyc-.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ4y2goboAASyc-.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fingraph66/status/2134380246300336266</guid>
-      <pubDate>Sat, 19 Dec 2026 20:08:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
