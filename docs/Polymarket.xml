@@ -6,7 +6,15 @@
     <description>Posts from x.com/Polymarket</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 23 Dec 2026 11:32:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:33:00 +0000</lastBuildDate>
+    <item>
+      <title>最新消息：NASA 称赞 SpaceX 的星舰回收是迈向完全可重复使用航天的重要一步。</title>
+      <link>https://x.com/Polymarket/status/2135715293544497422</link>
+      <description>&lt;p&gt;最新消息：NASA 称赞 SpaceX 的星舰回收是迈向完全可重复使用航天的重要一步。&lt;/p&gt;&lt;p&gt;JUST IN: NASA praises SpaceX’s Starship recovery as a significant step toward fully reusable spaceflight.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;最新消息：NASA 称赞 SpaceX 的星舰回收是迈向完全可重复使用航天的重要一步。&lt;/p&gt;&lt;p&gt;JUST IN: NASA praises SpaceX’s Starship recovery as a significant step toward fully reusable spaceflight.&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/Polymarket/status/2135715293544497422</guid>
+      <pubDate>Wed, 23 Dec 2026 12:33:00 +0000</pubDate>
+    </item>
     <item>
       <title>上一篇：英国首相安迪·伯纳姆表示，给幼儿智能手机就像“给他们买一包香烟”。</title>
       <link>https://x.com/Polymarket/status/2135699943373283481</link>
@@ -850,14 +858,6 @@
       <content:encoded>&lt;p&gt;刚刚：1 月 12 日，陆军部长皮特·赫格斯 (Pete Hegseth) 被传唤到参议院作证。&lt;/p&gt;&lt;p&gt;JUST IN: War Secretary Pete Hegseth summoned to testify before the Senate on January 12.&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/Polymarket/status/2135378990076768750</guid>
       <pubDate>Tue, 22 Dec 2026 14:16:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>到 2027 年底，艾森科特有 26% 的可能性被赶下台。 https://polymarket.com/r/rXWcCpG</title>
-      <link>https://x.com/Polymarket/status/2135377076517511605</link>
-      <description>&lt;p&gt;到 2027 年底，艾森科特有 26% 的可能性被赶下台。&lt;br/&gt;&lt;br/&gt;https://polymarket.com/r/rXWcCpG&lt;/p&gt;&lt;p&gt;26% chance Eisenkot is ousted from power by end of 2027.&lt;br/&gt;&lt;br/&gt;https://polymarket.com/r/rXWcCpG&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;到 2027 年底，艾森科特有 26% 的可能性被赶下台。&lt;br/&gt;&lt;br/&gt;https://polymarket.com/r/rXWcCpG&lt;/p&gt;&lt;p&gt;26% chance Eisenkot is ousted from power by end of 2027.&lt;br/&gt;&lt;br/&gt;https://polymarket.com/r/rXWcCpG&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/Polymarket/status/2135377076517511605</guid>
-      <pubDate>Tue, 22 Dec 2026 14:09:03 +0000</pubDate>
     </item>
   </channel>
 </rss>
