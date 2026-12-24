@@ -6,7 +6,17 @@
     <description>Posts from x.com/reddit_lies</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 24 Dec 2026 13:55:29 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 14:09:34 +0000</lastBuildDate>
+    <item>
+      <title>The term "white supremacist" has no meaning anymore.</title>
+      <link>https://x.com/reddit_lies/status/2136101983463367046</link>
+      <description>&lt;p&gt;The term &amp;quot;white supremacist&amp;quot; has no meaning anymore.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaT1bzwW0AAIli6.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;The term &amp;quot;white supremacist&amp;quot; has no meaning anymore.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaT1bzwW0AAIli6.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/reddit_lies/status/2136101983463367046</guid>
+      <pubDate>Thu, 24 Dec 2026 14:09:34 +0000</pubDate>
+    </item>
     <item>
       <title>特斯拉将脱离后 5 秒发生的任何事故都视为自动驾驶仪或 FSD 事故。</title>
       <link>https://x.com/reddit_lies/status/2136098441768145092</link>
@@ -1012,16 +1022,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaCACKOXgAAyCXh.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/reddit_lies/status/2134846999937556820</guid>
       <pubDate>Mon, 21 Dec 2026 03:02:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>lol</title>
-      <link>https://x.com/reddit_lies/status/2134831984970993859</link>
-      <description>&lt;p&gt;lol&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaByYLIXcAAxQND.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;lol&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaByYLIXcAAxQND.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/reddit_lies/status/2134831984970993859</guid>
-      <pubDate>Mon, 21 Dec 2026 02:03:03 +0000</pubDate>
     </item>
   </channel>
 </rss>
