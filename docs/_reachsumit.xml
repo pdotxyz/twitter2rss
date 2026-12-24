@@ -6,7 +6,31 @@
     <description>Posts from x.com/_reachsumit</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 23 Dec 2026 07:19:28 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 07:03:49 +0000</lastBuildDate>
+    <item>
+      <title>量化、修复、检查：LLM 嵌入器和重新排序器可以低于 16 位多少 测试 16 个 LLM 嵌入器</title>
+      <link>https://x.com/_reachsumit/status/2135994840836194335</link>
+      <description>&lt;p&gt;量化、修复、检查：LLM 嵌入器和重新排序器可以低于 16 位多少&lt;br/&gt;&lt;br/&gt;测试 16 个 LLM 嵌入器和重新排序器可以量化到 16 位以下的程度，并提供修复和对不安全级别的无判断检查。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.39298&lt;br/&gt;👨🏽‍💻 https://github.com/wendli01/p2026-retrieval-quant&lt;/p&gt;&lt;p&gt;Quantize, Repair, Check: How Far LLM Embedders and Rerankers Can Go Below 16 Bits&lt;br/&gt;&lt;br/&gt;Tests how far 16 LLM embedders and rerankers can be quantized below 16 bits, and offers repairs and a judgment-free check for unsafe levels.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.39298&lt;br/&gt;👨🏽‍💻 https://github.com/wendli01/p2026-retrieval-quant&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;量化、修复、检查：LLM 嵌入器和重新排序器可以低于 16 位多少&lt;br/&gt;&lt;br/&gt;测试 16 个 LLM 嵌入器和重新排序器可以量化到 16 位以下的程度，并提供修复和对不安全级别的无判断检查。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.39298&lt;br/&gt;👨🏽‍💻 https://github.com/wendli01/p2026-retrieval-quant&lt;/p&gt;&lt;p&gt;Quantize, Repair, Check: How Far LLM Embedders and Rerankers Can Go Below 16 Bits&lt;br/&gt;&lt;br/&gt;Tests how far 16 LLM embedders and rerankers can be quantized below 16 bits, and offers repairs and a judgment-free check for unsafe levels.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.39298&lt;br/&gt;👨🏽‍💻 https://github.com/wendli01/p2026-retrieval-quant&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2135994840836194335</guid>
+      <pubDate>Thu, 24 Dec 2026 07:03:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>RevLLM：培训法学硕士作为网络规模搜索相关性的法官 微软提出了一个框架，使用两阶段</title>
+      <link>https://x.com/_reachsumit/status/2135994583310037411</link>
+      <description>&lt;p&gt;RevLLM：培训法学硕士作为网络规模搜索相关性的法官&lt;br/&gt;&lt;br/&gt;微软提出了一个框架，使用两阶段课程学习、鲁棒性训练和高效的单标记推理来培训法学硕士作为网络规模的搜索相关性法官。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.37843&lt;/p&gt;&lt;p&gt;RevLLM: Training LLMs as Judges for Web-Scale Search Relevance&lt;br/&gt;&lt;br/&gt;Microsoft presents a framework for training LLMs as web-scale search relevance judges using two-stage curriculum learning, robustness training, and efficient single-token inference.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.37843&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;RevLLM：培训法学硕士作为网络规模搜索相关性的法官&lt;br/&gt;&lt;br/&gt;微软提出了一个框架，使用两阶段课程学习、鲁棒性训练和高效的单标记推理来培训法学硕士作为网络规模的搜索相关性法官。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.37843&lt;/p&gt;&lt;p&gt;RevLLM: Training LLMs as Judges for Web-Scale Search Relevance&lt;br/&gt;&lt;br/&gt;Microsoft presents a framework for training LLMs as web-scale search relevance judges using two-stage curriculum learning, robustness training, and efficient single-token inference.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.37843&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2135994583310037411</guid>
+      <pubDate>Thu, 24 Dec 2026 07:02:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>自适应校准以获得可靠的建议 引入了一个即插即用框架，该框架包装了任何推荐器，并输</title>
+      <link>https://x.com/_reachsumit/status/2135994501021970791</link>
+      <description>&lt;p&gt;自适应校准以获得可靠的建议&lt;br/&gt;&lt;br/&gt;引入了一个即插即用框架，该框架包装了任何推荐器，并输出紧凑的可变大小的集合，并在不断变化的用户行为下对效用风险提供有限样本保证。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.38501&lt;/p&gt;&lt;p&gt;Adaptive Calibration for Reliable Recommendations&lt;br/&gt;&lt;br/&gt;Introduces a plug-and-play framework that wraps any recommender and outputs compact, variable-size sets with finite-sample guarantees on utility risk under evolving user behavior.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.38501&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;自适应校准以获得可靠的建议&lt;br/&gt;&lt;br/&gt;引入了一个即插即用框架，该框架包装了任何推荐器，并输出紧凑的可变大小的集合，并在不断变化的用户行为下对效用风险提供有限样本保证。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.38501&lt;/p&gt;&lt;p&gt;Adaptive Calibration for Reliable Recommendations&lt;br/&gt;&lt;br/&gt;Introduces a plug-and-play framework that wraps any recommender and outputs compact, variable-size sets with finite-sample guarantees on utility risk under evolving user behavior.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.38501&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2135994501021970791</guid>
+      <pubDate>Thu, 24 Dec 2026 07:02:28 +0000</pubDate>
+    </item>
     <item>
       <title>Supernova：将矢量搜索评估扩展到 100 亿个矢量 引入了用于分布式嵌入生成和可扩展精</title>
       <link>https://x.com/_reachsumit/status/2135636391002616073</link>
@@ -790,30 +814,6 @@
       <content:encoded>&lt;p&gt;推荐系统中非固定用户偏好在线学习的基准套件&lt;br/&gt;&lt;br/&gt;引入的数据集和指标显示准确的评分预测并不能保证模型跟踪不断变化的用户品味。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.10421&lt;br/&gt;👨🏽‍💻 https://github.com/Ton-moy/nonstationary-user-preferences&lt;/p&gt;&lt;p&gt;A Benchmark Suite for Online Learning of Non-Stationary User Preferences in Recommender Systems&lt;br/&gt;&lt;br/&gt;Introduces datasets and metrics showing accurate rating prediction doesn&amp;#x27;t guarantee a model tracks changing user tastes.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.10421&lt;br/&gt;👨🏽‍💻 https://github.com/Ton-moy/nonstationary-user-preferences&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/_reachsumit/status/2130492138559598667</guid>
       <pubDate>Wed, 09 Dec 2026 02:38:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>高效且有效：通过即插即用重建后期交互进行视觉文档检索 将页面嵌入存储为稀疏代码以</title>
-      <link>https://x.com/_reachsumit/status/2130491837962137980</link>
-      <description>&lt;p&gt;高效且有效：通过即插即用重建后期交互进行视觉文档检索&lt;br/&gt;&lt;br/&gt;将页面嵌入存储为稀疏代码以进行快速候选搜索，然后仅解码入围页面以进行重新排名。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.10866&lt;br/&gt;👨🏽‍💻 https://github.com/FFFFFFUN/ReLI&lt;/p&gt;&lt;p&gt;Efficient yet Effective: Visual Document Retrieval via Plug-and-Play Reconstructive Late Interaction&lt;br/&gt;&lt;br/&gt;Stores page embeddings as sparse codes for fast candidate search, then decodes only shortlisted pages for reranking.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.10866&lt;br/&gt;👨🏽‍💻 https://github.com/FFFFFFUN/ReLI&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;高效且有效：通过即插即用重建后期交互进行视觉文档检索&lt;br/&gt;&lt;br/&gt;将页面嵌入存储为稀疏代码以进行快速候选搜索，然后仅解码入围页面以进行重新排名。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.10866&lt;br/&gt;👨🏽‍💻 https://github.com/FFFFFFUN/ReLI&lt;/p&gt;&lt;p&gt;Efficient yet Effective: Visual Document Retrieval via Plug-and-Play Reconstructive Late Interaction&lt;br/&gt;&lt;br/&gt;Stores page embeddings as sparse codes for fast candidate search, then decodes only shortlisted pages for reranking.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.10866&lt;br/&gt;👨🏽‍💻 https://github.com/FFFFFFUN/ReLI&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2130491837962137980</guid>
-      <pubDate>Wed, 09 Dec 2026 02:36:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>OmniDeBERTa：用一种跨文本、图像和语音嵌入、决策和写入的高效编码器取代模态塔 @bio</title>
-      <link>https://x.com/_reachsumit/status/2130489662540251612</link>
-      <description>&lt;p&gt;OmniDeBERTa：用一种跨文本、图像和语音嵌入、决策和写入的高效编码器取代模态塔&lt;br/&gt;&lt;br/&gt;@bioMikeee 等人。将 EmbeddingGemma-2 提炼为共享其向量空间的更快编码器。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.11176&lt;br/&gt;🤗 https://huggingface.co/collections/knowledgator/omnideberta-6b16979f305fbb0d598921eb&lt;/p&gt;&lt;p&gt;OmniDeBERTa: Replacing Modality Towers with One Efficient Encoder that Embeds, Decides and Writes Across Text, Images and Speech&lt;br/&gt;&lt;br/&gt;@bioMikeee et al. distill EmbeddingGemma-2 into faster encoders that share its vector space.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.11176&lt;br/&gt;🤗 https://huggingface.co/collections/knowledgator/omnideberta-6b16979f305fbb0d598921eb&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;OmniDeBERTa：用一种跨文本、图像和语音嵌入、决策和写入的高效编码器取代模态塔&lt;br/&gt;&lt;br/&gt;@bioMikeee 等人。将 EmbeddingGemma-2 提炼为共享其向量空间的更快编码器。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.11176&lt;br/&gt;🤗 https://huggingface.co/collections/knowledgator/omnideberta-6b16979f305fbb0d598921eb&lt;/p&gt;&lt;p&gt;OmniDeBERTa: Replacing Modality Towers with One Efficient Encoder that Embeds, Decides and Writes Across Text, Images and Speech&lt;br/&gt;&lt;br/&gt;@bioMikeee et al. distill EmbeddingGemma-2 into faster encoders that share its vector space.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.11176&lt;br/&gt;🤗 https://huggingface.co/collections/knowledgator/omnideberta-6b16979f305fbb0d598921eb&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2130489662540251612</guid>
-      <pubDate>Wed, 09 Dec 2026 02:28:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>Loop2Vec：深度循环法学硕士作为推理检索器 通过使用循环传递作为推理步骤，将循环 LL</title>
-      <link>https://x.com/_reachsumit/status/2129847969063301144</link>
-      <description>&lt;p&gt;Loop2Vec：深度循环法学硕士作为推理检索器&lt;br/&gt;&lt;br/&gt;通过使用循环传递作为推理步骤，将循环 LLM 转换为密集检索器。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.07682&lt;/p&gt;&lt;p&gt;Loop2Vec: Depth-Recurrent LLMs as Reasoning Retrievers&lt;br/&gt;&lt;br/&gt;Converts looped LLMs into dense retrievers by using the loop passes as the reasoning step.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.07682&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Loop2Vec：深度循环法学硕士作为推理检索器&lt;br/&gt;&lt;br/&gt;通过使用循环传递作为推理步骤，将循环 LLM 转换为密集检索器。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.07682&lt;/p&gt;&lt;p&gt;Loop2Vec: Depth-Recurrent LLMs as Reasoning Retrievers&lt;br/&gt;&lt;br/&gt;Converts looped LLMs into dense retrievers by using the loop passes as the reasoning step.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.07682&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2129847969063301144</guid>
-      <pubDate>Mon, 07 Dec 2026 07:58:21 +0000</pubDate>
     </item>
   </channel>
 </rss>

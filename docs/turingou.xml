@@ -6,7 +6,15 @@
     <description>Posts from x.com/turingou</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 24 Dec 2026 06:35:13 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 07:35:25 +0000</lastBuildDate>
+    <item>
+      <title>最近旅行回来东京又有一点倦怠，因为模型实在更新太快了。两周不到的时间去滑雪，回来</title>
+      <link>https://x.com/turingou/status/2136002792166715567</link>
+      <description>&lt;p&gt;最近旅行回来东京又有一点倦怠，因为模型实在更新太快了。两周不到的时间去滑雪，回来之后就发现有大量没更新的 AI 新闻和新模型，包括 skydive，因为它不在云端支持，我目前还没有真正体验上…与此同时也在思考明年究竟有什么事情值得继续做。当然我肯定会优先把手头的所有垂直化的个人助理都发布，并且让他们正式上线。今年能够上线的产品应该正正好好是 30 个。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;最近旅行回来东京又有一点倦怠，因为模型实在更新太快了。两周不到的时间去滑雪，回来之后就发现有大量没更新的 AI 新闻和新模型，包括 skydive，因为它不在云端支持，我目前还没有真正体验上…与此同时也在思考明年究竟有什么事情值得继续做。当然我肯定会优先把手头的所有垂直化的个人助理都发布，并且让他们正式上线。今年能够上线的产品应该正正好好是 30 个。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/turingou/status/2136002792166715567</guid>
+      <pubDate>Thu, 24 Dec 2026 07:35:25 +0000</pubDate>
+    </item>
     <item>
       <title>这也是我今年下半年以来的工作方式</title>
       <link>https://x.com/turingou/status/2135987641900494891</link>
