@@ -6,7 +6,15 @@
     <description>Posts from x.com/MarsBit2022</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 24 Dec 2026 16:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 20:00:00 +0000</lastBuildDate>
+    <item>
+      <title>DeepSeek开到1000万招人 DeepSeek等AI公司正高薪招聘芯片设计领域人才，最高年薪达100</title>
+      <link>https://x.com/MarsBit2022/status/2136190173415374874</link>
+      <description>&lt;p&gt;DeepSeek开到1000万招人&lt;br/&gt;&lt;br/&gt;DeepSeek等AI公司正高薪招聘芯片设计领域人才，最高年薪达1000万元，聚焦AI for Chip Design与AI for EDA方向，反映大模型能力向专业工程领域快速延伸；OpenAI、Anthropic、月之暗面等国内外机构同步加码芯片、具身智能、AI4S等垂直场景，标志AI从通用能力迈向深度产业融合。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261223163008880861.html?lang=zh-CN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;DeepSeek开到1000万招人&lt;br/&gt;&lt;br/&gt;DeepSeek等AI公司正高薪招聘芯片设计领域人才，最高年薪达1000万元，聚焦AI for Chip Design与AI for EDA方向，反映大模型能力向专业工程领域快速延伸；OpenAI、Anthropic、月之暗面等国内外机构同步加码芯片、具身智能、AI4S等垂直场景，标志AI从通用能力迈向深度产业融合。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261223163008880861.html?lang=zh-CN&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2136190173415374874</guid>
+      <pubDate>Thu, 24 Dec 2026 20:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>坏，Claude真把职场宫斗那套学会了 文章以讽刺笔法揭示AI公司在推进AI自主化过程中暴</title>
       <link>https://x.com/MarsBit2022/status/2136129775504929024</link>
@@ -798,14 +806,6 @@
       <content:encoded>&lt;p&gt;⚡Vitalik：加密金融并非完全不可逆，安全模式或优于传统银行系统&lt;br/&gt;&lt;br/&gt;以太坊联合创始人 Vitalik Buterin 在 X 上发文表示，人们很容易高估传统金融所谓的“可逆性”所能提供的安全保障。他认识一些通过传统金融渠道遭遇诈骗的人，但银行系统在帮助他们追回资金方面没有提供任何帮助。 Vitalik 认为，加密金融并非“完全不可逆”，而是允许用户自主选择交易的可逆程度，并获得明确的保障。例如，可以设计一种机制，仅需一把密钥即可授权转账，但交易需等待两天才能执行，在此期间用户可以撤销交易。 随着形式化验证技术的发展，此类机制将越来越容易实现，并可根据机构或个人需求进行高度定制。他认为，对于许多人而言，这种安全模式将优于机制不透明、时而提供保护、时而无法提供保护的传统银行系统。&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/MarsBit2022/status/2132089254394425480</guid>
       <pubDate>Sun, 13 Dec 2026 12:24:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>华尔街日报特稿：万亿 RWA 永续合约狂欢，机构集体抢滩 现实世界资产（RWA）挂钩的永</title>
-      <link>https://x.com/MarsBit2022/status/2132083111055999354</link>
-      <description>&lt;p&gt;华尔街日报特稿：万亿 RWA 永续合约狂欢，机构集体抢滩&lt;br/&gt;&lt;br/&gt;现实世界资产（RWA）挂钩的永续期货市场迅速扩张，11月名义交易量达1.1万亿美元。华尔街传统做市商与加密原生机构争相布局，利用股票、大宗商品等传统资产定价能力开展套利、做市和跨市场交易，推动全天候、跨时区、跨平台的新型衍生品竞争。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261212151510684390.html?lang=zh-CN&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;华尔街日报特稿：万亿 RWA 永续合约狂欢，机构集体抢滩&lt;br/&gt;&lt;br/&gt;现实世界资产（RWA）挂钩的永续期货市场迅速扩张，11月名义交易量达1.1万亿美元。华尔街传统做市商与加密原生机构争相布局，利用股票、大宗商品等传统资产定价能力开展套利、做市和跨市场交易，推动全天候、跨时区、跨平台的新型衍生品竞争。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261212151510684390.html?lang=zh-CN&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2132083111055999354</guid>
-      <pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
