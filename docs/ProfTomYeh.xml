@@ -6,7 +6,17 @@
     <description>Posts from x.com/ProfTomYeh</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 23 Dec 2026 18:18:49 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 17:36:35 +0000</lastBuildDate>
+    <item>
+      <title>LLM 如何对代币进行抽样？在浏览器中运行实时实验 👉 http://byhand.ai/sampling 1. </title>
+      <link>https://x.com/ProfTomYeh/status/2136154079390736424</link>
+      <description>&lt;p&gt;LLM 如何对代币进行抽样？在浏览器中运行实时实验 👉 http://byhand.ai/sampling&lt;br/&gt;&lt;br/&gt;1. 分数：模型对它知道的每个标记进行评分&lt;br/&gt;2. 温度：提高或压平这些可能性&lt;br/&gt;3. Top-k 和 top-p：只保留最有可能的几个&lt;br/&gt;4. 抽奖：随机数落在下一个标记上&lt;br/&gt;&lt;br/&gt;~ 叶通教授&lt;/p&gt;&lt;p&gt;How does an LLM sample tokens? Run a live experiment in your browser 👉 http://byhand.ai/sampling&lt;br/&gt;&lt;br/&gt;1. Score: the model rates every token it knows&lt;br/&gt;2. Temperature: sharpen or flatten those odds&lt;br/&gt;3. Top-k and top-p: keep only the likeliest few&lt;br/&gt;4. Draw: a random number lands on the next token&lt;br/&gt;&lt;br/&gt;~ Prof. Tom Yeh&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/ext_tw_video_thumb/2136154062923907072/pu/img/vxWugzAp1azgfp_s.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;LLM 如何对代币进行抽样？在浏览器中运行实时实验 👉 http://byhand.ai/sampling&lt;br/&gt;&lt;br/&gt;1. 分数：模型对它知道的每个标记进行评分&lt;br/&gt;2. 温度：提高或压平这些可能性&lt;br/&gt;3. Top-k 和 top-p：只保留最有可能的几个&lt;br/&gt;4. 抽奖：随机数落在下一个标记上&lt;br/&gt;&lt;br/&gt;~ 叶通教授&lt;/p&gt;&lt;p&gt;How does an LLM sample tokens? Run a live experiment in your browser 👉 http://byhand.ai/sampling&lt;br/&gt;&lt;br/&gt;1. Score: the model rates every token it knows&lt;br/&gt;2. Temperature: sharpen or flatten those odds&lt;br/&gt;3. Top-k and top-p: keep only the likeliest few&lt;br/&gt;4. Draw: a random number lands on the next token&lt;br/&gt;&lt;br/&gt;~ Prof. Tom Yeh&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/ext_tw_video_thumb/2136154062923907072/pu/img/vxWugzAp1azgfp_s.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/ProfTomYeh/status/2136154079390736424</guid>
+      <pubDate>Thu, 24 Dec 2026 17:36:35 +0000</pubDate>
+    </item>
     <item>
       <title>2015 年，ResNet 在 ImageNet 上击败了人类。在浏览器中用您自己的照片尝试一下 👉 ht</title>
       <link>https://x.com/ProfTomYeh/status/2135802321942557046</link>
