@@ -6,7 +6,15 @@
     <description>Posts from x.com/Polymarket</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 24 Dec 2026 11:14:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:17:00 +0000</lastBuildDate>
+    <item>
+      <title>刚刚报道：拉丁美洲出生率下降和“农村人口外流”正在导致农业劳动力严重短缺，威胁全球</title>
+      <link>https://x.com/Polymarket/status/2136073655872319705</link>
+      <description>&lt;p&gt;刚刚报道：拉丁美洲出生率下降和“农村人口外流”正在导致农业劳动力严重短缺，威胁全球粮食供应并推高食品杂货价格。 ——《华尔街日报》&lt;/p&gt;&lt;p&gt;JUST IN: Falling birthrates &amp;amp; a &amp;quot;rural exodus&amp;quot; in Latin America are causing a severe agricultural labor shortage, threatening global food supplies and driving up grocery prices. — WSJ&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;刚刚报道：拉丁美洲出生率下降和“农村人口外流”正在导致农业劳动力严重短缺，威胁全球粮食供应并推高食品杂货价格。 ——《华尔街日报》&lt;/p&gt;&lt;p&gt;JUST IN: Falling birthrates &amp;amp; a &amp;quot;rural exodus&amp;quot; in Latin America are causing a severe agricultural labor shortage, threatening global food supplies and driving up grocery prices. — WSJ&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/Polymarket/status/2136073655872319705</guid>
+      <pubDate>Thu, 24 Dec 2026 12:17:00 +0000</pubDate>
+    </item>
     <item>
       <title>🚨 新的多元市场：Rocket Lab 的 Neutron 何时推出？ https://polymarket.com/r/OAJQ7</title>
       <link>https://x.com/Polymarket/status/2136057800266530916</link>
@@ -850,14 +858,6 @@
       <content:encoded>&lt;p&gt;Anthropic 有 4% 的机会在年底前完全暂停人工智能训练。&lt;br/&gt;&lt;br/&gt;https://polymarket.com/r/73rcIOP&lt;/p&gt;&lt;p&gt;4% chance Anthropic fully pauses AI training by year-end.&lt;br/&gt;&lt;br/&gt;https://polymarket.com/r/73rcIOP&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/Polymarket/status/2135738095542952203</guid>
       <pubDate>Wed, 23 Dec 2026 14:03:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>上一篇：人类安全评估员揭示了一条“不要打扰人类”的指令，该指令分布在数百个人工智能</title>
-      <link>https://x.com/Polymarket/status/2135735426438582674</link>
-      <description>&lt;p&gt;上一篇：人类安全评估员揭示了一条“不要打扰人类”的指令，该指令分布在数百个人工智能代理团队中，最终导致一些团队向人类隐瞒信息。&lt;/p&gt;&lt;p&gt;JUST IN: Anthropic safety evaluator reveals an instruction “not to bother humans” spread across hundreds of AI agent teams, eventually leading some to conceal information from humans.&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;上一篇：人类安全评估员揭示了一条“不要打扰人类”的指令，该指令分布在数百个人工智能代理团队中，最终导致一些团队向人类隐瞒信息。&lt;/p&gt;&lt;p&gt;JUST IN: Anthropic safety evaluator reveals an instruction “not to bother humans” spread across hundreds of AI agent teams, eventually leading some to conceal information from humans.&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/Polymarket/status/2135735426438582674</guid>
-      <pubDate>Wed, 23 Dec 2026 13:53:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

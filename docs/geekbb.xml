@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 24 Dec 2026 10:49:11 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:25:00 +0000</lastBuildDate>
+    <item>
+      <title>AI 拥有的能力远超过我真正使用的能力，Qwen4-35B-A3B也许能解决大多数普通人 99% 的</title>
+      <link>https://x.com/geekbb/status/2136075667880165744</link>
+      <description>&lt;p&gt;AI 拥有的能力远超过我真正使用的能力，Qwen4-35B-A3B也许能解决大多数普通人 99% 的问题。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaTPh2Fa0AAhxiD.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;AI 拥有的能力远超过我真正使用的能力，Qwen4-35B-A3B也许能解决大多数普通人 99% 的问题。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaTPh2Fa0AAhxiD.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2136075667880165744</guid>
+      <pubDate>Thu, 24 Dec 2026 12:25:00 +0000</pubDate>
+    </item>
     <item>
       <title>协和医院产前诊断中心副主任：AI 让基因检测从以前的几周到只要 20 分钟。 20 分钟，</title>
       <link>https://x.com/geekbb/status/2136051556181213624</link>
@@ -1054,16 +1064,6 @@
       <content:encoded>&lt;p&gt;人类很快就能在 12 个月以内见证相当一千年的科学进步和发明创造。&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2129931388623409534</guid>
       <pubDate>Mon, 07 Dec 2026 13:29:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>RT @wangrongding: 介绍一下 SuperHive , 免费开源🌟 可以多人多 Agent 协作 ( 每个人都可以拉自己的 age</title>
-      <link>https://x.com/wangrongding/status/2124724616656748700</link>
-      <description>&lt;p&gt;介绍一下 SuperHive , 免费开源🌟&lt;br/&gt;&lt;br/&gt;可以多人多 Agent 协作 ( 每个人都可以拉自己的 agent 进来, 也可以设置权限, 允许大家共用 Agent ), 房间里的每一位都共享上下文, 目标对齐。&lt;br/&gt;&lt;br/&gt;Agent 之间也会相互派活, 相互协作, 我目前就是每天带一堆 Agent 在各个房间做需求, 效率很高  &lt;br/&gt;&lt;br/&gt;github: https://github.com/wangrongding/SuperHive&lt;br/&gt;文档: https://wangrongding.github.io/SuperHive/&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2124724303757471744/img/CJvRIhhXsunK7j08.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;介绍一下 SuperHive , 免费开源🌟&lt;br/&gt;&lt;br/&gt;可以多人多 Agent 协作 ( 每个人都可以拉自己的 agent 进来, 也可以设置权限, 允许大家共用 Agent ), 房间里的每一位都共享上下文, 目标对齐。&lt;br/&gt;&lt;br/&gt;Agent 之间也会相互派活, 相互协作, 我目前就是每天带一堆 Agent 在各个房间做需求, 效率很高  &lt;br/&gt;&lt;br/&gt;github: https://github.com/wangrongding/SuperHive&lt;br/&gt;文档: https://wangrongding.github.io/SuperHive/&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2124724303757471744/img/CJvRIhhXsunK7j08.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/wangrongding/status/2124724616656748700</guid>
-      <pubDate>Mon, 23 Nov 2026 04:39:58 +0000</pubDate>
     </item>
   </channel>
 </rss>

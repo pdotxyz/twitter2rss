@@ -6,7 +6,19 @@
     <description>Posts from x.com/kangke888</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 24 Dec 2026 11:46:07 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:27:32 +0000</lastBuildDate>
+    <item>
+      <title>兰桂坊的圣诞节</title>
+      <link>https://x.com/kangke888/status/2136076307167625432</link>
+      <description>&lt;p&gt;兰桂坊的圣诞节&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2136075783319994368/img/jf6UP3KKvYyiUeMK.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2136075783366193152/img/mxizh2rhCfITYIZc.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;兰桂坊的圣诞节&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2136075783319994368/img/jf6UP3KKvYyiUeMK.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2136075783366193152/img/mxizh2rhCfITYIZc.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/kangke888/status/2136076307167625432</guid>
+      <pubDate>Thu, 24 Dec 2026 12:27:32 +0000</pubDate>
+    </item>
     <item>
       <title>这个点想吃个饭，还要排长龙🫪</title>
       <link>https://x.com/kangke888/status/2136065882455760910</link>
@@ -960,14 +972,6 @@
       <content:encoded>&lt;p&gt;以前用推特的中文用户，大多是简中圈的，自从马斯克收购改名𝕏后，繁中的用户也开始多起来。&lt;br/&gt;&lt;br/&gt;马斯克的知名度，为𝕏带来越来越多的用户。&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/kangke888/status/2134153358130766133</guid>
       <pubDate>Sat, 19 Dec 2026 05:06:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>更正：吴继民说了一句最朴素的话：……</title>
-      <link>https://x.com/kangke888/status/2134152494460588527</link>
-      <description>&lt;p&gt;更正：吴继民说了一句最朴素的话：……&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;更正：吴继民说了一句最朴素的话：……&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/kangke888/status/2134152494460588527</guid>
-      <pubDate>Sat, 19 Dec 2026 05:02:59 +0000</pubDate>
     </item>
   </channel>
 </rss>
