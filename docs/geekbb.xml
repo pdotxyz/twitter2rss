@@ -6,7 +6,35 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 23 Dec 2026 03:33:07 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 02:47:05 +0000</lastBuildDate>
+    <item>
+      <title>这也太棒了吧～ 搞起来 一个更现代的家宽中控台，在你原有 OpenWrt 旁边挂个独立的 Go</title>
+      <link>https://x.com/geekbb/status/2135930230460268836</link>
+      <description>&lt;p&gt;这也太棒了吧～ 搞起来&lt;br/&gt;&lt;br/&gt;一个更现代的家宽中控台，在你原有 OpenWrt 旁边挂个独立的 Go 后端 + 网页控制台，不替换 LuCI，也不动原有的拨号和防火墙。&lt;br/&gt;&lt;br/&gt;可以直接调用底层（nftables 限速/断网、Mihomo 切代理、读网口/磁盘/Docker），再加一个独立守护进程和 :4443 救援页防止改错配置失联。&lt;br/&gt;&lt;br/&gt;https://github.com/imetn/homelab-os&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaRYVA1asAA_YX4.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaRYaCcbMAA_wD-.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaRY-NobsAAM3SG.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaRZBLyaYAE9b9v.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/qingnianxiaozhe/status/2135657666295038400"&gt;@qingnianxiaozhe&lt;/a&gt;&lt;/p&gt;&lt;p&gt;搞了一个 Demo 站点：https://homelab-os.yizhe.me&lt;br/&gt;&lt;br/&gt;仓库在这里：https://github.com/imetn/homelab-os&lt;br/&gt;我的第一个使用 MIT-NC 协议的仓库哈哈哈，但是这个仓库不像别的项目，硬件设备太多太复杂，无法承诺完整的可用性，只能帮你的 agent 节省 token😂&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;这也太棒了吧～ 搞起来&lt;br/&gt;&lt;br/&gt;一个更现代的家宽中控台，在你原有 OpenWrt 旁边挂个独立的 Go 后端 + 网页控制台，不替换 LuCI，也不动原有的拨号和防火墙。&lt;br/&gt;&lt;br/&gt;可以直接调用底层（nftables 限速/断网、Mihomo 切代理、读网口/磁盘/Docker），再加一个独立守护进程和 :4443 救援页防止改错配置失联。&lt;br/&gt;&lt;br/&gt;https://github.com/imetn/homelab-os&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaRYVA1asAA_YX4.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaRYaCcbMAA_wD-.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaRY-NobsAAM3SG.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaRZBLyaYAE9b9v.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/qingnianxiaozhe/status/2135657666295038400"&gt;@qingnianxiaozhe&lt;/a&gt;&lt;/p&gt;&lt;p&gt;搞了一个 Demo 站点：https://homelab-os.yizhe.me&lt;br/&gt;&lt;br/&gt;仓库在这里：https://github.com/imetn/homelab-os&lt;br/&gt;我的第一个使用 MIT-NC 协议的仓库哈哈哈，但是这个仓库不像别的项目，硬件设备太多太复杂，无法承诺完整的可用性，只能帮你的 agent 节省 token😂&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2135930230460268836</guid>
+      <pubDate>Thu, 24 Dec 2026 02:47:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>投诉京东，才知道投诉的是京东叁佰陆拾度电子商务🤣，为什么很多公司都喜欢取名 360，</title>
+      <link>https://x.com/geekbb/status/2135925977767432287</link>
+      <description>&lt;p&gt;投诉京东，才知道投诉的是京东叁佰陆拾度电子商务🤣，为什么很多公司都喜欢取名 360，大圆满吗。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaRVFWNagAAtYCt.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;投诉京东，才知道投诉的是京东叁佰陆拾度电子商务🤣，为什么很多公司都喜欢取名 360，大圆满吗。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaRVFWNagAAtYCt.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2135925977767432287</guid>
+      <pubDate>Thu, 24 Dec 2026 02:30:11 +0000</pubDate>
+    </item>
     <item>
       <title>不用自己养一台 SSH 中转 VPS，直接把浏览器终端、SFTP 传文件、主机凭据库和进程监控</title>
       <link>https://x.com/geekbb/status/2135579427853771192</link>

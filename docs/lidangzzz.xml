@@ -6,7 +6,27 @@
     <description>Posts from x.com/lidangzzz</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 23 Dec 2026 23:42:25 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 02:12:20 +0000</lastBuildDate>
+    <item>
+      <title>姜萍级理解💪💪💪❤️❤️❤️🌹🌹🌹</title>
+      <link>https://x.com/lidangzzz/status/2135921484807717044</link>
+      <description>&lt;p&gt;姜萍级理解💪💪💪❤️❤️❤️🌹🌹🌹&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/DavidSunok47/status/2135726349117804762"&gt;@DavidSunok47&lt;/a&gt;&lt;/p&gt;&lt;p&gt;“‘一次拍摄’一词是指一次连续拍摄。”&lt;br/&gt;所有训练数据都是通过模拟生成的。&lt;/p&gt;&lt;p&gt;&amp;quot;The term &amp;#x27;one shot&amp;#x27; means a single continuous take.&amp;quot;&lt;br/&gt;All training data is generated from simulation.&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;姜萍级理解💪💪💪❤️❤️❤️🌹🌹🌹&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/DavidSunok47/status/2135726349117804762"&gt;@DavidSunok47&lt;/a&gt;&lt;/p&gt;&lt;p&gt;“‘一次拍摄’一词是指一次连续拍摄。”&lt;br/&gt;所有训练数据都是通过模拟生成的。&lt;/p&gt;&lt;p&gt;&amp;quot;The term &amp;#x27;one shot&amp;#x27; means a single continuous take.&amp;quot;&lt;br/&gt;All training data is generated from simulation.&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2135921484807717044</guid>
+      <pubDate>Thu, 24 Dec 2026 02:12:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>RT @fiapp_pro: 老中享福了，以后大家都是吃好肉开好车</title>
+      <link>https://x.com/fiapp_pro/status/2135920397321441586</link>
+      <description>&lt;p&gt;老中享福了，以后大家都是吃好肉开好车&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaRQRkFbMAACpWk.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;老中享福了，以后大家都是吃好肉开好车&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaRQRkFbMAACpWk.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fiapp_pro/status/2135920397321441586</guid>
+      <pubDate>Thu, 24 Dec 2026 02:08:00 +0000</pubDate>
+    </item>
     <item>
       <title>我觉得这是中餐社区餐饮业态的最终形态：明厨亮灶，食材全部展示，现炒现卖，把整个爆</title>
       <link>https://x.com/lidangzzz/status/2135883756984730085</link>
@@ -892,22 +912,6 @@
       <content:encoded>&lt;p&gt;解答世间万物（不要用蓝牙耳机） https://x.com/i/spaces/1NgYWaeqjZKPJV&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/lidangzzz/status/2133587976550601075</guid>
       <pubDate>Thu, 17 Dec 2026 15:39:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>我不知道能商业化的general purpose robot最终技术路线是什么样子， 但是我知道一个现</title>
-      <link>https://x.com/lidangzzz/status/2133569219014918549</link>
-      <description>&lt;p&gt;我不知道能商业化的general purpose robot最终技术路线是什么样子，&lt;br/&gt;&lt;br/&gt;但是我知道一个现阶段能真正开始让一批潜在全球客户们认真考虑商业化的general purpose robot的benchmark到底应该如何设计，至少应该包含四个部分：&lt;br/&gt;&lt;br/&gt;1. 大量的手写文字工作，包括正确填写表格、画图、勾选、涂改等等工作；&lt;br/&gt;&lt;br/&gt;2. 一些基础的机械操作工作，包括开关阀门，用工具拧螺丝，用工具焊接，用工具拧螺丝，剪断铁丝，用胶带绑住管道，用手工钻头在正确位置上打孔，甚至正确在现有CNC机床上输入和调试逻辑修改配置并且手工换刀和送料；&lt;br/&gt;&lt;br/&gt;3. 一些基础的电子电气电工操作工作，包括根据复杂的电路图正确接线，正确用万用表读电压电阻电流，正确手工调示波器读取波形，正确合规合理在PCB板子上焊电阻或者调试整个电路，正确抓取数据线和电源线并且正确牢固插入接口中；&lt;br/&gt;&lt;br/&gt;4. 一些其他常见且高频使用的工程类操作，比如读取和配置仪表和传感器，正确操作卡尺和卷尺，正确按急停按钮，正确使用手电筒辅助照明等等。&lt;br/&gt;&lt;br/&gt;如果还有第五部分，就是把上面四个部分全部交叉进来，一边接电线，一边读示波器，一边调试，一边在表格上勾选checklist，一边找虚焊或者更换元器件，一边拿着手电筒找铭牌，弄几个超长无敌长的超长任务，看看完成率有多高。&lt;br/&gt;&lt;br/&gt;目前我的观点是：&lt;br/&gt;&lt;br/&gt;1. 如果一个不用移动的一套M摄像头+N机械臂的general purpose robot整套setup完成上面这几个部分，拿到一个很好的分数，达到一个可用的程度，&lt;br/&gt;&lt;br/&gt;会吸引全世界的一批制造业客户成为真正的潜在客户，开始真金白银几万几十万地掏钱买这种general purpose robot大范围落地，在最急缺也是最需要降人工成本的制造业生产线上真正大规模代替人类。&lt;br/&gt;&lt;br/&gt;2. 这个benchmark依然非常超前，如果按照这个路线设计，满分100分，目前所有robot都会只有0分，&lt;br/&gt;&lt;br/&gt;但是按照现有model和setup改进更新的速度，未来5年内会至少达到一个60分的水平，会真正开始在制造业、设备检修、现场、交通物流场景大规模替代人类；&lt;br/&gt;&lt;br/&gt;3. 这个benchmark可以实物化并且标准化，体积不会太小，大概需要3*3的大箱子装三五个箱子，成本也不会太低。&lt;br/&gt;&lt;br/&gt;但这个benchmark会极大吸引广泛制造业对于general purpose robot的真正兴趣，一旦哪个VLM Agent+机械臂控制手柄+密密麻麻摄像头的完整robot setup把上面任务完成了60%，大概率会来验证一个具体分数，作为给广大制造业客户推销的真实标准。&lt;br/&gt;&lt;br/&gt;我预计波音、honeywell、苹果、本田、丰田、富士康会成为这个类型机器人的第一批客户，如果一台机器人成本10万刀，他们会毫不犹豫地采购上万台，并且迅速部署在他们及其关键的领域。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;我不知道能商业化的general purpose robot最终技术路线是什么样子，&lt;br/&gt;&lt;br/&gt;但是我知道一个现阶段能真正开始让一批潜在全球客户们认真考虑商业化的general purpose robot的benchmark到底应该如何设计，至少应该包含四个部分：&lt;br/&gt;&lt;br/&gt;1. 大量的手写文字工作，包括正确填写表格、画图、勾选、涂改等等工作；&lt;br/&gt;&lt;br/&gt;2. 一些基础的机械操作工作，包括开关阀门，用工具拧螺丝，用工具焊接，用工具拧螺丝，剪断铁丝，用胶带绑住管道，用手工钻头在正确位置上打孔，甚至正确在现有CNC机床上输入和调试逻辑修改配置并且手工换刀和送料；&lt;br/&gt;&lt;br/&gt;3. 一些基础的电子电气电工操作工作，包括根据复杂的电路图正确接线，正确用万用表读电压电阻电流，正确手工调示波器读取波形，正确合规合理在PCB板子上焊电阻或者调试整个电路，正确抓取数据线和电源线并且正确牢固插入接口中；&lt;br/&gt;&lt;br/&gt;4. 一些其他常见且高频使用的工程类操作，比如读取和配置仪表和传感器，正确操作卡尺和卷尺，正确按急停按钮，正确使用手电筒辅助照明等等。&lt;br/&gt;&lt;br/&gt;如果还有第五部分，就是把上面四个部分全部交叉进来，一边接电线，一边读示波器，一边调试，一边在表格上勾选checklist，一边找虚焊或者更换元器件，一边拿着手电筒找铭牌，弄几个超长无敌长的超长任务，看看完成率有多高。&lt;br/&gt;&lt;br/&gt;目前我的观点是：&lt;br/&gt;&lt;br/&gt;1. 如果一个不用移动的一套M摄像头+N机械臂的general purpose robot整套setup完成上面这几个部分，拿到一个很好的分数，达到一个可用的程度，&lt;br/&gt;&lt;br/&gt;会吸引全世界的一批制造业客户成为真正的潜在客户，开始真金白银几万几十万地掏钱买这种general purpose robot大范围落地，在最急缺也是最需要降人工成本的制造业生产线上真正大规模代替人类。&lt;br/&gt;&lt;br/&gt;2. 这个benchmark依然非常超前，如果按照这个路线设计，满分100分，目前所有robot都会只有0分，&lt;br/&gt;&lt;br/&gt;但是按照现有model和setup改进更新的速度，未来5年内会至少达到一个60分的水平，会真正开始在制造业、设备检修、现场、交通物流场景大规模替代人类；&lt;br/&gt;&lt;br/&gt;3. 这个benchmark可以实物化并且标准化，体积不会太小，大概需要3*3的大箱子装三五个箱子，成本也不会太低。&lt;br/&gt;&lt;br/&gt;但这个benchmark会极大吸引广泛制造业对于general purpose robot的真正兴趣，一旦哪个VLM Agent+机械臂控制手柄+密密麻麻摄像头的完整robot setup把上面任务完成了60%，大概率会来验证一个具体分数，作为给广大制造业客户推销的真实标准。&lt;br/&gt;&lt;br/&gt;我预计波音、honeywell、苹果、本田、丰田、富士康会成为这个类型机器人的第一批客户，如果一台机器人成本10万刀，他们会毫不犹豫地采购上万台，并且迅速部署在他们及其关键的领域。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2133569219014918549</guid>
-      <pubDate>Thu, 17 Dec 2026 14:25:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>RT @fiapp_pro: 创业最短路径定律，如果你的 ai 产品实现一个功能道路曲折，但最后可以交付， 那么一</title>
-      <link>https://x.com/fiapp_pro/status/2133547516746772738</link>
-      <description>&lt;p&gt;创业最短路径定律，如果你的 ai 产品实现一个功能道路曲折，但最后可以交付，&lt;br/&gt;&lt;br/&gt;那么一定会被 OpenAI anthropic 通过基础模型能力做出来然后将你的产品一击必杀。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;创业最短路径定律，如果你的 ai 产品实现一个功能道路曲折，但最后可以交付，&lt;br/&gt;&lt;br/&gt;那么一定会被 OpenAI anthropic 通过基础模型能力做出来然后将你的产品一击必杀。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fiapp_pro/status/2133547516746772738</guid>
-      <pubDate>Thu, 17 Dec 2026 12:59:02 +0000</pubDate>
     </item>
   </channel>
 </rss>
