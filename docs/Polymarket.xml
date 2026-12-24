@@ -6,7 +6,15 @@
     <description>Posts from x.com/Polymarket</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 24 Dec 2026 08:26:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 09:28:00 +0000</lastBuildDate>
+    <item>
+      <title>突发新闻：丰田现在生产的混合动力汽车数量首次超过纯汽油汽车。</title>
+      <link>https://x.com/Polymarket/status/2136031125080342817</link>
+      <description>&lt;p&gt;突发新闻：丰田现在生产的混合动力汽车数量首次超过纯汽油汽车。&lt;/p&gt;&lt;p&gt;BREAKING: Toyota now produces more hybrid vehicles than gasoline-only cars for the first time in its history.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;突发新闻：丰田现在生产的混合动力汽车数量首次超过纯汽油汽车。&lt;/p&gt;&lt;p&gt;BREAKING: Toyota now produces more hybrid vehicles than gasoline-only cars for the first time in its history.&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/Polymarket/status/2136031125080342817</guid>
+      <pubDate>Thu, 24 Dec 2026 09:28:00 +0000</pubDate>
+    </item>
     <item>
       <title>突发事件：肯尼亚在连续 42 天没有新感染病例后正式宣布本国已消除埃博拉病毒。</title>
       <link>https://x.com/Polymarket/status/2136015521355059299</link>
@@ -850,14 +858,6 @@
       <content:encoded>&lt;p&gt;🚨 新多元市场：Anthropic 会在 2028 年之前成为世界上最大的公司吗？&lt;br/&gt;&lt;br/&gt;https://polymarket.com/r/iOtWXrL&lt;/p&gt;&lt;p&gt;🚨 NEW POLYMARKET: Will Anthropic be the world&amp;#x27;s largest company before 2028?&lt;br/&gt;&lt;br/&gt;https://polymarket.com/r/iOtWXrL&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/Polymarket/status/2135725611234840797</guid>
       <pubDate>Wed, 23 Dec 2026 13:14:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>最新消息：NASA 称赞 SpaceX 的星舰回收是迈向完全可重复使用航天的重要一步。</title>
-      <link>https://x.com/Polymarket/status/2135715293544497422</link>
-      <description>&lt;p&gt;最新消息：NASA 称赞 SpaceX 的星舰回收是迈向完全可重复使用航天的重要一步。&lt;/p&gt;&lt;p&gt;JUST IN: NASA praises SpaceX’s Starship recovery as a significant step toward fully reusable spaceflight.&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;最新消息：NASA 称赞 SpaceX 的星舰回收是迈向完全可重复使用航天的重要一步。&lt;/p&gt;&lt;p&gt;JUST IN: NASA praises SpaceX’s Starship recovery as a significant step toward fully reusable spaceflight.&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/Polymarket/status/2135715293544497422</guid>
-      <pubDate>Wed, 23 Dec 2026 12:33:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
