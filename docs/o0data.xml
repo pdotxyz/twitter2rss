@@ -6,7 +6,17 @@
     <description>Posts from x.com/o0data</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 23 Dec 2026 22:40:51 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 23:44:29 +0000</lastBuildDate>
+    <item>
+      <title>https://x.com/o0data/status/2111840542661488787</title>
+      <link>https://x.com/o0data/status/2135884280488513634</link>
+      <description>&lt;p&gt;https://x.com/o0data/status/2111840542661488787&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/o0data/status/2111840542661488787"&gt;@o0data&lt;/a&gt;&lt;/p&gt;&lt;p&gt;iHappyParty - Party Games &amp;amp; Icebreakers&lt;br/&gt;聚会破冰小游戏&lt;br/&gt;&lt;br/&gt;#IAP #内购限免&lt;br/&gt;&lt;br/&gt;https://apps.apple.com/app/id6792434331&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HU7Dx83WgAAUlqw.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;https://x.com/o0data/status/2111840542661488787&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/o0data/status/2111840542661488787"&gt;@o0data&lt;/a&gt;&lt;/p&gt;&lt;p&gt;iHappyParty - Party Games &amp;amp; Icebreakers&lt;br/&gt;聚会破冰小游戏&lt;br/&gt;&lt;br/&gt;#IAP #内购限免&lt;br/&gt;&lt;br/&gt;https://apps.apple.com/app/id6792434331&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HU7Dx83WgAAUlqw.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/o0data/status/2135884280488513634</guid>
+      <pubDate>Wed, 23 Dec 2026 23:44:29 +0000</pubDate>
+    </item>
     <item>
       <title>Chat Wrapped 2026 by Lore 聊天记录回顾分析 #IAP #内购限免 https://apps.apple.com</title>
       <link>https://x.com/o0data/status/2135868266631602384</link>
@@ -982,16 +992,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ9y98TXMAAhH29.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/o0data/status/2134551160274997558</guid>
       <pubDate>Sun, 20 Dec 2026 07:27:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>1000xRESIST #Game #游戏限免 https://store.epicgames.com/p/1000xresist-fd0537</title>
-      <link>https://x.com/o0data/status/2134546766636920904</link>
-      <description>&lt;p&gt;1000xRESIST&lt;br/&gt;&lt;br/&gt;#Game #游戏限免&lt;br/&gt;&lt;br/&gt;https://store.epicgames.com/p/1000xresist-fd0537&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ9u9y9XoAAPflM.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;1000xRESIST&lt;br/&gt;&lt;br/&gt;#Game #游戏限免&lt;br/&gt;&lt;br/&gt;https://store.epicgames.com/p/1000xresist-fd0537&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ9u9y9XoAAPflM.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/o0data/status/2134546766636920904</guid>
-      <pubDate>Sun, 20 Dec 2026 07:09:41 +0000</pubDate>
     </item>
   </channel>
 </rss>
