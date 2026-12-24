@@ -6,7 +6,19 @@
     <description>Posts from x.com/turingou</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 24 Dec 2026 05:59:04 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 06:35:13 +0000</lastBuildDate>
+    <item>
+      <title>这也是我今年下半年以来的工作方式</title>
+      <link>https://x.com/turingou/status/2135987641900494891</link>
+      <description>&lt;p&gt;这也是我今年下半年以来的工作方式&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaSNb_ya0AAdzHq.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/bcherny/status/2135821781680509089"&gt;@bcherny&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我在 2024 年创建了 Claude Code。从那时起，团队发布了许多新功能，模型也变得更加强大。&lt;br/&gt;&lt;br/&gt;自从我上次分享如何使用 Claude Code 以来，发生了很多变化。我现在使用它的方式与一年前不同。&lt;br/&gt;&lt;br/&gt;所以就这样吧。这就是我今天使用 Claude Code 的方式。&lt;/p&gt;&lt;p&gt;I created Claude Code in 2024. Since then, the team has shipped so many new features, and the model has become way more capable.&lt;br/&gt;&lt;br/&gt;A lot has changed since the last time I shared how I use Claude Code. The way I use it now is different than how I used it a year ago.&lt;br/&gt;&lt;br/&gt;So here goes. This is how I use Claude Code today.&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;这也是我今年下半年以来的工作方式&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaSNb_ya0AAdzHq.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/bcherny/status/2135821781680509089"&gt;@bcherny&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我在 2024 年创建了 Claude Code。从那时起，团队发布了许多新功能，模型也变得更加强大。&lt;br/&gt;&lt;br/&gt;自从我上次分享如何使用 Claude Code 以来，发生了很多变化。我现在使用它的方式与一年前不同。&lt;br/&gt;&lt;br/&gt;所以就这样吧。这就是我今天使用 Claude Code 的方式。&lt;/p&gt;&lt;p&gt;I created Claude Code in 2024. Since then, the team has shipped so many new features, and the model has become way more capable.&lt;br/&gt;&lt;br/&gt;A lot has changed since the last time I shared how I use Claude Code. The way I use it now is different than how I used it a year ago.&lt;br/&gt;&lt;br/&gt;So here goes. This is how I use Claude Code today.&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/turingou/status/2135987641900494891</guid>
+      <pubDate>Thu, 24 Dec 2026 06:35:13 +0000</pubDate>
+    </item>
     <item>
       <title>Claude project 当中的项目终于可以互相通信了！</title>
       <link>https://x.com/turingou/status/2135978544761364622</link>
