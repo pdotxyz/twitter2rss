@@ -38,6 +38,14 @@
       <pubDate>Thu, 24 Dec 2026 05:56:26 +0000</pubDate>
     </item>
     <item>
+      <title>RT @servasyy_ai: 这两天都在吵 Muse 1.5 能不能把 Qwen4 拉下马。 拿老显卡跑完才发现，都只说了一半：</title>
+      <link>https://x.com/servasyy_ai/status/2135972894606012785</link>
+      <description>&lt;p&gt;这两天都在吵 Muse 1.5 能不能把 Qwen4 拉下马。&lt;br/&gt;&lt;br/&gt;拿老显卡跑完才发现，都只说了一半：写代码 Qwen4 确实干不过它，可一到读大文件、写中文，Muse 比不上Qwen4的速度。&lt;br/&gt;&lt;br/&gt;具体如何？看完👇文章就明白 https://x.com/i/article/2135970213132959744&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;这两天都在吵 Muse 1.5 能不能把 Qwen4 拉下马。&lt;br/&gt;&lt;br/&gt;拿老显卡跑完才发现，都只说了一半：写代码 Qwen4 确实干不过它，可一到读大文件、写中文，Muse 比不上Qwen4的速度。&lt;br/&gt;&lt;br/&gt;具体如何？看完👇文章就明白 https://x.com/i/article/2135970213132959744&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/servasyy_ai/status/2135972894606012785</guid>
+      <pubDate>Thu, 24 Dec 2026 05:36:37 +0000</pubDate>
+    </item>
+    <item>
       <title>这也太棒了吧～ 搞起来 一个更现代的家宽中控台，在你原有 OpenWrt 旁边挂个独立的 Go</title>
       <link>https://x.com/geekbb/status/2135930230460268836</link>
       <description>&lt;p&gt;这也太棒了吧～ 搞起来&lt;br/&gt;&lt;br/&gt;一个更现代的家宽中控台，在你原有 OpenWrt 旁边挂个独立的 Go 后端 + 网页控制台，不替换 LuCI，也不动原有的拨号和防火墙。&lt;br/&gt;&lt;br/&gt;可以直接调用底层（nftables 限速/断网、Mihomo 切代理、读网口/磁盘/Docker），再加一个独立守护进程和 :4443 救援页防止改错配置失联。&lt;br/&gt;&lt;br/&gt;https://github.com/imetn/homelab-os&lt;/p&gt;
@@ -1056,14 +1064,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY-tYxsa0AAiRXl.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2130112251780890703</guid>
       <pubDate>Tue, 08 Dec 2026 01:28:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>人类很快就能在 12 个月以内见证相当一千年的科学进步和发明创造。</title>
-      <link>https://x.com/geekbb/status/2129931388623409534</link>
-      <description>&lt;p&gt;人类很快就能在 12 个月以内见证相当一千年的科学进步和发明创造。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;人类很快就能在 12 个月以内见证相当一千年的科学进步和发明创造。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2129931388623409534</guid>
-      <pubDate>Mon, 07 Dec 2026 13:29:49 +0000</pubDate>
     </item>
   </channel>
 </rss>
