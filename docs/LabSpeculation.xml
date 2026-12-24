@@ -6,7 +6,17 @@
     <description>Posts from x.com/LabSpeculation</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 24 Dec 2026 00:07:40 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 01:22:57 +0000</lastBuildDate>
+    <item>
+      <title>Claude 写了 222 篇密码学笔记放到网上，比特币从 45289 一路冲到 49588，三个半小时</title>
+      <link>https://x.com/LabSpeculation/status/2135909057039081768</link>
+      <description>&lt;p&gt;Claude 写了 222 篇密码学笔记放到网上，比特币从 45289 一路冲到 49588，三个半小时涨了 4300 美元。&lt;br/&gt;&lt;br/&gt;这批笔记是 Anthropic 在北京时间 23 号凌晨 2 点 49 分放出来的，前面一个半小时基本没人理😂&lt;br/&gt;&lt;br/&gt;到了 4 点 25 分，比特币 5 分钟就拉了 1000 美元，看的都是第 11 篇，讲比特币怎么防量子计算机。&lt;br/&gt;&lt;br/&gt;比特币的钱包靠签名来保护，量子计算机要是做得足够强，就有可能把签名破解掉，钱就被人转走了，12 月初美国情报部门出来催大家赶紧升级，比特币直接跌到过 40833。&lt;br/&gt;&lt;br/&gt;现在有个方案，是比特币开发者 Antoine Poinsot 和另外九个人写的。&lt;br/&gt;&lt;br/&gt;每一笔币配两把锁，平时用现在这把，另外再留一把量子计算机打不开的，哪天量子真的来了，就把旧的那把停掉，用备用的那把。&lt;br/&gt;&lt;br/&gt;Claude 做的就是把这个方案从头到尾挑了一遍毛病，比如旧锁停掉以后，两个人共用的支付通道里，有一方可能把钱卡住，手续费也会变贵。&lt;br/&gt;&lt;br/&gt;它看的是 12 月初那一版，后来开发者又改过一次。&lt;br/&gt;&lt;br/&gt;做空的人这次比较难受，OKX 上一个多小时就爆了 2230 万美元的空单，多单只爆了 32 万。&lt;br/&gt;&lt;br/&gt;Anthropic 自己写得很清楚，这些都是没打磨过的草稿，也没说过跟币价有关系，比特币开发者 1 月份还会出一份正式的路线图，到时候再看吧。&lt;br/&gt;&lt;br/&gt;一份草稿就能涨这么多，看得出来这个月大家是真的被吓坏了。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaRFkbtbcAAQxZY.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Claude 写了 222 篇密码学笔记放到网上，比特币从 45289 一路冲到 49588，三个半小时涨了 4300 美元。&lt;br/&gt;&lt;br/&gt;这批笔记是 Anthropic 在北京时间 23 号凌晨 2 点 49 分放出来的，前面一个半小时基本没人理😂&lt;br/&gt;&lt;br/&gt;到了 4 点 25 分，比特币 5 分钟就拉了 1000 美元，看的都是第 11 篇，讲比特币怎么防量子计算机。&lt;br/&gt;&lt;br/&gt;比特币的钱包靠签名来保护，量子计算机要是做得足够强，就有可能把签名破解掉，钱就被人转走了，12 月初美国情报部门出来催大家赶紧升级，比特币直接跌到过 40833。&lt;br/&gt;&lt;br/&gt;现在有个方案，是比特币开发者 Antoine Poinsot 和另外九个人写的。&lt;br/&gt;&lt;br/&gt;每一笔币配两把锁，平时用现在这把，另外再留一把量子计算机打不开的，哪天量子真的来了，就把旧的那把停掉，用备用的那把。&lt;br/&gt;&lt;br/&gt;Claude 做的就是把这个方案从头到尾挑了一遍毛病，比如旧锁停掉以后，两个人共用的支付通道里，有一方可能把钱卡住，手续费也会变贵。&lt;br/&gt;&lt;br/&gt;它看的是 12 月初那一版，后来开发者又改过一次。&lt;br/&gt;&lt;br/&gt;做空的人这次比较难受，OKX 上一个多小时就爆了 2230 万美元的空单，多单只爆了 32 万。&lt;br/&gt;&lt;br/&gt;Anthropic 自己写得很清楚，这些都是没打磨过的草稿，也没说过跟币价有关系，比特币开发者 1 月份还会出一份正式的路线图，到时候再看吧。&lt;br/&gt;&lt;br/&gt;一份草稿就能涨这么多，看得出来这个月大家是真的被吓坏了。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaRFkbtbcAAQxZY.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/LabSpeculation/status/2135909057039081768</guid>
+      <pubDate>Thu, 24 Dec 2026 01:22:57 +0000</pubDate>
+    </item>
     <item>
       <title>今天开始就是美股一年里最容易涨的 7 个交易日，过去 76 年里涨了 58 年，胜率 76%，</title>
       <link>https://x.com/LabSpeculation/status/2135890111053373481</link>
