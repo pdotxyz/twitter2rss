@@ -6,7 +6,37 @@
     <description>Posts from x.com/lidangzzz</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 24 Dec 2026 04:45:56 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 13:35:06 +0000</lastBuildDate>
+    <item>
+      <title>我讲了好几次具身智能必须立刻落地制造业，解决商业闭环的问题。 我今天就来讲一个最</title>
+      <link>https://x.com/lidangzzz/status/2136093310754132250</link>
+      <description>&lt;p&gt;我讲了好几次具身智能必须立刻落地制造业，解决商业闭环的问题。&lt;br/&gt;&lt;br/&gt;我今天就来讲一个最真实的问题。&lt;br/&gt;&lt;br/&gt;冲压机就是一个最尖锐的问题，极大规模的生产线冲压机都是全自动的，手动冲压机都是小批量（1000单以下）标准化产品的必经之路。&lt;br/&gt;&lt;br/&gt;中国每年有~3万人因为冲压机把手臂、手指彻底压残压废， 大多数会断掉几根手指或者手指的一部分，失去部分劳动能力，少数人会彻底断掉双臂，后半辈子生活不能自理。&lt;br/&gt;&lt;br/&gt;对于大批量的标准化产品，比如汽车、手机壳、冰箱、微波炉，大型智能全自动生产线每年几万几十万件生产，冲压机都是其中一个环节，不会有任何安全问题，因为全部自动化，&lt;br/&gt;&lt;br/&gt;对于小批量或者某些非标场景，比如小批量的电三轮，锅，灶具，在这些小作坊里，冲压机取料就必须全部100%依赖人工去解决，所以每年在江浙沪和长三角都有大批工人因为工作不规范导致终身残疾。&lt;br/&gt;&lt;br/&gt;同时因为冲压机的工作是最危险的，所以冲压机几乎是工厂非工程岗位里收入最高的，基本上在浙江一天也要500块钱。&lt;br/&gt;&lt;br/&gt;这是我在抖音上一个好兄弟告诉我的，他之前两条胳膊还在的时候，天天在抖音上炫耀初中毕业就干冲压机，天天嚼槟榔，过日子非常爽。&lt;br/&gt;&lt;br/&gt;而这恰恰就是gpt-6+VLM Agent+三个机械臂手柄controller+三个摄像头的最正确的一个落地场景。&lt;br/&gt;&lt;br/&gt;对于所有小批量（1000单以下）的生产场景，三个机械臂柔性组成小生产线，自动化识别，自动化上料，完成这些小批量和非标需求，恰恰解决了最危险的问题，&lt;br/&gt;&lt;br/&gt;同时这个成本是非常容易收回来的，因为这种工厂老板除了每天500块钱的工资，还要承担极高的工伤赔偿，比如上面那个兄弟一次性赔了100多万，直接把小作坊厂子老板干废了，&lt;br/&gt;&lt;br/&gt;而这种机器的真实成本大概在3万块钱上下，留出来70%的margin可以卖到10万左右，&lt;br/&gt;&lt;br/&gt;同时按照立党LLM第一性原理，模型一定越来越便宜、越来越智能、越来越快，LLM运营的成本一定能继续往下降。&lt;br/&gt;&lt;br/&gt;@chengzhuo_long 这就是我跟你说的这个道理，&lt;br/&gt;&lt;br/&gt;传统制造业工厂、油田、交通、通信设施，全部需要大范围改造，就是每个地方蹲三个机械臂，五个摄像头，用VLM Agent去控制高重复性但又无法大规模投入几千万生产线的操作，&lt;br/&gt;&lt;br/&gt;或者大型设备盯着仪器仪表，倒班值班值夜班伺服盯着，一旦出现紧急情况，现场用机械臂做简单处理，比如急停、按按钮、拧阀门之类的。&lt;br/&gt;&lt;br/&gt;这才是具身智能这一轮能落地的最真实场景，也是最迫切最紧急商业化闭环的场景。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaTqDZUWcAAcdB-.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;我讲了好几次具身智能必须立刻落地制造业，解决商业闭环的问题。&lt;br/&gt;&lt;br/&gt;我今天就来讲一个最真实的问题。&lt;br/&gt;&lt;br/&gt;冲压机就是一个最尖锐的问题，极大规模的生产线冲压机都是全自动的，手动冲压机都是小批量（1000单以下）标准化产品的必经之路。&lt;br/&gt;&lt;br/&gt;中国每年有~3万人因为冲压机把手臂、手指彻底压残压废， 大多数会断掉几根手指或者手指的一部分，失去部分劳动能力，少数人会彻底断掉双臂，后半辈子生活不能自理。&lt;br/&gt;&lt;br/&gt;对于大批量的标准化产品，比如汽车、手机壳、冰箱、微波炉，大型智能全自动生产线每年几万几十万件生产，冲压机都是其中一个环节，不会有任何安全问题，因为全部自动化，&lt;br/&gt;&lt;br/&gt;对于小批量或者某些非标场景，比如小批量的电三轮，锅，灶具，在这些小作坊里，冲压机取料就必须全部100%依赖人工去解决，所以每年在江浙沪和长三角都有大批工人因为工作不规范导致终身残疾。&lt;br/&gt;&lt;br/&gt;同时因为冲压机的工作是最危险的，所以冲压机几乎是工厂非工程岗位里收入最高的，基本上在浙江一天也要500块钱。&lt;br/&gt;&lt;br/&gt;这是我在抖音上一个好兄弟告诉我的，他之前两条胳膊还在的时候，天天在抖音上炫耀初中毕业就干冲压机，天天嚼槟榔，过日子非常爽。&lt;br/&gt;&lt;br/&gt;而这恰恰就是gpt-6+VLM Agent+三个机械臂手柄controller+三个摄像头的最正确的一个落地场景。&lt;br/&gt;&lt;br/&gt;对于所有小批量（1000单以下）的生产场景，三个机械臂柔性组成小生产线，自动化识别，自动化上料，完成这些小批量和非标需求，恰恰解决了最危险的问题，&lt;br/&gt;&lt;br/&gt;同时这个成本是非常容易收回来的，因为这种工厂老板除了每天500块钱的工资，还要承担极高的工伤赔偿，比如上面那个兄弟一次性赔了100多万，直接把小作坊厂子老板干废了，&lt;br/&gt;&lt;br/&gt;而这种机器的真实成本大概在3万块钱上下，留出来70%的margin可以卖到10万左右，&lt;br/&gt;&lt;br/&gt;同时按照立党LLM第一性原理，模型一定越来越便宜、越来越智能、越来越快，LLM运营的成本一定能继续往下降。&lt;br/&gt;&lt;br/&gt;@chengzhuo_long 这就是我跟你说的这个道理，&lt;br/&gt;&lt;br/&gt;传统制造业工厂、油田、交通、通信设施，全部需要大范围改造，就是每个地方蹲三个机械臂，五个摄像头，用VLM Agent去控制高重复性但又无法大规模投入几千万生产线的操作，&lt;br/&gt;&lt;br/&gt;或者大型设备盯着仪器仪表，倒班值班值夜班伺服盯着，一旦出现紧急情况，现场用机械臂做简单处理，比如急停、按按钮、拧阀门之类的。&lt;br/&gt;&lt;br/&gt;这才是具身智能这一轮能落地的最真实场景，也是最迫切最紧急商业化闭环的场景。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaTqDZUWcAAcdB-.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2136093310754132250</guid>
+      <pubDate>Thu, 24 Dec 2026 13:35:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>一击JEPA彻底解决 这是真正的一击即中</title>
+      <link>https://x.com/lidangzzz/status/2136086942865375583</link>
+      <description>&lt;p&gt;一击JEPA彻底解决&lt;br/&gt;&lt;br/&gt;这是真正的一击即中&lt;/p&gt;&lt;p&gt;one-shot JEPA is completely solved&lt;br/&gt;&lt;br/&gt;this is the TRUE ONE-SHOT&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaTndNTWIAA8py3.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;一击JEPA彻底解决&lt;br/&gt;&lt;br/&gt;这是真正的一击即中&lt;/p&gt;&lt;p&gt;one-shot JEPA is completely solved&lt;br/&gt;&lt;br/&gt;this is the TRUE ONE-SHOT&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaTndNTWIAA8py3.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2136086942865375583</guid>
+      <pubDate>Thu, 24 Dec 2026 13:09:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>大约是15年前，梅派大青衣史依弘在建党90周年央视直播晚会唱的杜鹃山。 真的力压当年</title>
+      <link>https://x.com/lidangzzz/status/2136086388185436562</link>
+      <description>&lt;p&gt;大约是15年前，梅派大青衣史依弘在建党90周年央视直播晚会唱的杜鹃山。&lt;br/&gt;&lt;br/&gt;真的力压当年的李胜素赵秀君迟小秋李海燕管波一头，和鼎盛时期的刘桂娟五五开，影视行业也没几个人能比拼的。&lt;br/&gt;&lt;br/&gt;你现在明白了为什么李诚儒要抛弃原配跟她结婚了吧？&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2136086340609454080/img/34jIdCCOxecSJspp.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;大约是15年前，梅派大青衣史依弘在建党90周年央视直播晚会唱的杜鹃山。&lt;br/&gt;&lt;br/&gt;真的力压当年的李胜素赵秀君迟小秋李海燕管波一头，和鼎盛时期的刘桂娟五五开，影视行业也没几个人能比拼的。&lt;br/&gt;&lt;br/&gt;你现在明白了为什么李诚儒要抛弃原配跟她结婚了吧？&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2136086340609454080/img/34jIdCCOxecSJspp.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2136086388185436562</guid>
+      <pubDate>Thu, 24 Dec 2026 13:07:36 +0000</pubDate>
+    </item>
     <item>
       <title>乐死我了，暗涌（国服鲁班第二）说输了吃屎，结果真输了。 看看国服鲁班第二什么时候</title>
       <link>https://x.com/lidangzzz/status/2135960142801678670</link>
@@ -886,32 +916,6 @@
       <content:encoded>&lt;p&gt;圣土化让整个提瓦特大陆彻底陷入一场战争，七个国家开始联手对抗天理，太宏大了，太震撼了。&lt;br/&gt;&lt;br/&gt;我一直说，纳塔、挪德卡莱、空之神殿、至冬、对抗天理，整个《原神》最近一年多的剧情一直是高潮，一直是史诗级的叙事。&lt;br/&gt;&lt;br/&gt;《原神》剧情这次可以彻底打败《奥德赛》《荷马史诗》《百年孤独》了。&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/lidangzzz/status/2133711473927180342</guid>
       <pubDate>Thu, 17 Dec 2026 23:50:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>消费主义是一个非常匪夷所思的东西。 一个小饭馆老板，可能会买第四代住宅、宝马5系、</title>
-      <link>https://x.com/lidangzzz/status/2133698236183437675</link>
-      <description>&lt;p&gt;消费主义是一个非常匪夷所思的东西。&lt;br/&gt;&lt;br/&gt;一个小饭馆老板，可能会买第四代住宅、宝马5系、hermes包、送娃读国际学校——唯独不会自己花钱去吃漂亮饭，人均1000块钱的高端餐饮，端上来一眼就看透你的食材成本、厨艺、供货商，看一眼就骂你老板王八蛋。&lt;br/&gt;&lt;br/&gt;一个县城包工头，可能会吃漂亮饭、买宝马5系， 唯独不愿意自己掏钱买精品第四代住宅，进去看个30分钟就能把小区和楼盘的建安成本、装修、材料、设计看个一清二楚，包装得再奢侈豪华的楼盘割韭菜，割不到包工头们的头上——包工头们想住好房子，都自己找块农村宅基地，自己花100万盖一套300平米的豪宅。&lt;br/&gt;&lt;br/&gt;同样，一个读过PhD或者退学PhD的人，可能会买第四代住宅、吃漂亮饭、买宝马5系，但是绝对不会送孩子读国际学校的——自己US News top 50名校计算机博士毕业了，看着国际学校里这些民办三本本科+英国澳洲教育水硕王八蛋们招摇撞骗，给他们30万的学费完全是侮辱自己的学术训练。&lt;br/&gt;&lt;br/&gt;同样，一个江南皮革厂的老板，也许会买第四代住宅、买宝马5系、吃漂亮饭、送娃读国际学校，但是他看到hermes和LV的5位数的包，一定当场骂出来——因为他自己太明白这个包的真实成本。&lt;br/&gt;&lt;br/&gt;不过每个人都只了解自己的行业，所以消费主义的大坑，绝大多数人还是要挨个踩一遍。&lt;br/&gt;&lt;br/&gt;每个人都是王八蛋，都在互相坑其他不懂的人。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;消费主义是一个非常匪夷所思的东西。&lt;br/&gt;&lt;br/&gt;一个小饭馆老板，可能会买第四代住宅、宝马5系、hermes包、送娃读国际学校——唯独不会自己花钱去吃漂亮饭，人均1000块钱的高端餐饮，端上来一眼就看透你的食材成本、厨艺、供货商，看一眼就骂你老板王八蛋。&lt;br/&gt;&lt;br/&gt;一个县城包工头，可能会吃漂亮饭、买宝马5系， 唯独不愿意自己掏钱买精品第四代住宅，进去看个30分钟就能把小区和楼盘的建安成本、装修、材料、设计看个一清二楚，包装得再奢侈豪华的楼盘割韭菜，割不到包工头们的头上——包工头们想住好房子，都自己找块农村宅基地，自己花100万盖一套300平米的豪宅。&lt;br/&gt;&lt;br/&gt;同样，一个读过PhD或者退学PhD的人，可能会买第四代住宅、吃漂亮饭、买宝马5系，但是绝对不会送孩子读国际学校的——自己US News top 50名校计算机博士毕业了，看着国际学校里这些民办三本本科+英国澳洲教育水硕王八蛋们招摇撞骗，给他们30万的学费完全是侮辱自己的学术训练。&lt;br/&gt;&lt;br/&gt;同样，一个江南皮革厂的老板，也许会买第四代住宅、买宝马5系、吃漂亮饭、送娃读国际学校，但是他看到hermes和LV的5位数的包，一定当场骂出来——因为他自己太明白这个包的真实成本。&lt;br/&gt;&lt;br/&gt;不过每个人都只了解自己的行业，所以消费主义的大坑，绝大多数人还是要挨个踩一遍。&lt;br/&gt;&lt;br/&gt;每个人都是王八蛋，都在互相坑其他不懂的人。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2133698236183437675</guid>
-      <pubDate>Thu, 17 Dec 2026 22:57:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>太初生了</title>
-      <link>https://x.com/lidangzzz/status/2133655196530352322</link>
-      <description>&lt;p&gt;太初生了&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZxEFpLWUAA2yVb.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;太初生了&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZxEFpLWUAA2yVb.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2133655196530352322</guid>
-      <pubDate>Thu, 17 Dec 2026 20:06:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>内部消息：张林将在二十一大接任上海市长</title>
-      <link>https://x.com/lidangzzz/status/2133649901800268010</link>
-      <description>&lt;p&gt;内部消息：张林将在二十一大接任上海市长&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;内部消息：张林将在二十一大接任上海市长&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2133649901800268010</guid>
-      <pubDate>Thu, 17 Dec 2026 19:45:52 +0000</pubDate>
     </item>
   </channel>
 </rss>
