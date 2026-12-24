@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 24 Dec 2026 02:47:05 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:56:26 +0000</lastBuildDate>
+    <item>
+      <title>今年 3 月腾讯云工程师在深圳腾讯大厦北广场摆摊，现场免费为用户安装部署 OpenClaw。</title>
+      <link>https://x.com/geekbb/status/2135977884389159342</link>
+      <description>&lt;p&gt;今年 3 月腾讯云工程师在深圳腾讯大厦北广场摆摊，现场免费为用户安装部署 OpenClaw。&lt;br/&gt;&lt;br/&gt;现场有上千人抱着笔记本、拎着迷你主机甚至拖着装有服务器的行李箱排队，随后多地及百度、360等厂商也陆续开展了类似线下公益部署活动。&lt;br/&gt;&lt;br/&gt;仿佛是上个世纪的事了……&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaSDxrmbgAECeJ-.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;今年 3 月腾讯云工程师在深圳腾讯大厦北广场摆摊，现场免费为用户安装部署 OpenClaw。&lt;br/&gt;&lt;br/&gt;现场有上千人抱着笔记本、拎着迷你主机甚至拖着装有服务器的行李箱排队，随后多地及百度、360等厂商也陆续开展了类似线下公益部署活动。&lt;br/&gt;&lt;br/&gt;仿佛是上个世纪的事了……&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaSDxrmbgAECeJ-.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2135977884389159342</guid>
+      <pubDate>Thu, 24 Dec 2026 05:56:26 +0000</pubDate>
+    </item>
     <item>
       <title>这也太棒了吧～ 搞起来 一个更现代的家宽中控台，在你原有 OpenWrt 旁边挂个独立的 Go</title>
       <link>https://x.com/geekbb/status/2135930230460268836</link>

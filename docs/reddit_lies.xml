@@ -6,7 +6,17 @@
     <description>Posts from x.com/reddit_lies</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 24 Dec 2026 03:02:35 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:03:01 +0000</lastBuildDate>
+    <item>
+      <title>他们讨厌你快乐。</title>
+      <link>https://x.com/reddit_lies/status/2135964440365302256</link>
+      <description>&lt;p&gt;他们讨厌你快乐。&lt;/p&gt;&lt;p&gt;They hate that you&amp;#x27;re happy.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaR4Vv1XIAArUv4.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;他们讨厌你快乐。&lt;/p&gt;&lt;p&gt;They hate that you&amp;#x27;re happy.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaR4Vv1XIAArUv4.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/reddit_lies/status/2135964440365302256</guid>
+      <pubDate>Thu, 24 Dec 2026 05:03:01 +0000</pubDate>
+    </item>
     <item>
       <title>&gt; 同事给了他们一张漂亮的中性节日贺卡 &gt; 他把它给了办公室里的每个人 &gt; 她不喜欢他开</title>
       <link>https://x.com/reddit_lies/status/2135934130772668885</link>
@@ -1012,16 +1022,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaBk6OaWcAAg4bT.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/reddit_lies/status/2134817177089847445</guid>
       <pubDate>Mon, 21 Dec 2026 01:04:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>如果你是一名老师，并且因为学生有点难相处而大发雷霆，那么你就没有资格成为一名老师</title>
-      <link>https://x.com/reddit_lies/status/2134801925363122469</link>
-      <description>&lt;p&gt;如果你是一名老师，并且因为学生有点难相处而大发雷霆，那么你就没有资格成为一名老师。他们是孩子。&lt;/p&gt;&lt;p&gt;If you&amp;#x27;re a teacher and crashing out over students being a little difficult you aren&amp;#x27;t equipped to be a teacher. They are children.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaBXCdpXcAAKUHx.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;如果你是一名老师，并且因为学生有点难相处而大发雷霆，那么你就没有资格成为一名老师。他们是孩子。&lt;/p&gt;&lt;p&gt;If you&amp;#x27;re a teacher and crashing out over students being a little difficult you aren&amp;#x27;t equipped to be a teacher. They are children.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaBXCdpXcAAKUHx.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/reddit_lies/status/2134801925363122469</guid>
-      <pubDate>Mon, 21 Dec 2026 00:03:36 +0000</pubDate>
     </item>
   </channel>
 </rss>

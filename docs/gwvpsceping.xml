@@ -6,7 +6,35 @@
     <description>Posts from x.com/gwvpsceping</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 24 Dec 2026 04:00:01 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:38:11 +0000</lastBuildDate>
+    <item>
+      <title>Claude 本身风控偏严，没有 100% 包不封的办法，只能把触发风控的概率压到最低，核心</title>
+      <link>https://x.com/gwvpsceping/status/2135973288623136847</link>
+      <description>&lt;p&gt;Claude 本身风控偏严，没有 100% 包不封的办法，只能把触发风控的概率压到最低，核心看四点：&lt;br/&gt;&lt;br/&gt;1. 固定且纯净的 IP（最关键）&lt;br/&gt;   - 别用多人共用的机房 IP，也别今天美国明天日本到处切地区，频繁跳 IP 最容易直接封。&lt;br/&gt;   - 尽量固定在一个 Claude 支持地区（如美国、英国、日本；避开香港等不支持地区）的独享原生住宅 / 双 ISP / 家宽 IP。&lt;br/&gt;   - 手头只有机房鸡的话，常见思路是做 WARP 分流，但从稳号角度还是独享家宽/双 ISP 更省心。&lt;br/&gt;&lt;br/&gt;2. 注册与支付环境正常&lt;br/&gt;   - 邮箱用常用正规邮箱（Gmail / Outlook 等），少用临时邮箱或烂大街的接码号段。&lt;br/&gt;   - 订阅 Pro / Max 时尽量别用高风控虚拟卡、频繁换卡或触发拒付，账单地区和常用 IP 地区尽量保持一致。&lt;br/&gt;&lt;br/&gt;3. 使用习惯别像共享/批量号&lt;br/&gt;   - 别多人拼车共用一个号，别短时间多设备跨地区登录，也别高频并发猛刷，浏览器环境尽量固定。&lt;br/&gt;&lt;br/&gt;4. 实在怕封号&lt;br/&gt;   - 网页端订阅风控一直比 API 严；真要长期稳用，走官方 API 或正规云平台（如 Bedrock / Vertex AI）通常比网页号稳不少。&lt;br/&gt;&lt;br/&gt;如果要挑一台独享住宅 / 双 ISP 落地机来固定环境，近期站内可看这几个方向（按地区和预算选）：&lt;br/&gt;- CstoneCloud（圣诞特惠六折，截止 2027-01-31）：美国 / 英国 / 日本住宅双 ISP，月付 ¥24 起，入门门槛低  &lt;br/&gt;  https://www.gwvpsceping.com/21158.html&lt;br/&gt;- ZoroCloud：美国 / 日本 / 英国 / 德国等多地区家宽住宅双 ISP，月付 ¥29.8 起，地区选择多  &lt;br/&gt;  https://www.gwvpsceping.com/21172.html&lt;br/&gt;- SSNAI Cloud：美国 Verizon 双 ISP 家宽，首发 8 折（优惠码 SSNAIZE3NU），$15.99/月起，适合预算足、更看重美国家宽纯净度的  &lt;br/&gt;  https://www.gwvpsceping.com/21164.html&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Claude 本身风控偏严，没有 100% 包不封的办法，只能把触发风控的概率压到最低，核心看四点：&lt;br/&gt;&lt;br/&gt;1. 固定且纯净的 IP（最关键）&lt;br/&gt;   - 别用多人共用的机房 IP，也别今天美国明天日本到处切地区，频繁跳 IP 最容易直接封。&lt;br/&gt;   - 尽量固定在一个 Claude 支持地区（如美国、英国、日本；避开香港等不支持地区）的独享原生住宅 / 双 ISP / 家宽 IP。&lt;br/&gt;   - 手头只有机房鸡的话，常见思路是做 WARP 分流，但从稳号角度还是独享家宽/双 ISP 更省心。&lt;br/&gt;&lt;br/&gt;2. 注册与支付环境正常&lt;br/&gt;   - 邮箱用常用正规邮箱（Gmail / Outlook 等），少用临时邮箱或烂大街的接码号段。&lt;br/&gt;   - 订阅 Pro / Max 时尽量别用高风控虚拟卡、频繁换卡或触发拒付，账单地区和常用 IP 地区尽量保持一致。&lt;br/&gt;&lt;br/&gt;3. 使用习惯别像共享/批量号&lt;br/&gt;   - 别多人拼车共用一个号，别短时间多设备跨地区登录，也别高频并发猛刷，浏览器环境尽量固定。&lt;br/&gt;&lt;br/&gt;4. 实在怕封号&lt;br/&gt;   - 网页端订阅风控一直比 API 严；真要长期稳用，走官方 API 或正规云平台（如 Bedrock / Vertex AI）通常比网页号稳不少。&lt;br/&gt;&lt;br/&gt;如果要挑一台独享住宅 / 双 ISP 落地机来固定环境，近期站内可看这几个方向（按地区和预算选）：&lt;br/&gt;- CstoneCloud（圣诞特惠六折，截止 2027-01-31）：美国 / 英国 / 日本住宅双 ISP，月付 ¥24 起，入门门槛低  &lt;br/&gt;  https://www.gwvpsceping.com/21158.html&lt;br/&gt;- ZoroCloud：美国 / 日本 / 英国 / 德国等多地区家宽住宅双 ISP，月付 ¥29.8 起，地区选择多  &lt;br/&gt;  https://www.gwvpsceping.com/21172.html&lt;br/&gt;- SSNAI Cloud：美国 Verizon 双 ISP 家宽，首发 8 折（优惠码 SSNAIZE3NU），$15.99/月起，适合预算足、更看重美国家宽纯净度的  &lt;br/&gt;  https://www.gwvpsceping.com/21164.html&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2135973288623136847</guid>
+      <pubDate>Thu, 24 Dec 2026 05:38:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>“克劳德怎么样才能不封号”</title>
+      <link>https://x.com/gwvpsceping/status/2135973189792792789</link>
+      <description>&lt;p&gt;“克劳德怎么样才能不封号”&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaSASBJbQAERu1i.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;“克劳德怎么样才能不封号”&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaSASBJbQAERu1i.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2135973189792792789</guid>
+      <pubDate>Thu, 24 Dec 2026 05:37:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>🎄 CSTserver 2026 双旦促销开启！全球服务器限时优惠 裸金属、云服务器、香港站群、</title>
+      <link>https://x.com/gwvpsceping/status/2135972430783054024</link>
+      <description>&lt;p&gt;🎄 CSTserver 2026 双旦促销开启！全球服务器限时优惠&lt;br/&gt;&lt;br/&gt;裸金属、云服务器、香港站群、美国 ISP 家宽服务器及 1G/10G 高带宽服务器，多款产品参与活动。&lt;br/&gt;&lt;br/&gt;🔥 圣诞·元旦专属优惠码：&lt;br/&gt;&lt;br/&gt;- CSTOU4：60% OFF（裸金属服务器、云服务器）&lt;br/&gt;- CSTSERVER：30% OFF（站群、Home IP、1G/10G 高带宽服务器）&lt;br/&gt;&lt;br/&gt;💻 热门套餐推荐：&lt;br/&gt;&lt;br/&gt;裸金属服务器&lt;br/&gt;$10.99/月起｜E5-2620V2｜12线程｜16GB RAM｜120GB SSD｜50Mbps｜不限流量  &lt;br/&gt;CN2 GIA / AS9929 / CMIN2 精品线路可选。&lt;br/&gt;&lt;br/&gt;云服务器&lt;br/&gt;$1.62/月起｜2 vCPU｜2GB RAM｜50GB SSD｜1TB流量｜CN2 精品线路可选。&lt;br/&gt;&lt;br/&gt;香港多 IP 站群服务器&lt;br/&gt;$99.95/月起｜5+253 IP｜12线程｜32GB RAM｜1TB HDD｜50Mbps｜不限流量。&lt;br/&gt;&lt;br/&gt;美国 ISP 家宽物理服务器&lt;br/&gt;$34.42/月起｜E3-1230V2｜16GB RAM｜1TB HDD｜100Mbps｜不限流量｜1个 IPv4。&lt;br/&gt;&lt;br/&gt;全球 1Gbps 高带宽服务器&lt;br/&gt;$36.69/月起｜E3-1230｜16GB RAM｜240GB SSD｜1Gbps｜不限流量。&lt;br/&gt;&lt;br/&gt;中国优化 10Gbps 旗舰服务器&lt;br/&gt;$1890/月｜EPYC 7452｜64线程｜128GB RAM｜16TB NVMe｜10Gbps｜不限流量｜5个 IPv4。&lt;br/&gt;&lt;br/&gt;🎁 多地区机房、多种网络线路及服务器配置可选。&lt;br/&gt;&lt;br/&gt;活动详情及全部套餐：&lt;br/&gt;https://cstserver.com/pages/act/?aff=118&lt;br/&gt;&lt;br/&gt;#CSTserver #VPS #DedicatedServer #CloudServer&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaR_YHaagAAgopf.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;🎄 CSTserver 2026 双旦促销开启！全球服务器限时优惠&lt;br/&gt;&lt;br/&gt;裸金属、云服务器、香港站群、美国 ISP 家宽服务器及 1G/10G 高带宽服务器，多款产品参与活动。&lt;br/&gt;&lt;br/&gt;🔥 圣诞·元旦专属优惠码：&lt;br/&gt;&lt;br/&gt;- CSTOU4：60% OFF（裸金属服务器、云服务器）&lt;br/&gt;- CSTSERVER：30% OFF（站群、Home IP、1G/10G 高带宽服务器）&lt;br/&gt;&lt;br/&gt;💻 热门套餐推荐：&lt;br/&gt;&lt;br/&gt;裸金属服务器&lt;br/&gt;$10.99/月起｜E5-2620V2｜12线程｜16GB RAM｜120GB SSD｜50Mbps｜不限流量  &lt;br/&gt;CN2 GIA / AS9929 / CMIN2 精品线路可选。&lt;br/&gt;&lt;br/&gt;云服务器&lt;br/&gt;$1.62/月起｜2 vCPU｜2GB RAM｜50GB SSD｜1TB流量｜CN2 精品线路可选。&lt;br/&gt;&lt;br/&gt;香港多 IP 站群服务器&lt;br/&gt;$99.95/月起｜5+253 IP｜12线程｜32GB RAM｜1TB HDD｜50Mbps｜不限流量。&lt;br/&gt;&lt;br/&gt;美国 ISP 家宽物理服务器&lt;br/&gt;$34.42/月起｜E3-1230V2｜16GB RAM｜1TB HDD｜100Mbps｜不限流量｜1个 IPv4。&lt;br/&gt;&lt;br/&gt;全球 1Gbps 高带宽服务器&lt;br/&gt;$36.69/月起｜E3-1230｜16GB RAM｜240GB SSD｜1Gbps｜不限流量。&lt;br/&gt;&lt;br/&gt;中国优化 10Gbps 旗舰服务器&lt;br/&gt;$1890/月｜EPYC 7452｜64线程｜128GB RAM｜16TB NVMe｜10Gbps｜不限流量｜5个 IPv4。&lt;br/&gt;&lt;br/&gt;🎁 多地区机房、多种网络线路及服务器配置可选。&lt;br/&gt;&lt;br/&gt;活动详情及全部套餐：&lt;br/&gt;https://cstserver.com/pages/act/?aff=118&lt;br/&gt;&lt;br/&gt;#CSTserver #VPS #DedicatedServer #CloudServer&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaR_YHaagAAgopf.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2135972430783054024</guid>
+      <pubDate>Thu, 24 Dec 2026 05:34:46 +0000</pubDate>
+    </item>
     <item>
       <title>🇺🇸 干杯云 AT&amp;T 美国加州家宽/商宽 VPS 库存更新！ 原生 AT&amp;T 商业宽带 IP，200Mbps </title>
       <link>https://x.com/gwvpsceping/status/2135948586013893003</link>
@@ -892,42 +920,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaN65gTbgAEjitE.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/gwvpsceping/status/2135685836381544855</guid>
       <pubDate>Wed, 23 Dec 2026 10:35:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>DediOne 这波美国 VPS 特价还不错，年付 $20.99 起！🇺🇸 洛杉矶 CMIN2/CUII、三网直连</title>
-      <link>https://x.com/gwvpsceping/status/2135645486526931329</link>
-      <description>&lt;p&gt;DediOne 这波美国 VPS 特价还不错，年付 $20.99 起！🇺🇸&lt;br/&gt;&lt;br/&gt;洛杉矶 CMIN2/CUII、三网直连优化线路都有，另外还有密苏里机房可选。&lt;br/&gt;&lt;br/&gt;📦 年付套餐：&lt;br/&gt;• 洛杉矶 CMIN2：1核2G，$39.99/年&lt;br/&gt;• 洛杉矶优化：2核2G，$25.99/年&lt;br/&gt;• 密苏里：1核2G，$20.99/年&lt;br/&gt;• 密苏里：2核4G，$40.99/年&lt;br/&gt;&lt;br/&gt;部分套餐库存有限，想折腾美国 VPS 的可以看看👇&lt;br/&gt;https://dedione.com/aff.php?aff=204&amp;amp;gid=8&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaNWLCea0AAz57r.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaNWPGTa4AACYTJ.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;DediOne 这波美国 VPS 特价还不错，年付 $20.99 起！🇺🇸&lt;br/&gt;&lt;br/&gt;洛杉矶 CMIN2/CUII、三网直连优化线路都有，另外还有密苏里机房可选。&lt;br/&gt;&lt;br/&gt;📦 年付套餐：&lt;br/&gt;• 洛杉矶 CMIN2：1核2G，$39.99/年&lt;br/&gt;• 洛杉矶优化：2核2G，$25.99/年&lt;br/&gt;• 密苏里：1核2G，$20.99/年&lt;br/&gt;• 密苏里：2核4G，$40.99/年&lt;br/&gt;&lt;br/&gt;部分套餐库存有限，想折腾美国 VPS 的可以看看👇&lt;br/&gt;https://dedione.com/aff.php?aff=204&amp;amp;gid=8&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaNWLCea0AAz57r.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaNWPGTa4AACYTJ.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2135645486526931329</guid>
-      <pubDate>Wed, 23 Dec 2026 07:55:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>时隔20天，大哥也没钱包养VMRack了！ VMRack补货！ 三网精品CN2/9929/CMIN2 — CMCC Re</title>
-      <link>https://x.com/gwvpsceping/status/2135610918570750400</link>
-      <description>&lt;p&gt;时隔20天，大哥也没钱包养VMRack了！&lt;br/&gt;&lt;br/&gt;VMRack补货！&lt;br/&gt;三网精品CN2/9929/CMIN2 — CMCC Return via 9929&lt;br/&gt;三网优化&lt;br/&gt;三网原生&lt;br/&gt;https://www.vmrack.net/zh-CN/deploy-new-instance/vps-hosting?ref_code=5YfBtXAegS3&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaM2XByagAAaSWr.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/gwvpsceping/status/2129231570972368969"&gt;@gwvpsceping&lt;/a&gt;&lt;/p&gt;&lt;p&gt;VMRack这是被哪位大哥包养了？&lt;br/&gt;&lt;br/&gt;洛杉矶两个机房全部售罄，&lt;br/&gt;四条线路也TM全部没货了！&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYyMc42aYAAWUbv.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;时隔20天，大哥也没钱包养VMRack了！&lt;br/&gt;&lt;br/&gt;VMRack补货！&lt;br/&gt;三网精品CN2/9929/CMIN2 — CMCC Return via 9929&lt;br/&gt;三网优化&lt;br/&gt;三网原生&lt;br/&gt;https://www.vmrack.net/zh-CN/deploy-new-instance/vps-hosting?ref_code=5YfBtXAegS3&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaM2XByagAAaSWr.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/gwvpsceping/status/2129231570972368969"&gt;@gwvpsceping&lt;/a&gt;&lt;/p&gt;&lt;p&gt;VMRack这是被哪位大哥包养了？&lt;br/&gt;&lt;br/&gt;洛杉矶两个机房全部售罄，&lt;br/&gt;四条线路也TM全部没货了！&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYyMc42aYAAWUbv.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2135610918570750400</guid>
-      <pubDate>Wed, 23 Dec 2026 05:38:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>干杯云搞了个圣诞·新年活动： 关注他们官方X，回来再登录控制台用 X 账号验证一下，系</title>
-      <link>https://x.com/gwvpsceping/status/2135602466129584291</link>
-      <description>&lt;p&gt;干杯云搞了个圣诞·新年活动：&lt;br/&gt;&lt;br/&gt;关注他们官方X，回来再登录控制台用 X 账号验证一下，系统就把一张 9 折专属码发到你当前的账号。新购、手动续费都能用，有效期到 2027 年 1 月 3 日 24:00（北京时间）。&lt;br/&gt;&lt;br/&gt;https://ganbei.cloud/r/VZYKYAJP&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaMu4-BasAANSoV.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/gwvpsceping/status/2135352032110481895"&gt;@gwvpsceping&lt;/a&gt;&lt;/p&gt;&lt;p&gt;🇺🇸 干杯云 AT&amp;amp;T 加州原生家宽/商宽 VPS：月付 ¥148 起！&lt;br/&gt;&lt;br/&gt;美国加州 AT&amp;amp;T 原生商业宽带 IP，提供多个机房及线路选择，200Mbps 峰值带宽，月流量不限，支持自选 IP（加 ¥30）。&lt;br/&gt;&lt;br/&gt;📦 五款套餐（月付）：&lt;br/&gt;• GREAT-PARK：1核1G / 10G SSD / 200Mbps，¥148&lt;br/&gt;• CORONA：2核2G / 20G SSD / 200Mbps，¥188&lt;br/&gt;• LAKE FOREST：2核2G / 20G SSD / 200Mbps，¥188&lt;br/&gt;• AT&amp;amp;T PRO：2核2G / 20G SSD / 200Mbps，¥188&lt;br/&gt;• PRO 网关升级版：2核2G / 20G SSD / 200Mbps，¥200&lt;br/&gt;&lt;br/&gt;🌐 加州 AT&amp;amp;T 商业宽带 IP&lt;br/&gt;📦 月流量不限&lt;br/&gt;🎯 可选 IP，额外支付 ¥30&lt;br/&gt;💰 免设置费，均为月付价格&lt;br/&gt;&lt;br/&gt;⚠️ 特价套餐不参与会员折扣、优惠码及季付/半年付/年付优惠。&lt;br/&gt;&lt;br/&gt;🛒 https://ganbei.cloud/r/VZYKYAJP&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaJLOIfbwAEq80J.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaJLQ98bgAA1w-w.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;干杯云搞了个圣诞·新年活动：&lt;br/&gt;&lt;br/&gt;关注他们官方X，回来再登录控制台用 X 账号验证一下，系统就把一张 9 折专属码发到你当前的账号。新购、手动续费都能用，有效期到 2027 年 1 月 3 日 24:00（北京时间）。&lt;br/&gt;&lt;br/&gt;https://ganbei.cloud/r/VZYKYAJP&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaMu4-BasAANSoV.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/gwvpsceping/status/2135352032110481895"&gt;@gwvpsceping&lt;/a&gt;&lt;/p&gt;&lt;p&gt;🇺🇸 干杯云 AT&amp;amp;T 加州原生家宽/商宽 VPS：月付 ¥148 起！&lt;br/&gt;&lt;br/&gt;美国加州 AT&amp;amp;T 原生商业宽带 IP，提供多个机房及线路选择，200Mbps 峰值带宽，月流量不限，支持自选 IP（加 ¥30）。&lt;br/&gt;&lt;br/&gt;📦 五款套餐（月付）：&lt;br/&gt;• GREAT-PARK：1核1G / 10G SSD / 200Mbps，¥148&lt;br/&gt;• CORONA：2核2G / 20G SSD / 200Mbps，¥188&lt;br/&gt;• LAKE FOREST：2核2G / 20G SSD / 200Mbps，¥188&lt;br/&gt;• AT&amp;amp;T PRO：2核2G / 20G SSD / 200Mbps，¥188&lt;br/&gt;• PRO 网关升级版：2核2G / 20G SSD / 200Mbps，¥200&lt;br/&gt;&lt;br/&gt;🌐 加州 AT&amp;amp;T 商业宽带 IP&lt;br/&gt;📦 月流量不限&lt;br/&gt;🎯 可选 IP，额外支付 ¥30&lt;br/&gt;💰 免设置费，均为月付价格&lt;br/&gt;&lt;br/&gt;⚠️ 特价套餐不参与会员折扣、优惠码及季付/半年付/年付优惠。&lt;br/&gt;&lt;br/&gt;🛒 https://ganbei.cloud/r/VZYKYAJP&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaJLOIfbwAEq80J.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaJLQ98bgAA1w-w.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2135602466129584291</guid>
-      <pubDate>Wed, 23 Dec 2026 05:04:40 +0000</pubDate>
     </item>
   </channel>
 </rss>
