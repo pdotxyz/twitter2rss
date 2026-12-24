@@ -6,7 +6,17 @@
     <description>Posts from x.com/dotey</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 24 Dec 2026 06:58:41 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 18:35:54 +0000</lastBuildDate>
+    <item>
+      <title>Alma 开源了，关注了很久，非常优秀的 Agent 产品 👍</title>
+      <link>https://x.com/dotey/status/2136169009112404176</link>
+      <description>&lt;p&gt;Alma 开源了，关注了很久，非常优秀的 Agent 产品 👍&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/yetone/status/2136138336209432857"&gt;@yetone&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Alma 开源了。&lt;br/&gt;&lt;br/&gt;桌面端、iOS、Android 和服务端的代码都在这里，MIT 协议。&lt;br/&gt;&lt;br/&gt;https://github.com/yetone/alma&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2136138208962617348/img/iv4srJ7A8NlEWZjw.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;Alma 开源了，关注了很久，非常优秀的 Agent 产品 👍&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/yetone/status/2136138336209432857"&gt;@yetone&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Alma 开源了。&lt;br/&gt;&lt;br/&gt;桌面端、iOS、Android 和服务端的代码都在这里，MIT 协议。&lt;br/&gt;&lt;br/&gt;https://github.com/yetone/alma&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2136138208962617348/img/iv4srJ7A8NlEWZjw.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/dotey/status/2136169009112404176</guid>
+      <pubDate>Thu, 24 Dec 2026 18:35:54 +0000</pubDate>
+    </item>
     <item>
       <title>这是一个非常好的技巧，让 AI 做个视频给你解释代码库或者概念，我也常用，但是我用的</title>
       <link>https://x.com/dotey/status/2135993548679827766</link>
@@ -1038,16 +1048,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/pierceboggan/status/2133350371473117567"&gt;@pierceboggan&lt;/a&gt;&lt;/p&gt;&lt;p&gt;GitHub Copilot 应用程序现在支持 MCP 应用程序，允许在聊天中为 @Datadog、@Sentry 和 @excalidraw 等集成提供更多交互体验！&lt;/p&gt;&lt;p&gt;The GitHub Copilot app now supports MCP apps, allowing for much more interactive experiences in chat for integrations like @Datadog, @Sentry, and @excalidraw!&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2133350295145222144/img/cxtXImS_WDwKlhPr.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/dotey/status/2133432713248174478</guid>
       <pubDate>Thu, 17 Dec 2026 05:22:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>平时学习的时候，尤其是看视频教学，经常会“一看就会、一做就废”，华尔街量化机构简街</title>
-      <link>https://x.com/dotey/status/2133399528870986168</link>
-      <description>&lt;p&gt;平时学习的时候，尤其是看视频教学，经常会“一看就会、一做就废”，华尔街量化机构简街资本（Jane Street）最近开源了一个叫 socratic-tutor 的 AI 技能插件，专门为了解决这个问题。&lt;br/&gt;&lt;br/&gt;这个 Skill 背后是“苏格拉底教学法”，就是不停的追问，让你在思考问题的过程中学会概念。&lt;br/&gt;&lt;br/&gt;那么这个 Skill 和苏格拉底教学提示词有什么区别呢？&lt;br/&gt;&lt;br/&gt;主要差别在于这个 Skill 方便重用，你不用每次输入一堆提示词，另一方面它可以避免模型在聊天的时候被你带偏，忘记了教学任务。&lt;br/&gt;&lt;br/&gt;其实 Skill 不长，把教学节奏分成了三步：&lt;br/&gt;&lt;br/&gt;1. 先摸底画进度条&lt;br/&gt;&lt;br/&gt;开课前先把主题拆成 4 到 10 个子技能，出 3 到 5 道题摸底，测完前先不教。摸底后会在屏幕上画出 0 到 5 级的进度条，哪块刚听说、哪块能独立上手一目了然。&lt;br/&gt;&lt;br/&gt;2. 每次只问一句，答对还会反问&lt;br/&gt;&lt;br/&gt;它问完一个问题立刻停止，也不给提示。如果你答错了，它就换个更具体的小问题让你自己发现其中的逻辑矛盾，如果连续两三次答错才告诉你答案，并换角度重测。&lt;br/&gt;&lt;br/&gt;就算答对了，它也不哄着你，说“你真棒”之类，偶尔还会故意唱反调追问“你确定吗？那某某情况怎么算？”。&lt;br/&gt;&lt;br/&gt;3. 突击抽查防死记硬背&lt;br/&gt;&lt;br/&gt;还设计了一个升级机制，要你两次以上独立测试里答出来才加分，中间还穿插无预告的突击回访，答错会掉级重学。等所有子技能达标，再通过一轮跨知识点的综合大考才算毕业。&lt;br/&gt;&lt;br/&gt;Skill 地址：https://github.com/janestreet/agent_skills&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/deedydas/status/2133234052027342865"&gt;@deedydas&lt;/a&gt;&lt;/p&gt;&lt;p&gt;使用人工智能学习的最佳方式是 Jane Street 的苏格拉底导师技能。&lt;br/&gt;&lt;br/&gt;您不是通过阅读大量文本来学习，而是通过回答并从已知的知识中慢慢提高知识来学习。&lt;br/&gt;&lt;br/&gt;现在每周使用它 4 小时。比99%的老师都好。&lt;/p&gt;&lt;p&gt;The best way to use AI to learn is Jane Street’s Socratic Tutor skill.&lt;br/&gt;&lt;br/&gt;Instead of learning by reading large blobs of text, you learn by answering and slowly upping your knowledge from what you know.&lt;br/&gt;&lt;br/&gt;Been using it for 4hrs every week now. Aeons better than 99% of teachers.&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZrFEKpaoAA_2ai.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;平时学习的时候，尤其是看视频教学，经常会“一看就会、一做就废”，华尔街量化机构简街资本（Jane Street）最近开源了一个叫 socratic-tutor 的 AI 技能插件，专门为了解决这个问题。&lt;br/&gt;&lt;br/&gt;这个 Skill 背后是“苏格拉底教学法”，就是不停的追问，让你在思考问题的过程中学会概念。&lt;br/&gt;&lt;br/&gt;那么这个 Skill 和苏格拉底教学提示词有什么区别呢？&lt;br/&gt;&lt;br/&gt;主要差别在于这个 Skill 方便重用，你不用每次输入一堆提示词，另一方面它可以避免模型在聊天的时候被你带偏，忘记了教学任务。&lt;br/&gt;&lt;br/&gt;其实 Skill 不长，把教学节奏分成了三步：&lt;br/&gt;&lt;br/&gt;1. 先摸底画进度条&lt;br/&gt;&lt;br/&gt;开课前先把主题拆成 4 到 10 个子技能，出 3 到 5 道题摸底，测完前先不教。摸底后会在屏幕上画出 0 到 5 级的进度条，哪块刚听说、哪块能独立上手一目了然。&lt;br/&gt;&lt;br/&gt;2. 每次只问一句，答对还会反问&lt;br/&gt;&lt;br/&gt;它问完一个问题立刻停止，也不给提示。如果你答错了，它就换个更具体的小问题让你自己发现其中的逻辑矛盾，如果连续两三次答错才告诉你答案，并换角度重测。&lt;br/&gt;&lt;br/&gt;就算答对了，它也不哄着你，说“你真棒”之类，偶尔还会故意唱反调追问“你确定吗？那某某情况怎么算？”。&lt;br/&gt;&lt;br/&gt;3. 突击抽查防死记硬背&lt;br/&gt;&lt;br/&gt;还设计了一个升级机制，要你两次以上独立测试里答出来才加分，中间还穿插无预告的突击回访，答错会掉级重学。等所有子技能达标，再通过一轮跨知识点的综合大考才算毕业。&lt;br/&gt;&lt;br/&gt;Skill 地址：https://github.com/janestreet/agent_skills&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/deedydas/status/2133234052027342865"&gt;@deedydas&lt;/a&gt;&lt;/p&gt;&lt;p&gt;使用人工智能学习的最佳方式是 Jane Street 的苏格拉底导师技能。&lt;br/&gt;&lt;br/&gt;您不是通过阅读大量文本来学习，而是通过回答并从已知的知识中慢慢提高知识来学习。&lt;br/&gt;&lt;br/&gt;现在每周使用它 4 小时。比99%的老师都好。&lt;/p&gt;&lt;p&gt;The best way to use AI to learn is Jane Street’s Socratic Tutor skill.&lt;br/&gt;&lt;br/&gt;Instead of learning by reading large blobs of text, you learn by answering and slowly upping your knowledge from what you know.&lt;br/&gt;&lt;br/&gt;Been using it for 4hrs every week now. Aeons better than 99% of teachers.&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZrFEKpaoAA_2ai.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/dotey/status/2133399528870986168</guid>
-      <pubDate>Thu, 17 Dec 2026 03:10:58 +0000</pubDate>
     </item>
   </channel>
 </rss>
