@@ -6,7 +6,15 @@
     <description>Posts from x.com/unusual_whales</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 24 Dec 2026 19:44:12 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 20:34:00 +0000</lastBuildDate>
+    <item>
+      <title>Sam Altman 提议成立一个联邦机构，对最先进的人工智能系统设置能力限制，并表示 Open</title>
+      <link>https://x.com/unusual_whales/status/2136198728864391562</link>
+      <description>&lt;p&gt;Sam Altman 提议成立一个联邦机构，对最先进的人工智能系统设置能力限制，并表示 OpenAI 已放慢了自身的开发速度，以专注于安全。&lt;br/&gt;&lt;br/&gt;了解更多：https://unusualwhales.com/news/sam-altman-new-federal-ai-agency-limits&lt;/p&gt;&lt;p&gt;Sam Altman proposed a federal agency that would set capability limits on the most advanced AI systems, and said OpenAI has slowed its own development to focus on safety.&lt;br/&gt;&lt;br/&gt;Read more: https://unusualwhales.com/news/sam-altman-new-federal-ai-agency-limits&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Sam Altman 提议成立一个联邦机构，对最先进的人工智能系统设置能力限制，并表示 OpenAI 已放慢了自身的开发速度，以专注于安全。&lt;br/&gt;&lt;br/&gt;了解更多：https://unusualwhales.com/news/sam-altman-new-federal-ai-agency-limits&lt;/p&gt;&lt;p&gt;Sam Altman proposed a federal agency that would set capability limits on the most advanced AI systems, and said OpenAI has slowed its own development to focus on safety.&lt;br/&gt;&lt;br/&gt;Read more: https://unusualwhales.com/news/sam-altman-new-federal-ai-agency-limits&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/unusual_whales/status/2136198728864391562</guid>
+      <pubDate>Thu, 24 Dec 2026 20:34:00 +0000</pubDate>
+    </item>
     <item>
       <title>BREAKING: OpenAI is reportedly preparing a physical retail push for the hardware</title>
       <link>https://x.com/unusual_whales/status/2136186195633991885</link>
@@ -840,14 +848,6 @@
       <content:encoded>&lt;p&gt;突发新闻：据美联社报道，白宫表示人工智能公司将对其模型造成的损害承担法律责任。&lt;br/&gt;&lt;br/&gt;其超级情报部队一份长达 19 页的备忘录称，现有的联邦法律已经适用，“人工智能做到了”不会让公司摆脱困境。&lt;/p&gt;&lt;p&gt;BREAKING: The White House says AI companies will be held legally responsible for harm their models cause, per AP.&lt;br/&gt;&lt;br/&gt;A 19-page memo from its Super Intelligence Force says existing federal law already applies, and &amp;quot;the AI did it&amp;quot; won&amp;#x27;t get companies off the hook.&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/unusual_whales/status/2135409276860715355</guid>
       <pubDate>Tue, 22 Dec 2026 16:17:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>突发新闻：十几位内部人士告诉 Axios，Anthropic 的人工智能暂停并没有减慢它的速度。</title>
-      <link>https://x.com/unusual_whales/status/2135404243561640270</link>
-      <description>&lt;p&gt;突发新闻：十几位内部人士告诉 Axios，Anthropic 的人工智能暂停并没有减慢它的速度。&lt;br/&gt;&lt;br/&gt;$ANT 将其下一个模型的训练推迟了 6 周，但仍继续进行其背后的研究。有人称暂停“毫无意义”。&lt;/p&gt;&lt;p&gt;BREAING: Anthropic&amp;#x27;s AI pause isn&amp;#x27;t slowing it down, a dozen insiders told Axios.&lt;br/&gt;&lt;br/&gt;$ANT delayed training its next model 6 weeks but kept up the research behind it. One called the pause &amp;quot;meaningless.&amp;quot;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;突发新闻：十几位内部人士告诉 Axios，Anthropic 的人工智能暂停并没有减慢它的速度。&lt;br/&gt;&lt;br/&gt;$ANT 将其下一个模型的训练推迟了 6 周，但仍继续进行其背后的研究。有人称暂停“毫无意义”。&lt;/p&gt;&lt;p&gt;BREAING: Anthropic&amp;#x27;s AI pause isn&amp;#x27;t slowing it down, a dozen insiders told Axios.&lt;br/&gt;&lt;br/&gt;$ANT delayed training its next model 6 weeks but kept up the research behind it. One called the pause &amp;quot;meaningless.&amp;quot;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/unusual_whales/status/2135404243561640270</guid>
-      <pubDate>Tue, 22 Dec 2026 15:57:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
