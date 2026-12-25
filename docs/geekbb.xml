@@ -6,7 +6,15 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 25 Dec 2026 06:51:15 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 13:26:00 +0000</lastBuildDate>
+    <item>
+      <title>OpenClaw 让我相信： 碳基生物的进化太慢了，以十万年为单位，反观 AI，即使是现阶段</title>
+      <link>https://x.com/geekbb/status/2136453406831341744</link>
+      <description>&lt;p&gt;OpenClaw 让我相信：&lt;br/&gt;&lt;br/&gt;碳基生物的进化太慢了，以十万年为单位，反观 AI，即使是现阶段，也是以月为单位进步。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;OpenClaw 让我相信：&lt;br/&gt;&lt;br/&gt;碳基生物的进化太慢了，以十万年为单位，反观 AI，即使是现阶段，也是以月为单位进步。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2136453406831341744</guid>
+      <pubDate>Fri, 25 Dec 2026 13:26:00 +0000</pubDate>
+    </item>
     <item>
       <title>好久没有逛恩山了，去看看坛友们最近在折腾啥： 1. 三大开源光猫固件“三足鼎立”，以前</title>
       <link>https://x.com/geekbb/status/2136354065256697969</link>
@@ -1054,16 +1062,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/camtheclarinet/status/2130188036940165432"&gt;@camtheclarinet&lt;/a&gt;&lt;/p&gt;&lt;p&gt;macOS。在 Raspberry Pi 5 上。裸机。&lt;br/&gt;&lt;br/&gt;介绍马鲁姆项目。&lt;br/&gt;&lt;br/&gt;原生 ARM64 执行、Broadcom VideoCore VII 上的硬件加速 Metal、千兆位以太网和完整的 Aqua 桌面。&lt;br/&gt;&lt;br/&gt;不是虚拟机。不是远程桌面。&lt;br/&gt;&lt;br/&gt;https://github.com/Cam396/ProjectMalum&lt;/p&gt;&lt;p&gt;macOS. On a Raspberry Pi 5. Bare metal.&lt;br/&gt;&lt;br/&gt;Introducing Project Malum.&lt;br/&gt;&lt;br/&gt;Native ARM64 execution, hardware-accelerated Metal on Broadcom VideoCore VII, Gigabit Ethernet, and a full Aqua desktop.&lt;br/&gt;&lt;br/&gt;Not a VM. Not remote desktop.&lt;br/&gt;&lt;br/&gt;https://github.com/Cam396/ProjectMalum&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY_ysh7X0AABR-C.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2130317172908208562</guid>
       <pubDate>Tue, 08 Dec 2026 15:02:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>最近看到兄弟们让 Antigravity 把自己的项目优化了 200x，我就想能不能让 Gemini 4 Ne</title>
-      <link>https://x.com/geekbb/status/2130202254959653207</link>
-      <description>&lt;p&gt;最近看到兄弟们让 Antigravity 把自己的项目优化了 200x，我就想能不能让 Gemini 4 Neon 也帮我把 J1900 主板性能提升 200 倍，一跃变成 ASUS ROG MAXIMUS Z890 EXTREME……&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY_-hKFacAEZjXu.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;最近看到兄弟们让 Antigravity 把自己的项目优化了 200x，我就想能不能让 Gemini 4 Neon 也帮我把 J1900 主板性能提升 200 倍，一跃变成 ASUS ROG MAXIMUS Z890 EXTREME……&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY_-hKFacAEZjXu.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2130202254959653207</guid>
-      <pubDate>Tue, 08 Dec 2026 07:26:09 +0000</pubDate>
     </item>
   </channel>
 </rss>
