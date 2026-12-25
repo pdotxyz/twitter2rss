@@ -6,7 +6,17 @@
     <description>Posts from x.com/reddit_lies</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 24 Dec 2026 23:06:08 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:04:18 +0000</lastBuildDate>
+    <item>
+      <title>我们大家都这么说吧！</title>
+      <link>https://x.com/reddit_lies/status/2136251653992935720</link>
+      <description>&lt;p&gt;我们大家都这么说吧！&lt;/p&gt;&lt;p&gt;So say we all!&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaV9jy2WAAA0Thy.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;我们大家都这么说吧！&lt;/p&gt;&lt;p&gt;So say we all!&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaV9jy2WAAA0Thy.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/reddit_lies/status/2136251653992935720</guid>
+      <pubDate>Fri, 25 Dec 2026 00:04:18 +0000</pubDate>
+    </item>
     <item>
       <title>Media post</title>
       <link>https://x.com/reddit_lies/status/2136237013779276000</link>
@@ -1018,16 +1028,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaEYebmWUAAJonL.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/reddit_lies/status/2135014611736731946</guid>
       <pubDate>Mon, 21 Dec 2026 14:08:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>仅供参考，所有这些提到该政治帖子 URL 的人 100% 都是社交媒体操纵策略，目的是提高</title>
-      <link>https://x.com/reddit_lies/status/2135004624046502282</link>
-      <description>&lt;p&gt;仅供参考，所有这些提到该政治帖子 URL 的人 100% 都是社交媒体操纵策略，目的是提高该候选人在 X 算法中的受欢迎程度。&lt;br/&gt;&lt;br/&gt;他们试图让人们点击“复制链接”，因为这是 X 算法中最重要的信号。&lt;/p&gt;&lt;p&gt;Just FYI, all of these people mentioning the URL of this political post are 100% a social media manipulation tactic to push this candidate’s popularity in the X algorithm.&lt;br/&gt;&lt;br/&gt;They’re trying to get people to click “copy link” because it’s the most significant signal in the X algo.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaEPYzZbYAEnuow.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;仅供参考，所有这些提到该政治帖子 URL 的人 100% 都是社交媒体操纵策略，目的是提高该候选人在 X 算法中的受欢迎程度。&lt;br/&gt;&lt;br/&gt;他们试图让人们点击“复制链接”，因为这是 X 算法中最重要的信号。&lt;/p&gt;&lt;p&gt;Just FYI, all of these people mentioning the URL of this political post are 100% a social media manipulation tactic to push this candidate’s popularity in the X algorithm.&lt;br/&gt;&lt;br/&gt;They’re trying to get people to click “copy link” because it’s the most significant signal in the X algo.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaEPYzZbYAEnuow.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/reddit_lies/status/2135004624046502282</guid>
-      <pubDate>Mon, 21 Dec 2026 13:29:03 +0000</pubDate>
     </item>
   </channel>
 </rss>
