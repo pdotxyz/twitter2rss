@@ -6,7 +6,31 @@
     <description>Posts from x.com/_reachsumit</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 24 Dec 2026 07:03:49 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 06:26:56 +0000</lastBuildDate>
+    <item>
+      <title>没有图数据库的 GraphRAG：标准搜索引擎上的双索引三元组检索 LG Uplus 引入了双索引 </title>
+      <link>https://x.com/_reachsumit/status/2136347947722031470</link>
+      <description>&lt;p&gt;没有图数据库的 GraphRAG：标准搜索引擎上的双索引三元组检索&lt;br/&gt;&lt;br/&gt;LG Uplus 引入了双索引 RAG 设计，将 LLM 提取的三元组存储在标准文本搜索引擎的第二个索引中。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.40121&lt;/p&gt;&lt;p&gt;GraphRAG Without a Graph Database: Dual-Index Triplet Retrieval on a Standard Search Engine&lt;br/&gt;&lt;br/&gt;LG Uplus introduces a dual-index RAG design that stores LLM-extracted triplets in a second index of a standard text-search engine.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.40121&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;没有图数据库的 GraphRAG：标准搜索引擎上的双索引三元组检索&lt;br/&gt;&lt;br/&gt;LG Uplus 引入了双索引 RAG 设计，将 LLM 提取的三元组存储在标准文本搜索引擎的第二个索引中。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.40121&lt;/p&gt;&lt;p&gt;GraphRAG Without a Graph Database: Dual-Index Triplet Retrieval on a Standard Search Engine&lt;br/&gt;&lt;br/&gt;LG Uplus introduces a dual-index RAG design that stores LLM-extracted triplets in a second index of a standard text-search engine.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.40121&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2136347947722031470</guid>
+      <pubDate>Fri, 25 Dec 2026 06:26:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>具有关系感知代码索引的泛化生成推荐 @JZhao0109 等人。通过嵌入邻近度来建议每个码本</title>
+      <link>https://x.com/_reachsumit/status/2136347660517044552</link>
+      <description>&lt;p&gt;具有关系感知代码索引的泛化生成推荐&lt;br/&gt;&lt;br/&gt;@JZhao0109 等人。通过嵌入邻近度来建议每个码本中的代码排序，以便训练和解码可以跨相邻代码共享信息。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.40566&lt;/p&gt;&lt;p&gt;Generalizable Generative Recommendation with Relationship-Aware Code Indices&lt;br/&gt;&lt;br/&gt;@JZhao0109 et al. propose ordering codes in each codebook by embedding proximity so training and decoding can share information across neighboring codes.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.40566&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;具有关系感知代码索引的泛化生成推荐&lt;br/&gt;&lt;br/&gt;@JZhao0109 等人。通过嵌入邻近度来建议每个码本中的代码排序，以便训练和解码可以跨相邻代码共享信息。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.40566&lt;/p&gt;&lt;p&gt;Generalizable Generative Recommendation with Relationship-Aware Code Indices&lt;br/&gt;&lt;br/&gt;@JZhao0109 et al. propose ordering codes in each codebook by embedding proximity so training and decoding can share information across neighboring codes.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.40566&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2136347660517044552</guid>
+      <pubDate>Fri, 25 Dec 2026 06:25:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>用于自回归和并行生成推荐的共享稀疏语义 ID 引入了一个共享码本分词器，该分词器为项</title>
+      <link>https://x.com/_reachsumit/status/2136347545601528049</link>
+      <description>&lt;p&gt;用于自回归和并行生成推荐的共享稀疏语义 ID&lt;br/&gt;&lt;br/&gt;引入了一个共享码本分词器，该分词器为项目选择互补的稀疏标记并对它们重新排序以平衡前缀负载。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.41137&lt;br/&gt;👨🏽‍💻 https://github.com/zhangfengshi61-del/data/tree/main/data/LARS-NTB-paper-code-server-20261207&lt;/p&gt;&lt;p&gt;Shared Sparse Semantic IDs for Autoregressive and Parallel Generative Recommendation&lt;br/&gt;&lt;br/&gt;Introduces a shared-codebook tokenizer that selects complementary sparse tokens for items and reorders them to balance prefix loads.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.41137&lt;br/&gt;👨🏽‍💻 https://github.com/zhangfengshi61-del/data/tree/main/data/LARS-NTB-paper-code-server-20261207&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;用于自回归和并行生成推荐的共享稀疏语义 ID&lt;br/&gt;&lt;br/&gt;引入了一个共享码本分词器，该分词器为项目选择互补的稀疏标记并对它们重新排序以平衡前缀负载。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.41137&lt;br/&gt;👨🏽‍💻 https://github.com/zhangfengshi61-del/data/tree/main/data/LARS-NTB-paper-code-server-20261207&lt;/p&gt;&lt;p&gt;Shared Sparse Semantic IDs for Autoregressive and Parallel Generative Recommendation&lt;br/&gt;&lt;br/&gt;Introduces a shared-codebook tokenizer that selects complementary sparse tokens for items and reorders them to balance prefix loads.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.41137&lt;br/&gt;👨🏽‍💻 https://github.com/zhangfengshi61-del/data/tree/main/data/LARS-NTB-paper-code-server-20261207&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2136347545601528049</guid>
+      <pubDate>Fri, 25 Dec 2026 06:25:20 +0000</pubDate>
+    </item>
     <item>
       <title>量化、修复、检查：LLM 嵌入器和重新排序器可以低于 16 位多少 测试 16 个 LLM 嵌入器</title>
       <link>https://x.com/_reachsumit/status/2135994840836194335</link>
@@ -790,30 +814,6 @@
       <content:encoded>&lt;p&gt;用于双曲生成乘积检索的洛伦兹前缀蕴涵锥&lt;br/&gt;&lt;br/&gt;美团使用双曲几何来构建用于生成产品搜索的语义项目 ID，并指导沿着树状层次结构进行解码。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.09884&lt;/p&gt;&lt;p&gt;Lorentz Prefix Entailment Cones for Hyperbolic Generative Product Retrieval&lt;br/&gt;&lt;br/&gt;Meituan uses hyperbolic geometry to build semantic item IDs for generative product search and to guide decoding along their tree hierarchy.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.09884&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/_reachsumit/status/2130492865868632506</guid>
       <pubDate>Wed, 09 Dec 2026 02:40:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>不仅仅是一场比赛：州政府对统一排名的关注 腾讯推出了一个插件注意力模块，让排名模</title>
-      <link>https://x.com/_reachsumit/status/2130492727674777843</link>
-      <description>&lt;p&gt;不仅仅是一场比赛：州政府对统一排名的关注&lt;br/&gt;&lt;br/&gt;腾讯推出了一个插件注意力模块，让排名模型判断过去的行为在上下文中的重要性，而不仅仅是它与目标项目的匹配程度。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.10205&lt;/p&gt;&lt;p&gt;More Than a Match: State-Informed Attention for Unified Ranking&lt;br/&gt;&lt;br/&gt;Tencent introduces a plug-in attention module that lets ranking models judge how important a past behavior is in context, not just how well it matches the target item.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.10205&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;不仅仅是一场比赛：州政府对统一排名的关注&lt;br/&gt;&lt;br/&gt;腾讯推出了一个插件注意力模块，让排名模型判断过去的行为在上下文中的重要性，而不仅仅是它与目标项目的匹配程度。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.10205&lt;/p&gt;&lt;p&gt;More Than a Match: State-Informed Attention for Unified Ranking&lt;br/&gt;&lt;br/&gt;Tencent introduces a plug-in attention module that lets ranking models judge how important a past behavior is in context, not just how well it matches the target item.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.10205&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2130492727674777843</guid>
-      <pubDate>Wed, 09 Dec 2026 02:40:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>学习用于逐项推荐的语义和共同参与感知嵌入 Meta 训练多模式法学硕士来推理为什么两个</title>
-      <link>https://x.com/_reachsumit/status/2130492316708413900</link>
-      <description>&lt;p&gt;学习用于逐项推荐的语义和共同参与感知嵌入&lt;br/&gt;&lt;br/&gt;Meta 训练多模式法学硕士来推理为什么两个视频吸引相同的观看者，从而在不产生额外服务成本的情况下产生更好的项目嵌入。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.10396&lt;/p&gt;&lt;p&gt;Learning Semantic and Co-engagement Aware Embedding for Item-to-Item Recommendation&lt;br/&gt;&lt;br/&gt;Meta trains a multimodal LLM to reason about why two videos attract the same viewers, yielding better item embeddings at no extra serving cost.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.10396&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;学习用于逐项推荐的语义和共同参与感知嵌入&lt;br/&gt;&lt;br/&gt;Meta 训练多模式法学硕士来推理为什么两个视频吸引相同的观看者，从而在不产生额外服务成本的情况下产生更好的项目嵌入。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.10396&lt;/p&gt;&lt;p&gt;Learning Semantic and Co-engagement Aware Embedding for Item-to-Item Recommendation&lt;br/&gt;&lt;br/&gt;Meta trains a multimodal LLM to reason about why two videos attract the same viewers, yielding better item embeddings at no extra serving cost.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.10396&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2130492316708413900</guid>
-      <pubDate>Wed, 09 Dec 2026 02:38:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>推荐系统中非固定用户偏好在线学习的基准套件 引入的数据集和指标显示准确的评分预测</title>
-      <link>https://x.com/_reachsumit/status/2130492138559598667</link>
-      <description>&lt;p&gt;推荐系统中非固定用户偏好在线学习的基准套件&lt;br/&gt;&lt;br/&gt;引入的数据集和指标显示准确的评分预测并不能保证模型跟踪不断变化的用户品味。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.10421&lt;br/&gt;👨🏽‍💻 https://github.com/Ton-moy/nonstationary-user-preferences&lt;/p&gt;&lt;p&gt;A Benchmark Suite for Online Learning of Non-Stationary User Preferences in Recommender Systems&lt;br/&gt;&lt;br/&gt;Introduces datasets and metrics showing accurate rating prediction doesn&amp;#x27;t guarantee a model tracks changing user tastes.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.10421&lt;br/&gt;👨🏽‍💻 https://github.com/Ton-moy/nonstationary-user-preferences&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;推荐系统中非固定用户偏好在线学习的基准套件&lt;br/&gt;&lt;br/&gt;引入的数据集和指标显示准确的评分预测并不能保证模型跟踪不断变化的用户品味。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.10421&lt;br/&gt;👨🏽‍💻 https://github.com/Ton-moy/nonstationary-user-preferences&lt;/p&gt;&lt;p&gt;A Benchmark Suite for Online Learning of Non-Stationary User Preferences in Recommender Systems&lt;br/&gt;&lt;br/&gt;Introduces datasets and metrics showing accurate rating prediction doesn&amp;#x27;t guarantee a model tracks changing user tastes.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.10421&lt;br/&gt;👨🏽‍💻 https://github.com/Ton-moy/nonstationary-user-preferences&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2130492138559598667</guid>
-      <pubDate>Wed, 09 Dec 2026 02:38:03 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -6,7 +6,15 @@
     <description>Posts from x.com/dotey</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 25 Dec 2026 05:41:45 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 06:49:29 +0000</lastBuildDate>
+    <item>
+      <title>https://x.com/i/article/2136351555167166464</title>
+      <link>https://x.com/dotey/status/2136353619955896441</link>
+      <description>&lt;p&gt;https://x.com/i/article/2136351555167166464&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;https://x.com/i/article/2136351555167166464&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/dotey/status/2136353619955896441</guid>
+      <pubDate>Fri, 25 Dec 2026 06:49:29 +0000</pubDate>
+    </item>
     <item>
       <title>https://x.com/i/article/2136332551220326400</title>
       <link>https://x.com/dotey/status/2136336575709528297</link>
@@ -1030,16 +1038,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/xDinoDeer/status/2132366362324631936"&gt;@xDinoDeer&lt;/a&gt;&lt;/p&gt;&lt;p&gt;张涛这个分享我从头到尾看了 5 次，我感觉我还没有消化完，还得继续看；但是你看这个视频一共才 356 次观看。&lt;br/&gt;&lt;br/&gt;好的内容都不在主流信息流中，更不在所谓“好”的流量里。&lt;br/&gt;&lt;br/&gt;张涛说，做 AI 产品，你们不要去看自媒体怎么讲的。说得真好！&lt;br/&gt;https://youtu.be/mfWsUDV12IM?si=-SRytxHfU5oJ7LCr&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/dotey/status/2133664125670875445</guid>
       <pubDate>Thu, 17 Dec 2026 20:42:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>GPT 6.3 Astra 案例，从照片配钥匙，先 Blender 建模，然后 3D 打印。 应该还需要尺寸</title>
-      <link>https://x.com/dotey/status/2133631736068108639</link>
-      <description>&lt;p&gt;GPT 6.3 Astra 案例，从照片配钥匙，先 Blender 建模，然后 3D 打印。&lt;br/&gt;&lt;br/&gt;应该还需要尺寸才对得上，但以后网上发照片还是要注意别把钥匙照片也发上去&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2133621462372065280/img/YAth9mLzB6ZLVI4x.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;GPT 6.3 Astra 案例，从照片配钥匙，先 Blender 建模，然后 3D 打印。&lt;br/&gt;&lt;br/&gt;应该还需要尺寸才对得上，但以后网上发照片还是要注意别把钥匙照片也发上去&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2133621462372065280/img/YAth9mLzB6ZLVI4x.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/dotey/status/2133631736068108639</guid>
-      <pubDate>Thu, 17 Dec 2026 18:33:41 +0000</pubDate>
     </item>
   </channel>
 </rss>

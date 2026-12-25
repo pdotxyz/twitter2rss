@@ -6,7 +6,17 @@
     <description>Posts from x.com/bboczeng</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 25 Dec 2026 05:18:02 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 07:00:14 +0000</lastBuildDate>
+    <item>
+      <title>不过分，谢谢你 我们圣诞节后见</title>
+      <link>https://x.com/bboczeng/status/2136356325336785175</link>
+      <description>&lt;p&gt;不过分，谢谢你&lt;br/&gt;&lt;br/&gt;我们圣诞节后见&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/btc1368/status/2136271266030178626"&gt;@btc1368&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我说，英伟达这么走不过分吧？&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaWPMRJasAAdbUx.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;不过分，谢谢你&lt;br/&gt;&lt;br/&gt;我们圣诞节后见&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/btc1368/status/2136271266030178626"&gt;@btc1368&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我说，英伟达这么走不过分吧？&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaWPMRJasAAdbUx.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2136356325336785175</guid>
+      <pubDate>Fri, 25 Dec 2026 07:00:14 +0000</pubDate>
+    </item>
     <item>
       <title>看来8964真的是太高瞻远瞩了 杀了那么几百人，阻止了中国未来5000年的民主化进程</title>
       <link>https://x.com/bboczeng/status/2136330607286530415</link>
@@ -954,16 +964,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Kshsb783142/status/2135341105705292156"&gt;@Kshsb783142&lt;/a&gt;&lt;/p&gt;&lt;p&gt;今天英伟达夜盘跌超 5%，除了出口管制和获利盘回吐，真正戳中市场敏感神经的，其实是 SemiAnalysis 连发的这三份报告（目前流出来的是转载版本，不是原文）。&lt;br/&gt;&lt;br/&gt;报告直接把矛头对准了英伟达最值钱的东西——软件护城河。&lt;br/&gt;&lt;br/&gt;核心数字很直白：OpenAI 的 GPT-Ada 已经能自己重写 GPU 底层代码和多卡调度，在 Kimi K3.1 Pro 上做的测试，并经过 SemiAnalysis 独立验证。按报告里的成本算，AMD MI355X 总成本 1.50 美元/GPU/小时，比英伟达 GB300 的 2.31 美元低 35%；跑上 AI 重写的新代码后，MI355X 每美元产出最高能做到公开版 GB300 的 2.09 倍。&lt;br/&gt;&lt;br/&gt;更刺激的一组数据在后面：GPT-Ada 优化后的 GB300，在每用户 500 token/秒的条件下，每美元产出是下一代 Vera Rubin 公开方案的 2.14 倍。OpenAI 估算，同等流量下原本 1 亿美元的硬件账单，最低能压到 2,800 万美元。&lt;br/&gt;&lt;br/&gt;而且这事不是只有 OpenAI 能干。SemiAnalysis 的测试里，Claude Opus 5.6 通用 Agent 拿了 33.7%，跟 GPT-Ada 的 33.6% 打平，但在芯片设计（61.0% 对 37.1%）和软件工程（60.0% 对 28.9%）上大幅领先。也就是说，外面公开能用的模型，已经足够帮其他芯片厂去补软件短板了。&lt;br/&gt;&lt;br/&gt;先别急着看一眼“2.09 倍”就喊英伟达不行了，报告里有个对比口径必须分清楚：这里拿去比的，是“AI 深度优化后的版本”和“公开版方案”。MI355X 靠新代码赢了公开版 GB300，但同样这套优化放到 GB300 自己身上，产出也直接大幅甩开了公开版 Vera Rubin。换句话说，AI 写底层代码不是只给 AMD 开了挂，英伟达自己的卡照样吃得到这波红利；如果两家都拿优化后的极限状态对打，真实差距未必有标题那么夸张。加上这批数字来自转载，市场里另一边也有完全相反的声音，认为头部软硬件结合的差距还在拉大，所以单凭这份转载就下定论还太早。&lt;br/&gt;&lt;br/&gt;但就算把口径还原，这件事对英伟达依然有两个绕不开的冲击。&lt;br/&gt;&lt;br/&gt;一是议价权。过去客户愿意给英伟达付高溢价，很大程度上是因为哪怕对手硬件便宜 35%，底层算子难写、软件调不动，工程师时间和试错成本全搭进去了，不如直接买 CUDA 省心。如果公开大模型就能帮着自动写底层代码、做多卡调度，替代方案的门槛降下来了，云厂商哪怕不把英伟达全换掉，坐上谈判桌也有了压价的筹码。&lt;br/&gt;&lt;br/&gt;二是换代焦虑。软件一优化，旧一代架构每美元产出就能跑赢下一代公开方案，硬件账单从 1 亿压到 2,800 万。对买算力的公司是省大钱，但对卖硬件的英伟达来说，市场第一反应肯定是担心客户不用那么急着年年抢最新一代卡。&lt;br/&gt;&lt;br/&gt;说下我自己的观点：AI 自己写底层代码，短期内掀不翻英伟达的桌子。万卡集群的稳定性、互联网络、整套交付和运维能力，不是模型写出几段高分代码就能立刻抹平的；而且推理成本真大幅降下来，长期看大概率会催生出更大的应用需求，把整个算力盘子做大，未必等于算力需求见顶。&lt;br/&gt;&lt;br/&gt;不过有一点得认清：英伟达过去那种“软件生态独一份、别人连门都摸不到”的溢价，确实在被大模型一点点磨薄。以后市场看英伟达，可能不会再像前两年那样闭眼给高估值，它的毛利率能不能稳住、新一代芯片靠纯硬件还能拉开多大代差，后面都会被盯得越来越严。市场今天砸的，不是英伟达明天就卖不动卡了，而是这份垄断溢价开始松动了。&lt;br/&gt;&lt;br/&gt;$NVDA &lt;br/&gt;&lt;br/&gt;免责声明：本文纯属个人观点，不涉及任何政治立场，也不构成任何投资建议。&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaIt9h5bcAAC4ig.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaIt9h5bkAAlJkn.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaIt9fbbcAAvOyo.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/bboczeng/status/2135653684214194345</guid>
       <pubDate>Wed, 23 Dec 2026 08:28:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>Astra 6.3也就只能做成这样了， 大家get 到观点就好 😅😅😅</title>
-      <link>https://x.com/bboczeng/status/2135650942867652620</link>
-      <description>&lt;p&gt;Astra 6.3也就只能做成这样了，&lt;br/&gt;&lt;br/&gt;大家get 到观点就好&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/bboczeng/status/2135627722689040623"&gt;@bboczeng&lt;/a&gt;&lt;/p&gt;&lt;p&gt;股市流行一种说法，叫做“悲观者正确，乐观者赚钱”，感觉似乎乐观者才是真正聪明的那批人&lt;br/&gt;&lt;br/&gt;但事实真的是这样的吗？&lt;br/&gt;&lt;br/&gt;市场是如何通过一次又一次的牛市，把散户的资产，最终全部转移到大盘去的呢？&lt;br/&gt;&lt;br/&gt;这就是我们周末圣诞特别文章第二节的观点，谢谢大家&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2135626960449757184/img/merzUzWbeV373XTf.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;Astra 6.3也就只能做成这样了，&lt;br/&gt;&lt;br/&gt;大家get 到观点就好&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/bboczeng/status/2135627722689040623"&gt;@bboczeng&lt;/a&gt;&lt;/p&gt;&lt;p&gt;股市流行一种说法，叫做“悲观者正确，乐观者赚钱”，感觉似乎乐观者才是真正聪明的那批人&lt;br/&gt;&lt;br/&gt;但事实真的是这样的吗？&lt;br/&gt;&lt;br/&gt;市场是如何通过一次又一次的牛市，把散户的资产，最终全部转移到大盘去的呢？&lt;br/&gt;&lt;br/&gt;这就是我们周末圣诞特别文章第二节的观点，谢谢大家&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2135626960449757184/img/merzUzWbeV373XTf.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2135650942867652620</guid>
-      <pubDate>Wed, 23 Dec 2026 08:17:17 +0000</pubDate>
     </item>
   </channel>
 </rss>
