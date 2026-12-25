@@ -6,7 +6,17 @@
     <description>Posts from x.com/fingraph66</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 25 Dec 2026 19:00:01 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 19:27:00 +0000</lastBuildDate>
+    <item>
+      <title>Media post</title>
+      <link>https://x.com/fingraph66/status/2136544255435022792</link>
+      <description>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaZRD3NakAASta_.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaZRD3NakAASta_.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fingraph66/status/2136544255435022792</guid>
+      <pubDate>Fri, 25 Dec 2026 19:27:00 +0000</pubDate>
+    </item>
     <item>
       <title>尽管2026年美股名义回购创纪录，但标普500总回购占企业盈利的比重已由2025年初逾50%回</title>
       <link>https://x.com/fingraph66/status/2136537465167237304</link>
@@ -996,16 +1006,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaIL-ikbwAAn13l.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fingraph66/status/2135342587410092128</guid>
       <pubDate>Tue, 22 Dec 2026 11:52:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>2022年至2025年间，中国城投债收益率从3.22%大幅回落至2.07%，同期地方政府债券收益率</title>
-      <link>https://x.com/fingraph66/status/2135327739515371609</link>
-      <description>&lt;p&gt;2022年至2025年间，中国城投债收益率从3.22%大幅回落至2.07%，同期地方政府债券收益率也由3.04%降至1.92%，两者利差从2023年的45个基点显著收窄至15个基点；银行业净息差同期则从1.91%下移至1.42%。高盛据此指出，地方债务重组对银行净息差的冲击在很大程度上已被前期消化，2027年化债带来的增量拖累将趋于有限；此外，隐性债向显性债置换推高了银行政府债持仓，累积的浮盈亦可部分缓冲盈利压力。&lt;br/&gt;来源：高盛（《中国银行业2027年展望：跑赢态势有望延续》，更多详细内容请见《财经图集》知识星球&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaH-VdZaUAEfWNK.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;2022年至2025年间，中国城投债收益率从3.22%大幅回落至2.07%，同期地方政府债券收益率也由3.04%降至1.92%，两者利差从2023年的45个基点显著收窄至15个基点；银行业净息差同期则从1.91%下移至1.42%。高盛据此指出，地方债务重组对银行净息差的冲击在很大程度上已被前期消化，2027年化债带来的增量拖累将趋于有限；此外，隐性债向显性债置换推高了银行政府债持仓，累积的浮盈亦可部分缓冲盈利压力。&lt;br/&gt;来源：高盛（《中国银行业2027年展望：跑赢态势有望延续》，更多详细内容请见《财经图集》知识星球&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaH-VdZaUAEfWNK.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fingraph66/status/2135327739515371609</guid>
-      <pubDate>Tue, 22 Dec 2026 10:53:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
