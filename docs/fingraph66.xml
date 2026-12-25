@@ -6,7 +6,17 @@
     <description>Posts from x.com/fingraph66</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 25 Dec 2026 16:27:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 17:27:00 +0000</lastBuildDate>
+    <item>
+      <title>Media post</title>
+      <link>https://x.com/fingraph66/status/2136514056353894885</link>
+      <description>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaZQ154bwAALMm9.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaZQ154bwAALMm9.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fingraph66/status/2136514056353894885</guid>
+      <pubDate>Fri, 25 Dec 2026 17:27:00 +0000</pubDate>
+    </item>
     <item>
       <title>Media post</title>
       <link>https://x.com/fingraph66/status/2136498956838285711</link>
@@ -996,16 +1006,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaG9p5gbEAEmskc.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fingraph66/status/2135286719377285606</guid>
       <pubDate>Tue, 22 Dec 2026 08:10:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>本季度外资已从泰国股市净流出约8亿美元，使截至12月15日的年内累计净流入锐减至仅144</title>
-      <link>https://x.com/fingraph66/status/2135271368086180242</link>
-      <description>&lt;p&gt;本季度外资已从泰国股市净流出约8亿美元，使截至12月15日的年内累计净流入锐减至仅1440万美元，随时可能录得连续第四年外资净卖出。今年初大选曾吸引海外基金结束多年低配、大举回流泰国，但全球AI板块回调重创泰国泰达电等权重股，叠加美泰利差走阔及关税忧虑，促使外资重新撤离。&lt;br/&gt;来源：Bloomberg&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaG9j-lbIAAH3KM.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;本季度外资已从泰国股市净流出约8亿美元，使截至12月15日的年内累计净流入锐减至仅1440万美元，随时可能录得连续第四年外资净卖出。今年初大选曾吸引海外基金结束多年低配、大举回流泰国，但全球AI板块回调重创泰国泰达电等权重股，叠加美泰利差走阔及关税忧虑，促使外资重新撤离。&lt;br/&gt;来源：Bloomberg&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaG9j-lbIAAH3KM.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fingraph66/status/2135271368086180242</guid>
-      <pubDate>Tue, 22 Dec 2026 07:09:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
