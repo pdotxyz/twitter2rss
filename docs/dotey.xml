@@ -6,7 +6,15 @@
     <description>Posts from x.com/dotey</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 25 Dec 2026 01:30:21 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 05:41:45 +0000</lastBuildDate>
+    <item>
+      <title>https://x.com/i/article/2136332551220326400</title>
+      <link>https://x.com/dotey/status/2136336575709528297</link>
+      <description>&lt;p&gt;https://x.com/i/article/2136332551220326400&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;https://x.com/i/article/2136332551220326400&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/dotey/status/2136336575709528297</guid>
+      <pubDate>Fri, 25 Dec 2026 05:41:45 +0000</pubDate>
+    </item>
     <item>
       <title>RT @threeaus: 有朋友在问，你们 Codex 的额度都怎么蹬完的呀，我怎么蹬不完，其实很简单。 1、找一</title>
       <link>https://x.com/threeaus/status/2136273307788087304</link>
@@ -1032,16 +1040,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2133621462372065280/img/YAth9mLzB6ZLVI4x.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/dotey/status/2133631736068108639</guid>
       <pubDate>Thu, 17 Dec 2026 18:33:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>不一定要 Skill，沉淀成文档也是一样的 https://x.com/verysmallwoods/status/2133516</title>
-      <link>https://x.com/dotey/status/2133595549634859275</link>
-      <description>&lt;p&gt;不一定要 Skill，沉淀成文档也是一样的&lt;br/&gt;https://x.com/verysmallwoods/status/2133516921219711296&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/verysmallwoods/status/2133516921219711296"&gt;@verysmallwoods&lt;/a&gt;&lt;/p&gt;&lt;p&gt;补充一个我自己在用的做法。&lt;br/&gt;&lt;br/&gt;我会定期回看一段时间内的多个会话，把反复纠正过的写法、提过的要求整理成一份写作偏好文件。&lt;br/&gt;&lt;br/&gt;整理好之后先由我审核，确认过的才写进文件。新会话开始前，Agent 先读这份文件。&lt;br/&gt;&lt;br/&gt;很重要的一点是，在 AGENTS.md 中引用这个偏好文件。根据我的使用经验，在 AGENTS.md 直接引用。相对于整理成 Skill 再靠模型智能加载，直接引用效果更好。&lt;br/&gt;&lt;br/&gt;我把这套做法写成了一个 Skill：learn-writing-taste&lt;br/&gt;http://github.com/sugarforever/boring-video-studio/tree/main/skills/boring-video/learn-writing-taste&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;不一定要 Skill，沉淀成文档也是一样的&lt;br/&gt;https://x.com/verysmallwoods/status/2133516921219711296&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/verysmallwoods/status/2133516921219711296"&gt;@verysmallwoods&lt;/a&gt;&lt;/p&gt;&lt;p&gt;补充一个我自己在用的做法。&lt;br/&gt;&lt;br/&gt;我会定期回看一段时间内的多个会话，把反复纠正过的写法、提过的要求整理成一份写作偏好文件。&lt;br/&gt;&lt;br/&gt;整理好之后先由我审核，确认过的才写进文件。新会话开始前，Agent 先读这份文件。&lt;br/&gt;&lt;br/&gt;很重要的一点是，在 AGENTS.md 中引用这个偏好文件。根据我的使用经验，在 AGENTS.md 直接引用。相对于整理成 Skill 再靠模型智能加载，直接引用效果更好。&lt;br/&gt;&lt;br/&gt;我把这套做法写成了一个 Skill：learn-writing-taste&lt;br/&gt;http://github.com/sugarforever/boring-video-studio/tree/main/skills/boring-video/learn-writing-taste&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/dotey/status/2133595549634859275</guid>
-      <pubDate>Thu, 17 Dec 2026 16:09:53 +0000</pubDate>
     </item>
   </channel>
 </rss>
