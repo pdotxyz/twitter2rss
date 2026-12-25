@@ -6,7 +6,17 @@
     <description>Posts from x.com/fingraph66</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 25 Dec 2026 21:00:01 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 21:28:00 +0000</lastBuildDate>
+    <item>
+      <title>Media post</title>
+      <link>https://x.com/fingraph66/status/2136574705989538272</link>
+      <description>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaZRHoVaYAAidhe.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaZRHoVaYAAidhe.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fingraph66/status/2136574705989538272</guid>
+      <pubDate>Fri, 25 Dec 2026 21:28:00 +0000</pubDate>
+    </item>
     <item>
       <title>摩根士丹利称，尽管美股头部公司的市值集中度已创下75年来新高，但这种集中并非毫无基</title>
       <link>https://x.com/fingraph66/status/2136567663497273770</link>
@@ -996,16 +1006,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaJVaRhbEAA3WiB.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fingraph66/status/2135378071423201621</guid>
       <pubDate>Tue, 22 Dec 2026 14:13:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Media post</title>
-      <link>https://x.com/fingraph66/status/2135375052707078221</link>
-      <description>&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaJaAXQaQAADZCO.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaJaAXQaQAADZCO.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fingraph66/status/2135375052707078221</guid>
-      <pubDate>Tue, 22 Dec 2026 14:01:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

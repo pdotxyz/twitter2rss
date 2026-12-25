@@ -6,7 +6,15 @@
     <description>Posts from x.com/unusual_whales</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 25 Dec 2026 21:01:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 22:01:00 +0000</lastBuildDate>
+    <item>
+      <title>根据 BI，Anthropic 公共内部 Slack 渠道中 97% 的消息现在由人工智能代理编写，高于 </title>
+      <link>https://x.com/unusual_whales/status/2136583011198255137</link>
+      <description>&lt;p&gt;根据 BI，Anthropic 公共内部 Slack 渠道中 97% 的消息现在由人工智能代理编写，高于 3 月份的 41%。&lt;br/&gt;&lt;br/&gt;代理间消息从 3% 跃升至 88%。&lt;/p&gt;&lt;p&gt;97% of messages in Anthropic&amp;#x27;s public internal Slack channels are now written by AI agents, up from 41% in March, per BI.&lt;br/&gt;&lt;br/&gt;Agent-to-agent messages jumped from 3% to 88%.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;根据 BI，Anthropic 公共内部 Slack 渠道中 97% 的消息现在由人工智能代理编写，高于 3 月份的 41%。&lt;br/&gt;&lt;br/&gt;代理间消息从 3% 跃升至 88%。&lt;/p&gt;&lt;p&gt;97% of messages in Anthropic&amp;#x27;s public internal Slack channels are now written by AI agents, up from 41% in March, per BI.&lt;br/&gt;&lt;br/&gt;Agent-to-agent messages jumped from 3% to 88%.&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/unusual_whales/status/2136583011198255137</guid>
+      <pubDate>Fri, 25 Dec 2026 22:01:00 +0000</pubDate>
+    </item>
     <item>
       <title>据《华尔街日报》报道，99.9% 的美国人要重新获得 2019 年的财富份额，他们的净资产需</title>
       <link>https://x.com/unusual_whales/status/2136567911665762499</link>
@@ -844,14 +852,6 @@
       <content:encoded>&lt;p&gt;山姆·奥尔特曼 (Sam Altman) 已向他的纳帕谷牧场投入了至少 3000 万美元，一位避难所专家表示，该房产可能包括一个地下避难所。&lt;br/&gt;&lt;br/&gt;了解更多：https://unusualwhales.com/news/sam-altman-30-million-napa-valley-ranch-bunker-california-post&lt;/p&gt;&lt;p&gt;Sam Altman has put at least $30 million into his Napa Valley ranch, and a shelter expert says the property may include an underground fallout shelter.&lt;br/&gt;&lt;br/&gt;Read more: https://unusualwhales.com/news/sam-altman-30-million-napa-valley-ranch-bunker-california-post&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/unusual_whales/status/2135570589670674768</guid>
       <pubDate>Wed, 23 Dec 2026 02:58:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>突发新闻：克林特·伊斯特伍德去世了。</title>
-      <link>https://x.com/unusual_whales/status/2135561973576425733</link>
-      <description>&lt;p&gt;突发新闻：克林特·伊斯特伍德去世了。&lt;/p&gt;&lt;p&gt;BREAKING: Clint Eastwood has passed.&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;突发新闻：克林特·伊斯特伍德去世了。&lt;/p&gt;&lt;p&gt;BREAKING: Clint Eastwood has passed.&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/unusual_whales/status/2135561973576425733</guid>
-      <pubDate>Wed, 23 Dec 2026 02:23:45 +0000</pubDate>
     </item>
   </channel>
 </rss>
