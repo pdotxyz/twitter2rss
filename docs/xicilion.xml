@@ -6,7 +6,15 @@
     <description>Posts from x.com/xicilion</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 25 Dec 2026 06:16:53 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 08:45:51 +0000</lastBuildDate>
+    <item>
+      <title>因为偷懒没给 new api 加 https，结果最近开始出灵异事件，有一些会话跑着跑着就错误</title>
+      <link>https://x.com/xicilion/status/2136382903932383721</link>
+      <description>&lt;p&gt;因为偷懒没给 new api 加 https，结果最近开始出灵异事件，有一些会话跑着跑着就错误了，而其它会话却还在工作。&lt;br/&gt;猜了很多原因，最后脑子一亮，回头看请求，原来请求里黏贴的报错信息里有 64 两个数字。&lt;br/&gt;&lt;br/&gt;老老实实上 https 吧。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;因为偷懒没给 new api 加 https，结果最近开始出灵异事件，有一些会话跑着跑着就错误了，而其它会话却还在工作。&lt;br/&gt;猜了很多原因，最后脑子一亮，回头看请求，原来请求里黏贴的报错信息里有 64 两个数字。&lt;br/&gt;&lt;br/&gt;老老实实上 https 吧。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/xicilion/status/2136382903932383721</guid>
+      <pubDate>Fri, 25 Dec 2026 08:45:51 +0000</pubDate>
+    </item>
     <item>
       <title>不看好社交媒体</title>
       <link>https://x.com/xicilion/status/2136345417554276499</link>
