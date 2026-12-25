@@ -6,7 +6,17 @@
     <description>Posts from x.com/WatcherGuru</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 25 Dec 2026 05:36:25 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 07:55:29 +0000</lastBuildDate>
+    <item>
+      <title>突发新闻：比特币重回 50,000 美元</title>
+      <link>https://x.com/WatcherGuru/status/2136370230561779856</link>
+      <description>&lt;p&gt;突发新闻：比特币重回 50,000 美元&lt;/p&gt;&lt;p&gt;BREAKING: Bitcoin reclaims $50,000&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaXpZr5WYAETSSG.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;突发新闻：比特币重回 50,000 美元&lt;/p&gt;&lt;p&gt;BREAKING: Bitcoin reclaims $50,000&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaXpZr5WYAETSSG.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/WatcherGuru/status/2136370230561779856</guid>
+      <pubDate>Fri, 25 Dec 2026 07:55:29 +0000</pubDate>
+    </item>
     <item>
       <title>https://watcherguru.com/alert/e4zs7YC</title>
       <link>https://x.com/WatcherGuru/status/2136335233968726039</link>
@@ -892,18 +902,6 @@
       <content:encoded>&lt;p&gt;https://watcherguru.com/alert/wOl1LyF&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/WatcherGuru/status/2134731692279562273</guid>
       <pubDate>Sun, 20 Dec 2026 19:24:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>最新消息：早期比特币贡献者 Adam Back 表示，他认为中本聪在受到量子威胁后将转移他</title>
-      <link>https://x.com/WatcherGuru/status/2134728934449451023</link>
-      <description>&lt;p&gt;最新消息：早期比特币贡献者 Adam Back 表示，他认为中本聪在受到量子威胁后将转移他的 BTC 美元。&lt;br/&gt;&lt;br/&gt;“他死了或者烧毁了钥匙的想法是因为很多旧硬币没有动——纯粹是猜测。”&lt;/p&gt;&lt;p&gt;JUST IN: Early Bitcoin contributor Adam Back says he thinks Satoshi Nakamoto will move his $BTC following quantum threats.&lt;br/&gt;&lt;br/&gt;&amp;quot;The idea that he&amp;#x27;s dead or burned his keys, because lots of old coins didn&amp;#x27;t move - pure speculation.&amp;quot;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaAUpsAXcAAkx2i.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaAUpsNWUAATJsw.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;最新消息：早期比特币贡献者 Adam Back 表示，他认为中本聪在受到量子威胁后将转移他的 BTC 美元。&lt;br/&gt;&lt;br/&gt;“他死了或者烧毁了钥匙的想法是因为很多旧硬币没有动——纯粹是猜测。”&lt;/p&gt;&lt;p&gt;JUST IN: Early Bitcoin contributor Adam Back says he thinks Satoshi Nakamoto will move his $BTC following quantum threats.&lt;br/&gt;&lt;br/&gt;&amp;quot;The idea that he&amp;#x27;s dead or burned his keys, because lots of old coins didn&amp;#x27;t move - pure speculation.&amp;quot;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaAUpsAXcAAkx2i.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaAUpsNWUAATJsw.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/WatcherGuru/status/2134728934449451023</guid>
-      <pubDate>Sun, 20 Dec 2026 19:13:33 +0000</pubDate>
     </item>
   </channel>
 </rss>
