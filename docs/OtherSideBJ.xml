@@ -6,7 +6,35 @@
     <description>Posts from x.com/OtherSideBJ</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 24 Dec 2026 09:36:03 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 23:30:01 +0000</lastBuildDate>
+    <item>
+      <title>前两项都可以靠数据检验，交易逻辑错误更隐蔽，往往藏在汇总数据里。 AI在这一点上并</title>
+      <link>https://x.com/OtherSideBJ/status/2136243024745422995</link>
+      <description>&lt;p&gt;前两项都可以靠数据检验，交易逻辑错误更隐蔽，往往藏在汇总数据里。&lt;br/&gt;&lt;br/&gt;AI在这一点上并不可靠，它会走捷径，也倾向于给出使用者想看到的结果。&lt;br/&gt;&lt;br/&gt;Doub因此让不同的模型交叉复核，一个负责编写代码，另一个专门审查。今年9月，编写代码的主要是OpenAI的Astra，负责审查的是Anthropic的Fable。&lt;br/&gt;&lt;br/&gt;模型复核之后，还要人工核对交易记录。&lt;br/&gt;Doub会让AI把每一笔进场和出场标注在K线图上，逐笔检查，核对过大量交易才会认可一份回测。&lt;br/&gt;&lt;br/&gt;以12月17日的SOXL为例，当天上涨25%，收于45.1美元，收盘才站上20日均线。&lt;br/&gt;存在未来函数的脚本按前一日的35.96美元成交，实盘最早只能在12月18日以42.59美元的开盘价买入。&lt;br/&gt;&lt;br/&gt;这类偏差在总收益里很难察觉，标注到K线图上就一目了然。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaUOoHJagAAiIAa.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;前两项都可以靠数据检验，交易逻辑错误更隐蔽，往往藏在汇总数据里。&lt;br/&gt;&lt;br/&gt;AI在这一点上并不可靠，它会走捷径，也倾向于给出使用者想看到的结果。&lt;br/&gt;&lt;br/&gt;Doub因此让不同的模型交叉复核，一个负责编写代码，另一个专门审查。今年9月，编写代码的主要是OpenAI的Astra，负责审查的是Anthropic的Fable。&lt;br/&gt;&lt;br/&gt;模型复核之后，还要人工核对交易记录。&lt;br/&gt;Doub会让AI把每一笔进场和出场标注在K线图上，逐笔检查，核对过大量交易才会认可一份回测。&lt;br/&gt;&lt;br/&gt;以12月17日的SOXL为例，当天上涨25%，收于45.1美元，收盘才站上20日均线。&lt;br/&gt;存在未来函数的脚本按前一日的35.96美元成交，实盘最早只能在12月18日以42.59美元的开盘价买入。&lt;br/&gt;&lt;br/&gt;这类偏差在总收益里很难察觉，标注到K线图上就一目了然。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaUOoHJagAAiIAa.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/OtherSideBJ/status/2136243024745422995</guid>
+      <pubDate>Thu, 24 Dec 2026 23:30:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>三项验证全部通过，也只能说明策略在历史行情中有效。Doub一个月只能完成几个想法的研</title>
+      <link>https://x.com/OtherSideBJ/status/2136243025202586017</link>
+      <description>&lt;p&gt;三项验证全部通过，也只能说明策略在历史行情中有效。Doub一个月只能完成几个想法的研究，很多最终没有结果。&lt;br/&gt;&lt;br/&gt;9月起他没有再公布成绩，10月底的榜首换成了上届冠军Martin Luk。那段时间市场震荡，他的程序大部分时间空仓等待机会。&lt;br/&gt;&lt;br/&gt;这套方法的优势是在投入资金之前就能筛掉无效策略，工具免费，也不要求有编程背景。&lt;br/&gt;局限是耗时较长，而且历史上有效的规则，未来仍可能失效。&lt;br/&gt;&lt;br/&gt;再看到收益惊人的AI策略，先找出贡献利润最多的几笔交易，核对成交价在实盘中能否实现，再决定要不要投入资金。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;三项验证全部通过，也只能说明策略在历史行情中有效。Doub一个月只能完成几个想法的研究，很多最终没有结果。&lt;br/&gt;&lt;br/&gt;9月起他没有再公布成绩，10月底的榜首换成了上届冠军Martin Luk。那段时间市场震荡，他的程序大部分时间空仓等待机会。&lt;br/&gt;&lt;br/&gt;这套方法的优势是在投入资金之前就能筛掉无效策略，工具免费，也不要求有编程背景。&lt;br/&gt;局限是耗时较长，而且历史上有效的规则，未来仍可能失效。&lt;br/&gt;&lt;br/&gt;再看到收益惊人的AI策略，先找出贡献利润最多的几笔交易，核对成交价在实盘中能否实现，再决定要不要投入资金。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/OtherSideBJ/status/2136243025202586017</guid>
+      <pubDate>Thu, 24 Dec 2026 23:30:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>现在很多人在分享AI写的交易策略，回测胜率一个比一个高，可一到实盘，表现往往大打折</title>
+      <link>https://x.com/OtherSideBJ/status/2136243023101284798</link>
+      <description>&lt;p&gt;现在很多人在分享AI写的交易策略，回测胜率一个比一个高，可一到实盘，表现往往大打折扣。&lt;br/&gt;&lt;br/&gt;以一套常见的均线策略为例，回测一年，1万美元变成了57.3万。&lt;br/&gt;&lt;br/&gt;但用美国投资锦标赛选手Tom Doub的方法检验，脚本里存在未来函数，修正以后，只剩2.54万。&lt;br/&gt;&lt;br/&gt;Doub自己的策略代码也主要由AI编写，今年前8个月收益率达到1038%，排在股票组第一。&lt;br/&gt;可越是漂亮的回测，他越要先当成假金子，通过验证才会采用。&lt;br/&gt;&lt;br/&gt;他的验证集中在三个方面，未来函数，参数过拟合，交易逻辑错误。&lt;br/&gt;&lt;br/&gt;下面就用这套号称能把1万变成57.3万的均线策略，逐一讲清排查方法。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaUON4VbwAAytF5.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;现在很多人在分享AI写的交易策略，回测胜率一个比一个高，可一到实盘，表现往往大打折扣。&lt;br/&gt;&lt;br/&gt;以一套常见的均线策略为例，回测一年，1万美元变成了57.3万。&lt;br/&gt;&lt;br/&gt;但用美国投资锦标赛选手Tom Doub的方法检验，脚本里存在未来函数，修正以后，只剩2.54万。&lt;br/&gt;&lt;br/&gt;Doub自己的策略代码也主要由AI编写，今年前8个月收益率达到1038%，排在股票组第一。&lt;br/&gt;可越是漂亮的回测，他越要先当成假金子，通过验证才会采用。&lt;br/&gt;&lt;br/&gt;他的验证集中在三个方面，未来函数，参数过拟合，交易逻辑错误。&lt;br/&gt;&lt;br/&gt;下面就用这套号称能把1万变成57.3万的均线策略，逐一讲清排查方法。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaUON4VbwAAytF5.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/OtherSideBJ/status/2136243023101284798</guid>
+      <pubDate>Thu, 24 Dec 2026 23:30:00 +0000</pubDate>
+    </item>
     <item>
       <title>1987年黑色星期一，道指一天跌了22.6%，前一个交易日，华尔街交易员维克多·斯波朗迪做</title>
       <link>https://x.com/OtherSideBJ/status/2136033151428481137</link>
@@ -964,36 +992,6 @@
       <content:encoded>&lt;p&gt;大盘均线定仓法的好处，是不用猜顶和底，只看两条均线的方向决定放多少仓位，大跌的大部分时间都能躲在外面。&lt;br/&gt;缺点是均线慢，今年纳指10月6日见顶，10日均线到10月14日才拐头，这时纳指已经比高点低了3%多。&lt;br/&gt;&lt;br/&gt;震荡的行情里信号还会反复出错，2022年两条均线一起向上出现过八次，只有7月那次超过了两周。&lt;br/&gt;&lt;br/&gt;它也只管总仓位，买哪只股票，什么时候止损，还要靠别的办法。&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/OtherSideBJ/status/2132667329825898999</guid>
       <pubDate>Tue, 15 Dec 2026 02:41:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>这四步，连Kullamagi本人都有不能严格遵守的时候。 2021年10月19日纳指两条均线重新一</title>
-      <link>https://x.com/OtherSideBJ/status/2132667327603003491</link>
-      <description>&lt;p&gt;这四步，连Kullamagi本人都有不能严格遵守的时候。&lt;br/&gt;&lt;br/&gt;2021年10月19日纳指两条均线重新一起向上，到11月19日纳指见顶前大约六周，他的账户从6500万美元涨到1.05亿美元。&lt;br/&gt;他确信半年内还能差不多再翻一倍，手里的多头仓位有1.5亿美元，比账户多出来的部分都是融资。&lt;br/&gt;&lt;br/&gt;纳指见顶以后，11月22日10日均线拐头，11月30日跌破20日均线，他还是满仓带着融资，等各只股票的止损来处理。&lt;br/&gt;止损一个个被打到，每次亏得都不多，七八个月下来亏掉约6000万美元，账户缩到4500万美元左右，其中一半左右是11月买进那批股票回吐的浮盈。&lt;br/&gt;&lt;br/&gt;事后Kullamagi估算，只要照纳指均线及时减仓，这6000万里能躲掉90%。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZjBoUebAAA4Ns-.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;这四步，连Kullamagi本人都有不能严格遵守的时候。&lt;br/&gt;&lt;br/&gt;2021年10月19日纳指两条均线重新一起向上，到11月19日纳指见顶前大约六周，他的账户从6500万美元涨到1.05亿美元。&lt;br/&gt;他确信半年内还能差不多再翻一倍，手里的多头仓位有1.5亿美元，比账户多出来的部分都是融资。&lt;br/&gt;&lt;br/&gt;纳指见顶以后，11月22日10日均线拐头，11月30日跌破20日均线，他还是满仓带着融资，等各只股票的止损来处理。&lt;br/&gt;止损一个个被打到，每次亏得都不多，七八个月下来亏掉约6000万美元，账户缩到4500万美元左右，其中一半左右是11月买进那批股票回吐的浮盈。&lt;br/&gt;&lt;br/&gt;事后Kullamagi估算，只要照纳指均线及时减仓，这6000万里能躲掉90%。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZjBoUebAAA4Ns-.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/OtherSideBJ/status/2132667327603003491</guid>
-      <pubDate>Tue, 15 Dec 2026 02:41:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>瑞典交易员Kristjan Kullamagi做过保安，拿攒下的5000美元起步，把账户做到了1亿美元</title>
-      <link>https://x.com/OtherSideBJ/status/2132667287283159499</link>
-      <description>&lt;p&gt;瑞典交易员Kristjan Kullamagi做过保安，拿攒下的5000美元起步，把账户做到了1亿美元以上。&lt;br/&gt;&lt;br/&gt;他管理仓位有一套固定的做法，叫均线定仓法，不猜顶也不猜底，只看纳指的10日和20日均线，决定手里留多少仓位。&lt;br/&gt;&lt;br/&gt;今年纳指从10月见顶到现在，什么时候该减仓，反弹要不要追，现在该留多少，照这个办法都能找到明确的答案。&lt;br/&gt;&lt;br/&gt;照这个办法，10日均线一拐头就该先减仓。今年10月14日纳指的10日均线拐头，这一天离高点只跌了3%多，之后又跌了15%多。&lt;br/&gt;&lt;br/&gt;两条线没有一起向上，反弹就不追。&lt;br/&gt;12月初纳指反弹了一周，10日均线拐头向上，20日均线还在往下，12月9日美联储加息以后，纳指又跌了3%。&lt;br/&gt;&lt;br/&gt;到这周，两条线还在一起往下走。&lt;br/&gt;按他的规则，现在只该留很少的仓位或者拿着现金，等两条线重新一起向上，再分几周加回去。&lt;br/&gt;&lt;br/&gt;上面这几个判断，都要先看纳指处在哪一档。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZjBl_IbYAEJ6V4.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;瑞典交易员Kristjan Kullamagi做过保安，拿攒下的5000美元起步，把账户做到了1亿美元以上。&lt;br/&gt;&lt;br/&gt;他管理仓位有一套固定的做法，叫均线定仓法，不猜顶也不猜底，只看纳指的10日和20日均线，决定手里留多少仓位。&lt;br/&gt;&lt;br/&gt;今年纳指从10月见顶到现在，什么时候该减仓，反弹要不要追，现在该留多少，照这个办法都能找到明确的答案。&lt;br/&gt;&lt;br/&gt;照这个办法，10日均线一拐头就该先减仓。今年10月14日纳指的10日均线拐头，这一天离高点只跌了3%多，之后又跌了15%多。&lt;br/&gt;&lt;br/&gt;两条线没有一起向上，反弹就不追。&lt;br/&gt;12月初纳指反弹了一周，10日均线拐头向上，20日均线还在往下，12月9日美联储加息以后，纳指又跌了3%。&lt;br/&gt;&lt;br/&gt;到这周，两条线还在一起往下走。&lt;br/&gt;按他的规则，现在只该留很少的仓位或者拿着现金，等两条线重新一起向上，再分几周加回去。&lt;br/&gt;&lt;br/&gt;上面这几个判断，都要先看纳指处在哪一档。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZjBl_IbYAEJ6V4.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/OtherSideBJ/status/2132667287283159499</guid>
-      <pubDate>Tue, 15 Dec 2026 02:41:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>Meta 今年两次冲到 686 到 692 美元，都被挡了回去。现在它又回到了这里。 这样的区间</title>
-      <link>https://x.com/OtherSideBJ/status/2132644388681756832</link>
-      <description>&lt;p&gt;Meta 今年两次冲到 686 到 692 美元，都被挡了回去。现在它又回到了这里。&lt;br/&gt;&lt;br/&gt;这样的区间，TradingView 上的免费指标 Support Resistance Channels 会自己画出来。&lt;br/&gt;&lt;br/&gt;价格上面的涂红，下面的涂绿，价格正卡在里面的涂灰。&lt;br/&gt;&lt;br/&gt;搜索 Support Resistance Channels，直接添加就可以使用。&lt;br/&gt;&lt;br/&gt;它先找出过去 290 根 K 线里的高点和低点，再把挤在一起的几个点圈成一条通道。K 线碰过的次数越多，这条通道越强，图上只留最强的 6 条。&lt;br/&gt;&lt;br/&gt;Meta 这张图上，下面那几条绿的都托过它。&lt;br/&gt;&lt;br/&gt;581 到 593 这条，去年 11 月 19 日，今年 5 月 12 日和 11 月 5 日，三次跌到这里停住。11 月 20 日跌破过一次，最低到 558.68，两个交易日后又收回了 589.82。&lt;br/&gt;&lt;br/&gt;再往下的 537 到 540，是 6 月 25 日和 8 月 19 日两次跌到的地方，两个低点只差不到 3 美元。&lt;br/&gt;&lt;br/&gt;最上面灰色的那条，4 月 17 日和 7 月 15 日两次把 Meta 挡在 691.52 和 686.08。9 月它终于冲了过去，一路涨到 777.59，10 月又跌了回来。现在它卡在这条通道里，头上已经没有红色的了。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZglWKSakAASD3o.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Meta 今年两次冲到 686 到 692 美元，都被挡了回去。现在它又回到了这里。&lt;br/&gt;&lt;br/&gt;这样的区间，TradingView 上的免费指标 Support Resistance Channels 会自己画出来。&lt;br/&gt;&lt;br/&gt;价格上面的涂红，下面的涂绿，价格正卡在里面的涂灰。&lt;br/&gt;&lt;br/&gt;搜索 Support Resistance Channels，直接添加就可以使用。&lt;br/&gt;&lt;br/&gt;它先找出过去 290 根 K 线里的高点和低点，再把挤在一起的几个点圈成一条通道。K 线碰过的次数越多，这条通道越强，图上只留最强的 6 条。&lt;br/&gt;&lt;br/&gt;Meta 这张图上，下面那几条绿的都托过它。&lt;br/&gt;&lt;br/&gt;581 到 593 这条，去年 11 月 19 日，今年 5 月 12 日和 11 月 5 日，三次跌到这里停住。11 月 20 日跌破过一次，最低到 558.68，两个交易日后又收回了 589.82。&lt;br/&gt;&lt;br/&gt;再往下的 537 到 540，是 6 月 25 日和 8 月 19 日两次跌到的地方，两个低点只差不到 3 美元。&lt;br/&gt;&lt;br/&gt;最上面灰色的那条，4 月 17 日和 7 月 15 日两次把 Meta 挡在 691.52 和 686.08。9 月它终于冲了过去，一路涨到 777.59，10 月又跌了回来。现在它卡在这条通道里，头上已经没有红色的了。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZglWKSakAASD3o.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/OtherSideBJ/status/2132644388681756832</guid>
-      <pubDate>Tue, 15 Dec 2026 01:10:19 +0000</pubDate>
     </item>
   </channel>
 </rss>
