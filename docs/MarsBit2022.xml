@@ -6,7 +6,15 @@
     <description>Posts from x.com/MarsBit2022</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 25 Dec 2026 01:31:45 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 02:44:35 +0000</lastBuildDate>
+    <item>
+      <title>⚡Arthur Hayes谈资产配置：一半加密、一半黄金，AI股票0配置 12 月 25 日，针对「比</title>
+      <link>https://x.com/MarsBit2022/status/2136291988366622806</link>
+      <description>&lt;p&gt;⚡Arthur Hayes谈资产配置：一半加密、一半黄金，AI股票0配置&lt;br/&gt;&lt;br/&gt;12 月 25 日，针对「比特币、山寨、AI 股票、现金如何分配」问题，Arthur Hayes 在采访中表示，「若目标是未来三年约 5 倍回报，他会配置一半加密、一半黄金。」其认为当前 AI 股票仍是资本开支周期品，尚未出现真正的谷歌/脸书级 AI 应用巨头，因此不会配置。 不过 Arthur Hayes 不否认 AI 相关资产会阶段性吸引边际资金。他表示自己更重视资本保全，只追求 2-3 倍回报，不追逐 100 倍高风险标的。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;⚡Arthur Hayes谈资产配置：一半加密、一半黄金，AI股票0配置&lt;br/&gt;&lt;br/&gt;12 月 25 日，针对「比特币、山寨、AI 股票、现金如何分配」问题，Arthur Hayes 在采访中表示，「若目标是未来三年约 5 倍回报，他会配置一半加密、一半黄金。」其认为当前 AI 股票仍是资本开支周期品，尚未出现真正的谷歌/脸书级 AI 应用巨头，因此不会配置。 不过 Arthur Hayes 不否认 AI 相关资产会阶段性吸引边际资金。他表示自己更重视资本保全，只追求 2-3 倍回报，不追逐 100 倍高风险标的。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2136291988366622806</guid>
+      <pubDate>Fri, 25 Dec 2026 02:44:35 +0000</pubDate>
+    </item>
     <item>
       <title>⚡Arthur Hayes：当前加仓山寨币是「回光返照」，明年Q1后AI将带崩所有市场 12 月 25 </title>
       <link>https://x.com/MarsBit2022/status/2136273662806462615</link>
@@ -798,14 +806,6 @@
       <content:encoded>&lt;p&gt;张忠谋：在潮汐退去前上岸&lt;br/&gt;&lt;br/&gt;95岁的张忠谋在2026年接受《哈佛商业评论》访谈，回顾其创立并领导台积电的历程：55岁创办台积电，确立晶圆代工模式与‘不与客户竞争’铁律；强调工程师直连、坚守承诺、重视人才与时代机遇；预判‘全球化已死’并推动海外建厂；反对危机时盲目裁员，主张CEO应以长期稳健经营避免走到裁员境地。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261213113242921585.html?lang=zh-CN&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/MarsBit2022/status/2132143509092315235</guid>
       <pubDate>Sun, 13 Dec 2026 16:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>⚡观点：Ledger 安全漏洞与 Taproot 无关，根源为签名随机数生成器存在缺陷 OpenTimes</title>
-      <link>https://x.com/MarsBit2022/status/2132115007139975333</link>
-      <description>&lt;p&gt;⚡观点：Ledger 安全漏洞与 Taproot 无关，根源为签名随机数生成器存在缺陷&lt;br/&gt;&lt;br/&gt;OpenTimestamps 创始人 Peter Todd 发文表示，加密硬件钱包制造商 Ledger 此次安全漏洞与 Taproot 本身无关，根本原因在于其签名过程中使用了存在缺陷且具有偏差的随机数生成器（RNG）。 比特币的所有签名方案都可能受到随机数生成器偏差的影响。此次 Ledger 仅在 Schnorr 签名的实现上出现问题。 他表示，确定性签名技术早在多年前就已为解决此类问题而开发，Ledger 未采用该技术令人费解，也是技术能力不足的表现。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;⚡观点：Ledger 安全漏洞与 Taproot 无关，根源为签名随机数生成器存在缺陷&lt;br/&gt;&lt;br/&gt;OpenTimestamps 创始人 Peter Todd 发文表示，加密硬件钱包制造商 Ledger 此次安全漏洞与 Taproot 本身无关，根本原因在于其签名过程中使用了存在缺陷且具有偏差的随机数生成器（RNG）。 比特币的所有签名方案都可能受到随机数生成器偏差的影响。此次 Ledger 仅在 Schnorr 签名的实现上出现问题。 他表示，确定性签名技术早在多年前就已为解决此类问题而开发，Ledger 未采用该技术令人费解，也是技术能力不足的表现。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2132115007139975333</guid>
-      <pubDate>Sun, 13 Dec 2026 14:06:45 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -6,7 +6,17 @@
     <description>Posts from x.com/fxtrader</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 25 Dec 2026 01:42:48 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 02:41:46 +0000</lastBuildDate>
+    <item>
+      <title>含“Christmas”的帖文，点赞的红心会变成圣诞老人的红鼻子驯鹿鲁道夫😃</title>
+      <link>https://x.com/fxtrader/status/2136291281731227735</link>
+      <description>&lt;p&gt;含“Christmas”的帖文，点赞的红心会变成圣诞老人的红鼻子驯鹿鲁道夫😃&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaWfqkfbkAAmoMD.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;含“Christmas”的帖文，点赞的红心会变成圣诞老人的红鼻子驯鹿鲁道夫😃&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaWfqkfbkAAmoMD.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fxtrader/status/2136291281731227735</guid>
+      <pubDate>Fri, 25 Dec 2026 02:41:46 +0000</pubDate>
+    </item>
     <item>
       <title>#数据 日本总务省今日公布的数据显示，首都东京12月份剔除生鲜食品的CPI同比上涨 3.1%</title>
       <link>https://x.com/fxtrader/status/2136276441495109944</link>
@@ -1044,14 +1054,6 @@
       <content:encoded>&lt;p&gt;MSCI东盟指数较9月高点下跌20%，势将陷入熊市。&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fxtrader/status/2133370168193815001</guid>
       <pubDate>Thu, 17 Dec 2026 01:14:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Information：OpenAI高管曾讨论春季IPO事宜，讨论过最快2月份递交IPO申请。</title>
-      <link>https://x.com/fxtrader/status/2133244524206162040</link>
-      <description>&lt;p&gt;The Information：OpenAI高管曾讨论春季IPO事宜，讨论过最快2月份递交IPO申请。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;The Information：OpenAI高管曾讨论春季IPO事宜，讨论过最快2月份递交IPO申请。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fxtrader/status/2133244524206162040</guid>
-      <pubDate>Wed, 16 Dec 2026 16:55:02 +0000</pubDate>
     </item>
   </channel>
 </rss>
