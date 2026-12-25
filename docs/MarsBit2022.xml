@@ -6,7 +6,15 @@
     <description>Posts from x.com/MarsBit2022</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 01:31:45 +0000</lastBuildDate>
+    <item>
+      <title>⚡Arthur Hayes：当前加仓山寨币是「回光返照」，明年Q1后AI将带崩所有市场 12 月 25 </title>
+      <link>https://x.com/MarsBit2022/status/2136273662806462615</link>
+      <description>&lt;p&gt;⚡Arthur Hayes：当前加仓山寨币是「回光返照」，明年Q1后AI将带崩所有市场&lt;br/&gt;&lt;br/&gt;12 月 25 日，Arthur Hayes 在最新采访中表示，近期自己转多、增加山寨币风险敞口是「回光返照的最后一口气」（last gasp），而非新周期起点。市场已出清大量杠杆，但 AI 泡沫尚未破裂，预计明年一季度还有一轮上行。届时比特币或涨至 7-9 万美元，之后 AI 见顶，全市场（含加密）将迎来 2008 式相关性为 1 的全面崩盘。真正大规模印钞救市前，加密熊市远未结束。他强调「货币数量比价格更重要」，美联储重启资产负债表扩张是其近期转多的关键触发点。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;⚡Arthur Hayes：当前加仓山寨币是「回光返照」，明年Q1后AI将带崩所有市场&lt;br/&gt;&lt;br/&gt;12 月 25 日，Arthur Hayes 在最新采访中表示，近期自己转多、增加山寨币风险敞口是「回光返照的最后一口气」（last gasp），而非新周期起点。市场已出清大量杠杆，但 AI 泡沫尚未破裂，预计明年一季度还有一轮上行。届时比特币或涨至 7-9 万美元，之后 AI 见顶，全市场（含加密）将迎来 2008 式相关性为 1 的全面崩盘。真正大规模印钞救市前，加密熊市远未结束。他强调「货币数量比价格更重要」，美联储重启资产负债表扩张是其近期转多的关键触发点。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2136273662806462615</guid>
+      <pubDate>Fri, 25 Dec 2026 01:31:45 +0000</pubDate>
+    </item>
     <item>
       <title>发改委拟重新定义“挖矿”，中国比特币矿业迎来第二轮大整治？ 国家发改委拟扩大‘挖矿’</title>
       <link>https://x.com/MarsBit2022/status/2136250571254644826</link>
@@ -798,14 +806,6 @@
       <content:encoded>&lt;p&gt;⚡观点：Ledger 安全漏洞与 Taproot 无关，根源为签名随机数生成器存在缺陷&lt;br/&gt;&lt;br/&gt;OpenTimestamps 创始人 Peter Todd 发文表示，加密硬件钱包制造商 Ledger 此次安全漏洞与 Taproot 本身无关，根本原因在于其签名过程中使用了存在缺陷且具有偏差的随机数生成器（RNG）。 比特币的所有签名方案都可能受到随机数生成器偏差的影响。此次 Ledger 仅在 Schnorr 签名的实现上出现问题。 他表示，确定性签名技术早在多年前就已为解决此类问题而开发，Ledger 未采用该技术令人费解，也是技术能力不足的表现。&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/MarsBit2022/status/2132115007139975333</guid>
       <pubDate>Sun, 13 Dec 2026 14:06:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>⚡Vitalik：若以太坊因AI网络安全危机崩溃，个人净资产将缩水约90%，但我不会抛售 12 </title>
-      <link>https://x.com/MarsBit2022/status/2132092444271673553</link>
-      <description>&lt;p&gt;⚡Vitalik：若以太坊因AI网络安全危机崩溃，个人净资产将缩水约90%，但我不会抛售&lt;br/&gt;&lt;br/&gt;12 月 13 日，以太坊联合创始人 Vitalik Buterin 在 X 上发文表示，若以太坊因 AI 引发的网络安全灾难而崩溃，其个人净资产将缩水约 90%。 Vitalik 表示：「但我不会抛售，我们将挺过这场由 AI 引发的网络安全灾难。」&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;⚡Vitalik：若以太坊因AI网络安全危机崩溃，个人净资产将缩水约90%，但我不会抛售&lt;br/&gt;&lt;br/&gt;12 月 13 日，以太坊联合创始人 Vitalik Buterin 在 X 上发文表示，若以太坊因 AI 引发的网络安全灾难而崩溃，其个人净资产将缩水约 90%。 Vitalik 表示：「但我不会抛售，我们将挺过这场由 AI 引发的网络安全灾难。」&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2132092444271673553</guid>
-      <pubDate>Sun, 13 Dec 2026 12:37:05 +0000</pubDate>
     </item>
   </channel>
 </rss>

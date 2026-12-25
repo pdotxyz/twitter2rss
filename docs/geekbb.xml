@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 24 Dec 2026 12:25:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 01:00:56 +0000</lastBuildDate>
+    <item>
+      <title>Gemini 圣诞节用量重置 🥳</title>
+      <link>https://x.com/geekbb/status/2136265904711463296</link>
+      <description>&lt;p&gt;Gemini 圣诞节用量重置 🥳&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaWKbM8acAAzIlw.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Gemini 圣诞节用量重置 🥳&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaWKbM8acAAzIlw.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2136265904711463296</guid>
+      <pubDate>Fri, 25 Dec 2026 01:00:56 +0000</pubDate>
+    </item>
     <item>
       <title>AI 拥有的能力远超过我真正使用的能力，Qwen4-35B-A3B也许能解决大多数普通人 99% 的</title>
       <link>https://x.com/geekbb/status/2136075667880165744</link>
@@ -1054,16 +1064,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/antigravity/status/2130104762607484967"&gt;@antigravity&lt;/a&gt;&lt;/p&gt;&lt;p&gt;上下文窗口可见性处于反重力状态。随时在“设置”&amp;gt;“外观”&amp;gt;“高级设置”下将其打开，以查看上下文窗口的完整程度，然后单击查看完整的细分。&lt;/p&gt;&lt;p&gt;Context window visibility is in Antigravity. Turn it on anytime under Settings &amp;gt; Appearance &amp;gt; Advanced Settings to see how full your context window is and click for a full breakdown.&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2130104737273966592/img/V4M47PU1YYlasEDF.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2130131751859364304</guid>
       <pubDate>Tue, 08 Dec 2026 02:46:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>roxmox VE 9.x 缺乏图形化 Homelab 运维工具，得靠 SSH 敲命令处理的端口转发、反代、</title>
-      <link>https://x.com/geekbb/status/2130112251780890703</link>
-      <description>&lt;p&gt;roxmox VE 9.x 缺乏图形化 Homelab 运维工具，得靠 SSH 敲命令处理的端口转发、反代、防爆破和备份巡检。&lt;br/&gt;&lt;br/&gt;Hotte Lab Tools 直接搬进 Web 节点菜单，往 PVE 节点页塞进 15 个运维标签，Perl 后端 + ExtJS 7 前端的 Proxmox VE 9.x 插件。&lt;br/&gt;&lt;br/&gt;https://github.com/Hotte512/hotte-pve-tools&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY-tYxsa0AAiRXl.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;roxmox VE 9.x 缺乏图形化 Homelab 运维工具，得靠 SSH 敲命令处理的端口转发、反代、防爆破和备份巡检。&lt;br/&gt;&lt;br/&gt;Hotte Lab Tools 直接搬进 Web 节点菜单，往 PVE 节点页塞进 15 个运维标签，Perl 后端 + ExtJS 7 前端的 Proxmox VE 9.x 插件。&lt;br/&gt;&lt;br/&gt;https://github.com/Hotte512/hotte-pve-tools&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY-tYxsa0AAiRXl.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2130112251780890703</guid>
-      <pubDate>Tue, 08 Dec 2026 01:28:31 +0000</pubDate>
     </item>
   </channel>
 </rss>
