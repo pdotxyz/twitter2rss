@@ -6,7 +6,17 @@
     <description>Posts from x.com/lidangzzz</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 25 Dec 2026 02:34:58 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 03:32:27 +0000</lastBuildDate>
+    <item>
+      <title>判断一个大型商业综合体是不是要倒闭的最简单方法， 就是看他大屏幕上打的是庆祝圣诞</title>
+      <link>https://x.com/lidangzzz/status/2136304037222048114</link>
+      <description>&lt;p&gt;判断一个大型商业综合体是不是要倒闭的最简单方法，&lt;br/&gt;&lt;br/&gt;就是看他大屏幕上打的是庆祝圣诞节，还是纪念长津湖战役。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaWtMw1W8AA61VR.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;判断一个大型商业综合体是不是要倒闭的最简单方法，&lt;br/&gt;&lt;br/&gt;就是看他大屏幕上打的是庆祝圣诞节，还是纪念长津湖战役。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaWtMw1W8AA61VR.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2136304037222048114</guid>
+      <pubDate>Fri, 25 Dec 2026 03:32:27 +0000</pubDate>
+    </item>
     <item>
       <title>看了东南大学艺术生怒炸行政楼、澳洲会计毕业进华为被逼跳楼，我只能说文科生太绝望太</title>
       <link>https://x.com/lidangzzz/status/2136289569532166450</link>
@@ -906,14 +916,6 @@
       <content:encoded>&lt;p&gt;我也是操他血妈了，我几周前在设计的一个saqima（萨其马） programming language，跟anthropic中午开源的那个rattle的思路基本一致。&lt;br/&gt;&lt;br/&gt;我整个人现在处于抽风状态。&lt;br/&gt;&lt;br/&gt;https://github.com/RSI-Labs/saqima&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/lidangzzz/status/2134067947790291138</guid>
       <pubDate>Fri, 18 Dec 2026 23:27:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>RT @bunjavascript: 包子v1.5 - `buncompile` 提前将 JavaScript 和 TypeScript 编译为机器代码 - `bun li</title>
-      <link>https://x.com/bunjavascript/status/2134049880582865239</link>
-      <description>&lt;p&gt;包子v1.5&lt;br/&gt;- `buncompile` 提前将 JavaScript 和 TypeScript 编译为机器代码&lt;br/&gt;- `bun lint` 是一个非常快的 ESLint 兼容 linter&lt;br/&gt;- `bun check` 目标为 TypeScript 7.1&lt;br/&gt;- 空闲 CPU 使用率降低 71% - 91%&lt;br/&gt;- Bun.Archive 中的 .zip&lt;br/&gt;+ 还有更多&lt;br/&gt;&lt;br/&gt;https://bun.com/blog/bun-v1.5&lt;/p&gt;&lt;p&gt;Bun v1.5&lt;br/&gt;- `bun compile` compiles JavaScript &amp;amp; TypeScript to machine code ahead of time&lt;br/&gt;- `bun lint` is an incredibly fast ESLint-compatible linter&lt;br/&gt;- `bun check` targets TypeScript 7.1&lt;br/&gt;- 71% - 91% lower idle CPU usage&lt;br/&gt;- .zip in Bun.Archive&lt;br/&gt;+ so much more&lt;br/&gt;&lt;br/&gt;https://bun.com/blog/bun-v1.5&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;包子v1.5&lt;br/&gt;- `buncompile` 提前将 JavaScript 和 TypeScript 编译为机器代码&lt;br/&gt;- `bun lint` 是一个非常快的 ESLint 兼容 linter&lt;br/&gt;- `bun check` 目标为 TypeScript 7.1&lt;br/&gt;- 空闲 CPU 使用率降低 71% - 91%&lt;br/&gt;- Bun.Archive 中的 .zip&lt;br/&gt;+ 还有更多&lt;br/&gt;&lt;br/&gt;https://bun.com/blog/bun-v1.5&lt;/p&gt;&lt;p&gt;Bun v1.5&lt;br/&gt;- `bun compile` compiles JavaScript &amp;amp; TypeScript to machine code ahead of time&lt;br/&gt;- `bun lint` is an incredibly fast ESLint-compatible linter&lt;br/&gt;- `bun check` targets TypeScript 7.1&lt;br/&gt;- 71% - 91% lower idle CPU usage&lt;br/&gt;- .zip in Bun.Archive&lt;br/&gt;+ so much more&lt;br/&gt;&lt;br/&gt;https://bun.com/blog/bun-v1.5&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bunjavascript/status/2134049880582865239</guid>
-      <pubDate>Fri, 18 Dec 2026 22:15:14 +0000</pubDate>
     </item>
   </channel>
 </rss>

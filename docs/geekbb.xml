@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 25 Dec 2026 02:16:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 03:54:49 +0000</lastBuildDate>
+    <item>
+      <title>美国国会刚以压倒性票数通过了《2026 年出口管制现代化法案》。同一周大空头原型 Mich</title>
+      <link>https://x.com/geekbb/status/2136309666485538845</link>
+      <description>&lt;p&gt;美国国会刚以压倒性票数通过了《2026 年出口管制现代化法案》。同一周大空头原型 Michael Burry 就说了，他把刚买不久的英伟达看涨期权清仓了，反手做多博通。他押的是 AI 往定制芯片和本地化迁移，觉得博通是天然赢家，估值也比英伟达更有安全边际。&lt;br/&gt;&lt;br/&gt;不了解博通，去查了一圈，越看越觉得这不就是 AI 时代的总包嘛：定制芯片总包商、算力高速立交桥承建商、企业云端包租公，全让它占了。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaWwotKboAA8Xce.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;美国国会刚以压倒性票数通过了《2026 年出口管制现代化法案》。同一周大空头原型 Michael Burry 就说了，他把刚买不久的英伟达看涨期权清仓了，反手做多博通。他押的是 AI 往定制芯片和本地化迁移，觉得博通是天然赢家，估值也比英伟达更有安全边际。&lt;br/&gt;&lt;br/&gt;不了解博通，去查了一圈，越看越觉得这不就是 AI 时代的总包嘛：定制芯片总包商、算力高速立交桥承建商、企业云端包租公，全让它占了。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaWwotKboAA8Xce.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2136309666485538845</guid>
+      <pubDate>Fri, 25 Dec 2026 03:54:49 +0000</pubDate>
+    </item>
     <item>
       <title>wow～ 这看起来像是 鼠标增强 Mos + 鼠标手势 BetterMouse + 圆盘 Kando 的缝合体，都</title>
       <link>https://x.com/geekbb/status/2136284795839914139</link>
@@ -1054,16 +1064,6 @@
       <content:encoded>&lt;p&gt;🤯卧槽，接上 Gemini 4 和 Neon 跑完一轮，这台电脑简直像换了台新机器&lt;br/&gt;&lt;br/&gt;不用超频，也不用重装系统，就是让模型把整机状态都检查一遍，再给出优化建议。&lt;br/&gt;&lt;br/&gt;实测下来最明显的变化：&lt;br/&gt;&lt;br/&gt;→ 网速基本拉到了线路上限&lt;br/&gt;→ 鼠标更跟手，稳定性也更好&lt;br/&gt;→ 浏览器内存占用明显下降&lt;br/&gt;&lt;br/&gt;先放一版给 Windows 用户、只在常规范围内操作的提示词。&lt;br/&gt;&lt;br/&gt;安全性放在第一位，备份和确认都已经做足，贴进 Antigravity 或 T3 这类工具里，应该就能得到不错的效果。&lt;br/&gt;&lt;br/&gt;更深入的操作也有人尝试过，比如直接改 BIOS，但那有风险，所以这版提示词完全不涉及那类操作。&lt;br/&gt;&lt;br/&gt;更详细的版本会放在回复里，大家可以根据自己的喜好选用。&lt;br/&gt;&lt;br/&gt;Mac 用户……你应该不需要什么优化吧。&lt;br/&gt;&lt;br/&gt;下面是提示词本体：&lt;br/&gt;&lt;br/&gt;请在“普通用户也能安全操作的范围内”，对我的 Windows 电脑做一次全面诊断和优化。但一开始只做只读诊断，任何更改之前都必须先获得我的确认。&lt;br/&gt;&lt;br/&gt;【诊断的 6 项内容】&lt;br/&gt;&lt;br/&gt;1、电脑状态：CPU / RAM / GPU / 显示器刷新率设置 / SSD 剩余容量与异常、SMART / 占用资源较高的进程&lt;br/&gt;&lt;br/&gt;2、网络：Wi-Fi 信号强度、链路速度、Ping、下载时的延迟恶化（Bufferbloat）、DNS 响应、后台占用带宽的常驻程序（同时判断是否已经触及线路或网线的上限）&lt;br/&gt;&lt;br/&gt;3、浏览器（Chrome/Edge）：内存占用明细（标签页/扩展/GPU）、缓存膨胀、内存节省器、不必要的常驻程序、占用资源较高的重复扩展&lt;br/&gt;&lt;br/&gt;4、输入与卡顿：USB 省电、鼠标钩子冲突、不必要的覆盖层或音频钩子常驻程序、GPU 错误日志&lt;br/&gt;&lt;br/&gt;5、开机启动：把启动项和计划任务分成“保留 / 需确认 / 建议停用”三类&lt;br/&gt;&lt;br/&gt;6、容量：检查临时文件、超大缓存、虚拟内存是否膨胀&lt;br/&gt;&lt;br/&gt;【必须遵守的安全规则】&lt;br/&gt;&lt;br/&gt;→ 绝不关闭 Windows Defender、Windows Update 和安全功能&lt;br/&gt;→ 不删除个人数据、登录信息、Cookie&lt;br/&gt;→ 先判断是笔记本还是台式机、CPU 的特性（X3D 之类），只给出安全的设置建议&lt;br/&gt;→ 执行前必须创建备份和还原脚本，网络设置要加上断网自动还原的保护&lt;br/&gt;→ 应用后，在相同条件下用数值比较优化前后的效果，最后也给出还原步骤&lt;br/&gt;&lt;br/&gt;请先给出第 1 阶段：诊断结果，以及“无风险项 / 需确认项 / 建议手动操作项”的建议清单，然后停下来，等我确认是否执行。&lt;br/&gt;&lt;br/&gt;以前想优化电脑，得装一堆“优化大师”，结果删完反而更卡。&lt;br/&gt;&lt;br/&gt;现在把诊断和取舍交给模型，先看清情况再决定操作。&lt;br/&gt;&lt;br/&gt;用 Windows 的兄弟，这套提示词值得直接存下来。&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/SolhawkGo/status/2130173741674152057</guid>
       <pubDate>Tue, 08 Dec 2026 05:32:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>🤡</title>
-      <link>https://x.com/geekbb/status/2130148109535608889</link>
-      <description>&lt;p&gt;🤡&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/OfficialLoganK/status/2123657759896007035"&gt;@OfficialLoganK&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@kunchenguid 12月2日我们迈出了第一步&lt;/p&gt;&lt;p&gt;@kunchenguid December 2nd we take the first step&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;🤡&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/OfficialLoganK/status/2123657759896007035"&gt;@OfficialLoganK&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@kunchenguid 12月2日我们迈出了第一步&lt;/p&gt;&lt;p&gt;@kunchenguid December 2nd we take the first step&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2130148109535608889</guid>
-      <pubDate>Tue, 08 Dec 2026 03:51:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
