@@ -6,7 +6,15 @@
     <description>Posts from x.com/Polymarket</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 25 Dec 2026 08:44:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 09:06:00 +0000</lastBuildDate>
+    <item>
+      <title>突发新闻：特朗普透露马可·卢比奥一直与古巴“多次”交谈</title>
+      <link>https://x.com/Polymarket/status/2136387975936123230</link>
+      <description>&lt;p&gt;突发新闻：特朗普透露马可·卢比奥一直与古巴“多次”交谈&lt;/p&gt;&lt;p&gt;BREAKING: Trump reveals Marco Rubio has been speaking to Cuba &amp;quot;a lot&amp;quot;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;突发新闻：特朗普透露马可·卢比奥一直与古巴“多次”交谈&lt;/p&gt;&lt;p&gt;BREAKING: Trump reveals Marco Rubio has been speaking to Cuba &amp;quot;a lot&amp;quot;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/Polymarket/status/2136387975936123230</guid>
+      <pubDate>Fri, 25 Dec 2026 09:06:00 +0000</pubDate>
+    </item>
     <item>
       <title>🚨 新多元市场：2027 年欧洲央行加息几次？ https://polymarket.com/r/nrn46zl</title>
       <link>https://x.com/Polymarket/status/2136382439291576672</link>
@@ -830,14 +838,6 @@
       <content:encoded>&lt;p&gt;刚刚：德克萨斯州立法者提出一项法案，该法案将否认人工智能代理的“法人资格”，阻止他们结婚、拥有财产、经营公司或起诉他人。&lt;/p&gt;&lt;p&gt;JUST IN: Texas lawmaker proposes bill that would deny AI agents &amp;quot;legal personhood,&amp;quot; preventing them from marrying, owning property, running companies, or suing people.&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/Polymarket/status/2135833727607730418</guid>
       <pubDate>Wed, 23 Dec 2026 20:23:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>突发新闻：美国财政部最终确定了新的《天才法案》规则，为所有 50 个州建立了稳定币监</title>
-      <link>https://x.com/Polymarket/status/2135832441046675591</link>
-      <description>&lt;p&gt;突发新闻：美国财政部最终确定了新的《天才法案》规则，为所有 50 个州建立了稳定币监管的国家标准。&lt;/p&gt;&lt;p&gt;BREAKING: U.S. Treasury finalizes new GENIUS Act rules establishing national standards for stablecoin regulation across all 50 states.&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;突发新闻：美国财政部最终确定了新的《天才法案》规则，为所有 50 个州建立了稳定币监管的国家标准。&lt;/p&gt;&lt;p&gt;BREAKING: U.S. Treasury finalizes new GENIUS Act rules establishing national standards for stablecoin regulation across all 50 states.&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/Polymarket/status/2135832441046675591</guid>
-      <pubDate>Wed, 23 Dec 2026 20:18:30 +0000</pubDate>
     </item>
   </channel>
 </rss>
