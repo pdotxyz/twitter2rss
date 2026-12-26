@@ -6,7 +6,15 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 25 Dec 2026 13:26:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 03:48:19 +0000</lastBuildDate>
+    <item>
+      <title>自从好几个安卓平板甚至 RK3588 安装 Mac OS 之后，远景论坛又活跃起来了，大家都摩拳</title>
+      <link>https://x.com/geekbb/status/2136670415695360010</link>
+      <description>&lt;p&gt;自从好几个安卓平板甚至 RK3588 安装 Mac OS 之后，远景论坛又活跃起来了，大家都摩拳擦掌，希望能够在非苹果 ARM 硬件上运行 macOS，也就是 ARM 架构下的黑苹果，挺好的。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;自从好几个安卓平板甚至 RK3588 安装 Mac OS 之后，远景论坛又活跃起来了，大家都摩拳擦掌，希望能够在非苹果 ARM 硬件上运行 macOS，也就是 ARM 架构下的黑苹果，挺好的。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2136670415695360010</guid>
+      <pubDate>Sat, 26 Dec 2026 03:48:19 +0000</pubDate>
+    </item>
     <item>
       <title>OpenClaw 让我相信： 碳基生物的进化太慢了，以十万年为单位，反观 AI，即使是现阶段</title>
       <link>https://x.com/geekbb/status/2136453406831341744</link>
@@ -1052,16 +1060,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZD0xJia0AA_9Ri.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2130471819841057174</guid>
       <pubDate>Wed, 09 Dec 2026 01:17:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>逐渐疯狂</title>
-      <link>https://x.com/geekbb/status/2130317172908208562</link>
-      <description>&lt;p&gt;逐渐疯狂&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/camtheclarinet/status/2130188036940165432"&gt;@camtheclarinet&lt;/a&gt;&lt;/p&gt;&lt;p&gt;macOS。在 Raspberry Pi 5 上。裸机。&lt;br/&gt;&lt;br/&gt;介绍马鲁姆项目。&lt;br/&gt;&lt;br/&gt;原生 ARM64 执行、Broadcom VideoCore VII 上的硬件加速 Metal、千兆位以太网和完整的 Aqua 桌面。&lt;br/&gt;&lt;br/&gt;不是虚拟机。不是远程桌面。&lt;br/&gt;&lt;br/&gt;https://github.com/Cam396/ProjectMalum&lt;/p&gt;&lt;p&gt;macOS. On a Raspberry Pi 5. Bare metal.&lt;br/&gt;&lt;br/&gt;Introducing Project Malum.&lt;br/&gt;&lt;br/&gt;Native ARM64 execution, hardware-accelerated Metal on Broadcom VideoCore VII, Gigabit Ethernet, and a full Aqua desktop.&lt;br/&gt;&lt;br/&gt;Not a VM. Not remote desktop.&lt;br/&gt;&lt;br/&gt;https://github.com/Cam396/ProjectMalum&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY_ysh7X0AABR-C.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;逐渐疯狂&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/camtheclarinet/status/2130188036940165432"&gt;@camtheclarinet&lt;/a&gt;&lt;/p&gt;&lt;p&gt;macOS。在 Raspberry Pi 5 上。裸机。&lt;br/&gt;&lt;br/&gt;介绍马鲁姆项目。&lt;br/&gt;&lt;br/&gt;原生 ARM64 执行、Broadcom VideoCore VII 上的硬件加速 Metal、千兆位以太网和完整的 Aqua 桌面。&lt;br/&gt;&lt;br/&gt;不是虚拟机。不是远程桌面。&lt;br/&gt;&lt;br/&gt;https://github.com/Cam396/ProjectMalum&lt;/p&gt;&lt;p&gt;macOS. On a Raspberry Pi 5. Bare metal.&lt;br/&gt;&lt;br/&gt;Introducing Project Malum.&lt;br/&gt;&lt;br/&gt;Native ARM64 execution, hardware-accelerated Metal on Broadcom VideoCore VII, Gigabit Ethernet, and a full Aqua desktop.&lt;br/&gt;&lt;br/&gt;Not a VM. Not remote desktop.&lt;br/&gt;&lt;br/&gt;https://github.com/Cam396/ProjectMalum&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY_ysh7X0AABR-C.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2130317172908208562</guid>
-      <pubDate>Tue, 08 Dec 2026 15:02:48 +0000</pubDate>
     </item>
   </channel>
 </rss>
