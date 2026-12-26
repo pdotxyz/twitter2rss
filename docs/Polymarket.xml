@@ -6,7 +6,23 @@
     <description>Posts from x.com/Polymarket</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 26 Dec 2026 03:50:48 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 04:30:48 +0000</lastBuildDate>
+    <item>
+      <title>22% chance Raúl Castro flees Cuba. https://polymarket.com/r/cLNxYnZ</title>
+      <link>https://x.com/Polymarket/status/2136681108595171745</link>
+      <description>&lt;p&gt;22% chance Raúl Castro flees Cuba.&lt;br/&gt;&lt;br/&gt;https://polymarket.com/r/cLNxYnZ&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;22% chance Raúl Castro flees Cuba.&lt;br/&gt;&lt;br/&gt;https://polymarket.com/r/cLNxYnZ&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/Polymarket/status/2136681108595171745</guid>
+      <pubDate>Sat, 26 Dec 2026 04:30:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>突发新闻：在美国军事压力不断升级的情况下，特立尼达和多巴哥从古巴撤回了外交官。</title>
+      <link>https://x.com/Polymarket/status/2136680750166724947</link>
+      <description>&lt;p&gt;突发新闻：在美国军事压力不断升级的情况下，特立尼达和多巴哥从古巴撤回了外交官。&lt;/p&gt;&lt;p&gt;BREAKING: Trinidad and Tobago withdraws its diplomats from Cuba amid escalating U.S. military pressure.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;突发新闻：在美国军事压力不断升级的情况下，特立尼达和多巴哥从古巴撤回了外交官。&lt;/p&gt;&lt;p&gt;BREAKING: Trinidad and Tobago withdraws its diplomats from Cuba amid escalating U.S. military pressure.&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/Polymarket/status/2136680750166724947</guid>
+      <pubDate>Sat, 26 Dec 2026 04:29:23 +0000</pubDate>
+    </item>
     <item>
       <title>突发新闻：由于“特殊行动”，美国联邦航空局命令飞往迈阿密的国际航班使用替代航线。</title>
       <link>https://x.com/Polymarket/status/2136671041724539158</link>
@@ -842,22 +858,6 @@
       <content:encoded>&lt;p&gt;突发新闻：丰田现在生产的混合动力汽车数量首次超过纯汽油汽车。&lt;/p&gt;&lt;p&gt;BREAKING: Toyota now produces more hybrid vehicles than gasoline-only cars for the first time in its history.&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/Polymarket/status/2136031125080342817</guid>
       <pubDate>Thu, 24 Dec 2026 09:28:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>突发事件：肯尼亚在连续 42 天没有新感染病例后正式宣布本国已消除埃博拉病毒。</title>
-      <link>https://x.com/Polymarket/status/2136015521355059299</link>
-      <description>&lt;p&gt;突发事件：肯尼亚在连续 42 天没有新感染病例后正式宣布本国已消除埃博拉病毒。&lt;/p&gt;&lt;p&gt;BREAKING: Kenya officially declares itself Ebola-free after 42 consecutive days without a new infection.&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;突发事件：肯尼亚在连续 42 天没有新感染病例后正式宣布本国已消除埃博拉病毒。&lt;/p&gt;&lt;p&gt;BREAKING: Kenya officially declares itself Ebola-free after 42 consecutive days without a new infection.&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/Polymarket/status/2136015521355059299</guid>
-      <pubDate>Thu, 24 Dec 2026 08:26:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>刚刚：在俄罗斯黑海无人机袭击不断升级之际，土耳其同意建造第二艘军舰并向北约盟国罗</title>
-      <link>https://x.com/Polymarket/status/2135998157058179529</link>
-      <description>&lt;p&gt;刚刚：在俄罗斯黑海无人机袭击不断升级之际，土耳其同意建造第二艘军舰并向北约盟国罗马尼亚提供反无人机防御系统。&lt;/p&gt;&lt;p&gt;JUST IN: Turkey agrees to build a second warship &amp;amp; supply anti-drone defense systems to NATO ally Romania amid escalating Russian drone attacks in the Black Sea.&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;刚刚：在俄罗斯黑海无人机袭击不断升级之际，土耳其同意建造第二艘军舰并向北约盟国罗马尼亚提供反无人机防御系统。&lt;/p&gt;&lt;p&gt;JUST IN: Turkey agrees to build a second warship &amp;amp; supply anti-drone defense systems to NATO ally Romania amid escalating Russian drone attacks in the Black Sea.&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/Polymarket/status/2135998157058179529</guid>
-      <pubDate>Thu, 24 Dec 2026 07:17:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
