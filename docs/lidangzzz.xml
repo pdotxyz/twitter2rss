@@ -6,7 +6,17 @@
     <description>Posts from x.com/lidangzzz</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 26 Dec 2026 13:31:12 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 15:39:20 +0000</lastBuildDate>
+    <item>
+      <title>Media post</title>
+      <link>https://x.com/lidangzzz/status/2136849352005935114</link>
+      <description>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaedKRhX0AAaGof.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaedKRhX0AAaGof.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2136849352005935114</guid>
+      <pubDate>Sat, 26 Dec 2026 15:39:20 +0000</pubDate>
+    </item>
     <item>
       <title>我他妈哭出来了。 clang编译sqlite总共12秒，FTLC总共0.31秒， 他妈的，他妈的，操他</title>
       <link>https://x.com/lidangzzz/status/2136817104896819243</link>
@@ -912,14 +922,6 @@
       <content:encoded>&lt;p&gt;呜呜呜呜呜欧至冬女皇好伟大，弄了个超级大招，集齐了七个神之心的能量和第三降临着的能量，一箭射死了天理的那个玩偶，天理当场现身赔礼道歉，说自己太鲁莽了，给提瓦特人磕一个，原神就大结局了！！！！！！&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/lidangzzz/status/2134418292211359892</guid>
       <pubDate>Sat, 19 Dec 2026 22:39:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>《原神》大结局了，想哭</title>
-      <link>https://x.com/lidangzzz/status/2134408546489954687</link>
-      <description>&lt;p&gt;《原神》大结局了，想哭&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;《原神》大结局了，想哭&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2134408546489954687</guid>
-      <pubDate>Sat, 19 Dec 2026 22:00:27 +0000</pubDate>
     </item>
   </channel>
 </rss>
