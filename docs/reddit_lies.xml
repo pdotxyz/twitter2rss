@@ -6,7 +6,17 @@
     <description>Posts from x.com/reddit_lies</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 26 Dec 2026 05:03:01 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 07:02:18 +0000</lastBuildDate>
+    <item>
+      <title>红迪时刻</title>
+      <link>https://x.com/reddit_lies/status/2136719236466708510</link>
+      <description>&lt;p&gt;红迪时刻&lt;/p&gt;&lt;p&gt;Reddit moment&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/Hacm0rWW8AAY-J9.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;红迪时刻&lt;/p&gt;&lt;p&gt;Reddit moment&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/Hacm0rWW8AAY-J9.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/reddit_lies/status/2136719236466708510</guid>
+      <pubDate>Sat, 26 Dec 2026 07:02:18 +0000</pubDate>
+    </item>
     <item>
       <title>（这是一种恋物癖）</title>
       <link>https://x.com/reddit_lies/status/2136689215366697149</link>
@@ -1014,16 +1024,6 @@
       <content:encoded>&lt;p&gt;试图向同事展示 Starship 有多酷。&lt;br/&gt;&lt;br/&gt;“是的，但这仍然是埃隆·马斯克的狗屎，不是吗？”&lt;br/&gt;&lt;br/&gt;我有时真的很讨厌别人，伙计。&lt;/p&gt;&lt;p&gt;Tried to show a coworker how cool Starship is.&lt;br/&gt;&lt;br/&gt;&amp;quot;Yeah but it&amp;#x27;s still Elon Musk shit, isn&amp;#x27;t it?&amp;quot;&lt;br/&gt;&lt;br/&gt;I fucking hate people sometimes dude.&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/Daikazo2/status/2135456340336103699</guid>
       <pubDate>Tue, 22 Dec 2026 19:24:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>生活艰难并不是“基督教的宣传”。有人把他引入歧途。</title>
-      <link>https://x.com/reddit_lies/status/2135451969871331423</link>
-      <description>&lt;p&gt;生活艰难并不是“基督教的宣传”。有人把他引入歧途。&lt;/p&gt;&lt;p&gt;Life being hard isn&amp;#x27;t &amp;quot;Christianity propaganda&amp;quot;. Someone led him astray.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaKmQCgXcAA0lD7.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;生活艰难并不是“基督教的宣传”。有人把他引入歧途。&lt;/p&gt;&lt;p&gt;Life being hard isn&amp;#x27;t &amp;quot;Christianity propaganda&amp;quot;. Someone led him astray.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaKmQCgXcAA0lD7.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/reddit_lies/status/2135451969871331423</guid>
-      <pubDate>Tue, 22 Dec 2026 19:06:39 +0000</pubDate>
     </item>
   </channel>
 </rss>
