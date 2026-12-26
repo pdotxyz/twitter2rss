@@ -6,7 +6,17 @@
     <description>Posts from x.com/InvestingVisual</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 26 Dec 2026 19:22:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 21:23:00 +0000</lastBuildDate>
+    <item>
+      <title>Media post</title>
+      <link>https://x.com/InvestingVisual/status/2136935835555545580</link>
+      <description>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HafCtgWX0AEiHt3.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HafCtgWX0AEiHt3.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/InvestingVisual/status/2136935835555545580</guid>
+      <pubDate>Sat, 26 Dec 2026 21:23:00 +0000</pubDate>
+    </item>
     <item>
       <title>巨头之战：$NVDA vs $GOOG</title>
       <link>https://x.com/InvestingVisual/status/2136905384883535909</link>
@@ -1082,16 +1092,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2130752032252559360/img/j0py0wShCP24G9Ez.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/wallstengine/status/2130752605584605296</guid>
       <pubDate>Wed, 09 Dec 2026 19:53:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>RT: 刚刚：美联储正式加息 0.25 个百分点，将基准联邦基金利率提高至 4.00%–4.25%。</title>
-      <link>https://x.com/UnfilterFinance/status/2130741084422820163</link>
-      <description>&lt;p&gt;刚刚：美联储正式加息 0.25 个百分点，将基准联邦基金利率提高至 4.00%–4.25%。&lt;/p&gt;&lt;p&gt;JUST IN: The Federal Reserve has officially raised interest rates by 0.25 percentage points, bringing the benchmark federal funds rate to 4.00%–4.25%.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZHpt-vXQAADmKF.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;刚刚：美联储正式加息 0.25 个百分点，将基准联邦基金利率提高至 4.00%–4.25%。&lt;/p&gt;&lt;p&gt;JUST IN: The Federal Reserve has officially raised interest rates by 0.25 percentage points, bringing the benchmark federal funds rate to 4.00%–4.25%.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZHpt-vXQAADmKF.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/UnfilterFinance/status/2130741084422820163</guid>
-      <pubDate>Wed, 09 Dec 2026 19:07:16 +0000</pubDate>
     </item>
   </channel>
 </rss>
