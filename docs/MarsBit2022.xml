@@ -6,7 +6,15 @@
     <description>Posts from x.com/MarsBit2022</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 25 Dec 2026 20:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>谷歌Antigravity，终于支持原生中文了 谷歌AI开发工具Antigravity正式支持原生简体中</title>
+      <link>https://x.com/MarsBit2022/status/2136612959569010964</link>
+      <description>&lt;p&gt;谷歌Antigravity，终于支持原生中文了&lt;br/&gt;&lt;br/&gt;谷歌AI开发工具Antigravity正式支持原生简体中文界面，iOS/Android应用上线，桌面端与网页端分批推送30种语言；免费用户可使用Gemini Helium调用多AI智能体协同编程，实现用中文指令生成网页、刷题系统等应用，无需本地算力，全程云端运行。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261224204151086309.html?lang=zh-CN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;谷歌Antigravity，终于支持原生中文了&lt;br/&gt;&lt;br/&gt;谷歌AI开发工具Antigravity正式支持原生简体中文界面，iOS/Android应用上线，桌面端与网页端分批推送30种语言；免费用户可使用Gemini Helium调用多AI智能体协同编程，实现用中文指令生成网页、刷题系统等应用，无需本地算力，全程云端运行。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261224204151086309.html?lang=zh-CN&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2136612959569010964</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>大厂集体关停Agent：AI智能体开始淘汰赛 2026年底，百度、腾讯、阿里、字节等大厂陆续</title>
       <link>https://x.com/MarsBit2022/status/2136552561583001629</link>
@@ -798,14 +806,6 @@
       <content:encoded>&lt;p&gt;⚡汇丰：市场对人工智能的负面情绪创有记录以来新低&lt;br/&gt;&lt;br/&gt;12 月 15 日，据汇丰银行数据，市场对人工智能的负面情绪已创有记录以来新低。 据悉，该指数基于 18 家上市 AI 相关公司的新闻流，计算净正面/负面新闻占比。即：正面新闻所占比例减去负面新闻所占比例，得出一个净情绪值。这不是基于股价、成交量或社交媒体点赞的情绪指标，而是新闻媒体对这 18 家 AI 上市公司的报道基调净差值。&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/MarsBit2022/status/2132669745300443476</guid>
       <pubDate>Tue, 15 Dec 2026 02:51:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>下周必关注｜Zcash等多条公链启动抗量子升级；美光公布新一季财报（12.14-12.20） 下</title>
-      <link>https://x.com/MarsBit2022/status/2132626692523045284</link>
-      <description>&lt;p&gt;下周必关注｜Zcash等多条公链启动抗量子升级；美光公布新一季财报（12.14-12.20）&lt;br/&gt;&lt;br/&gt;下周（12.14-12.20）核心事件聚焦多条公链加速推进抗量子密码升级，包括BNB Chain、Canton Network、Zcash、Aptos和Bittensor等启动后量子签名部署；同时美光科技将于12月17日发布财报，其不足4倍的市盈率使存储板块面临关键市场考验。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261213162910126221.html?lang=zh-CN&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;下周必关注｜Zcash等多条公链启动抗量子升级；美光公布新一季财报（12.14-12.20）&lt;br/&gt;&lt;br/&gt;下周（12.14-12.20）核心事件聚焦多条公链加速推进抗量子密码升级，包括BNB Chain、Canton Network、Zcash、Aptos和Bittensor等启动后量子签名部署；同时美光科技将于12月17日发布财报，其不足4倍的市盈率使存储板块面临关键市场考验。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261213162910126221.html?lang=zh-CN&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2132626692523045284</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
