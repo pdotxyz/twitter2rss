@@ -6,7 +6,19 @@
     <description>Posts from x.com/xicilion</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 25 Dec 2026 23:54:53 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:36:48 +0000</lastBuildDate>
+    <item>
+      <title>好玩</title>
+      <link>https://x.com/xicilion/status/2136697719003676791</link>
+      <description>&lt;p&gt;好玩&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2136697384440881152/img/8FfFdXjhTx29Tx0D.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Yl5Acr/status/2136391088974045574"&gt;@Yl5Acr&lt;/a&gt;&lt;/p&gt;&lt;p&gt;ブロックを細切れにすると徐々に画像が現れるミームが作れるサイトを作りました！&lt;br/&gt;&lt;br/&gt;ぜひ好きな画像でやってみてください！&lt;br/&gt;&lt;br/&gt;🔗 https://kiru-mosaic.pages.dev/&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2136362933806637056/img/EthWZwrDOuXzEPPD.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;好玩&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2136697384440881152/img/8FfFdXjhTx29Tx0D.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Yl5Acr/status/2136391088974045574"&gt;@Yl5Acr&lt;/a&gt;&lt;/p&gt;&lt;p&gt;ブロックを細切れにすると徐々に画像が現れるミームが作れるサイトを作りました！&lt;br/&gt;&lt;br/&gt;ぜひ好きな画像でやってみてください！&lt;br/&gt;&lt;br/&gt;🔗 https://kiru-mosaic.pages.dev/&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2136362933806637056/img/EthWZwrDOuXzEPPD.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/xicilion/status/2136697719003676791</guid>
+      <pubDate>Sat, 26 Dec 2026 05:36:48 +0000</pubDate>
+    </item>
     <item>
       <title>我的软件通常三级自动测试： 一、单元测试，覆盖功能和边缘场景，确保底层模块的健壮 </title>
       <link>https://x.com/xicilion/status/2136611670198014002</link>

@@ -6,7 +6,15 @@
     <description>Posts from x.com/Polymarket</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 26 Dec 2026 04:30:48 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:28:00 +0000</lastBuildDate>
+    <item>
+      <title>最新消息：据透露，在币安遭受价值 60 亿美元的加密货币盗窃案近一年前，朝鲜黑客侵入</title>
+      <link>https://x.com/Polymarket/status/2136695501957243195</link>
+      <description>&lt;p&gt;最新消息：据透露，在币安遭受价值 60 亿美元的加密货币盗窃案近一年前，朝鲜黑客侵入了币安 5 名员工的计算机。&lt;/p&gt;&lt;p&gt;JUST IN: It’s been revealed that North Korean hackers infiltrated computers of 5 Binance employees nearly a year before the exchange suffered a $6 billion crypto heist.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;最新消息：据透露，在币安遭受价值 60 亿美元的加密货币盗窃案近一年前，朝鲜黑客侵入了币安 5 名员工的计算机。&lt;/p&gt;&lt;p&gt;JUST IN: It’s been revealed that North Korean hackers infiltrated computers of 5 Binance employees nearly a year before the exchange suffered a $6 billion crypto heist.&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/Polymarket/status/2136695501957243195</guid>
+      <pubDate>Sat, 26 Dec 2026 05:28:00 +0000</pubDate>
+    </item>
     <item>
       <title>22% chance Raúl Castro flees Cuba. https://polymarket.com/r/cLNxYnZ</title>
       <link>https://x.com/Polymarket/status/2136681108595171745</link>
@@ -850,14 +858,6 @@
       <content:encoded>&lt;p&gt;刚刚：英国在 150 多个军事和国防地点实施新的无人机限制，授权人员在没有警察协助的情况下击落未经授权的无人机。&lt;/p&gt;&lt;p&gt;JUST IN: UK imposes new drone restrictions at over 150 military and defense sites, authorizing personnel to shoot down unauthorized drones without police assistance.&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/Polymarket/status/2136041190852370854</guid>
       <pubDate>Thu, 24 Dec 2026 10:08:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>突发新闻：丰田现在生产的混合动力汽车数量首次超过纯汽油汽车。</title>
-      <link>https://x.com/Polymarket/status/2136031125080342817</link>
-      <description>&lt;p&gt;突发新闻：丰田现在生产的混合动力汽车数量首次超过纯汽油汽车。&lt;/p&gt;&lt;p&gt;BREAKING: Toyota now produces more hybrid vehicles than gasoline-only cars for the first time in its history.&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;突发新闻：丰田现在生产的混合动力汽车数量首次超过纯汽油汽车。&lt;/p&gt;&lt;p&gt;BREAKING: Toyota now produces more hybrid vehicles than gasoline-only cars for the first time in its history.&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/Polymarket/status/2136031125080342817</guid>
-      <pubDate>Thu, 24 Dec 2026 09:28:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
