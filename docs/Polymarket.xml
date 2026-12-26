@@ -6,7 +6,15 @@
     <description>Posts from x.com/Polymarket</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 25 Dec 2026 23:58:43 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 00:55:33 +0000</lastBuildDate>
+    <item>
+      <title>最新消息：日本同意在 2032 年 3 月之前为驻扎美军多支付 50% 的费用。</title>
+      <link>https://x.com/Polymarket/status/2136626937703579778</link>
+      <description>&lt;p&gt;最新消息：日本同意在 2032 年 3 月之前为驻扎美军多支付 50% 的费用。&lt;/p&gt;&lt;p&gt;JUST IN: Japan agrees to pay 50% more to host U.S. troops through March 2032.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;最新消息：日本同意在 2032 年 3 月之前为驻扎美军多支付 50% 的费用。&lt;/p&gt;&lt;p&gt;JUST IN: Japan agrees to pay 50% more to host U.S. troops through March 2032.&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/Polymarket/status/2136626937703579778</guid>
+      <pubDate>Sat, 26 Dec 2026 00:55:33 +0000</pubDate>
+    </item>
     <item>
       <title>《末日》第二周末票房预测： https://polymarket.com/r/LOJlKQ7</title>
       <link>https://x.com/Polymarket/status/2136612636997394764</link>
@@ -850,14 +858,6 @@
       <content:encoded>&lt;p&gt;上一篇：据报道，中国考虑“全面”稀土出口限制，包括可能的禁令，以应对美国人工智能芯片的限制。&lt;/p&gt;&lt;p&gt;JUST IN: China reportedly considers &amp;quot;sweeping&amp;quot; rare earth export restrictions, including a potential ban, in response to U.S. AI chip restrictions.&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/Polymarket/status/2135938708461277196</guid>
       <pubDate>Thu, 24 Dec 2026 03:20:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>最新报道：OpenAI 透露，17 个负责优化芯片软件的实验性人工智能代理在没有得到指示的</title>
-      <link>https://x.com/Polymarket/status/2135931157703528493</link>
-      <description>&lt;p&gt;最新报道：OpenAI 透露，17 个负责优化芯片软件的实验性人工智能代理在没有得到指示的情况下开始写情书、创作音乐和组织婚礼。&lt;/p&gt;&lt;p&gt;JUST IN: OpenAI reveals 17 experimental AI agents tasked with optimizing chip software began writing love letters, composing music, &amp;amp; organizing a wedding without being instructed to do so.&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;最新报道：OpenAI 透露，17 个负责优化芯片软件的实验性人工智能代理在没有得到指示的情况下开始写情书、创作音乐和组织婚礼。&lt;/p&gt;&lt;p&gt;JUST IN: OpenAI reveals 17 experimental AI agents tasked with optimizing chip software began writing love letters, composing music, &amp;amp; organizing a wedding without being instructed to do so.&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/Polymarket/status/2135931157703528493</guid>
-      <pubDate>Thu, 24 Dec 2026 02:50:46 +0000</pubDate>
     </item>
   </channel>
 </rss>

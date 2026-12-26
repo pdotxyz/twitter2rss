@@ -6,7 +6,15 @@
     <description>Posts from x.com/unusual_whales</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 26 Dec 2026 00:01:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 01:01:00 +0000</lastBuildDate>
+    <item>
+      <title>据《华尔街日报》报道，SpaceX（$SPCX）正在密西西比州 Colossus AI 数据中心的发电厂</title>
+      <link>https://x.com/unusual_whales/status/2136628310566195298</link>
+      <description>&lt;p&gt;据《华尔街日报》报道，SpaceX（$SPCX）正在密西西比州 Colossus AI 数据中心的发电厂周围建造一堵 64 英尺高的墙，以消除噪音。&lt;br/&gt;&lt;br/&gt;这比中国长城最高的部分还要高。邻居已就噪音提起诉讼。&lt;/p&gt;&lt;p&gt;SpaceX, $SPCX, is building a 64-foot wall around the power plant feeding its Colossus AI data centers in Mississippi to muffle noise, per WSJ.&lt;br/&gt;&lt;br/&gt;That&amp;#x27;s taller than the tallest sections of the Great Wall of China. Neighbors have sued over the noise.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;据《华尔街日报》报道，SpaceX（$SPCX）正在密西西比州 Colossus AI 数据中心的发电厂周围建造一堵 64 英尺高的墙，以消除噪音。&lt;br/&gt;&lt;br/&gt;这比中国长城最高的部分还要高。邻居已就噪音提起诉讼。&lt;/p&gt;&lt;p&gt;SpaceX, $SPCX, is building a 64-foot wall around the power plant feeding its Colossus AI data centers in Mississippi to muffle noise, per WSJ.&lt;br/&gt;&lt;br/&gt;That&amp;#x27;s taller than the tallest sections of the Great Wall of China. Neighbors have sued over the noise.&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/unusual_whales/status/2136628310566195298</guid>
+      <pubDate>Sat, 26 Dec 2026 01:01:00 +0000</pubDate>
+    </item>
     <item>
       <title>根据对约 1,900 名领导人的调查，84% 的发展中国家领导人表示，特朗普的关税让他们对</title>
       <link>https://x.com/unusual_whales/status/2136613210195198239</link>
@@ -844,14 +852,6 @@
       <content:encoded>&lt;p&gt;诺如病毒在美国各地肆虐，迫使一些学校关闭，11 月至 12 月废水浓度增加了 25%。&lt;br/&gt;&lt;br/&gt;了解更多：https://unusualwhales.com/news/norovirus-surge-schools-wastewater-levels-2026-12-21&lt;/p&gt;&lt;p&gt;Norovirus is surging across the US and forcing some schools to shut, with wastewater levels up 25% from November to December.&lt;br/&gt;&lt;br/&gt;Read more: https://unusualwhales.com/news/norovirus-surge-schools-wastewater-levels-2026-12-21&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/unusual_whales/status/2135585689181835462</guid>
       <pubDate>Wed, 23 Dec 2026 03:58:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Mar-a-Lago billed Eric Trump's cancer charity $232,000 for a 2025 gala, the most</title>
-      <link>https://x.com/unusual_whales/status/2135576629598368027</link>
-      <description>&lt;p&gt;Mar-a-Lago billed Eric Trump&amp;#x27;s cancer charity $232,000 for a 2025 gala, the most it has ever disclosed paying a Trump business.&lt;br/&gt;&lt;br/&gt;Read more: https://unusualwhales.com/news/mar-a-lago-eric-trump-charity-gala-bill-forbes-2026-12-21&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Mar-a-Lago billed Eric Trump&amp;#x27;s cancer charity $232,000 for a 2025 gala, the most it has ever disclosed paying a Trump business.&lt;br/&gt;&lt;br/&gt;Read more: https://unusualwhales.com/news/mar-a-lago-eric-trump-charity-gala-bill-forbes-2026-12-21&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/unusual_whales/status/2135576629598368027</guid>
-      <pubDate>Wed, 23 Dec 2026 03:22:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
