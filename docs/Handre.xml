@@ -6,7 +6,19 @@
     <description>Posts from x.com/Handre</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 26 Dec 2026 14:45:48 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 19:18:50 +0000</lastBuildDate>
+    <item>
+      <title>他们的鞋子一定在发抖。</title>
+      <link>https://x.com/Handre/status/2136904588473057301</link>
+      <description>&lt;p&gt;他们的鞋子一定在发抖。&lt;/p&gt;&lt;p&gt;They must be shaking in their shoes.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HafPZRNWUAAegsa.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Polymarket/status/2136878931806658851"&gt;@Polymarket&lt;/a&gt;&lt;/p&gt;&lt;p&gt;突发新闻：南非警告美国不要对古巴进行军事干预。&lt;/p&gt;&lt;p&gt;BREAKING: South Africa warns the United States against military intervention in Cuba.&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;他们的鞋子一定在发抖。&lt;/p&gt;&lt;p&gt;They must be shaking in their shoes.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HafPZRNWUAAegsa.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Polymarket/status/2136878931806658851"&gt;@Polymarket&lt;/a&gt;&lt;/p&gt;&lt;p&gt;突发新闻：南非警告美国不要对古巴进行军事干预。&lt;/p&gt;&lt;p&gt;BREAKING: South Africa warns the United States against military intervention in Cuba.&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/Handre/status/2136904588473057301</guid>
+      <pubDate>Sat, 26 Dec 2026 19:18:50 +0000</pubDate>
+    </item>
     <item>
       <title>10) 🇪🇸 Spain, 2.4% 9) 🇬🇧 UK, 2.8% 8) 🇹🇷 Turkey, 3.0% 7) 🇮🇱 Israel, 3.4% 6) 🇨🇦 Ca</title>
       <link>https://x.com/Handre/status/2136835877330452837</link>
@@ -924,14 +936,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZpyg-GWsAAVoyr.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/Handre/status/2133143292946645416</guid>
       <pubDate>Wed, 16 Dec 2026 10:12:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>没有市场价格，就不可能合理配置资源。</title>
-      <link>https://x.com/Handre/status/2133139108838924793</link>
-      <description>&lt;p&gt;没有市场价格，就不可能合理配置资源。&lt;/p&gt;&lt;p&gt;Without market prices, rational resource allocation is impossible.&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;没有市场价格，就不可能合理配置资源。&lt;/p&gt;&lt;p&gt;Without market prices, rational resource allocation is impossible.&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/Handre/status/2133139108838924793</guid>
-      <pubDate>Wed, 16 Dec 2026 09:56:10 +0000</pubDate>
     </item>
   </channel>
 </rss>
