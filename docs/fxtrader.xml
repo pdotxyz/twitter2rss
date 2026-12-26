@@ -6,7 +6,17 @@
     <description>Posts from x.com/fxtrader</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 26 Dec 2026 02:21:33 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 10:59:08 +0000</lastBuildDate>
+    <item>
+      <title>多家中国企业反制 Anthropic：声湃、蚂蚁 inclusionAI、原点星辉接连出手，限制 Claud</title>
+      <link>https://x.com/fxtrader/status/2136778835177906507</link>
+      <description>&lt;p&gt;多家中国企业反制 Anthropic：声湃、蚂蚁 inclusionAI、原点星辉接连出手，限制 Claude 爬取或使用相关资源&lt;br/&gt;近日，围绕美国人工智能公司 Anthropic 旗下 Claude 的数据获取和模型使用政策，中国科技行业出现一波限制措施。中国播客基础设施平台声湃（WavPub）、蚂蚁集团旗下 AI 团队 inclusionAI，以及国内 AI 企业原点星辉（StartLux）先后采取行动，分别从内容访问、开源模型授权等方面限制 Anthropic 获取或使用相关资源。&lt;br/&gt;&lt;br/&gt;此次争议与 Anthropic 近期调整 Claude 模型使用政策有关。该公司宣布限制外部用户利用新一代 Opus 模型开展大语言模型预训练相关研究，涉及训练数据、模型架构和优化技术等方向。这一政策引发部分开源社区和 AI 开发者不满，相关抵制行动也逐渐扩展至国内科技行业。（IT之家）&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/fxtrader/status/2134997736781189220"&gt;@fxtrader&lt;/a&gt;&lt;/p&gt;&lt;p&gt;#观察 我还是强烈建议中国用GFW把Anthropic对中国的所有网络请求都block掉，也算是一件维护国家和人类安全的大事。我们也应该号召更多的组织和个人参与进来，一起Block Anthropic。&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;多家中国企业反制 Anthropic：声湃、蚂蚁 inclusionAI、原点星辉接连出手，限制 Claude 爬取或使用相关资源&lt;br/&gt;近日，围绕美国人工智能公司 Anthropic 旗下 Claude 的数据获取和模型使用政策，中国科技行业出现一波限制措施。中国播客基础设施平台声湃（WavPub）、蚂蚁集团旗下 AI 团队 inclusionAI，以及国内 AI 企业原点星辉（StartLux）先后采取行动，分别从内容访问、开源模型授权等方面限制 Anthropic 获取或使用相关资源。&lt;br/&gt;&lt;br/&gt;此次争议与 Anthropic 近期调整 Claude 模型使用政策有关。该公司宣布限制外部用户利用新一代 Opus 模型开展大语言模型预训练相关研究，涉及训练数据、模型架构和优化技术等方向。这一政策引发部分开源社区和 AI 开发者不满，相关抵制行动也逐渐扩展至国内科技行业。（IT之家）&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/fxtrader/status/2134997736781189220"&gt;@fxtrader&lt;/a&gt;&lt;/p&gt;&lt;p&gt;#观察 我还是强烈建议中国用GFW把Anthropic对中国的所有网络请求都block掉，也算是一件维护国家和人类安全的大事。我们也应该号召更多的组织和个人参与进来，一起Block Anthropic。&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fxtrader/status/2136778835177906507</guid>
+      <pubDate>Sat, 26 Dec 2026 10:59:08 +0000</pubDate>
+    </item>
     <item>
       <title>国家数据局：研究出台相关政策促进词元（token）生产供给 国家数据局负责人表示，将20</title>
       <link>https://x.com/fxtrader/status/2136648580895313950</link>
@@ -1046,18 +1056,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/elonmusk/status/2133389870076936305"&gt;@elonmusk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@WOLF_Financial 不正确&lt;/p&gt;&lt;p&gt;@WOLF_Financial Not true&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fxtrader/status/2133393998903640499</guid>
       <pubDate>Thu, 17 Dec 2026 02:49:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>明年的千元新机市场，可能要“抽奖”，因为越来越多OEM厂商开始在产品中采用或评估回收</title>
-      <link>https://x.com/fxtrader/status/2133391737414733994</link>
-      <description>&lt;p&gt;明年的千元新机市场，可能要“抽奖”，因为越来越多OEM厂商开始在产品中采用或评估回收来自废旧智能手机主板的存储芯片。Counterpoint预计，到2027年，大约每20台新手机里就有1台用的是翻新存储。&lt;br/&gt;&lt;br/&gt;翻新存储主要用在入门机和低价机上，品类包括LPDDR4内存、eMMC和UFS闪存，以及把内存和闪存封在一起的多芯片封装（MCP）。需求最旺的是4GB+64GB和6GB+128GB这两档配置，12GB+256GB以上的高配需求很少。用得最多的，是对价格敏感、元件认证门槛较低的中小品牌和本土品牌，还有手机以外的电子产品厂商。&lt;br/&gt;&lt;br/&gt;AI数据中心对存储的需求暴涨，三星、SK海力士、美光这些原厂把产能优先分给利润更高的服务器和AI客户，手机用的存储芯片被挤到后面，DRAM和闪存价格在2026年大幅上涨，而这些芯片目前是入门级手机最大的成本痛点，如果实用回收芯片，可以节省40%至60%的存储元件成本。&lt;br/&gt;&lt;br/&gt;但对头部品牌而言，节省的成本可能抵不过可靠性、保修和声誉上的风险。回收芯片的剩余寿命可能更短，但更大的问题是不同批次之间质量参差不齐。供货也不稳定，手机厂商通常要求至少6个月的安全库存，小型回收商往往两三个月就会断货，所以翻新存储多用在出货量不到100万部的机型上。&lt;br/&gt;&lt;br/&gt;Counterpoint预计，2026年使用翻新存储的智能手机约2000万部，2027年将增至5000万部以上，增幅超过一倍。由于2027年全球手机出货预计还要再下滑约6%，翻新存储手机的占比会从1.9%升到4.9%。手机市场在萎缩，翻新存储却在逆势扩张。&lt;br/&gt;&lt;br/&gt;Counterpoint研究总监MS Hwang表示：“回收DRAM市场规模已达数百万部，远超最初预期。由于供应商刻意保持低调，且大量芯片通过灰色市场循环，在到达生产线前多次易手，因此供应来源难以追踪。近几个月发生变化的是OEM厂商层面的意愿。一些OEM厂商现在正积极围绕回收存储芯片制定方案，其中还包括一些首次尝试的厂商。”&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZtO56caIAA-VxN.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZtUIUHasAAoxDE.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;明年的千元新机市场，可能要“抽奖”，因为越来越多OEM厂商开始在产品中采用或评估回收来自废旧智能手机主板的存储芯片。Counterpoint预计，到2027年，大约每20台新手机里就有1台用的是翻新存储。&lt;br/&gt;&lt;br/&gt;翻新存储主要用在入门机和低价机上，品类包括LPDDR4内存、eMMC和UFS闪存，以及把内存和闪存封在一起的多芯片封装（MCP）。需求最旺的是4GB+64GB和6GB+128GB这两档配置，12GB+256GB以上的高配需求很少。用得最多的，是对价格敏感、元件认证门槛较低的中小品牌和本土品牌，还有手机以外的电子产品厂商。&lt;br/&gt;&lt;br/&gt;AI数据中心对存储的需求暴涨，三星、SK海力士、美光这些原厂把产能优先分给利润更高的服务器和AI客户，手机用的存储芯片被挤到后面，DRAM和闪存价格在2026年大幅上涨，而这些芯片目前是入门级手机最大的成本痛点，如果实用回收芯片，可以节省40%至60%的存储元件成本。&lt;br/&gt;&lt;br/&gt;但对头部品牌而言，节省的成本可能抵不过可靠性、保修和声誉上的风险。回收芯片的剩余寿命可能更短，但更大的问题是不同批次之间质量参差不齐。供货也不稳定，手机厂商通常要求至少6个月的安全库存，小型回收商往往两三个月就会断货，所以翻新存储多用在出货量不到100万部的机型上。&lt;br/&gt;&lt;br/&gt;Counterpoint预计，2026年使用翻新存储的智能手机约2000万部，2027年将增至5000万部以上，增幅超过一倍。由于2027年全球手机出货预计还要再下滑约6%，翻新存储手机的占比会从1.9%升到4.9%。手机市场在萎缩，翻新存储却在逆势扩张。&lt;br/&gt;&lt;br/&gt;Counterpoint研究总监MS Hwang表示：“回收DRAM市场规模已达数百万部，远超最初预期。由于供应商刻意保持低调，且大量芯片通过灰色市场循环，在到达生产线前多次易手，因此供应来源难以追踪。近几个月发生变化的是OEM厂商层面的意愿。一些OEM厂商现在正积极围绕回收存储芯片制定方案，其中还包括一些首次尝试的厂商。”&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZtO56caIAA-VxN.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZtUIUHasAAoxDE.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fxtrader/status/2133391737414733994</guid>
-      <pubDate>Thu, 17 Dec 2026 02:40:01 +0000</pubDate>
     </item>
   </channel>
 </rss>
