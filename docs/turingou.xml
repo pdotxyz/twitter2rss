@@ -6,7 +6,17 @@
     <description>Posts from x.com/turingou</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 26 Dec 2026 11:39:59 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 14:33:58 +0000</lastBuildDate>
+    <item>
+      <title>很有意思的思路，如果世界完全可以被纯数学表达，那么一切都可以通过形式化的方法来发</title>
+      <link>https://x.com/turingou/status/2136832901954277807</link>
+      <description>&lt;p&gt;很有意思的思路，如果世界完全可以被纯数学表达，那么一切都可以通过形式化的方法来发明和验证&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Trinkle23897/status/2136741783677829219"&gt;@Trinkle23897&lt;/a&gt;&lt;/p&gt;&lt;p&gt;没有神经网络。没有梯度下降。只是代码。&lt;br/&gt;在 ImageNet 上，启发式分类器比 AlexNet 领先 10 个百分点。&lt;br/&gt;在围棋比赛中，LLM 本身在对阵 Pachi 的比赛中赢了 19%。它写的2000行C++赢得了75%。&lt;br/&gt;我打赌第一个通用人工智能将是神经网络。它会写第一个不是的。原因如下：&lt;br/&gt;https://trinkle23897.github.io/beating-neural-nets/&lt;/p&gt;&lt;p&gt;No neural nets. No gradient descent. Just code.&lt;br/&gt;On ImageNet, heuristic classifier beats AlexNet by 10 percentage points.&lt;br/&gt;At Go, the LLM itself won 19% of its games against Pachi. The 2000 lines of C++ it wrote won 75%.&lt;br/&gt;My bet is that the first AGI will be a neural net. And it’ll write the first one that isn’t. Here is why:&lt;br/&gt;https://trinkle23897.github.io/beating-neural-nets/&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;很有意思的思路，如果世界完全可以被纯数学表达，那么一切都可以通过形式化的方法来发明和验证&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Trinkle23897/status/2136741783677829219"&gt;@Trinkle23897&lt;/a&gt;&lt;/p&gt;&lt;p&gt;没有神经网络。没有梯度下降。只是代码。&lt;br/&gt;在 ImageNet 上，启发式分类器比 AlexNet 领先 10 个百分点。&lt;br/&gt;在围棋比赛中，LLM 本身在对阵 Pachi 的比赛中赢了 19%。它写的2000行C++赢得了75%。&lt;br/&gt;我打赌第一个通用人工智能将是神经网络。它会写第一个不是的。原因如下：&lt;br/&gt;https://trinkle23897.github.io/beating-neural-nets/&lt;/p&gt;&lt;p&gt;No neural nets. No gradient descent. Just code.&lt;br/&gt;On ImageNet, heuristic classifier beats AlexNet by 10 percentage points.&lt;br/&gt;At Go, the LLM itself won 19% of its games against Pachi. The 2000 lines of C++ it wrote won 75%.&lt;br/&gt;My bet is that the first AGI will be a neural net. And it’ll write the first one that isn’t. Here is why:&lt;br/&gt;https://trinkle23897.github.io/beating-neural-nets/&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/turingou/status/2136832901954277807</guid>
+      <pubDate>Sat, 26 Dec 2026 14:33:58 +0000</pubDate>
+    </item>
     <item>
       <title>休息了两天，不是在做饭就是在吃饭，变成小猪了，体重增加了两公斤🐷</title>
       <link>https://x.com/turingou/status/2136789114666238446</link>
