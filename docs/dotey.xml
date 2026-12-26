@@ -6,7 +6,15 @@
     <description>Posts from x.com/dotey</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 25 Dec 2026 22:52:38 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 01:04:00 +0000</lastBuildDate>
+    <item>
+      <title>RT @dingyi: 原来他们用 AI 做的超复杂 3D 项目，很多素材都是从这里拿的。 https://polyhaven.com</title>
+      <link>https://x.com/dingyi/status/2136629064765202654</link>
+      <description>&lt;p&gt;原来他们用 AI 做的超复杂 3D 项目，很多素材都是从这里拿的。&lt;br/&gt;&lt;br/&gt;https://polyhaven.com/&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;原来他们用 AI 做的超复杂 3D 项目，很多素材都是从这里拿的。&lt;br/&gt;&lt;br/&gt;https://polyhaven.com/&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/dingyi/status/2136629064765202654</guid>
+      <pubDate>Sat, 26 Dec 2026 01:04:00 +0000</pubDate>
+    </item>
     <item>
       <title>明天还有一次重置</title>
       <link>https://x.com/dotey/status/2136596007211434488</link>
@@ -1016,16 +1024,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2133835408525983744/img/XCyYO5izEvvbngDu.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/dotey/status/2133836354115027055</guid>
       <pubDate>Fri, 18 Dec 2026 08:06:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>RT @ring_hyacinth: GPT 6.3 Astra 发布一周了。 我和阿文@simonxxoo 尝试用 AI 和代码，创造了一个可以自</title>
-      <link>https://x.com/ring_hyacinth/status/2133825599965909496</link>
-      <description>&lt;p&gt;GPT 6.3 Astra 发布一周了。&lt;br/&gt;&lt;br/&gt;我和阿文@simonxxoo 尝试用 AI 和代码，创造了一个可以自由探索的海底古蜀文明。&lt;br/&gt;&lt;br/&gt;这可能是我们今年做过最复杂的 Vibe Coding 项目。&lt;br/&gt;&lt;br/&gt;这次也把整个制作过程分享给大家，从搭建海底环境、模拟水下光影，到利用 Tripo H3.5 生成三维资产，再通过 Three.js 构建实时交互世界。&lt;br/&gt;&lt;br/&gt;游戏地址：https://simonxxooxxoo.github.io/jinsha-submerged-sun/&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2133811319208083456/img/A3MaeuWPRQ0kEr8O.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;GPT 6.3 Astra 发布一周了。&lt;br/&gt;&lt;br/&gt;我和阿文@simonxxoo 尝试用 AI 和代码，创造了一个可以自由探索的海底古蜀文明。&lt;br/&gt;&lt;br/&gt;这可能是我们今年做过最复杂的 Vibe Coding 项目。&lt;br/&gt;&lt;br/&gt;这次也把整个制作过程分享给大家，从搭建海底环境、模拟水下光影，到利用 Tripo H3.5 生成三维资产，再通过 Three.js 构建实时交互世界。&lt;br/&gt;&lt;br/&gt;游戏地址：https://simonxxooxxoo.github.io/jinsha-submerged-sun/&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2133811319208083456/img/A3MaeuWPRQ0kEr8O.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/ring_hyacinth/status/2133825599965909496</guid>
-      <pubDate>Fri, 18 Dec 2026 07:24:02 +0000</pubDate>
     </item>
   </channel>
 </rss>
