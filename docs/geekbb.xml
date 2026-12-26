@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 26 Dec 2026 06:27:30 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:43:35 +0000</lastBuildDate>
+    <item>
+      <title>乐高请范伟代言，真是天才想法。 一搭搭 二搭搭 三搭搭，死去的记忆正在攻击我。</title>
+      <link>https://x.com/geekbb/status/2136790022951256514</link>
+      <description>&lt;p&gt;乐高请范伟代言，真是天才想法。&lt;br/&gt;&lt;br/&gt;一搭搭 二搭搭 三搭搭，死去的记忆正在攻击我。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HadnBGebgAI3Vf9.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;乐高请范伟代言，真是天才想法。&lt;br/&gt;&lt;br/&gt;一搭搭 二搭搭 三搭搭，死去的记忆正在攻击我。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HadnBGebgAI3Vf9.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2136790022951256514</guid>
+      <pubDate>Sat, 26 Dec 2026 11:43:35 +0000</pubDate>
+    </item>
     <item>
       <title>你是第几刀看出来的？</title>
       <link>https://x.com/geekbb/status/2136710478848295326</link>
@@ -1044,22 +1054,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/HermesWatcher/status/2130316557779939730"&gt;@HermesWatcher&lt;/a&gt;&lt;/p&gt;&lt;p&gt;GOOGLE AI ULTRA Sign-In 刚刚在 HERMES 代理中发货。&lt;br/&gt;&lt;br/&gt;需要注意的是：谷歌尚未解锁它。&lt;br/&gt;&lt;br/&gt;Nous 一夜之间就放弃了官方的 Google 插件。使用 Google 登录 (AI Ultra) 已存在于 Hermes 桌面和 CLI 中。&lt;br/&gt;&lt;br/&gt;爱马仕这边就完成了。&lt;br/&gt;&lt;br/&gt;今天按下它，谷歌仍然显示“访问被阻止”。目前只有 Google 批准的测试人员才能通过。&lt;br/&gt;&lt;br/&gt;当 Google 打开开关时：Gemini 4 氢、氖和碳。爱马仕内部。在 Ultra 套餐中，您已经付费。&lt;br/&gt;&lt;br/&gt;仅限超。 Google AI Pro 不符合资格。&lt;br/&gt;&lt;br/&gt;我们将在其打开后立即发布。&lt;/p&gt;&lt;p&gt;GOOGLE AI ULTRA SIGN-IN JUST SHIPPED IN HERMES AGENT.&lt;br/&gt;&lt;br/&gt;One catch: Google hasn&amp;#x27;t unlocked it yet.&lt;br/&gt;&lt;br/&gt;Nous dropped the official Google plugin overnight. Sign in with Google (AI Ultra) is already in Hermes Desktop and the CLI.&lt;br/&gt;&lt;br/&gt;The Hermes side is done.&lt;br/&gt;&lt;br/&gt;Press it today and Google still shows &amp;quot;Access blocked.&amp;quot; Only Google&amp;#x27;s approved testers get through for now.&lt;br/&gt;&lt;br/&gt;When Google flips the switch: Gemini 4 Hydrogen, Neon and Carbon. Inside Hermes. On the Ultra plan you already pay for.&lt;br/&gt;&lt;br/&gt;Ultra only. Google AI Pro isn&amp;#x27;t eligible.&lt;br/&gt;&lt;br/&gt;We&amp;#x27;ll post the second it opens.&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2130316537609531392/img/c8RS8Kbs6ZJDkWhY.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2130554789348159949</guid>
       <pubDate>Wed, 09 Dec 2026 06:47:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>话说回来，翻完 Intel Arc Pro B70-32GB 上的推理优化报告，脱离 CUDA 走原生 SYCL + </title>
-      <link>https://x.com/geekbb/status/2130483334711222474</link>
-      <description>&lt;p&gt;话说回来，翻完 Intel Arc Pro B70-32GB 上的推理优化报告，脱离 CUDA 走原生 SYCL + Level Zero V2 跑 Qwen4-35B-A3B-NVFP4 完成度很高，好像有点香啊～这会不会变成我自部署大模型的起点。&lt;br/&gt;&lt;br/&gt;• 单卡日常 129 tok/s，双卡写代码/JSON 开 DFlash2 稳定 315–336 tok/s，局部改代码峰值 522 tok/s&lt;br/&gt;• 19GB 稀疏词表 mmap 进系统内存，双卡每卡只用 18.3 GiB 就能跑满 1M 原生上下文&lt;br/&gt;• 双卡 8 并发吞吐 380 tok/s，还带 27 层原生视觉/视频编码与像素哈希缓存&lt;br/&gt;&lt;br/&gt;单人用 128K 上下文一张 B70 就够了；冲 1M 上下文和团队并发再上双卡。&lt;br/&gt;&lt;br/&gt;https://github.com/CAMonett/qwengine-b70&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZD-tJMagAAkrYg.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZD-udQaEAAGknP.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZD-vhTb0AAU0yy.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZD-w1saEAA6PJM.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;话说回来，翻完 Intel Arc Pro B70-32GB 上的推理优化报告，脱离 CUDA 走原生 SYCL + Level Zero V2 跑 Qwen4-35B-A3B-NVFP4 完成度很高，好像有点香啊～这会不会变成我自部署大模型的起点。&lt;br/&gt;&lt;br/&gt;• 单卡日常 129 tok/s，双卡写代码/JSON 开 DFlash2 稳定 315–336 tok/s，局部改代码峰值 522 tok/s&lt;br/&gt;• 19GB 稀疏词表 mmap 进系统内存，双卡每卡只用 18.3 GiB 就能跑满 1M 原生上下文&lt;br/&gt;• 双卡 8 并发吞吐 380 tok/s，还带 27 层原生视觉/视频编码与像素哈希缓存&lt;br/&gt;&lt;br/&gt;单人用 128K 上下文一张 B70 就够了；冲 1M 上下文和团队并发再上双卡。&lt;br/&gt;&lt;br/&gt;https://github.com/CAMonett/qwengine-b70&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZD-tJMagAAkrYg.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZD-udQaEAAGknP.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZD-vhTb0AAU0yy.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZD-w1saEAA6PJM.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2130483334711222474</guid>
-      <pubDate>Wed, 09 Dec 2026 02:03:04 +0000</pubDate>
     </item>
   </channel>
 </rss>

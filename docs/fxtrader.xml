@@ -6,7 +6,21 @@
     <description>Posts from x.com/fxtrader</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 26 Dec 2026 10:59:08 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:17:56 +0000</lastBuildDate>
+    <item>
+      <title>声湃的创始人 @zhufengme 解释采取行动屏蔽Claude的原因——过去一年多来，越来越频繁地</title>
+      <link>https://x.com/fxtrader/status/2136783568504607174</link>
+      <description>&lt;p&gt;声湃的创始人 @zhufengme  解释采取行动屏蔽Claude的原因——过去一年多来，越来越频繁地观察到Claude旗下自动化爬虫对声湃内容进行大规模、高强度的抓取。所有与Claude相关的音频请求中，超过99.2%都是美国云机房里的自动化爬虫，而非真实听众。&lt;br/&gt;&lt;br/&gt;“当一家AI公司可以无限制地获取中文创作者的音频、文案与平台算力沉淀的结构化数据，用于训练、蒸馏并完善其高度封闭的商业模型，却既因地区限制无法为这些创作者及其核心受众提供发现与流量回馈，又在行业层面大搞「只许自己加速、不许他人研究」的双标封闭时，这种单向的数据流动显然既缺乏合理性，也违背了最起码的商业与生态伦理。”&lt;br/&gt;https://x.com/zhufengme/status/2135308128698941447&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/Hadf4hMaMAAxwcJ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/Hadg5MxaYAAozDZ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/zhufengme/status/2135308128698941447"&gt;@zhufengme&lt;/a&gt;&lt;/p&gt;&lt;p&gt;正式向声湃的用户发布了情况说明，说明为什么我们会采取行动屏蔽Claude，以及这个操作并不会影响创作者的内容分发。同时也公开了一些内部数据，可以说是触目惊心的，大家有兴趣可以看看。&lt;br/&gt;&lt;br/&gt;https://wav.pub/newsroom/claude-access-policy-update&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;声湃的创始人 @zhufengme  解释采取行动屏蔽Claude的原因——过去一年多来，越来越频繁地观察到Claude旗下自动化爬虫对声湃内容进行大规模、高强度的抓取。所有与Claude相关的音频请求中，超过99.2%都是美国云机房里的自动化爬虫，而非真实听众。&lt;br/&gt;&lt;br/&gt;“当一家AI公司可以无限制地获取中文创作者的音频、文案与平台算力沉淀的结构化数据，用于训练、蒸馏并完善其高度封闭的商业模型，却既因地区限制无法为这些创作者及其核心受众提供发现与流量回馈，又在行业层面大搞「只许自己加速、不许他人研究」的双标封闭时，这种单向的数据流动显然既缺乏合理性，也违背了最起码的商业与生态伦理。”&lt;br/&gt;https://x.com/zhufengme/status/2135308128698941447&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/Hadf4hMaMAAxwcJ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/Hadg5MxaYAAozDZ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/zhufengme/status/2135308128698941447"&gt;@zhufengme&lt;/a&gt;&lt;/p&gt;&lt;p&gt;正式向声湃的用户发布了情况说明，说明为什么我们会采取行动屏蔽Claude，以及这个操作并不会影响创作者的内容分发。同时也公开了一些内部数据，可以说是触目惊心的，大家有兴趣可以看看。&lt;br/&gt;&lt;br/&gt;https://wav.pub/newsroom/claude-access-policy-update&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fxtrader/status/2136783568504607174</guid>
+      <pubDate>Sat, 26 Dec 2026 11:17:56 +0000</pubDate>
+    </item>
     <item>
       <title>多家中国企业反制 Anthropic：声湃、蚂蚁 inclusionAI、原点星辉接连出手，限制 Claud</title>
       <link>https://x.com/fxtrader/status/2136778835177906507</link>
@@ -1046,16 +1060,6 @@
       <content:encoded>&lt;p&gt;SpaceX宣布豁免锁定限制，允许马斯克将A类股捐赠至“特朗普账户”。马斯克已承诺，针对在2028年12月31日（含）之前完成申领的每一个符合条件的账户，将为其提供一股股份。&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fxtrader/status/2133418685696286882</guid>
       <pubDate>Thu, 17 Dec 2026 04:27:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>马斯克否认了路透社关于SpaceX与博通合作研发自研AI芯片的报道。</title>
-      <link>https://x.com/fxtrader/status/2133393998903640499</link>
-      <description>&lt;p&gt;马斯克否认了路透社关于SpaceX与博通合作研发自研AI芯片的报道。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/elonmusk/status/2133389870076936305"&gt;@elonmusk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@WOLF_Financial 不正确&lt;/p&gt;&lt;p&gt;@WOLF_Financial Not true&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;马斯克否认了路透社关于SpaceX与博通合作研发自研AI芯片的报道。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/elonmusk/status/2133389870076936305"&gt;@elonmusk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@WOLF_Financial 不正确&lt;/p&gt;&lt;p&gt;@WOLF_Financial Not true&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fxtrader/status/2133393998903640499</guid>
-      <pubDate>Thu, 17 Dec 2026 02:49:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
