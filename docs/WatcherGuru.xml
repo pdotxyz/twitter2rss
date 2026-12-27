@@ -6,7 +6,23 @@
     <description>Posts from x.com/WatcherGuru</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 26 Dec 2026 16:24:55 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 16:57:38 +0000</lastBuildDate>
+    <item>
+      <title>https://watcherguru.com/alert/f5fVo9R</title>
+      <link>https://x.com/WatcherGuru/status/2137231443394691555</link>
+      <description>&lt;p&gt;https://watcherguru.com/alert/f5fVo9R&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;https://watcherguru.com/alert/f5fVo9R&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/WatcherGuru/status/2137231443394691555</guid>
+      <pubDate>Sun, 27 Dec 2026 16:57:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>刚刚：🇨🇾 塞浦路斯银行遭受网络攻击，暂停网络银行和其他服务。</title>
+      <link>https://x.com/WatcherGuru/status/2137227131969011873</link>
+      <description>&lt;p&gt;刚刚：🇨🇾 塞浦路斯银行遭受网络攻击，暂停网络银行和其他服务。&lt;/p&gt;&lt;p&gt;JUST IN: 🇨🇾 Bank of Cyprus hit by cyberattack, suspends web banking and other services.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;刚刚：🇨🇾 塞浦路斯银行遭受网络攻击，暂停网络银行和其他服务。&lt;/p&gt;&lt;p&gt;JUST IN: 🇨🇾 Bank of Cyprus hit by cyberattack, suspends web banking and other services.&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/WatcherGuru/status/2137227131969011873</guid>
+      <pubDate>Sun, 27 Dec 2026 16:40:30 +0000</pubDate>
+    </item>
     <item>
       <title>https://watcherguru.com/alert/TKDXoam</title>
       <link>https://x.com/WatcherGuru/status/2136860820047098255</link>
@@ -878,26 +894,6 @@
       <content:encoded>&lt;p&gt;https://watcherguru.com/alert/ElSRGKz&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/WatcherGuru/status/2135035678278680807</guid>
       <pubDate>Mon, 21 Dec 2026 15:32:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>刚刚：🇺🇸 美国工人的收入现在自大萧条以来首次低于美国 GDP 的一半。</title>
-      <link>https://x.com/WatcherGuru/status/2135034742479135144</link>
-      <description>&lt;p&gt;刚刚：🇺🇸 美国工人的收入现在自大萧条以来首次低于美国 GDP 的一半。&lt;/p&gt;&lt;p&gt;JUST IN: 🇺🇸 American workers now earn less than half of US GDP for the first time since the Great Depression.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaEqyH2WcAA96hQ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaEqyIBXMAAv6bO.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;刚刚：🇺🇸 美国工人的收入现在自大萧条以来首次低于美国 GDP 的一半。&lt;/p&gt;&lt;p&gt;JUST IN: 🇺🇸 American workers now earn less than half of US GDP for the first time since the Great Depression.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaEqyH2WcAA96hQ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaEqyIBXMAAv6bO.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/WatcherGuru/status/2135034742479135144</guid>
-      <pubDate>Mon, 21 Dec 2026 15:28:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>https://watcherguru.com/alert/Qaq24Eb</title>
-      <link>https://x.com/WatcherGuru/status/2135033023846666732</link>
-      <description>&lt;p&gt;https://watcherguru.com/alert/Qaq24Eb&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;https://watcherguru.com/alert/Qaq24Eb&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/WatcherGuru/status/2135033023846666732</guid>
-      <pubDate>Mon, 21 Dec 2026 15:21:54 +0000</pubDate>
     </item>
   </channel>
 </rss>
