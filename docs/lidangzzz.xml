@@ -6,7 +6,15 @@
     <description>Posts from x.com/lidangzzz</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 27 Dec 2026 08:28:25 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 13:46:36 +0000</lastBuildDate>
+    <item>
+      <title>解答世间万物（不要用蓝牙耳机） https://x.com/i/spaces/1LPVoRzeArbpEX</title>
+      <link>https://x.com/lidangzzz/status/2137183365862174889</link>
+      <description>&lt;p&gt;解答世间万物（不要用蓝牙耳机） https://x.com/i/spaces/1LPVoRzeArbpEX&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;解答世间万物（不要用蓝牙耳机） https://x.com/i/spaces/1LPVoRzeArbpEX&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2137183365862174889</guid>
+      <pubDate>Sun, 27 Dec 2026 13:46:36 +0000</pubDate>
+    </item>
     <item>
       <title>傻逼玩意儿，你以为AI只能替代计算机和电子毕业生，替代不了经管专业的文科生是吧？</title>
       <link>https://x.com/lidangzzz/status/2137103294673924501</link>
@@ -928,16 +936,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaDizVUWIAArrag.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/lidangzzz/status/2134955599746228569</guid>
       <pubDate>Mon, 21 Dec 2026 10:14:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>30秒钟让你彻底恨上一个人</title>
-      <link>https://x.com/lidangzzz/status/2134948497556435355</link>
-      <description>&lt;p&gt;30秒钟让你彻底恨上一个人&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2134948470486097920/img/Xsg46HH97aQZd4WT.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;30秒钟让你彻底恨上一个人&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2134948470486097920/img/Xsg46HH97aQZd4WT.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2134948497556435355</guid>
-      <pubDate>Mon, 21 Dec 2026 09:46:01 +0000</pubDate>
     </item>
   </channel>
 </rss>
