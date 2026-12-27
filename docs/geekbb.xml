@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 27 Dec 2026 10:03:16 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:23:33 +0000</lastBuildDate>
+    <item>
+      <title>树莓派跑 macOS 我还可以接受 😅</title>
+      <link>https://x.com/geekbb/status/2137147369557041609</link>
+      <description>&lt;p&gt;树莓派跑 macOS 我还可以接受 😅&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/tushgaurav/status/2136891530325758446"&gt;@tushgaurav&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我的树莓派 5 上的 Macos，&lt;br/&gt;谢谢@geerlingguy🥹&lt;/p&gt;&lt;p&gt;macos on my raspberry pi 5,&lt;br/&gt;thanks @geerlingguy 🥹&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HafDe1eaoAAWVec.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;树莓派跑 macOS 我还可以接受 😅&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/tushgaurav/status/2136891530325758446"&gt;@tushgaurav&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我的树莓派 5 上的 Macos，&lt;br/&gt;谢谢@geerlingguy🥹&lt;/p&gt;&lt;p&gt;macos on my raspberry pi 5,&lt;br/&gt;thanks @geerlingguy 🥹&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HafDe1eaoAAWVec.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2137147369557041609</guid>
+      <pubDate>Sun, 27 Dec 2026 11:23:33 +0000</pubDate>
+    </item>
     <item>
       <title>希望大佬们不要在平板上搞黑苹果的，把精力花在直接搞台式机上，我不知道平板上黑苹果</title>
       <link>https://x.com/geekbb/status/2137127163904348260</link>
@@ -1046,16 +1056,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZGckCvagAAD97x.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2130656411847950450</guid>
       <pubDate>Wed, 09 Dec 2026 13:30:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>很多人表面看起来一切正常，其实内心早就疯了。</title>
-      <link>https://x.com/geekbb/status/2130627625832120722</link>
-      <description>&lt;p&gt;很多人表面看起来一切正常，其实内心早就疯了。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZEx02lWwAAmYeY.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;很多人表面看起来一切正常，其实内心早就疯了。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZEx02lWwAAmYeY.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2130627625832120722</guid>
-      <pubDate>Wed, 09 Dec 2026 11:36:25 +0000</pubDate>
     </item>
   </channel>
 </rss>

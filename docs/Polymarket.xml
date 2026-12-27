@@ -6,7 +6,15 @@
     <description>Posts from x.com/Polymarket</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 27 Dec 2026 09:22:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:52:00 +0000</lastBuildDate>
+    <item>
+      <title>刚刚：哥伦比亚总统阿韦拉多·德拉埃斯普里埃拉宣布计划削减 40% 的政府支出。</title>
+      <link>https://x.com/Polymarket/status/2137154526725771316</link>
+      <description>&lt;p&gt;刚刚：哥伦比亚总统阿韦拉多·德拉埃斯普里埃拉宣布计划削减 40% 的政府支出。&lt;/p&gt;&lt;p&gt;JUST IN: Colombia&amp;#x27;s President Abelardo de la Espriella announces plans to slash government spending by 40%.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;刚刚：哥伦比亚总统阿韦拉多·德拉埃斯普里埃拉宣布计划削减 40% 的政府支出。&lt;/p&gt;&lt;p&gt;JUST IN: Colombia&amp;#x27;s President Abelardo de la Espriella announces plans to slash government spending by 40%.&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/Polymarket/status/2137154526725771316</guid>
+      <pubDate>Sun, 27 Dec 2026 11:52:00 +0000</pubDate>
+    </item>
     <item>
       <title>突发新闻：波兰证实一架俄罗斯无人机侵犯了其领空，军事小组在乌克兰边境附近搜寻这架</title>
       <link>https://x.com/Polymarket/status/2137116778039755111</link>
@@ -842,18 +850,6 @@
       <content:encoded>&lt;p&gt;上一篇：Yann LeCun 宣称人工智能末日运动是一场“成熟的邪教”。&lt;/p&gt;&lt;p&gt;JUST IN: Yann LeCun declares the AI doomer movement is a &amp;quot;full-fledged cult.”&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/Polymarket/status/2136273238481068183</guid>
       <pubDate>Fri, 25 Dec 2026 01:30:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>突发新闻：圣诞老人预计今晚将送出 8,200,000,000 至 8,300,000,000 件礼物，即每秒大</title>
-      <link>https://x.com/Polymarket/status/2136260324588212442</link>
-      <description>&lt;p&gt;突发新闻：圣诞老人预计今晚将送出 8,200,000,000 至 8,300,000,000 件礼物，即每秒大约 95,000 件。&lt;/p&gt;&lt;p&gt;BREAKING: Santa projected to deliver between 8,200,000,000 &amp;amp; 8,300,000,000 gifts tonight, or roughly 95,000 every second.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaWEHRDXsAExoJC.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaWFZhqWAAA1kVq.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;突发新闻：圣诞老人预计今晚将送出 8,200,000,000 至 8,300,000,000 件礼物，即每秒大约 95,000 件。&lt;/p&gt;&lt;p&gt;BREAKING: Santa projected to deliver between 8,200,000,000 &amp;amp; 8,300,000,000 gifts tonight, or roughly 95,000 every second.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaWEHRDXsAExoJC.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaWFZhqWAAA1kVq.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/Polymarket/status/2136260324588212442</guid>
-      <pubDate>Fri, 25 Dec 2026 00:38:45 +0000</pubDate>
     </item>
   </channel>
 </rss>

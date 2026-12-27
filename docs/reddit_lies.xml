@@ -6,7 +6,17 @@
     <description>Posts from x.com/reddit_lies</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 27 Dec 2026 09:04:29 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:04:12 +0000</lastBuildDate>
+    <item>
+      <title>TIL 人们实际上花了数千美元购买 Reddit 头像</title>
+      <link>https://x.com/reddit_lies/status/2137142497750970568</link>
+      <description>&lt;p&gt;TIL 人们实际上花了数千美元购买 Reddit 头像&lt;/p&gt;&lt;p&gt;TIL people actually spent thousands of dollars on Reddit avatars&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HainxuqWMAAhSIz.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;TIL 人们实际上花了数千美元购买 Reddit 头像&lt;/p&gt;&lt;p&gt;TIL people actually spent thousands of dollars on Reddit avatars&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HainxuqWMAAhSIz.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/reddit_lies/status/2137142497750970568</guid>
+      <pubDate>Sun, 27 Dec 2026 11:04:12 +0000</pubDate>
+    </item>
     <item>
       <title>“我是一名废奴主义者” &gt; 情况严重时立即报警</title>
       <link>https://x.com/reddit_lies/status/2137112370606375359</link>
@@ -1012,16 +1022,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaQz6brWYAAt_yb.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/reddit_lies/status/2135889204391370910</guid>
       <pubDate>Thu, 24 Dec 2026 00:04:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>我想知道有多少“女巫”只是患有未确诊的精神分裂症的人。这个人显然听到了声音。</title>
-      <link>https://x.com/reddit_lies/status/2135875738205098440</link>
-      <description>&lt;p&gt;我想知道有多少“女巫”只是患有未确诊的精神分裂症的人。这个人显然听到了声音。&lt;/p&gt;&lt;p&gt;I wonder how many &amp;#x27;witches&amp;#x27; are just people with undiagnosed schizophrenia. This one is clearly hearing voices.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaQnqnBX0AAnDwS.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;我想知道有多少“女巫”只是患有未确诊的精神分裂症的人。这个人显然听到了声音。&lt;/p&gt;&lt;p&gt;I wonder how many &amp;#x27;witches&amp;#x27; are just people with undiagnosed schizophrenia. This one is clearly hearing voices.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaQnqnBX0AAnDwS.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/reddit_lies/status/2135875738205098440</guid>
-      <pubDate>Wed, 23 Dec 2026 23:10:33 +0000</pubDate>
     </item>
   </channel>
 </rss>
