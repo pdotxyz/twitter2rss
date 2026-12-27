@@ -6,7 +6,17 @@
     <description>Posts from x.com/lidangzzz</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 27 Dec 2026 03:51:01 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 04:03:35 +0000</lastBuildDate>
+    <item>
+      <title>TinyJIT，极致压缩内存空间，multi agent的最佳胶水语言。 https://github.com/RSI-La</title>
+      <link>https://x.com/lidangzzz/status/2137036647866720282</link>
+      <description>&lt;p&gt;TinyJIT，极致压缩内存空间，multi agent的最佳胶水语言。&lt;br/&gt;&lt;br/&gt;https://github.com/RSI-Labs/TinyJIT&lt;br/&gt;&lt;br/&gt;- 完全在虚拟机中解释运行，自带JIT，性能中上；&lt;br/&gt;&lt;br/&gt;- 冷启动2ms，堪比C/C++/Rust，比Python/Nodejs/bun低80%以上；&lt;br/&gt;&lt;br/&gt;- object模型极简，单个vm中runtime内存占用等同于C++/C/Rust，低于Go，比Python/Nodejs/bun/Lua低80%以上；&lt;br/&gt;&lt;br/&gt;- 同一机器只存在一个interpreter解释器，多个script运行时完全从一个interpreter中fork运行，同一个package只加载一次，在内存cache中被多个runtime复用，不用重复加载，同时跑100个轻度script，内存总占用比他妈C/C++/Rust/Go这些还能再他妈下降90%，极致魔法压榨内存使用率，往死里压榨，实现compiler和interpreter工程上最伟大的奇迹魔法；&lt;br/&gt;&lt;br/&gt;- 大量自带裸指针，支持手写assembly，支持extern C，关键部分极致压榨性能。&lt;br/&gt;&lt;br/&gt;TinyJIT的最终目的，就是快速冷启动+一流性能+终极极限压榨内存，跑得越多，越省内存，为你的本机极限节约内存，&lt;br/&gt;&lt;br/&gt;当你有100个agent运行100个轻度胶水script，跑100个类似的任务，如果你用python或者nodejs，轻松吃掉你64GB的内存，如果你用C++/C/Rust，也能轻松吃掉5GB的内存，&lt;br/&gt;&lt;br/&gt;而如果你能直接用TinyJIT，并且package和功能大范围复用，一次性JIT后存在cache内，100个复杂script加起来也只占用1GB的内存，并且完全不用编译，不用被编译器占用大量内存和CPU进行优化，快速冷启动，完成胶水语言应该完成的任务。&lt;br/&gt;&lt;br/&gt;当你在64GB上运行一个任务，内存永远是富裕的，&lt;br/&gt;&lt;br/&gt;当你的64GB内存（不算swap）被你自己的其它工具和浏览器占用了32GB，剩下的32GB要分给其他100个subagent去完成大规模爬虫、数据清洗、统计、监视、大规模且需要的package相似的coding的任务，跑一个结束一个，快速批量启动和关闭，内存就会变得极其稀缺，捉襟见肘，&lt;br/&gt;&lt;br/&gt;可以看看下面这张图，按编译RAM和运行RAM最大值算，TinyJIT比全世界的任何编程语言都节约内存。&lt;br/&gt;&lt;br/&gt;能不能把“党哥牛逼”打在评论区里？&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HahHf-0XUAA_qYn.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;TinyJIT，极致压缩内存空间，multi agent的最佳胶水语言。&lt;br/&gt;&lt;br/&gt;https://github.com/RSI-Labs/TinyJIT&lt;br/&gt;&lt;br/&gt;- 完全在虚拟机中解释运行，自带JIT，性能中上；&lt;br/&gt;&lt;br/&gt;- 冷启动2ms，堪比C/C++/Rust，比Python/Nodejs/bun低80%以上；&lt;br/&gt;&lt;br/&gt;- object模型极简，单个vm中runtime内存占用等同于C++/C/Rust，低于Go，比Python/Nodejs/bun/Lua低80%以上；&lt;br/&gt;&lt;br/&gt;- 同一机器只存在一个interpreter解释器，多个script运行时完全从一个interpreter中fork运行，同一个package只加载一次，在内存cache中被多个runtime复用，不用重复加载，同时跑100个轻度script，内存总占用比他妈C/C++/Rust/Go这些还能再他妈下降90%，极致魔法压榨内存使用率，往死里压榨，实现compiler和interpreter工程上最伟大的奇迹魔法；&lt;br/&gt;&lt;br/&gt;- 大量自带裸指针，支持手写assembly，支持extern C，关键部分极致压榨性能。&lt;br/&gt;&lt;br/&gt;TinyJIT的最终目的，就是快速冷启动+一流性能+终极极限压榨内存，跑得越多，越省内存，为你的本机极限节约内存，&lt;br/&gt;&lt;br/&gt;当你有100个agent运行100个轻度胶水script，跑100个类似的任务，如果你用python或者nodejs，轻松吃掉你64GB的内存，如果你用C++/C/Rust，也能轻松吃掉5GB的内存，&lt;br/&gt;&lt;br/&gt;而如果你能直接用TinyJIT，并且package和功能大范围复用，一次性JIT后存在cache内，100个复杂script加起来也只占用1GB的内存，并且完全不用编译，不用被编译器占用大量内存和CPU进行优化，快速冷启动，完成胶水语言应该完成的任务。&lt;br/&gt;&lt;br/&gt;当你在64GB上运行一个任务，内存永远是富裕的，&lt;br/&gt;&lt;br/&gt;当你的64GB内存（不算swap）被你自己的其它工具和浏览器占用了32GB，剩下的32GB要分给其他100个subagent去完成大规模爬虫、数据清洗、统计、监视、大规模且需要的package相似的coding的任务，跑一个结束一个，快速批量启动和关闭，内存就会变得极其稀缺，捉襟见肘，&lt;br/&gt;&lt;br/&gt;可以看看下面这张图，按编译RAM和运行RAM最大值算，TinyJIT比全世界的任何编程语言都节约内存。&lt;br/&gt;&lt;br/&gt;能不能把“党哥牛逼”打在评论区里？&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HahHf-0XUAA_qYn.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2137036647866720282</guid>
+      <pubDate>Sun, 27 Dec 2026 04:03:35 +0000</pubDate>
+    </item>
     <item>
       <title>TinyJIT，极致压缩内存空间，multi agent的最佳胶水语言。 https://github.com/RSI-La</title>
       <link>https://x.com/lidangzzz/status/2137033485013442569</link>
@@ -918,16 +928,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaBMvoXXEAAT0Yn.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/lidangzzz/status/2134790607532953948</guid>
       <pubDate>Sun, 20 Dec 2026 23:18:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>2021年12月份我看空房地产，评论区一群大傻逼反驳我，不知道现在后悔了没有</title>
-      <link>https://x.com/lidangzzz/status/2134676697748484114</link>
-      <description>&lt;p&gt;2021年12月份我看空房地产，评论区一群大傻逼反驳我，不知道现在后悔了没有&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ_lCeCXMAA1GrC.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;2021年12月份我看空房地产，评论区一群大傻逼反驳我，不知道现在后悔了没有&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ_lCeCXMAA1GrC.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2134676697748484114</guid>
-      <pubDate>Sun, 20 Dec 2026 15:45:59 +0000</pubDate>
     </item>
   </channel>
 </rss>
