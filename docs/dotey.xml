@@ -6,7 +6,15 @@
     <description>Posts from x.com/dotey</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 27 Dec 2026 09:46:32 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:59:45 +0000</lastBuildDate>
+    <item>
+      <title>RT @LinearUncle: AI 3D 和游戏开发的能力，如果能用到教育领域，或许比单纯做游戏更有价值。 个人做的</title>
+      <link>https://x.com/LinearUncle/status/2137156480117932312</link>
+      <description>&lt;p&gt;AI 3D 和游戏开发的能力，如果能用到教育领域，或许比单纯做游戏更有价值。&lt;br/&gt;&lt;br/&gt;个人做的粗糙游戏，可能没人玩，自己玩几天也会腻。但把相关技术用来辅助教学、帮助学习，也许会带来完全不同的可能。毕竟在 AI 时代到来之前，我们的学习世界大多还是平面的、静态的。&lt;br/&gt;&lt;br/&gt;我看好教育行业，这才刚刚开始。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;AI 3D 和游戏开发的能力，如果能用到教育领域，或许比单纯做游戏更有价值。&lt;br/&gt;&lt;br/&gt;个人做的粗糙游戏，可能没人玩，自己玩几天也会腻。但把相关技术用来辅助教学、帮助学习，也许会带来完全不同的可能。毕竟在 AI 时代到来之前，我们的学习世界大多还是平面的、静态的。&lt;br/&gt;&lt;br/&gt;我看好教育行业，这才刚刚开始。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/LinearUncle/status/2137156480117932312</guid>
+      <pubDate>Sun, 27 Dec 2026 11:59:45 +0000</pubDate>
+    </item>
     <item>
       <title>GPT-3 发布前的 OpenAI 团建合影</title>
       <link>https://x.com/dotey/status/2137122953053749354</link>
@@ -1016,16 +1024,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/chefbrent/status/2134098397699231957"&gt;@chefbrent&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我很高兴终于能谈论 Cutroom，这是我为 OpenAI 团队构建的用于自动化视频编辑的内部工具。&lt;br/&gt;&lt;br/&gt;我们有一个非常酷的视频反馈循环，可以通过我的点将评论返回到原始编辑器会话。&lt;br/&gt;&lt;br/&gt;看看这个视频，它解释了它是如何工作的！&lt;/p&gt;&lt;p&gt;I&amp;#x27;m excited to finally talk about Cutroom, the internal tool I built for my team at OpenAI to automate video editing.&lt;br/&gt;&lt;br/&gt;We have a very cool video feedback loop that gets reviews back to the original editor session via my dot.&lt;br/&gt;&lt;br/&gt;Check out this video that explains how it works!&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2134097841253396480/img/9GpESujLy72TOh_Z.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/dotey/status/2134194673623224419</guid>
       <pubDate>Sat, 19 Dec 2026 07:50:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>明天 Codex 要重置，赶紧蹬</title>
-      <link>https://x.com/dotey/status/2134165891747123393</link>
-      <description>&lt;p&gt;明天 Codex 要重置，赶紧蹬&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/thsottiaux/status/2134162240869916889"&gt;@thsottiaux&lt;/a&gt;&lt;/p&gt;&lt;p&gt;好吧好吧。明天下午 4 点（太平洋标准时间）重置着陆。快乐 GPT-6.3 阿斯特拉。&lt;/p&gt;&lt;p&gt;OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;明天 Codex 要重置，赶紧蹬&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/thsottiaux/status/2134162240869916889"&gt;@thsottiaux&lt;/a&gt;&lt;/p&gt;&lt;p&gt;好吧好吧。明天下午 4 点（太平洋标准时间）重置着陆。快乐 GPT-6.3 阿斯特拉。&lt;/p&gt;&lt;p&gt;OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/dotey/status/2134165891747123393</guid>
-      <pubDate>Sat, 19 Dec 2026 05:56:14 +0000</pubDate>
     </item>
   </channel>
 </rss>

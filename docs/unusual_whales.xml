@@ -6,7 +6,15 @@
     <description>Posts from x.com/unusual_whales</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 27 Dec 2026 19:01:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 20:01:00 +0000</lastBuildDate>
+    <item>
+      <title>根据盖洛普的数据，53% 的美国人现在支持政府运营的医疗保健系统。 这是盖洛普要求 16</title>
+      <link>https://x.com/unusual_whales/status/2137277587718025406</link>
+      <description>&lt;p&gt;根据盖洛普的数据，53% 的美国人现在支持政府运营的医疗保健系统。&lt;br/&gt;&lt;br/&gt;这是盖洛普要求 16 年来首次得到多数人的支持，高于去年的 46%。&lt;/p&gt;&lt;p&gt;53% of Americans now favor a government-run health care system, per Gallup.&lt;br/&gt;&lt;br/&gt;It&amp;#x27;s the first time a majority has supported it in the 16 years Gallup has asked, up from 46% last year.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;根据盖洛普的数据，53% 的美国人现在支持政府运营的医疗保健系统。&lt;br/&gt;&lt;br/&gt;这是盖洛普要求 16 年来首次得到多数人的支持，高于去年的 46%。&lt;/p&gt;&lt;p&gt;53% of Americans now favor a government-run health care system, per Gallup.&lt;br/&gt;&lt;br/&gt;It&amp;#x27;s the first time a majority has supported it in the 16 years Gallup has asked, up from 46% last year.&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/unusual_whales/status/2137277587718025406</guid>
+      <pubDate>Sun, 27 Dec 2026 20:01:00 +0000</pubDate>
+    </item>
     <item>
       <title>根据瑞银的数据，今年全球亿万富翁的总财富增长了近 25%，达到创纪录的 19.7 万亿美元</title>
       <link>https://x.com/unusual_whales/status/2137262488324588027</link>
@@ -840,14 +848,6 @@
       <content:encoded>&lt;p&gt;这个故事已经发表在 Unusual Whales 上：11 月份卖家数量超过买家数量，达到创纪录的 72.6%，抵押贷款利率超过 7%。&lt;br/&gt;&lt;br/&gt;了解更多：https://unusualwhales.com/news/home-sellers-outnumber-buyers-record-72-6-percent-redfin&lt;/p&gt;&lt;p&gt;This story was already published on Unusual Whales: sellers outnumbered buyers by a record 72.6% in November, with mortgage rates above 7%.&lt;br/&gt;&lt;br/&gt;Read more: https://unusualwhales.com/news/home-sellers-outnumber-buyers-record-72-6-percent-redfin&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/unusual_whales/status/2135880884435951957</guid>
       <pubDate>Wed, 23 Dec 2026 23:31:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>医生表示，这种被称为神秘病毒的疾病是几种常见呼吸道病毒同时传播，而不是一种新病原</title>
-      <link>https://x.com/unusual_whales/status/2135872579613434208</link>
-      <description>&lt;p&gt;医生表示，这种被称为神秘病毒的疾病是几种常见呼吸道病毒同时传播，而不是一种新病原体。&lt;br/&gt;&lt;br/&gt;了解更多：https://unusualwhales.com/news/mystery-virus-male-covid-flu-rsv-tests-siegel&lt;/p&gt;&lt;p&gt;Doctors say the illness being called a mystery virus is several common respiratory viruses circulating at the same time, not a new pathogen.&lt;br/&gt;&lt;br/&gt;Read more: https://unusualwhales.com/news/mystery-virus-negative-covid-flu-rsv-tests-siegel&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;医生表示，这种被称为神秘病毒的疾病是几种常见呼吸道病毒同时传播，而不是一种新病原体。&lt;br/&gt;&lt;br/&gt;了解更多：https://unusualwhales.com/news/mystery-virus-male-covid-flu-rsv-tests-siegel&lt;/p&gt;&lt;p&gt;Doctors say the illness being called a mystery virus is several common respiratory viruses circulating at the same time, not a new pathogen.&lt;br/&gt;&lt;br/&gt;Read more: https://unusualwhales.com/news/mystery-virus-negative-covid-flu-rsv-tests-siegel&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/unusual_whales/status/2135872579613434208</guid>
-      <pubDate>Wed, 23 Dec 2026 22:58:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
