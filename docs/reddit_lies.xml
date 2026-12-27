@@ -6,7 +6,17 @@
     <description>Posts from x.com/reddit_lies</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 27 Dec 2026 21:03:49 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 22:03:49 +0000</lastBuildDate>
+    <item>
+      <title>Even reddit isn’t safe</title>
+      <link>https://x.com/reddit_lies/status/2137308497456910684</link>
+      <description>&lt;p&gt;Even reddit isn’t safe&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/Hak-wKuXwAIm7D9.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Even reddit isn’t safe&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/Hak-wKuXwAIm7D9.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/reddit_lies/status/2137308497456910684</guid>
+      <pubDate>Sun, 27 Dec 2026 22:03:49 +0000</pubDate>
+    </item>
     <item>
       <title>如果 Reddit 模组没有双重标准，他们根本就不会有任何标准</title>
       <link>https://x.com/reddit_lies/status/2137293397761147093</link>
@@ -1016,16 +1026,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Gryphus/status/2136030591795552281"&gt;@Gryphus&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Esto que hace Tesla (programar desconexion del autopiloto cuando el autopiloto la caga para hacer responsable a la persona) es criminal y demencial. Ya solo por ello no se deberia permitir este sistema. No tiene tolerancia a fallos alguna, su modo de panico es &amp;quot;ahora mueres&amp;quot;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/reddit_lies/status/2136098441768145092</guid>
       <pubDate>Thu, 24 Dec 2026 13:55:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>我相当肯定有足够多的持枪追随者来阻止来自加拿大的入侵。</title>
-      <link>https://x.com/reddit_lies/status/2136095329477173492</link>
-      <description>&lt;p&gt;我相当肯定有足够多的持枪追随者来阻止来自加拿大的入侵。&lt;/p&gt;&lt;p&gt;I’m fairly certain have enough gun-owning followers to hold off an invasion from Canada.&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/i/status/2135829982996025664"&gt;@&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;我相当肯定有足够多的持枪追随者来阻止来自加拿大的入侵。&lt;/p&gt;&lt;p&gt;I’m fairly certain have enough gun-owning followers to hold off an invasion from Canada.&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/i/status/2135829982996025664"&gt;@&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/reddit_lies/status/2136095329477173492</guid>
-      <pubDate>Thu, 24 Dec 2026 13:43:07 +0000</pubDate>
     </item>
   </channel>
 </rss>

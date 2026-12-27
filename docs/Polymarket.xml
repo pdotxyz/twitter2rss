@@ -6,7 +6,15 @@
     <description>Posts from x.com/Polymarket</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 27 Dec 2026 21:55:24 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 22:27:27 +0000</lastBuildDate>
+    <item>
+      <title>BREAKING: "Avengers: Doomsday" suffers the worst second-weekend box office drop </title>
+      <link>https://x.com/Polymarket/status/2137314443998474560</link>
+      <description>&lt;p&gt;BREAKING: &amp;quot;Avengers: Doomsday&amp;quot; suffers the worst second-weekend box office drop in Avengers history, plunging 68% after its $365 million opening.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;BREAKING: &amp;quot;Avengers: Doomsday&amp;quot; suffers the worst second-weekend box office drop in Avengers history, plunging 68% after its $365 million opening.&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/Polymarket/status/2137314443998474560</guid>
+      <pubDate>Sun, 27 Dec 2026 22:27:27 +0000</pubDate>
+    </item>
     <item>
       <title>92% chance the Fed hikes rates again in January. https://polymarket.com/r/DbWMNT</title>
       <link>https://x.com/Polymarket/status/2137306377454530809</link>
@@ -828,18 +836,6 @@
       <content:encoded>&lt;p&gt;刚刚：查理三世国王在他的年度圣诞讲话中警告人工智能可能会造成“巨大伤害”。&lt;/p&gt;&lt;p&gt;JUST IN: King Charles III warns artificial intelligence could cause &amp;quot;great harm&amp;quot; during his annual Christmas address.&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/Polymarket/status/2136565426196984108</guid>
       <pubDate>Fri, 25 Dec 2026 20:51:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>突发新闻：华盛顿一名妇女在自家的圣诞树内发现了一个巨大的黄蜂巢。</title>
-      <link>https://x.com/Polymarket/status/2136557796740985338</link>
-      <description>&lt;p&gt;突发新闻：华盛顿一名妇女在自家的圣诞树内发现了一个巨大的黄蜂巢。&lt;/p&gt;&lt;p&gt;BREAKING: Washington woman discovers a massive wasp nest hidden inside her family&amp;#x27;s Christmas tree.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaaT_i2WcAAoS_F.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaaT_i5XIAAoUAk.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;突发新闻：华盛顿一名妇女在自家的圣诞树内发现了一个巨大的黄蜂巢。&lt;/p&gt;&lt;p&gt;BREAKING: Washington woman discovers a massive wasp nest hidden inside her family&amp;#x27;s Christmas tree.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaaT_i2WcAAoS_F.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaaT_i5XIAAoUAk.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/Polymarket/status/2136557796740985338</guid>
-      <pubDate>Fri, 25 Dec 2026 20:20:48 +0000</pubDate>
     </item>
   </channel>
 </rss>
