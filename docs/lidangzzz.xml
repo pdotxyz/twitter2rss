@@ -6,7 +6,33 @@
     <description>Posts from x.com/lidangzzz</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 27 Dec 2026 01:02:37 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 03:51:01 +0000</lastBuildDate>
+    <item>
+      <title>TinyJIT，极致压缩内存空间，multi agent的最佳胶水语言。 https://github.com/RSI-La</title>
+      <link>https://x.com/lidangzzz/status/2137033485013442569</link>
+      <description>&lt;p&gt;TinyJIT，极致压缩内存空间，multi agent的最佳胶水语言。&lt;br/&gt;&lt;br/&gt;https://github.com/RSI-Labs/TinyJIT&lt;br/&gt;&lt;br/&gt;- 完全在虚拟机中解释运行，自带JIT，性能中上；&lt;br/&gt;&lt;br/&gt;- 冷启动2ms，堪比C/C++/Rust，比Python/Nodejs/bun低80%以上；&lt;br/&gt;&lt;br/&gt;- object模型极简，单个vm中runtime内存占用等同于C++/C/Rust，低于Go，比Python/Nodejs/bun/Lua低80%以上；&lt;br/&gt;&lt;br/&gt;- 同一机器只存在一个interpreter解释器，多个script运行时完全从一个interpreter中fork运行，同一个package只加载一次，在内存cache中被多个runtime复用，不用重复加载，同时跑100个轻度script，内存总占用比他妈C/C++/Rust/Go这些还能再他妈下降90%，极致魔法压榨内存使用率，往死里压榨，实现compiler和interpreter工程上最伟大的奇迹魔法；&lt;br/&gt;&lt;br/&gt;- 大量自带裸指针，支持手写assembly，支持extern C，关键部分极致压榨性能。&lt;br/&gt;&lt;br/&gt;TinyJIT的最终目的，就是快速冷启动+一流性能+终极极限压榨内存，跑得越多，越省内存，为你的本机极限节约内存，&lt;br/&gt;&lt;br/&gt;当你有100个agent运行100个轻度胶水script，跑100个类似的任务，如果你用python或者nodejs，轻松吃掉你64GB的内存，如果你用C++/C/Rust，也能轻松吃掉5GB的内存，&lt;br/&gt;&lt;br/&gt;而如果你能直接用TinyJIT，并且package和功能大范围复用，一次性JIT后存在cache内，100个复杂script加起来也只占用1GB的内存，并且完全不用编译，不用被编译器占用大量内存和CPU进行优化，快速冷启动，完成胶水语言应该完成的任务。&lt;br/&gt;&lt;br/&gt;当你在64GB上运行一个任务，内存永远是富裕的，&lt;br/&gt;&lt;br/&gt;当你的64GB内存（不算swap）被你自己的其它工具和浏览器占用了32GB，剩下的32GB要分给其他100个subagent去完成大规模爬虫、数据清洗、统计、监视、大规模且需要的package相似的coding的任务，跑一个结束一个，快速批量启动和关闭，内存就会变得极其稀缺，捉襟见肘，&lt;br/&gt;&lt;br/&gt;可以看看下面这张图，按编译RAM和运行RAM最大值算，TinyJIT比全世界的任何编程语言都节约内存。&lt;br/&gt;&lt;br/&gt;能不能把“党哥牛逼”打在评论区里？&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HahECU7WgAALSoE.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;TinyJIT，极致压缩内存空间，multi agent的最佳胶水语言。&lt;br/&gt;&lt;br/&gt;https://github.com/RSI-Labs/TinyJIT&lt;br/&gt;&lt;br/&gt;- 完全在虚拟机中解释运行，自带JIT，性能中上；&lt;br/&gt;&lt;br/&gt;- 冷启动2ms，堪比C/C++/Rust，比Python/Nodejs/bun低80%以上；&lt;br/&gt;&lt;br/&gt;- object模型极简，单个vm中runtime内存占用等同于C++/C/Rust，低于Go，比Python/Nodejs/bun/Lua低80%以上；&lt;br/&gt;&lt;br/&gt;- 同一机器只存在一个interpreter解释器，多个script运行时完全从一个interpreter中fork运行，同一个package只加载一次，在内存cache中被多个runtime复用，不用重复加载，同时跑100个轻度script，内存总占用比他妈C/C++/Rust/Go这些还能再他妈下降90%，极致魔法压榨内存使用率，往死里压榨，实现compiler和interpreter工程上最伟大的奇迹魔法；&lt;br/&gt;&lt;br/&gt;- 大量自带裸指针，支持手写assembly，支持extern C，关键部分极致压榨性能。&lt;br/&gt;&lt;br/&gt;TinyJIT的最终目的，就是快速冷启动+一流性能+终极极限压榨内存，跑得越多，越省内存，为你的本机极限节约内存，&lt;br/&gt;&lt;br/&gt;当你有100个agent运行100个轻度胶水script，跑100个类似的任务，如果你用python或者nodejs，轻松吃掉你64GB的内存，如果你用C++/C/Rust，也能轻松吃掉5GB的内存，&lt;br/&gt;&lt;br/&gt;而如果你能直接用TinyJIT，并且package和功能大范围复用，一次性JIT后存在cache内，100个复杂script加起来也只占用1GB的内存，并且完全不用编译，不用被编译器占用大量内存和CPU进行优化，快速冷启动，完成胶水语言应该完成的任务。&lt;br/&gt;&lt;br/&gt;当你在64GB上运行一个任务，内存永远是富裕的，&lt;br/&gt;&lt;br/&gt;当你的64GB内存（不算swap）被你自己的其它工具和浏览器占用了32GB，剩下的32GB要分给其他100个subagent去完成大规模爬虫、数据清洗、统计、监视、大规模且需要的package相似的coding的任务，跑一个结束一个，快速批量启动和关闭，内存就会变得极其稀缺，捉襟见肘，&lt;br/&gt;&lt;br/&gt;可以看看下面这张图，按编译RAM和运行RAM最大值算，TinyJIT比全世界的任何编程语言都节约内存。&lt;br/&gt;&lt;br/&gt;能不能把“党哥牛逼”打在评论区里？&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HahECU7WgAALSoE.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2137033485013442569</guid>
+      <pubDate>Sun, 27 Dec 2026 03:51:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>我实话实说，许艺馨的死，很大程度上来自于她的原生家庭和生物爹。 中国一大类独生女</title>
+      <link>https://x.com/lidangzzz/status/2137026301210907022</link>
+      <description>&lt;p&gt;我实话实说，许艺馨的死，很大程度上来自于她的原生家庭和生物爹。&lt;br/&gt;&lt;br/&gt;中国一大类独生女家庭的爹妈思路，就是千方百计阻拦女儿学工科，什么计算机电子电气自动化，都是他妈什么苦逼力工垃圾专业，学完了天天熬夜加班， 我们家女儿千万不能碰，&lt;br/&gt;&lt;br/&gt;中国绝大多数独生女家庭的逻辑只有两个：&lt;br/&gt;&lt;br/&gt;1. 财务上托举孩子教育，中外合办本科、澳本英本、英硕澳硕随便读，港硕坑位费交上；&lt;br/&gt;&lt;br/&gt;2. 咱们家孩子一定要美美地读文科，要么读商科、经济、金融、财会、法律，要么就开开心心读艺术文学历史，反正我们嫁闺女最优秀，学个高大上的牛逼专业，躺着进头部基金投行一年100多万，今后还好嫁人，简直太完美了。&lt;br/&gt;&lt;br/&gt;这种逻辑直接逼着大批大批平庸的中产独生女进入高二直接秒选文科，大学选这些社科商科经济金融专业，&lt;br/&gt;&lt;br/&gt;最后不得不把找工作的压力、职场的压力、竞争的压力、裁员的压力、人生成就的起点、职业的预期全压在自己身上，导致极端事件爆发。&lt;br/&gt;&lt;br/&gt;所以我反复臭骂这些独生女家庭，谁他妈阻止女儿学电子电气计算机自动化通信光电集成电路，谁就是在亲手害死女儿，谁就跟许艺馨的爹妈一样无耻且短视。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;我实话实说，许艺馨的死，很大程度上来自于她的原生家庭和生物爹。&lt;br/&gt;&lt;br/&gt;中国一大类独生女家庭的爹妈思路，就是千方百计阻拦女儿学工科，什么计算机电子电气自动化，都是他妈什么苦逼力工垃圾专业，学完了天天熬夜加班， 我们家女儿千万不能碰，&lt;br/&gt;&lt;br/&gt;中国绝大多数独生女家庭的逻辑只有两个：&lt;br/&gt;&lt;br/&gt;1. 财务上托举孩子教育，中外合办本科、澳本英本、英硕澳硕随便读，港硕坑位费交上；&lt;br/&gt;&lt;br/&gt;2. 咱们家孩子一定要美美地读文科，要么读商科、经济、金融、财会、法律，要么就开开心心读艺术文学历史，反正我们嫁闺女最优秀，学个高大上的牛逼专业，躺着进头部基金投行一年100多万，今后还好嫁人，简直太完美了。&lt;br/&gt;&lt;br/&gt;这种逻辑直接逼着大批大批平庸的中产独生女进入高二直接秒选文科，大学选这些社科商科经济金融专业，&lt;br/&gt;&lt;br/&gt;最后不得不把找工作的压力、职场的压力、竞争的压力、裁员的压力、人生成就的起点、职业的预期全压在自己身上，导致极端事件爆发。&lt;br/&gt;&lt;br/&gt;所以我反复臭骂这些独生女家庭，谁他妈阻止女儿学电子电气计算机自动化通信光电集成电路，谁就是在亲手害死女儿，谁就跟许艺馨的爹妈一样无耻且短视。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2137026301210907022</guid>
+      <pubDate>Sun, 27 Dec 2026 03:22:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>RT @fiapp_pro: colab 可以直接部署大开源模型来帮你生成 tts，做离线任务，打分，图像识别， 有 ai u</title>
+      <link>https://x.com/fiapp_pro/status/2137007909519470751</link>
+      <description>&lt;p&gt;colab 可以直接部署大开源模型来帮你生成 tts，做离线任务，打分，图像识别，&lt;br/&gt;&lt;br/&gt;有 ai ultra 的用户别再用自己的电脑苦苦等待了。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;colab 可以直接部署大开源模型来帮你生成 tts，做离线任务，打分，图像识别，&lt;br/&gt;&lt;br/&gt;有 ai ultra 的用户别再用自己的电脑苦苦等待了。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fiapp_pro/status/2137007909519470751</guid>
+      <pubDate>Sun, 27 Dec 2026 02:09:23 +0000</pubDate>
+    </item>
     <item>
       <title>我说实话，许艺馨事件很可能会成为一个雷。 以后如果企业招聘的时候，发现这种文科专</title>
       <link>https://x.com/lidangzzz/status/2136991105358975431</link>
@@ -902,32 +928,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ_lCeCXMAA1GrC.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/lidangzzz/status/2134676697748484114</guid>
       <pubDate>Sun, 20 Dec 2026 15:45:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>解答世间万物（不要用蓝牙耳机） https://x.com/i/spaces/1PORvLoeqJBBjM</title>
-      <link>https://x.com/lidangzzz/status/2134666200890384511</link>
-      <description>&lt;p&gt;解答世间万物（不要用蓝牙耳机） https://x.com/i/spaces/1PORvLoeqJBBjM&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;解答世间万物（不要用蓝牙耳机） https://x.com/i/spaces/1PORvLoeqJBBjM&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2134666200890384511</guid>
-      <pubDate>Sun, 20 Dec 2026 15:04:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>所以我经常说，最好的科普不是立论，而是驳论、反驳、攻击、挑动情绪去攻击。 你说教</title>
-      <link>https://x.com/lidangzzz/status/2134659385616109907</link>
-      <description>&lt;p&gt;所以我经常说，最好的科普不是立论，而是驳论、反驳、攻击、挑动情绪去攻击。&lt;br/&gt;&lt;br/&gt;你说教一大段，所有人觉得你在放狗屁，你不会带来任何影响力，你的一切输出全部无效，&lt;br/&gt;&lt;br/&gt;相反，你必须抓住一个极其错误且广泛流传的观点，理直气壮地骂个祖宗十八代，正本清源，同时让所有人围观思考，这才是有效科普。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Fenng/status/2134328605153099884"&gt;@Fenng&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我发现一个挺有意思的现象。&lt;br/&gt;&lt;br/&gt;每次发科普类的内容，第一时间跑来抬杠的，往往是最不可能从中得到启发的人。&lt;br/&gt;&lt;br/&gt;而那些真正受到启发的人，通常一声不吭。直到很久以后的某个时刻，才会告诉我，当年看到我写的某段话，对他产生了什么样的影响。&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;所以我经常说，最好的科普不是立论，而是驳论、反驳、攻击、挑动情绪去攻击。&lt;br/&gt;&lt;br/&gt;你说教一大段，所有人觉得你在放狗屁，你不会带来任何影响力，你的一切输出全部无效，&lt;br/&gt;&lt;br/&gt;相反，你必须抓住一个极其错误且广泛流传的观点，理直气壮地骂个祖宗十八代，正本清源，同时让所有人围观思考，这才是有效科普。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Fenng/status/2134328605153099884"&gt;@Fenng&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我发现一个挺有意思的现象。&lt;br/&gt;&lt;br/&gt;每次发科普类的内容，第一时间跑来抬杠的，往往是最不可能从中得到启发的人。&lt;br/&gt;&lt;br/&gt;而那些真正受到启发的人，通常一声不吭。直到很久以后的某个时刻，才会告诉我，当年看到我写的某段话，对他产生了什么样的影响。&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2134659385616109907</guid>
-      <pubDate>Sun, 20 Dec 2026 14:37:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>这些年不断有人问我，“你今天帮人推荐专业，你如何判断未来中国的发展趋势？万一一个</title>
-      <link>https://x.com/lidangzzz/status/2134657465320923456</link>
-      <description>&lt;p&gt;这些年不断有人问我，“你今天帮人推荐专业，你如何判断未来中国的发展趋势？万一一个专业今天很火，10年后死了怎么办？”&lt;br/&gt;&lt;br/&gt;党哥反复强调，判断未来趋势，必须依赖这几个第一性原理：&lt;br/&gt;&lt;br/&gt;1. 看中国当今的产业结构。第一大块就是外贸制造业，其中机电产品占比60%，机电产品就是中国第一大挣钱行业。&lt;br/&gt;&lt;br/&gt;机电行业对应的就是计算机、弱电类（电子信息自动化）、强电类、机电类专业，这个专业在中国是个大蛋糕，不是越南印度随随便便能全盘抢走的；&lt;br/&gt;&lt;br/&gt;2. 看中国最顶级的PEVC真金白银的投资portfolio。目前几乎所有PEVC都在AI行业里面投资，所有清华北大上交PhD几乎都被几家头部LLM炼丹大厂抢走了，&lt;br/&gt;&lt;br/&gt;哪怕PEVC成天喊着要看具身智能、量子计算、脑机接口、人造子宫，他们压根也不敢投多少钱，或者完全是找人接盘，最终各家VC自己portfolio里绝大多数依然是AI，毫无疑问，AI就是最好的、增速最快、最有前景的行业；&lt;br/&gt;&lt;br/&gt;3. 看美国日本韩国今天的状态。这三个国家今天的状态，就是中国未来10~30年的趋势。很明显，人文社科专业没有饭吃，头部金融咨询保险行业已经饱和，社会消费零售利润越来越低，过度饱和竞争。&lt;br/&gt;&lt;br/&gt;最终能吃饭的人，都是EECS本科专业出身、并且能吃技术饭的人，这一点毫无疑问。&lt;br/&gt;&lt;br/&gt;指望复刻国内餐饮、房地产、商业地产、零售的时代红利，开个饭馆奶茶店咖啡店躺着数钱，未来已经完全不现实了；&lt;br/&gt;&lt;br/&gt;4. 看清华大学本科生们用脚投票的选择。过去10年来，清华本科生们几乎绝大多数都最积极抢计算机专业的名额，进不去计算机的人，也要进电子自动化，抢科技互联网的饭碗，&lt;br/&gt;&lt;br/&gt;进不去EECS的人，也要捏着鼻子把清华本科四年专业课修完，然后自己偷偷晚上在宿舍一门一门看CMU、Stanford、MIT的计算机课，刷leetcode，出去狠狠投简历进科技互联网行业，连文科生都知道要先进阿里字节小米做两段产品经理实习。&lt;br/&gt;&lt;br/&gt;不要觉得他们是傻子，他们用脚投票的结果，才是最真实的结果；&lt;br/&gt;&lt;br/&gt;5. 看中国方针政策选行业。国务院在报告里可以推荐6G、生物技术、量子计算等等名词，然而国家级产业基金和各地方基金真金白银孵化扶持的产业，一定是半导体、新能源、医疗器械、靶向药、高端制造业、国产替代这些行业。&lt;br/&gt;&lt;br/&gt;因为党哥反复强调，在几轮半导体卡脖子事件后，中央的一个大政方针就是国家安全，国家安全最重要的就是产业安全，就是半导体产业安全，所以中国一定会不惜一切代价、用30~50年的时间，尝试逐步彻底解决半导体全产业链国产化的问题。&lt;br/&gt;&lt;br/&gt;同时中国产业发展趋势一定会模仿日本韩国，能吃掉的半导体、通信、汽车、消费电子、工控设备产业，一定本国保护、本国孵化、本国扶持，这块蛋糕不需要顶级创新力，只要按部就班一点点让出市场，一点点本土产业吃掉市场，就能把产业留在本地，然后进入国际市场参与竞争，&lt;br/&gt;&lt;br/&gt;同时中国因为拥有日本和韩国都比不了的14亿人口巨大市场，所以美国和欧洲对应的优势产业，在中国本土也可以孵化出来，比如高端仿制药、自动化无脑找靶点的创新靶向药、生物医疗器械、主线飞机、高铁、新能源车、光伏这些产业，靠14亿人市场就能全部消化；&lt;br/&gt;&lt;br/&gt;6. 还有一大块蛋糕，是国企用牌照和政策垄断的自留地，典型的就是通信、电力电网、石油、国字号金融保险、各地方自留的文旅城投产业、道路桥梁产业、烟草产业等等，有的有增量，有的快死了，但整体都是国企饭，有关系就能进去。&lt;br/&gt;&lt;br/&gt;这就是党哥判断中国未来优势的基本第一性原理，学会了请转发+点赞+收藏，谢谢。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;这些年不断有人问我，“你今天帮人推荐专业，你如何判断未来中国的发展趋势？万一一个专业今天很火，10年后死了怎么办？”&lt;br/&gt;&lt;br/&gt;党哥反复强调，判断未来趋势，必须依赖这几个第一性原理：&lt;br/&gt;&lt;br/&gt;1. 看中国当今的产业结构。第一大块就是外贸制造业，其中机电产品占比60%，机电产品就是中国第一大挣钱行业。&lt;br/&gt;&lt;br/&gt;机电行业对应的就是计算机、弱电类（电子信息自动化）、强电类、机电类专业，这个专业在中国是个大蛋糕，不是越南印度随随便便能全盘抢走的；&lt;br/&gt;&lt;br/&gt;2. 看中国最顶级的PEVC真金白银的投资portfolio。目前几乎所有PEVC都在AI行业里面投资，所有清华北大上交PhD几乎都被几家头部LLM炼丹大厂抢走了，&lt;br/&gt;&lt;br/&gt;哪怕PEVC成天喊着要看具身智能、量子计算、脑机接口、人造子宫，他们压根也不敢投多少钱，或者完全是找人接盘，最终各家VC自己portfolio里绝大多数依然是AI，毫无疑问，AI就是最好的、增速最快、最有前景的行业；&lt;br/&gt;&lt;br/&gt;3. 看美国日本韩国今天的状态。这三个国家今天的状态，就是中国未来10~30年的趋势。很明显，人文社科专业没有饭吃，头部金融咨询保险行业已经饱和，社会消费零售利润越来越低，过度饱和竞争。&lt;br/&gt;&lt;br/&gt;最终能吃饭的人，都是EECS本科专业出身、并且能吃技术饭的人，这一点毫无疑问。&lt;br/&gt;&lt;br/&gt;指望复刻国内餐饮、房地产、商业地产、零售的时代红利，开个饭馆奶茶店咖啡店躺着数钱，未来已经完全不现实了；&lt;br/&gt;&lt;br/&gt;4. 看清华大学本科生们用脚投票的选择。过去10年来，清华本科生们几乎绝大多数都最积极抢计算机专业的名额，进不去计算机的人，也要进电子自动化，抢科技互联网的饭碗，&lt;br/&gt;&lt;br/&gt;进不去EECS的人，也要捏着鼻子把清华本科四年专业课修完，然后自己偷偷晚上在宿舍一门一门看CMU、Stanford、MIT的计算机课，刷leetcode，出去狠狠投简历进科技互联网行业，连文科生都知道要先进阿里字节小米做两段产品经理实习。&lt;br/&gt;&lt;br/&gt;不要觉得他们是傻子，他们用脚投票的结果，才是最真实的结果；&lt;br/&gt;&lt;br/&gt;5. 看中国方针政策选行业。国务院在报告里可以推荐6G、生物技术、量子计算等等名词，然而国家级产业基金和各地方基金真金白银孵化扶持的产业，一定是半导体、新能源、医疗器械、靶向药、高端制造业、国产替代这些行业。&lt;br/&gt;&lt;br/&gt;因为党哥反复强调，在几轮半导体卡脖子事件后，中央的一个大政方针就是国家安全，国家安全最重要的就是产业安全，就是半导体产业安全，所以中国一定会不惜一切代价、用30~50年的时间，尝试逐步彻底解决半导体全产业链国产化的问题。&lt;br/&gt;&lt;br/&gt;同时中国产业发展趋势一定会模仿日本韩国，能吃掉的半导体、通信、汽车、消费电子、工控设备产业，一定本国保护、本国孵化、本国扶持，这块蛋糕不需要顶级创新力，只要按部就班一点点让出市场，一点点本土产业吃掉市场，就能把产业留在本地，然后进入国际市场参与竞争，&lt;br/&gt;&lt;br/&gt;同时中国因为拥有日本和韩国都比不了的14亿人口巨大市场，所以美国和欧洲对应的优势产业，在中国本土也可以孵化出来，比如高端仿制药、自动化无脑找靶点的创新靶向药、生物医疗器械、主线飞机、高铁、新能源车、光伏这些产业，靠14亿人市场就能全部消化；&lt;br/&gt;&lt;br/&gt;6. 还有一大块蛋糕，是国企用牌照和政策垄断的自留地，典型的就是通信、电力电网、石油、国字号金融保险、各地方自留的文旅城投产业、道路桥梁产业、烟草产业等等，有的有增量，有的快死了，但整体都是国企饭，有关系就能进去。&lt;br/&gt;&lt;br/&gt;这就是党哥判断中国未来优势的基本第一性原理，学会了请转发+点赞+收藏，谢谢。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2134657465320923456</guid>
-      <pubDate>Sun, 20 Dec 2026 14:29:34 +0000</pubDate>
     </item>
   </channel>
 </rss>

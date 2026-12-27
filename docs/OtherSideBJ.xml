@@ -6,7 +6,29 @@
     <description>Posts from x.com/OtherSideBJ</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 27 Dec 2026 02:33:37 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 03:34:41 +0000</lastBuildDate>
+    <item>
+      <title>买一只美股之前，可以先查三个数据：估值水平，期权市场预期的波动幅度，还有它在各只</title>
+      <link>https://x.com/OtherSideBJ/status/2137029373370978586</link>
+      <description>&lt;p&gt;买一只美股之前，可以先查三个数据：估值水平，期权市场预期的波动幅度，还有它在各只 ETF 里的持仓占比。&lt;br/&gt;&lt;br/&gt;三个免费网站输入股票代码就能查到，不用注册。&lt;br/&gt;比如美光，一年涨了 175%，市盈率却只有 7 倍，不到标普 500 的三分之一。&lt;br/&gt;&lt;br/&gt;估值水平可以看 StockAnalysis。&lt;br/&gt;主要看市盈率，也就是股价相当于每股年利润的多少倍。&lt;br/&gt;&lt;br/&gt;搜索股票代码，点 Financials，再点 Ratios，PE Ratio 那一行列出了现在和过去几年的市盈率。&lt;br/&gt;&lt;br/&gt;跟它自己的历史比，再跟标普 500 的 22 倍比，就能判断现在的估值偏高还是偏低。图 1 的美光只有 6.86 倍，2022 年 9 月也低到过 7.28 倍，接下来的一个财年却全年亏损。所以芯片这类周期股，还要看利润能不能维持。&lt;br/&gt;&lt;br/&gt;预期波动可以看 OptionCharts。&lt;br/&gt;它根据期权价格，算出股价到某一天的大致范围，落在范围内的概率约 68%。&lt;br/&gt;&lt;br/&gt;搜索股票代码，点 Option Charts，再点 Expected Move，选一个日期，就会显示到那天的价格范围。图 2 是美光到 1 月 15 日的范围，680 到 834 美元，上下各 10% 左右。&lt;br/&gt;&lt;br/&gt;这个幅度可以用来定止损和仓位。美光的止损如果只设 5%，正常波动就可能触发。想把止损放宽到 10% 以外，仓位就要相应减小，单笔亏损才不会变大。&lt;br/&gt;&lt;br/&gt;ETF 持仓可以看 ETF Research Center。&lt;br/&gt;能查到有多少只 ETF 持有这只股票，哪几只占比最高。&lt;br/&gt;&lt;br/&gt;在左边的 ETF Tools 里找到 Stock Locator，输入股票代码就会列出来，不登录能看到前 5 只。图 3 的美光，一共有 769 只 ETF 持有。&lt;br/&gt;&lt;br/&gt;买之前查一遍，可以避免在同一只股票上重复加仓。比如 QQQ 里微软占 5.20%，英伟达占 5.12%，美光占 3.46%，持有 10 万美元的 QQQ，就已经有 5120 美元的英伟达。&lt;br/&gt;QQQ 这类 ETF 的持仓占比，在 StockAnalysis 搜索 ETF 代码，点 Holdings 就能看到。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HahA4yLa0AAOMuY.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HahA4yFbQAAkrRF.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HahA4yIbgAALCGb.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;买一只美股之前，可以先查三个数据：估值水平，期权市场预期的波动幅度，还有它在各只 ETF 里的持仓占比。&lt;br/&gt;&lt;br/&gt;三个免费网站输入股票代码就能查到，不用注册。&lt;br/&gt;比如美光，一年涨了 175%，市盈率却只有 7 倍，不到标普 500 的三分之一。&lt;br/&gt;&lt;br/&gt;估值水平可以看 StockAnalysis。&lt;br/&gt;主要看市盈率，也就是股价相当于每股年利润的多少倍。&lt;br/&gt;&lt;br/&gt;搜索股票代码，点 Financials，再点 Ratios，PE Ratio 那一行列出了现在和过去几年的市盈率。&lt;br/&gt;&lt;br/&gt;跟它自己的历史比，再跟标普 500 的 22 倍比，就能判断现在的估值偏高还是偏低。图 1 的美光只有 6.86 倍，2022 年 9 月也低到过 7.28 倍，接下来的一个财年却全年亏损。所以芯片这类周期股，还要看利润能不能维持。&lt;br/&gt;&lt;br/&gt;预期波动可以看 OptionCharts。&lt;br/&gt;它根据期权价格，算出股价到某一天的大致范围，落在范围内的概率约 68%。&lt;br/&gt;&lt;br/&gt;搜索股票代码，点 Option Charts，再点 Expected Move，选一个日期，就会显示到那天的价格范围。图 2 是美光到 1 月 15 日的范围，680 到 834 美元，上下各 10% 左右。&lt;br/&gt;&lt;br/&gt;这个幅度可以用来定止损和仓位。美光的止损如果只设 5%，正常波动就可能触发。想把止损放宽到 10% 以外，仓位就要相应减小，单笔亏损才不会变大。&lt;br/&gt;&lt;br/&gt;ETF 持仓可以看 ETF Research Center。&lt;br/&gt;能查到有多少只 ETF 持有这只股票，哪几只占比最高。&lt;br/&gt;&lt;br/&gt;在左边的 ETF Tools 里找到 Stock Locator，输入股票代码就会列出来，不登录能看到前 5 只。图 3 的美光，一共有 769 只 ETF 持有。&lt;br/&gt;&lt;br/&gt;买之前查一遍，可以避免在同一只股票上重复加仓。比如 QQQ 里微软占 5.20%，英伟达占 5.12%，美光占 3.46%，持有 10 万美元的 QQQ，就已经有 5120 美元的英伟达。&lt;br/&gt;QQQ 这类 ETF 的持仓占比，在 StockAnalysis 搜索 ETF 代码，点 Holdings 就能看到。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HahA4yLa0AAOMuY.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HahA4yFbQAAkrRF.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HahA4yIbgAALCGb.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/OtherSideBJ/status/2137029373370978586</guid>
+      <pubDate>Sun, 27 Dec 2026 03:34:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>链接如下👇 StockAnalysis（估值水平） https://stockanalysis.com OptionCharts（预</title>
+      <link>https://x.com/OtherSideBJ/status/2137029375350706511</link>
+      <description>&lt;p&gt;链接如下👇&lt;br/&gt;StockAnalysis（估值水平）&lt;br/&gt;https://stockanalysis.com&lt;br/&gt;&lt;br/&gt;OptionCharts（预期波动）&lt;br/&gt;https://optioncharts.io&lt;br/&gt;&lt;br/&gt;ETF Research Center（ETF 持仓）&lt;br/&gt;https://www.etfrc.com/funds/stocklocator.php&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;链接如下👇&lt;br/&gt;StockAnalysis（估值水平）&lt;br/&gt;https://stockanalysis.com&lt;br/&gt;&lt;br/&gt;OptionCharts（预期波动）&lt;br/&gt;https://optioncharts.io&lt;br/&gt;&lt;br/&gt;ETF Research Center（ETF 持仓）&lt;br/&gt;https://www.etfrc.com/funds/stocklocator.php&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/OtherSideBJ/status/2137029375350706511</guid>
+      <pubDate>Sun, 27 Dec 2026 03:34:41 +0000</pubDate>
+    </item>
     <item>
       <title>高而窄旗形的长处是条件都能量化，涨幅，回撤和止损都有具体的数。 短处是合格的股票</title>
       <link>https://x.com/OtherSideBJ/status/2137014005319508301</link>
@@ -974,26 +996,6 @@
       <content:encoded>&lt;p&gt;昨晚SOXL一天涨了19%，收在35.96美元。&lt;br/&gt;可跟踪同一批芯片股的SOXX，只是回到了11月6日的价位，那天SOXL是45.97美元。&lt;br/&gt;&lt;br/&gt;六周过去，芯片股原地没动，三倍做多它的SOXL少了22%。再往前，4月16日芯片股也在这个价位，那时候SOXL是88美元。&lt;br/&gt;&lt;br/&gt;差的这些钱，是来回涨跌的时候磨损掉的。&lt;br/&gt;芯片股今天涨5%，明天跌5%，只少0.25%。SOXL涨15%再跌15%，要少2.25%。这六周里，芯片股一大半日子涨跌都超过3%，SOXL平均每天就磨掉将近1%。&lt;br/&gt;&lt;br/&gt;手里套着SOXL的，芯片股涨回原来的价位，也回不了本。按最好的情况算，从今天起一路涨，一天都不跌，芯片股得涨这么多才够。&lt;br/&gt;&lt;br/&gt;SOXL成本46美元的，芯片股还要涨8.5%。&lt;br/&gt;成本88美元的，还要涨35%。&lt;br/&gt;6月SOXL最高到过300美元，那时候买的，芯片股得翻一倍，比6月的最高点还高出27%。&lt;br/&gt;&lt;br/&gt;中间每跌一次，要涨的就更多。明天凌晨美光出财报，芯片股又要大动。&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/OtherSideBJ/status/2133522974905123137</guid>
       <pubDate>Thu, 17 Dec 2026 11:21:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>欧易出了个安全助手，资金大点的还是很有必要下载个的，类似于资产的腾讯管家。 以前</title>
-      <link>https://x.com/OtherSideBJ/status/2133487170543665641</link>
-      <description>&lt;p&gt;欧易出了个安全助手，资金大点的还是很有必要下载个的，类似于资产的腾讯管家。&lt;br/&gt;&lt;br/&gt;以前交易所能管的基本是账户这一层，密码，二次验证，提币白名单，异地登录提醒，这些现在都做得挺完善了，但是现在黑客太厉害了，有时候防不胜防😑&lt;br/&gt;&lt;br/&gt;这个安全助手查的东西就更具体，远控木马，后台偷偷跑的可疑进程，有没有程序在读私钥，还有剪贴板被改。&lt;br/&gt;&lt;br/&gt;最后这个最阴了。&lt;br/&gt;&lt;br/&gt;复制的是自己的地址，粘贴出来已经换成别人的，首尾几位还一样。很多人转账只对开头和结尾，对上了就点确认，等到账才发现收款的是个陌生地址。&lt;br/&gt;&lt;br/&gt;这种时候交易所那边看到的是一笔正常提币，密码对，验证码也对，风控大概也拦不住，链上转出去就追不回来了。&lt;br/&gt;&lt;br/&gt;这类木马一般都是装了来路不明的破解软件，或者点了群里发的小工具，有的还冒充成会议软件的安装包。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/okxchinese/status/2133444051320061961"&gt;@okxchinese&lt;/a&gt;&lt;/p&gt;&lt;p&gt;🎬复联 5 正在热映，你为自己的资产配备守护小队了吗？&lt;br/&gt;&lt;br/&gt;漫威宇宙的危机会落幕，Web3 世界的钓鱼链接和恶意插件可不会下线；OKX 安全助手全新升级四大防护，右滑查看：&lt;br/&gt;- 风险网站拦截&lt;br/&gt;- 插件钱包保护&lt;br/&gt;- 浏览器插件扫描&lt;br/&gt;- 共享屏幕提醒&lt;br/&gt;&lt;br/&gt;三连此推，本期 #OKX安全小剧场 送出双人电影票 (20U) x5~&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZt_Pwsa0AAc6Ol.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZt_WEHbwAAoPlT.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZt_Wr6bkAAXZLs.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZt_YLQbQAA7CcB.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZt_ZNCbsAAJ0GX.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;欧易出了个安全助手，资金大点的还是很有必要下载个的，类似于资产的腾讯管家。&lt;br/&gt;&lt;br/&gt;以前交易所能管的基本是账户这一层，密码，二次验证，提币白名单，异地登录提醒，这些现在都做得挺完善了，但是现在黑客太厉害了，有时候防不胜防😑&lt;br/&gt;&lt;br/&gt;这个安全助手查的东西就更具体，远控木马，后台偷偷跑的可疑进程，有没有程序在读私钥，还有剪贴板被改。&lt;br/&gt;&lt;br/&gt;最后这个最阴了。&lt;br/&gt;&lt;br/&gt;复制的是自己的地址，粘贴出来已经换成别人的，首尾几位还一样。很多人转账只对开头和结尾，对上了就点确认，等到账才发现收款的是个陌生地址。&lt;br/&gt;&lt;br/&gt;这种时候交易所那边看到的是一笔正常提币，密码对，验证码也对，风控大概也拦不住，链上转出去就追不回来了。&lt;br/&gt;&lt;br/&gt;这类木马一般都是装了来路不明的破解软件，或者点了群里发的小工具，有的还冒充成会议软件的安装包。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/okxchinese/status/2133444051320061961"&gt;@okxchinese&lt;/a&gt;&lt;/p&gt;&lt;p&gt;🎬复联 5 正在热映，你为自己的资产配备守护小队了吗？&lt;br/&gt;&lt;br/&gt;漫威宇宙的危机会落幕，Web3 世界的钓鱼链接和恶意插件可不会下线；OKX 安全助手全新升级四大防护，右滑查看：&lt;br/&gt;- 风险网站拦截&lt;br/&gt;- 插件钱包保护&lt;br/&gt;- 浏览器插件扫描&lt;br/&gt;- 共享屏幕提醒&lt;br/&gt;&lt;br/&gt;三连此推，本期 #OKX安全小剧场 送出双人电影票 (20U) x5~&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZt_Pwsa0AAc6Ol.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZt_WEHbwAAoPlT.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZt_Wr6bkAAXZLs.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZt_YLQbQAA7CcB.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZt_ZNCbsAAJ0GX.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/OtherSideBJ/status/2133487170543665641</guid>
-      <pubDate>Thu, 17 Dec 2026 08:59:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>英伟达 10 月 6 日见顶，10 月 12 日图上打出一个向下的箭头，当天收 226.32 美元。 </title>
-      <link>https://x.com/OtherSideBJ/status/2133423484646965352</link>
-      <description>&lt;p&gt;英伟达 10 月 6 日见顶，10 月 12 日图上打出一个向下的箭头，当天收 226.32 美元。&lt;br/&gt;&lt;br/&gt;一起给出的三个目标价，一个月之内全到了。&lt;br/&gt;&lt;br/&gt;打箭头的是 TradingView 上的免费指标 Target Trend。&lt;br/&gt;非常适合看有大趋势的行情，趋势一转向，它就标出来，连止损和目标价一起画好。&lt;br/&gt;&lt;br/&gt;搜索 Target Trend，直接添加就可以使用。&lt;br/&gt;&lt;br/&gt;看图方法如下👇&lt;br/&gt;橙色箭头向下 ：趋势转跌&lt;br/&gt;绿色箭头向上 ：趋势转涨&lt;br/&gt;红线 ：止损&lt;br/&gt;1，2，3 三条线 ：三个目标价，到了会打勾&lt;br/&gt;&lt;br/&gt;转向的标准，是收盘价突破 10 日通道。通道的宽度，止损和目标价的距离，都按这只股票平时的波动幅度来算，波动越大，留得越宽。&lt;br/&gt;&lt;br/&gt;英伟达 7 月底到 9 月在横盘，箭头来回翻了几次。&lt;br/&gt;等 10 月真正走出方向，一个箭头就跟了两个月，到现在还没翻。&lt;br/&gt;那三个目标价是 203.74，181.15 和 158.57，分别在 10 月 30 日，11 月 9 日和 11 月 12 日到的。&lt;br/&gt;中间那个是跳空低开直接越过去的，所以图上没有打勾。12 月 16 日英伟达收在 123.28，比打箭头那天低了 46%。&lt;br/&gt;&lt;br/&gt;美光 12 月 17 日盘后出财报，它眼下是向上的箭头，12 月 1 日在 731.58 打出来的，止损 622.67，第一个目标 832.98。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZtxWeHaMAAfoDJ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;英伟达 10 月 6 日见顶，10 月 12 日图上打出一个向下的箭头，当天收 226.32 美元。&lt;br/&gt;&lt;br/&gt;一起给出的三个目标价，一个月之内全到了。&lt;br/&gt;&lt;br/&gt;打箭头的是 TradingView 上的免费指标 Target Trend。&lt;br/&gt;非常适合看有大趋势的行情，趋势一转向，它就标出来，连止损和目标价一起画好。&lt;br/&gt;&lt;br/&gt;搜索 Target Trend，直接添加就可以使用。&lt;br/&gt;&lt;br/&gt;看图方法如下👇&lt;br/&gt;橙色箭头向下 ：趋势转跌&lt;br/&gt;绿色箭头向上 ：趋势转涨&lt;br/&gt;红线 ：止损&lt;br/&gt;1，2，3 三条线 ：三个目标价，到了会打勾&lt;br/&gt;&lt;br/&gt;转向的标准，是收盘价突破 10 日通道。通道的宽度，止损和目标价的距离，都按这只股票平时的波动幅度来算，波动越大，留得越宽。&lt;br/&gt;&lt;br/&gt;英伟达 7 月底到 9 月在横盘，箭头来回翻了几次。&lt;br/&gt;等 10 月真正走出方向，一个箭头就跟了两个月，到现在还没翻。&lt;br/&gt;那三个目标价是 203.74，181.15 和 158.57，分别在 10 月 30 日，11 月 9 日和 11 月 12 日到的。&lt;br/&gt;中间那个是跳空低开直接越过去的，所以图上没有打勾。12 月 16 日英伟达收在 123.28，比打箭头那天低了 46%。&lt;br/&gt;&lt;br/&gt;美光 12 月 17 日盘后出财报，它眼下是向上的箭头，12 月 1 日在 731.58 打出来的，止损 622.67，第一个目标 832.98。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZtxWeHaMAAfoDJ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/OtherSideBJ/status/2133423484646965352</guid>
-      <pubDate>Thu, 17 Dec 2026 04:46:10 +0000</pubDate>
     </item>
   </channel>
 </rss>
