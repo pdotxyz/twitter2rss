@@ -6,7 +6,17 @@
     <description>Posts from x.com/fingraph66</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 27 Dec 2026 18:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 18:34:00 +0000</lastBuildDate>
+    <item>
+      <title>Media post</title>
+      <link>https://x.com/fingraph66/status/2137255693338194429</link>
+      <description>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaiutDPaIAANZEy.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaiutDPaIAANZEy.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fingraph66/status/2137255693338194429</guid>
+      <pubDate>Sun, 27 Dec 2026 18:34:00 +0000</pubDate>
+    </item>
     <item>
       <title>截至2026年，中国已投运的电解水制氢产能接近25万吨/年，较2024年底增长逾两倍，规模</title>
       <link>https://x.com/fingraph66/status/2137247138924929307</link>
@@ -998,16 +1008,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaZQ3vuacAA6645.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fingraph66/status/2136529155844166041</guid>
       <pubDate>Fri, 25 Dec 2026 18:27:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>标普500成分股2026年股票总回购仍有望创1.2万亿美元新高，并预计在2027年攀升至近1.4</title>
-      <link>https://x.com/fingraph66/status/2136522613178372492</link>
-      <description>&lt;p&gt;标普500成分股2026年股票总回购仍有望创1.2万亿美元新高，并预计在2027年攀升至近1.4万亿美元。尽管亚马逊、Alphabet、微软、Meta与甲骨文五大超大规模科技企业2026年前九个月回购额大降近75%至264亿美元，但英伟达、闪迪、戴尔等AI供应链受益企业回购较2023年增长四倍以上（截至2026年9月底达1405亿美元），此外，苹果与礼来等非AI企业年度回购也净增近1500亿美元。&lt;br/&gt;来源：金融时报&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaZTVqIa4AA5_gD.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;标普500成分股2026年股票总回购仍有望创1.2万亿美元新高，并预计在2027年攀升至近1.4万亿美元。尽管亚马逊、Alphabet、微软、Meta与甲骨文五大超大规模科技企业2026年前九个月回购额大降近75%至264亿美元，但英伟达、闪迪、戴尔等AI供应链受益企业回购较2023年增长四倍以上（截至2026年9月底达1405亿美元），此外，苹果与礼来等非AI企业年度回购也净增近1500亿美元。&lt;br/&gt;来源：金融时报&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaZTVqIa4AA5_gD.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fingraph66/status/2136522613178372492</guid>
-      <pubDate>Fri, 25 Dec 2026 18:01:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
