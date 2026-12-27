@@ -6,7 +6,27 @@
     <description>Posts from x.com/dotey</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 26 Dec 2026 23:35:20 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 05:46:14 +0000</lastBuildDate>
+    <item>
+      <title>删除能删除 10 个名额。这 10 个名额算的是同时在线的应用，官方文档写明，到了上限，</title>
+      <link>https://x.com/dotey/status/2137062480333390260</link>
+      <description>&lt;p&gt;删除能删除 10 个名额。这 10 个名额算的是同时在线的应用，官方文档写明，到了上限，删掉一个不用的就能再发新的。在 AI Studio 里发布的也占同一份名额，下线或删除同样能腾出来。&lt;br/&gt;&lt;br/&gt;要删的是单个应用，直接在对话里让 Antigravity 删就行，记得让它把绑定的 .cloud.run 网址一起删掉。如果去 Google Cloud 控制台手动删，网址绑定不会自动清除，得另外删一次。&lt;br/&gt;&lt;br/&gt;https://x.com/WEEXAILabs/status/2137059820155150356?SJ=9Xwdw2an3ldRt-EDPfM&amp;amp;s=20&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/WEEXAILabs/status/2137059820155150356"&gt;@WEEXAILabs&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@dotey 这10个名额删掉项目能腾出来吗&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;删除能删除 10 个名额。这 10 个名额算的是同时在线的应用，官方文档写明，到了上限，删掉一个不用的就能再发新的。在 AI Studio 里发布的也占同一份名额，下线或删除同样能腾出来。&lt;br/&gt;&lt;br/&gt;要删的是单个应用，直接在对话里让 Antigravity 删就行，记得让它把绑定的 .cloud.run 网址一起删掉。如果去 Google Cloud 控制台手动删，网址绑定不会自动清除，得另外删一次。&lt;br/&gt;&lt;br/&gt;https://x.com/WEEXAILabs/status/2137059820155150356?SJ=9Xwdw2an3ldRt-EDPfM&amp;amp;s=20&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/WEEXAILabs/status/2137059820155150356"&gt;@WEEXAILabs&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@dotey 这10个名额删掉项目能腾出来吗&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/dotey/status/2137062480333390260</guid>
+      <pubDate>Sun, 27 Dec 2026 05:46:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>Google Antigravity 能把 AI 写好的网页应用直接发布上线：最多 10 个免费托管，要 Pr</title>
+      <link>https://x.com/dotey/status/2137059469611630721</link>
+      <description>&lt;p&gt;Google Antigravity 能把 AI 写好的网页应用直接发布上线：最多 10 个免费托管，要 Pro 或 Ultra 订阅&lt;br/&gt;&lt;br/&gt;你在 Antigravity 开发好网页应用后，在对话里说一声“发布”，它就给你一个能直接分享的网址。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/_mohansolo/status/2136898716070227969"&gt;@_mohansolo&lt;/a&gt;&lt;/p&gt;&lt;p&gt;所有 Antigravity 用户现在都可以直接从托管在 Google Cloud 上的远程代理部署他们的应用程序！&lt;br/&gt;&lt;br/&gt;节日期间向您的朋友和家人赠送应用程序礼物❤️&lt;br/&gt;&lt;br/&gt;还将向在这里构建和分享最酷应用程序的人们赠送一些礼物 🙂&lt;/p&gt;&lt;p&gt;All Antigravity users can now deploy their apps straight from their remote agents hosted on Google Cloud!&lt;br/&gt;&lt;br/&gt;Give the gift of an app to your friends and family for the holidays ❤️&lt;br/&gt;&lt;br/&gt;Will also give some presents to folks who build and share the coolest apps here 🙂&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;Google Antigravity 能把 AI 写好的网页应用直接发布上线：最多 10 个免费托管，要 Pro 或 Ultra 订阅&lt;br/&gt;&lt;br/&gt;你在 Antigravity 开发好网页应用后，在对话里说一声“发布”，它就给你一个能直接分享的网址。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/_mohansolo/status/2136898716070227969"&gt;@_mohansolo&lt;/a&gt;&lt;/p&gt;&lt;p&gt;所有 Antigravity 用户现在都可以直接从托管在 Google Cloud 上的远程代理部署他们的应用程序！&lt;br/&gt;&lt;br/&gt;节日期间向您的朋友和家人赠送应用程序礼物❤️&lt;br/&gt;&lt;br/&gt;还将向在这里构建和分享最酷应用程序的人们赠送一些礼物 🙂&lt;/p&gt;&lt;p&gt;All Antigravity users can now deploy their apps straight from their remote agents hosted on Google Cloud!&lt;br/&gt;&lt;br/&gt;Give the gift of an app to your friends and family for the holidays ❤️&lt;br/&gt;&lt;br/&gt;Will also give some presents to folks who build and share the coolest apps here 🙂&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/dotey/status/2137059469611630721</guid>
+      <pubDate>Sun, 27 Dec 2026 05:34:16 +0000</pubDate>
+    </item>
     <item>
       <title>RT @dongxi_nlp: Open Models = Frontier Models 还有多远？ 2026 年 3 月，NVIDIA 成立了 Nemotron Co</title>
       <link>https://x.com/dongxi_nlp/status/2136969137863921885</link>
@@ -1002,28 +1022,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2134109480501538817/img/cOt4FfhAimZS51O8.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/dotey/status/2134109507827511644</guid>
       <pubDate>Sat, 19 Dec 2026 02:12:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>我家 7 岁的娃跟 ChatGPT 聊天做了个网页游戏，想给 同学玩，自己找 Amazon Alexa 请</title>
-      <link>https://x.com/dotey/status/2134089113523355815</link>
-      <description>&lt;p&gt;我家 7 岁的娃跟 ChatGPT 聊天做了个网页游戏，想给 同学玩，自己找 Amazon Alexa 请教了，Alexa 告诉他要发布到 App Store，他找我帮忙，他那游戏只能网页玩我确实没办法给他放到 App Store。&lt;br/&gt;&lt;br/&gt;当时也隐隐觉得现在真的是开发游戏的人比玩游戏的人还多，也许需要有平台专门给大家放 AI 做的游戏，满足一下发布游戏的快乐，可能比玩游戏还让人上瘾。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ3OtYfW4AAtroZ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/zkyo/status/2133917637629665437"&gt;@zkyo&lt;/a&gt;&lt;/p&gt;&lt;p&gt;TapTap Play 终于可以公布了，一个没有广告，完全由AI打造的游戏平台，每个人即是玩家，又是创作者。&lt;br/&gt;https://play.taptap.com/g/m84upc-caravan-atlas&lt;br/&gt;这是我之前说过，我想做一款马车版的欧卡的一个梦想，在平台上实现了。&lt;br/&gt;这段时间一边搭建平台，一边用AI做了不少游戏，希望你喜欢：&lt;br/&gt;https://play.taptap.com/@zkyo&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;我家 7 岁的娃跟 ChatGPT 聊天做了个网页游戏，想给 同学玩，自己找 Amazon Alexa 请教了，Alexa 告诉他要发布到 App Store，他找我帮忙，他那游戏只能网页玩我确实没办法给他放到 App Store。&lt;br/&gt;&lt;br/&gt;当时也隐隐觉得现在真的是开发游戏的人比玩游戏的人还多，也许需要有平台专门给大家放 AI 做的游戏，满足一下发布游戏的快乐，可能比玩游戏还让人上瘾。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ3OtYfW4AAtroZ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/zkyo/status/2133917637629665437"&gt;@zkyo&lt;/a&gt;&lt;/p&gt;&lt;p&gt;TapTap Play 终于可以公布了，一个没有广告，完全由AI打造的游戏平台，每个人即是玩家，又是创作者。&lt;br/&gt;https://play.taptap.com/g/m84upc-caravan-atlas&lt;br/&gt;这是我之前说过，我想做一款马车版的欧卡的一个梦想，在平台上实现了。&lt;br/&gt;这段时间一边搭建平台，一边用AI做了不少游戏，希望你喜欢：&lt;br/&gt;https://play.taptap.com/@zkyo&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/dotey/status/2134089113523355815</guid>
-      <pubDate>Sat, 19 Dec 2026 00:51:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>https://x.com/jetha/status/2133871610126057968?a=nA38q5OlONZtM8nC9SQ&amp;s=20</title>
-      <link>https://x.com/dotey/status/2134082672439754934</link>
-      <description>&lt;p&gt;https://x.com/jetha/status/2133871610126057968?a=nA38q5OlONZtM8nC9SQ&amp;amp;s=20&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/jetha/status/2133871610126057968"&gt;@jetha&lt;/a&gt;&lt;/p&gt;&lt;p&gt;360°-JEPA 今天发布——证明平面 ViT 可以纯粹通过光线对齐的潜在预测来学习 SO(3) 全景几何，并且零球面自定义操作。&lt;br/&gt;&lt;br/&gt;有一个问题：仅发送了 304M ViT-L .pth 文件。&lt;br/&gt;&lt;br/&gt;因此，我从 @runpod 租用了 1× NVIDIA B300 35 分钟（5.46 美元），提取了 21M/86M + MIT V-JEPA 2 权重，并将推理移植到 Vulkan WMMA、Strix Halo XDNA2 NPU、Static ONNX 和 GGUF。&lt;/p&gt;&lt;p&gt;360°-JEPA dropped today — proving a plain planar ViT can learn SO(3) panoramic geometry purely via ray-aligned latent prediction, with zero spherical custom ops.&lt;br/&gt;&lt;br/&gt;One catch: only 304M ViT-L .pth files shipped.&lt;br/&gt;&lt;br/&gt;So I rented 1× NVIDIA B300 from @runpod for 35 min ($5.46), distilled 21M/86M + MIT V-JEPA 2 weights, and ported inference to Vulkan WMMA, Strix Halo XDNA2 NPU, Static ONNX &amp;amp; GGUF.&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2133871580245893120/img/JqjdREsZQI6k5OH9.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;https://x.com/jetha/status/2133871610126057968?a=nA38q5OlONZtM8nC9SQ&amp;amp;s=20&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/jetha/status/2133871610126057968"&gt;@jetha&lt;/a&gt;&lt;/p&gt;&lt;p&gt;360°-JEPA 今天发布——证明平面 ViT 可以纯粹通过光线对齐的潜在预测来学习 SO(3) 全景几何，并且零球面自定义操作。&lt;br/&gt;&lt;br/&gt;有一个问题：仅发送了 304M ViT-L .pth 文件。&lt;br/&gt;&lt;br/&gt;因此，我从 @runpod 租用了 1× NVIDIA B300 35 分钟（5.46 美元），提取了 21M/86M + MIT V-JEPA 2 权重，并将推理移植到 Vulkan WMMA、Strix Halo XDNA2 NPU、Static ONNX 和 GGUF。&lt;/p&gt;&lt;p&gt;360°-JEPA dropped today — proving a plain planar ViT can learn SO(3) panoramic geometry purely via ray-aligned latent prediction, with zero spherical custom ops.&lt;br/&gt;&lt;br/&gt;One catch: only 304M ViT-L .pth files shipped.&lt;br/&gt;&lt;br/&gt;So I rented 1× NVIDIA B300 from @runpod for 35 min ($5.46), distilled 21M/86M + MIT V-JEPA 2 weights, and ported inference to Vulkan WMMA, Strix Halo XDNA2 NPU, Static ONNX &amp;amp; GGUF.&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2133871580245893120/img/JqjdREsZQI6k5OH9.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/dotey/status/2134082672439754934</guid>
-      <pubDate>Sat, 19 Dec 2026 00:25:33 +0000</pubDate>
     </item>
   </channel>
 </rss>

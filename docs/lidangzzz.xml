@@ -6,7 +6,17 @@
     <description>Posts from x.com/lidangzzz</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 27 Dec 2026 04:03:35 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 05:03:07 +0000</lastBuildDate>
+    <item>
+      <title>每天评论区都是这种简中区纯血大傻逼，心累</title>
+      <link>https://x.com/lidangzzz/status/2137051630063219147</link>
+      <description>&lt;p&gt;每天评论区都是这种简中区纯血大傻逼，心累&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HahVIZZWoAAtuA9.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;每天评论区都是这种简中区纯血大傻逼，心累&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HahVIZZWoAAtuA9.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2137051630063219147</guid>
+      <pubDate>Sun, 27 Dec 2026 05:03:07 +0000</pubDate>
+    </item>
     <item>
       <title>TinyJIT，极致压缩内存空间，multi agent的最佳胶水语言。 https://github.com/RSI-La</title>
       <link>https://x.com/lidangzzz/status/2137036647866720282</link>
@@ -918,16 +928,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Zen_with_AI/status/2134722690745586063"&gt;@Zen_with_AI&lt;/a&gt;&lt;/p&gt;&lt;p&gt;重磅消息。&lt;br/&gt;谷歌 Antigravity 中的远程 agent 现已向免费版、Plus 版和 Pro 试用用户开放。  &lt;br/&gt;无需本地机器，即可使用 Helium 运行 /swarm。&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/lidangzzz/status/2134792350518157322</guid>
       <pubDate>Sun, 20 Dec 2026 23:25:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>？</title>
-      <link>https://x.com/lidangzzz/status/2134790607532953948</link>
-      <description>&lt;p&gt;？&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaBMvoXXEAAT0Yn.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;？&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaBMvoXXEAAT0Yn.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2134790607532953948</guid>
-      <pubDate>Sun, 20 Dec 2026 23:18:37 +0000</pubDate>
     </item>
   </channel>
 </rss>
