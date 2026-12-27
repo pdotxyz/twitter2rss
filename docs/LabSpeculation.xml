@@ -6,7 +6,15 @@
     <description>Posts from x.com/LabSpeculation</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 27 Dec 2026 06:21:48 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 09:57:03 +0000</lastBuildDate>
+    <item>
+      <title>https://x.com/i/article/2137114750483910656</title>
+      <link>https://x.com/LabSpeculation/status/2137125598296440963</link>
+      <description>&lt;p&gt;https://x.com/i/article/2137114750483910656&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;https://x.com/i/article/2137114750483910656&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/LabSpeculation/status/2137125598296440963</guid>
+      <pubDate>Sun, 27 Dec 2026 09:57:03 +0000</pubDate>
+    </item>
     <item>
       <title>有个做粮食期货的老头在书里写了一个通道，60多年过去了，拿来做比特币照样好用，回测</title>
       <link>https://x.com/LabSpeculation/status/2137071430567374933</link>
@@ -964,14 +972,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZEu6jLaMAA14kQ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/LabSpeculation/status/2130536452056666244</guid>
       <pubDate>Wed, 09 Dec 2026 05:34:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>马斯克 2023 年在纽约时报自己办的峰会上说，这些 AI 全是拿版权数据训练的，三年后纽</title>
-      <link>https://x.com/LabSpeculation/status/2130485453992427890</link>
-      <description>&lt;p&gt;马斯克 2023 年在纽约时报自己办的峰会上说，这些 AI 全是拿版权数据训练的，三年后纽约时报告他的 Grok，起诉书拿这句话说他是故意的。&lt;br/&gt;&lt;br/&gt;按故意侵权算一篇最高赔 15 万美元😂&lt;br/&gt;&lt;br/&gt;当年主持人提到 AI 公司都讲自己没用版权内容，他直接说这是瞎话，百分之百是拿版权数据训的。&lt;br/&gt;&lt;br/&gt;被告是 SpaceX 的 AI 部门，也就是原来的 xAI，起诉书写 Grok 拿纽约时报几百万篇文章训练，还能整段背出来，到 12 月 8 号，SpaceX 和老马都还没回应。&lt;br/&gt;&lt;br/&gt;这句话可重啊，美国版权法按篇赔，一般每篇 750 到 3 万美元，法院认定是故意的，上限抬到 15 万。&lt;br/&gt;&lt;br/&gt;起诉书没写要多少钱，路透的消息是几十亿，真按故意的上限乘，100 万篇就是 1500 亿美元，这是理论顶格，判多少要看法院认几篇。&lt;br/&gt;&lt;br/&gt;Anthropic 跟作者和解赔了 15 亿美元，今年 7 月法院批的，差不多一本书 3000 美元。&lt;br/&gt;&lt;br/&gt;同一场采访马斯克还说，等这些官司判下来，AI 都成神了。。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;马斯克 2023 年在纽约时报自己办的峰会上说，这些 AI 全是拿版权数据训练的，三年后纽约时报告他的 Grok，起诉书拿这句话说他是故意的。&lt;br/&gt;&lt;br/&gt;按故意侵权算一篇最高赔 15 万美元😂&lt;br/&gt;&lt;br/&gt;当年主持人提到 AI 公司都讲自己没用版权内容，他直接说这是瞎话，百分之百是拿版权数据训的。&lt;br/&gt;&lt;br/&gt;被告是 SpaceX 的 AI 部门，也就是原来的 xAI，起诉书写 Grok 拿纽约时报几百万篇文章训练，还能整段背出来，到 12 月 8 号，SpaceX 和老马都还没回应。&lt;br/&gt;&lt;br/&gt;这句话可重啊，美国版权法按篇赔，一般每篇 750 到 3 万美元，法院认定是故意的，上限抬到 15 万。&lt;br/&gt;&lt;br/&gt;起诉书没写要多少钱，路透的消息是几十亿，真按故意的上限乘，100 万篇就是 1500 亿美元，这是理论顶格，判多少要看法院认几篇。&lt;br/&gt;&lt;br/&gt;Anthropic 跟作者和解赔了 15 亿美元，今年 7 月法院批的，差不多一本书 3000 美元。&lt;br/&gt;&lt;br/&gt;同一场采访马斯克还说，等这些官司判下来，AI 都成神了。。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/LabSpeculation/status/2130485453992427890</guid>
-      <pubDate>Wed, 09 Dec 2026 02:11:29 +0000</pubDate>
     </item>
   </channel>
 </rss>

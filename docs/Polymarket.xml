@@ -6,7 +6,15 @@
     <description>Posts from x.com/Polymarket</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 27 Dec 2026 07:52:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 09:22:00 +0000</lastBuildDate>
+    <item>
+      <title>突发新闻：波兰证实一架俄罗斯无人机侵犯了其领空，军事小组在乌克兰边境附近搜寻这架</title>
+      <link>https://x.com/Polymarket/status/2137116778039755111</link>
+      <description>&lt;p&gt;突发新闻：波兰证实一架俄罗斯无人机侵犯了其领空，军事小组在乌克兰边境附近搜寻这架飞机。&lt;/p&gt;&lt;p&gt;BREAKING: Poland confirms a Russian drone violated its airspace, with military teams searching for the aircraft near the Ukrainian border.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;突发新闻：波兰证实一架俄罗斯无人机侵犯了其领空，军事小组在乌克兰边境附近搜寻这架飞机。&lt;/p&gt;&lt;p&gt;BREAKING: Poland confirms a Russian drone violated its airspace, with military teams searching for the aircraft near the Ukrainian border.&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/Polymarket/status/2137116778039755111</guid>
+      <pubDate>Sun, 27 Dec 2026 09:22:00 +0000</pubDate>
+    </item>
     <item>
       <title>突发新闻：在伊朗支持的卡塔布真主党领导人被捕后，该组织与伊朗支持的卡塔布真主党的</title>
       <link>https://x.com/Polymarket/status/2137094128655626435</link>
@@ -846,14 +854,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaWFZhqWAAA1kVq.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/Polymarket/status/2136260324588212442</guid>
       <pubDate>Fri, 25 Dec 2026 00:38:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>美国在 2028 年之前抓获古巴总统的可能性为 34%。 https://polymarket.com/r/o5uokeN</title>
-      <link>https://x.com/Polymarket/status/2136253341390753904</link>
-      <description>&lt;p&gt;美国在 2028 年之前抓获古巴总统的可能性为 34%。 &lt;br/&gt;https://polymarket.com/r/o5uokeN&lt;/p&gt;&lt;p&gt;34% chance the U.S. captures Cuba&amp;#x27;s president before 2028. &lt;br/&gt;https://polymarket.com/r/o5uokeN&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;美国在 2028 年之前抓获古巴总统的可能性为 34%。 &lt;br/&gt;https://polymarket.com/r/o5uokeN&lt;/p&gt;&lt;p&gt;34% chance the U.S. captures Cuba&amp;#x27;s president before 2028. &lt;br/&gt;https://polymarket.com/r/o5uokeN&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/Polymarket/status/2136253341390753904</guid>
-      <pubDate>Fri, 25 Dec 2026 00:11:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
