@@ -6,7 +6,17 @@
     <description>Posts from x.com/LabSpeculation</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 26 Dec 2026 11:25:52 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 23:41:11 +0000</lastBuildDate>
+    <item>
+      <title>有个抄底指标很有意思，胜率极高，美股 76 年里一共喊了 19 次买，一年后涨了 17 次，</title>
+      <link>https://x.com/LabSpeculation/status/2136970611192967634</link>
+      <description>&lt;p&gt;有个抄底指标很有意思，胜率极高，美股 76 年里一共喊了 19 次买，一年后涨了 17 次，平均还能赚 18.5%。&lt;br/&gt;&lt;br/&gt;发明它的人叫 Coppock，是个经济学家，有人请他帮忙找长线的买点，他觉得股市大跌跟家里死了人差不多，就去问主教，人要难过多久才能缓过来🥸&lt;br/&gt;&lt;br/&gt;主教说 11 到 14 个月，他就真的拿这两个数做了一条曲线。&lt;br/&gt;&lt;br/&gt;先算现在比 14 个月前涨了多少，再算比 11 个月前涨了多少，两个加起来，做 10 个月的加权平均，不用自己算，看盘软件里搜 Coppock 就有。&lt;br/&gt;&lt;br/&gt;用的时候只看月线，等曲线掉到 0 下面，哪个月收盘它开始拐头往上，就可以买。&lt;br/&gt;&lt;br/&gt;它没有卖点，本来就是给教会这种放很久的钱用的。&lt;br/&gt;&lt;br/&gt;美股上一次喊买是 2023 年 3 月，一年涨了 28%，喊错的有两次，最惨的是 2001 年 12 月，互联网泡沫还没跌完，一年亏了 23%。&lt;br/&gt;&lt;br/&gt;我把比特币也算了一遍，从 2012 年到现在只喊过 4 次，前面三次一年后都是赚的，2015 年那次翻了一倍还多。&lt;br/&gt;&lt;br/&gt;第四次就是今年 10 月底，7 万 7 喊的买，现在不到 5 万，亏了30%多了，这次不会被比特币破戒了吧，它喊完第二个月就又掉头往下了。。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HagLDa1aAAAgofS.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;有个抄底指标很有意思，胜率极高，美股 76 年里一共喊了 19 次买，一年后涨了 17 次，平均还能赚 18.5%。&lt;br/&gt;&lt;br/&gt;发明它的人叫 Coppock，是个经济学家，有人请他帮忙找长线的买点，他觉得股市大跌跟家里死了人差不多，就去问主教，人要难过多久才能缓过来🥸&lt;br/&gt;&lt;br/&gt;主教说 11 到 14 个月，他就真的拿这两个数做了一条曲线。&lt;br/&gt;&lt;br/&gt;先算现在比 14 个月前涨了多少，再算比 11 个月前涨了多少，两个加起来，做 10 个月的加权平均，不用自己算，看盘软件里搜 Coppock 就有。&lt;br/&gt;&lt;br/&gt;用的时候只看月线，等曲线掉到 0 下面，哪个月收盘它开始拐头往上，就可以买。&lt;br/&gt;&lt;br/&gt;它没有卖点，本来就是给教会这种放很久的钱用的。&lt;br/&gt;&lt;br/&gt;美股上一次喊买是 2023 年 3 月，一年涨了 28%，喊错的有两次，最惨的是 2001 年 12 月，互联网泡沫还没跌完，一年亏了 23%。&lt;br/&gt;&lt;br/&gt;我把比特币也算了一遍，从 2012 年到现在只喊过 4 次，前面三次一年后都是赚的，2015 年那次翻了一倍还多。&lt;br/&gt;&lt;br/&gt;第四次就是今年 10 月底，7 万 7 喊的买，现在不到 5 万，亏了30%多了，这次不会被比特币破戒了吧，它喊完第二个月就又掉头往下了。。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HagLDa1aAAAgofS.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/LabSpeculation/status/2136970611192967634</guid>
+      <pubDate>Sat, 26 Dec 2026 23:41:11 +0000</pubDate>
+    </item>
     <item>
       <title>日本有个老头叫是川银藏，84 岁那年半年赚了 200 亿日元，后来成了全日本交税第一名的</title>
       <link>https://x.com/LabSpeculation/status/2136785565198746041</link>
@@ -952,16 +962,6 @@
       <content:encoded>&lt;p&gt;https://x.com/i/article/2130153438394896384&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/LabSpeculation/status/2130156092969918580</guid>
       <pubDate>Tue, 08 Dec 2026 04:22:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>交易指标相关的内容我这几年做了几十期，这几天全部重新跑了一遍回测，真正好用的只剩</title>
-      <link>https://x.com/LabSpeculation/status/2130152832825454700</link>
-      <description>&lt;p&gt;交易指标相关的内容我这几年做了几十期，这几天全部重新跑了一遍回测，真正好用的只剩十几个了，没用的我也已经全部下架。&lt;br/&gt;&lt;br/&gt;半神 MACD 拿比特币从 2022 年 7 月测到现在，15 分钟图上不算手续费，四年多收益率能到100%以上，但是一算上手续费和滑点，本金就亏光了😂&lt;br/&gt;&lt;br/&gt;只有日线和 4 小时还是赚的，尤其是三背离，所以这个指标我现在只用在这两个周期上，日线一年也就四五次机会。&lt;br/&gt;&lt;br/&gt;以前说洛伦兹分类那个在英伟达上胜率是76%，这次用作者原版同样的设置重测，英伟达 18 笔 72%，还是很强。&lt;br/&gt;&lt;br/&gt;但是在比特币 1 小时 21 笔只有 43%，合起来就是亏的，所以不同的时间周期不同的品种不同的时间段，但凡有变化一点，数据就完全不同。&lt;br/&gt;&lt;br/&gt;聪明钱那期配的枢轴点，拿 2025 年到现在的比特币 15 分钟照着做了 90 次，合起来亏 1.3 倍。&lt;br/&gt;&lt;br/&gt;ADX 发明的人说 25 以上就算有趋势，可门槛放在 25，做多信号里四成多其实是跌得猛推上去的。&lt;br/&gt;&lt;br/&gt;留下来的 10 个，功能也都不一样。&lt;br/&gt;&lt;br/&gt;我们可以挑两三个管不同事情的配着用，比加满一屏幕有用得多。&lt;br/&gt;&lt;br/&gt;然后再在自己经常用的品种和周期上多观察一些时间，看看效果，这样才能对自己经常用的东西心中有数，应对行情的时候心态才会放平。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2130139892395171840/img/T0uUDBq4PHW9Gh3m.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;交易指标相关的内容我这几年做了几十期，这几天全部重新跑了一遍回测，真正好用的只剩十几个了，没用的我也已经全部下架。&lt;br/&gt;&lt;br/&gt;半神 MACD 拿比特币从 2022 年 7 月测到现在，15 分钟图上不算手续费，四年多收益率能到100%以上，但是一算上手续费和滑点，本金就亏光了😂&lt;br/&gt;&lt;br/&gt;只有日线和 4 小时还是赚的，尤其是三背离，所以这个指标我现在只用在这两个周期上，日线一年也就四五次机会。&lt;br/&gt;&lt;br/&gt;以前说洛伦兹分类那个在英伟达上胜率是76%，这次用作者原版同样的设置重测，英伟达 18 笔 72%，还是很强。&lt;br/&gt;&lt;br/&gt;但是在比特币 1 小时 21 笔只有 43%，合起来就是亏的，所以不同的时间周期不同的品种不同的时间段，但凡有变化一点，数据就完全不同。&lt;br/&gt;&lt;br/&gt;聪明钱那期配的枢轴点，拿 2025 年到现在的比特币 15 分钟照着做了 90 次，合起来亏 1.3 倍。&lt;br/&gt;&lt;br/&gt;ADX 发明的人说 25 以上就算有趋势，可门槛放在 25，做多信号里四成多其实是跌得猛推上去的。&lt;br/&gt;&lt;br/&gt;留下来的 10 个，功能也都不一样。&lt;br/&gt;&lt;br/&gt;我们可以挑两三个管不同事情的配着用，比加满一屏幕有用得多。&lt;br/&gt;&lt;br/&gt;然后再在自己经常用的品种和周期上多观察一些时间，看看效果，这样才能对自己经常用的东西心中有数，应对行情的时候心态才会放平。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2130139892395171840/img/T0uUDBq4PHW9Gh3m.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/LabSpeculation/status/2130152832825454700</guid>
-      <pubDate>Tue, 08 Dec 2026 04:09:46 +0000</pubDate>
     </item>
   </channel>
 </rss>

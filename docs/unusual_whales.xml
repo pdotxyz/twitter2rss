@@ -6,7 +6,15 @@
     <description>Posts from x.com/unusual_whales</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 26 Dec 2026 23:01:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 00:01:00 +0000</lastBuildDate>
+    <item>
+      <title>顶层 0.1% 的人群目前持有美国家庭财富的 15.1%，高于 2019 年底的 12.4%，创历史最高</title>
+      <link>https://x.com/unusual_whales/status/2136975598312468830</link>
+      <description>&lt;p&gt;顶层 0.1% 的人群目前持有美国家庭财富的 15.1%，高于 2019 年底的 12.4%，创历史最高水平。&lt;/p&gt;&lt;p&gt;The top 0.1% now hold 15.1% of US household wealth, up from 12.4% at the end of 2019 and the highest on record.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;顶层 0.1% 的人群目前持有美国家庭财富的 15.1%，高于 2019 年底的 12.4%，创历史最高水平。&lt;/p&gt;&lt;p&gt;The top 0.1% now hold 15.1% of US household wealth, up from 12.4% at the end of 2019 and the highest on record.&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/unusual_whales/status/2136975598312468830</guid>
+      <pubDate>Sun, 27 Dec 2026 00:01:00 +0000</pubDate>
+    </item>
     <item>
       <title>Anthropic, $ANT, says about 43,000 AI agents ran at once internally in October, </title>
       <link>https://x.com/unusual_whales/status/2136960498675462594</link>
@@ -848,14 +856,6 @@
       <content:encoded>&lt;p&gt;突发新闻：据《福布斯》报道，Pornhub 的母公司出现债务违约，并面临数亿美元的潜在诉讼损失。&lt;/p&gt;&lt;p&gt;BREAKING: Pornhub&amp;#x27;s parent company is in default on its debt and faces hundreds of millions in potential lawsuit damages, per Forbes.&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/unusual_whales/status/2135756565525229933</guid>
       <pubDate>Wed, 23 Dec 2026 15:17:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>高盛的 Jan Hatzius 表示，货币政策是股市前景面临的最大风险。 借贷成本上升和人工智</title>
-      <link>https://x.com/unusual_whales/status/2135751532452741586</link>
-      <description>&lt;p&gt;高盛的 Jan Hatzius 表示，货币政策是股市前景面临的最大风险。&lt;br/&gt;&lt;br/&gt;借贷成本上升和人工智能投资放缓正在威胁经济增长。&lt;/p&gt;&lt;p&gt;Goldman&amp;#x27;s Jan Hatzius says monetary policy is the biggest risk to the stock market outlook.&lt;br/&gt;&lt;br/&gt;Higher borrowing costs and slowing AI investment are threatening growth.&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;高盛的 Jan Hatzius 表示，货币政策是股市前景面临的最大风险。&lt;br/&gt;&lt;br/&gt;借贷成本上升和人工智能投资放缓正在威胁经济增长。&lt;/p&gt;&lt;p&gt;Goldman&amp;#x27;s Jan Hatzius says monetary policy is the biggest risk to the stock market outlook.&lt;br/&gt;&lt;br/&gt;Higher borrowing costs and slowing AI investment are threatening growth.&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/unusual_whales/status/2135751532452741586</guid>
-      <pubDate>Wed, 23 Dec 2026 14:57:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

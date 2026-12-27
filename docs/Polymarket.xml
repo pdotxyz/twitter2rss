@@ -6,7 +6,17 @@
     <description>Posts from x.com/Polymarket</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 26 Dec 2026 22:53:18 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 23:21:00 +0000</lastBuildDate>
+    <item>
+      <title>突发新闻：特斯拉开始推出其远程电动 Semi 卡车，旨在彻底改变美国的卡车运输行业。</title>
+      <link>https://x.com/Polymarket/status/2136965531395879209</link>
+      <description>&lt;p&gt;突发新闻：特斯拉开始推出其远程电动 Semi 卡车，旨在彻底改变美国的卡车运输行业。&lt;/p&gt;&lt;p&gt;BREAKING: Tesla begins rolling out its long-range electric Semi trucks, aiming to revolutionize America&amp;#x27;s trucking industry.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HagEngKXEAEtHnI.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;突发新闻：特斯拉开始推出其远程电动 Semi 卡车，旨在彻底改变美国的卡车运输行业。&lt;/p&gt;&lt;p&gt;BREAKING: Tesla begins rolling out its long-range electric Semi trucks, aiming to revolutionize America&amp;#x27;s trucking industry.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HagEngKXEAEtHnI.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/Polymarket/status/2136965531395879209</guid>
+      <pubDate>Sat, 26 Dec 2026 23:21:00 +0000</pubDate>
+    </item>
     <item>
       <title>刚刚消息：墨西哥在圣诞节期间在太平洋进行的海军行动中查获了 1.2 吨可卡因，价值近 </title>
       <link>https://x.com/Polymarket/status/2136958563037614421</link>
@@ -844,14 +854,6 @@
       <content:encoded>&lt;p&gt;到 2027 年底，P 与 NP 的概率为 45%。 https://polymarket.com/r/EtzAdnz&lt;/p&gt;&lt;p&gt;45% chance P versus NP is solved by end of 2027. https://polymarket.com/r/EtzAdnz&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/Polymarket/status/2136200718428070041</guid>
       <pubDate>Thu, 24 Dec 2026 20:41:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>上一篇：克莱数学研究所宣布，随着人工智能越来越多地解决世界上最难的猜想，“数学新</title>
-      <link>https://x.com/Polymarket/status/2136200609397080374</link>
-      <description>&lt;p&gt;上一篇：克莱数学研究所宣布，随着人工智能越来越多地解决世界上最难的猜想，“数学新时代”已经到来。&lt;/p&gt;&lt;p&gt;JUST IN: Clay Mathematics Institute declares a &amp;quot;new era of mathematics&amp;quot; has arrived as AI increasingly solves the world&amp;#x27;s hardest conjectures.&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;上一篇：克莱数学研究所宣布，随着人工智能越来越多地解决世界上最难的猜想，“数学新时代”已经到来。&lt;/p&gt;&lt;p&gt;JUST IN: Clay Mathematics Institute declares a &amp;quot;new era of mathematics&amp;quot; has arrived as AI increasingly solves the world&amp;#x27;s hardest conjectures.&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/Polymarket/status/2136200609397080374</guid>
-      <pubDate>Thu, 24 Dec 2026 20:41:28 +0000</pubDate>
     </item>
   </channel>
 </rss>
