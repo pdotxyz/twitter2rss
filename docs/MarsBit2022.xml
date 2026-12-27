@@ -6,7 +6,15 @@
     <description>Posts from x.com/MarsBit2022</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 27 Dec 2026 12:19:55 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 16:00:00 +0000</lastBuildDate>
+    <item>
+      <title>每周编辑精选 Weekly Editor's Picks（1219-1225） 文章聚焦AI与加密领域多重交叉议题</title>
+      <link>https://x.com/MarsBit2022/status/2137216939009417267</link>
+      <description>&lt;p&gt;每周编辑精选 Weekly Editor&amp;#x27;s Picks（1219-1225）&lt;br/&gt;&lt;br/&gt;文章聚焦AI与加密领域多重交叉议题：Anthropic介入比特币抗量子升级安全审查，揭示潜在风险；中美AI竞争加剧，美国通过出口管制法案强化技术封锁；AI巨头收紧模型访问权限，加剧资源垄断；Hyperliquid等项目推进后量子密码升级；SEC明确链上借贷池监管边界；加密行业面临政策转向、债务风险上升及安全事件激增等挑战。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261226111410556037.html?lang=zh-CN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;每周编辑精选 Weekly Editor&amp;#x27;s Picks（1219-1225）&lt;br/&gt;&lt;br/&gt;文章聚焦AI与加密领域多重交叉议题：Anthropic介入比特币抗量子升级安全审查，揭示潜在风险；中美AI竞争加剧，美国通过出口管制法案强化技术封锁；AI巨头收紧模型访问权限，加剧资源垄断；Hyperliquid等项目推进后量子密码升级；SEC明确链上借贷池监管边界；加密行业面临政策转向、债务风险上升及安全事件激增等挑战。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261226111410556037.html?lang=zh-CN&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2137216939009417267</guid>
+      <pubDate>Sun, 27 Dec 2026 16:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>⚡观点：美国 AI 大行情已过狂热普涨的初期，2027 年基准情形是震荡分化 据第一财经报</title>
       <link>https://x.com/MarsBit2022/status/2137161551308300432</link>
@@ -798,14 +806,6 @@
       <content:encoded>&lt;p&gt;⚡观点：矿工将在28年减半后面临危机，获取同等收益需要BTC涨至18.6万美元&lt;br/&gt;&lt;br/&gt;12 月 17 日，CryptoQuant 创始人 Ki Young Ju 在社交媒体上发布数据称，比特币下一次减半在 2028 年 4 月。按当前的挖矿难度，每枚 BTC 的挖矿成本将从 6.2 万美元翻倍至 12.4 万美元。算力历史上即使在熊市中也持续增长，难度也很少出现持续下降。在最近 BTC 30% 的回撤期间，难度反而上升了 17%。 除非到那时 BTC 能从 4.3 万美元近乎涨到三倍，否则矿工可能面临一场前所未有的危机。而这样的危机从未真正发生过，这也是减半长期被被视为看涨因素的原因。 上一轮周期中，矿工有时收益超过挖矿成本 50% 以上。按当前难度，类似的牛市意味着 BTC 达到 18.6 万美元（+332%）。&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/MarsBit2022/status/2133365456262312370</guid>
       <pubDate>Thu, 17 Dec 2026 00:55:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>⚡李飞飞：AI 安全不应由少数实验室自我监管 斯坦福大学教授、World Labs 联合创始人</title>
-      <link>https://x.com/MarsBit2022/status/2133356862129271268</link>
-      <description>&lt;p&gt;⚡李飞飞：AI 安全不应由少数实验室自我监管&lt;br/&gt;&lt;br/&gt;斯坦福大学教授、World Labs 联合创始人李飞飞在一篇文章中表示，当前前沿 AI 技术主要由少数公司推动，相关安全事项仍由实验室自行监管。她指出，航空、金融和生物技术等领域的安全信息属于公共记录，而 AI 行业对安全的验证仍缺少相应公开机制。李飞飞提出分层开放方案：学术数据集和基准测试默认开放；中型模型开放权重、代码和数据；敏感模型向经审查的研究人员提供；前沿系统在发布前接受独立测试，并根据证据逐步扩大开放程度。她还主张扩大公共 AI 研究资源投入，并将开放数据集、基准和模型作为公共基础设施。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;⚡李飞飞：AI 安全不应由少数实验室自我监管&lt;br/&gt;&lt;br/&gt;斯坦福大学教授、World Labs 联合创始人李飞飞在一篇文章中表示，当前前沿 AI 技术主要由少数公司推动，相关安全事项仍由实验室自行监管。她指出，航空、金融和生物技术等领域的安全信息属于公共记录，而 AI 行业对安全的验证仍缺少相应公开机制。李飞飞提出分层开放方案：学术数据集和基准测试默认开放；中型模型开放权重、代码和数据；敏感模型向经审查的研究人员提供；前沿系统在发布前接受独立测试，并根据证据逐步扩大开放程度。她还主张扩大公共 AI 研究资源投入，并将开放数据集、基准和模型作为公共基础设施。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2133356862129271268</guid>
-      <pubDate>Thu, 17 Dec 2026 00:21:26 +0000</pubDate>
     </item>
   </channel>
 </rss>
