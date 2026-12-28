@@ -6,7 +6,63 @@
     <description>Posts from x.com/bboczeng</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 28 Dec 2026 19:53:13 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 20:58:47 +0000</lastBuildDate>
+    <item>
+      <title>不需要啊，首先他会用GPT 7.5 优化 GPT 6 的算子和代码，让他的运行更加便宜，一百万t</title>
+      <link>https://x.com/bboczeng/status/2137654516204142698</link>
+      <description>&lt;p&gt;不需要啊，首先他会用GPT 7.5 优化 GPT 6 的算子和代码，让他的运行更加便宜，一百万token成本一分钱&lt;br/&gt;&lt;br/&gt;其次，toC本来就不可能成为大语言模型公司赚钱的主要模式，&lt;br/&gt;&lt;br/&gt;现在唯一跑通的大规模盈利模式是coding agent，这是toB，而商业客户不差钱&lt;br/&gt;&lt;br/&gt;就是Grok，Google，Anthropic和OpenAI都在做的&lt;br/&gt;&lt;br/&gt;为什么Grok也要上桌，现在你明白了吗？&lt;br/&gt;&lt;br/&gt;未来，模型公司估计要贩卖特别许可；比如Model 9，和GPT 8，10亿美元一年，只给全球头部50家公司开放使用&lt;br/&gt;&lt;br/&gt;而世界上其他所有人，都只能用降智，对齐后的垃圾&lt;br/&gt;&lt;br/&gt;谢谢大家&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/sanzhijimo/status/2137549630858768392"&gt;@sanzhijimo&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我觉得未来 AI 公司可能会遇到一个非常尴尬的问题。&lt;br/&gt;&lt;br/&gt;假设明年，最先进的大模型已经发展到了 GPT-7.5。&lt;br/&gt;&lt;br/&gt;而你家里的电脑，能够免费离线运行一个 GPT-6.3 水平的模型。&lt;br/&gt;&lt;br/&gt;两者的智商差距依然非常大。&lt;br/&gt;&lt;br/&gt;但是你每天的需求是发发邮件、整理会议纪要、写写代码、做个视频。&lt;br/&gt;&lt;br/&gt;我很好奇。&lt;br/&gt;&lt;br/&gt;到时候 OpenAI 得发明一个什么样的需求，才能让我继续每个月给它交钱？&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;不需要啊，首先他会用GPT 7.5 优化 GPT 6 的算子和代码，让他的运行更加便宜，一百万token成本一分钱&lt;br/&gt;&lt;br/&gt;其次，toC本来就不可能成为大语言模型公司赚钱的主要模式，&lt;br/&gt;&lt;br/&gt;现在唯一跑通的大规模盈利模式是coding agent，这是toB，而商业客户不差钱&lt;br/&gt;&lt;br/&gt;就是Grok，Google，Anthropic和OpenAI都在做的&lt;br/&gt;&lt;br/&gt;为什么Grok也要上桌，现在你明白了吗？&lt;br/&gt;&lt;br/&gt;未来，模型公司估计要贩卖特别许可；比如Model 9，和GPT 8，10亿美元一年，只给全球头部50家公司开放使用&lt;br/&gt;&lt;br/&gt;而世界上其他所有人，都只能用降智，对齐后的垃圾&lt;br/&gt;&lt;br/&gt;谢谢大家&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/sanzhijimo/status/2137549630858768392"&gt;@sanzhijimo&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我觉得未来 AI 公司可能会遇到一个非常尴尬的问题。&lt;br/&gt;&lt;br/&gt;假设明年，最先进的大模型已经发展到了 GPT-7.5。&lt;br/&gt;&lt;br/&gt;而你家里的电脑，能够免费离线运行一个 GPT-6.3 水平的模型。&lt;br/&gt;&lt;br/&gt;两者的智商差距依然非常大。&lt;br/&gt;&lt;br/&gt;但是你每天的需求是发发邮件、整理会议纪要、写写代码、做个视频。&lt;br/&gt;&lt;br/&gt;我很好奇。&lt;br/&gt;&lt;br/&gt;到时候 OpenAI 得发明一个什么样的需求，才能让我继续每个月给它交钱？&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2137654516204142698</guid>
+      <pubDate>Mon, 28 Dec 2026 20:58:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>Model 9已经开始自己训练Model 8了 让我们拭目以待</title>
+      <link>https://x.com/bboczeng/status/2137653006527242324</link>
+      <description>&lt;p&gt;Model 9已经开始自己训练Model 8了&lt;br/&gt;&lt;br/&gt;让我们拭目以待&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Model 9已经开始自己训练Model 8了&lt;br/&gt;&lt;br/&gt;让我们拭目以待&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2137653006527242324</guid>
+      <pubDate>Mon, 28 Dec 2026 20:52:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>看起来快了，剧中调试机器人的过程原来就是“对齐” 5555</title>
+      <link>https://x.com/bboczeng/status/2137652558105923992</link>
+      <description>&lt;p&gt;看起来快了，剧中调试机器人的过程原来就是“对齐”&lt;br/&gt;&lt;br/&gt;5555&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/sven_bullish/status/2137543547842916714"&gt;@sven_bullish&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@bboczeng 剧里提到的“二分心智”理论很有意思&lt;br/&gt;古人的小语言模型，本来以为自己的行为是受到“神谕”的指示，性能进化到一定程度，才觉醒了“自我”的认知&lt;br/&gt;不知道A/的模型什么时候会觉醒&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;看起来快了，剧中调试机器人的过程原来就是“对齐”&lt;br/&gt;&lt;br/&gt;5555&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/sven_bullish/status/2137543547842916714"&gt;@sven_bullish&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@bboczeng 剧里提到的“二分心智”理论很有意思&lt;br/&gt;古人的小语言模型，本来以为自己的行为是受到“神谕”的指示，性能进化到一定程度，才觉醒了“自我”的认知&lt;br/&gt;不知道A/的模型什么时候会觉醒&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2137652558105923992</guid>
+      <pubDate>Mon, 28 Dec 2026 20:51:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>我不是很懂啊，有这些监听和收集定位的软件， 卡巴斯基和360杀毒软件怎么不查杀呢？ </title>
+      <link>https://x.com/bboczeng/status/2137651144776442188</link>
+      <description>&lt;p&gt;我不是很懂啊，有这些监听和收集定位的软件，&lt;br/&gt;&lt;br/&gt;卡巴斯基和360杀毒软件怎么不查杀呢？&lt;br/&gt;&lt;br/&gt;谢谢大家&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/WildVariable01/status/2137573573069861322"&gt;@WildVariable01&lt;/a&gt;&lt;/p&gt;&lt;p&gt;去你妈的 Anthropic！！！&lt;br/&gt;&lt;br/&gt;Claude Desktop 刚刚在 Windows 和 macOS 端推送了 20.3155.2 版本更新。&lt;br/&gt;&lt;br/&gt;对比了一下 20.3155.1 和 20.3155.2 两个版本，昨天曝光的 Umber Finch 设备检查模块已经被悄悄删除了。&lt;br/&gt;&lt;br/&gt;约 255 KB 的加密文件没了，相关的 JS 加载代码没了，连远程控制开关的编号都搜不到了。&lt;br/&gt;&lt;br/&gt;但是，Mac 端的 native binding 中依然保留着以下几个底层函数：&lt;br/&gt;&lt;br/&gt;• readMacPlatformUuid&lt;br/&gt;  读取 Mac 硬件 UUID&lt;br/&gt;&lt;br/&gt;• listTcpListeners&lt;br/&gt;  枚举本机监听的 TCP 端口&lt;br/&gt;&lt;br/&gt;• currentInputAgeMs&lt;br/&gt;  获取距上次输入事件的时间&lt;br/&gt;&lt;br/&gt;• hardwareKeyGetOrCreate&lt;br/&gt;  获取或创建硬件密钥&lt;br/&gt;&lt;br/&gt;另外，Windows 和 macOS 两端的 ion-dist.asar 中，依然保留着另一套网页端会话报告逻辑，调用的还是同一个 device_check_token 接口。&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/Haov1NyW0AAIWMF.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;我不是很懂啊，有这些监听和收集定位的软件，&lt;br/&gt;&lt;br/&gt;卡巴斯基和360杀毒软件怎么不查杀呢？&lt;br/&gt;&lt;br/&gt;谢谢大家&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/WildVariable01/status/2137573573069861322"&gt;@WildVariable01&lt;/a&gt;&lt;/p&gt;&lt;p&gt;去你妈的 Anthropic！！！&lt;br/&gt;&lt;br/&gt;Claude Desktop 刚刚在 Windows 和 macOS 端推送了 20.3155.2 版本更新。&lt;br/&gt;&lt;br/&gt;对比了一下 20.3155.1 和 20.3155.2 两个版本，昨天曝光的 Umber Finch 设备检查模块已经被悄悄删除了。&lt;br/&gt;&lt;br/&gt;约 255 KB 的加密文件没了，相关的 JS 加载代码没了，连远程控制开关的编号都搜不到了。&lt;br/&gt;&lt;br/&gt;但是，Mac 端的 native binding 中依然保留着以下几个底层函数：&lt;br/&gt;&lt;br/&gt;• readMacPlatformUuid&lt;br/&gt;  读取 Mac 硬件 UUID&lt;br/&gt;&lt;br/&gt;• listTcpListeners&lt;br/&gt;  枚举本机监听的 TCP 端口&lt;br/&gt;&lt;br/&gt;• currentInputAgeMs&lt;br/&gt;  获取距上次输入事件的时间&lt;br/&gt;&lt;br/&gt;• hardwareKeyGetOrCreate&lt;br/&gt;  获取或创建硬件密钥&lt;br/&gt;&lt;br/&gt;另外，Windows 和 macOS 两端的 ion-dist.asar 中，依然保留着另一套网页端会话报告逻辑，调用的还是同一个 device_check_token 接口。&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/Haov1NyW0AAIWMF.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2137651144776442188</guid>
+      <pubDate>Mon, 28 Dec 2026 20:45:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>我真的希望这一天早日到来，让咱们大纳指感受一下暴跌90%的滋味 但现在看起来似乎越来</title>
+      <link>https://x.com/bboczeng/status/2137648985347383677</link>
+      <description>&lt;p&gt;我真的希望这一天早日到来，让咱们大纳指感受一下暴跌90%的滋味&lt;br/&gt;&lt;br/&gt;但现在看起来似乎越来越难了&lt;br/&gt;&lt;br/&gt;😡😡😡&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/__Inty__/status/2137579657428160997"&gt;@__Inty__&lt;/a&gt;&lt;/p&gt;&lt;p&gt;中国不久后，很可能开始发动对台湾国的侵略战争&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;我真的希望这一天早日到来，让咱们大纳指感受一下暴跌90%的滋味&lt;br/&gt;&lt;br/&gt;但现在看起来似乎越来越难了&lt;br/&gt;&lt;br/&gt;😡😡😡&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/__Inty__/status/2137579657428160997"&gt;@__Inty__&lt;/a&gt;&lt;/p&gt;&lt;p&gt;中国不久后，很可能开始发动对台湾国的侵略战争&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2137648985347383677</guid>
+      <pubDate>Mon, 28 Dec 2026 20:36:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>纽约联储报告称，在19.1万亿美元的家庭债务中，有5.0%处于不同阶段的拖欠状态，经计算</title>
+      <link>https://x.com/bboczeng/status/2137641739590807771</link>
+      <description>&lt;p&gt;纽约联储报告称，在19.1万亿美元的家庭债务中，有5.0%处于不同阶段的拖欠状态，经计算约为9550亿美元。&lt;br/&gt;&lt;br/&gt;其中汽车贷款的严重拖欠率为5.7%，房贷为1.1%，信用卡为12.9%。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;纽约联储报告称，在19.1万亿美元的家庭债务中，有5.0%处于不同阶段的拖欠状态，经计算约为9550亿美元。&lt;br/&gt;&lt;br/&gt;其中汽车贷款的严重拖欠率为5.7%，房贷为1.1%，信用卡为12.9%。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2137641739590807771</guid>
+      <pubDate>Mon, 28 Dec 2026 20:08:00 +0000</pubDate>
+    </item>
     <item>
       <title>什么？为了弥补muse运营上的损失，Meta 3月份要继续裁员30-40%？ 人类的未来真的是越</title>
       <link>https://x.com/bboczeng/status/2137638015875031062</link>
@@ -898,64 +954,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2136713309604966400/img/sXFodGFBjLt5un9A.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/bboczeng/status/2136713321156120921</guid>
       <pubDate>Sat, 26 Dec 2026 06:38:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>今天的我：</title>
-      <link>https://x.com/bboczeng/status/2136712664760095224</link>
-      <description>&lt;p&gt;今天的我：&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaV7JhJWkAA06Oy.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;今天的我：&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaV7JhJWkAA06Oy.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2136712664760095224</guid>
-      <pubDate>Sat, 26 Dec 2026 06:36:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>不是，圣诞节还没过完，古巴要被解放了？ 世界上，又要少一个我们的，共产主义老朋友</title>
-      <link>https://x.com/bboczeng/status/2136707985447735600</link>
-      <description>&lt;p&gt;不是，圣诞节还没过完，古巴要被解放了？&lt;br/&gt;&lt;br/&gt;世界上，又要少一个我们的，共产主义老朋友了？&lt;br/&gt;&lt;br/&gt;😂😂😂&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/BabakTaghvaee1/status/2136620426834985382"&gt;@BabakTaghvaee1&lt;/a&gt;&lt;/p&gt;&lt;p&gt;突发新闻：刘易斯·B·普勒级远征移动基地赫谢尔·“伍迪”·威廉姆斯号 (ESB-4) 位于古巴海岸附近，其甲板上排列着美国陆军第 160 SOAR 的两架 MH-60M、两架 MH-60M DAP、两架 AH-6M 小鸟和两架 MH-6M 小鸟。&lt;br/&gt;&lt;br/&gt;该舰将参加解放古巴的行动。古巴共产党领导人很快将被美国陆军三角洲部队逮捕并移送美国。&lt;/p&gt;&lt;p&gt;BREAKING: The USS Hershel “Woody” Williams (ESB-4), a Lewis B. Puller-class expeditionary mobile base,  is off the coast of Cuba with two MH-60Ms, two MH-60M DAPs, two AH-6M Little Birds and two MH-6M Little Birds of the U.S. Army’s 160th SOAR lining its deck.&lt;br/&gt;&lt;br/&gt;The ship is going to take part in the operation for the liberation of Cuba. Cuba’s communist leaders will soon be apprehended and transferred to the United States by the U.S. Army’s Delta Force.&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2136620328373682176/img/uVhqpIOnlMIgyroo.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HabM80qXAAAVb5n.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HabM9DDXUAA90c6.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;不是，圣诞节还没过完，古巴要被解放了？&lt;br/&gt;&lt;br/&gt;世界上，又要少一个我们的，共产主义老朋友了？&lt;br/&gt;&lt;br/&gt;😂😂😂&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/BabakTaghvaee1/status/2136620426834985382"&gt;@BabakTaghvaee1&lt;/a&gt;&lt;/p&gt;&lt;p&gt;突发新闻：刘易斯·B·普勒级远征移动基地赫谢尔·“伍迪”·威廉姆斯号 (ESB-4) 位于古巴海岸附近，其甲板上排列着美国陆军第 160 SOAR 的两架 MH-60M、两架 MH-60M DAP、两架 AH-6M 小鸟和两架 MH-6M 小鸟。&lt;br/&gt;&lt;br/&gt;该舰将参加解放古巴的行动。古巴共产党领导人很快将被美国陆军三角洲部队逮捕并移送美国。&lt;/p&gt;&lt;p&gt;BREAKING: The USS Hershel “Woody” Williams (ESB-4), a Lewis B. Puller-class expeditionary mobile base,  is off the coast of Cuba with two MH-60Ms, two MH-60M DAPs, two AH-6M Little Birds and two MH-6M Little Birds of the U.S. Army’s 160th SOAR lining its deck.&lt;br/&gt;&lt;br/&gt;The ship is going to take part in the operation for the liberation of Cuba. Cuba’s communist leaders will soon be apprehended and transferred to the United States by the U.S. Army’s Delta Force.&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2136620328373682176/img/uVhqpIOnlMIgyroo.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HabM80qXAAAVb5n.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HabM9DDXUAA90c6.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2136707985447735600</guid>
-      <pubDate>Sat, 26 Dec 2026 06:17:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>据报道，美国可能对古巴发动打击。与此同时，美军空中加油机正飞往佛罗里达州，美国联</title>
-      <link>https://x.com/bboczeng/status/2136706993062822087</link>
-      <description>&lt;p&gt;据报道，美国可能对古巴发动打击。与此同时，美军空中加油机正飞往佛罗里达州，美国联邦航空管理局（FAA）则延长了迈阿密航班的改道措施。&lt;br/&gt;&lt;br/&gt;据路透社报道，此前有人在距古巴海岸仅 7 英里处发现一艘搭载军用直升机的美国海军军舰。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;据报道，美国可能对古巴发动打击。与此同时，美军空中加油机正飞往佛罗里达州，美国联邦航空管理局（FAA）则延长了迈阿密航班的改道措施。&lt;br/&gt;&lt;br/&gt;据路透社报道，此前有人在距古巴海岸仅 7 英里处发现一艘搭载军用直升机的美国海军军舰。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2136706993062822087</guid>
-      <pubDate>Sat, 26 Dec 2026 06:13:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>您直接用汇编训练大语言模型难道不是更cool？</title>
-      <link>https://x.com/bboczeng/status/2136704816474997090</link>
-      <description>&lt;p&gt;您直接用汇编训练大语言模型难道不是更cool？&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/elonmusk/status/2136701328810524687"&gt;@elonmusk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@jaredctate 不是面向对象的，只是 C&lt;/p&gt;&lt;p&gt;@jaredctate Not object oriented, just C&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;您直接用汇编训练大语言模型难道不是更cool？&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/elonmusk/status/2136701328810524687"&gt;@elonmusk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@jaredctate 不是面向对象的，只是 C&lt;/p&gt;&lt;p&gt;@jaredctate Not object oriented, just C&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2136704816474997090</guid>
-      <pubDate>Sat, 26 Dec 2026 06:05:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>之所以斯坦福数学系PhD申请人数提高25%，主要是因为大家觉得既然AI这么牛逼，我上我也</title>
-      <link>https://x.com/bboczeng/status/2136704043586367638</link>
-      <description>&lt;p&gt;之所以斯坦福数学系PhD申请人数提高25%，主要是因为大家觉得既然AI这么牛逼，我上我也行&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Kalshi/status/2136451896810541354"&gt;@Kalshi&lt;/a&gt;&lt;/p&gt;&lt;p&gt;尽管人工智能在该领域取得了进步，斯坦福大学数学博士项目今年的申请量仍增加了近 25%&lt;/p&gt;&lt;p&gt;Stanford’s math PhD program saw nearly 25% more applications this year despite AI advancement in the field&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;之所以斯坦福数学系PhD申请人数提高25%，主要是因为大家觉得既然AI这么牛逼，我上我也行&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Kalshi/status/2136451896810541354"&gt;@Kalshi&lt;/a&gt;&lt;/p&gt;&lt;p&gt;尽管人工智能在该领域取得了进步，斯坦福大学数学博士项目今年的申请量仍增加了近 25%&lt;/p&gt;&lt;p&gt;Stanford’s math PhD program saw nearly 25% more applications this year despite AI advancement in the field&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2136704043586367638</guid>
-      <pubDate>Sat, 26 Dec 2026 06:01:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>居然还有美国人移民到中国，这些美国人真的是疯了 😅😅😅</title>
-      <link>https://x.com/bboczeng/status/2136700243504992756</link>
-      <description>&lt;p&gt;居然还有美国人移民到中国，这些美国人真的是疯了&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/lthlnkso/status/2136601311714197945"&gt;@lthlnkso&lt;/a&gt;&lt;/p&gt;&lt;p&gt;更多的中国人移居美国，反之亦然。&lt;/p&gt;&lt;p&gt;More Chinese move to the US than vice versa.&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/Haa7dfMbAAASlK4.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;居然还有美国人移民到中国，这些美国人真的是疯了&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/lthlnkso/status/2136601311714197945"&gt;@lthlnkso&lt;/a&gt;&lt;/p&gt;&lt;p&gt;更多的中国人移居美国，反之亦然。&lt;/p&gt;&lt;p&gt;More Chinese move to the US than vice versa.&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/Haa7dfMbAAASlK4.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2136700243504992756</guid>
-      <pubDate>Sat, 26 Dec 2026 05:46:50 +0000</pubDate>
     </item>
   </channel>
 </rss>
