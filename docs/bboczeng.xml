@@ -6,7 +6,17 @@
     <description>Posts from x.com/bboczeng</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 27 Dec 2026 23:53:51 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:45:52 +0000</lastBuildDate>
+    <item>
+      <title>事实证明，“模型就是代码” 现在的大语言模型之所以无法解释 可能是因为构造它的代码还</title>
+      <link>https://x.com/bboczeng/status/2137349276208660539</link>
+      <description>&lt;p&gt;事实证明，“模型就是代码”&lt;br/&gt;&lt;br/&gt;现在的大语言模型之所以无法解释&lt;br/&gt;&lt;br/&gt;可能是因为构造它的代码还没写出来&lt;br/&gt;&lt;br/&gt;等RSI实现之后，Model 9估计能把Sonnet 5.5 的代码写出来了&lt;br/&gt;&lt;br/&gt;让我们拭目以待吧&lt;br/&gt;&lt;br/&gt;谢谢大家&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/MilesCranmer/status/2137236204248764563"&gt;@MilesCranmer&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我制作了世界上最小的 MNIST 分类器（95% 在 154 字节中，包括权重）！&lt;br/&gt;&lt;br/&gt;从 numpy 导入*&lt;br/&gt;d=梯度&lt;br/&gt;p=argmin([*b&amp;quot;+0GZe1hI-YUmra./_J&amp;amp;UyWxx=xq3f+2_e|#p&amp;amp;fw&amp;amp;0 &amp;amp;SsG-R.b%]Ho@9P&amp;quot;]**c_[11:21]@&lt;br/&gt;fft.irfftn(X*d(d(X))).T[:,:3].flat[:57])&lt;br/&gt;&lt;br/&gt;使用 Astra + PySR 发现。工作原理：&lt;/p&gt;&lt;p&gt;I made the world&amp;#x27;s smallest MNIST classifier (95% in 154 bytes, weights included)!&lt;br/&gt;&lt;br/&gt;from numpy import*&lt;br/&gt;d=gradient&lt;br/&gt;p=argmin([*b&amp;quot;+0GZe1hI-YUmra./_J&amp;amp;UyWxx=xq3f+2_e|#p&amp;amp;fw&amp;amp;0 &amp;amp;SsG-R.b%]Ho@9P&amp;quot;]**c_[11:21]@&lt;br/&gt;fft.irfftn(X*d(d(X))).T[:,:3].flat[:57])&lt;br/&gt;&lt;br/&gt;Found with Astra + PySR. How it works:&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2137235087473123328/img/QWzeT8RtsBIaczOh.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;事实证明，“模型就是代码”&lt;br/&gt;&lt;br/&gt;现在的大语言模型之所以无法解释&lt;br/&gt;&lt;br/&gt;可能是因为构造它的代码还没写出来&lt;br/&gt;&lt;br/&gt;等RSI实现之后，Model 9估计能把Sonnet 5.5 的代码写出来了&lt;br/&gt;&lt;br/&gt;让我们拭目以待吧&lt;br/&gt;&lt;br/&gt;谢谢大家&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/MilesCranmer/status/2137236204248764563"&gt;@MilesCranmer&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我制作了世界上最小的 MNIST 分类器（95% 在 154 字节中，包括权重）！&lt;br/&gt;&lt;br/&gt;从 numpy 导入*&lt;br/&gt;d=梯度&lt;br/&gt;p=argmin([*b&amp;quot;+0GZe1hI-YUmra./_J&amp;amp;UyWxx=xq3f+2_e|#p&amp;amp;fw&amp;amp;0 &amp;amp;SsG-R.b%]Ho@9P&amp;quot;]**c_[11:21]@&lt;br/&gt;fft.irfftn(X*d(d(X))).T[:,:3].flat[:57])&lt;br/&gt;&lt;br/&gt;使用 Astra + PySR 发现。工作原理：&lt;/p&gt;&lt;p&gt;I made the world&amp;#x27;s smallest MNIST classifier (95% in 154 bytes, weights included)!&lt;br/&gt;&lt;br/&gt;from numpy import*&lt;br/&gt;d=gradient&lt;br/&gt;p=argmin([*b&amp;quot;+0GZe1hI-YUmra./_J&amp;amp;UyWxx=xq3f+2_e|#p&amp;amp;fw&amp;amp;0 &amp;amp;SsG-R.b%]Ho@9P&amp;quot;]**c_[11:21]@&lt;br/&gt;fft.irfftn(X*d(d(X))).T[:,:3].flat[:57])&lt;br/&gt;&lt;br/&gt;Found with Astra + PySR. How it works:&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2137235087473123328/img/QWzeT8RtsBIaczOh.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2137349276208660539</guid>
+      <pubDate>Mon, 28 Dec 2026 00:45:52 +0000</pubDate>
+    </item>
     <item>
       <title>日本辞书出版社将“ギュラれる”选为2026年度词汇，折射被AI取代的焦虑 三省堂出版社将“</title>
       <link>https://x.com/bboczeng/status/2137336187715297387</link>
@@ -934,14 +944,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/liquidtrading/status/2136100210946556139"&gt;@liquidtrading&lt;/a&gt;&lt;/p&gt;&lt;p&gt;哪些 FinX 影响者负责该投资组合？&lt;/p&gt;&lt;p&gt;Which FinX influencers are responsible for this portfolio ?&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaTz0jvWwAAkth7.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/bboczeng/status/2136637903677845711</guid>
       <pubDate>Sat, 26 Dec 2026 01:39:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>https://x.com/i/spaces/1dKMBBqEWMMZJR</title>
-      <link>https://x.com/bboczeng/status/2136629740853457065</link>
-      <description>&lt;p&gt;https://x.com/i/spaces/1dKMBBqEWMMZJR&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;https://x.com/i/spaces/1dKMBBqEWMMZJR&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2136629740853457065</guid>
-      <pubDate>Sat, 26 Dec 2026 01:06:41 +0000</pubDate>
     </item>
   </channel>
 </rss>

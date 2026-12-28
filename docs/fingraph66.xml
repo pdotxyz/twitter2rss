@@ -6,7 +6,27 @@
     <description>Posts from x.com/fingraph66</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 27 Dec 2026 23:37:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:35:00 +0000</lastBuildDate>
+    <item>
+      <title>Media post</title>
+      <link>https://x.com/fingraph66/status/2137346541954171278</link>
+      <description>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaivO56aEAA5fT1.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaivO56aEAA5fT1.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fingraph66/status/2137346541954171278</guid>
+      <pubDate>Mon, 28 Dec 2026 00:35:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>自2019年第四季度以来，英国固定投资累计增长约15%，明显好于接近停滞的法国和仍低于</title>
+      <link>https://x.com/fingraph66/status/2137337985985335777</link>
+      <description>&lt;p&gt;自2019年第四季度以来，英国固定投资累计增长约15%，明显好于接近停滞的法国和仍低于疫情前水平的德国，知识产权、设备和住宅投资共同为此提供支撑。英国在欧洲AI研发、数据中心和相关资本投入方面处于前列，为投资增长提供了新动力；但高能源价格和频繁财政调整造成的政策不确定性，持续压制企业扩大长期投资的意愿。&lt;br/&gt;来源：牛津经济研究院&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/Haiyf0ZbQAA9gSB.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;自2019年第四季度以来，英国固定投资累计增长约15%，明显好于接近停滞的法国和仍低于疫情前水平的德国，知识产权、设备和住宅投资共同为此提供支撑。英国在欧洲AI研发、数据中心和相关资本投入方面处于前列，为投资增长提供了新动力；但高能源价格和频繁财政调整造成的政策不确定性，持续压制企业扩大长期投资的意愿。&lt;br/&gt;来源：牛津经济研究院&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/Haiyf0ZbQAA9gSB.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fingraph66/status/2137337985985335777</guid>
+      <pubDate>Mon, 28 Dec 2026 00:01:00 +0000</pubDate>
+    </item>
     <item>
       <title>每天仅1元，解锁高质量图文资讯与深度研报大礼包。 加入知识星球《财经图集》1年会员</title>
       <link>https://x.com/fingraph66/status/2137331946116018508</link>
@@ -988,26 +1008,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaZUH1UbcAAtBDm.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fingraph66/status/2136614468352401507</guid>
       <pubDate>Sat, 26 Dec 2026 00:06:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Media post</title>
-      <link>https://x.com/fingraph66/status/2136605156556906509</link>
-      <description>&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaZRNX7bUAAcAyy.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaZRNX7bUAAcAyy.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fingraph66/status/2136605156556906509</guid>
-      <pubDate>Fri, 25 Dec 2026 23:29:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Media post</title>
-      <link>https://x.com/fingraph66/status/2136604904940802471</link>
-      <description>&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaZRLa0bIAAx6VN.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaZRLa0bIAAx6VN.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fingraph66/status/2136604904940802471</guid>
-      <pubDate>Fri, 25 Dec 2026 23:28:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

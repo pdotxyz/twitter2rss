@@ -6,7 +6,17 @@
     <description>Posts from x.com/dotey</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 27 Dec 2026 21:36:10 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:38:42 +0000</lastBuildDate>
+    <item>
+      <title>Codex 已经重置了，不过没说明天是否重置，期待继续重置</title>
+      <link>https://x.com/dotey/status/2137347475476185477</link>
+      <description>&lt;p&gt;Codex 已经重置了，不过没说明天是否重置，期待继续重置&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/thsottiaux/status/2137338978378641753"&gt;@thsottiaux&lt;/a&gt;&lt;/p&gt;&lt;p&gt;今天下午 4 点（太平洋标准时间），有件事被按下。全世界需要 10 到 15 分钟才能注意到。&lt;/p&gt;&lt;p&gt;At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;Codex 已经重置了，不过没说明天是否重置，期待继续重置&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/thsottiaux/status/2137338978378641753"&gt;@thsottiaux&lt;/a&gt;&lt;/p&gt;&lt;p&gt;今天下午 4 点（太平洋标准时间），有件事被按下。全世界需要 10 到 15 分钟才能注意到。&lt;/p&gt;&lt;p&gt;At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/dotey/status/2137347475476185477</guid>
+      <pubDate>Mon, 28 Dec 2026 00:38:42 +0000</pubDate>
+    </item>
     <item>
       <title>RT @_mohansolo: Honest question for folks working at large F500 companies. 您为软件购买的企业人</title>
       <link>https://x.com/_mohansolo/status/2137301538158874675</link>
@@ -1008,14 +1018,6 @@
       <content:encoded>&lt;p&gt;https://x.com/i/article/2134329408408403968&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/blackanger/status/2134330384112554252</guid>
       <pubDate>Sat, 19 Dec 2026 16:49:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>RT @bcardarella: 麻省理工学院的许可证适用于除 @anthropics 之外的所有人 https://github.com/the-sho</title>
-      <link>https://x.com/bcardarella/status/2134326255168237734</link>
-      <description>&lt;p&gt;麻省理工学院的许可证适用于除 @anthropics 之外的所有人 &lt;br/&gt;&lt;br/&gt;https://github.com/the-shop/mitnc&lt;/p&gt;&lt;p&gt;MIT license for everybody but @anthropics &lt;br/&gt;&lt;br/&gt;https://github.com/the-shop/mitnc&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;麻省理工学院的许可证适用于除 @anthropics 之外的所有人 &lt;br/&gt;&lt;br/&gt;https://github.com/the-shop/mitnc&lt;/p&gt;&lt;p&gt;MIT license for everybody but @anthropics &lt;br/&gt;&lt;br/&gt;https://github.com/the-shop/mitnc&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bcardarella/status/2134326255168237734</guid>
-      <pubDate>Sat, 19 Dec 2026 16:33:27 +0000</pubDate>
     </item>
   </channel>
 </rss>
