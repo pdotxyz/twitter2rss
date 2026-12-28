@@ -6,7 +6,19 @@
     <description>Posts from x.com/InvestingVisual</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 28 Dec 2026 08:44:07 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:21:09 +0000</lastBuildDate>
+    <item>
+      <title>Media post</title>
+      <link>https://x.com/InvestingVisual/status/2137478951853563978</link>
+      <description>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HanZdOLXsAAe4xd.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/InvestingVisual/status/2137469632919584913"&gt;@InvestingVisual&lt;/a&gt;&lt;/p&gt;&lt;p&gt;你是否已经厌倦了胜利？&lt;/p&gt;&lt;p&gt;Are you already tired of winning?&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2137469610819530752/img/8jIwW6MvyhCInGd9.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HanZdOLXsAAe4xd.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/InvestingVisual/status/2137469632919584913"&gt;@InvestingVisual&lt;/a&gt;&lt;/p&gt;&lt;p&gt;你是否已经厌倦了胜利？&lt;/p&gt;&lt;p&gt;Are you already tired of winning?&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2137469610819530752/img/8jIwW6MvyhCInGd9.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/InvestingVisual/status/2137478951853563978</guid>
+      <pubDate>Mon, 28 Dec 2026 09:21:09 +0000</pubDate>
+    </item>
     <item>
       <title>你是否已经厌倦了胜利？</title>
       <link>https://x.com/InvestingVisual/status/2137469632919584913</link>
@@ -1084,16 +1096,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2130669996455985153/img/Foi1HZxnvS_g89HV.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/InvestingVisual/status/2131020349529821449</guid>
       <pubDate>Thu, 10 Dec 2026 13:36:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>$AVGO Q3 strong double beat: • Revenue $35.4B vs Est. $34.9B • EPS $3.91 vs Est.</title>
-      <link>https://x.com/InvestingVisual/status/2130776345080717623</link>
-      <description>&lt;p&gt;$AVGO Q3 strong double beat:&lt;br/&gt;&lt;br/&gt;• Revenue $35.4B vs Est. $34.9B&lt;br/&gt;• EPS $3.91 vs Est. $3.81&lt;br/&gt;• AI Semiconductor $22.3B (+245% YoY)&lt;br/&gt;&lt;br/&gt;Q1 Guidance&lt;br/&gt;• Revenue $38.7B vs Est. $37.2B&lt;br/&gt;• AI Semiconductor $26.0B&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZIJyucXMAAi6SZ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;$AVGO Q3 strong double beat:&lt;br/&gt;&lt;br/&gt;• Revenue $35.4B vs Est. $34.9B&lt;br/&gt;• EPS $3.91 vs Est. $3.81&lt;br/&gt;• AI Semiconductor $22.3B (+245% YoY)&lt;br/&gt;&lt;br/&gt;Q1 Guidance&lt;br/&gt;• Revenue $38.7B vs Est. $37.2B&lt;br/&gt;• AI Semiconductor $26.0B&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZIJyucXMAAi6SZ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/InvestingVisual/status/2130776345080717623</guid>
-      <pubDate>Wed, 09 Dec 2026 21:27:23 +0000</pubDate>
     </item>
   </channel>
 </rss>

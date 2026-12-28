@@ -6,7 +6,15 @@
     <description>Posts from x.com/Polymarket</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 28 Dec 2026 08:52:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:41:00 +0000</lastBuildDate>
+    <item>
+      <title>突发新闻：欧洲生产的武器数量超过了冷战以来的任何时候，国防制造业的增长在一代人中</title>
+      <link>https://x.com/Polymarket/status/2137483947529396347</link>
+      <description>&lt;p&gt;突发新闻：欧洲生产的武器数量超过了冷战以来的任何时候，国防制造业的增长在一代人中首次超过了美国。 ——《华尔街日报》&lt;/p&gt;&lt;p&gt;BREAKING: Europe is producing more weapons than at any point since the Cold War, with defense manufacturing growth outpacing the U.S. for the first time in a generation. — WSJ&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;突发新闻：欧洲生产的武器数量超过了冷战以来的任何时候，国防制造业的增长在一代人中首次超过了美国。 ——《华尔街日报》&lt;/p&gt;&lt;p&gt;BREAKING: Europe is producing more weapons than at any point since the Cold War, with defense manufacturing growth outpacing the U.S. for the first time in a generation. — WSJ&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/Polymarket/status/2137483947529396347</guid>
+      <pubDate>Mon, 28 Dec 2026 09:41:00 +0000</pubDate>
+    </item>
     <item>
       <title>突发新闻：孟加拉国在暴力升级的情况下部署了军队和装甲车，前总理谢赫·哈西娜尽管面</title>
       <link>https://x.com/Polymarket/status/2137471616162611220</link>
@@ -826,14 +834,6 @@
       <content:encoded>&lt;p&gt;突发新闻：在美国军事压力不断升级的情况下，特立尼达和多巴哥从古巴撤回了外交官。&lt;/p&gt;&lt;p&gt;BREAKING: Trinidad and Tobago withdraws its diplomats from Cuba amid escalating U.S. military pressure.&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/Polymarket/status/2136680750166724947</guid>
       <pubDate>Sat, 26 Dec 2026 04:29:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>突发新闻：由于“特殊行动”，美国联邦航空局命令飞往迈阿密的国际航班使用替代航线。</title>
-      <link>https://x.com/Polymarket/status/2136671041724539158</link>
-      <description>&lt;p&gt;突发新闻：由于“特殊行动”，美国联邦航空局命令飞往迈阿密的国际航班使用替代航线。&lt;/p&gt;&lt;p&gt;BREAKING: FAA orders international flights heading to Miami to use alternate routes due to &amp;quot;special operations.”&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;突发新闻：由于“特殊行动”，美国联邦航空局命令飞往迈阿密的国际航班使用替代航线。&lt;/p&gt;&lt;p&gt;BREAKING: FAA orders international flights heading to Miami to use alternate routes due to &amp;quot;special operations.”&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/Polymarket/status/2136671041724539158</guid>
-      <pubDate>Sat, 26 Dec 2026 03:50:48 +0000</pubDate>
     </item>
   </channel>
 </rss>
