@@ -6,7 +6,17 @@
     <description>Posts from x.com/InvestingVisual</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 28 Dec 2026 09:21:09 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 17:19:00 +0000</lastBuildDate>
+    <item>
+      <title>$META 1年前与今天的对比</title>
+      <link>https://x.com/InvestingVisual/status/2137599206806507811</link>
+      <description>&lt;p&gt;$META 1年前与今天的对比&lt;/p&gt;&lt;p&gt;$META 1 year ago vs today&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/Haor29nWwAAurWC.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;$META 1年前与今天的对比&lt;/p&gt;&lt;p&gt;$META 1 year ago vs today&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/Haor29nWwAAurWC.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/InvestingVisual/status/2137599206806507811</guid>
+      <pubDate>Mon, 28 Dec 2026 17:19:00 +0000</pubDate>
+    </item>
     <item>
       <title>Media post</title>
       <link>https://x.com/InvestingVisual/status/2137478951853563978</link>
@@ -1086,16 +1096,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2131049289287614464/img/4Q_YwkocLg-Kk7RK.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/InvestingVisual/status/2131049508142518596</guid>
       <pubDate>Thu, 10 Dec 2026 15:32:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>这真是杰作😂</title>
-      <link>https://x.com/InvestingVisual/status/2131020349529821449</link>
-      <description>&lt;p&gt;这真是杰作😂&lt;/p&gt;&lt;p&gt;This is a masterpiece😂&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2130669996455985153/img/Foi1HZxnvS_g89HV.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;这真是杰作😂&lt;/p&gt;&lt;p&gt;This is a masterpiece😂&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2130669996455985153/img/Foi1HZxnvS_g89HV.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/InvestingVisual/status/2131020349529821449</guid>
-      <pubDate>Thu, 10 Dec 2026 13:36:58 +0000</pubDate>
     </item>
   </channel>
 </rss>
