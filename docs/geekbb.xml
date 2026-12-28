@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 28 Dec 2026 04:31:06 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 16:11:07 +0000</lastBuildDate>
+    <item>
+      <title>这么牛的吗</title>
+      <link>https://x.com/geekbb/status/2137582126283559091</link>
+      <description>&lt;p&gt;这么牛的吗&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/KyeGomezB/status/2137327586598695208"&gt;@KyeGomezB&lt;/a&gt;&lt;/p&gt;&lt;p&gt;什么是 OpenNeon？&lt;br/&gt;&lt;br/&gt;OpenNeon 是对当今广泛使用的广受好评的 Gemini 4 Neon 的开源重构。谷歌发布了一些架构细节，我将其用作构建此重建的基础。&lt;br/&gt;&lt;br/&gt;Gemini 4 Neon 是目前最受欢迎的编码法学硕士之一。与 Opus 和 GPT-6 Astra 相比，许多开发人员更喜欢它。它还具有成本效益和代币效率。&lt;br/&gt;&lt;br/&gt;我和另外三名研究人员组成的小团队将训练 OpenNeon，模型大小范围从 1B 到 7B 参数。我们计划将 Hugging Face 上的模型作为开放权重模型发布，让任何拥有 GPU 的人都可以使用它们。 &lt;br/&gt;&lt;br/&gt;权重、训练代码和强化学习环境数据集都将是开源且可访问的。 &lt;br/&gt;&lt;br/&gt;了解更多如下⬇️&lt;/p&gt;&lt;p&gt;What Is OpenNeon?&lt;br/&gt;&lt;br/&gt;OpenNeon is an open-source reconstruction of the highly acclaimed Gemini 4 Neon, which is widely used today. Google has released some architectural details that I used as a foundation for building this reconstruction.&lt;br/&gt;&lt;br/&gt;Gemini 4 Neon is currently one of the most popular coding LLMs. Many developers prefer it over Opus and GPT-6 Astra. It&amp;#x27;s also cost-effective and token-efficient.&lt;br/&gt;&lt;br/&gt;A small team of three other researchers and I will be training OpenNeon, with model sizes ranging from 1B to 7B parameters. We plan to release the models on Hugging Face as open-weight models, making them accessible to anyone with a GPU. &lt;br/&gt;&lt;br/&gt;The weights, training code, and RL environment datasets will all be open-source and accessible. &lt;br/&gt;&lt;br/&gt;Learn more below ⬇️&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2137325933619204096/img/rc7kM1pGr68D9idm.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;这么牛的吗&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/KyeGomezB/status/2137327586598695208"&gt;@KyeGomezB&lt;/a&gt;&lt;/p&gt;&lt;p&gt;什么是 OpenNeon？&lt;br/&gt;&lt;br/&gt;OpenNeon 是对当今广泛使用的广受好评的 Gemini 4 Neon 的开源重构。谷歌发布了一些架构细节，我将其用作构建此重建的基础。&lt;br/&gt;&lt;br/&gt;Gemini 4 Neon 是目前最受欢迎的编码法学硕士之一。与 Opus 和 GPT-6 Astra 相比，许多开发人员更喜欢它。它还具有成本效益和代币效率。&lt;br/&gt;&lt;br/&gt;我和另外三名研究人员组成的小团队将训练 OpenNeon，模型大小范围从 1B 到 7B 参数。我们计划将 Hugging Face 上的模型作为开放权重模型发布，让任何拥有 GPU 的人都可以使用它们。 &lt;br/&gt;&lt;br/&gt;权重、训练代码和强化学习环境数据集都将是开源且可访问的。 &lt;br/&gt;&lt;br/&gt;了解更多如下⬇️&lt;/p&gt;&lt;p&gt;What Is OpenNeon?&lt;br/&gt;&lt;br/&gt;OpenNeon is an open-source reconstruction of the highly acclaimed Gemini 4 Neon, which is widely used today. Google has released some architectural details that I used as a foundation for building this reconstruction.&lt;br/&gt;&lt;br/&gt;Gemini 4 Neon is currently one of the most popular coding LLMs. Many developers prefer it over Opus and GPT-6 Astra. It&amp;#x27;s also cost-effective and token-efficient.&lt;br/&gt;&lt;br/&gt;A small team of three other researchers and I will be training OpenNeon, with model sizes ranging from 1B to 7B parameters. We plan to release the models on Hugging Face as open-weight models, making them accessible to anyone with a GPU. &lt;br/&gt;&lt;br/&gt;The weights, training code, and RL environment datasets will all be open-source and accessible. &lt;br/&gt;&lt;br/&gt;Learn more below ⬇️&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2137325933619204096/img/rc7kM1pGr68D9idm.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2137582126283559091</guid>
+      <pubDate>Mon, 28 Dec 2026 16:11:07 +0000</pubDate>
+    </item>
     <item>
       <title>才看到国家智慧教育公共服务平台上线了 AI 学习，免费教你学 AI 从入门到实战全覆盖零</title>
       <link>https://x.com/geekbb/status/2137405960406900946</link>
@@ -1056,16 +1066,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/G1n030/status/2130902458977427960"&gt;@G1n030&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@geekbb https://github.com/iceginqxf-rgb/Hermes-grok-bot-theme&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2130938661256740929</guid>
       <pubDate>Thu, 10 Dec 2026 08:12:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>除了 Antigravity，Agent 备选我只用 Hermes 了，但对 Hermes 这外观一言难尽，虽然尊</title>
-      <link>https://x.com/geekbb/status/2130881678608605310</link>
-      <description>&lt;p&gt;除了 Antigravity，Agent 备选我只用 Hermes 了，但对 Hermes 这外观一言难尽，虽然尊重个人审美，我还是要吐槽一句，这太难看了！&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZJo4Jla4AAsBYU.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;除了 Antigravity，Agent 备选我只用 Hermes 了，但对 Hermes 这外观一言难尽，虽然尊重个人审美，我还是要吐槽一句，这太难看了！&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZJo4Jla4AAsBYU.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2130881678608605310</guid>
-      <pubDate>Thu, 10 Dec 2026 04:25:56 +0000</pubDate>
     </item>
   </channel>
 </rss>
