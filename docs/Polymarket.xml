@@ -6,7 +6,15 @@
     <description>Posts from x.com/Polymarket</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 28 Dec 2026 10:26:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 11:43:00 +0000</lastBuildDate>
+    <item>
+      <title>刚刚：在边境冲突不断升级的情况下，阿富汗塔利班政府拒绝巴基斯坦的要求，称其“不可</title>
+      <link>https://x.com/Polymarket/status/2137514649805324607</link>
+      <description>&lt;p&gt;刚刚：在边境冲突不断升级的情况下，阿富汗塔利班政府拒绝巴基斯坦的要求，称其“不可接受”。&lt;/p&gt;&lt;p&gt;JUST IN: Afghanistan&amp;#x27;s Taliban government rejects Pakistan&amp;#x27;s demands as &amp;quot;unacceptable&amp;quot; amid escalating border clashes.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;刚刚：在边境冲突不断升级的情况下，阿富汗塔利班政府拒绝巴基斯坦的要求，称其“不可接受”。&lt;/p&gt;&lt;p&gt;JUST IN: Afghanistan&amp;#x27;s Taliban government rejects Pakistan&amp;#x27;s demands as &amp;quot;unacceptable&amp;quot; amid escalating border clashes.&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/Polymarket/status/2137514649805324607</guid>
+      <pubDate>Mon, 28 Dec 2026 11:43:00 +0000</pubDate>
+    </item>
     <item>
       <title>突发事件：新加坡马来亚银行遭受重大网络攻击，黑客进行未经授权的转账。</title>
       <link>https://x.com/Polymarket/status/2137495271865225272</link>
@@ -826,14 +834,6 @@
       <content:encoded>&lt;p&gt;最新消息：据透露，在币安遭受价值 60 亿美元的加密货币盗窃案近一年前，朝鲜黑客侵入了币安 5 名员工的计算机。&lt;/p&gt;&lt;p&gt;JUST IN: It’s been revealed that North Korean hackers infiltrated computers of 5 Binance employees nearly a year before the exchange suffered a $6 billion crypto heist.&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/Polymarket/status/2136695501957243195</guid>
       <pubDate>Sat, 26 Dec 2026 05:28:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>22% chance Raúl Castro flees Cuba. https://polymarket.com/r/cLNxYnZ</title>
-      <link>https://x.com/Polymarket/status/2136681108595171745</link>
-      <description>&lt;p&gt;22% chance Raúl Castro flees Cuba.&lt;br/&gt;&lt;br/&gt;https://polymarket.com/r/cLNxYnZ&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;22% chance Raúl Castro flees Cuba.&lt;br/&gt;&lt;br/&gt;https://polymarket.com/r/cLNxYnZ&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/Polymarket/status/2136681108595171745</guid>
-      <pubDate>Sat, 26 Dec 2026 04:30:48 +0000</pubDate>
     </item>
   </channel>
 </rss>
