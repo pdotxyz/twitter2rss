@@ -6,7 +6,17 @@
     <description>Posts from x.com/InvestingVisual</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 27 Dec 2026 13:31:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 07:25:26 +0000</lastBuildDate>
+    <item>
+      <title>BREAKING: US launches precision strike against Cuba</title>
+      <link>https://x.com/InvestingVisual/status/2137449831689789829</link>
+      <description>&lt;p&gt;BREAKING: US launches precision strike against Cuba&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/Ham_SwMW8AErhvF.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;BREAKING: US launches precision strike against Cuba&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/Ham_SwMW8AErhvF.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/InvestingVisual/status/2137449831689789829</guid>
+      <pubDate>Mon, 28 Dec 2026 07:25:26 +0000</pubDate>
+    </item>
     <item>
       <title>2026 年 ETF 投资者与选股者</title>
       <link>https://x.com/InvestingVisual/status/2137179441130279168</link>
@@ -1082,16 +1092,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY8l0U5WwAAGf0F.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/InvestingVisual/status/2130756619281875095</guid>
       <pubDate>Wed, 09 Dec 2026 20:09:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>FED 点图以及对 2029 年的预测</title>
-      <link>https://x.com/InvestingVisual/status/2130755707938992537</link>
-      <description>&lt;p&gt;FED 点图以及对 2029 年的预测&lt;/p&gt;&lt;p&gt;The FED dot plot with the projections into 2029&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZH3BbHW0AAf11f.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;FED 点图以及对 2029 年的预测&lt;/p&gt;&lt;p&gt;The FED dot plot with the projections into 2029&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZH3BbHW0AAf11f.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/InvestingVisual/status/2130755707938992537</guid>
-      <pubDate>Wed, 09 Dec 2026 20:05:22 +0000</pubDate>
     </item>
   </channel>
 </rss>
