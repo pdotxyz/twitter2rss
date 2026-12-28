@@ -6,7 +6,15 @@
     <description>Posts from x.com/Polymarket</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 28 Dec 2026 05:47:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 06:28:00 +0000</lastBuildDate>
+    <item>
+      <title>突发：刚果民主共和国埃博拉疫情已超过 14,000 例，死亡率超过 50%。</title>
+      <link>https://x.com/Polymarket/status/2137435377392885872</link>
+      <description>&lt;p&gt;突发：刚果民主共和国埃博拉疫情已超过 14,000 例，死亡率超过 50%。&lt;/p&gt;&lt;p&gt;BREAKING: Ebola outbreak in DR Congo surpasses 14,000 cases with a fatality rate exceeding 50%.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;突发：刚果民主共和国埃博拉疫情已超过 14,000 例，死亡率超过 50%。&lt;/p&gt;&lt;p&gt;BREAKING: Ebola outbreak in DR Congo surpasses 14,000 cases with a fatality rate exceeding 50%.&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/Polymarket/status/2137435377392885872</guid>
+      <pubDate>Mon, 28 Dec 2026 06:28:00 +0000</pubDate>
+    </item>
     <item>
       <title>🚨 新综合市场：谢赫·哈西娜会在...之前返回孟加拉国吗？ https://polymarket.com/r/k</title>
       <link>https://x.com/Polymarket/status/2137425059169861735</link>
@@ -826,14 +834,6 @@
       <content:encoded>&lt;p&gt;突发新闻：据报道，美国海军军舰在距离古巴海岸仅 7.5 英里的地方被发现。&lt;/p&gt;&lt;p&gt;BREAKING: U.S. Navy warship reportedly spotted just 7.5 miles off Cuba&amp;#x27;s coast.&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/Polymarket/status/2136663420816818523</guid>
       <pubDate>Sat, 26 Dec 2026 03:20:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>上一篇：据报道，由于伊朗冲突扰乱了卡塔尔自己的出口，卡塔尔开始购买美国液化天然气</title>
-      <link>https://x.com/Polymarket/status/2136654676095381851</link>
-      <description>&lt;p&gt;上一篇：据报道，由于伊朗冲突扰乱了卡塔尔自己的出口，卡塔尔开始购买美国液化天然气转售给客户。&lt;/p&gt;&lt;p&gt;JUST IN: Qatar reportedly begins buying American LNG to resell to customers as the Iran conflict disrupts its own exports.&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;上一篇：据报道，由于伊朗冲突扰乱了卡塔尔自己的出口，卡塔尔开始购买美国液化天然气转售给客户。&lt;/p&gt;&lt;p&gt;JUST IN: Qatar reportedly begins buying American LNG to resell to customers as the Iran conflict disrupts its own exports.&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/Polymarket/status/2136654676095381851</guid>
-      <pubDate>Sat, 26 Dec 2026 02:45:46 +0000</pubDate>
     </item>
   </channel>
 </rss>
