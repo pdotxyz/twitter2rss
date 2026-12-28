@@ -6,7 +6,59 @@
     <description>Posts from x.com/bboczeng</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 28 Dec 2026 18:48:03 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 19:53:13 +0000</lastBuildDate>
+    <item>
+      <title>什么？为了弥补muse运营上的损失，Meta 3月份要继续裁员30-40%？ 人类的未来真的是越</title>
+      <link>https://x.com/bboczeng/status/2137638015875031062</link>
+      <description>&lt;p&gt;什么？为了弥补muse运营上的损失，Meta 3月份要继续裁员30-40%？&lt;br/&gt;&lt;br/&gt;人类的未来真的是越来越光明了&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HapqcpQawAAGdo4.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;什么？为了弥补muse运营上的损失，Meta 3月份要继续裁员30-40%？&lt;br/&gt;&lt;br/&gt;人类的未来真的是越来越光明了&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HapqcpQawAAGdo4.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2137638015875031062</guid>
+      <pubDate>Mon, 28 Dec 2026 19:53:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>日元跌至五个月低点，逼近干预触发位 日元兑美元汇率目前在162.5至162.9附近交投。在</title>
+      <link>https://x.com/bboczeng/status/2137636492776448295</link>
+      <description>&lt;p&gt;日元跌至五个月低点，逼近干预触发位&lt;br/&gt;&lt;br/&gt;日元兑美元汇率目前在162.5至162.9附近交投。在美元走强、假日交投清淡的背景下，日元已回吐此前的涨幅，而日本今年为提振日元已耗资约1700亿美元。&lt;br/&gt;&lt;br/&gt;为应对日元疲软推高进口成本所引发的通胀，日本央行已将政策利率上调至1.5%，为1995年以来的最高水平。官员们正密切关注汇市波动。&lt;br/&gt;&lt;br/&gt;以往的干预仅能带来暂时缓解，而一旦日元汇率跌破164关口，可能波及全球套利交易和金融市场。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;日元跌至五个月低点，逼近干预触发位&lt;br/&gt;&lt;br/&gt;日元兑美元汇率目前在162.5至162.9附近交投。在美元走强、假日交投清淡的背景下，日元已回吐此前的涨幅，而日本今年为提振日元已耗资约1700亿美元。&lt;br/&gt;&lt;br/&gt;为应对日元疲软推高进口成本所引发的通胀，日本央行已将政策利率上调至1.5%，为1995年以来的最高水平。官员们正密切关注汇市波动。&lt;br/&gt;&lt;br/&gt;以往的干预仅能带来暂时缓解，而一旦日元汇率跌破164关口，可能波及全球套利交易和金融市场。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2137636492776448295</guid>
+      <pubDate>Mon, 28 Dec 2026 19:47:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>一名安全研究员还原出了中国数十份护照签名证书背后的私钥，而联合国航空机构曾要求他</title>
+      <link>https://x.com/bboczeng/status/2137634853076316336</link>
+      <description>&lt;p&gt;一名安全研究员还原出了中国数十份护照签名证书背后的私钥，而联合国航空机构曾要求他不要公开。&lt;br/&gt;&lt;br/&gt;Hanno Böck发现，在中国用于签发护照的证书中，有20份所用的RSA密钥可以用一种简单的因数分解技巧破解，另有38份存在共用质因数的问题。&lt;br/&gt;&lt;br/&gt;无论是哪种缺陷，任何人都能借此还原出私钥。他于10月向国际民航组织（ICAO）和中国国家互联网应急中心（CNCERT）报告了这一问题。&lt;br/&gt;&lt;br/&gt;ICAO于12月18日吊销了这些证书，并请他考虑不对外披露。“我已经拒绝了这一请求。”他写道，随后公开了这些私钥。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;一名安全研究员还原出了中国数十份护照签名证书背后的私钥，而联合国航空机构曾要求他不要公开。&lt;br/&gt;&lt;br/&gt;Hanno Böck发现，在中国用于签发护照的证书中，有20份所用的RSA密钥可以用一种简单的因数分解技巧破解，另有38份存在共用质因数的问题。&lt;br/&gt;&lt;br/&gt;无论是哪种缺陷，任何人都能借此还原出私钥。他于10月向国际民航组织（ICAO）和中国国家互联网应急中心（CNCERT）报告了这一问题。&lt;br/&gt;&lt;br/&gt;ICAO于12月18日吊销了这些证书，并请他考虑不对外披露。“我已经拒绝了这一请求。”他写道，随后公开了这些私钥。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2137634853076316336</guid>
+      <pubDate>Mon, 28 Dec 2026 19:40:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>特朗普称，美军现在将开始在墨西哥开展地面行动以打击毒品贩运，因为该国“完全被贩毒</title>
+      <link>https://x.com/bboczeng/status/2137633594898301119</link>
+      <description>&lt;p&gt;特朗普称，美军现在将开始在墨西哥开展地面行动以打击毒品贩运，因为该国“完全被贩毒集团控制”。&lt;br/&gt;&lt;br/&gt;他说：“我们将开始在陆地上动手。”&lt;br/&gt;&lt;br/&gt;全面战争打响了？&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;特朗普称，美军现在将开始在墨西哥开展地面行动以打击毒品贩运，因为该国“完全被贩毒集团控制”。&lt;br/&gt;&lt;br/&gt;他说：“我们将开始在陆地上动手。”&lt;br/&gt;&lt;br/&gt;全面战争打响了？&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2137633594898301119</guid>
+      <pubDate>Mon, 28 Dec 2026 19:35:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>五角大楼将中国芯片制造商长鑫存储移出清单，美光股价下跌 根据2026年8月的一项法院裁</title>
+      <link>https://x.com/bboczeng/status/2137630498138833049</link>
+      <description>&lt;p&gt;五角大楼将中国芯片制造商长鑫存储移出清单，美光股价下跌&lt;br/&gt;&lt;br/&gt;根据2026年8月的一项法院裁决，美国国防部已将长鑫存储（CXMT）从其“1260H清单”中移除。长鑫存储是中国最大的DRAM（动态随机存取存储器）生产商，也是美光的竞争对手。&lt;br/&gt;&lt;br/&gt;消息公布后，美光股价在盘前交易中下跌4.5%至5%，SK海力士和闪迪（SanDisk）股价也出现类似跌幅，而当前AI需求正令存储芯片供应趋紧。&lt;br/&gt;&lt;br/&gt;此次移出清单降低了采购方的合规风险，但长鑫存储日后仍有可能被重新列入。目前，长鑫存储专注于个人电脑和智能手机芯片，美光则正转向高利润率的AI存储芯片。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;五角大楼将中国芯片制造商长鑫存储移出清单，美光股价下跌&lt;br/&gt;&lt;br/&gt;根据2026年8月的一项法院裁决，美国国防部已将长鑫存储（CXMT）从其“1260H清单”中移除。长鑫存储是中国最大的DRAM（动态随机存取存储器）生产商，也是美光的竞争对手。&lt;br/&gt;&lt;br/&gt;消息公布后，美光股价在盘前交易中下跌4.5%至5%，SK海力士和闪迪（SanDisk）股价也出现类似跌幅，而当前AI需求正令存储芯片供应趋紧。&lt;br/&gt;&lt;br/&gt;此次移出清单降低了采购方的合规风险，但长鑫存储日后仍有可能被重新列入。目前，长鑫存储专注于个人电脑和智能手机芯片，美光则正转向高利润率的AI存储芯片。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2137630498138833049</guid>
+      <pubDate>Mon, 28 Dec 2026 19:23:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>原来你也是公司的一部分 😡😡😡</title>
+      <link>https://x.com/bboczeng/status/2137630007786906094</link>
+      <description>&lt;p&gt;原来你也是公司的一部分&lt;br/&gt;&lt;br/&gt;😡😡😡&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/goshenggo/status/2137530154461311342"&gt;@goshenggo&lt;/a&gt;&lt;/p&gt;&lt;p&gt;虽然我们平时都经常开玩笑 今年毫无疑问是公司最难的一年   但我们从来不打算放弃 时刻都准备战斗 ，I can do this all day.&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaoIWICacAEs-Mf.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;原来你也是公司的一部分&lt;br/&gt;&lt;br/&gt;😡😡😡&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/goshenggo/status/2137530154461311342"&gt;@goshenggo&lt;/a&gt;&lt;/p&gt;&lt;p&gt;虽然我们平时都经常开玩笑 今年毫无疑问是公司最难的一年   但我们从来不打算放弃 时刻都准备战斗 ，I can do this all day.&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaoIWICacAEs-Mf.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2137630007786906094</guid>
+      <pubDate>Mon, 28 Dec 2026 19:21:23 +0000</pubDate>
+    </item>
     <item>
       <title>美国将长鑫存储（CXMT）移出涉华“1260H清单”</title>
       <link>https://x.com/bboczeng/status/2137621619942298095</link>
@@ -904,60 +956,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/lthlnkso/status/2136601311714197945"&gt;@lthlnkso&lt;/a&gt;&lt;/p&gt;&lt;p&gt;更多的中国人移居美国，反之亦然。&lt;/p&gt;&lt;p&gt;More Chinese move to the US than vice versa.&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/Haa7dfMbAAASlK4.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/bboczeng/status/2136700243504992756</guid>
       <pubDate>Sat, 26 Dec 2026 05:46:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>日本什么时候变成一个内敛，排外，只愿意管好自己，不愿意打扰别人的民族了？ 他们又</title>
-      <link>https://x.com/bboczeng/status/2136690460471292251</link>
-      <description>&lt;p&gt;日本什么时候变成一个内敛，排外，只愿意管好自己，不愿意打扰别人的民族了？&lt;br/&gt;&lt;br/&gt;他们又何时为了照顾老人，不愿意发展新科技了？&lt;br/&gt;&lt;br/&gt;当他们偷袭珍珠港、占领东南亚、殖民台湾和东北的时候&lt;br/&gt;&lt;br/&gt;当他们大肆研发索尼随身听和Nintendo蓝白机新品，号称可以买下整个美国的时候&lt;br/&gt;&lt;br/&gt;可不是这么说的&lt;br/&gt;&lt;br/&gt;成功的时候就说大日本帝国无敌&lt;br/&gt;&lt;br/&gt;失败了就说自己其实很“保守”&lt;br/&gt;&lt;br/&gt;是吧&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;日本什么时候变成一个内敛，排外，只愿意管好自己，不愿意打扰别人的民族了？&lt;br/&gt;&lt;br/&gt;他们又何时为了照顾老人，不愿意发展新科技了？&lt;br/&gt;&lt;br/&gt;当他们偷袭珍珠港、占领东南亚、殖民台湾和东北的时候&lt;br/&gt;&lt;br/&gt;当他们大肆研发索尼随身听和Nintendo蓝白机新品，号称可以买下整个美国的时候&lt;br/&gt;&lt;br/&gt;可不是这么说的&lt;br/&gt;&lt;br/&gt;成功的时候就说大日本帝国无敌&lt;br/&gt;&lt;br/&gt;失败了就说自己其实很“保守”&lt;br/&gt;&lt;br/&gt;是吧&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2136690460471292251</guid>
-      <pubDate>Sat, 26 Dec 2026 05:07:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>中国人这段时间是疯了？ “完全解决了KV Cache问题” 你怎么不说自己已经完全解决了AGI</title>
-      <link>https://x.com/bboczeng/status/2136690216337539099</link>
-      <description>&lt;p&gt;中国人这段时间是疯了？&lt;br/&gt;&lt;br/&gt;“完全解决了KV Cache问题”&lt;br/&gt;&lt;br/&gt;你怎么不说自己已经完全解决了AGI，超越Anthropic的Model 7呢？&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Zefan_Cai/status/2136583129792159988"&gt;@Zefan_Cai&lt;/a&gt;&lt;/p&gt;&lt;p&gt;最佳圣诞礼物：&lt;br/&gt;&lt;br/&gt;我们已经彻底解决了KV缓存问题。&lt;br/&gt;&lt;br/&gt;KV 内存缩小 10 倍（128K 时为 36 → 3.75 GiB），并且性能更好。&lt;br/&gt;&lt;br/&gt;我们将开源它。&lt;/p&gt;&lt;p&gt;Best Christmas gift:&lt;br/&gt;&lt;br/&gt;We&amp;#x27;ve completely solved the KV cache problem.&lt;br/&gt;&lt;br/&gt;10x smaller KV memory (36 → 3.75 GiB at 128K), and better performance.&lt;br/&gt;&lt;br/&gt;We will open-source it.&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;中国人这段时间是疯了？&lt;br/&gt;&lt;br/&gt;“完全解决了KV Cache问题”&lt;br/&gt;&lt;br/&gt;你怎么不说自己已经完全解决了AGI，超越Anthropic的Model 7呢？&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Zefan_Cai/status/2136583129792159988"&gt;@Zefan_Cai&lt;/a&gt;&lt;/p&gt;&lt;p&gt;最佳圣诞礼物：&lt;br/&gt;&lt;br/&gt;我们已经彻底解决了KV缓存问题。&lt;br/&gt;&lt;br/&gt;KV 内存缩小 10 倍（128K 时为 36 → 3.75 GiB），并且性能更好。&lt;br/&gt;&lt;br/&gt;我们将开源它。&lt;/p&gt;&lt;p&gt;Best Christmas gift:&lt;br/&gt;&lt;br/&gt;We&amp;#x27;ve completely solved the KV cache problem.&lt;br/&gt;&lt;br/&gt;10x smaller KV memory (36 → 3.75 GiB at 128K), and better performance.&lt;br/&gt;&lt;br/&gt;We will open-source it.&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2136690216337539099</guid>
-      <pubDate>Sat, 26 Dec 2026 05:07:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>圣诞夜，特朗普大统领这是要打古巴了？ 😅😅😅</title>
-      <link>https://x.com/bboczeng/status/2136686867563294939</link>
-      <description>&lt;p&gt;圣诞夜，特朗普大统领这是要打古巴了？&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/unusual_whales/status/2136677244558840074"&gt;@unusual_whales&lt;/a&gt;&lt;/p&gt;&lt;p&gt;突发新闻：据美国广播公司报道，一艘美国海军军舰正驶向古巴。&lt;/p&gt;&lt;p&gt;BREAKING:  A U.S. Navy warship is sailing toward Cuba, per ABC.&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;圣诞夜，特朗普大统领这是要打古巴了？&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/unusual_whales/status/2136677244558840074"&gt;@unusual_whales&lt;/a&gt;&lt;/p&gt;&lt;p&gt;突发新闻：据美国广播公司报道，一艘美国海军军舰正驶向古巴。&lt;/p&gt;&lt;p&gt;BREAKING:  A U.S. Navy warship is sailing toward Cuba, per ABC.&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2136686867563294939</guid>
-      <pubDate>Sat, 26 Dec 2026 04:53:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>日本什么时候变成一个内敛，排外，只愿意管好自己，不愿意打扰别人的民族了？ 他们又</title>
-      <link>https://x.com/bboczeng/status/2136685179133469135</link>
-      <description>&lt;p&gt;日本什么时候变成一个内敛，排外，只愿意管好自己，不愿意打扰别人的民族了？&lt;br/&gt;&lt;br/&gt;他们又何时为了照顾老人，不愿意发展新科技了？&lt;br/&gt;&lt;br/&gt;当他们偷袭珍珠港、占领东南亚、殖民台湾和东北的时候&lt;br/&gt;&lt;br/&gt;当他们研发索尼随身听和Nintendo蓝白机的时候，号称可以买下整个美国的时候&lt;br/&gt;&lt;br/&gt;可不是这么说的&lt;br/&gt;&lt;br/&gt;成功的时候就说大日本帝国无敌&lt;br/&gt;&lt;br/&gt;失败了就说自己其实很“保守”&lt;br/&gt;&lt;br/&gt;是吧&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;日本什么时候变成一个内敛，排外，只愿意管好自己，不愿意打扰别人的民族了？&lt;br/&gt;&lt;br/&gt;他们又何时为了照顾老人，不愿意发展新科技了？&lt;br/&gt;&lt;br/&gt;当他们偷袭珍珠港、占领东南亚、殖民台湾和东北的时候&lt;br/&gt;&lt;br/&gt;当他们研发索尼随身听和Nintendo蓝白机的时候，号称可以买下整个美国的时候&lt;br/&gt;&lt;br/&gt;可不是这么说的&lt;br/&gt;&lt;br/&gt;成功的时候就说大日本帝国无敌&lt;br/&gt;&lt;br/&gt;失败了就说自己其实很“保守”&lt;br/&gt;&lt;br/&gt;是吧&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2136685179133469135</guid>
-      <pubDate>Sat, 26 Dec 2026 04:46:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>其实我是建议在日本的高收入、高学历、高端华人赶紧回中国的 真的，如果不是因为水平</title>
-      <link>https://x.com/bboczeng/status/2136684232969990209</link>
-      <description>&lt;p&gt;其实我是建议在日本的高收入、高学历、高端华人赶紧回中国的&lt;br/&gt;&lt;br/&gt;真的，如果不是因为水平太差，找不到工作&lt;br/&gt;&lt;br/&gt;你到底是为什么要移民日本？&lt;br/&gt;&lt;br/&gt;但凡能去英语国家留学的，有谁会选择日本？&lt;br/&gt;&lt;br/&gt;谢谢&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;其实我是建议在日本的高收入、高学历、高端华人赶紧回中国的&lt;br/&gt;&lt;br/&gt;真的，如果不是因为水平太差，找不到工作&lt;br/&gt;&lt;br/&gt;你到底是为什么要移民日本？&lt;br/&gt;&lt;br/&gt;但凡能去英语国家留学的，有谁会选择日本？&lt;br/&gt;&lt;br/&gt;谢谢&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2136684232969990209</guid>
-      <pubDate>Sat, 26 Dec 2026 04:43:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>日本的国际形象从今天开始，一泻千里了。。。 诶，无解</title>
-      <link>https://x.com/bboczeng/status/2136673887543054449</link>
-      <description>&lt;p&gt;日本的国际形象从今天开始，一泻千里了。。。&lt;br/&gt;&lt;br/&gt;诶，无解&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/realWokeism/status/2136548395666030613"&gt;@realWokeism&lt;/a&gt;&lt;/p&gt;&lt;p&gt;有史以来最糟糕的国家&lt;/p&gt;&lt;p&gt;most cucked country to ever exist&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;日本的国际形象从今天开始，一泻千里了。。。&lt;br/&gt;&lt;br/&gt;诶，无解&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/realWokeism/status/2136548395666030613"&gt;@realWokeism&lt;/a&gt;&lt;/p&gt;&lt;p&gt;有史以来最糟糕的国家&lt;/p&gt;&lt;p&gt;most cucked country to ever exist&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2136673887543054449</guid>
-      <pubDate>Sat, 26 Dec 2026 04:02:06 +0000</pubDate>
     </item>
   </channel>
 </rss>

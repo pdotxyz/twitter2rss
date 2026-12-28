@@ -6,7 +6,17 @@
     <description>Posts from x.com/nejm</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 28 Dec 2026 17:00:26 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 20:00:15 +0000</lastBuildDate>
+    <item>
+      <title>Images in Clinical Medicine: Metoclopramide-Induced Parkinsonism https://nej.md/</title>
+      <link>https://x.com/NEJM/status/2137639789352370489</link>
+      <description>&lt;p&gt;Images in Clinical Medicine: Metoclopramide-Induced Parkinsonism https://nej.md/4a68mPX &lt;br/&gt;&lt;br/&gt;#Neurology&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HapsDieXkAEagS0.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Images in Clinical Medicine: Metoclopramide-Induced Parkinsonism https://nej.md/4a68mPX &lt;br/&gt;&lt;br/&gt;#Neurology&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HapsDieXkAEagS0.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/NEJM/status/2137639789352370489</guid>
+      <pubDate>Mon, 28 Dec 2026 20:00:15 +0000</pubDate>
+    </item>
     <item>
       <title>2026 年值得注意的文章：RASolute 302 试验 在既往接受过治疗的转移性胰腺导管腺癌患</title>
       <link>https://x.com/NEJM/status/2137594535291031813</link>
@@ -1004,16 +1014,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZccMCCXMAAz6F0.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/NEJM/status/2132203944818418142</guid>
       <pubDate>Sun, 13 Dec 2026 20:00:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>在一项针对 ER 阳性早期乳腺癌患者的 3 期试验中，新型口服选择性 ER 降解剂 giredest</title>
-      <link>https://x.com/NEJM/status/2132158673526915449</link>
-      <description>&lt;p&gt;在一项针对 ER 阳性早期乳腺癌患者的 3 期试验中，新型口服选择性 ER 降解剂 giredestrant 的 3 年无侵袭性疾病生存率为 92.4%，而标准内分泌治疗的 3 年无侵袭性疾病生存率为 89.6%。完整的lidERA乳腺癌试验结果和研究摘要：https://nej.md/3Xm69wJ&lt;/p&gt;&lt;p&gt;In a phase 3 trial involving patients with ER-positive early breast cancer, 3-year invasive disease–free survival was 92.4% with giredestrant, a new oral selective ER degrader, and 89.6% with standard endocrine therapy. Full lidERA Breast Cancer trial results and Research Summary: https://nej.md/3Xm69wJ&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZbzA52XYAAMj0Q.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;在一项针对 ER 阳性早期乳腺癌患者的 3 期试验中，新型口服选择性 ER 降解剂 giredestrant 的 3 年无侵袭性疾病生存率为 92.4%，而标准内分泌治疗的 3 年无侵袭性疾病生存率为 89.6%。完整的lidERA乳腺癌试验结果和研究摘要：https://nej.md/3Xm69wJ&lt;/p&gt;&lt;p&gt;In a phase 3 trial involving patients with ER-positive early breast cancer, 3-year invasive disease–free survival was 92.4% with giredestrant, a new oral selective ER degrader, and 89.6% with standard endocrine therapy. Full lidERA Breast Cancer trial results and Research Summary: https://nej.md/3Xm69wJ&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZbzA52XYAAMj0Q.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/NEJM/status/2132158673526915449</guid>
-      <pubDate>Sun, 13 Dec 2026 17:00:16 +0000</pubDate>
     </item>
   </channel>
 </rss>
