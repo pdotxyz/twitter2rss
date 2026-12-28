@@ -6,7 +6,15 @@
     <description>Posts from x.com/lidangzzz</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 27 Dec 2026 18:45:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 23:10:13 +0000</lastBuildDate>
+    <item>
+      <title>pireel这东西太适合电视台、区县级融媒体平台剪口播了，学习门槛比剪映还低90%，牵条</title>
+      <link>https://x.com/lidangzzz/status/2137325205420970399</link>
+      <description>&lt;p&gt;pireel这东西太适合电视台、区县级融媒体平台剪口播了，学习门槛比剪映还低90%，牵条狗来30秒给你剪100条新闻短视频出来。&lt;br/&gt;&lt;br/&gt;pireel如果提供个MCP给claude code和codex，写个超长的goal，接上官方的抖音快手youtube小红书微信号，完全是个0人新媒体视频制作平台，连条会喘气的狗都不用养了。&lt;br/&gt;&lt;br/&gt;pireel应该让我当他们的孵化和商业化的advisor，或者至少应该给我这条付10万以上的广告费，北方各省市电视台、电台、广播、报纸、省级市级区县级融媒体平台太需要这东西了，因为他们里面的人是真的纯种大傻逼，剪映都学不会的这种，给他们看个全无人化demo能当场尿裤。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;pireel这东西太适合电视台、区县级融媒体平台剪口播了，学习门槛比剪映还低90%，牵条狗来30秒给你剪100条新闻短视频出来。&lt;br/&gt;&lt;br/&gt;pireel如果提供个MCP给claude code和codex，写个超长的goal，接上官方的抖音快手youtube小红书微信号，完全是个0人新媒体视频制作平台，连条会喘气的狗都不用养了。&lt;br/&gt;&lt;br/&gt;pireel应该让我当他们的孵化和商业化的advisor，或者至少应该给我这条付10万以上的广告费，北方各省市电视台、电台、广播、报纸、省级市级区县级融媒体平台太需要这东西了，因为他们里面的人是真的纯种大傻逼，剪映都学不会的这种，给他们看个全无人化demo能当场尿裤。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2137325205420970399</guid>
+      <pubDate>Sun, 27 Dec 2026 23:10:13 +0000</pubDate>
+    </item>
     <item>
       <title>呼吁各个民办三本和大专重点关注在读文科女生的心理健康状况，真心的</title>
       <link>https://x.com/lidangzzz/status/2137258462568501279</link>
@@ -928,16 +936,6 @@
       <content:encoded>&lt;p&gt;在评论区介绍一下自己最新的open source project吧，把repo贴在评论区，介绍一下自己在做什么，大家互相点个star&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/lidangzzz/status/2135020965956403258</guid>
       <pubDate>Mon, 21 Dec 2026 14:33:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>这就是你们学数学的和我们学机械的最大的不同。 我们学机械的知道，运行G code控制数</title>
-      <link>https://x.com/lidangzzz/status/2135010499733426467</link>
-      <description>&lt;p&gt;这就是你们学数学的和我们学机械的最大的不同。&lt;br/&gt;&lt;br/&gt;我们学机械的知道，运行G code控制数控机床走刀整个整个任务，可以简单走几步，也可以完整走几千步，取决于我此时此刻的判断。&lt;br/&gt;&lt;br/&gt;同理一个VLM Agent可以控制机械臂运行一步，也可以控制机械臂按照类似g code规则运行5000步，同时设置一个急停的条件。&lt;br/&gt;&lt;br/&gt;医疗机器人、过程控制、自动化流程也都可以遵循这个原则。&lt;br/&gt;&lt;br/&gt;人类在50年前就学会了和自动化的设备共同学习，共同进步，研究出人类可以接受，机器可以稳定运行的无数种决策和执行方式——人思考决策几天，让机器快速反复重复执行几千步，同时用传感器设置各种条件。&lt;br/&gt;&lt;br/&gt;而不是像人控制双手一样简单粗暴。&lt;br/&gt;&lt;br/&gt;只有明白了这个最最最最基础的原理，你才能明白VLM Agent到底该应用在哪些场景，这些设备和工具到底应该执行哪些调用策略。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/immortal_00994/status/2134881039126581720"&gt;@immortal_00994&lt;/a&gt;&lt;/p&gt;&lt;p&gt;具身智能有一个符号智能极少遇到的问题是，&lt;br/&gt;&lt;br/&gt;做出一个正确响应的窗口期可能只有1s、0.1s......这种时候是不能调用语言智能进行思考的，必须要有下意识的动作。&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;这就是你们学数学的和我们学机械的最大的不同。&lt;br/&gt;&lt;br/&gt;我们学机械的知道，运行G code控制数控机床走刀整个整个任务，可以简单走几步，也可以完整走几千步，取决于我此时此刻的判断。&lt;br/&gt;&lt;br/&gt;同理一个VLM Agent可以控制机械臂运行一步，也可以控制机械臂按照类似g code规则运行5000步，同时设置一个急停的条件。&lt;br/&gt;&lt;br/&gt;医疗机器人、过程控制、自动化流程也都可以遵循这个原则。&lt;br/&gt;&lt;br/&gt;人类在50年前就学会了和自动化的设备共同学习，共同进步，研究出人类可以接受，机器可以稳定运行的无数种决策和执行方式——人思考决策几天，让机器快速反复重复执行几千步，同时用传感器设置各种条件。&lt;br/&gt;&lt;br/&gt;而不是像人控制双手一样简单粗暴。&lt;br/&gt;&lt;br/&gt;只有明白了这个最最最最基础的原理，你才能明白VLM Agent到底该应用在哪些场景，这些设备和工具到底应该执行哪些调用策略。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/immortal_00994/status/2134881039126581720"&gt;@immortal_00994&lt;/a&gt;&lt;/p&gt;&lt;p&gt;具身智能有一个符号智能极少遇到的问题是，&lt;br/&gt;&lt;br/&gt;做出一个正确响应的窗口期可能只有1s、0.1s......这种时候是不能调用语言智能进行思考的，必须要有下意识的动作。&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2135010499733426467</guid>
-      <pubDate>Mon, 21 Dec 2026 13:52:24 +0000</pubDate>
     </item>
   </channel>
 </rss>
