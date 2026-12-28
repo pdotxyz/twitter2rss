@@ -6,7 +6,15 @@
     <description>Posts from x.com/lidangzzz</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 28 Dec 2026 14:51:33 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 15:43:29 +0000</lastBuildDate>
+    <item>
+      <title>其实病猪肉没那么多问题，日常食用吃一点也不会立即致病，我觉得很多国内网友有点应激</title>
+      <link>https://x.com/lidangzzz/status/2137575170567290886</link>
+      <description>&lt;p&gt;其实病猪肉没那么多问题，日常食用吃一点也不会立即致病，我觉得很多国内网友有点应激了。&lt;br/&gt;&lt;br/&gt;这一下子带崩了好几个产业，尤其是香肠腊肠红肠酱肉行业，年底和春节前正是最挣钱的季度，现在一下子彻底破产卖不出去了。&lt;br/&gt;&lt;br/&gt;实话实说，国内病猪肉这件事上没必要上纲上线和过度紧张，我个人觉得真没什么大事。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;其实病猪肉没那么多问题，日常食用吃一点也不会立即致病，我觉得很多国内网友有点应激了。&lt;br/&gt;&lt;br/&gt;这一下子带崩了好几个产业，尤其是香肠腊肠红肠酱肉行业，年底和春节前正是最挣钱的季度，现在一下子彻底破产卖不出去了。&lt;br/&gt;&lt;br/&gt;实话实说，国内病猪肉这件事上没必要上纲上线和过度紧张，我个人觉得真没什么大事。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2137575170567290886</guid>
+      <pubDate>Mon, 28 Dec 2026 15:43:29 +0000</pubDate>
+    </item>
     <item>
       <title>还有个抄我文案的大傻逼，乐死我了</title>
       <link>https://x.com/lidangzzz/status/2137562102772469823</link>
@@ -922,14 +930,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/zzzhffd/status/2135375445499478127"&gt;@zzzhffd&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@lidangzzz @chengzhuo_long 全仿人形设计的初衷，应该就是为了无缝插入人类的活动场景吧。&lt;br/&gt;然后在这个基础上，尽量去寻找最优方案。&lt;br/&gt;至于跑不通，或者仅仅作为完全体的过渡期。&lt;br/&gt;无非是又一个小灵通罢了。&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/lidangzzz/status/2135436671411773785</guid>
       <pubDate>Tue, 22 Dec 2026 18:05:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>如何用VLM Agent+4~10个机械臂捏着插针+一堆摄像头+几台全自动示波器，完成一整套PCB</title>
-      <link>https://x.com/lidangzzz/status/2135415476771827914</link>
-      <description>&lt;p&gt;如何用VLM Agent+4~10个机械臂捏着插针+一堆摄像头+几台全自动示波器，完成一整套PCB和整套控制电路的测试平台。&lt;br/&gt;&lt;br/&gt;成本控制在10万左右，几乎是让VLM Agent完全自动化做planning和五六个层级的复杂电路和系统测试。&lt;br/&gt;&lt;br/&gt;我认为这是本轮GPT-6 VLM Agent有机会最先落地的场景。&lt;br/&gt;&lt;br/&gt;可以参考本视频里我是如何拷打这个桂林理工小朋友来打磨孵化这个idea的。&lt;br/&gt;&lt;br/&gt;https://www.youtube.com/live/a4ZPdeAIAlA&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;如何用VLM Agent+4~10个机械臂捏着插针+一堆摄像头+几台全自动示波器，完成一整套PCB和整套控制电路的测试平台。&lt;br/&gt;&lt;br/&gt;成本控制在10万左右，几乎是让VLM Agent完全自动化做planning和五六个层级的复杂电路和系统测试。&lt;br/&gt;&lt;br/&gt;我认为这是本轮GPT-6 VLM Agent有机会最先落地的场景。&lt;br/&gt;&lt;br/&gt;可以参考本视频里我是如何拷打这个桂林理工小朋友来打磨孵化这个idea的。&lt;br/&gt;&lt;br/&gt;https://www.youtube.com/live/a4ZPdeAIAlA&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2135415476771827914</guid>
-      <pubDate>Tue, 22 Dec 2026 16:41:38 +0000</pubDate>
     </item>
   </channel>
 </rss>
