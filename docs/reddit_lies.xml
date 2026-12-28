@@ -6,7 +6,17 @@
     <description>Posts from x.com/reddit_lies</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 28 Dec 2026 09:04:39 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 10:04:15 +0000</lastBuildDate>
+    <item>
+      <title>这些人投票。</title>
+      <link>https://x.com/reddit_lies/status/2137489797585289607</link>
+      <description>&lt;p&gt;这些人投票。&lt;/p&gt;&lt;p&gt;These people vote.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HanjpKVWEAAjyVe.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;这些人投票。&lt;/p&gt;&lt;p&gt;These people vote.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HanjpKVWEAAjyVe.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/reddit_lies/status/2137489797585289607</guid>
+      <pubDate>Mon, 28 Dec 2026 10:04:15 +0000</pubDate>
+    </item>
     <item>
       <title>&gt; 创建虚假个人资料来试图钓鱼她的男朋友 &gt; 重复这样做几个月 &gt; 开始在不和谐的假男性</title>
       <link>https://x.com/reddit_lies/status/2137474801811784126</link>
@@ -1002,16 +1012,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/smartereveryday/status/2136124008911475103"&gt;@smartereveryday&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我刚刚看到五辆 @UPS 卡车在同一个加油站加油。祝所有 UPS 司机圣诞快乐。今天相当于超级碗，我们非常感谢您。没有赞助什么的。我只是觉得你们的司机很酷。&lt;/p&gt;&lt;p&gt;I just saw five @UPS  trucks gassing up at the same gas station. Merry Christmas to all UPS drivers. Today is your equivalent of the Super Bowl, and we greatly appreciate you. Not sponsored or anything. I just think your drivers are cool.&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaUJdi1XYAAMa1J.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/reddit_lies/status/2136278948086772185</guid>
       <pubDate>Fri, 25 Dec 2026 01:52:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>切勿删除此应用程序</title>
-      <link>https://x.com/reddit_lies/status/2136278661678715255</link>
-      <description>&lt;p&gt;切勿删除此应用程序&lt;/p&gt;&lt;p&gt;Never deleting this app&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/growing_daniel/status/2136174569287307346"&gt;@growing_daniel&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HBit8A8XcAAUYmD.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;切勿删除此应用程序&lt;/p&gt;&lt;p&gt;Never deleting this app&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/growing_daniel/status/2136174569287307346"&gt;@growing_daniel&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HBit8A8XcAAUYmD.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/reddit_lies/status/2136278661678715255</guid>
-      <pubDate>Fri, 25 Dec 2026 01:51:37 +0000</pubDate>
     </item>
   </channel>
 </rss>
