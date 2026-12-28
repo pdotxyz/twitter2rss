@@ -6,7 +6,25 @@
     <description>Posts from x.com/lidangzzz</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 27 Dec 2026 23:10:13 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 01:33:42 +0000</lastBuildDate>
+    <item>
+      <title>逆天😅</title>
+      <link>https://x.com/lidangzzz/status/2137361313798218007</link>
+      <description>&lt;p&gt;逆天😅&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaluvIXXEAApfuo.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;逆天😅&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaluvIXXEAApfuo.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2137361313798218007</guid>
+      <pubDate>Mon, 28 Dec 2026 01:33:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>C++、Rust、Go、zig、odin最傻逼的一点，是随时随地给你占用大量CPU给你编译一大坨bin</title>
+      <link>https://x.com/lidangzzz/status/2137353879788376386</link>
+      <description>&lt;p&gt;C++、Rust、Go、zig、odin最傻逼的一点，是随时随地给你占用大量CPU给你编译一大坨binary、artifacts出来，20个agent本地工作，20个rust同步编译，对CPU、内存和硬盘是个灾难，&lt;br/&gt;&lt;br/&gt;python、nodejs、bun、ruby最傻逼的一点，就是运行时巨大的内存占用和极慢的速度，对于20个agent本地运行，20个nodejs跑， 你本机内存就他妈别干别的事儿了。&lt;br/&gt;&lt;br/&gt;https://github.com/RSI-Labs/TinyJIT&lt;br/&gt;&lt;br/&gt;我之所以发明了TinyJIT，就是为了他妈揭竿而起，把package做最大的cache和JIT output复用，极大程度减少对内存的占用。&lt;br/&gt;&lt;br/&gt;同时还他妈2mn冷启动，还他妈有极其强大的JIT，不用16核高强度编译直接启动interpreter，还他妈内存占用堪比C++和Rust，极致小内存占用，还他妈给你裸指针去自由malloc和free去用，&lt;br/&gt;&lt;br/&gt;你伟大的党哥宣布，党哥设计的TinyJIT，就是他妈世界上最他妈伟大的interpreter，最伟大的语言，最伟大的给agent的工具，&lt;br/&gt;&lt;br/&gt;TinyJIT发明出来的场景，就是解决一个最核心最本质的问题——20~100个agent同时本地并行运行background task尤其是搜网页、搜新闻、跑爬虫、做数据清理的时候，到底如何最大效率复用内存cached JIT package，到底如何极致压缩内存使用。&lt;br/&gt;&lt;br/&gt;FTLC解决的是C++极致400倍编译的问题，TinyJIT解决的是比LuaJIT更极致压缩内存的高效interpreter方式。&lt;br/&gt;&lt;br/&gt;这两个工具必将统治世界。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;C++、Rust、Go、zig、odin最傻逼的一点，是随时随地给你占用大量CPU给你编译一大坨binary、artifacts出来，20个agent本地工作，20个rust同步编译，对CPU、内存和硬盘是个灾难，&lt;br/&gt;&lt;br/&gt;python、nodejs、bun、ruby最傻逼的一点，就是运行时巨大的内存占用和极慢的速度，对于20个agent本地运行，20个nodejs跑， 你本机内存就他妈别干别的事儿了。&lt;br/&gt;&lt;br/&gt;https://github.com/RSI-Labs/TinyJIT&lt;br/&gt;&lt;br/&gt;我之所以发明了TinyJIT，就是为了他妈揭竿而起，把package做最大的cache和JIT output复用，极大程度减少对内存的占用。&lt;br/&gt;&lt;br/&gt;同时还他妈2mn冷启动，还他妈有极其强大的JIT，不用16核高强度编译直接启动interpreter，还他妈内存占用堪比C++和Rust，极致小内存占用，还他妈给你裸指针去自由malloc和free去用，&lt;br/&gt;&lt;br/&gt;你伟大的党哥宣布，党哥设计的TinyJIT，就是他妈世界上最他妈伟大的interpreter，最伟大的语言，最伟大的给agent的工具，&lt;br/&gt;&lt;br/&gt;TinyJIT发明出来的场景，就是解决一个最核心最本质的问题——20~100个agent同时本地并行运行background task尤其是搜网页、搜新闻、跑爬虫、做数据清理的时候，到底如何最大效率复用内存cached JIT package，到底如何极致压缩内存使用。&lt;br/&gt;&lt;br/&gt;FTLC解决的是C++极致400倍编译的问题，TinyJIT解决的是比LuaJIT更极致压缩内存的高效interpreter方式。&lt;br/&gt;&lt;br/&gt;这两个工具必将统治世界。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2137353879788376386</guid>
+      <pubDate>Mon, 28 Dec 2026 01:04:09 +0000</pubDate>
+    </item>
     <item>
       <title>pireel这东西太适合电视台、区县级融媒体平台剪口播了，学习门槛比剪映还低90%，牵条</title>
       <link>https://x.com/lidangzzz/status/2137325205420970399</link>
@@ -920,22 +938,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaE0JiqXEAAS2Mi.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/lidangzzz/status/2135045878922850344</guid>
       <pubDate>Mon, 21 Dec 2026 16:12:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>(以上仅限本科留子)</title>
-      <link>https://x.com/lidangzzz/status/2135031909067469008</link>
-      <description>&lt;p&gt;(以上仅限本科留子)&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;(以上仅限本科留子)&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2135031909067469008</guid>
-      <pubDate>Mon, 21 Dec 2026 15:17:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>在评论区介绍一下自己最新的open source project吧，把repo贴在评论区，介绍一下自己</title>
-      <link>https://x.com/lidangzzz/status/2135020965956403258</link>
-      <description>&lt;p&gt;在评论区介绍一下自己最新的open source project吧，把repo贴在评论区，介绍一下自己在做什么，大家互相点个star&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;在评论区介绍一下自己最新的open source project吧，把repo贴在评论区，介绍一下自己在做什么，大家互相点个star&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2135020965956403258</guid>
-      <pubDate>Mon, 21 Dec 2026 14:33:59 +0000</pubDate>
     </item>
   </channel>
 </rss>
