@@ -6,7 +6,21 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 27 Dec 2026 13:41:35 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 02:06:33 +0000</lastBuildDate>
+    <item>
+      <title>家里的网络使用环境，强烈建议安装一个 AdGuard Home，拦截了各大厂 App / 客户端的日</title>
+      <link>https://x.com/geekbb/status/2137369583661322604</link>
+      <description>&lt;p&gt;家里的网络使用环境，强烈建议安装一个 AdGuard Home，拦截了各大厂 App / 客户端的日志上报、统计埋点、监控和 P2P 探测域名高达 34%……&lt;br/&gt;&lt;br/&gt;同网络下有台 Windows 虚拟机，长期开着阿里云盘下载东西，拦截阿里系服务就占了 83%。反正 OpenWrt 也是 2G 内存的虚拟机，一共上了 142.7 万条拦截规则，咱们就一直对轰呗。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/Hal0yR3boAE2Gsb.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/Hal1EHzaoAApOT1.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/Hal2B83bMAA5fZf.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;家里的网络使用环境，强烈建议安装一个 AdGuard Home，拦截了各大厂 App / 客户端的日志上报、统计埋点、监控和 P2P 探测域名高达 34%……&lt;br/&gt;&lt;br/&gt;同网络下有台 Windows 虚拟机，长期开着阿里云盘下载东西，拦截阿里系服务就占了 83%。反正 OpenWrt 也是 2G 内存的虚拟机，一共上了 142.7 万条拦截规则，咱们就一直对轰呗。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/Hal0yR3boAE2Gsb.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/Hal1EHzaoAApOT1.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/Hal2B83bMAA5fZf.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2137369583661322604</guid>
+      <pubDate>Mon, 28 Dec 2026 02:06:33 +0000</pubDate>
+    </item>
     <item>
       <title>这真的能摸到苹果 M1 的性能吗</title>
       <link>https://x.com/geekbb/status/2137182105549635939</link>
@@ -1046,16 +1060,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZJASgKaoAA3rT8.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2130836405618368644</guid>
       <pubDate>Thu, 10 Dec 2026 01:26:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>Google 推出的一项为期 30 天限时试点 + 7 个指定应用白名单 允许个人版 Google AI Ul</title>
-      <link>https://x.com/geekbb/status/2130798728936386577</link>
-      <description>&lt;p&gt;Google 推出的一项为期 30 天限时试点 + 7 个指定应用白名单&lt;br/&gt;&lt;br/&gt;允许个人版 Google AI Ultra 订阅用户在指定的第三方编程 Agent 中直接使用 Gemini 4 等模型，并且不影响原有配额。&lt;br/&gt;&lt;br/&gt;你敢在列表之外的工具或自己搭的本地代理里用，直接威胁永久封禁该功能，甚至连坐封掉你的 Antigravity&lt;br/&gt;&lt;br/&gt;必须是 Google AI Ultra 个人订阅者或家庭组付费管理员，不支持 Google AI Ultra 家庭组共享成员、Google AI Pro / Plus、Google Workspace / 教育版 / 企业版账号。&lt;br/&gt;&lt;br/&gt;连接方式每 7 天需重新授权一次……恶心吐了，别的厂商在卷如何让订阅无缝融入开发者的任意 Terminal、IDE 和自动化流水线，谷歌在 2026 年底交出的答卷，是用最繁琐的鉴权、最窄的白名单、最霸道的数据条款和最强的封号威慑，证明自己依然没想明白：开发者买的是算力和智能，不是来给大厂的围墙花园当测试员的。&lt;br/&gt;&lt;br/&gt;https://aistudio.google.com/docs/google-ai-plan-in-other-apps&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZIcGkSakAAAPkj.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Google 推出的一项为期 30 天限时试点 + 7 个指定应用白名单&lt;br/&gt;&lt;br/&gt;允许个人版 Google AI Ultra 订阅用户在指定的第三方编程 Agent 中直接使用 Gemini 4 等模型，并且不影响原有配额。&lt;br/&gt;&lt;br/&gt;你敢在列表之外的工具或自己搭的本地代理里用，直接威胁永久封禁该功能，甚至连坐封掉你的 Antigravity&lt;br/&gt;&lt;br/&gt;必须是 Google AI Ultra 个人订阅者或家庭组付费管理员，不支持 Google AI Ultra 家庭组共享成员、Google AI Pro / Plus、Google Workspace / 教育版 / 企业版账号。&lt;br/&gt;&lt;br/&gt;连接方式每 7 天需重新授权一次……恶心吐了，别的厂商在卷如何让订阅无缝融入开发者的任意 Terminal、IDE 和自动化流水线，谷歌在 2026 年底交出的答卷，是用最繁琐的鉴权、最窄的白名单、最霸道的数据条款和最强的封号威慑，证明自己依然没想明白：开发者买的是算力和智能，不是来给大厂的围墙花园当测试员的。&lt;br/&gt;&lt;br/&gt;https://aistudio.google.com/docs/google-ai-plan-in-other-apps&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZIcGkSakAAAPkj.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2130798728936386577</guid>
-      <pubDate>Wed, 09 Dec 2026 22:56:19 +0000</pubDate>
     </item>
   </channel>
 </rss>
