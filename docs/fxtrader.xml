@@ -6,7 +6,31 @@
     <description>Posts from x.com/fxtrader</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 28 Dec 2026 02:19:08 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 04:47:02 +0000</lastBuildDate>
+    <item>
+      <title>来自支付、银行、企业等多方信源表示，近期国内部分企业OA（办公自动化）、ERP（企业</title>
+      <link>https://x.com/fxtrader/status/2137409970597671313</link>
+      <description>&lt;p&gt;来自支付、银行、企业等多方信源表示，近期国内部分企业OA（办公自动化）、ERP（企业资源计划）等系统被入侵，黑客伪造支付指令，利用银企直联等渠道窃取企业账户资金，造成损失。&lt;br/&gt;&lt;br/&gt;随着相关系统被入侵，财务软件公司金蝶与某股份行的银企直联接口被攻破，企业损失金额合计已超过千万元。&lt;br/&gt;（财经）&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/Hama1GnakAAdlKK.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/fxtrader/status/2136883446203183518"&gt;@fxtrader&lt;/a&gt;&lt;/p&gt;&lt;p&gt;近日，多位支付行业人士向财新反映，50多家第三方支付机构的银企直连业务端口的结算账户遭到黑客借助AI工具发起的入侵，个别企业账户资金被盗划数百万元，最近的一波攻击发生在12月24日夜间。这是自2026年9月末以来，黑客借助AI密集攻击全球金融系统潮的首个中国大陆案例。&lt;br/&gt;&lt;br/&gt;据支付行业人士透露，银企业务的网银接口多数使用了金蝶、用友等ERP系统；攻击者通过系统漏洞进入企业侧ERP、OA系统后，修改系统代码，并向银行下发划款指令。支付链条中还涉及了部分第三方支付机构。两位支付行业人士向财新证实：“有一家企业出现资损，该企业的银企直连接口正是由上海某家第三方支付机构的代理商即第四方机构提供的服务”；其中一位人士透露，被盗划的金额达到“大几百万元”。（财新）&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;来自支付、银行、企业等多方信源表示，近期国内部分企业OA（办公自动化）、ERP（企业资源计划）等系统被入侵，黑客伪造支付指令，利用银企直联等渠道窃取企业账户资金，造成损失。&lt;br/&gt;&lt;br/&gt;随着相关系统被入侵，财务软件公司金蝶与某股份行的银企直联接口被攻破，企业损失金额合计已超过千万元。&lt;br/&gt;（财经）&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/Hama1GnakAAdlKK.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/fxtrader/status/2136883446203183518"&gt;@fxtrader&lt;/a&gt;&lt;/p&gt;&lt;p&gt;近日，多位支付行业人士向财新反映，50多家第三方支付机构的银企直连业务端口的结算账户遭到黑客借助AI工具发起的入侵，个别企业账户资金被盗划数百万元，最近的一波攻击发生在12月24日夜间。这是自2026年9月末以来，黑客借助AI密集攻击全球金融系统潮的首个中国大陆案例。&lt;br/&gt;&lt;br/&gt;据支付行业人士透露，银企业务的网银接口多数使用了金蝶、用友等ERP系统；攻击者通过系统漏洞进入企业侧ERP、OA系统后，修改系统代码，并向银行下发划款指令。支付链条中还涉及了部分第三方支付机构。两位支付行业人士向财新证实：“有一家企业出现资损，该企业的银企直连接口正是由上海某家第三方支付机构的代理商即第四方机构提供的服务”；其中一位人士透露，被盗划的金额达到“大几百万元”。（财新）&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fxtrader/status/2137409970597671313</guid>
+      <pubDate>Mon, 28 Dec 2026 04:47:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>一个用了五个月的Claude Ultra账号在12月16日被封，这名中国作者随后逆向了Claude Des</title>
+      <link>https://x.com/fxtrader/status/2137408969660624961</link>
+      <description>&lt;p&gt;一个用了五个月的Claude Ultra账号在12月16日被封，这名中国作者随后逆向了Claude Desktop，翻出一个叫Umber Finch的加密模块。这件事在X上传开后，Anthropic员工回应说，这是为了抓账号农场和转卖Claude访问权限的人做的测试，已经关掉。&lt;br/&gt;&lt;br/&gt;Umber Finch是Claude Desktop里一个加密模块的内部名字。把它拆开的是GitHub上的开源项目LiteLoaderCC。项目作者表示，自己当时正在调试代码，输入框突然被锁，申诉后没有解封，然后第二天又注册了一个Pro账号，只活了三天。作者气不过，随后做了这个插件框架，开始逆向，在Claude Desktop中发现了一个加密文件。&lt;br/&gt;&lt;br/&gt;用户登录Claude Desktop后，客户端向Anthropic服务器请求设备检查授权。服务器根据账号情况及远程开关，决定是否触发检查，并提供解密所需的授权信息。客户端解密并运行本地检查模块、打包检查结果，并提交给Anthropic服务器。&lt;br/&gt;&lt;br/&gt;研究者还发现，这项测试会检查Clash、Sing-box等代理工具特征、识别VMware等虚拟机和调试环境，甚至甚至检查键盘和鼠标活动（5秒内键盘/鼠标操作次数）。&lt;br/&gt;&lt;br/&gt;Claude Code工程师 @addyosmani 对此回应，这是针对部分Claude Desktop账户进行的测试，旨在识别违反政策的用户行为，并未读取聊天记录，目前已经关闭了这项测试。Addy进一步表示，自己并未参与相关改动，但在得知情况后推动关闭，并要求公司未来提高标准&lt;br/&gt;&lt;br/&gt;评论区继续炸锅， 认为这种做法不合适，并将此与FBI监听类比。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HamaHMFboAAnthb.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/addyosmani/status/2137276318526148657"&gt;@addyosmani&lt;/a&gt;&lt;/p&gt;&lt;p&gt;这是对一些 Claude Desktop 帐户的测试，旨在帮助我们捕获帐户农场和转售 Claude 访问权限的人员，这违反了我们的政策。 &lt;br/&gt;&lt;br/&gt;它没有读取您的聊天记录，我们已关闭测试。如果我们决定将其作为滥用预防的一部分，我们将分享更多有关其工作原理的信息。&lt;/p&gt;&lt;p&gt;This was a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude, which is against our policy. &lt;br/&gt;&lt;br/&gt;It didn’t read your chats and we’ve turned off the test. We’ll share more about how it works if we decide to make this part of our abuse prevention.&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;一个用了五个月的Claude Ultra账号在12月16日被封，这名中国作者随后逆向了Claude Desktop，翻出一个叫Umber Finch的加密模块。这件事在X上传开后，Anthropic员工回应说，这是为了抓账号农场和转卖Claude访问权限的人做的测试，已经关掉。&lt;br/&gt;&lt;br/&gt;Umber Finch是Claude Desktop里一个加密模块的内部名字。把它拆开的是GitHub上的开源项目LiteLoaderCC。项目作者表示，自己当时正在调试代码，输入框突然被锁，申诉后没有解封，然后第二天又注册了一个Pro账号，只活了三天。作者气不过，随后做了这个插件框架，开始逆向，在Claude Desktop中发现了一个加密文件。&lt;br/&gt;&lt;br/&gt;用户登录Claude Desktop后，客户端向Anthropic服务器请求设备检查授权。服务器根据账号情况及远程开关，决定是否触发检查，并提供解密所需的授权信息。客户端解密并运行本地检查模块、打包检查结果，并提交给Anthropic服务器。&lt;br/&gt;&lt;br/&gt;研究者还发现，这项测试会检查Clash、Sing-box等代理工具特征、识别VMware等虚拟机和调试环境，甚至甚至检查键盘和鼠标活动（5秒内键盘/鼠标操作次数）。&lt;br/&gt;&lt;br/&gt;Claude Code工程师 @addyosmani 对此回应，这是针对部分Claude Desktop账户进行的测试，旨在识别违反政策的用户行为，并未读取聊天记录，目前已经关闭了这项测试。Addy进一步表示，自己并未参与相关改动，但在得知情况后推动关闭，并要求公司未来提高标准&lt;br/&gt;&lt;br/&gt;评论区继续炸锅， 认为这种做法不合适，并将此与FBI监听类比。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HamaHMFboAAnthb.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/addyosmani/status/2137276318526148657"&gt;@addyosmani&lt;/a&gt;&lt;/p&gt;&lt;p&gt;这是对一些 Claude Desktop 帐户的测试，旨在帮助我们捕获帐户农场和转售 Claude 访问权限的人员，这违反了我们的政策。 &lt;br/&gt;&lt;br/&gt;它没有读取您的聊天记录，我们已关闭测试。如果我们决定将其作为滥用预防的一部分，我们将分享更多有关其工作原理的信息。&lt;/p&gt;&lt;p&gt;This was a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude, which is against our policy. &lt;br/&gt;&lt;br/&gt;It didn’t read your chats and we’ve turned off the test. We’ll share more about how it works if we decide to make this part of our abuse prevention.&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fxtrader/status/2137408969660624961</guid>
+      <pubDate>Mon, 28 Dec 2026 04:43:04 +0000</pubDate>
+    </item>
     <item>
       <title>《中华人民共和国人工智能法（草案）》12月28日提请十四届全国人大常委会第二十六次会</title>
       <link>https://x.com/fxtrader/status/2137372750939599049</link>
@@ -1032,28 +1056,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZyV44eagAAj4fQ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fxtrader/status/2133747734897459277</guid>
       <pubDate>Fri, 18 Dec 2026 02:14:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>美国参众两院均以压倒性票数，推翻特朗普对《爱泼斯坦文件透明法案2》的否决，法案即</title>
-      <link>https://x.com/fxtrader/status/2133739616054497528</link>
-      <description>&lt;p&gt;美国参众两院均以压倒性票数，推翻特朗普对《爱泼斯坦文件透明法案2》的否决，法案即可绕过总统反对，直接成为法律。对此结果，特朗普回应，“司法部必须推进除爱泼斯坦文件之外的其他事务。我没有什么可隐瞒的。”&lt;br/&gt;&lt;br/&gt;在众议院投票表决中，超过200名共和党议员支持推翻总统否决，无异于对特朗普的一记强力反击，因为在特朗普第二个总统任期的大部分时间里，他对共和党议员一直拥有影响力。&lt;br/&gt;&lt;br/&gt;从这个角度看，爱泼斯坦文件表决提供了一个值得关注的政治信号，即使在共和党仍掌握国会多数席位的最后阶段，特朗普也未能让党内议员在这一问题上统一立场。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZyO1p9bsAAmb_0.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/fxtrader/status/2133603250003976257"&gt;@fxtrader&lt;/a&gt;&lt;/p&gt;&lt;p&gt;#后续 众议院以415票赞成，5票反对的压倒性结果，投票推翻特朗普对《爱泼斯坦档案透明度法案2》的否决。&lt;br/&gt;&lt;br/&gt;该法案旨在允许爱泼斯坦案受害者、各州总检察长及国会议员通过诉讼要求司法部公开剩余档案。&lt;br/&gt;&lt;br/&gt;参议院仍需以三分之二多数票推翻总统否决，法案方可生效。&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2133602917601181696/img/nbqPsTktTJeErI3j.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;美国参众两院均以压倒性票数，推翻特朗普对《爱泼斯坦文件透明法案2》的否决，法案即可绕过总统反对，直接成为法律。对此结果，特朗普回应，“司法部必须推进除爱泼斯坦文件之外的其他事务。我没有什么可隐瞒的。”&lt;br/&gt;&lt;br/&gt;在众议院投票表决中，超过200名共和党议员支持推翻总统否决，无异于对特朗普的一记强力反击，因为在特朗普第二个总统任期的大部分时间里，他对共和党议员一直拥有影响力。&lt;br/&gt;&lt;br/&gt;从这个角度看，爱泼斯坦文件表决提供了一个值得关注的政治信号，即使在共和党仍掌握国会多数席位的最后阶段，特朗普也未能让党内议员在这一问题上统一立场。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZyO1p9bsAAmb_0.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/fxtrader/status/2133603250003976257"&gt;@fxtrader&lt;/a&gt;&lt;/p&gt;&lt;p&gt;#后续 众议院以415票赞成，5票反对的压倒性结果，投票推翻特朗普对《爱泼斯坦档案透明度法案2》的否决。&lt;br/&gt;&lt;br/&gt;该法案旨在允许爱泼斯坦案受害者、各州总检察长及国会议员通过诉讼要求司法部公开剩余档案。&lt;br/&gt;&lt;br/&gt;参议院仍需以三分之二多数票推翻总统否决，法案方可生效。&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2133602917601181696/img/nbqPsTktTJeErI3j.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fxtrader/status/2133739616054497528</guid>
-      <pubDate>Fri, 18 Dec 2026 01:42:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>美光2027财年第一季度营收同比增长366%至636.1亿美元，调整后每股收益达39.93美元，双</title>
-      <link>https://x.com/fxtrader/status/2133722082408272351</link>
-      <description>&lt;p&gt;美光2027财年第一季度营收同比增长366%至636.1亿美元，调整后每股收益达39.93美元，双双创历史新高，调整后毛利率达87%，三项数据均超越市场预期。&lt;br/&gt;&lt;br/&gt;美光预计第二财季营收将达到680亿美元，高于华尔街平均预期，但按指引中值计算，营收环比增速将由第一财季的约17%放缓至约7%，同时部分分析师此前给出的营收预期已超过700亿美元。&lt;br/&gt;&lt;br/&gt;美光的业绩超预期幅度正在持续收窄。以公司实际营收相对于此前自身业绩指引中值的表现来看，两季度前，美光实际营收曾高出指引中值约24%，而最新季度这一幅度已经缩小至约3%。&lt;br/&gt;&lt;br/&gt;背后可能与长期合同增加有关。长期合同能够帮助公司提前锁定订单、稳定收入和盈利预期，但与此同时，也意味着公司难以像过去那样，在市场价格快速上涨时充分受益。这种变化可能正在削弱市场对其业绩的兴奋程度。&lt;br/&gt;&lt;br/&gt;美光CEO Sanjay Mehrotra在财报电话会议中表示，公司正在持续关注出口管制相关许可、数据中心监管及融资问题，以及消费市场疲软等因素，这些因素已经影响公司的需求展望。&lt;br/&gt;&lt;br/&gt;#行情 $MU  美光周四收涨7.24%，财报公布后，盘后一度跌9%。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZyAEgjbQAAWVy-.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;美光2027财年第一季度营收同比增长366%至636.1亿美元，调整后每股收益达39.93美元，双双创历史新高，调整后毛利率达87%，三项数据均超越市场预期。&lt;br/&gt;&lt;br/&gt;美光预计第二财季营收将达到680亿美元，高于华尔街平均预期，但按指引中值计算，营收环比增速将由第一财季的约17%放缓至约7%，同时部分分析师此前给出的营收预期已超过700亿美元。&lt;br/&gt;&lt;br/&gt;美光的业绩超预期幅度正在持续收窄。以公司实际营收相对于此前自身业绩指引中值的表现来看，两季度前，美光实际营收曾高出指引中值约24%，而最新季度这一幅度已经缩小至约3%。&lt;br/&gt;&lt;br/&gt;背后可能与长期合同增加有关。长期合同能够帮助公司提前锁定订单、稳定收入和盈利预期，但与此同时，也意味着公司难以像过去那样，在市场价格快速上涨时充分受益。这种变化可能正在削弱市场对其业绩的兴奋程度。&lt;br/&gt;&lt;br/&gt;美光CEO Sanjay Mehrotra在财报电话会议中表示，公司正在持续关注出口管制相关许可、数据中心监管及融资问题，以及消费市场疲软等因素，这些因素已经影响公司的需求展望。&lt;br/&gt;&lt;br/&gt;#行情 $MU  美光周四收涨7.24%，财报公布后，盘后一度跌9%。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZyAEgjbQAAWVy-.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fxtrader/status/2133722082408272351</guid>
-      <pubDate>Fri, 18 Dec 2026 00:32:41 +0000</pubDate>
     </item>
   </channel>
 </rss>
