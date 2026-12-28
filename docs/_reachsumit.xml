@@ -6,7 +6,17 @@
     <description>Posts from x.com/_reachsumit</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 25 Dec 2026 06:26:56 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 03:07:54 +0000</lastBuildDate>
+    <item>
+      <title>2026 年信息检索：回顾这一年 https://recsys.substack.com/p/information-retrieval-</title>
+      <link>https://x.com/_reachsumit/status/2137385020763652580</link>
+      <description>&lt;p&gt;2026 年信息检索：回顾这一年 https://recsys.substack.com/p/information-retrieval-in-2026-the&lt;/p&gt;&lt;p&gt;Information Retrieval in 2026: The Year in Review https://recsys.substack.com/p/information-retrieval-in-2026-the&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HamETN_acAAVVjr.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;2026 年信息检索：回顾这一年 https://recsys.substack.com/p/information-retrieval-in-2026-the&lt;/p&gt;&lt;p&gt;Information Retrieval in 2026: The Year in Review https://recsys.substack.com/p/information-retrieval-in-2026-the&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HamETN_acAAVVjr.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2137385020763652580</guid>
+      <pubDate>Mon, 28 Dec 2026 03:07:54 +0000</pubDate>
+    </item>
     <item>
       <title>没有图数据库的 GraphRAG：标准搜索引擎上的双索引三元组检索 LG Uplus 引入了双索引 </title>
       <link>https://x.com/_reachsumit/status/2136347947722031470</link>
@@ -806,14 +816,6 @@
       <content:encoded>&lt;p&gt;Omni2Vec：从全模态语言模型到统一嵌入&lt;br/&gt;&lt;br/&gt;引入了一个完全开放的框架，将全模式法学硕士转变为一个嵌入模型，以便使用公共数据跨文本、图像、视频和音频进行检索。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.09747&lt;br/&gt;👨🏽‍💻 https://github.com/EIT-NLP/Omni2Vec&lt;/p&gt;&lt;p&gt;Omni2Vec: From Omni-Modal Language Models to Unified Embeddings&lt;br/&gt;&lt;br/&gt;Introduces a fully open framework that turns omni-modal LLMs into one embedding model for retrieval across text, images, video, and audio, using public data.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.09747&lt;br/&gt;👨🏽‍💻 https://github.com/EIT-NLP/Omni2Vec&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/_reachsumit/status/2130493523216724334</guid>
       <pubDate>Wed, 09 Dec 2026 02:43:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>用于双曲生成乘积检索的洛伦兹前缀蕴涵锥 美团使用双曲几何来构建用于生成产品搜索的</title>
-      <link>https://x.com/_reachsumit/status/2130492865868632506</link>
-      <description>&lt;p&gt;用于双曲生成乘积检索的洛伦兹前缀蕴涵锥&lt;br/&gt;&lt;br/&gt;美团使用双曲几何来构建用于生成产品搜索的语义项目 ID，并指导沿着树状层次结构进行解码。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.09884&lt;/p&gt;&lt;p&gt;Lorentz Prefix Entailment Cones for Hyperbolic Generative Product Retrieval&lt;br/&gt;&lt;br/&gt;Meituan uses hyperbolic geometry to build semantic item IDs for generative product search and to guide decoding along their tree hierarchy.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.09884&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;用于双曲生成乘积检索的洛伦兹前缀蕴涵锥&lt;br/&gt;&lt;br/&gt;美团使用双曲几何来构建用于生成产品搜索的语义项目 ID，并指导沿着树状层次结构进行解码。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.09884&lt;/p&gt;&lt;p&gt;Lorentz Prefix Entailment Cones for Hyperbolic Generative Product Retrieval&lt;br/&gt;&lt;br/&gt;Meituan uses hyperbolic geometry to build semantic item IDs for generative product search and to guide decoding along their tree hierarchy.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.09884&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2130492865868632506</guid>
-      <pubDate>Wed, 09 Dec 2026 02:40:56 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -6,7 +6,17 @@
     <description>Posts from x.com/dotey</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 28 Dec 2026 00:38:42 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 03:13:02 +0000</lastBuildDate>
+    <item>
+      <title>特朗普 12 月 27 日发长文说，他不会签署《2026 年出口管制现代化法案》，但也不否决</title>
+      <link>https://x.com/dotey/status/2137386314773266721</link>
+      <description>&lt;p&gt;特朗普 12 月 27 日发长文说，他不会签署《2026 年出口管制现代化法案》，但也不否决。按美国宪法，国会开会期间，总统 10 天内（星期天不算）既不签字也不否决，法案就自动成为法律，所以它 1 月 1 日照样生效，效力跟签了字一样。&lt;br/&gt;&lt;br/&gt;就算他否决，也很难拦住，因为参议院是一致同意通过的，众议院是 331 比 0。三天前他还跟 NBC 说会签，美联社说他没有解释为什么改主意。&lt;br/&gt;&lt;br/&gt;从帖子的写法推断，他是在提前划清责任：以后农民丢了订单、中美关系变差，账算在国会头上。&lt;br/&gt;&lt;br/&gt;他说“现有法律已经够用”，有一半道理。商务部本来就有权管芯片出口，但有权管，也就有权放。去年 12 月他宣布允许英伟达向中国卖 H200，到今年 5 月，商务部批准了约 88 万颗英伟达和 AMD 芯片。国会这次要做的，就是把“可以管”改成“必须管”。&lt;br/&gt;&lt;br/&gt;性能最强的一档芯片，媒体普遍认为包括英伟达 Blackwell，卖给位于中国的公司，商务部必须拒绝。H200 这一级可以批，但要提前 15 天把材料交给国会，卖到中国的数量也不能超过美国客户的一半。这些限制今年 1 月的规则里大多已经有了，区别是写进法律以后，政府就不能自己随时改了。&lt;br/&gt;&lt;br/&gt;对中国影响更大的是设备。中国芯片厂造较先进的芯片，主要靠浸没式光刻机，大多买自荷兰的 ASML。新法给了荷兰、日本等盟友 150 天，大约到 5 月底，如果不跟上美国的限制，美国就直接把管辖权伸到它们生产的设备上，最多再宽限 90 天。&lt;br/&gt;&lt;br/&gt;已经装好的机器也要管，维修、校准、软件升级、远程支持，以后都可能要先拿许可证。好比车已经买回家了，以后 4S 店给你修车，还得先问美国同不同意。不过短期内未必立刻见效，野村认为中国芯片厂已经提前囤了设备，2027 年和 2028 年大部分时间的扩产基本不受影响。&lt;br/&gt;&lt;br/&gt;AI 公司会碰到两件事。一是中国公司在海外大规模租用先进芯片，也要许可证，具体门槛由商务部定。二是蒸馏，也就是大量调用美国的 AI 模型，用它的回答来训练自己的模型，这么做的公司和训练出来的模型都会上一份公开名单。目前没有公布任何名字，但如果有中国开源模型上榜，海外企业还敢不敢用，会是个现实问题。&lt;br/&gt;&lt;br/&gt;接下来先看中国怎么反制。中国商务部说“必将坚决反制”，没有公布具体措施，路透社援引知情人士说，中国在考虑扩大稀土出口限制，甚至全面禁止。再看美国商务部怎么执行，法案没写明维修许可的审批标准，松紧由它掌握。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HamFd38XkAAax1j.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;特朗普 12 月 27 日发长文说，他不会签署《2026 年出口管制现代化法案》，但也不否决。按美国宪法，国会开会期间，总统 10 天内（星期天不算）既不签字也不否决，法案就自动成为法律，所以它 1 月 1 日照样生效，效力跟签了字一样。&lt;br/&gt;&lt;br/&gt;就算他否决，也很难拦住，因为参议院是一致同意通过的，众议院是 331 比 0。三天前他还跟 NBC 说会签，美联社说他没有解释为什么改主意。&lt;br/&gt;&lt;br/&gt;从帖子的写法推断，他是在提前划清责任：以后农民丢了订单、中美关系变差，账算在国会头上。&lt;br/&gt;&lt;br/&gt;他说“现有法律已经够用”，有一半道理。商务部本来就有权管芯片出口，但有权管，也就有权放。去年 12 月他宣布允许英伟达向中国卖 H200，到今年 5 月，商务部批准了约 88 万颗英伟达和 AMD 芯片。国会这次要做的，就是把“可以管”改成“必须管”。&lt;br/&gt;&lt;br/&gt;性能最强的一档芯片，媒体普遍认为包括英伟达 Blackwell，卖给位于中国的公司，商务部必须拒绝。H200 这一级可以批，但要提前 15 天把材料交给国会，卖到中国的数量也不能超过美国客户的一半。这些限制今年 1 月的规则里大多已经有了，区别是写进法律以后，政府就不能自己随时改了。&lt;br/&gt;&lt;br/&gt;对中国影响更大的是设备。中国芯片厂造较先进的芯片，主要靠浸没式光刻机，大多买自荷兰的 ASML。新法给了荷兰、日本等盟友 150 天，大约到 5 月底，如果不跟上美国的限制，美国就直接把管辖权伸到它们生产的设备上，最多再宽限 90 天。&lt;br/&gt;&lt;br/&gt;已经装好的机器也要管，维修、校准、软件升级、远程支持，以后都可能要先拿许可证。好比车已经买回家了，以后 4S 店给你修车，还得先问美国同不同意。不过短期内未必立刻见效，野村认为中国芯片厂已经提前囤了设备，2027 年和 2028 年大部分时间的扩产基本不受影响。&lt;br/&gt;&lt;br/&gt;AI 公司会碰到两件事。一是中国公司在海外大规模租用先进芯片，也要许可证，具体门槛由商务部定。二是蒸馏，也就是大量调用美国的 AI 模型，用它的回答来训练自己的模型，这么做的公司和训练出来的模型都会上一份公开名单。目前没有公布任何名字，但如果有中国开源模型上榜，海外企业还敢不敢用，会是个现实问题。&lt;br/&gt;&lt;br/&gt;接下来先看中国怎么反制。中国商务部说“必将坚决反制”，没有公布具体措施，路透社援引知情人士说，中国在考虑扩大稀土出口限制，甚至全面禁止。再看美国商务部怎么执行，法案没写明维修许可的审批标准，松紧由它掌握。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HamFd38XkAAax1j.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/dotey/status/2137386314773266721</guid>
+      <pubDate>Mon, 28 Dec 2026 03:13:02 +0000</pubDate>
+    </item>
     <item>
       <title>Codex 已经重置了，不过没说明天是否重置，期待继续重置</title>
       <link>https://x.com/dotey/status/2137347475476185477</link>
@@ -1010,14 +1020,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2134413116226064384/img/kHxUC86RjLUdmUm2.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/marksoares/status/2134413233960157263</guid>
       <pubDate>Sat, 19 Dec 2026 22:19:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>RT @blackanger: https://x.com/i/article/2134329408408403968</title>
-      <link>https://x.com/blackanger/status/2134330384112554252</link>
-      <description>&lt;p&gt;https://x.com/i/article/2134329408408403968&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;https://x.com/i/article/2134329408408403968&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/blackanger/status/2134330384112554252</guid>
-      <pubDate>Sat, 19 Dec 2026 16:49:52 +0000</pubDate>
     </item>
   </channel>
 </rss>
