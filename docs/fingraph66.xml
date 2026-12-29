@@ -6,7 +6,17 @@
     <description>Posts from x.com/fingraph66</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 29 Dec 2026 02:00:01 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 03:00:01 +0000</lastBuildDate>
+    <item>
+      <title>Media post</title>
+      <link>https://x.com/fingraph66/status/2137745427525218334</link>
+      <description>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaoO1G0akAAejXr.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaoO1G0akAAejXr.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fingraph66/status/2137745427525218334</guid>
+      <pubDate>Tue, 29 Dec 2026 03:00:01 +0000</pubDate>
+    </item>
     <item>
       <title>Media post</title>
       <link>https://x.com/fingraph66/status/2137730327372321203</link>
@@ -998,16 +1008,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HacCJIxb0AA87zf.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fingraph66/status/2136875689261359271</guid>
       <pubDate>Sat, 26 Dec 2026 17:24:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>北欧20至64岁男性就业率约82%，南欧接近79%，差距已缩至约3个百分点；女性就业率分别</title>
-      <link>https://x.com/fingraph66/status/2136869901700866320</link>
-      <description>&lt;p&gt;北欧20至64岁男性就业率约82%，南欧接近79%，差距已缩至约3个百分点；女性就业率分别约78%和66%，差距仍超过10个百分点。相比北欧，南欧的托育服务不足、家庭照护更多由女性承担，且针对家庭第二收入者的税收负担较重；扩大公共托育、个人化征税及灵活就业，是缩小差距的关键。&lt;br/&gt;来源：牛津经济研究院&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/Had8XOxaYAAvYuk.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;北欧20至64岁男性就业率约82%，南欧接近79%，差距已缩至约3个百分点；女性就业率分别约78%和66%，差距仍超过10个百分点。相比北欧，南欧的托育服务不足、家庭照护更多由女性承担，且针对家庭第二收入者的税收负担较重；扩大公共托育、个人化征税及灵活就业，是缩小差距的关键。&lt;br/&gt;来源：牛津经济研究院&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/Had8XOxaYAAvYuk.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fingraph66/status/2136869901700866320</guid>
-      <pubDate>Sat, 26 Dec 2026 17:01:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

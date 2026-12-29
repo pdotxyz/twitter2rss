@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 29 Dec 2026 00:14:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 02:05:54 +0000</lastBuildDate>
+    <item>
+      <title>一直用 Kwrt 固件，前段时间更新后发现 PassWall 界面突然变了，前两天再更新又变回默</title>
+      <link>https://x.com/geekbb/status/2137731805331816451</link>
+      <description>&lt;p&gt;一直用 Kwrt 固件，前段时间更新后发现 PassWall 界面突然变了，前两天再更新又变回默认样子。后来才知道，中间那段时间装的是 kiddin9 基于 PassWall 分叉出的新分支 KWall，底层路线已经重写了。&lt;br/&gt;&lt;br/&gt;KWall 砍掉了 fw3/iptables 和多内核全家桶，收敛成纯 fw4 加单核 sing-box-extended，内置的 kwall_slim 瘦身了 25%–30%，对小内存、小闪存的硬路由很友好。&lt;br/&gt;&lt;br/&gt;求稳、跑老固件，或者离不开原生 Xray 和多内核的，继续留 PassWall。用现代 fw4 或 Kwrt 固件、只要单核 sing-box，想省资源、追求零断流热切节点的，可以试试 KWall。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/Haq-J8UbcAAEIb3.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;一直用 Kwrt 固件，前段时间更新后发现 PassWall 界面突然变了，前两天再更新又变回默认样子。后来才知道，中间那段时间装的是 kiddin9 基于 PassWall 分叉出的新分支 KWall，底层路线已经重写了。&lt;br/&gt;&lt;br/&gt;KWall 砍掉了 fw3/iptables 和多内核全家桶，收敛成纯 fw4 加单核 sing-box-extended，内置的 kwall_slim 瘦身了 25%–30%，对小内存、小闪存的硬路由很友好。&lt;br/&gt;&lt;br/&gt;求稳、跑老固件，或者离不开原生 Xray 和多内核的，继续留 PassWall。用现代 fw4 或 Kwrt 固件、只要单核 sing-box，想省资源、追求零断流热切节点的，可以试试 KWall。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/Haq-J8UbcAAEIb3.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2137731805331816451</guid>
+      <pubDate>Tue, 29 Dec 2026 02:05:54 +0000</pubDate>
+    </item>
     <item>
       <title>Antigravity 又重置🥳 我是正好明天重置🤡</title>
       <link>https://x.com/geekbb/status/2137703644967678157</link>
@@ -1056,16 +1066,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/SinisterX010/status/2131087525062279260"&gt;@SinisterX010&lt;/a&gt;&lt;/p&gt;&lt;p&gt;🚨macOS 27.2.1 在 SNAPDRAGON X ELITE 上本机运行！ 🔥&lt;br/&gt;&lt;br/&gt;Hackintosh 的重大突破！ macOS 现在可以直接在搭载 Snapdragon X Elite 的 Lenovo Yoga Slim 7x 上启动，无需虚拟机，底层也无需 Linux。甚至 Adreno GPU 加速、Wi-Fi、蓝牙和触摸屏都可以工作！&lt;br/&gt;&lt;br/&gt;主要亮点：&lt;br/&gt;&lt;br/&gt;- 本机裸机 macOS 启动&lt;br/&gt;- 所有 12 个 CPU 核心均工作&lt;br/&gt;- Adreno X1-85 GPU 具有金属加速功能&lt;br/&gt;- Wi-Fi 7 和蓝牙工作&lt;br/&gt;- 原生触摸屏和多点触控&lt;br/&gt;- Geekbench 7：13,133 多核（Linux 性能的 96–99%）&lt;br/&gt;&lt;br/&gt;音频、睡眠和一些硬件功能仍在开发中，但这是一个令人印象深刻的进步。&lt;br/&gt;&lt;br/&gt;ARM Hackintosh 变得真实！👀&lt;/p&gt;&lt;p&gt;🚨macOS 27.2.1 RUNNING NATIVELY ON SNAPDRAGON X ELITE! 🔥&lt;br/&gt;&lt;br/&gt;A massive Hackintosh breakthrough! macOS is now booting directly on a Lenovo Yoga Slim 7x with Snapdragon X Elite no VM, no Linux underneath. Even Adreno GPU acceleration, Wi-Fi, Bluetooth and touchscreen are working!&lt;br/&gt;&lt;br/&gt;Key Highlights:&lt;br/&gt;&lt;br/&gt;-  Native bare-metal macOS boot&lt;br/&gt;-  All 12 CPU cores working&lt;br/&gt;-  Adreno X1-85 GPU with Metal acceleration&lt;br/&gt;-  Wi-Fi 7 and Bluetooth working&lt;br/&gt;-  Native touchscreen and multitouch&lt;br/&gt;-  Geekbench 7: 13,133 multi-core (96–99% of Linux performance)&lt;br/&gt;&lt;br/&gt;Audio, sleep and several hardware features are still in development, but this is seriously impressive progress.&lt;br/&gt;&lt;br/&gt;ARM Hackintosh is getting REAL!👀&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2131087468917334016/img/2e0foIwXl-IknaS0.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2131181669952446859</guid>
       <pubDate>Fri, 11 Dec 2026 00:18:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>我发现很多消费概念都是伪需求，最近想买块便携屏搭配 Mac mini，结果一搜，15 寸 4K </title>
-      <link>https://x.com/geekbb/status/2131001028564987942</link>
-      <description>&lt;p&gt;我发现很多消费概念都是伪需求，最近想买块便携屏搭配 Mac mini，结果一搜，15 寸 4K 60Hz 的居然要 1100 ~ 1500 元，简直离谱。&lt;br/&gt;&lt;br/&gt;转头在京东搜 24 寸 4K 60Hz 显示器，正好碰见一款搞活动只要 700 多，HDMI PD TYPE-C 65W 接口很全，还送一堆线，便携与否根本不重要，实用才是王道，果断下单。到货检查了一下，没有坏点，只有两个亮点，这价格还要什么自行车。&lt;br/&gt;&lt;br/&gt;想起以前买过的双口软路由、四口小主机，都是贵的一逼，性能却完全不成正比，典型的 NAS 伪需求，也踩了不少坑。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZLS89YacAA1jG5.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;我发现很多消费概念都是伪需求，最近想买块便携屏搭配 Mac mini，结果一搜，15 寸 4K 60Hz 的居然要 1100 ~ 1500 元，简直离谱。&lt;br/&gt;&lt;br/&gt;转头在京东搜 24 寸 4K 60Hz 显示器，正好碰见一款搞活动只要 700 多，HDMI PD TYPE-C 65W 接口很全，还送一堆线，便携与否根本不重要，实用才是王道，果断下单。到货检查了一下，没有坏点，只有两个亮点，这价格还要什么自行车。&lt;br/&gt;&lt;br/&gt;想起以前买过的双口软路由、四口小主机，都是贵的一逼，性能却完全不成正比，典型的 NAS 伪需求，也踩了不少坑。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZLS89YacAA1jG5.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2131001028564987942</guid>
-      <pubDate>Thu, 10 Dec 2026 12:20:11 +0000</pubDate>
     </item>
   </channel>
 </rss>
