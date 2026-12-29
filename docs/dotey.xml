@@ -6,7 +6,15 @@
     <description>Posts from x.com/dotey</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 29 Dec 2026 03:20:04 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 06:54:39 +0000</lastBuildDate>
+    <item>
+      <title>https://x.com/i/article/2137799227593961472</title>
+      <link>https://x.com/dotey/status/2137804473707757581</link>
+      <description>&lt;p&gt;https://x.com/i/article/2137799227593961472&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;https://x.com/i/article/2137799227593961472&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/dotey/status/2137804473707757581</guid>
+      <pubDate>Tue, 29 Dec 2026 06:54:39 +0000</pubDate>
+    </item>
     <item>
       <title>Yann LeCun 这样挺好的，经常在 X 上和大家互动，有错也认 👍</title>
       <link>https://x.com/dotey/status/2137750470873510194</link>
@@ -1026,16 +1034,6 @@
       <content:encoded>&lt;p&gt;https://x.com/i/article/2134863904601698304&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/dotey/status/2134869334040215862</guid>
       <pubDate>Mon, 21 Dec 2026 04:31:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>RT @op7418: 6.3 Astra、37 小时持续模式、20 亿 Token 做的游戏《雾隐山门》 包含 108 种初始武器</title>
-      <link>https://x.com/op7418/status/2134840940666003521</link>
-      <description>&lt;p&gt;6.3 Astra、37 小时持续模式、20 亿 Token 做的游戏《雾隐山门》&lt;br/&gt;&lt;br/&gt;包含 108 种初始武器和绝招组合，27 个独立的地图关卡、5 个难度、21 种道决、3 个二阶段 Boss&lt;br/&gt;&lt;br/&gt;Three.js + WebGL 2 + 手写 GLSL + Web Audio，整包 57M&lt;br/&gt;&lt;br/&gt;https://wuyin-shanmen.op7418.chatgpt.site&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2134840802262351872/img/nwwYuVechEJSutEP.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;6.3 Astra、37 小时持续模式、20 亿 Token 做的游戏《雾隐山门》&lt;br/&gt;&lt;br/&gt;包含 108 种初始武器和绝招组合，27 个独立的地图关卡、5 个难度、21 种道决、3 个二阶段 Boss&lt;br/&gt;&lt;br/&gt;Three.js + WebGL 2 + 手写 GLSL + Web Audio，整包 57M&lt;br/&gt;&lt;br/&gt;https://wuyin-shanmen.op7418.chatgpt.site&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2134840802262351872/img/nwwYuVechEJSutEP.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/op7418/status/2134840940666003521</guid>
-      <pubDate>Mon, 21 Dec 2026 02:38:38 +0000</pubDate>
     </item>
   </channel>
 </rss>

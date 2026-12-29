@@ -6,7 +6,31 @@
     <description>Posts from x.com/BlockBeatsAsia</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 29 Dec 2026 05:15:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 06:30:00 +0000</lastBuildDate>
+    <item>
+      <title>Claude 悄悄查了用户的电脑，手机也没放过。 12 月 27 日，一名中国开发者在拆解 @cla</title>
+      <link>https://x.com/BlockBeatsAsia/status/2137798270734991448</link>
+      <description>&lt;p&gt;Claude 悄悄查了用户的电脑，手机也没放过。&lt;br/&gt;&lt;br/&gt;12 月 27 日，一名中国开发者在拆解 @claudeai 桌面客户端时，发现了一个名为「Umber Finch」的隐藏设备检测模块。研究人员甚至找不到关闭这项检测的选项。&lt;br/&gt;&lt;br/&gt;而此时，这项测试已经进行了 12 天。&lt;br/&gt;&lt;br/&gt;更让人意外的是，在 @AnthropicAI 随后发布的官方公告中，一条藏在 FAQ 里的信息显示，iPhone 和安卓客户端同样内置了类似的检测程序，且已实际收集过用户数据。&lt;br/&gt;&lt;br/&gt;Anthropic 解释称，此举是为了打击批量养号和账号倒卖。&lt;br/&gt;&lt;br/&gt;为了抓这些「工作室」，Claude 在电脑端收集了 7 类设备信息，包括硬件序列号、CPU、显卡、硬盘型号、VPN 使用状态、杀毒软件，甚至电脑是否由公司或学校管理。&lt;br/&gt;&lt;br/&gt;即使你是每月付费订阅 Claude 的 Pro、Max 用户，也可能被纳入检测。&lt;br/&gt;&lt;br/&gt;Anthropic 称，测试没有读取聊天记录、文档或键入内容。但公司也承认，检测代码能够访问的数据超出了测试所需。&lt;br/&gt;&lt;br/&gt;目前，电脑端和手机端的相关测试均已关闭，已收集的数据正在删除。&lt;br/&gt;&lt;br/&gt;然而，电脑端至少公布了不足 10% 的测试覆盖比例和 7 类采集信息，手机端究竟查了什么、涉及多少用户，Anthropic 至今没有给出具体答案。&lt;br/&gt;&lt;br/&gt;如果这名开发者没有拆开 Claude 的客户端，我们还要多久才能知道自己的设备被检查过？&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/Har7pEZaMAAnR6g.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/Har7p6FaQAAsPMe.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/Har7q7facAA9TPL.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/Har7sOmbwAA4lHI.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Claude 悄悄查了用户的电脑，手机也没放过。&lt;br/&gt;&lt;br/&gt;12 月 27 日，一名中国开发者在拆解 @claudeai 桌面客户端时，发现了一个名为「Umber Finch」的隐藏设备检测模块。研究人员甚至找不到关闭这项检测的选项。&lt;br/&gt;&lt;br/&gt;而此时，这项测试已经进行了 12 天。&lt;br/&gt;&lt;br/&gt;更让人意外的是，在 @AnthropicAI 随后发布的官方公告中，一条藏在 FAQ 里的信息显示，iPhone 和安卓客户端同样内置了类似的检测程序，且已实际收集过用户数据。&lt;br/&gt;&lt;br/&gt;Anthropic 解释称，此举是为了打击批量养号和账号倒卖。&lt;br/&gt;&lt;br/&gt;为了抓这些「工作室」，Claude 在电脑端收集了 7 类设备信息，包括硬件序列号、CPU、显卡、硬盘型号、VPN 使用状态、杀毒软件，甚至电脑是否由公司或学校管理。&lt;br/&gt;&lt;br/&gt;即使你是每月付费订阅 Claude 的 Pro、Max 用户，也可能被纳入检测。&lt;br/&gt;&lt;br/&gt;Anthropic 称，测试没有读取聊天记录、文档或键入内容。但公司也承认，检测代码能够访问的数据超出了测试所需。&lt;br/&gt;&lt;br/&gt;目前，电脑端和手机端的相关测试均已关闭，已收集的数据正在删除。&lt;br/&gt;&lt;br/&gt;然而，电脑端至少公布了不足 10% 的测试覆盖比例和 7 类采集信息，手机端究竟查了什么、涉及多少用户，Anthropic 至今没有给出具体答案。&lt;br/&gt;&lt;br/&gt;如果这名开发者没有拆开 Claude 的客户端，我们还要多久才能知道自己的设备被检查过？&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/Har7pEZaMAAnR6g.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/Har7p6FaQAAsPMe.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/Har7q7facAA9TPL.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/Har7sOmbwAA4lHI.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2137798270734991448</guid>
+      <pubDate>Tue, 29 Dec 2026 06:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>律动 BlockBeats《PolyBeats 2026 年度报告》👇 https://info.theblockbeats.info/pol</title>
+      <link>https://x.com/BlockBeatsAsia/status/2137791851239440830</link>
+      <description>&lt;p&gt;律动 BlockBeats《PolyBeats 2026 年度报告》👇&lt;br/&gt;https://info.theblockbeats.info/polybeatsreport.html&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;律动 BlockBeats《PolyBeats 2026 年度报告》👇&lt;br/&gt;https://info.theblockbeats.info/polybeatsreport.html&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2137791851239440830</guid>
+      <pubDate>Tue, 29 Dec 2026 06:04:30 +0000</pubDate>
+    </item>
     <item>
       <title>昨天美军打击古巴，PolyBeats @poly_beats 四天前写进快讯的两个账户都押中了。 其中</title>
       <link>https://x.com/BlockBeatsAsia/status/2137779394382831776</link>
@@ -1134,28 +1158,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZuMBznaMAEi1ue.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2133521338329682297</guid>
       <pubDate>Thu, 17 Dec 2026 11:15:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>@BinanceWallet @TrustWallet @opensea @coinbase @Gate 也入局抽卡赛道了。 @Gate_zh</title>
-      <link>https://x.com/BlockBeatsAsia/status/2133516166832460200</link>
-      <description>&lt;p&gt;@BinanceWallet @TrustWallet @opensea @coinbase @Gate 也入局抽卡赛道了。&lt;br/&gt;&lt;br/&gt;@Gate_zh 宣布与 @catchback_cards 达成合作，支持宝可梦、体育球星卡、海贼王等实体收藏卡交易，用户可直接使用 USDT 支付，无需外部钱包，也无需支付 Gas 费，并提供 24 小时内按公允市场价值 100% 回购的机制。&lt;br/&gt;&lt;br/&gt;看来这波抽卡热潮才刚刚开始。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZvFoG7a0AAlC6j.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;@BinanceWallet @TrustWallet @opensea @coinbase @Gate 也入局抽卡赛道了。&lt;br/&gt;&lt;br/&gt;@Gate_zh 宣布与 @catchback_cards 达成合作，支持宝可梦、体育球星卡、海贼王等实体收藏卡交易，用户可直接使用 USDT 支付，无需外部钱包，也无需支付 Gas 费，并提供 24 小时内按公允市场价值 100% 回购的机制。&lt;br/&gt;&lt;br/&gt;看来这波抽卡热潮才刚刚开始。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZvFoG7a0AAlC6j.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2133516166832460200</guid>
-      <pubDate>Thu, 17 Dec 2026 10:54:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>继 Coinbase、币安、OpenSea 之后，@Gate 也入局抽卡赛道了。 @Gate_zh 宣布与 @catch</title>
-      <link>https://x.com/BlockBeatsAsia/status/2133510162187235659</link>
-      <description>&lt;p&gt;继 Coinbase、币安、OpenSea 之后，@Gate 也入局抽卡赛道了。&lt;br/&gt;&lt;br/&gt;@Gate_zh 宣布与 @catchback_cards 达成合作，支持宝可梦、体育球星卡、海贼王等实体收藏卡交易，用户可直接使用 USDT 支付，无需外部钱包，也无需支付 Gas 费，并提供 24 小时内按公允市场价值 100% 回购的机制。&lt;br/&gt;&lt;br/&gt;正如我们此前讨论的，抽卡正在成为加密平台争相布局的新业务。&lt;br/&gt;&lt;br/&gt;从资产代币化、稳定币支付到实体卡牌交易，原本属于传统收藏市场的生意，正在被加密行业重新做一遍。&lt;br/&gt;&lt;br/&gt;看来这波抽卡热潮才刚刚开始。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZvALkibUAA9DqK.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/BlockBeatsAsia/status/2133395327738872183"&gt;@BlockBeatsAsia&lt;/a&gt;&lt;/p&gt;&lt;p&gt;为什么交易所都开始卖宝可梦卡牌了？&lt;br/&gt;&lt;br/&gt;不到 40 天，至少 5 家主流加密平台相继入局抽卡业务。&lt;br/&gt;&lt;br/&gt;- 11 月 9 日，http://Crypto.com 上线 Rips&lt;br/&gt;- 11 月 25 日，@BinanceWallet 上线 Gacha&lt;br/&gt;- 11 月 25 日，@TrustWallet 接入抽卡服务&lt;br/&gt;- 12 月 4 日，@opensea 上线 Packs&lt;br/&gt;- 12 月 16 日，@coinbase 正式推出 Collect&lt;br/&gt;&lt;br/&gt;这门生意到底有多赚钱？&lt;br/&gt;&lt;br/&gt;据 @Gate Research 数据，2026 年前 10 个月，链上集换式卡牌市场累计交易额已达 23.2 亿美元，其中 10 月单月交易额达 3.43 亿美元，96.4% 来自抽卡消费。&lt;br/&gt;&lt;br/&gt;更有意思的是，Coinbase 和 OpenSea 背后的卡牌供应商，其实是同一家公司——Collector Crypt @Collector_Crypt。&lt;br/&gt;&lt;br/&gt;据 @DefiLlama 数据，今年以来，Collector Crypt 累计卡包销售额已达 13.64 亿美元，协议收入约 1.1 亿美元。&lt;br/&gt;&lt;br/&gt;在截至 11 月 15 日的 30 天内，这家卖卡牌的链上项目，收入达到 @gmgnai @gmgnapp001 的 2.4 倍，相当于 @Polymarket 的 69%。&lt;br/&gt;&lt;br/&gt;但最让人意外的，是玩家抽到卡牌后的选择。&lt;br/&gt;&lt;br/&gt;据 @TickerMint 对近 4 万次宝可梦抽卡记录的抽样统计，约 98% 的抽卡结果最终被卖回了平台。&lt;br/&gt;&lt;br/&gt;以 Coinbase 为例，用户可以直接使用 USDC 抽取实体评级卡，随后在 72 小时内按通常为卡牌估值 94% 的价格卖回，几秒钟就能收到稳定币，继续下一轮抽卡。&lt;br/&gt;&lt;br/&gt;实体卡甚至不需要离开仓库，资金就可以反复流转。&lt;br/&gt;&lt;br/&gt;从合约交易、Meme 币到预测市场，再到如今的宝可梦抽卡，加密交易平台正在争夺越来越多年轻人的娱乐消费预算。&lt;br/&gt;&lt;br/&gt;只是，当 98% 的抽卡结果都被卖回了平台，大家究竟是在收藏宝可梦，还是在享受开奖的那几秒钟？&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZtWziLa8AAYW6J.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;继 Coinbase、币安、OpenSea 之后，@Gate 也入局抽卡赛道了。&lt;br/&gt;&lt;br/&gt;@Gate_zh 宣布与 @catchback_cards 达成合作，支持宝可梦、体育球星卡、海贼王等实体收藏卡交易，用户可直接使用 USDT 支付，无需外部钱包，也无需支付 Gas 费，并提供 24 小时内按公允市场价值 100% 回购的机制。&lt;br/&gt;&lt;br/&gt;正如我们此前讨论的，抽卡正在成为加密平台争相布局的新业务。&lt;br/&gt;&lt;br/&gt;从资产代币化、稳定币支付到实体卡牌交易，原本属于传统收藏市场的生意，正在被加密行业重新做一遍。&lt;br/&gt;&lt;br/&gt;看来这波抽卡热潮才刚刚开始。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZvALkibUAA9DqK.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/BlockBeatsAsia/status/2133395327738872183"&gt;@BlockBeatsAsia&lt;/a&gt;&lt;/p&gt;&lt;p&gt;为什么交易所都开始卖宝可梦卡牌了？&lt;br/&gt;&lt;br/&gt;不到 40 天，至少 5 家主流加密平台相继入局抽卡业务。&lt;br/&gt;&lt;br/&gt;- 11 月 9 日，http://Crypto.com 上线 Rips&lt;br/&gt;- 11 月 25 日，@BinanceWallet 上线 Gacha&lt;br/&gt;- 11 月 25 日，@TrustWallet 接入抽卡服务&lt;br/&gt;- 12 月 4 日，@opensea 上线 Packs&lt;br/&gt;- 12 月 16 日，@coinbase 正式推出 Collect&lt;br/&gt;&lt;br/&gt;这门生意到底有多赚钱？&lt;br/&gt;&lt;br/&gt;据 @Gate Research 数据，2026 年前 10 个月，链上集换式卡牌市场累计交易额已达 23.2 亿美元，其中 10 月单月交易额达 3.43 亿美元，96.4% 来自抽卡消费。&lt;br/&gt;&lt;br/&gt;更有意思的是，Coinbase 和 OpenSea 背后的卡牌供应商，其实是同一家公司——Collector Crypt @Collector_Crypt。&lt;br/&gt;&lt;br/&gt;据 @DefiLlama 数据，今年以来，Collector Crypt 累计卡包销售额已达 13.64 亿美元，协议收入约 1.1 亿美元。&lt;br/&gt;&lt;br/&gt;在截至 11 月 15 日的 30 天内，这家卖卡牌的链上项目，收入达到 @gmgnai @gmgnapp001 的 2.4 倍，相当于 @Polymarket 的 69%。&lt;br/&gt;&lt;br/&gt;但最让人意外的，是玩家抽到卡牌后的选择。&lt;br/&gt;&lt;br/&gt;据 @TickerMint 对近 4 万次宝可梦抽卡记录的抽样统计，约 98% 的抽卡结果最终被卖回了平台。&lt;br/&gt;&lt;br/&gt;以 Coinbase 为例，用户可以直接使用 USDC 抽取实体评级卡，随后在 72 小时内按通常为卡牌估值 94% 的价格卖回，几秒钟就能收到稳定币，继续下一轮抽卡。&lt;br/&gt;&lt;br/&gt;实体卡甚至不需要离开仓库，资金就可以反复流转。&lt;br/&gt;&lt;br/&gt;从合约交易、Meme 币到预测市场，再到如今的宝可梦抽卡，加密交易平台正在争夺越来越多年轻人的娱乐消费预算。&lt;br/&gt;&lt;br/&gt;只是，当 98% 的抽卡结果都被卖回了平台，大家究竟是在收藏宝可梦，还是在享受开奖的那几秒钟？&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZtWziLa8AAYW6J.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2133510162187235659</guid>
-      <pubDate>Thu, 17 Dec 2026 10:30:36 +0000</pubDate>
     </item>
   </channel>
 </rss>
