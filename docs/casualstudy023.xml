@@ -6,7 +6,31 @@
     <description>Posts from x.com/casualstudy023</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 29 Dec 2026 12:30:01 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 16:54:22 +0000</lastBuildDate>
+    <item>
+      <title>如果Gemini 4的权重真的泄漏了，对Google影响有多大？ Google 12月29日目前只承认Gemi</title>
+      <link>https://x.com/casualstudy023/status/2137955397449441580</link>
+      <description>&lt;p&gt;如果Gemini 4的权重真的泄漏了，对Google影响有多大？&lt;br/&gt;&lt;br/&gt;Google 12月29日目前只承认Gemini 4 Hydrogen和Gemini 4 Carbon这两个模型的代码被人复制了，权重有没有被拿走，Google没有说明。&lt;br/&gt;&lt;br/&gt;1. 拿到权重，有足够的芯片，就能自己跑一个Gemini。&lt;br/&gt;&lt;br/&gt;2. 对手可以拿来研究，安全限制也可能被去掉。&lt;br/&gt;&lt;br/&gt;3. 更容易找到骗过Gemini 4 Neon的方法，Neon是Google更强的模型。手里有权重，就可以在自己机器上无限次试，看哪些说法能绕过安全限制，也不会被封号。同一家的模型如果训练方法相近，在Carbon上管用的招，可能有一部分在Neon上也管用。&lt;br/&gt;&lt;br/&gt;4. 能看出Google的一些设计思路。比如模型结构、规模，能帮助推测下一代大概怎么做。&lt;br/&gt;&lt;br/&gt;5. 企业用户可能担心数据安全，而不考虑Gemini。不过Google说，没有迹象显示客户数据被碰过。&lt;br/&gt;&lt;br/&gt;这两个模型是什么水平？&lt;br/&gt;&lt;br/&gt;按Artificial Analysis的智能指数，Carbon是55分，Hydrogen是51分，不是最强的，最高的Claude Opus 5.6是65分，Google自己的Gemini 4 Neon也有59分。但现在能公开下载的最强模型Kimi K3.1 Pro只有43分，所以一旦流出去，会比现在所有开源模型都强。&lt;br/&gt;&lt;br/&gt;好在更强的Neon、TPU和用户都还在。&lt;br/&gt;&lt;br/&gt;不构成投资建议。&lt;br/&gt;&lt;br/&gt;$GOOGL&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHauK2XmbMAA9sJS.jpg%3Fname%3Dorig&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHauK-rmb0AA5p7G.jpg%3Fname%3Dorig&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;如果Gemini 4的权重真的泄漏了，对Google影响有多大？&lt;br/&gt;&lt;br/&gt;Google 12月29日目前只承认Gemini 4 Hydrogen和Gemini 4 Carbon这两个模型的代码被人复制了，权重有没有被拿走，Google没有说明。&lt;br/&gt;&lt;br/&gt;1. 拿到权重，有足够的芯片，就能自己跑一个Gemini。&lt;br/&gt;&lt;br/&gt;2. 对手可以拿来研究，安全限制也可能被去掉。&lt;br/&gt;&lt;br/&gt;3. 更容易找到骗过Gemini 4 Neon的方法，Neon是Google更强的模型。手里有权重，就可以在自己机器上无限次试，看哪些说法能绕过安全限制，也不会被封号。同一家的模型如果训练方法相近，在Carbon上管用的招，可能有一部分在Neon上也管用。&lt;br/&gt;&lt;br/&gt;4. 能看出Google的一些设计思路。比如模型结构、规模，能帮助推测下一代大概怎么做。&lt;br/&gt;&lt;br/&gt;5. 企业用户可能担心数据安全，而不考虑Gemini。不过Google说，没有迹象显示客户数据被碰过。&lt;br/&gt;&lt;br/&gt;这两个模型是什么水平？&lt;br/&gt;&lt;br/&gt;按Artificial Analysis的智能指数，Carbon是55分，Hydrogen是51分，不是最强的，最高的Claude Opus 5.6是65分，Google自己的Gemini 4 Neon也有59分。但现在能公开下载的最强模型Kimi K3.1 Pro只有43分，所以一旦流出去，会比现在所有开源模型都强。&lt;br/&gt;&lt;br/&gt;好在更强的Neon、TPU和用户都还在。&lt;br/&gt;&lt;br/&gt;不构成投资建议。&lt;br/&gt;&lt;br/&gt;$GOOGL&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHauK2XmbMAA9sJS.jpg%3Fname%3Dorig&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHauK-rmb0AA5p7G.jpg%3Fname%3Dorig&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/casualstudy023/status/2137955397449441580</guid>
+      <pubDate>Tue, 29 Dec 2026 16:54:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>全美期权的put/call ratio在12月24日降到0.55，是今年最低。 这个比率就是put成交量除</title>
+      <link>https://x.com/casualstudy023/status/2137950271343128880</link>
+      <description>&lt;p&gt;全美期权的put/call ratio在12月24日降到0.55，是今年最低。&lt;br/&gt;&lt;br/&gt;这个比率就是put成交量除以call成交量，0.55就是每成交100张call，只有55张put。&lt;br/&gt;&lt;br/&gt;我们查了近5年的数据，之前降到0.58或更低的一共有8天。3个月后，标普500有4次涨、4次跌，平均跌0.7%。平时随便挑一天，3个月后上涨的概率是71%，平均涨3%。&lt;br/&gt;&lt;br/&gt;跌得最多的是2024年12月那次，3个月后跌了6.8%。涨得最多的也只有3.8%。&lt;br/&gt;&lt;br/&gt;不过也要打个折扣。12月24日是圣诞节前，只开半天，12月28日已经回到0.76。&lt;br/&gt;&lt;br/&gt;不构成投资建议。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHauFb01bcAU4QAk.png%3Fname%3Dorig&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHauFdP7aQAES700.jpg%3Fname%3Dorig&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;全美期权的put/call ratio在12月24日降到0.55，是今年最低。&lt;br/&gt;&lt;br/&gt;这个比率就是put成交量除以call成交量，0.55就是每成交100张call，只有55张put。&lt;br/&gt;&lt;br/&gt;我们查了近5年的数据，之前降到0.58或更低的一共有8天。3个月后，标普500有4次涨、4次跌，平均跌0.7%。平时随便挑一天，3个月后上涨的概率是71%，平均涨3%。&lt;br/&gt;&lt;br/&gt;跌得最多的是2024年12月那次，3个月后跌了6.8%。涨得最多的也只有3.8%。&lt;br/&gt;&lt;br/&gt;不过也要打个折扣。12月24日是圣诞节前，只开半天，12月28日已经回到0.76。&lt;br/&gt;&lt;br/&gt;不构成投资建议。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHauFb01bcAU4QAk.png%3Fname%3Dorig&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHauFdP7aQAES700.jpg%3Fname%3Dorig&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/casualstudy023/status/2137950271343128880</guid>
+      <pubDate>Tue, 29 Dec 2026 16:34:00 +0000</pubDate>
+    </item>
     <item>
       <title>标普500两次跌破200日均线，又站了回来，历史上这种情况后面会怎么走？ 我查了1950年</title>
       <link>https://x.com/casualstudy023/status/2137888872298057972</link>

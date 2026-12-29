@@ -6,7 +6,23 @@
     <description>Posts from x.com/WatcherGuru</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 29 Dec 2026 15:51:36 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 16:09:11 +0000</lastBuildDate>
+    <item>
+      <title>https://watcherguru.com/alert/WgRxA8N</title>
+      <link>https://x.com/WatcherGuru/status/2137944024791355455</link>
+      <description>&lt;p&gt;https://watcherguru.com/alert/WgRxA8N&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;https://watcherguru.com/alert/WgRxA8N&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/WatcherGuru/status/2137944024791355455</guid>
+      <pubDate>Tue, 29 Dec 2026 16:09:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>最新消息：据 Axios 报道，Claude 用户正在通过 Anthropic 的隐藏跟踪工具取消订阅。</title>
+      <link>https://x.com/WatcherGuru/status/2137942305105690714</link>
+      <description>&lt;p&gt;最新消息：据 Axios 报道，Claude 用户正在通过 Anthropic 的隐藏跟踪工具取消订阅。&lt;/p&gt;&lt;p&gt;JUST IN: Claude users are canceling their subscriptions over Anthropic&amp;#x27;s hidden tracking tool, Axios reports.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;最新消息：据 Axios 报道，Claude 用户正在通过 Anthropic 的隐藏跟踪工具取消订阅。&lt;/p&gt;&lt;p&gt;JUST IN: Claude users are canceling their subscriptions over Anthropic&amp;#x27;s hidden tracking tool, Axios reports.&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/WatcherGuru/status/2137942305105690714</guid>
+      <pubDate>Tue, 29 Dec 2026 16:02:21 +0000</pubDate>
+    </item>
     <item>
       <title>刚刚发布：Zcash $ZEC 将于 1 月底完全抗量子。</title>
       <link>https://x.com/WatcherGuru/status/2137939600362639554</link>
@@ -872,26 +888,6 @@
       <content:encoded>&lt;p&gt;刚刚：🇺🇸🇯🇵 摩根大通将允许日本银行访问其区块链平台，为企业提供即时跨境支付。&lt;/p&gt;&lt;p&gt;JUST IN: 🇺🇸🇯🇵 JPMorgan to give Japanese banks access to its blockchain platform, enabling instant cross-border payments for businesses.&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/WatcherGuru/status/2135093519249457530</guid>
       <pubDate>Mon, 21 Dec 2026 19:22:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>https://watcherguru.com/alert/pdEX4zn</title>
-      <link>https://x.com/WatcherGuru/status/2135092183778971922</link>
-      <description>&lt;p&gt;https://watcherguru.com/alert/pdEX4zn&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;https://watcherguru.com/alert/pdEX4zn&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/WatcherGuru/status/2135092183778971922</guid>
-      <pubDate>Mon, 21 Dec 2026 19:16:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>刚刚：Anthropic $ANT 推出了最新的人工智能模型 Claude Opus 5.6 和 Claude Sonnet 5</title>
-      <link>https://x.com/WatcherGuru/status/2135089191360794891</link>
-      <description>&lt;p&gt;刚刚：Anthropic $ANT 推出了最新的人工智能模型 Claude Opus 5.6 和 Claude Sonnet 5.6。&lt;/p&gt;&lt;p&gt;JUST IN: Anthropic $ANT launches its newest AI models Claude Opus 5.6 and Claude Sonnet 5.6.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaFcTZKXcAAb6up.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaFcTYnWQAAKHjs.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;刚刚：Anthropic $ANT 推出了最新的人工智能模型 Claude Opus 5.6 和 Claude Sonnet 5.6。&lt;/p&gt;&lt;p&gt;JUST IN: Anthropic $ANT launches its newest AI models Claude Opus 5.6 and Claude Sonnet 5.6.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaFcTZKXcAAb6up.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaFcTYnWQAAKHjs.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/WatcherGuru/status/2135089191360794891</guid>
-      <pubDate>Mon, 21 Dec 2026 19:05:05 +0000</pubDate>
     </item>
   </channel>
 </rss>
