@@ -1,0 +1,183 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+  <channel>
+    <title>@fchimpai</title>
+    <link>https://x.com/fchimpai</link>
+    <description>Posts from x.com/fchimpai</description>
+    <docs>http://www.rssboard.org/rss-specification</docs>
+    <generator>python-feedgen</generator>
+    <lastBuildDate>Mon, 28 Dec 2026 03:22:19 +0000</lastBuildDate>
+    <item>
+      <title>都什么时代了，怎么还有那么多老登在做年度演讲</title>
+      <link>https://x.com/fchimpai/status/2137388647620157889</link>
+      <description>&lt;p&gt;都什么时代了，怎么还有那么多老登在做年度演讲&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;都什么时代了，怎么还有那么多老登在做年度演讲&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fchimpai/status/2137388647620157889</guid>
+      <pubDate>Mon, 28 Dec 2026 03:22:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>Pi Web v0.26.0 发布：人在外面，也能用安卓手机接着用家里电脑上的 pi 📱 Pi Web 是 </title>
+      <link>https://x.com/fchimpai/status/2137190566177993005</link>
+      <description>&lt;p&gt;Pi Web v0.26.0 发布：人在外面，也能用安卓手机接着用家里电脑上的 pi 📱&lt;br/&gt;&lt;br/&gt;Pi Web 是 pi 编程助手的网页界面。这次最大的更新是安卓应用和「手机远程访问」（测试版），不需要公网 IP、HTTPS 证书，也不用自己搭 VPN：&lt;br/&gt;&lt;br/&gt;1. 在 Mac 或 Windows 桌面版的菜单里打开「手机远程访问」，设一个密码&lt;br/&gt;2. 手机装上 Pi Web 安卓应用（安卓 10 及以上）&lt;br/&gt;3. 扫一下电脑上的二维码，自动连接并登录&lt;br/&gt;&lt;br/&gt;手机和电脑直接连接，全程加密，默认节点不中转流量。可以保存多台电脑随时切换，也不占用手机的 VPN。&lt;br/&gt;&lt;br/&gt;其他更新：&lt;br/&gt;· 文件可以直接粘贴到输入框&lt;br/&gt;· 在 Markdown 预览里选中文字，就能引用或在侧聊中提问&lt;br/&gt;· 主会话能看到子代理的运行进度&lt;br/&gt;· 读写文件的卡片有了代码着色&lt;br/&gt;· 同时打开 6 个以上终端，页面不再卡住&lt;br/&gt;&lt;br/&gt;远程访问还在测试阶段，只有桌面版提供。少数网络可能无法直连，Windows 版也还缺少真机测试，遇到问题欢迎反馈。二维码里有密钥，截图时记得别发出去。&lt;br/&gt;&lt;br/&gt;感谢这次参与贡献的各位朋友 ❤️&lt;br/&gt;&lt;br/&gt;下载和完整说明：https://github.com/agegr/pi-web/releases/tag/v0.26.0&lt;br/&gt;安卓应用：https://github.com/agegr/pi-web-android/releases/latest&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Pi Web v0.26.0 发布：人在外面，也能用安卓手机接着用家里电脑上的 pi 📱&lt;br/&gt;&lt;br/&gt;Pi Web 是 pi 编程助手的网页界面。这次最大的更新是安卓应用和「手机远程访问」（测试版），不需要公网 IP、HTTPS 证书，也不用自己搭 VPN：&lt;br/&gt;&lt;br/&gt;1. 在 Mac 或 Windows 桌面版的菜单里打开「手机远程访问」，设一个密码&lt;br/&gt;2. 手机装上 Pi Web 安卓应用（安卓 10 及以上）&lt;br/&gt;3. 扫一下电脑上的二维码，自动连接并登录&lt;br/&gt;&lt;br/&gt;手机和电脑直接连接，全程加密，默认节点不中转流量。可以保存多台电脑随时切换，也不占用手机的 VPN。&lt;br/&gt;&lt;br/&gt;其他更新：&lt;br/&gt;· 文件可以直接粘贴到输入框&lt;br/&gt;· 在 Markdown 预览里选中文字，就能引用或在侧聊中提问&lt;br/&gt;· 主会话能看到子代理的运行进度&lt;br/&gt;· 读写文件的卡片有了代码着色&lt;br/&gt;· 同时打开 6 个以上终端，页面不再卡住&lt;br/&gt;&lt;br/&gt;远程访问还在测试阶段，只有桌面版提供。少数网络可能无法直连，Windows 版也还缺少真机测试，遇到问题欢迎反馈。二维码里有密钥，截图时记得别发出去。&lt;br/&gt;&lt;br/&gt;感谢这次参与贡献的各位朋友 ❤️&lt;br/&gt;&lt;br/&gt;下载和完整说明：https://github.com/agegr/pi-web/releases/tag/v0.26.0&lt;br/&gt;安卓应用：https://github.com/agegr/pi-web-android/releases/latest&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fchimpai/status/2137190566177993005</guid>
+      <pubDate>Sun, 27 Dec 2026 14:15:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>爽！我的开源项目被阿里云官方上架了，还跟Deepseek Harness、小龙虾放在了一起 https</title>
+      <link>https://x.com/fchimpai/status/2136072540527505885</link>
+      <description>&lt;p&gt;爽！我的开源项目被阿里云官方上架了，还跟Deepseek Harness、小龙虾放在了一起 https://x.com/i/article/2136070948822597632&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;爽！我的开源项目被阿里云官方上架了，还跟Deepseek Harness、小龙虾放在了一起 https://x.com/i/article/2136070948822597632&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fchimpai/status/2136072540527505885</guid>
+      <pubDate>Thu, 24 Dec 2026 12:12:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>Pi Web v0.25.0 发布了 🎉 读到第 300 行代码，终于不用滚回第 1 行找「复制」了。 这</title>
+      <link>https://x.com/fchimpai/status/2136065791753904466</link>
+      <description>&lt;p&gt;Pi Web v0.25.0 发布了 🎉&lt;br/&gt;&lt;br/&gt;读到第 300 行代码，终于不用滚回第 1 行找「复制」了。&lt;br/&gt;&lt;br/&gt;这次更新主要改善了长对话的阅读体验，也让桌面版更方便了。&lt;br/&gt;- 长代码、思考过程、工具卡片随时折叠&lt;br/&gt;- 消息标签同步显示在小地图和分支面板&lt;br/&gt;- Mac 和 Windows 支持登录时启动、手动检查更新&lt;br/&gt;- 优化移动端操作、草稿恢复和会话搜索&lt;br/&gt;- 多项性能优化和安全修复&lt;br/&gt;建议大家尽快升级并重启。&lt;br/&gt;&lt;br/&gt;https://github.com/agegr/pi-web/releases/tag/v0.25.0&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Pi Web v0.25.0 发布了 🎉&lt;br/&gt;&lt;br/&gt;读到第 300 行代码，终于不用滚回第 1 行找「复制」了。&lt;br/&gt;&lt;br/&gt;这次更新主要改善了长对话的阅读体验，也让桌面版更方便了。&lt;br/&gt;- 长代码、思考过程、工具卡片随时折叠&lt;br/&gt;- 消息标签同步显示在小地图和分支面板&lt;br/&gt;- Mac 和 Windows 支持登录时启动、手动检查更新&lt;br/&gt;- 优化移动端操作、草稿恢复和会话搜索&lt;br/&gt;- 多项性能优化和安全修复&lt;br/&gt;建议大家尽快升级并重启。&lt;br/&gt;&lt;br/&gt;https://github.com/agegr/pi-web/releases/tag/v0.25.0&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fchimpai/status/2136065791753904466</guid>
+      <pubDate>Thu, 24 Dec 2026 11:45:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>毫无技巧，20个字的提示词</title>
+      <link>https://x.com/fchimpai/status/2135248491672899672</link>
+      <description>&lt;p&gt;毫无技巧，20个字的提示词&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;毫无技巧，20个字的提示词&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fchimpai/status/2135248491672899672</guid>
+      <pubDate>Tue, 22 Dec 2026 05:38:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>测试了Opus5.6点燃火柴的慢放过程</title>
+      <link>https://x.com/fchimpai/status/2135248025023070348</link>
+      <description>&lt;p&gt;测试了Opus5.6点燃火柴的慢放过程&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2135246532584869888/img/P33_WnWotuODlNXH.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;测试了Opus5.6点燃火柴的慢放过程&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2135246532584869888/img/P33_WnWotuODlNXH.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fchimpai/status/2135248025023070348</guid>
+      <pubDate>Tue, 22 Dec 2026 05:36:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>Helium 根本不如 deepseek 一根 Helium vs Hydrogen vs DSF vs Astra</title>
+      <link>https://x.com/fchimpai/status/2134679898229002666</link>
+      <description>&lt;p&gt;Helium 根本不如 deepseek 一根&lt;br/&gt;&lt;br/&gt;Helium vs Hydrogen vs DSF vs Astra&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2134677951811842048/img/a4VRjtzfLQ_wEqhI.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Helium 根本不如 deepseek 一根&lt;br/&gt;&lt;br/&gt;Helium vs Hydrogen vs DSF vs Astra&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2134677951811842048/img/a4VRjtzfLQ_wEqhI.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fchimpai/status/2134679898229002666</guid>
+      <pubDate>Sun, 20 Dec 2026 15:58:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>GPT刚牛逼两天，怎么感觉又要开始降智了？ 我其中一个账号现在跟弱智一样 新一轮的自</title>
+      <link>https://x.com/fchimpai/status/2134484612999245970</link>
+      <description>&lt;p&gt;GPT刚牛逼两天，怎么感觉又要开始降智了？&lt;br/&gt;&lt;br/&gt;我其中一个账号现在跟弱智一样&lt;br/&gt;&lt;br/&gt;新一轮的自转又要开始了吗？&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ82Z_3a0AI-CSu.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;GPT刚牛逼两天，怎么感觉又要开始降智了？&lt;br/&gt;&lt;br/&gt;我其中一个账号现在跟弱智一样&lt;br/&gt;&lt;br/&gt;新一轮的自转又要开始了吗？&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ82Z_3a0AI-CSu.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fchimpai/status/2134484612999245970</guid>
+      <pubDate>Sun, 20 Dec 2026 03:02:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>速度确实快不少，但是价格和效果都差不多 Hydrogen： 29min9.19M $2.63 Helium： 15mi</title>
+      <link>https://x.com/fchimpai/status/2134300660074229985</link>
+      <description>&lt;p&gt;速度确实快不少，但是价格和效果都差不多&lt;br/&gt;Hydrogen：&lt;br/&gt;29min9.19M $2.63&lt;br/&gt;Helium：&lt;br/&gt;15min 4.30M $2.49&lt;br/&gt;#Gemini #helium #google&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2134298070720671744/img/WCkMNXQucSZjvcqR.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;速度确实快不少，但是价格和效果都差不多&lt;br/&gt;Hydrogen：&lt;br/&gt;29min9.19M $2.63&lt;br/&gt;Helium：&lt;br/&gt;15min 4.30M $2.49&lt;br/&gt;#Gemini #helium #google&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2134298070720671744/img/WCkMNXQucSZjvcqR.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fchimpai/status/2134300660074229985</guid>
+      <pubDate>Sat, 19 Dec 2026 14:51:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>女儿上小学了，AI时代，下一代学什么？ https://x.com/i/article/2123423503206744064</title>
+      <link>https://x.com/fchimpai/status/2123424480060162147</link>
+      <description>&lt;p&gt;女儿上小学了，AI时代，下一代学什么？ https://x.com/i/article/2123423503206744064&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;女儿上小学了，AI时代，下一代学什么？ https://x.com/i/article/2123423503206744064&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fchimpai/status/2123424480060162147</guid>
+      <pubDate>Thu, 19 Nov 2026 14:33:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>GLP-1 的收入已经是 Anthropic 加 OpenAI 的总和的 2 倍，已经可以想象智力的绝大部分</title>
+      <link>https://x.com/fchimpai/status/2110349861132571019</link>
+      <description>&lt;p&gt;GLP-1 的收入已经是 Anthropic 加 OpenAI 的总和的 2 倍，已经可以想象智力的绝大部分价值开始在应用端慢慢展开，历史总是押韵&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;GLP-1 的收入已经是 Anthropic 加 OpenAI 的总和的 2 倍，已经可以想象智力的绝大部分价值开始在应用端慢慢展开，历史总是押韵&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fchimpai/status/2110349861132571019</guid>
+      <pubDate>Wed, 14 Oct 2026 12:39:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>a16z 的报告上说了两点我很有感触： 1. 付费用户比例比想象中少很多，且付费用户中前 </title>
+      <link>https://x.com/fchimpai/status/2107409705866031600</link>
+      <description>&lt;p&gt;a16z 的报告上说了两点我很有感触：&lt;br/&gt;1. 付费用户比例比想象中少很多，且付费用户中前 10%的用户贡献了 50%的 token 消耗，前 1%贡献了 20%，还是只有少数人在真正使用 AI，人类智力的非线性划分在加剧&lt;br/&gt;2. 报告里说 personal agent 可能是一个机会，但是最近的体验是这个场景大概率要让人失望，太多矛盾的东西，普适需求太难了&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;a16z 的报告上说了两点我很有感触：&lt;br/&gt;1. 付费用户比例比想象中少很多，且付费用户中前 10%的用户贡献了 50%的 token 消耗，前 1%贡献了 20%，还是只有少数人在真正使用 AI，人类智力的非线性划分在加剧&lt;br/&gt;2. 报告里说 personal agent 可能是一个机会，但是最近的体验是这个场景大概率要让人失望，太多矛盾的东西，普适需求太难了&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fchimpai/status/2107409705866031600</guid>
+      <pubDate>Tue, 06 Oct 2026 09:56:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>Opus现在太无敌了，模型又强，给的又多，Tibo快点想想办法 @thsottiaux</title>
+      <link>https://x.com/fchimpai/status/2107358502226432050</link>
+      <description>&lt;p&gt;Opus现在太无敌了，模型又强，给的又多，Tibo快点想想办法 @thsottiaux&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HT7W6uEbwAAD5yn.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Opus现在太无敌了，模型又强，给的又多，Tibo快点想想办法 @thsottiaux&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HT7W6uEbwAAD5yn.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fchimpai/status/2107358502226432050</guid>
+      <pubDate>Tue, 06 Oct 2026 06:33:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>https://x.com/i/article/2100235525424898048</title>
+      <link>https://x.com/fchimpai/status/2100235939549433983</link>
+      <description>&lt;p&gt;https://x.com/i/article/2100235525424898048&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;https://x.com/i/article/2100235525424898048&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fchimpai/status/2100235939549433983</guid>
+      <pubDate>Wed, 16 Sep 2026 14:50:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>Media post</title>
+      <link>https://x.com/fchimpai/status/2099885580805169414</link>
+      <description>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HSRKx7wbQAAakOZ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HSRKx7wbQAAakOZ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fchimpai/status/2099885580805169414</guid>
+      <pubDate>Tue, 15 Sep 2026 15:38:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>https://x.com/i/article/2099497918369787904</title>
+      <link>https://x.com/fchimpai/status/2099499312694579393</link>
+      <description>&lt;p&gt;https://x.com/i/article/2099497918369787904&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;https://x.com/i/article/2099497918369787904&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fchimpai/status/2099499312694579393</guid>
+      <pubDate>Mon, 14 Sep 2026 14:03:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>https://x.com/i/article/2098771721423831040</title>
+      <link>https://x.com/fchimpai/status/2098772317333803029</link>
+      <description>&lt;p&gt;https://x.com/i/article/2098771721423831040&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;https://x.com/i/article/2098771721423831040&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fchimpai/status/2098772317333803029</guid>
+      <pubDate>Sat, 12 Sep 2026 13:54:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>https://x.com/i/article/2098376639998824448</title>
+      <link>https://x.com/fchimpai/status/2098377330968166505</link>
+      <description>&lt;p&gt;https://x.com/i/article/2098376639998824448&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;https://x.com/i/article/2098376639998824448&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fchimpai/status/2098377330968166505</guid>
+      <pubDate>Fri, 11 Sep 2026 11:45:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>今天早上突然被一个小事击中了。 我看中了一款产品，研究了半天，觉得挺好。结果我老</title>
+      <link>https://x.com/fchimpai/status/2098206453995880941</link>
+      <description>&lt;p&gt;今天早上突然被一个小事击中了。&lt;br/&gt;&lt;br/&gt;我看中了一款产品，研究了半天，觉得挺好。结果我老婆说：GPT推荐的是另一款。&lt;br/&gt;&lt;br/&gt;我竟然一瞬间毫无反驳的勇气和逻辑，觉得它说的大概率比我对。&lt;br/&gt;&lt;br/&gt;突然意识到，换个角度看AGI这个问题，是不是已经有一个意志凌驾于我们之上了？&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;今天早上突然被一个小事击中了。&lt;br/&gt;&lt;br/&gt;我看中了一款产品，研究了半天，觉得挺好。结果我老婆说：GPT推荐的是另一款。&lt;br/&gt;&lt;br/&gt;我竟然一瞬间毫无反驳的勇气和逻辑，觉得它说的大概率比我对。&lt;br/&gt;&lt;br/&gt;突然意识到，换个角度看AGI这个问题，是不是已经有一个意志凌驾于我们之上了？&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fchimpai/status/2098206453995880941</guid>
+      <pubDate>Fri, 11 Sep 2026 00:26:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>https://x.com/i/article/2097970349597986820</title>
+      <link>https://x.com/fchimpai/status/2097970725395239396</link>
+      <description>&lt;p&gt;https://x.com/i/article/2097970349597986820&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;https://x.com/i/article/2097970349597986820&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fchimpai/status/2097970725395239396</guid>
+      <pubDate>Thu, 10 Sep 2026 08:49:34 +0000</pubDate>
+    </item>
+  </channel>
+</rss>

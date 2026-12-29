@@ -6,7 +6,19 @@
     <description>Posts from x.com/abskoop</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 29 Dec 2026 08:56:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:57:37 +0000</lastBuildDate>
+    <item>
+      <title>AirPods Pro 3 的固件目录版本号写错了，写成 91 开头的超大数字，导致 iPhone 每次连</title>
+      <link>https://x.com/abskoop/status/2137850518408249551</link>
+      <description>&lt;p&gt;AirPods Pro 3 的固件目录版本号写错了，写成 91 开头的超大数字，导致 iPhone 每次连接都误以为有新固件、反复下载并堆积在 系统数据 里，最多能吃掉几十甚至上百 GB，而且目前苹果还没修复，我拿手头的耳机试了几下，果然系统数据的容量不断在变化🤤&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HasrlDEbwAEF-xa.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2137850363621564416/img/Z86BwwLsBUjeepCY.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;AirPods Pro 3 的固件目录版本号写错了，写成 91 开头的超大数字，导致 iPhone 每次连接都误以为有新固件、反复下载并堆积在 系统数据 里，最多能吃掉几十甚至上百 GB，而且目前苹果还没修复，我拿手头的耳机试了几下，果然系统数据的容量不断在变化🤤&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HasrlDEbwAEF-xa.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2137850363621564416/img/Z86BwwLsBUjeepCY.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/abskoop/status/2137850518408249551</guid>
+      <pubDate>Tue, 29 Dec 2026 09:57:37 +0000</pubDate>
+    </item>
     <item>
       <title>有京东plus会员的同学 可以用1积分 兑换智谱大模型Token Plan 每天早上10放🤓可以蹲一</title>
       <link>https://x.com/abskoop/status/2137835113119654228</link>

@@ -6,7 +6,17 @@
     <description>Posts from x.com/BlockBeatsAsia</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 29 Dec 2026 07:45:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:50:41 +0000</lastBuildDate>
+    <item>
+      <title>Claude 这次可能真封错人了。 一名中国程序员 @WildVariable01 连续被封了两个付费账</title>
+      <link>https://x.com/BlockBeatsAsia/status/2137848772042391703</link>
+      <description>&lt;p&gt;Claude 这次可能真封错人了。&lt;br/&gt;&lt;br/&gt;一名中国程序员 @WildVariable01 连续被封了两个付费账号，一气之下，反手拆解了 @claudeai  客户端，结果发现了一段涉嫌侵犯用户隐私的代码。&lt;br/&gt;&lt;br/&gt;据其测试，这段代码发起了 153 次系统查询，生成了一份包含 136 项信息的报告。&lt;br/&gt;&lt;br/&gt;- 电脑使用的显卡型号&lt;br/&gt;- 是否开启网络代理&lt;br/&gt;- 设备是否由企业管理&lt;br/&gt;- Claude 窗口内每 5 秒的键盘和鼠标操作次数&lt;br/&gt;&lt;br/&gt;12 月 27 日，调查结果公开，相关帖子浏览量迅速突破百万。仅仅 33 小时后，Claude 新版桌面客户端便移除了相关代码。&lt;br/&gt;&lt;br/&gt;@AnthropicAI 解释称，这是为了打击批量注册和账号倒卖而进行的测试，并未读取用户聊天内容。&lt;br/&gt;&lt;br/&gt;12 月 29 日，Anthropic 进一步承认，相关权限超出了测试所需范围，正在删除此前收集的数据。iOS 和安卓客户端也存在相关代码，仍待后续更新移除。&lt;br/&gt;&lt;br/&gt;至于这段代码是否直接导致该程序员被封号，目前尚无定论。&lt;br/&gt;&lt;br/&gt;以前是他每月花 200 美元请 Claude 检查代码。&lt;br/&gt;&lt;br/&gt;这一次，轮到他检查 Claude 的代码了。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2137830064276525056/img/1ygAWnUPq-elzj1s.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Claude 这次可能真封错人了。&lt;br/&gt;&lt;br/&gt;一名中国程序员 @WildVariable01 连续被封了两个付费账号，一气之下，反手拆解了 @claudeai  客户端，结果发现了一段涉嫌侵犯用户隐私的代码。&lt;br/&gt;&lt;br/&gt;据其测试，这段代码发起了 153 次系统查询，生成了一份包含 136 项信息的报告。&lt;br/&gt;&lt;br/&gt;- 电脑使用的显卡型号&lt;br/&gt;- 是否开启网络代理&lt;br/&gt;- 设备是否由企业管理&lt;br/&gt;- Claude 窗口内每 5 秒的键盘和鼠标操作次数&lt;br/&gt;&lt;br/&gt;12 月 27 日，调查结果公开，相关帖子浏览量迅速突破百万。仅仅 33 小时后，Claude 新版桌面客户端便移除了相关代码。&lt;br/&gt;&lt;br/&gt;@AnthropicAI 解释称，这是为了打击批量注册和账号倒卖而进行的测试，并未读取用户聊天内容。&lt;br/&gt;&lt;br/&gt;12 月 29 日，Anthropic 进一步承认，相关权限超出了测试所需范围，正在删除此前收集的数据。iOS 和安卓客户端也存在相关代码，仍待后续更新移除。&lt;br/&gt;&lt;br/&gt;至于这段代码是否直接导致该程序员被封号，目前尚无定论。&lt;br/&gt;&lt;br/&gt;以前是他每月花 200 美元请 Claude 检查代码。&lt;br/&gt;&lt;br/&gt;这一次，轮到他检查 Claude 的代码了。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2137830064276525056/img/1ygAWnUPq-elzj1s.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2137848772042391703</guid>
+      <pubDate>Tue, 29 Dec 2026 09:50:41 +0000</pubDate>
+    </item>
     <item>
       <title>老黑 @CryptoHayes 这次买 $VVV，均价比上次高了近 53%，买入量却是上次的 3.7 倍。 </title>
       <link>https://x.com/BlockBeatsAsia/status/2137817143055917168</link>
@@ -1150,16 +1160,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZum5MibMAAZ4pA.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2133728963604496773</guid>
       <pubDate>Fri, 18 Dec 2026 01:00:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>.@a16z 发布 2027 年科技趋势预测，下一轮 AI 投资机会在哪里？ 12 月 16 日，a16z 邀</title>
-      <link>https://x.com/BlockBeatsAsia/status/2133543987793272870</link>
-      <description>&lt;p&gt;.@a16z 发布 2027 年科技趋势预测，下一轮 AI 投资机会在哪里？&lt;br/&gt;&lt;br/&gt;12 月 16 日，a16z 邀请 11 位投资人共同展望 2027 年科技行业的发展趋势。从数字世界走向物理世界，AI 的下一轮创新可能不再局限于大模型本身。&lt;br/&gt;&lt;br/&gt;我们将此次讨论浓缩为五大方向：&lt;br/&gt;&lt;br/&gt;1️⃣ AI 硬件设计：从编写代码走向芯片设计与机械工程。&lt;br/&gt;&lt;br/&gt;2️⃣ 制造业降本：通过 AI 模拟、测试和快速迭代，复制 SpaceX 式的降本路径。&lt;br/&gt;&lt;br/&gt;3️⃣ AI 科学家：从学习人类知识走向自主实验、研究与持续学习。&lt;br/&gt;&lt;br/&gt;4️⃣ 生物计算与医疗机器人：探索新型计算架构，扩大医疗服务能力。&lt;br/&gt;&lt;br/&gt;5️⃣ 网络安全：AI 防御智能体与持续安全测试或将成为企业新的竞争壁垒。&lt;br/&gt;&lt;br/&gt;过去几年，AI 带来了数字世界的生产力革命。2027 年，AI 的下一轮竞争或将围绕如何改造物理世界展开。&lt;br/&gt;&lt;br/&gt;3 分钟看完 a16z 对2 027 年的最新展望。👇&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2133486348472561664/img/hs_7ui1-HiOhrXVJ.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;.@a16z 发布 2027 年科技趋势预测，下一轮 AI 投资机会在哪里？&lt;br/&gt;&lt;br/&gt;12 月 16 日，a16z 邀请 11 位投资人共同展望 2027 年科技行业的发展趋势。从数字世界走向物理世界，AI 的下一轮创新可能不再局限于大模型本身。&lt;br/&gt;&lt;br/&gt;我们将此次讨论浓缩为五大方向：&lt;br/&gt;&lt;br/&gt;1️⃣ AI 硬件设计：从编写代码走向芯片设计与机械工程。&lt;br/&gt;&lt;br/&gt;2️⃣ 制造业降本：通过 AI 模拟、测试和快速迭代，复制 SpaceX 式的降本路径。&lt;br/&gt;&lt;br/&gt;3️⃣ AI 科学家：从学习人类知识走向自主实验、研究与持续学习。&lt;br/&gt;&lt;br/&gt;4️⃣ 生物计算与医疗机器人：探索新型计算架构，扩大医疗服务能力。&lt;br/&gt;&lt;br/&gt;5️⃣ 网络安全：AI 防御智能体与持续安全测试或将成为企业新的竞争壁垒。&lt;br/&gt;&lt;br/&gt;过去几年，AI 带来了数字世界的生产力革命。2027 年，AI 的下一轮竞争或将围绕如何改造物理世界展开。&lt;br/&gt;&lt;br/&gt;3 分钟看完 a16z 对2 027 年的最新展望。👇&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2133486348472561664/img/hs_7ui1-HiOhrXVJ.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2133543987793272870</guid>
-      <pubDate>Thu, 17 Dec 2026 12:45:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
