@@ -6,7 +6,33 @@
     <description>Posts from x.com/bboczeng</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 29 Dec 2026 03:58:50 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 05:52:56 +0000</lastBuildDate>
+    <item>
+      <title>哦是evaporated milk，就是脱水牛奶😂</title>
+      <link>https://x.com/bboczeng/status/2137788941659148413</link>
+      <description>&lt;p&gt;哦是evaporated milk，就是脱水牛奶😂&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;哦是evaporated milk，就是脱水牛奶😂&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2137788941659148413</guid>
+      <pubDate>Tue, 29 Dec 2026 05:52:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>截止美国时间周一晚间，古巴战争的最新事态更新： 1. 古巴已要求联合国安全理事会及联</title>
+      <link>https://x.com/bboczeng/status/2137781039263261122</link>
+      <description>&lt;p&gt;截止美国时间周一晚间，古巴战争的最新事态更新：&lt;br/&gt;&lt;br/&gt;1. 古巴已要求联合国安全理事会及联合国大会召开紧急会议。&lt;br/&gt;2. 联合国秘书长古特雷斯谴责美国军事行动，认为其违反国际法及《联合国宪章》。&lt;br/&gt;3. 中国和俄罗斯随后也提出召开相关会议的要求。&lt;br/&gt;4. 联合国安理会预计于12月29日上午举行公开会议。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;截止美国时间周一晚间，古巴战争的最新事态更新：&lt;br/&gt;&lt;br/&gt;1. 古巴已要求联合国安全理事会及联合国大会召开紧急会议。&lt;br/&gt;2. 联合国秘书长古特雷斯谴责美国军事行动，认为其违反国际法及《联合国宪章》。&lt;br/&gt;3. 中国和俄罗斯随后也提出召开相关会议的要求。&lt;br/&gt;4. 联合国安理会预计于12月29日上午举行公开会议。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2137781039263261122</guid>
+      <pubDate>Tue, 29 Dec 2026 05:21:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>想在家里自己做 最后两瓶白白的是什么？ 一个好像是condensed milk，另一个是？</title>
+      <link>https://x.com/bboczeng/status/2137777684981981504</link>
+      <description>&lt;p&gt;想在家里自己做&lt;br/&gt;&lt;br/&gt;最后两瓶白白的是什么？&lt;br/&gt;&lt;br/&gt;一个好像是condensed milk，另一个是？&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/666LoneRanger/status/2137542772379054424"&gt;@666LoneRanger&lt;/a&gt;&lt;/p&gt;&lt;p&gt;这才是正宗的港式奶茶，也是香港人从小喝到大的奶茶。&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2137542718477987840/img/xCmyrrrd0kdisTHN.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;想在家里自己做&lt;br/&gt;&lt;br/&gt;最后两瓶白白的是什么？&lt;br/&gt;&lt;br/&gt;一个好像是condensed milk，另一个是？&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/666LoneRanger/status/2137542772379054424"&gt;@666LoneRanger&lt;/a&gt;&lt;/p&gt;&lt;p&gt;这才是正宗的港式奶茶，也是香港人从小喝到大的奶茶。&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2137542718477987840/img/xCmyrrrd0kdisTHN.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/bboczeng/status/2137777684981981504</guid>
+      <pubDate>Tue, 29 Dec 2026 05:08:12 +0000</pubDate>
+    </item>
     <item>
       <title>原来，xAI改用C++重写的用意这么深 是为了提高xAI GPU集群的利用率，将利用率提高到了</title>
       <link>https://x.com/bboczeng/status/2137760228326453561</link>
@@ -926,34 +952,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/NFT_Chen/status/2136902238857818133"&gt;@NFT_Chen&lt;/a&gt;&lt;/p&gt;&lt;p&gt;🔥牛逼！KV缓存真的大有突破！威斯康星大学中国博士生蔡泽凡+Adobe团队新作LastKV：最后一层KV就够了，内存直接砍到1/10，性能还更强！大模型推理最痛的KV缓存终于被狠狠砍了一刀！&lt;br/&gt;&lt;br/&gt;传统Transformer每层都存自己的KV，深度×长度，显存爆炸。&lt;br/&gt;&lt;br/&gt;LastKV让所有层共享已完成上下文的最后一层KV，把深层过去表示直接喂回未来浅层，形成跨时间+深度的循环，同时几乎不牺牲并行训练。&lt;br/&gt;&lt;br/&gt;关键发现和成果：&lt;br/&gt;🔹内存狂砍：3B模型128K上下文，KV从36 GiB骤降至3.75 GiB，约10倍，仅原大小10%左右，1.3B视频模型从11.2减少至2.0 GiB，长期缓存趋向1/L。&lt;br/&gt;&lt;br/&gt;🔹性能不降反升：语言建模、状态追踪、新视图合成、视频生成四大任务匹配或超越标准Transformer。RULER长上下文检索领先（124M: 20.05 vs 16.52），状态追踪全面胜出，新视图PSNR更高，视频用户研究大胜（1.3B: 355 vs 85票）。&lt;br/&gt;&lt;br/&gt;🔹训练友好：chunk内标准并行注意力，chunk间循环共享，训练步长仅约1.1倍开销，梯度还能通过共享KV回传更早计算。&lt;br/&gt;&lt;br/&gt;🔹已开源落地：支持LLM、视频生成、新视图合成，GitHub+项目页可直接跑，8B续训也验证有效，基准均值提升。&lt;br/&gt;&lt;br/&gt;把“深层历史”变成所有层的共享循环状态，既省内存又增强表达。&lt;br/&gt;&lt;br/&gt;代码和论文已公开，值得一试！&lt;br/&gt;&lt;br/&gt;#KVCache #LastKV #大模型 #Transformer #AI论文 #长上下文 #Adobe #UWMadison&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HafNQEsakAAvGdk.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HafNQEub0AAUJc7.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HafNQEuaYAA-hZP.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HafNQE0bYAAJGK4.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/bboczeng/status/2136989008832168086</guid>
       <pubDate>Sun, 27 Dec 2026 00:54:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>RT @bboczeng: 其实我现在也理解，为什么总有机构，fund和所谓family office想要创造alpha，让几个年</title>
-      <link>https://x.com/bboczeng/status/2136986822437970114</link>
-      <description>&lt;p&gt;其实我现在也理解，为什么总有机构，fund和所谓family office想要创造alpha，让几个年轻人管钱，天天brain storm，想几个新主意，买一些内幕消息，订阅一下白毛女和citrini，证明自己比spy走得更好&lt;br/&gt;&lt;br/&gt;其实，如果你有citadel那样的人才和规模，你说你能跑赢大盘，那我也信&lt;br/&gt;&lt;br/&gt;但我们反反复复已经发现的事实难道不是：赚钱的时候其实都是牛市；只要大盘走熊，这群人的策略全部止不住大亏？&lt;br/&gt;&lt;br/&gt;在电梯里做俯卧撑，这也算是alpha？&lt;br/&gt;&lt;br/&gt;这本质，和跪在不受自己控制的大盘面前，祈祷他今年走牛，牛到你妈都不认识有什么区别？&lt;br/&gt;&lt;br/&gt;就这样还能让无数粉丝给自己的“内幕消息”付钱&lt;br/&gt;&lt;br/&gt;我也是醉了&lt;br/&gt;&lt;br/&gt;看来人还是逃离不了赌博的欲望，总觉得自己能赢，总觉得自己再努力一点，再努力了解一下行业的内幕，就能赢&lt;br/&gt;&lt;br/&gt;内幕都是陷阱，了解越多你亏的越多&lt;br/&gt;&lt;br/&gt;在随时变幻的大势面前，个体反而是注定要输的&lt;br/&gt;&lt;br/&gt;只有放弃赌博，all in大盘，才能保你家族财富50年以上&lt;br/&gt;&lt;br/&gt;spy如果都亏了，你自己选的个股还能赢？各位自己去想一想吧&lt;br/&gt;&lt;br/&gt;谢谢&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;其实我现在也理解，为什么总有机构，fund和所谓family office想要创造alpha，让几个年轻人管钱，天天brain storm，想几个新主意，买一些内幕消息，订阅一下白毛女和citrini，证明自己比spy走得更好&lt;br/&gt;&lt;br/&gt;其实，如果你有citadel那样的人才和规模，你说你能跑赢大盘，那我也信&lt;br/&gt;&lt;br/&gt;但我们反反复复已经发现的事实难道不是：赚钱的时候其实都是牛市；只要大盘走熊，这群人的策略全部止不住大亏？&lt;br/&gt;&lt;br/&gt;在电梯里做俯卧撑，这也算是alpha？&lt;br/&gt;&lt;br/&gt;这本质，和跪在不受自己控制的大盘面前，祈祷他今年走牛，牛到你妈都不认识有什么区别？&lt;br/&gt;&lt;br/&gt;就这样还能让无数粉丝给自己的“内幕消息”付钱&lt;br/&gt;&lt;br/&gt;我也是醉了&lt;br/&gt;&lt;br/&gt;看来人还是逃离不了赌博的欲望，总觉得自己能赢，总觉得自己再努力一点，再努力了解一下行业的内幕，就能赢&lt;br/&gt;&lt;br/&gt;内幕都是陷阱，了解越多你亏的越多&lt;br/&gt;&lt;br/&gt;在随时变幻的大势面前，个体反而是注定要输的&lt;br/&gt;&lt;br/&gt;只有放弃赌博，all in大盘，才能保你家族财富50年以上&lt;br/&gt;&lt;br/&gt;spy如果都亏了，你自己选的个股还能赢？各位自己去想一想吧&lt;br/&gt;&lt;br/&gt;谢谢&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2136986822437970114</guid>
-      <pubDate>Sun, 27 Dec 2026 00:45:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>其实我现在也理解，为什么总有机构，fund和所谓family office想要创造alpha，让几个年</title>
-      <link>https://x.com/bboczeng/status/2136986788292133015</link>
-      <description>&lt;p&gt;其实我现在也理解，为什么总有机构，fund和所谓family office想要创造alpha，让几个年轻人管钱，天天brain storm，想几个新主意，买一些内幕消息，订阅一下白毛女和citrini，证明自己比spy走得更好&lt;br/&gt;&lt;br/&gt;其实，如果你有citadel那样的人才和规模，你说你能跑赢大盘，那我也信&lt;br/&gt;&lt;br/&gt;但我们反反复复已经发现的事实难道不是：赚钱的时候其实都是牛市；只要大盘走熊，这群人的策略全部止不住大亏？&lt;br/&gt;&lt;br/&gt;在电梯里做俯卧撑，这也算是alpha？&lt;br/&gt;&lt;br/&gt;这本质，和跪在不受自己控制的大盘面前，祈祷他今年走牛，牛到你妈都不认识有什么区别？&lt;br/&gt;&lt;br/&gt;就这样还能让无数粉丝给自己的“内幕消息”付钱&lt;br/&gt;&lt;br/&gt;我也是醉了&lt;br/&gt;&lt;br/&gt;看来人还是逃离不了赌博的欲望，总觉得自己能赢，总觉得自己再努力一点，再努力了解一下行业的内幕，就能赢&lt;br/&gt;&lt;br/&gt;内幕都是陷阱，了解越多你亏的越多&lt;br/&gt;&lt;br/&gt;在随时变幻的大势面前，个体反而是注定要输的&lt;br/&gt;&lt;br/&gt;只有放弃赌博，all in大盘，才能保你家族财富50年以上&lt;br/&gt;&lt;br/&gt;spy如果都亏了，你自己选的个股还能赢？各位自己去想一想吧&lt;br/&gt;&lt;br/&gt;谢谢&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/bboczeng/status/2136717615464947788"&gt;@bboczeng&lt;/a&gt;&lt;/p&gt;&lt;p&gt;保住现金流，&lt;br/&gt;&lt;br/&gt;1）持有现金&lt;br/&gt;&lt;br/&gt;2）持有SGOV&lt;br/&gt;&lt;br/&gt;3）等资产继续崩盘&lt;br/&gt;&lt;br/&gt;谢谢你。付鹏&lt;br/&gt;&lt;br/&gt;希望2027，我们能一起见证一波大的&lt;br/&gt;&lt;br/&gt;这绝对不是某些人口中羡慕嫉妒恨的“运气”&lt;br/&gt;&lt;br/&gt;而是历史的必然&lt;br/&gt;&lt;br/&gt;而且，如果暴跌算我的运气&lt;br/&gt;&lt;br/&gt;那be，aehr，nok暴涨了算什么，&lt;br/&gt;&lt;br/&gt;算你“牛逼”？&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;其实我现在也理解，为什么总有机构，fund和所谓family office想要创造alpha，让几个年轻人管钱，天天brain storm，想几个新主意，买一些内幕消息，订阅一下白毛女和citrini，证明自己比spy走得更好&lt;br/&gt;&lt;br/&gt;其实，如果你有citadel那样的人才和规模，你说你能跑赢大盘，那我也信&lt;br/&gt;&lt;br/&gt;但我们反反复复已经发现的事实难道不是：赚钱的时候其实都是牛市；只要大盘走熊，这群人的策略全部止不住大亏？&lt;br/&gt;&lt;br/&gt;在电梯里做俯卧撑，这也算是alpha？&lt;br/&gt;&lt;br/&gt;这本质，和跪在不受自己控制的大盘面前，祈祷他今年走牛，牛到你妈都不认识有什么区别？&lt;br/&gt;&lt;br/&gt;就这样还能让无数粉丝给自己的“内幕消息”付钱&lt;br/&gt;&lt;br/&gt;我也是醉了&lt;br/&gt;&lt;br/&gt;看来人还是逃离不了赌博的欲望，总觉得自己能赢，总觉得自己再努力一点，再努力了解一下行业的内幕，就能赢&lt;br/&gt;&lt;br/&gt;内幕都是陷阱，了解越多你亏的越多&lt;br/&gt;&lt;br/&gt;在随时变幻的大势面前，个体反而是注定要输的&lt;br/&gt;&lt;br/&gt;只有放弃赌博，all in大盘，才能保你家族财富50年以上&lt;br/&gt;&lt;br/&gt;spy如果都亏了，你自己选的个股还能赢？各位自己去想一想吧&lt;br/&gt;&lt;br/&gt;谢谢&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/bboczeng/status/2136717615464947788"&gt;@bboczeng&lt;/a&gt;&lt;/p&gt;&lt;p&gt;保住现金流，&lt;br/&gt;&lt;br/&gt;1）持有现金&lt;br/&gt;&lt;br/&gt;2）持有SGOV&lt;br/&gt;&lt;br/&gt;3）等资产继续崩盘&lt;br/&gt;&lt;br/&gt;谢谢你。付鹏&lt;br/&gt;&lt;br/&gt;希望2027，我们能一起见证一波大的&lt;br/&gt;&lt;br/&gt;这绝对不是某些人口中羡慕嫉妒恨的“运气”&lt;br/&gt;&lt;br/&gt;而是历史的必然&lt;br/&gt;&lt;br/&gt;而且，如果暴跌算我的运气&lt;br/&gt;&lt;br/&gt;那be，aehr，nok暴涨了算什么，&lt;br/&gt;&lt;br/&gt;算你“牛逼”？&lt;br/&gt;&lt;br/&gt;😅😅😅&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2136986788292133015</guid>
-      <pubDate>Sun, 27 Dec 2026 00:45:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>AI让人类出现了新的阶层 Anthropic 和 OpenAI员工，拿着几个亿的资产全世界躺平 其他</title>
-      <link>https://x.com/bboczeng/status/2136984739311677443</link>
-      <description>&lt;p&gt;AI让人类出现了新的阶层&lt;br/&gt;&lt;br/&gt;Anthropic 和 OpenAI员工，拿着几个亿的资产全世界躺平&lt;br/&gt;&lt;br/&gt;其他人活着还有什么意义呢？&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/unusual_whales/status/2136900100458676648"&gt;@unusual_whales&lt;/a&gt;&lt;/p&gt;&lt;p&gt;房地产经纪人告诉《财富》杂志，Anthropic、$ANT 和 OpenAI 的员工正在寻求用他们的新财富建造家庭住宅，预算通常为 1000 万至 2000 万美元。&lt;/p&gt;&lt;p&gt;Anthropic, $ANT, and OpenAI employees are looking to build family compounds with their new wealth, often with $10 million to $20 million budgets, real estate agents tell Fortune.&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;AI让人类出现了新的阶层&lt;br/&gt;&lt;br/&gt;Anthropic 和 OpenAI员工，拿着几个亿的资产全世界躺平&lt;br/&gt;&lt;br/&gt;其他人活着还有什么意义呢？&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/unusual_whales/status/2136900100458676648"&gt;@unusual_whales&lt;/a&gt;&lt;/p&gt;&lt;p&gt;房地产经纪人告诉《财富》杂志，Anthropic、$ANT 和 OpenAI 的员工正在寻求用他们的新财富建造家庭住宅，预算通常为 1000 万至 2000 万美元。&lt;/p&gt;&lt;p&gt;Anthropic, $ANT, and OpenAI employees are looking to build family compounds with their new wealth, often with $10 million to $20 million budgets, real estate agents tell Fortune.&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/bboczeng/status/2136984739311677443</guid>
-      <pubDate>Sun, 27 Dec 2026 00:37:19 +0000</pubDate>
     </item>
   </channel>
 </rss>

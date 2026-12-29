@@ -6,7 +6,15 @@
     <description>Posts from x.com/Polymarket</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 29 Dec 2026 04:23:18 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 05:04:00 +0000</lastBuildDate>
+    <item>
+      <title>突发新闻：美国军队正在为美国驻古巴大使馆可能的撤离做准备，官员警告说商业航班可能</title>
+      <link>https://x.com/Polymarket/status/2137776626285023323</link>
+      <description>&lt;p&gt;突发新闻：美国军队正在为美国驻古巴大使馆可能的撤离做准备，官员警告说商业航班可能无法使用。&lt;/p&gt;&lt;p&gt;BREAKING: U.S. forces prepare for potential evacuation of the American embassy in Cuba, with officials warning commercial flights may not be available.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;突发新闻：美国军队正在为美国驻古巴大使馆可能的撤离做准备，官员警告说商业航班可能无法使用。&lt;/p&gt;&lt;p&gt;BREAKING: U.S. forces prepare for potential evacuation of the American embassy in Cuba, with officials warning commercial flights may not be available.&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/Polymarket/status/2137776626285023323</guid>
+      <pubDate>Tue, 29 Dec 2026 05:04:00 +0000</pubDate>
+    </item>
     <item>
       <title>突发新闻：乌干达军事首长誓言要组织“乌干达历史上最大规模的示威活动”以支持古巴。</title>
       <link>https://x.com/Polymarket/status/2137766383811477899</link>
@@ -856,14 +864,6 @@
       <content:encoded>&lt;p&gt;突发新闻：特朗普透露，马可·卢比奥就在昨晚向古巴领导人展示了美国对“新的自由”古巴的愿景。&lt;/p&gt;&lt;p&gt;BREAKING: Trump reveals Marco Rubio presented Cuba&amp;#x27;s leaders with a U.S. vision for a &amp;quot;new &amp;amp; free&amp;quot; Cuba as recently as last night.&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/Polymarket/status/2137564102805606419</guid>
       <pubDate>Mon, 28 Dec 2026 14:59:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>突发事件：特朗普总统警告古巴，如果对美国进行报复，将面临“严重、毁灭性和压倒性的</title>
-      <link>https://x.com/Polymarket/status/2137563771623096789</link>
-      <description>&lt;p&gt;突发事件：特朗普总统警告古巴，如果对美国进行报复，将面临“严重、毁灭性和压倒性的攻击”。&lt;/p&gt;&lt;p&gt;BREAKING: President Trump warns Cuba will face a &amp;quot;crippling, devastating &amp;amp; overwhelming attack&amp;quot; if it retaliates against the U.S.&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;突发事件：特朗普总统警告古巴，如果对美国进行报复，将面临“严重、毁灭性和压倒性的攻击”。&lt;/p&gt;&lt;p&gt;BREAKING: President Trump warns Cuba will face a &amp;quot;crippling, devastating &amp;amp; overwhelming attack&amp;quot; if it retaliates against the U.S.&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/Polymarket/status/2137563771623096789</guid>
-      <pubDate>Mon, 28 Dec 2026 14:58:11 +0000</pubDate>
     </item>
   </channel>
 </rss>
