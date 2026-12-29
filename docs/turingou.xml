@@ -6,7 +6,15 @@
     <description>Posts from x.com/turingou</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 29 Dec 2026 06:58:03 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 07:53:51 +0000</lastBuildDate>
+    <item>
+      <title>最近的 3D 模拟进展非常疯狂，我发现甚至有一些对于服装的模拟，已经不再限于使用现成</title>
+      <link>https://x.com/turingou/status/2137819372349718557</link>
+      <description>&lt;p&gt;最近的 3D 模拟进展非常疯狂，我发现甚至有一些对于服装的模拟，已经不再限于使用现成的专业级软件进行 computer use 控制来进行仿真。&lt;br/&gt;&lt;br/&gt;因为仿真和制造之间的间隙，很多通过人的重复工作来进行，无法在短期内进行替代，因为 AI 还无法控制大型自动化横机以及最重要的裁缝部门。&lt;br/&gt;&lt;br/&gt;最大的瓶颈无法在短期内被解决的情况下，有大量的上层需求，尤其是设计需求开始转向最基本的从纱线做布料的仿真。&lt;br/&gt;&lt;br/&gt;软件的界限已经变得非常模糊，我相信以后不再会有上层软件，全部的软件都会直接使用底层的引擎来进行编解码。语言模型还未处理完所有人类语言的间间隔，但已经把机器语言的间隔给打破了。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;最近的 3D 模拟进展非常疯狂，我发现甚至有一些对于服装的模拟，已经不再限于使用现成的专业级软件进行 computer use 控制来进行仿真。&lt;br/&gt;&lt;br/&gt;因为仿真和制造之间的间隙，很多通过人的重复工作来进行，无法在短期内进行替代，因为 AI 还无法控制大型自动化横机以及最重要的裁缝部门。&lt;br/&gt;&lt;br/&gt;最大的瓶颈无法在短期内被解决的情况下，有大量的上层需求，尤其是设计需求开始转向最基本的从纱线做布料的仿真。&lt;br/&gt;&lt;br/&gt;软件的界限已经变得非常模糊，我相信以后不再会有上层软件，全部的软件都会直接使用底层的引擎来进行编解码。语言模型还未处理完所有人类语言的间间隔，但已经把机器语言的间隔给打破了。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/turingou/status/2137819372349718557</guid>
+      <pubDate>Tue, 29 Dec 2026 07:53:51 +0000</pubDate>
+    </item>
     <item>
       <title>这个好好啊，直接在家里，不需要依赖嘉立创，就可以做所有电子产品了</title>
       <link>https://x.com/turingou/status/2137805327924187413</link>
