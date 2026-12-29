@@ -54,6 +54,16 @@
       <pubDate>Mon, 28 Dec 2026 18:33:44 +0000</pubDate>
     </item>
     <item>
+      <title>RT @CuiMao: 大家好，我是CuiMao 今天，我怀着无比激动的心情，向大家介绍我事业的一部分，也是我</title>
+      <link>https://x.com/CuiMao/status/2137543856107528300</link>
+      <description>&lt;p&gt;大家好，我是CuiMao&lt;br/&gt;&lt;br/&gt;今天，我怀着无比激动的心情，向大家介绍我事业的一部分，也是我将长期投入和支持的AI公益计划。&lt;br/&gt;&lt;br/&gt;我会将自己拥有的有限算力设备，以开源模型 Token 的形式，免费提供给有需要的人。&lt;br/&gt;&lt;br/&gt;如果您是一名学生、一位独立开发者，或是一个怀揣着想法，却受限于算力成本的普通人，我希望这份微薄的力量，能让你多一次尝试把握命运的机会。&lt;br/&gt;&lt;br/&gt;之前看到那篇《我从未如此讨厌 AI》 的文章，让我更进一步感受到算力资源不均的现实，但我始终相信，一个人探索未知的权利，绝不应该取决于他的经济能力。&lt;br/&gt;&lt;br/&gt;如果我能为你的探索之路提供一点帮助，那将是我CuiMao莫大的荣幸。&lt;br/&gt;申请链接：&lt;br/&gt; http://cuimaotech.com&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaoUw2TbwAAeW0s.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;大家好，我是CuiMao&lt;br/&gt;&lt;br/&gt;今天，我怀着无比激动的心情，向大家介绍我事业的一部分，也是我将长期投入和支持的AI公益计划。&lt;br/&gt;&lt;br/&gt;我会将自己拥有的有限算力设备，以开源模型 Token 的形式，免费提供给有需要的人。&lt;br/&gt;&lt;br/&gt;如果您是一名学生、一位独立开发者，或是一个怀揣着想法，却受限于算力成本的普通人，我希望这份微薄的力量，能让你多一次尝试把握命运的机会。&lt;br/&gt;&lt;br/&gt;之前看到那篇《我从未如此讨厌 AI》 的文章，让我更进一步感受到算力资源不均的现实，但我始终相信，一个人探索未知的权利，绝不应该取决于他的经济能力。&lt;br/&gt;&lt;br/&gt;如果我能为你的探索之路提供一点帮助，那将是我CuiMao莫大的荣幸。&lt;br/&gt;申请链接：&lt;br/&gt; http://cuimaotech.com&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaoUw2TbwAAeW0s.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/CuiMao/status/2137543856107528300</guid>
+      <pubDate>Mon, 28 Dec 2026 13:39:03 +0000</pubDate>
+    </item>
+    <item>
       <title>https://x.com/i/article/2137447205275381761</title>
       <link>https://x.com/dotey/status/2137449297092243533</link>
       <description>&lt;p&gt;https://x.com/i/article/2137447205275381761&lt;/p&gt;</description>
@@ -1024,16 +1034,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/elonmusk/status/2134748394442694681"&gt;@elonmusk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@BillAckman @X 当您点击帖子时，您仍然可以看到它们。 &lt;br/&gt;&lt;br/&gt;如果您不喜欢这一点，那么您真的不会喜欢从主提要中删除所有参与度指标。 &lt;br/&gt;&lt;br/&gt;但我的预测是，减少主馈送中的像素噪声是值得的。&lt;/p&gt;&lt;p&gt;@BillAckman @X You can still see them when you tap in the post. &lt;br/&gt;&lt;br/&gt;If you didn’t like this, you really won’t like when take all engagement metrics out of the main feed. &lt;br/&gt;&lt;br/&gt;But my prediction is that the reduction in pixel noise in the main feed is worth it.&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/dotey/status/2134798315673796919</guid>
       <pubDate>Sun, 20 Dec 2026 23:49:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>如果你的 Agent 需要访问 Twitter 内容，包括 X Article 都可以，可以试试 fxtwitter </title>
-      <link>https://x.com/dotey/status/2134778081307173318</link>
-      <description>&lt;p&gt;如果你的 Agent 需要访问 Twitter 内容，包括 X Article 都可以，可以试试 fxtwitter API，开源免费，API 限制是每个 IP 地址每分钟 1000 次请求，普通用途足够了。&lt;br/&gt;&lt;br/&gt;只要告诉你的 Agent 用 fxtwitter 请求即可。&lt;br/&gt;&lt;br/&gt;相关文档：https://docs.fxembed.com/api/introduction/&lt;br/&gt;&lt;br/&gt;顺便说一下，其实我本来都不知道还可以这么做，之前把 X 链接扔给 Antigravity，居然直接给我抓下来了，回头看了下会话历史，原来是主动用了 fxtwitter 的 API。&lt;br/&gt;&lt;br/&gt;不过有的模型并不知道，可能需要主动说一下。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaBBAyPW0AAK3FU.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;如果你的 Agent 需要访问 Twitter 内容，包括 X Article 都可以，可以试试 fxtwitter API，开源免费，API 限制是每个 IP 地址每分钟 1000 次请求，普通用途足够了。&lt;br/&gt;&lt;br/&gt;只要告诉你的 Agent 用 fxtwitter 请求即可。&lt;br/&gt;&lt;br/&gt;相关文档：https://docs.fxembed.com/api/introduction/&lt;br/&gt;&lt;br/&gt;顺便说一下，其实我本来都不知道还可以这么做，之前把 X 链接扔给 Antigravity，居然直接给我抓下来了，回头看了下会话历史，原来是主动用了 fxtwitter 的 API。&lt;br/&gt;&lt;br/&gt;不过有的模型并不知道，可能需要主动说一下。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaBBAyPW0AAK3FU.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/dotey/status/2134778081307173318</guid>
-      <pubDate>Sun, 20 Dec 2026 22:28:51 +0000</pubDate>
     </item>
   </channel>
 </rss>
