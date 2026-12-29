@@ -16,7 +16,7 @@ One <user>.xml per user.
 
 LIMITS
 - Public accounts only; each run sees the latest ~20 posts.
-- Photos are embedded by their original pbs.twimg.com URL; videos show a thumbnail.
+- Photos are embedded via the wsrv.nl image proxy; videos show a thumbnail.
 """
 
 import argparse
@@ -56,6 +56,8 @@ def media_html(media):
     for item in (media or {}).get("all", []):
         url = item.get("url") if item.get("type") == "photo" else item.get("thumbnail_url")
         if url:
+            # pbs.twimg.com is blocked in mainland China; load via an image proxy.
+            url = f"https://wsrv.nl/?url={requests.utils.quote(url, safe='')}&w=1000&we"
             parts.append(
                 f'<p><img src="{html.escape(url, quote=True)}" '
                 f'style="max-width:100%;height:auto;" /></p>'
