@@ -6,7 +6,15 @@
     <description>Posts from x.com/WatcherGuru</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 29 Dec 2026 11:59:33 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 13:23:49 +0000</lastBuildDate>
+    <item>
+      <title>刚刚：🇳🇱 由于网络安全威胁，三家荷兰银行阻止访问某些在线服务。</title>
+      <link>https://x.com/WatcherGuru/status/2137902410660253968</link>
+      <description>&lt;p&gt;刚刚：🇳🇱 由于网络安全威胁，三家荷兰银行阻止访问某些在线服务。&lt;/p&gt;&lt;p&gt;JUST IN: 🇳🇱 Three Dutch banks block access to some online services due to cybersecurity threats.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;刚刚：🇳🇱 由于网络安全威胁，三家荷兰银行阻止访问某些在线服务。&lt;/p&gt;&lt;p&gt;JUST IN: 🇳🇱 Three Dutch banks block access to some online services due to cybersecurity threats.&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/WatcherGuru/status/2137902410660253968</guid>
+      <pubDate>Tue, 29 Dec 2026 13:23:49 +0000</pubDate>
+    </item>
     <item>
       <title>刚刚：🇰🇷韩国放宽监管以促进金融机构采用区块链。</title>
       <link>https://x.com/WatcherGuru/status/2137881203411976203</link>
@@ -884,18 +892,6 @@
       <content:encoded>&lt;p&gt;刚刚：🇺🇸 Stripe 获得美国监管机构的最终批准，建立基于加密货币的国家信托银行。&lt;/p&gt;&lt;p&gt;JUST IN: 🇺🇸 Stripe receives final US regulatory approval to establish crypto-based national trust bank.&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/WatcherGuru/status/2135084692559036574</guid>
       <pubDate>Mon, 21 Dec 2026 18:47:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>刚刚：🇺🇸 美联储下个月再次加息 25 个基点的可能性为 85%。</title>
-      <link>https://x.com/WatcherGuru/status/2135082548971856329</link>
-      <description>&lt;p&gt;刚刚：🇺🇸 美联储下个月再次加息 25 个基点的可能性为 85%。&lt;/p&gt;&lt;p&gt;JUST IN: 🇺🇸 85% chance the Fed hikes interest rates by 25 basis points again next month.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaFWAhfWsAIY_JN.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaFWAi2WcAAMc2B.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;刚刚：🇺🇸 美联储下个月再次加息 25 个基点的可能性为 85%。&lt;/p&gt;&lt;p&gt;JUST IN: 🇺🇸 85% chance the Fed hikes interest rates by 25 basis points again next month.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaFWAhfWsAIY_JN.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaFWAi2WcAAMc2B.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/WatcherGuru/status/2135082548971856329</guid>
-      <pubDate>Mon, 21 Dec 2026 18:38:42 +0000</pubDate>
     </item>
   </channel>
 </rss>
