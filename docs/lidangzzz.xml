@@ -6,7 +6,17 @@
     <description>Posts from x.com/lidangzzz</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 29 Dec 2026 15:13:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 17:31:03 +0000</lastBuildDate>
+    <item>
+      <title>Jiayi Weng灵光一动，整个古典RL运动控制+VLA+数据收集具身智能万亿产业要彻底坍塌了</title>
+      <link>https://x.com/lidangzzz/status/2137964629498400831</link>
+      <description>&lt;p&gt;Jiayi Weng灵光一动，整个古典RL运动控制+VLA+数据收集具身智能万亿产业要彻底坍塌了。&lt;br/&gt;&lt;br/&gt;heuristic learning就是小幅度小步骤运动控制的终极答案，就是具身智能的小脑，就是具身智能的G code。&lt;br/&gt;&lt;br/&gt;在座的各位推特网友们，你们幸运地见证了一篇篇帖子带来的巨大革命，你们正在见证伟大且庄严的历史。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/sharpricha65871/status/2137955092813005272"&gt;@sharpricha65871&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@Trinkle23897 的启发式学习能否在模拟到现实中生存下来？&lt;br/&gt;&lt;br/&gt;在廉价的机器人手臂上：是的。&lt;br/&gt;&lt;br/&gt;30/30 次无人值守往返，每侧 1 毫米间隙。没有力传感器。没有RL。控制回路中没有神经网络。&lt;br/&gt;&lt;br/&gt;只是 Claude 的 Python，在 MuJoCo 中进行测试，固定在真实的手臂上。&lt;/p&gt;&lt;p&gt;Does @Trinkle23897&amp;#x27;s Heuristic Learning survive Sim-to-Real?&lt;br/&gt;&lt;br/&gt;On a cheap robot arm: yes.&lt;br/&gt;&lt;br/&gt;30/30 unattended round trips, 1 mm clearance per side. No force sensors. No RL. No neural net in the control loop.&lt;br/&gt;&lt;br/&gt;Just Python by Claude, tested in MuJoCo, fixed on the real arm.&lt;/p&gt;&lt;p&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Famplify_video_thumb%2F2137954970981085184%2Fimg%2FH231nru9U3YhrPeI.jpg&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;Jiayi Weng灵光一动，整个古典RL运动控制+VLA+数据收集具身智能万亿产业要彻底坍塌了。&lt;br/&gt;&lt;br/&gt;heuristic learning就是小幅度小步骤运动控制的终极答案，就是具身智能的小脑，就是具身智能的G code。&lt;br/&gt;&lt;br/&gt;在座的各位推特网友们，你们幸运地见证了一篇篇帖子带来的巨大革命，你们正在见证伟大且庄严的历史。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/sharpricha65871/status/2137955092813005272"&gt;@sharpricha65871&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@Trinkle23897 的启发式学习能否在模拟到现实中生存下来？&lt;br/&gt;&lt;br/&gt;在廉价的机器人手臂上：是的。&lt;br/&gt;&lt;br/&gt;30/30 次无人值守往返，每侧 1 毫米间隙。没有力传感器。没有RL。控制回路中没有神经网络。&lt;br/&gt;&lt;br/&gt;只是 Claude 的 Python，在 MuJoCo 中进行测试，固定在真实的手臂上。&lt;/p&gt;&lt;p&gt;Does @Trinkle23897&amp;#x27;s Heuristic Learning survive Sim-to-Real?&lt;br/&gt;&lt;br/&gt;On a cheap robot arm: yes.&lt;br/&gt;&lt;br/&gt;30/30 unattended round trips, 1 mm clearance per side. No force sensors. No RL. No neural net in the control loop.&lt;br/&gt;&lt;br/&gt;Just Python by Claude, tested in MuJoCo, fixed on the real arm.&lt;/p&gt;&lt;p&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Famplify_video_thumb%2F2137954970981085184%2Fimg%2FH231nru9U3YhrPeI.jpg&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2137964629498400831</guid>
+      <pubDate>Tue, 29 Dec 2026 17:31:03 +0000</pubDate>
+    </item>
     <item>
       <title>乐，一下子看懂了，还流汗黄豆呢，不看看自己做出来的饭是个什么德性</title>
       <link>https://x.com/lidangzzz/status/2137930067657609653</link>
@@ -934,16 +944,6 @@
       <content:encoded>&lt;p&gt;他妈的，刚看了个大傻逼鼓吹rattle写的某个json parser中间手写了一段avx 512，跑了一段benchmark比纯rust快一大截，然后说rattle太牛逼了果然是AI才该用的语言。&lt;br/&gt;&lt;br/&gt;然后刷一下子就划过去了，没来得及给这个臭傻逼当场拉黑，气死我了。&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/lidangzzz/status/2135848893753524453</guid>
       <pubDate>Wed, 23 Dec 2026 21:23:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>我在2024年就在我的立党第一期视频里讲过这个问题， https://youtu.be/x0OpbrNsepw 全</title>
-      <link>https://x.com/lidangzzz/status/2135814920033993026</link>
-      <description>&lt;p&gt;我在2024年就在我的立党第一期视频里讲过这个问题，&lt;br/&gt;&lt;br/&gt;https://youtu.be/x0OpbrNsepw&lt;br/&gt;&lt;br/&gt;全球房地产都是垃圾资产，中国人要彻底戒掉去哪个国家就当场买一套房子的臭毛病，包括美国欧洲，也包括日韩泰国新加坡东南亚，买一套亏一套，&lt;br/&gt;&lt;br/&gt;我以为这是一个2024年的常识，结果绝大多数人居然真的在2026年才反应过来？&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Zen_with_AI/status/2135795903512658243"&gt;@Zen_with_AI&lt;/a&gt;&lt;/p&gt;&lt;p&gt;美国这边已经讨论的热火朝天了&lt;br/&gt;高利率加上工会最不稳定&lt;br/&gt;AI对就业的冲击导致买房信心爆降。&lt;br/&gt;全球房价崩盘几乎是2027年锁定的大事件了。&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;我在2024年就在我的立党第一期视频里讲过这个问题，&lt;br/&gt;&lt;br/&gt;https://youtu.be/x0OpbrNsepw&lt;br/&gt;&lt;br/&gt;全球房地产都是垃圾资产，中国人要彻底戒掉去哪个国家就当场买一套房子的臭毛病，包括美国欧洲，也包括日韩泰国新加坡东南亚，买一套亏一套，&lt;br/&gt;&lt;br/&gt;我以为这是一个2024年的常识，结果绝大多数人居然真的在2026年才反应过来？&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Zen_with_AI/status/2135795903512658243"&gt;@Zen_with_AI&lt;/a&gt;&lt;/p&gt;&lt;p&gt;美国这边已经讨论的热火朝天了&lt;br/&gt;高利率加上工会最不稳定&lt;br/&gt;AI对就业的冲击导致买房信心爆降。&lt;br/&gt;全球房价崩盘几乎是2027年锁定的大事件了。&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2135814920033993026</guid>
-      <pubDate>Wed, 23 Dec 2026 19:08:53 +0000</pubDate>
     </item>
   </channel>
 </rss>

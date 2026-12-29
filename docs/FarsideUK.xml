@@ -6,7 +6,17 @@
     <description>Posts from x.com/FarsideUK</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 29 Dec 2026 16:50:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 17:39:28 +0000</lastBuildDate>
+    <item>
+      <title>RT @kyletorpey: 很好地总结了比特币潜在的密码学升级的不同路径。 我仍然更倾向于 Hashstone，除非提</title>
+      <link>https://x.com/kyletorpey/status/2137966747995046339</link>
+      <description>&lt;p&gt;很好地总结了比特币潜在的密码学升级的不同路径。&lt;br/&gt;&lt;br/&gt;我仍然更倾向于 Hashstone，除非提供有关 secp256k1 所谓削弱的更多具体信息。&lt;/p&gt;&lt;p&gt;Good summary of the different paths forward for Bitcoin&amp;#x27;s potential cryptography upgrade.&lt;br/&gt;&lt;br/&gt;I still lean more towards Hashstone unless more specific information regarding the supposed weakening of secp256k1 is made available.&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/FarsideUK/status/2137954310361083919"&gt;@FarsideUK&lt;/a&gt;&lt;/p&gt;&lt;p&gt;https://x.com/i/article/2137953690644332544&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;很好地总结了比特币潜在的密码学升级的不同路径。&lt;br/&gt;&lt;br/&gt;我仍然更倾向于 Hashstone，除非提供有关 secp256k1 所谓削弱的更多具体信息。&lt;/p&gt;&lt;p&gt;Good summary of the different paths forward for Bitcoin&amp;#x27;s potential cryptography upgrade.&lt;br/&gt;&lt;br/&gt;I still lean more towards Hashstone unless more specific information regarding the supposed weakening of secp256k1 is made available.&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/FarsideUK/status/2137954310361083919"&gt;@FarsideUK&lt;/a&gt;&lt;/p&gt;&lt;p&gt;https://x.com/i/article/2137953690644332544&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/kyletorpey/status/2137966747995046339</guid>
+      <pubDate>Tue, 29 Dec 2026 17:39:28 +0000</pubDate>
+    </item>
     <item>
       <title>请在 Farside 网站上阅读： https://farside.co.uk/waystone-vs-hashstone-list-of-潜</title>
       <link>https://x.com/FarsideUK/status/2137954398966022543</link>
@@ -875,14 +885,6 @@
       <description>&lt;p&gt;Hyperliquid ETF 每日流量 - 美元&lt;br/&gt;&lt;br/&gt;21 股 ($THYP): 0 百万&lt;/p&gt;&lt;p&gt;Hyperliquid ETF Daily Flow - US$&lt;br/&gt;&lt;br/&gt;21 Shares ($THYP): 0 million&lt;/p&gt;</description>
       <content:encoded>&lt;p&gt;Hyperliquid ETF 每日流量 - 美元&lt;br/&gt;&lt;br/&gt;21 股 ($THYP): 0 百万&lt;/p&gt;&lt;p&gt;Hyperliquid ETF Daily Flow - US$&lt;br/&gt;&lt;br/&gt;21 Shares ($THYP): 0 million&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/FarsideUK/status/2135893064421953728</guid>
-      <pubDate>Thu, 24 Dec 2026 00:19:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>Solana ETF 每日流量 - 美元 21 股 ($TSOL): 0 百万</title>
-      <link>https://x.com/FarsideUK/status/2135893064346464271</link>
-      <description>&lt;p&gt;Solana ETF 每日流量 - 美元&lt;br/&gt;&lt;br/&gt;21 股 ($TSOL): 0 百万&lt;/p&gt;&lt;p&gt;Solana ETF Daily Flow - US$&lt;br/&gt;&lt;br/&gt;21 Shares ($TSOL): 0 million&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Solana ETF 每日流量 - 美元&lt;br/&gt;&lt;br/&gt;21 股 ($TSOL): 0 百万&lt;/p&gt;&lt;p&gt;Solana ETF Daily Flow - US$&lt;br/&gt;&lt;br/&gt;21 Shares ($TSOL): 0 million&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/FarsideUK/status/2135893064346464271</guid>
       <pubDate>Thu, 24 Dec 2026 00:19:24 +0000</pubDate>
     </item>
   </channel>
