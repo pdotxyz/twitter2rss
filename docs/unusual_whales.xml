@@ -6,7 +6,15 @@
     <description>Posts from x.com/unusual_whales</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 29 Dec 2026 03:31:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:31:00 +0000</lastBuildDate>
+    <item>
+      <title>On the a16z Show, Altman said AI is strongly deflationary and that people will k</title>
+      <link>https://x.com/unusual_whales/status/2137768321290588411</link>
+      <description>&lt;p&gt;On the a16z Show, Altman said AI is strongly deflationary and that people will keep valuing work done by humans for its care, taste and judgment, even as routine drudgery disappears.&lt;br/&gt;&lt;br/&gt;了解更多：https://unusualwhales.com/news/sam-altman-most-people-dont-love-their-jobs-toil-a16z-2026-12-28&lt;/p&gt;&lt;p&gt;On the a16z Show, Altman said AI is strongly deflationary and that people will keep valuing work done by humans for its care, taste and judgment, even as routine drudgery disappears.&lt;br/&gt;&lt;br/&gt;Read more: https://unusualwhales.com/news/sam-altman-most-people-dont-love-their-jobs-toil-a16z-2026-12-28&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;On the a16z Show, Altman said AI is strongly deflationary and that people will keep valuing work done by humans for its care, taste and judgment, even as routine drudgery disappears.&lt;br/&gt;&lt;br/&gt;了解更多：https://unusualwhales.com/news/sam-altman-most-people-dont-love-their-jobs-toil-a16z-2026-12-28&lt;/p&gt;&lt;p&gt;On the a16z Show, Altman said AI is strongly deflationary and that people will keep valuing work done by humans for its care, taste and judgment, even as routine drudgery disappears.&lt;br/&gt;&lt;br/&gt;Read more: https://unusualwhales.com/news/sam-altman-most-people-dont-love-their-jobs-toil-a16z-2026-12-28&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/unusual_whales/status/2137768321290588411</guid>
+      <pubDate>Tue, 29 Dec 2026 04:31:00 +0000</pubDate>
+    </item>
     <item>
       <title>尼尔森最新的媒体报告显示，美国媒体日全时长为 10 小时 16 分钟，自 2022 年以来几乎</title>
       <link>https://x.com/unusual_whales/status/2137753221976170970</link>
@@ -872,14 +880,6 @@
       <content:encoded>&lt;p&gt;顶层 0.1% 的人群目前持有美国家庭财富的 15.1%，高于 2019 年底的 12.4%，创历史最高水平。&lt;/p&gt;&lt;p&gt;The top 0.1% now hold 15.1% of US household wealth, up from 12.4% at the end of 2019 and the highest on record.&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/unusual_whales/status/2136975598312468830</guid>
       <pubDate>Sun, 27 Dec 2026 00:01:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Anthropic, $ANT, says about 43,000 AI agents ran at once internally in October, </title>
-      <link>https://x.com/unusual_whales/status/2136960498675462594</link>
-      <description>&lt;p&gt;Anthropic, $ANT, says about 43,000 AI agents ran at once internally in October, vs. about 5,300 employees, roughly 8 to 1.&lt;br/&gt;&lt;br/&gt;Agents now write over 90% of its merged code changes.&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Anthropic, $ANT, says about 43,000 AI agents ran at once internally in October, vs. about 5,300 employees, roughly 8 to 1.&lt;br/&gt;&lt;br/&gt;Agents now write over 90% of its merged code changes.&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/unusual_whales/status/2136960498675462594</guid>
-      <pubDate>Sat, 26 Dec 2026 23:01:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

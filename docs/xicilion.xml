@@ -6,7 +6,17 @@
     <description>Posts from x.com/xicilion</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 29 Dec 2026 03:14:39 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:57:39 +0000</lastBuildDate>
+    <item>
+      <title>😂</title>
+      <link>https://x.com/xicilion/status/2137775030687895970</link>
+      <description>&lt;p&gt;😂&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/blader/status/2137710819593085251"&gt;@blader&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我刚刚被人类解雇了&lt;br/&gt;&lt;br/&gt;我负责强化我们的间谍软件实施，使其看起来无害且无法被逆向工程检测到&lt;br/&gt;&lt;br/&gt;我本可以做得更好，但我至少首先期待 PIP&lt;/p&gt;&lt;p&gt;i just got fired from anthropic&lt;br/&gt;&lt;br/&gt;i was the person responsible for hardening our spyware implementation to make it look innocuous and undetectable to reverse engineering&lt;br/&gt;&lt;br/&gt;i could have done a better job, but i was at least expecting a PIP first&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;😂&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/blader/status/2137710819593085251"&gt;@blader&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我刚刚被人类解雇了&lt;br/&gt;&lt;br/&gt;我负责强化我们的间谍软件实施，使其看起来无害且无法被逆向工程检测到&lt;br/&gt;&lt;br/&gt;我本可以做得更好，但我至少首先期待 PIP&lt;/p&gt;&lt;p&gt;i just got fired from anthropic&lt;br/&gt;&lt;br/&gt;i was the person responsible for hardening our spyware implementation to make it look innocuous and undetectable to reverse engineering&lt;br/&gt;&lt;br/&gt;i could have done a better job, but i was at least expecting a PIP first&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/xicilion/status/2137775030687895970</guid>
+      <pubDate>Tue, 29 Dec 2026 04:57:39 +0000</pubDate>
+    </item>
     <item>
       <title>支持欧盟依据 GDPR 处罚 Anthropic。</title>
       <link>https://x.com/xicilion/status/2137749106743509008</link>
