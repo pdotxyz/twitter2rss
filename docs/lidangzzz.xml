@@ -6,7 +6,15 @@
     <description>Posts from x.com/lidangzzz</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 04:45:41 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 05:14:31 +0000</lastBuildDate>
+    <item>
+      <title>heuristic learning已经把古典machine learning解决掉了， 2027年很有可能把diffusion</title>
+      <link>https://x.com/lidangzzz/status/2138141660823314629</link>
+      <description>&lt;p&gt;heuristic learning已经把古典machine learning解决掉了，&lt;br/&gt;&lt;br/&gt;2027年很有可能把diffusion model（生成视频）和基础motion control（古典VLA具身智能最后的壁垒和遮羞布）给一点点攻克。&lt;br/&gt;&lt;br/&gt;很有可能2027年你会看见LLM Agent手搓出几十个大连串random string在渲染器上跑几遍，就能本机拍出来一部红果短剧。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;heuristic learning已经把古典machine learning解决掉了，&lt;br/&gt;&lt;br/&gt;2027年很有可能把diffusion model（生成视频）和基础motion control（古典VLA具身智能最后的壁垒和遮羞布）给一点点攻克。&lt;br/&gt;&lt;br/&gt;很有可能2027年你会看见LLM Agent手搓出几十个大连串random string在渲染器上跑几遍，就能本机拍出来一部红果短剧。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2138141660823314629</guid>
+      <pubDate>Wed, 30 Dec 2026 05:14:31 +0000</pubDate>
+    </item>
     <item>
       <title>所以我经常骂文科生尤其B站某知名up主的原因，就是因为他们劝高中生学文科完全是同一</title>
       <link>https://x.com/lidangzzz/status/2138134406535758249</link>
@@ -934,14 +942,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaR0bhjXUAAAS8x.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/lidangzzz/status/2135960142801678670</guid>
       <pubDate>Thu, 24 Dec 2026 04:45:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>RT @fiapp_pro: fiapp 安卓 Google play 版本的可以下载了，iOS 还在审核 https://play.google.com/st</title>
-      <link>https://x.com/fiapp_pro/status/2135952932457836834</link>
-      <description>&lt;p&gt;fiapp 安卓 Google play 版本的可以下载了，iOS 还在审核 https://play.google.com/store/apps/details?id=pro.fiapp.app&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;fiapp 安卓 Google play 版本的可以下载了，iOS 还在审核 https://play.google.com/store/apps/details?id=pro.fiapp.app&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fiapp_pro/status/2135952932457836834</guid>
-      <pubDate>Thu, 24 Dec 2026 04:17:17 +0000</pubDate>
     </item>
   </channel>
 </rss>
