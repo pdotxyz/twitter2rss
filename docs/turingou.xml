@@ -6,7 +6,17 @@
     <description>Posts from x.com/turingou</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 29 Dec 2026 20:03:45 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 06:54:28 +0000</lastBuildDate>
+    <item>
+      <title>前段时间在小红书上看到一个个人艺术家也在做类似的实验啊，没想到也有日本的独立开发</title>
+      <link>https://x.com/turingou/status/2138166815041982794</link>
+      <description>&lt;p&gt;前段时间在小红书上看到一个个人艺术家也在做类似的实验啊，没想到也有日本的独立开发者在做，用 3D 模拟声带发音&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/fladdict/status/2137905073405706476"&gt;@fladdict&lt;/a&gt;&lt;/p&gt;&lt;p&gt;ある種のブレイクスルーというか、テキストトゥスピーチ生成する代わりに、AIで声帯物理シミュレーター作るってのは、将来なんか可能性があるかもしれない&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;前段时间在小红书上看到一个个人艺术家也在做类似的实验啊，没想到也有日本的独立开发者在做，用 3D 模拟声带发音&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/fladdict/status/2137905073405706476"&gt;@fladdict&lt;/a&gt;&lt;/p&gt;&lt;p&gt;ある種のブレイクスルーというか、テキストトゥスピーチ生成する代わりに、AIで声帯物理シミュレーター作るってのは、将来なんか可能性があるかもしれない&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/turingou/status/2138166815041982794</guid>
+      <pubDate>Wed, 30 Dec 2026 06:54:28 +0000</pubDate>
+    </item>
     <item>
       <title>云端负责创造新的计算能力，终端负责以极低的成本保存和执行这些能力。从这个意义上来</title>
       <link>https://x.com/turingou/status/2138003057388773601</link>
