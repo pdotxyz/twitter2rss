@@ -6,7 +6,17 @@
     <description>Posts from x.com/dotey</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 19:43:53 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 20:37:33 +0000</lastBuildDate>
+    <item>
+      <title>可以 Codex 里面设置一个定时任务，每天分析下Cloudflare 的每日 Estimated cost，这</title>
+      <link>https://x.com/dotey/status/2138373951344853121</link>
+      <description>&lt;p&gt;可以 Codex 里面设置一个定时任务，每天分析下Cloudflare 的每日 Estimated cost，这样有啥消费异常能第一时间知道。&lt;br/&gt;&lt;br/&gt;参考提示词（需要在 Codex 连接 Cloudflare 插件）：&lt;br/&gt;&lt;br/&gt;/loop 每天上午 9 点，帮我分析 Cloudflare 昨天的用量和预估费用（Estimated Cost），优先通过 API 获取数据，必要时通过浏览器访问控制台。重点关注昨日实际消耗，不要用月度账单或日均费用代替。&lt;br/&gt;&lt;br/&gt;用表格展示各项服务的用量、费用、占比及与前一天的环比变化。深入到具体项目，分析每个 Worker 的请求量、CPU 消耗和错误率，以及 R2、D1 等服务的使用情况，找出主要的成本来源和异常变化。&lt;br/&gt;&lt;br/&gt;最后给出具体的优化建议，按优先级排列，并尽可能估算能节省多少钱。区分官方费用与自行估算的费用，数据缺失时明确说明。每天用发送报告，只分析，不修改任何配置。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/meathill1/status/2138203448910967200"&gt;@meathill1&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我有个做网站的朋友，上个月被 Cloudflare 收了 $216，因为她的网站越做越大，于是自己手搓了个 BI 工具，方便看数据。但是她并不懂技术，不知道怎么回事，就跟 AI 手拉手跳进坑里。&lt;br/&gt;&lt;br/&gt;她没有设计统计聚合，所以她的 BI 工具会疯狂的读全表做统计，很快就把 d1 的短期限额耗完，然后整站失去响应。还好我帮她写了监控工具，于是及时发现了这个问题，进行了修复。&lt;br/&gt;&lt;br/&gt;但是由于第一版的基础太烂，没有完全修好，于是便产生了上面的“巨额”账单。后来我彻底重构，做了完整的统计聚合层，才基本解决问题。&lt;br/&gt;&lt;br/&gt;所以，我必须再次推荐我做的 Cloudflare 记账监控 app：https://apps.apple.com/cn/app/billing-helper-for-cloudflare/id6830777105?l=en-GB&amp;amp;mt=12&lt;br/&gt;&lt;br/&gt;实际上，看账单日志的话，她的账单月中开始起飞。如果她装了我的 app，及时发现及时修复，至少能减少一半损失。&lt;br/&gt;推荐所有用 Cloudflare 的朋友都安装，希望大家都不遭冤枉钱。&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;可以 Codex 里面设置一个定时任务，每天分析下Cloudflare 的每日 Estimated cost，这样有啥消费异常能第一时间知道。&lt;br/&gt;&lt;br/&gt;参考提示词（需要在 Codex 连接 Cloudflare 插件）：&lt;br/&gt;&lt;br/&gt;/loop 每天上午 9 点，帮我分析 Cloudflare 昨天的用量和预估费用（Estimated Cost），优先通过 API 获取数据，必要时通过浏览器访问控制台。重点关注昨日实际消耗，不要用月度账单或日均费用代替。&lt;br/&gt;&lt;br/&gt;用表格展示各项服务的用量、费用、占比及与前一天的环比变化。深入到具体项目，分析每个 Worker 的请求量、CPU 消耗和错误率，以及 R2、D1 等服务的使用情况，找出主要的成本来源和异常变化。&lt;br/&gt;&lt;br/&gt;最后给出具体的优化建议，按优先级排列，并尽可能估算能节省多少钱。区分官方费用与自行估算的费用，数据缺失时明确说明。每天用发送报告，只分析，不修改任何配置。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/meathill1/status/2138203448910967200"&gt;@meathill1&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我有个做网站的朋友，上个月被 Cloudflare 收了 $216，因为她的网站越做越大，于是自己手搓了个 BI 工具，方便看数据。但是她并不懂技术，不知道怎么回事，就跟 AI 手拉手跳进坑里。&lt;br/&gt;&lt;br/&gt;她没有设计统计聚合，所以她的 BI 工具会疯狂的读全表做统计，很快就把 d1 的短期限额耗完，然后整站失去响应。还好我帮她写了监控工具，于是及时发现了这个问题，进行了修复。&lt;br/&gt;&lt;br/&gt;但是由于第一版的基础太烂，没有完全修好，于是便产生了上面的“巨额”账单。后来我彻底重构，做了完整的统计聚合层，才基本解决问题。&lt;br/&gt;&lt;br/&gt;所以，我必须再次推荐我做的 Cloudflare 记账监控 app：https://apps.apple.com/cn/app/billing-helper-for-cloudflare/id6830777105?l=en-GB&amp;amp;mt=12&lt;br/&gt;&lt;br/&gt;实际上，看账单日志的话，她的账单月中开始起飞。如果她装了我的 app，及时发现及时修复，至少能减少一半损失。&lt;br/&gt;推荐所有用 Cloudflare 的朋友都安装，希望大家都不遭冤枉钱。&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/dotey/status/2138373951344853121</guid>
+      <pubDate>Wed, 30 Dec 2026 20:37:33 +0000</pubDate>
+    </item>
     <item>
       <title>推荐阅读：如果要制作交互式/可视化的博客文章，应该注意哪些技术问题。 或者也可以发</title>
       <link>https://x.com/dotey/status/2138360444062462336</link>
@@ -1008,16 +1018,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/bcherny/status/2135160262756123032"&gt;@bcherny&lt;/a&gt;&lt;/p&gt;&lt;p&gt;在过去的几个月里，我比以往任何时候都更多地思考我们所处的软件时代。编程、团队构建的方式、我们计划的时间尺度以及我们的目标都在发生变化。我们都必须决定下一步做什么。&lt;br/&gt;&lt;br/&gt;https://borischerny.com/ai/2026/12/21/software-singularity.html&lt;/p&gt;&lt;p&gt;Over the past few months, I have been thinking more than ever about the era of software that we are in. Programming, the way teams build, the time scales we plan on, and the ambitions we aim for are changing. We all get to decide what&amp;#x27;s next.&lt;br/&gt;&lt;br/&gt;https://borischerny.com/ai/2026/12/21/software-singularity.html&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/dotey/status/2135167469924872431</guid>
       <pubDate>Tue, 22 Dec 2026 00:16:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>这个 Claude 开发的 3D 滑板做的不错： https://claude.ai/artifact/Ad1AgixsAzWAp4y6</title>
-      <link>https://x.com/dotey/status/2135135765042725138</link>
-      <description>&lt;p&gt;这个 Claude 开发的 3D 滑板做的不错：&lt;br/&gt;https://claude.ai/artifact/Ad1AgixsAzWAp4y6p6zkCA&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/brandongalang/status/2135105706399613052"&gt;@brandongalang&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sonnet 5.6 和 Opus 5.6 现已向公众开放。它们都有意义地推动了帕累托边界，以同样的价格提供了更多的性能。真正的主力模型。&lt;br/&gt;&lt;br/&gt;这两个模型都有意义地提高了 Claude 的视觉和 3D 理解能力。这是完全用代码创建的并且完全可以玩！&lt;br/&gt;&lt;br/&gt;在这里尝试一下：&lt;br/&gt;https://claude.ai/artifact/Ad1AgixsAzWAp4y6p6zkCA&lt;/p&gt;&lt;p&gt;Sonnet 5.6 and Opus 5.6 are available to the public today. They both meaningfully push on the pareto frontier, offering even more performance for the price. True workhorse models.&lt;br/&gt;&lt;br/&gt;Both models meaningfully advance Claude&amp;#x27;s visual and 3D understanding. This was created fully in code and is fully playable!&lt;br/&gt;&lt;br/&gt;Give it a try here:&lt;br/&gt;https://claude.ai/artifact/Ad1AgixsAzWAp4y6p6zkCA&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2135105623331405824/img/jF__wVM5jgV9DpBG.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;这个 Claude 开发的 3D 滑板做的不错：&lt;br/&gt;https://claude.ai/artifact/Ad1AgixsAzWAp4y6p6zkCA&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/brandongalang/status/2135105706399613052"&gt;@brandongalang&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sonnet 5.6 和 Opus 5.6 现已向公众开放。它们都有意义地推动了帕累托边界，以同样的价格提供了更多的性能。真正的主力模型。&lt;br/&gt;&lt;br/&gt;这两个模型都有意义地提高了 Claude 的视觉和 3D 理解能力。这是完全用代码创建的并且完全可以玩！&lt;br/&gt;&lt;br/&gt;在这里尝试一下：&lt;br/&gt;https://claude.ai/artifact/Ad1AgixsAzWAp4y6p6zkCA&lt;/p&gt;&lt;p&gt;Sonnet 5.6 and Opus 5.6 are available to the public today. They both meaningfully push on the pareto frontier, offering even more performance for the price. True workhorse models.&lt;br/&gt;&lt;br/&gt;Both models meaningfully advance Claude&amp;#x27;s visual and 3D understanding. This was created fully in code and is fully playable!&lt;br/&gt;&lt;br/&gt;Give it a try here:&lt;br/&gt;https://claude.ai/artifact/Ad1AgixsAzWAp4y6p6zkCA&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2135105623331405824/img/jF__wVM5jgV9DpBG.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/dotey/status/2135135765042725138</guid>
-      <pubDate>Mon, 21 Dec 2026 22:10:09 +0000</pubDate>
     </item>
   </channel>
 </rss>
