@@ -6,7 +6,17 @@
     <description>Posts from x.com/dotey</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 17:52:45 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 18:37:17 +0000</lastBuildDate>
+    <item>
+      <title>我第一时间试了 yetone 的工作流，也运行 loop 了一段时间，但后来还是放弃了，还是人</title>
+      <link>https://x.com/dotey/status/2138343685464948914</link>
+      <description>&lt;p&gt;我第一时间试了 yetone 的工作流，也运行 loop 了一段时间，但后来还是放弃了，还是人在回路更放心一点。&lt;br/&gt;&lt;br/&gt;有个明显的差别，就是 loop 出来的 PR，会倾向于直接无脑合并，时间长了都不记得合并了啥，当初为啥合并的。&lt;br/&gt;&lt;br/&gt;当你手工一条条去用 Agent 处理的时候，每个 Issue/PR  会跟着一起思考一下，做了些什么，当初为什么和 Agent 一起做了某个决定。&lt;br/&gt;&lt;br/&gt;另外跟着 Agent 一起慢慢处理，会在做的过程中引发一些其他思考和灵感，这个感觉很美妙，所以我更享受和 Agent 一起慢慢处理的过程。&lt;br/&gt;&lt;br/&gt;有点像带孩子吧，都甩给保姆带固然省心，也失去了和孩子一起成长的、了解孩子的机会。&lt;br/&gt;&lt;br/&gt;仅代表个人喜好，也提供一个样本。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/yihong0618/status/2138267839509549186"&gt;@yihong0618&lt;/a&gt;&lt;/p&gt;&lt;p&gt;这个工作流分享 3 个月了，目前还没看到任何人成为下一个 yetone 或者 xuanwo 突然就感觉任何时代是否能牛逼还是在人啊。。。&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;我第一时间试了 yetone 的工作流，也运行 loop 了一段时间，但后来还是放弃了，还是人在回路更放心一点。&lt;br/&gt;&lt;br/&gt;有个明显的差别，就是 loop 出来的 PR，会倾向于直接无脑合并，时间长了都不记得合并了啥，当初为啥合并的。&lt;br/&gt;&lt;br/&gt;当你手工一条条去用 Agent 处理的时候，每个 Issue/PR  会跟着一起思考一下，做了些什么，当初为什么和 Agent 一起做了某个决定。&lt;br/&gt;&lt;br/&gt;另外跟着 Agent 一起慢慢处理，会在做的过程中引发一些其他思考和灵感，这个感觉很美妙，所以我更享受和 Agent 一起慢慢处理的过程。&lt;br/&gt;&lt;br/&gt;有点像带孩子吧，都甩给保姆带固然省心，也失去了和孩子一起成长的、了解孩子的机会。&lt;br/&gt;&lt;br/&gt;仅代表个人喜好，也提供一个样本。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/yihong0618/status/2138267839509549186"&gt;@yihong0618&lt;/a&gt;&lt;/p&gt;&lt;p&gt;这个工作流分享 3 个月了，目前还没看到任何人成为下一个 yetone 或者 xuanwo 突然就感觉任何时代是否能牛逼还是在人啊。。。&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/dotey/status/2138343685464948914</guid>
+      <pubDate>Wed, 30 Dec 2026 18:37:17 +0000</pubDate>
+    </item>
     <item>
       <title>SpaceX 蒸馏 Claude 训练 Grok 超过一年，而 Anthropic 眼看就要每月向 SpaceX 付 30 </title>
       <link>https://x.com/dotey/status/2138332476934123831</link>
@@ -1008,16 +1018,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/DaLucasGonzalez/status/2135110849840972190"&gt;@DaLucasGonzalez&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Opus 5.6 的代码到视频功能非常令人难以置信。玩起来很好玩，创意也太好了&lt;br/&gt;&lt;br/&gt;以下是通过告诉它不断改进可以获得的保真度的简短示例。这些来自高级查询和 8-12 小时的代码 + 3D 软件&lt;/p&gt;&lt;p&gt;The code to video capabilities of Opus 5.6 are pretty unbelievable. It&amp;#x27;s very fun to play with and the creativity is also so so good&lt;br/&gt;&lt;br/&gt;Here are short samples of the fidelity you can get by telling it to keep improving. These are from high level queries and 8-12h of code + 3d software&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2135109916662616064/img/Arx5z1_bwQWqq6c5.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/dotey/status/2135130282621595914</guid>
       <pubDate>Mon, 21 Dec 2026 21:48:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>很有创意的 Opus 5.6 项目，首先用 3D 模型还原城市，然后通过雪花球，从一个城市切换</title>
-      <link>https://x.com/dotey/status/2135123061703688455</link>
-      <description>&lt;p&gt;很有创意的 Opus 5.6 项目，首先用 3D 模型还原城市，然后通过雪花球，从一个城市切换到另一个城市。&lt;br/&gt;&lt;br/&gt;刚开始旧金山的建筑物的建模质量相当高，后面就审美疲劳了，而且建模也过于粗糙。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/edwinarbus/status/2135116148907888835"&gt;@edwinarbus&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Opus 5.6 将 500 个城市的迷你模型构建为雪球，并将它们相互嵌套。它们都是完全可探索的环境（这是屏幕录制！）。&lt;br/&gt;&lt;br/&gt;5.6 的创意和细节令人难以置信。它用自己的风格和材料对每个雪球进行编码！东京是玻璃，布达佩斯是姜饼，雷克雅未克是针织品。有460万片雪花、100万个灯泡和12万个雕像。一只鸽子甚至有点跛行🥺&lt;br/&gt;&lt;br/&gt;由于 500 个雪球彼此相连，物理原理有点疯狂……如果第一个雪球有 6 英寸，第 5 个雪球有原子大小，第 8 个比质子小。&lt;br/&gt;&lt;br/&gt;我还没有一个很好的方法来托管它（它是 3 GB），但这里有一个飞越：&lt;/p&gt;&lt;p&gt;Opus 5.6 built mini-models of 500 cities as snow globes, and nested them within one another. They are all fully explorable environments (this is a screen recording!).&lt;br/&gt;&lt;br/&gt;5.6 is incredibly creative and detailed. It coded up each snow globe with its own style and material! Tokyo is glass, Budapest is gingerbread, and Reykjavik is knitted. There are 4.6 million snowflakes, 1 million light bulbs, and 120,000 figurines. One pigeon even has a little limp 🥺&lt;br/&gt;&lt;br/&gt;Since the 500 snow globes are within one another, the physics are a bit wild ...  if the first snow globe is 6 inches, the 5th is the size of an atom, and the 8th is smaller than a proton.&lt;br/&gt;&lt;br/&gt;I don&amp;#x27;t have a great way to host this yet (it&amp;#x27;s 3 GB), but here&amp;#x27;s a fly-through:&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2135109977450950656/img/Sb3pjEzsLIJLwWtT.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;很有创意的 Opus 5.6 项目，首先用 3D 模型还原城市，然后通过雪花球，从一个城市切换到另一个城市。&lt;br/&gt;&lt;br/&gt;刚开始旧金山的建筑物的建模质量相当高，后面就审美疲劳了，而且建模也过于粗糙。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/edwinarbus/status/2135116148907888835"&gt;@edwinarbus&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Opus 5.6 将 500 个城市的迷你模型构建为雪球，并将它们相互嵌套。它们都是完全可探索的环境（这是屏幕录制！）。&lt;br/&gt;&lt;br/&gt;5.6 的创意和细节令人难以置信。它用自己的风格和材料对每个雪球进行编码！东京是玻璃，布达佩斯是姜饼，雷克雅未克是针织品。有460万片雪花、100万个灯泡和12万个雕像。一只鸽子甚至有点跛行🥺&lt;br/&gt;&lt;br/&gt;由于 500 个雪球彼此相连，物理原理有点疯狂……如果第一个雪球有 6 英寸，第 5 个雪球有原子大小，第 8 个比质子小。&lt;br/&gt;&lt;br/&gt;我还没有一个很好的方法来托管它（它是 3 GB），但这里有一个飞越：&lt;/p&gt;&lt;p&gt;Opus 5.6 built mini-models of 500 cities as snow globes, and nested them within one another. They are all fully explorable environments (this is a screen recording!).&lt;br/&gt;&lt;br/&gt;5.6 is incredibly creative and detailed. It coded up each snow globe with its own style and material! Tokyo is glass, Budapest is gingerbread, and Reykjavik is knitted. There are 4.6 million snowflakes, 1 million light bulbs, and 120,000 figurines. One pigeon even has a little limp 🥺&lt;br/&gt;&lt;br/&gt;Since the 500 snow globes are within one another, the physics are a bit wild ...  if the first snow globe is 6 inches, the 5th is the size of an atom, and the 8th is smaller than a proton.&lt;br/&gt;&lt;br/&gt;I don&amp;#x27;t have a great way to host this yet (it&amp;#x27;s 3 GB), but here&amp;#x27;s a fly-through:&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2135109977450950656/img/Sb3pjEzsLIJLwWtT.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/dotey/status/2135123061703688455</guid>
-      <pubDate>Mon, 21 Dec 2026 21:19:41 +0000</pubDate>
     </item>
   </channel>
 </rss>
