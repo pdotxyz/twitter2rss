@@ -6,7 +6,17 @@
     <description>Posts from x.com/dotey</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 09:02:17 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 17:52:45 +0000</lastBuildDate>
+    <item>
+      <title>SpaceX 蒸馏 Claude 训练 Grok 超过一年，而 Anthropic 眼看就要每月向 SpaceX 付 30 </title>
+      <link>https://x.com/dotey/status/2138332476934123831</link>
+      <description>&lt;p&gt;SpaceX 蒸馏 Claude 训练 Grok 超过一年，而 Anthropic 眼看就要每月向 SpaceX 付 30 亿美元算力费。这是《纽约时报》今天披露的调查。&lt;br/&gt;&lt;br/&gt;过去一年多里，工程师不断对比两家模型的回答，有时直接把 Claude 的答案导入 Grok 做训练。Anthropic 封号后，他们就换个人账号，或通过 Blackbox AI 等第三方服务绕回来接着用。&lt;br/&gt;&lt;br/&gt;其中一个代码项目，原计划收集 100 万份 Claude 写代码的示例，大约 5000 亿个 Token，采到 10 万份时才停手。&lt;br/&gt;&lt;br/&gt;上个月 Anthropic 高管查明规模提出抗议，SpaceX 和特斯拉的 Claude 权限被“立即停用”，数百名参与训练的人员被要求停用外部模型。几天后特斯拉恢复了访问，Grok 团队继续被封，Anthropic 还拿到了对 SpaceX 的审计权。&lt;br/&gt;&lt;br/&gt;两家还没公开翻脸，是因为 Anthropic 正在租用 SpaceX 的芯片集群。算力满载后，Anthropic 每月预计要付约 30 亿美元，一年 360 亿美元，成了 SpaceX 单一最大商业客户。 https://x.com/synthwavedd/status/2138305556473319664/photo/1&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHazIcXdWQAA1DOp.png%3Fname%3Dorig&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;SpaceX 蒸馏 Claude 训练 Grok 超过一年，而 Anthropic 眼看就要每月向 SpaceX 付 30 亿美元算力费。这是《纽约时报》今天披露的调查。&lt;br/&gt;&lt;br/&gt;过去一年多里，工程师不断对比两家模型的回答，有时直接把 Claude 的答案导入 Grok 做训练。Anthropic 封号后，他们就换个人账号，或通过 Blackbox AI 等第三方服务绕回来接着用。&lt;br/&gt;&lt;br/&gt;其中一个代码项目，原计划收集 100 万份 Claude 写代码的示例，大约 5000 亿个 Token，采到 10 万份时才停手。&lt;br/&gt;&lt;br/&gt;上个月 Anthropic 高管查明规模提出抗议，SpaceX 和特斯拉的 Claude 权限被“立即停用”，数百名参与训练的人员被要求停用外部模型。几天后特斯拉恢复了访问，Grok 团队继续被封，Anthropic 还拿到了对 SpaceX 的审计权。&lt;br/&gt;&lt;br/&gt;两家还没公开翻脸，是因为 Anthropic 正在租用 SpaceX 的芯片集群。算力满载后，Anthropic 每月预计要付约 30 亿美元，一年 360 亿美元，成了 SpaceX 单一最大商业客户。 https://x.com/synthwavedd/status/2138305556473319664/photo/1&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHazIcXdWQAA1DOp.png%3Fname%3Dorig&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/dotey/status/2138332476934123831</guid>
+      <pubDate>Wed, 30 Dec 2026 17:52:45 +0000</pubDate>
+    </item>
     <item>
       <title>补充：漫画翻译是多模态翻译，只是没有生成翻以后图片 https://x.com/0xdeusyu/status</title>
       <link>https://x.com/dotey/status/2138198980123119719</link>
@@ -1008,16 +1018,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/edwinarbus/status/2135116148907888835"&gt;@edwinarbus&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Opus 5.6 将 500 个城市的迷你模型构建为雪球，并将它们相互嵌套。它们都是完全可探索的环境（这是屏幕录制！）。&lt;br/&gt;&lt;br/&gt;5.6 的创意和细节令人难以置信。它用自己的风格和材料对每个雪球进行编码！东京是玻璃，布达佩斯是姜饼，雷克雅未克是针织品。有460万片雪花、100万个灯泡和12万个雕像。一只鸽子甚至有点跛行🥺&lt;br/&gt;&lt;br/&gt;由于 500 个雪球彼此相连，物理原理有点疯狂……如果第一个雪球有 6 英寸，第 5 个雪球有原子大小，第 8 个比质子小。&lt;br/&gt;&lt;br/&gt;我还没有一个很好的方法来托管它（它是 3 GB），但这里有一个飞越：&lt;/p&gt;&lt;p&gt;Opus 5.6 built mini-models of 500 cities as snow globes, and nested them within one another. They are all fully explorable environments (this is a screen recording!).&lt;br/&gt;&lt;br/&gt;5.6 is incredibly creative and detailed. It coded up each snow globe with its own style and material! Tokyo is glass, Budapest is gingerbread, and Reykjavik is knitted. There are 4.6 million snowflakes, 1 million light bulbs, and 120,000 figurines. One pigeon even has a little limp 🥺&lt;br/&gt;&lt;br/&gt;Since the 500 snow globes are within one another, the physics are a bit wild ...  if the first snow globe is 6 inches, the 5th is the size of an atom, and the 8th is smaller than a proton.&lt;br/&gt;&lt;br/&gt;I don&amp;#x27;t have a great way to host this yet (it&amp;#x27;s 3 GB), but here&amp;#x27;s a fly-through:&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2135109977450950656/img/Sb3pjEzsLIJLwWtT.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/dotey/status/2135123061703688455</guid>
       <pubDate>Mon, 21 Dec 2026 21:19:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>Claude 新添加了 3D 建模工具，直接在 Claude 上就可以用，可以输入照片或者提示词生</title>
-      <link>https://x.com/dotey/status/2135114055119769848</link>
-      <description>&lt;p&gt;Claude 新添加了 3D 建模工具，直接在 Claude 上就可以用，可以输入照片或者提示词生成调整。&lt;br/&gt;&lt;br/&gt;https://claude.ai/new/3d-builds&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/markletree/status/2135099137729478805"&gt;@markletree&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我们刚刚推出了测试版 Claude 3D Builds。我在自行车上一次性拍摄了 @simonw 的鹈鹕，作为真正的 3D 打印。&lt;br/&gt;&lt;br/&gt;事情是这样的：&lt;/p&gt;&lt;p&gt;We just launched Claude 3D Builds in beta. I one-shotted @simonw&amp;#x27;s pelican on a bicycle as a real 3D print.&lt;br/&gt;&lt;br/&gt;Here’s how it went:&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2135098514237722624/img/4CPWab-aCZhURDyL.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;Claude 新添加了 3D 建模工具，直接在 Claude 上就可以用，可以输入照片或者提示词生成调整。&lt;br/&gt;&lt;br/&gt;https://claude.ai/new/3d-builds&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/markletree/status/2135099137729478805"&gt;@markletree&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我们刚刚推出了测试版 Claude 3D Builds。我在自行车上一次性拍摄了 @simonw 的鹈鹕，作为真正的 3D 打印。&lt;br/&gt;&lt;br/&gt;事情是这样的：&lt;/p&gt;&lt;p&gt;We just launched Claude 3D Builds in beta. I one-shotted @simonw&amp;#x27;s pelican on a bicycle as a real 3D print.&lt;br/&gt;&lt;br/&gt;Here’s how it went:&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2135098514237722624/img/4CPWab-aCZhURDyL.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/dotey/status/2135114055119769848</guid>
-      <pubDate>Mon, 21 Dec 2026 20:43:53 +0000</pubDate>
     </item>
   </channel>
 </rss>
