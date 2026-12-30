@@ -6,7 +6,15 @@
     <description>Posts from x.com/Polymarket</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 10:48:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:22:00 +0000</lastBuildDate>
+    <item>
+      <title>最新消息：在人工智能探测器将多部作品标记为“100% 人工智能生成”后，澳大利亚获奖作</title>
+      <link>https://x.com/Polymarket/status/2138249240941908419</link>
+      <description>&lt;p&gt;最新消息：在人工智能探测器将多部作品标记为“100% 人工智能生成”后，澳大利亚获奖作家凯勒姆·格雷夫斯 (Kailum Graves) 的故事被从一本文学杂志上删除。&lt;/p&gt;&lt;p&gt;JUST IN: Award-winning Australian writer Kailum Graves has his stories removed from a literary magazine after an AI detector flagged several works as &amp;quot;100% AI generated.&amp;quot;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;最新消息：在人工智能探测器将多部作品标记为“100% 人工智能生成”后，澳大利亚获奖作家凯勒姆·格雷夫斯 (Kailum Graves) 的故事被从一本文学杂志上删除。&lt;/p&gt;&lt;p&gt;JUST IN: Award-winning Australian writer Kailum Graves has his stories removed from a literary magazine after an AI detector flagged several works as &amp;quot;100% AI generated.&amp;quot;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/Polymarket/status/2138249240941908419</guid>
+      <pubDate>Wed, 30 Dec 2026 12:22:00 +0000</pubDate>
+    </item>
     <item>
       <title>刚刚：特朗普透露国务卿马可·鲁比奥正在“每天、每小时”与古巴官员举行会谈。</title>
       <link>https://x.com/Polymarket/status/2138225584123654220</link>
@@ -846,14 +854,6 @@
       <content:encoded>&lt;p&gt;突发新闻：人工智能在 2017 年的一项癌症研究中标记出缺失的患者数据后，麻省理工学院院长被指控科学欺诈。&lt;/p&gt;&lt;p&gt;BREAKING: MIT president accused of scientific fraud after AI flagged missing patient data in a 2017 cancer study.&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/Polymarket/status/2137702910158840181</guid>
       <pubDate>Tue, 29 Dec 2026 00:11:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>突发新闻：SpaceXSI 的下一款 Grok 模型预计将于明天发布——概率为 90%。 https://poly</title>
-      <link>https://x.com/Polymarket/status/2137698108465111404</link>
-      <description>&lt;p&gt;突发新闻：SpaceXSI 的下一款 Grok 模型预计将于明天发布——概率为 90%。&lt;br/&gt;&lt;br/&gt;https://polymarket.com/r/20Rqsow&lt;/p&gt;&lt;p&gt;BREAKING: SpaceXSI’s next Grok model projected to be released tomorrow — 90% chance.&lt;br/&gt;&lt;br/&gt;https://polymarket.com/r/20Rqsow&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;突发新闻：SpaceXSI 的下一款 Grok 模型预计将于明天发布——概率为 90%。&lt;br/&gt;&lt;br/&gt;https://polymarket.com/r/20Rqsow&lt;/p&gt;&lt;p&gt;BREAKING: SpaceXSI’s next Grok model projected to be released tomorrow — 90% chance.&lt;br/&gt;&lt;br/&gt;https://polymarket.com/r/20Rqsow&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/Polymarket/status/2137698108465111404</guid>
-      <pubDate>Mon, 28 Dec 2026 23:52:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

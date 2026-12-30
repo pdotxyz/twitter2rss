@@ -6,7 +6,19 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 02:11:33 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:20:05 +0000</lastBuildDate>
+    <item>
+      <title>有点意思，翻了一下这几家机构 2025 年底对 2026 年的预测，跟现在的 7,419 点一比，</title>
+      <link>https://x.com/geekbb/status/2138233657840345504</link>
+      <description>&lt;p&gt;有点意思，翻了一下这几家机构 2025 年底对 2026 年的预测，跟现在的 7,419 点一比，最准的是斯蒂费尔（7,450）、摩根大通（7,500）和富国银行（7,500），误差都没超过 100 点。&lt;br/&gt;&lt;br/&gt;结果到了 2027 年的预测，去年押得最准的斯蒂费尔直接转空了，给了 7,000 点（-5.6%）。&lt;br/&gt;&lt;br/&gt;高盛则反过来，把目标位从去年的 7,600 一口气抬到了 8,700 点（+17.3%），是这几家里上调幅度最大的一家。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHayHHR8agAAgUyY.jpg%3Fname%3Dorig&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Barchart/status/2138137089766048149"&gt;@Barchart&lt;/a&gt;&lt;/p&gt;&lt;p&gt;华尔街标普 500 指数 2027 年价格目标 🚨&lt;/p&gt;&lt;p&gt;Wall Street 2027 Price Targets for the S&amp;amp;P 500 🚨&lt;/p&gt;&lt;p&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHawwWl3WMAAcANc.jpg%3Fname%3Dorig&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;有点意思，翻了一下这几家机构 2025 年底对 2026 年的预测，跟现在的 7,419 点一比，最准的是斯蒂费尔（7,450）、摩根大通（7,500）和富国银行（7,500），误差都没超过 100 点。&lt;br/&gt;&lt;br/&gt;结果到了 2027 年的预测，去年押得最准的斯蒂费尔直接转空了，给了 7,000 点（-5.6%）。&lt;br/&gt;&lt;br/&gt;高盛则反过来，把目标位从去年的 7,600 一口气抬到了 8,700 点（+17.3%），是这几家里上调幅度最大的一家。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHayHHR8agAAgUyY.jpg%3Fname%3Dorig&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Barchart/status/2138137089766048149"&gt;@Barchart&lt;/a&gt;&lt;/p&gt;&lt;p&gt;华尔街标普 500 指数 2027 年价格目标 🚨&lt;/p&gt;&lt;p&gt;Wall Street 2027 Price Targets for the S&amp;amp;P 500 🚨&lt;/p&gt;&lt;p&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHawwWl3WMAAcANc.jpg%3Fname%3Dorig&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2138233657840345504</guid>
+      <pubDate>Wed, 30 Dec 2026 11:20:05 +0000</pubDate>
+    </item>
     <item>
       <title>这效果真不错 非常小巧，总共只要 120 MB 出头呢。 试听一下 https://huggingface.co/</title>
       <link>https://x.com/geekbb/status/2138095617440403510</link>
@@ -1058,16 +1070,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZQZ1lFbEAEBfWM.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2131358165925253198</guid>
       <pubDate>Fri, 11 Dec 2026 11:59:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>专门清理多工作树并行开发和 AI 代理跑任务攒下的冗余构建、缓存与旧模拟器，腾出硬盘</title>
-      <link>https://x.com/geekbb/status/2131308430740930832</link>
-      <description>&lt;p&gt;专门清理多工作树并行开发和 AI 代理跑任务攒下的冗余构建、缓存与旧模拟器，腾出硬盘空间还不误删未提交代码。&lt;br/&gt;&lt;br/&gt;https://github.com/morajabi/poo&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZPtpHaaoAAKyLG.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;专门清理多工作树并行开发和 AI 代理跑任务攒下的冗余构建、缓存与旧模拟器，腾出硬盘空间还不误删未提交代码。&lt;br/&gt;&lt;br/&gt;https://github.com/morajabi/poo&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZPtpHaaoAAKyLG.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2131308430740930832</guid>
-      <pubDate>Fri, 11 Dec 2026 08:41:42 +0000</pubDate>
     </item>
   </channel>
 </rss>
