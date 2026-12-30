@@ -6,7 +6,17 @@
     <description>Posts from x.com/fxtrader</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 00:32:31 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 01:45:17 +0000</lastBuildDate>
+    <item>
+      <title>#X热点信息核查 1. “谷歌确认圣诞期间有人从测试环境偷走Carbon和Hydrogen的代码” ——</title>
+      <link>https://x.com/fxtrader/status/2138089005405385123</link>
+      <description>&lt;p&gt;#X热点信息核查 1. “谷歌确认圣诞期间有人从测试环境偷走Carbon和Hydrogen的代码” ——已证实。&lt;br/&gt;攻击发生在12月24日至25日，攻击者利用一个涉及员工凭证的漏洞，进入独立的云测试环境，拿到两款模型部分版本的代码副本。&lt;br/&gt;&lt;br/&gt;2. 权重也被盗 ——未证实。&lt;br/&gt;上面两份文件全文都没出现“weights”，既没确认，也没否认，更没说明被盗代码的范围。发帖人被引用帖首句还只说权重“极大概率”被拷走，这条推文就写成了定论，后文却又说“权重真出来的话”。&lt;br/&gt;&lt;br/&gt;3. 模型已被“开源”，5.02TB的文件挂在公开种子站——未证实。&lt;br/&gt;截图确实在网上流传，但被裁掉了网址，也没有种子链接或哈希值，无法确认文件存在。截图原发者自己用的是“It seems”（似乎），还说没接触过泄露数据。另外，该账号此前也发过类似的泄露说法：1月25日称Anthropic模型疑似泄露、2月26日称Seedance 2.0权重泄露。&lt;br/&gt;&lt;br/&gt;4. “版本号对得上” ——未证实。&lt;br/&gt;谷歌两份文件都没公布具体版本号，所以无从对照。文件名里的“rev27”确实和11月网上流传的Carbon内部代号“m-rev27”一致，但这个代号早已公开，并不能说明问题。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHawElibbYAACXwg.jpg%3Fname%3Dorig&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;#X热点信息核查 1. “谷歌确认圣诞期间有人从测试环境偷走Carbon和Hydrogen的代码” ——已证实。&lt;br/&gt;攻击发生在12月24日至25日，攻击者利用一个涉及员工凭证的漏洞，进入独立的云测试环境，拿到两款模型部分版本的代码副本。&lt;br/&gt;&lt;br/&gt;2. 权重也被盗 ——未证实。&lt;br/&gt;上面两份文件全文都没出现“weights”，既没确认，也没否认，更没说明被盗代码的范围。发帖人被引用帖首句还只说权重“极大概率”被拷走，这条推文就写成了定论，后文却又说“权重真出来的话”。&lt;br/&gt;&lt;br/&gt;3. 模型已被“开源”，5.02TB的文件挂在公开种子站——未证实。&lt;br/&gt;截图确实在网上流传，但被裁掉了网址，也没有种子链接或哈希值，无法确认文件存在。截图原发者自己用的是“It seems”（似乎），还说没接触过泄露数据。另外，该账号此前也发过类似的泄露说法：1月25日称Anthropic模型疑似泄露、2月26日称Seedance 2.0权重泄露。&lt;br/&gt;&lt;br/&gt;4. “版本号对得上” ——未证实。&lt;br/&gt;谷歌两份文件都没公布具体版本号，所以无从对照。文件名里的“rev27”确实和11月网上流传的Carbon内部代号“m-rev27”一致，但这个代号早已公开，并不能说明问题。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHawElibbYAACXwg.jpg%3Fname%3Dorig&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fxtrader/status/2138089005405385123</guid>
+      <pubDate>Wed, 30 Dec 2026 01:45:17 +0000</pubDate>
+    </item>
     <item>
       <title>美国五家主要AI企业领导人已同意于2027年2月9日出席众议院能源和商务委员会听证会，就</title>
       <link>https://x.com/fxtrader/status/2138070692222640380</link>
@@ -1040,14 +1050,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaDUCHybYAAhUXy.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fxtrader/status/2134939552829874517</guid>
       <pubDate>Mon, 21 Dec 2026 09:10:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>一会儿就增加了300多个star</title>
-      <link>https://x.com/fxtrader/status/2134931298552873264</link>
-      <description>&lt;p&gt;一会儿就增加了300多个star&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;一会儿就增加了300多个star&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fxtrader/status/2134931298552873264</guid>
-      <pubDate>Mon, 21 Dec 2026 08:37:41 +0000</pubDate>
     </item>
   </channel>
 </rss>

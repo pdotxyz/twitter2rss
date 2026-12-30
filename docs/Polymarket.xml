@@ -6,7 +6,15 @@
     <description>Posts from x.com/Polymarket</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 00:14:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 01:04:00 +0000</lastBuildDate>
+    <item>
+      <title>刚刚：特朗普宣布美国将继续在古巴采取军事行动，直到该国获得自由。</title>
+      <link>https://x.com/Polymarket/status/2138078616194093323</link>
+      <description>&lt;p&gt;刚刚：特朗普宣布美国将继续在古巴采取军事行动，直到该国获得自由。&lt;/p&gt;&lt;p&gt;JUST IN: Trump declares the U.S. will continue military operations in Cuba until the country is free.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;刚刚：特朗普宣布美国将继续在古巴采取军事行动，直到该国获得自由。&lt;/p&gt;&lt;p&gt;JUST IN: Trump declares the U.S. will continue military operations in Cuba until the country is free.&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/Polymarket/status/2138078616194093323</guid>
+      <pubDate>Wed, 30 Dec 2026 01:04:00 +0000</pubDate>
+    </item>
     <item>
       <title>上一篇：在严重的水危机中，印度整个村庄都被出售。</title>
       <link>https://x.com/Polymarket/status/2138066032757543354</link>
@@ -848,14 +856,6 @@
       <content:encoded>&lt;p&gt;突发新闻：美国政府敦促所有在古巴的美国公民在紧张局势升级的情况下就地避难并保持“隐蔽”。&lt;/p&gt;&lt;p&gt;BREAKING: U.S. government urges all American citizens in Cuba to shelter in place &amp;amp; remain &amp;quot;out of visibility&amp;quot; amid escalating tensions.&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/Polymarket/status/2137689803684815175</guid>
       <pubDate>Mon, 28 Dec 2026 23:19:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>上一篇：埃隆·马斯克 (Elon Musk) 预测，在 3-4 年内，SpaceX 的星际飞船一天内向轨道</title>
-      <link>https://x.com/Polymarket/status/2137687332908315014</link>
-      <description>&lt;p&gt;上一篇：埃隆·马斯克 (Elon Musk) 预测，在 3-4 年内，SpaceX 的星际飞船一天内向轨道运送的有效载荷将比世界其他地方一整年运送的有效载荷还要多。&lt;/p&gt;&lt;p&gt;JUST IN: Elon Musk predicts that within 3-4 years, SpaceX&amp;#x27;s Starship will deliver more payload to orbit in one day than the rest of the world does in an entire year.&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;上一篇：埃隆·马斯克 (Elon Musk) 预测，在 3-4 年内，SpaceX 的星际飞船一天内向轨道运送的有效载荷将比世界其他地方一整年运送的有效载荷还要多。&lt;/p&gt;&lt;p&gt;JUST IN: Elon Musk predicts that within 3-4 years, SpaceX&amp;#x27;s Starship will deliver more payload to orbit in one day than the rest of the world does in an entire year.&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/Polymarket/status/2137687332908315014</guid>
-      <pubDate>Mon, 28 Dec 2026 23:09:11 +0000</pubDate>
     </item>
   </channel>
 </rss>
