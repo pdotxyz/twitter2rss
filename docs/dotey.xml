@@ -6,7 +6,17 @@
     <description>Posts from x.com/dotey</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 08:40:27 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:02:17 +0000</lastBuildDate>
+    <item>
+      <title>补充：漫画翻译是多模态翻译，只是没有生成翻以后图片 https://x.com/0xdeusyu/status</title>
+      <link>https://x.com/dotey/status/2138198980123119719</link>
+      <description>&lt;p&gt;补充：漫画翻译是多模态翻译，只是没有生成翻以后图片&lt;br/&gt;https://x.com/0xdeusyu/status/2138198606201131039?WB=g1g6gwtvxpBWCvbAn1s&amp;amp;s=20&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/0xdeusyu/status/2138198606201131039"&gt;@0xdeusyu&lt;/a&gt;&lt;/p&gt;&lt;p&gt;对，用的就是多模态。我这个其实也是看图翻译的，只是最后没有用生图模型重新生成图片。&lt;br/&gt;我是让多个 Agent 并行看漫画，每个 Agent 看一整页原图，结合人物表情、动作、分镜以及前后页的上下文进行翻译，同时输出原文、译文和文字坐标。&lt;br/&gt;文字识别和坐标定位也都是大模型做的，没用 OCR。Pillow 主要是辅助判断气泡边界和可覆盖区域。&lt;br/&gt;我比较喜欢保留漫画原作的画面，而且有时候看日漫，可能就那么一两句话看不懂，点一下就行了 😂&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;补充：漫画翻译是多模态翻译，只是没有生成翻以后图片&lt;br/&gt;https://x.com/0xdeusyu/status/2138198606201131039?WB=g1g6gwtvxpBWCvbAn1s&amp;amp;s=20&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/0xdeusyu/status/2138198606201131039"&gt;@0xdeusyu&lt;/a&gt;&lt;/p&gt;&lt;p&gt;对，用的就是多模态。我这个其实也是看图翻译的，只是最后没有用生图模型重新生成图片。&lt;br/&gt;我是让多个 Agent 并行看漫画，每个 Agent 看一整页原图，结合人物表情、动作、分镜以及前后页的上下文进行翻译，同时输出原文、译文和文字坐标。&lt;br/&gt;文字识别和坐标定位也都是大模型做的，没用 OCR。Pillow 主要是辅助判断气泡边界和可覆盖区域。&lt;br/&gt;我比较喜欢保留漫画原作的画面，而且有时候看日漫，可能就那么一两句话看不懂，点一下就行了 😂&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/dotey/status/2138198980123119719</guid>
+      <pubDate>Wed, 30 Dec 2026 09:02:17 +0000</pubDate>
+    </item>
     <item>
       <title>开源项目推荐：书籍翻译 Skill，支持 EPUB、MOBI、PDF、DOCX 或 Markdown 格式，能让 </title>
       <link>https://x.com/dotey/status/2138193486511780192</link>
@@ -1008,16 +1018,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/markletree/status/2135099137729478805"&gt;@markletree&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我们刚刚推出了测试版 Claude 3D Builds。我在自行车上一次性拍摄了 @simonw 的鹈鹕，作为真正的 3D 打印。&lt;br/&gt;&lt;br/&gt;事情是这样的：&lt;/p&gt;&lt;p&gt;We just launched Claude 3D Builds in beta. I one-shotted @simonw&amp;#x27;s pelican on a bicycle as a real 3D print.&lt;br/&gt;&lt;br/&gt;Here’s how it went:&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2135098514237722624/img/4CPWab-aCZhURDyL.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/dotey/status/2135114055119769848</guid>
       <pubDate>Mon, 21 Dec 2026 20:43:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>Claude Code 送贴纸，在 Claude CLI （Desktop 好像不行），更新到最新版本，输入 /le</title>
-      <link>https://x.com/dotey/status/2135108731801100329</link>
-      <description>&lt;p&gt;Claude Code 送贴纸，在 Claude CLI （Desktop 好像不行），更新到最新版本，输入 /letter，按照提示（先输入回车，然后按 s ），可以打开个网页输入地址就可以。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaFtvpHXQAAKGne.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Claude Code 送贴纸，在 Claude CLI （Desktop 好像不行），更新到最新版本，输入 /letter，按照提示（先输入回车，然后按 s ），可以打开个网页输入地址就可以。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaFtvpHXQAAKGne.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/dotey/status/2135108731801100329</guid>
-      <pubDate>Mon, 21 Dec 2026 20:22:44 +0000</pubDate>
     </item>
   </channel>
 </rss>

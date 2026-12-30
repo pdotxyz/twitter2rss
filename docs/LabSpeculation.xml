@@ -6,7 +6,15 @@
     <description>Posts from x.com/LabSpeculation</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 04:12:34 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:09:09 +0000</lastBuildDate>
+    <item>
+      <title>半导体是真狗啊。。</title>
+      <link>https://x.com/LabSpeculation/status/2138200710710006059</link>
+      <description>&lt;p&gt;半导体是真狗啊。。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;半导体是真狗啊。。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/LabSpeculation/status/2138200710710006059</guid>
+      <pubDate>Wed, 30 Dec 2026 09:09:09 +0000</pubDate>
+    </item>
     <item>
       <title>这视频说的是交易之王利弗莫尔，他的 5 大交易策略都是什么，可以花点时间了解一下，</title>
       <link>https://x.com/LabSpeculation/status/2138126069475729437</link>
@@ -978,16 +986,6 @@
       <content:encoded>&lt;p&gt;不要对GPT抱有太多希望，最好也不要因为发布了6.3而充值。&lt;br/&gt;&lt;br/&gt;这个货习惯拉大的，试试你就知道了。&lt;br/&gt;&lt;br/&gt;它是一个思考够努力但智利不咋地的半成品。&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/LabSpeculation/status/2131601488472637943</guid>
       <pubDate>Sat, 12 Dec 2026 04:06:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>RT @zakk_okx: 来了！X Layer 抗量子交易。 不是路线，不是 PPT。是 X Layer 已实现所有人可验证的抗</title>
-      <link>https://x.com/zakk_okx/status/2131584793724985581</link>
-      <description>&lt;p&gt;来了！X Layer 抗量子交易。&lt;br/&gt;&lt;br/&gt;不是路线，不是 PPT。是 X Layer 已实现所有人可验证的抗量子签名。&lt;br/&gt;&lt;br/&gt;通过下方测试网链接，大家可以亲手完成一笔抗量子交易。&lt;br/&gt;&lt;br/&gt;同时，主网很快会上线，并开放 SDK，与行业建设者一起完善。&lt;br/&gt;&lt;br/&gt;Nothing great is built alone.&lt;br/&gt;&lt;br/&gt;↓↓↓&lt;br/&gt;&lt;br/&gt;https://web3.okx.com/zh-hans/xlayer/pqc-sign&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/XLayerOfficial/status/2131581096143855624"&gt;@XLayerOfficial&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我们正在为后量子时代构建 X Layer。 &lt;br/&gt;&lt;br/&gt;在生态系统合作伙伴的支持下，我们在 X Layer 测试网上启用了第一个功能：后量子签名的本机验证。&lt;br/&gt;&lt;br/&gt;创建测试钱包，使用后量子签名发送测试代币，并在区块浏览器中检查交易。&lt;br/&gt;&lt;br/&gt;测试两种 NIST 标准化签名方案的本机链上验证：ML-DSA-65 和 SLH-DSA。&lt;br/&gt;使用我们的 SDK 在您自己的集成中生成和验证后量子签名。&lt;br/&gt;&lt;br/&gt;从这里开始：https://web3.okx.com/xlayer/pqc-sign?channelid=ACE_web3_534583&lt;/p&gt;&lt;p&gt;We&amp;#x27;re building X Layer for the post-quantum era. &lt;br/&gt;&lt;br/&gt;With support from our ecosystem partners, we&amp;#x27;ve enabled a first on X Layer testnet: native verification of post-quantum signatures.&lt;br/&gt;&lt;br/&gt;Create a test wallet, send test tokens using a post-quantum signature, and inspect the transaction in the block explorer.&lt;br/&gt;&lt;br/&gt;Test native onchain verification for two NIST-standardized signature schemes: ML-DSA-65 and SLH-DSA.&lt;br/&gt;Use our SDK to generate and verify post-quantum signatures in your own integrations.&lt;br/&gt;&lt;br/&gt;Start here: https://web3.okx.com/xlayer/pqc-sign?channelid=ACE_web3_534583&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZTlteYWkAAqYUv.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;来了！X Layer 抗量子交易。&lt;br/&gt;&lt;br/&gt;不是路线，不是 PPT。是 X Layer 已实现所有人可验证的抗量子签名。&lt;br/&gt;&lt;br/&gt;通过下方测试网链接，大家可以亲手完成一笔抗量子交易。&lt;br/&gt;&lt;br/&gt;同时，主网很快会上线，并开放 SDK，与行业建设者一起完善。&lt;br/&gt;&lt;br/&gt;Nothing great is built alone.&lt;br/&gt;&lt;br/&gt;↓↓↓&lt;br/&gt;&lt;br/&gt;https://web3.okx.com/zh-hans/xlayer/pqc-sign&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/XLayerOfficial/status/2131581096143855624"&gt;@XLayerOfficial&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我们正在为后量子时代构建 X Layer。 &lt;br/&gt;&lt;br/&gt;在生态系统合作伙伴的支持下，我们在 X Layer 测试网上启用了第一个功能：后量子签名的本机验证。&lt;br/&gt;&lt;br/&gt;创建测试钱包，使用后量子签名发送测试代币，并在区块浏览器中检查交易。&lt;br/&gt;&lt;br/&gt;测试两种 NIST 标准化签名方案的本机链上验证：ML-DSA-65 和 SLH-DSA。&lt;br/&gt;使用我们的 SDK 在您自己的集成中生成和验证后量子签名。&lt;br/&gt;&lt;br/&gt;从这里开始：https://web3.okx.com/xlayer/pqc-sign?channelid=ACE_web3_534583&lt;/p&gt;&lt;p&gt;We&amp;#x27;re building X Layer for the post-quantum era. &lt;br/&gt;&lt;br/&gt;With support from our ecosystem partners, we&amp;#x27;ve enabled a first on X Layer testnet: native verification of post-quantum signatures.&lt;br/&gt;&lt;br/&gt;Create a test wallet, send test tokens using a post-quantum signature, and inspect the transaction in the block explorer.&lt;br/&gt;&lt;br/&gt;Test native onchain verification for two NIST-standardized signature schemes: ML-DSA-65 and SLH-DSA.&lt;br/&gt;Use our SDK to generate and verify post-quantum signatures in your own integrations.&lt;br/&gt;&lt;br/&gt;Start here: https://web3.okx.com/xlayer/pqc-sign?channelid=ACE_web3_534583&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZTlteYWkAAqYUv.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/zakk_okx/status/2131584793724985581</guid>
-      <pubDate>Sat, 12 Dec 2026 02:59:52 +0000</pubDate>
     </item>
   </channel>
 </rss>
