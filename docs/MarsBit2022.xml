@@ -6,7 +6,15 @@
     <description>Posts from x.com/MarsBit2022</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 29 Dec 2026 20:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Vitalik ETH 清迈演讲：以太坊的后量子迁移 Vitalik Buterin 在 ETHChiangMai 2026 峰</title>
+      <link>https://x.com/MarsBit2022/status/2138062510540693631</link>
+      <description>&lt;p&gt;Vitalik ETH 清迈演讲：以太坊的后量子迁移&lt;br/&gt;&lt;br/&gt;Vitalik Buterin 在 ETHChiangMai 2026 峰会上阐述以太坊应对量子计算与AI双重密码学威胁的紧急迁移计划：优先将共识层和执行层转向基于哈希（Keccak）的后量子密码方案，推出PQ-Orbit、Frames、EIP-8288等关键技术，目标是数月内部署抗量子签名与聚合证明，提升安全性、隐私性及可扩展性。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261228221113530308.html?lang=zh-CN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Vitalik ETH 清迈演讲：以太坊的后量子迁移&lt;br/&gt;&lt;br/&gt;Vitalik Buterin 在 ETHChiangMai 2026 峰会上阐述以太坊应对量子计算与AI双重密码学威胁的紧急迁移计划：优先将共识层和执行层转向基于哈希（Keccak）的后量子密码方案，推出PQ-Orbit、Frames、EIP-8288等关键技术，目标是数月内部署抗量子签名与聚合证明，提升安全性、隐私性及可扩展性。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261228221113530308.html?lang=zh-CN&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2138062510540693631</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>吴永辉，意难平 吴永辉在谷歌工作近17年，成为Google Fellow与DeepMind研究副总裁，20</title>
       <link>https://x.com/MarsBit2022/status/2138002112672125244</link>
@@ -798,14 +806,6 @@
       <content:encoded>&lt;p&gt;Edge AI Daily 早报（12月18日）&lt;br/&gt;&lt;br/&gt;美国拟对英伟达GPU实施运行阶段位置锁定管制，推动出口监管前移；AI巨头面临司法诉讼要求将10%算力投入安全研究；Meta、谷歌、Anthropic等加速布局视频生成、实时语音交互与AI智能体；英伟达营收高增但定制芯片与开源平台收购凸显生态竞争升级；OpenAI上市进程推进但现金流承压；国内开普勒机器人接入GPT-6.3探索具身智能工业落地。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261218085011211079.html?lang=zh-CN&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/MarsBit2022/status/2134197040024604807</guid>
       <pubDate>Sat, 19 Dec 2026 08:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>孙宇晨谈AI与加密：当AI开始替人类管理财富，比特币将成为“数字黄金” 孙宇晨在播客中</title>
-      <link>https://x.com/MarsBit2022/status/2134136641916969053</link>
-      <description>&lt;p&gt;孙宇晨谈AI与加密：当AI开始替人类管理财富，比特币将成为“数字黄金”&lt;br/&gt;&lt;br/&gt;孙宇晨在播客中阐述加密行业三大趋势：争夺全球美元需求（如波场成为新兴市场USDT收付首选）、链上金融权力边界受挑战（去中心化网络与中心化资产处置权的矛盾），以及AI正逐步接管投资与生活决策；他强调比特币将因机器更易理解其代码而成为‘数字黄金’，并全力推动AI基础设施与代币化股票落地。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261218135713055961.html?lang=zh-CN&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;孙宇晨谈AI与加密：当AI开始替人类管理财富，比特币将成为“数字黄金”&lt;br/&gt;&lt;br/&gt;孙宇晨在播客中阐述加密行业三大趋势：争夺全球美元需求（如波场成为新兴市场USDT收付首选）、链上金融权力边界受挑战（去中心化网络与中心化资产处置权的矛盾），以及AI正逐步接管投资与生活决策；他强调比特币将因机器更易理解其代码而成为‘数字黄金’，并全力推动AI基础设施与代币化股票落地。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261218135713055961.html?lang=zh-CN&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2134136641916969053</guid>
-      <pubDate>Sat, 19 Dec 2026 04:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
