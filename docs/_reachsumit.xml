@@ -6,7 +6,127 @@
     <description>Posts from x.com/_reachsumit</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 28 Dec 2026 03:07:54 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 02:39:09 +0000</lastBuildDate>
+    <item>
+      <title>检索作为语言模型的局部梯度步骤 表明添加相似标记的存储损失梯度有助于冻结模型预测</title>
+      <link>https://x.com/_reachsumit/status/2138102563102916966</link>
+      <description>&lt;p&gt;检索作为语言模型的局部梯度步骤&lt;br/&gt;&lt;br/&gt;表明添加相似标记的存储损失梯度有助于冻结模型预测新文本，并将其与在线检索的段落混合以避免遗忘。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.44519&lt;br/&gt;👨🏽‍💻 https://github.com/HKBU-KnowComp/retrieval-as-gradient-step&lt;/p&gt;&lt;p&gt;Retrieval as a Local Gradient Step for Language Models&lt;br/&gt;&lt;br/&gt;Shows that adding stored loss gradients of similar tokens helps a frozen model predict new text, and mixes this with retrieved passages online to avoid forgetting.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.44519&lt;br/&gt;👨🏽‍💻 https://github.com/HKBU-KnowComp/retrieval-as-gradient-step&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;检索作为语言模型的局部梯度步骤&lt;br/&gt;&lt;br/&gt;表明添加相似标记的存储损失梯度有助于冻结模型预测新文本，并将其与在线检索的段落混合以避免遗忘。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.44519&lt;br/&gt;👨🏽‍💻 https://github.com/HKBU-KnowComp/retrieval-as-gradient-step&lt;/p&gt;&lt;p&gt;Retrieval as a Local Gradient Step for Language Models&lt;br/&gt;&lt;br/&gt;Shows that adding stored loss gradients of similar tokens helps a frozen model predict new text, and mixes this with retrieved passages online to avoid forgetting.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.44519&lt;br/&gt;👨🏽‍💻 https://github.com/HKBU-KnowComp/retrieval-as-gradient-step&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2138102563102916966</guid>
+      <pubDate>Wed, 30 Dec 2026 02:39:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>减轻基于 LLM 的推荐中的奖励黑客行为：偏好优化方法 引入伪负样本作为虚拟锚点，以减</title>
+      <link>https://x.com/_reachsumit/status/2138102468865364176</link>
+      <description>&lt;p&gt;减轻基于 LLM 的推荐中的奖励黑客行为：偏好优化方法&lt;br/&gt;&lt;br/&gt;引入伪负样本作为虚拟锚点，以减少奖励黑客行为并提高推荐的排名质量。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.43339&lt;br/&gt;👨🏽‍💻 https://github.com/heyucchen/sirius&lt;/p&gt;&lt;p&gt;Mitigating Reward Hacking in LLM-based Recommendation: A Preference Optimization Approach&lt;br/&gt;&lt;br/&gt;Introduces pseudo-negative samples as virtual anchors to reduce reward hacking and improve ranking quality in recommendation.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.43339&lt;br/&gt;👨🏽‍💻 https://github.com/heyucchen/sirius&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;减轻基于 LLM 的推荐中的奖励黑客行为：偏好优化方法&lt;br/&gt;&lt;br/&gt;引入伪负样本作为虚拟锚点，以减少奖励黑客行为并提高推荐的排名质量。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.43339&lt;br/&gt;👨🏽‍💻 https://github.com/heyucchen/sirius&lt;/p&gt;&lt;p&gt;Mitigating Reward Hacking in LLM-based Recommendation: A Preference Optimization Approach&lt;br/&gt;&lt;br/&gt;Introduces pseudo-negative samples as virtual anchors to reduce reward hacking and improve ranking quality in recommendation.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.43339&lt;br/&gt;👨🏽‍💻 https://github.com/heyucchen/sirius&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2138102468865364176</guid>
+      <pubDate>Wed, 30 Dec 2026 02:38:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>不要总结，Tether：打破长视野搜索代理中的认知解耦 为深度搜索代理引入了一个基于证</title>
+      <link>https://x.com/_reachsumit/status/2138102392445182118</link>
+      <description>&lt;p&gt;不要总结，Tether：打破长视野搜索代理中的认知解耦&lt;br/&gt;&lt;br/&gt;为深度搜索代理引入了一个基于证据的框架，该框架在上下文驱逐后保留源段落并将判断限制在活跃的候选者中。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.44278&lt;/p&gt;&lt;p&gt;Don&amp;#x27;t Summarize, Tether: Breaking Epistemic Decoupling in Long-Horizon Search Agent&lt;br/&gt;&lt;br/&gt;Introduces an evidence-tethered framework for deep search agents that preserves source passages after context eviction and confines judgments to the active candidate.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.44278&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;不要总结，Tether：打破长视野搜索代理中的认知解耦&lt;br/&gt;&lt;br/&gt;为深度搜索代理引入了一个基于证据的框架，该框架在上下文驱逐后保留源段落并将判断限制在活跃的候选者中。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.44278&lt;/p&gt;&lt;p&gt;Don&amp;#x27;t Summarize, Tether: Breaking Epistemic Decoupling in Long-Horizon Search Agent&lt;br/&gt;&lt;br/&gt;Introduces an evidence-tethered framework for deep search agents that preserves source passages after context eviction and confines judgments to the active candidate.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.44278&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2138102392445182118</guid>
+      <pubDate>Wed, 30 Dec 2026 02:38:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>建议中保证 Adaptive-K 建议通过校准用户效用阈值来选择向每个用户显示多少个项目，并</title>
+      <link>https://x.com/_reachsumit/status/2138102307846070493</link>
+      <description>&lt;p&gt;建议中保证 Adaptive-K&lt;br/&gt;&lt;br/&gt;建议通过校准用户效用阈值来选择向每个用户显示多少个项目，并对风险进行统计保证，并且在推理时不对每个用户的每个可能的列表大小进行搜索。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.45122&lt;/p&gt;&lt;p&gt;Guaranteed Adaptive-K in Recommendations&lt;br/&gt;&lt;br/&gt;Proposes choosing how many items to show each user by calibrating a threshold on user utility, with statistical guarantees on risk and no search over every possible list size for each user at inference time.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.45122&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;建议中保证 Adaptive-K&lt;br/&gt;&lt;br/&gt;建议通过校准用户效用阈值来选择向每个用户显示多少个项目，并对风险进行统计保证，并且在推理时不对每个用户的每个可能的列表大小进行搜索。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.45122&lt;/p&gt;&lt;p&gt;Guaranteed Adaptive-K in Recommendations&lt;br/&gt;&lt;br/&gt;Proposes choosing how many items to show each user by calibrating a threshold on user utility, with statistical guarantees on risk and no search over every possible list size for each user at inference time.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.45122&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2138102307846070493</guid>
+      <pubDate>Wed, 30 Dec 2026 02:38:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>检索层：稀疏注意力的快速端到端检索 引入可训练的稀疏注意力层，直接检索潜在空间中</title>
+      <link>https://x.com/_reachsumit/status/2138102156649799717</link>
+      <description>&lt;p&gt;检索层：稀疏注意力的快速端到端检索&lt;br/&gt;&lt;br/&gt;引入可训练的稀疏注意力层，直接检索潜在空间中的外部文本，而不是预填充它。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.44477&lt;br/&gt;👨🏽‍💻 https://github.com/rohunagrawal/retrieval-layers&lt;br/&gt;🤗 https://huggingface.co/collections/ragrawal36/retrieval-layers&lt;/p&gt;&lt;p&gt;Retrieval Layers: Fast End-to-End Retrieval with Sparse Attention&lt;br/&gt;&lt;br/&gt;Introduces trainable sparse attention layers that directly retrieve external text in latent space instead of prefilling it.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.44477&lt;br/&gt;👨🏽‍💻 https://github.com/rohunagrawal/retrieval-layers&lt;br/&gt;🤗 https://huggingface.co/collections/ragrawal36/retrieval-layers&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;检索层：稀疏注意力的快速端到端检索&lt;br/&gt;&lt;br/&gt;引入可训练的稀疏注意力层，直接检索潜在空间中的外部文本，而不是预填充它。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.44477&lt;br/&gt;👨🏽‍💻 https://github.com/rohunagrawal/retrieval-layers&lt;br/&gt;🤗 https://huggingface.co/collections/ragrawal36/retrieval-layers&lt;/p&gt;&lt;p&gt;Retrieval Layers: Fast End-to-End Retrieval with Sparse Attention&lt;br/&gt;&lt;br/&gt;Introduces trainable sparse attention layers that directly retrieve external text in latent space instead of prefilling it.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.44477&lt;br/&gt;👨🏽‍💻 https://github.com/rohunagrawal/retrieval-layers&lt;br/&gt;🤗 https://huggingface.co/collections/ragrawal36/retrieval-layers&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2138102156649799717</guid>
+      <pubDate>Wed, 30 Dec 2026 02:37:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>DriftSID-Bench：测量语义 ID 码本漂移、Head-vs-Cold 权衡以及生成推荐中的物理服务 </title>
+      <link>https://x.com/_reachsumit/status/2138101994133029151</link>
+      <description>&lt;p&gt;DriftSID-Bench：测量语义 ID 码本漂移、Head-vs-Cold 权衡以及生成推荐中的物理服务&lt;br/&gt;&lt;br/&gt;@rishabh_misra_ 发布了一个开放基准，跟踪新物品到达时物品密码本的老化情况。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.42339&lt;br/&gt;👨🏽‍💻 https://rishabhmisra.github.io/datasets/driftsid-bench&lt;/p&gt;&lt;p&gt;DriftSID-Bench: Measuring Semantic-ID Codebook Drift, Head-vs-Cold Trade-Offs, and Serving Physics in Generative Recommendation&lt;br/&gt;&lt;br/&gt;@rishabh_misra_ releases an open benchmark tracking how item codebooks age as new items arrive.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.42339&lt;br/&gt;👨🏽‍💻 https://rishabhmisra.github.io/datasets/driftsid-bench&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;DriftSID-Bench：测量语义 ID 码本漂移、Head-vs-Cold 权衡以及生成推荐中的物理服务&lt;br/&gt;&lt;br/&gt;@rishabh_misra_ 发布了一个开放基准，跟踪新物品到达时物品密码本的老化情况。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.42339&lt;br/&gt;👨🏽‍💻 https://rishabhmisra.github.io/datasets/driftsid-bench&lt;/p&gt;&lt;p&gt;DriftSID-Bench: Measuring Semantic-ID Codebook Drift, Head-vs-Cold Trade-Offs, and Serving Physics in Generative Recommendation&lt;br/&gt;&lt;br/&gt;@rishabh_misra_ releases an open benchmark tracking how item codebooks age as new items arrive.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.42339&lt;br/&gt;👨🏽‍💻 https://rishabhmisra.github.io/datasets/driftsid-bench&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2138101994133029151</guid>
+      <pubDate>Wed, 30 Dec 2026 02:36:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>阻塞是不够的：用于生成推荐的实时项目过滤 通过对具有购买份额的分支进行评分并对相</title>
+      <link>https://x.com/_reachsumit/status/2138101440996581691</link>
+      <description>&lt;p&gt;阻塞是不够的：用于生成推荐的实时项目过滤&lt;br/&gt;&lt;br/&gt;通过对具有购买份额的分支进行评分并对相同用户想要的项目进行分组，提出实时过滤以进行生成推荐，而无需更改模型。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.44000&lt;/p&gt;&lt;p&gt;Blocking Is Not Enough: Real-Time Item Filtering for Generative Recommendation&lt;br/&gt;&lt;br/&gt;Proposes real-time filtering for generative recommendation by scoring branches with purchase shares and grouping items wanted by the same users, without altering the model.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.44000&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;阻塞是不够的：用于生成推荐的实时项目过滤&lt;br/&gt;&lt;br/&gt;通过对具有购买份额的分支进行评分并对相同用户想要的项目进行分组，提出实时过滤以进行生成推荐，而无需更改模型。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.44000&lt;/p&gt;&lt;p&gt;Blocking Is Not Enough: Real-Time Item Filtering for Generative Recommendation&lt;br/&gt;&lt;br/&gt;Proposes real-time filtering for generative recommendation by scoring branches with purchase shares and grouping items wanted by the same users, without altering the model.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.44000&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2138101440996581691</guid>
+      <pubDate>Wed, 30 Dec 2026 02:34:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>小向量，失去了意义：为什么嵌入压缩会逆转基准错过的细粒度决策 表明二进制代码可以</title>
+      <link>https://x.com/_reachsumit/status/2138101326529880305</link>
+      <description>&lt;p&gt;小向量，失去了意义：为什么嵌入压缩会逆转基准错过的细粒度决策&lt;br/&gt;&lt;br/&gt;表明二进制代码可以翻转否定决策，同时保留基准分数，并在压缩之前预测翻转。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.43014&lt;/p&gt;&lt;p&gt;Small Vectors, Lost Meaning: Why Embedding Compression Reverses Fine-Grained Decisions that Benchmarks Miss&lt;br/&gt;&lt;br/&gt;Shows that binary codes can flip negation decisions while benchmark scores stay preserved, and predicts flips before compression.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.43014&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;小向量，失去了意义：为什么嵌入压缩会逆转基准错过的细粒度决策&lt;br/&gt;&lt;br/&gt;表明二进制代码可以翻转否定决策，同时保留基准分数，并在压缩之前预测翻转。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.43014&lt;/p&gt;&lt;p&gt;Small Vectors, Lost Meaning: Why Embedding Compression Reverses Fine-Grained Decisions that Benchmarks Miss&lt;br/&gt;&lt;br/&gt;Shows that binary codes can flip negation decisions while benchmark scores stay preserved, and predicts flips before compression.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.43014&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2138101326529880305</guid>
+      <pubDate>Wed, 30 Dec 2026 02:34:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>SAGE-I：多向量文档索引的显着性感知、无几何压缩 提出与查询无关的多向量压缩，具有</title>
+      <link>https://x.com/_reachsumit/status/2138101223928799242</link>
+      <description>&lt;p&gt;SAGE-I：多向量文档索引的显着性感知、无几何压缩&lt;br/&gt;&lt;br/&gt;提出与查询无关的多向量压缩，具有基于 MaxSim 的显着头和无几何运算符，可减少存储并加速查询评分。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.42790&lt;/p&gt;&lt;p&gt;SAGE-I: Salience-Aware, Geometry-Free Compression of Multi-Vector Document Indexes&lt;br/&gt;&lt;br/&gt;Proposes query-agnostic multi-vector compression with a MaxSim-based salience head and geometry-free operators that cut storage and accelerate query scoring.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.42790&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;SAGE-I：多向量文档索引的显着性感知、无几何压缩&lt;br/&gt;&lt;br/&gt;提出与查询无关的多向量压缩，具有基于 MaxSim 的显着头和无几何运算符，可减少存储并加速查询评分。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.42790&lt;/p&gt;&lt;p&gt;SAGE-I: Salience-Aware, Geometry-Free Compression of Multi-Vector Document Indexes&lt;br/&gt;&lt;br/&gt;Proposes query-agnostic multi-vector compression with a MaxSim-based salience head and geometry-free operators that cut storage and accelerate query scoring.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.42790&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2138101223928799242</guid>
+      <pubDate>Wed, 30 Dec 2026 02:33:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>Dr. Scout：教自我进化的搜索代理下一步去哪里搜索 建议使用许多替代查询来侦察失败的</title>
+      <link>https://x.com/_reachsumit/status/2138100847242584291</link>
+      <description>&lt;p&gt;Dr. Scout：教自我进化的搜索代理下一步去哪里搜索&lt;br/&gt;&lt;br/&gt;建议使用许多替代查询来侦察失败的搜索，使用成功的分支来训练求解器和验证器以进行测试时重新访问和答案选择。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.42089&lt;/p&gt;&lt;p&gt;Dr. Scout: Teaching Self-Evolving Search Agents Where to Search Next&lt;br/&gt;&lt;br/&gt;Proposes scouting failed searches with many alternative queries, using successful branches to train the solver and a verifier for test-time revisiting and answer selection.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.42089&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Dr. Scout：教自我进化的搜索代理下一步去哪里搜索&lt;br/&gt;&lt;br/&gt;建议使用许多替代查询来侦察失败的搜索，使用成功的分支来训练求解器和验证器以进行测试时重新访问和答案选择。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.42089&lt;/p&gt;&lt;p&gt;Dr. Scout: Teaching Self-Evolving Search Agents Where to Search Next&lt;br/&gt;&lt;br/&gt;Proposes scouting failed searches with many alternative queries, using successful branches to train the solver and a verifier for test-time revisiting and answer selection.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.42089&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2138100847242584291</guid>
+      <pubDate>Wed, 30 Dec 2026 02:32:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>基于 LLM 的推荐系统的异构证据的耐噪声兴趣链蒸馏 提出将状态与转换分开的利益链，并</title>
+      <link>https://x.com/_reachsumit/status/2138100730158587944</link>
+      <description>&lt;p&gt;基于 LLM 的推荐系统的异构证据的耐噪声兴趣链蒸馏&lt;br/&gt;&lt;br/&gt;提出将状态与转换分开的利益链，并将 LLM 推理提炼成小型生成器。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.42006&lt;br/&gt;👨🏽‍💻 https://github.com/J-Gao-22/NICD&lt;/p&gt;&lt;p&gt;Noise-tolerant Interest-Chain Distillation from Heterogeneous Evidence for LLM-based Recommendation Systems&lt;br/&gt;&lt;br/&gt;Proposes interest chains that separate states from transitions and distill LLM reasoning into small generators.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.42006&lt;br/&gt;👨🏽‍💻 https://github.com/J-Gao-22/NICD&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;基于 LLM 的推荐系统的异构证据的耐噪声兴趣链蒸馏&lt;br/&gt;&lt;br/&gt;提出将状态与转换分开的利益链，并将 LLM 推理提炼成小型生成器。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.42006&lt;br/&gt;👨🏽‍💻 https://github.com/J-Gao-22/NICD&lt;/p&gt;&lt;p&gt;Noise-tolerant Interest-Chain Distillation from Heterogeneous Evidence for LLM-based Recommendation Systems&lt;br/&gt;&lt;br/&gt;Proposes interest chains that separate states from transitions and distill LLM reasoning into small generators.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.42006&lt;br/&gt;👨🏽‍💻 https://github.com/J-Gao-22/NICD&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2138100730158587944</guid>
+      <pubDate>Wed, 30 Dec 2026 02:31:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>GR-MARC：短视频推荐中长期用户保留的群体鲁棒多归因奖励校准 引入群体感知奖励学习和</title>
+      <link>https://x.com/_reachsumit/status/2138100653696450780</link>
+      <description>&lt;p&gt;GR-MARC：短视频推荐中长期用户保留的群体鲁棒多归因奖励校准&lt;br/&gt;&lt;br/&gt;引入群体感知奖励学习和稳健优化，以提高短视频推荐的长期保留率。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.41843&lt;/p&gt;&lt;p&gt;GR-MARC: Group-Robust Multi-Attribution Reward Calibration for Long-Term User Retention in Short-Video Recommendation&lt;br/&gt;&lt;br/&gt;Introduces group-aware reward learning and robust optimization to improve long-term retention in short-video recommendation.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.41843&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;GR-MARC：短视频推荐中长期用户保留的群体鲁棒多归因奖励校准&lt;br/&gt;&lt;br/&gt;引入群体感知奖励学习和稳健优化，以提高短视频推荐的长期保留率。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.41843&lt;/p&gt;&lt;p&gt;GR-MARC: Group-Robust Multi-Attribution Reward Calibration for Long-Term User Retention in Short-Video Recommendation&lt;br/&gt;&lt;br/&gt;Introduces group-aware reward learning and robust optimization to improve long-term retention in short-video recommendation.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.41843&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2138100653696450780</guid>
+      <pubDate>Wed, 30 Dec 2026 02:31:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>个性化给小型 RAG 作家带来了什么？个性化长篇生成中的主题、长度和评判 表明检索到的</title>
+      <link>https://x.com/_reachsumit/status/2138100591406784592</link>
+      <description>&lt;p&gt;个性化给小型 RAG 作家带来了什么？个性化长篇生成中的主题、长度和评判&lt;br/&gt;&lt;br/&gt;表明检索到的用户配置文件主要通过长度和主题来帮助小型 RAG 作家，而评委则更多地跟踪相关性而不是风格。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.41820&lt;/p&gt;&lt;p&gt;What Does Personalization Buy a Small RAG Writer? Topic, Length and Judges in Personalized Long-Form Generation&lt;br/&gt;&lt;br/&gt;Shows that retrieved user profiles help small RAG writers mainly through length and topic, while judges track relevance more than style.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.41820&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;个性化给小型 RAG 作家带来了什么？个性化长篇生成中的主题、长度和评判&lt;br/&gt;&lt;br/&gt;表明检索到的用户配置文件主要通过长度和主题来帮助小型 RAG 作家，而评委则更多地跟踪相关性而不是风格。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.41820&lt;/p&gt;&lt;p&gt;What Does Personalization Buy a Small RAG Writer? Topic, Length and Judges in Personalized Long-Form Generation&lt;br/&gt;&lt;br/&gt;Shows that retrieved user profiles help small RAG writers mainly through length and topic, while judges track relevance more than style.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.41820&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2138100591406784592</guid>
+      <pubDate>Wed, 30 Dec 2026 02:31:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>AMScale-D 技术报告 腾讯推出了三种教师模型，这些模型可以扩展参数、数据和特征，添</title>
+      <link>https://x.com/_reachsumit/status/2138100442852888840</link>
+      <description>&lt;p&gt;AMScale-D 技术报告&lt;br/&gt;&lt;br/&gt;腾讯推出了三种教师模型，这些模型可以扩展参数、数据和特征，添加跨场景训练，并在将知识提炼成轻量级在线推荐器之前捕获长期偏好。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.41739&lt;/p&gt;&lt;p&gt;AMScale-D Technical Report&lt;br/&gt;&lt;br/&gt;Tencent introduces three teacher models that scale parameters, data, and features, add cross-scenario training, and capture long-term preferences before distilling their knowledge into a lightweight online recommender.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.41739&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;AMScale-D 技术报告&lt;br/&gt;&lt;br/&gt;腾讯推出了三种教师模型，这些模型可以扩展参数、数据和特征，添加跨场景训练，并在将知识提炼成轻量级在线推荐器之前捕获长期偏好。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.41739&lt;/p&gt;&lt;p&gt;AMScale-D Technical Report&lt;br/&gt;&lt;br/&gt;Tencent introduces three teacher models that scale parameters, data, and features, add cross-scenario training, and capture long-term preferences before distilling their knowledge into a lightweight online recommender.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.41739&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2138100442852888840</guid>
+      <pubDate>Wed, 30 Dec 2026 02:30:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>了解存储位置：基于分区的最近邻居搜索的查询感知复制 引入了一种方法，该方法使用示</title>
+      <link>https://x.com/_reachsumit/status/2138100295947481467</link>
+      <description>&lt;p&gt;了解存储位置：基于分区的最近邻居搜索的查询感知复制&lt;br/&gt;&lt;br/&gt;引入了一种方法，该方法使用示例查询将副本放置在基于分区的索引中，从而提高召回率，而无需额外的列表扫描。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.41460&lt;br/&gt;👨🏽‍💻 https://github.com/apadaki/qa-replication&lt;/p&gt;&lt;p&gt;Learning Where to Store: Query-Aware Replication for Partition-Based Nearest Neighbor Search&lt;br/&gt;&lt;br/&gt;Introduces a method that uses sample queries to place copies in partition-based indexes, improving recall without extra list scans.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.41460&lt;br/&gt;👨🏽‍💻 https://github.com/apadaki/qa-replication&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;了解存储位置：基于分区的最近邻居搜索的查询感知复制&lt;br/&gt;&lt;br/&gt;引入了一种方法，该方法使用示例查询将副本放置在基于分区的索引中，从而提高召回率，而无需额外的列表扫描。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.41460&lt;br/&gt;👨🏽‍💻 https://github.com/apadaki/qa-replication&lt;/p&gt;&lt;p&gt;Learning Where to Store: Query-Aware Replication for Partition-Based Nearest Neighbor Search&lt;br/&gt;&lt;br/&gt;Introduces a method that uses sample queries to place copies in partition-based indexes, improving recall without extra list scans.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.41460&lt;br/&gt;👨🏽‍💻 https://github.com/apadaki/qa-replication&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2138100295947481467</guid>
+      <pubDate>Wed, 30 Dec 2026 02:30:09 +0000</pubDate>
+    </item>
     <item>
       <title>2026 年信息检索：回顾这一年 https://recsys.substack.com/p/information-retrieval-</title>
       <link>https://x.com/_reachsumit/status/2137385020763652580</link>
@@ -696,126 +816,6 @@
       <content:encoded>&lt;p&gt;MaxSim 不是一个函数：LIRK-Bench，ColBERT 式重排序的 CPU 后期交互内核基准&lt;br/&gt;&lt;br/&gt;发现 MaxSim 库对文档的评分不同，并且有些库存在错误。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.13986&lt;br/&gt;👨🏽‍💻 https://github.com/mrsladoje/sweet-search/tree/main/eval/maxsim-bench&lt;/p&gt;&lt;p&gt;MaxSim Is Not One Function: LIRK-Bench, a Benchmark of CPU Late-Interaction Kernels for ColBERT-Style Reranking&lt;br/&gt;&lt;br/&gt;Finds that MaxSim libraries score documents differently and some have bugs.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.13986&lt;br/&gt;👨🏽‍💻 https://github.com/mrsladoje/sweet-search/tree/main/eval/maxsim-bench&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/_reachsumit/status/2131212151121654146</guid>
       <pubDate>Fri, 11 Dec 2026 02:19:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>以固定检索质量评估矢量搜索：ANN 库的跨架构 CPU 基准 以相同的检索质量而不是相同的</title>
-      <link>https://x.com/_reachsumit/status/2131211964282253472</link>
-      <description>&lt;p&gt;以固定检索质量评估矢量搜索：ANN 库的跨架构 CPU 基准&lt;br/&gt;&lt;br/&gt;以相同的检索质量而不是相同的召回率比较矢量搜索库，发现召回目标可能会在两个方向上误判质量。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.14076&lt;/p&gt;&lt;p&gt;Evaluating Vector Search at Fixed Retrieval Quality: A Cross-Architecture CPU Benchmark of ANN Libraries&lt;br/&gt;&lt;br/&gt;Compares vector search libraries at equal retrieval quality, not equal recall &amp;amp; finds that recall targets can misjudge quality in both directions.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.14076&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;以固定检索质量评估矢量搜索：ANN 库的跨架构 CPU 基准&lt;br/&gt;&lt;br/&gt;以相同的检索质量而不是相同的召回率比较矢量搜索库，发现召回目标可能会在两个方向上误判质量。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.14076&lt;/p&gt;&lt;p&gt;Evaluating Vector Search at Fixed Retrieval Quality: A Cross-Architecture CPU Benchmark of ANN Libraries&lt;br/&gt;&lt;br/&gt;Compares vector search libraries at equal retrieval quality, not equal recall &amp;amp; finds that recall targets can misjudge quality in both directions.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.14076&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2131211964282253472</guid>
-      <pubDate>Fri, 11 Dec 2026 02:18:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>客观与主观内容理解：量化基础模型中的世界知识与短视频参与度预测的用户行为之间的差</title>
-      <link>https://x.com/_reachsumit/status/2131211556100997576</link>
-      <description>&lt;p&gt;客观与主观内容理解：量化基础模型中的世界知识与短视频参与度预测的用户行为之间的差距&lt;br/&gt;&lt;br/&gt;Meta 发现内容嵌入最多只值一小时左右的参与数据&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.14174&lt;/p&gt;&lt;p&gt;Objective vs. Subjective Content Understanding: Quantifying the Gap Between World Knowledge in Foundation Models And User Behavior For Short-Video Engagement Forecast&lt;br/&gt;&lt;br/&gt;Meta finds that content embeddings are worth at most about an hour of engagement data&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.14174&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;客观与主观内容理解：量化基础模型中的世界知识与短视频参与度预测的用户行为之间的差距&lt;br/&gt;&lt;br/&gt;Meta 发现内容嵌入最多只值一小时左右的参与数据&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.14174&lt;/p&gt;&lt;p&gt;Objective vs. Subjective Content Understanding: Quantifying the Gap Between World Knowledge in Foundation Models And User Behavior For Short-Video Engagement Forecast&lt;br/&gt;&lt;br/&gt;Meta finds that content embeddings are worth at most about an hour of engagement data&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.14174&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2131211556100997576</guid>
-      <pubDate>Fri, 11 Dec 2026 02:16:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>SpreadRAG：证据传播作为多证据检索的难点 引入了一个基准，表明当所需的段落在嵌入空</title>
-      <link>https://x.com/_reachsumit/status/2131211361032229029</link>
-      <description>&lt;p&gt;SpreadRAG：证据传播作为多证据检索的难点&lt;br/&gt;&lt;br/&gt;引入了一个基准，表明当所需的段落在嵌入空间中相距较远时，检索会变得更加困难，尤其是对于密集的检索器。&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.14861&lt;br/&gt;🤗https://huggingface.co/datasets/Sahngmin/SpreadRAG&lt;/p&gt;&lt;p&gt;SpreadRAG: Evidence Spread as a Difficulty Axis for Multi-Evidence Retrieval&lt;br/&gt;&lt;br/&gt;Introduces a benchmark showing that retrieval gets harder when the needed passages are far apart in embedding space, especially for dense retrievers.&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.14861&lt;br/&gt;🤗https://huggingface.co/datasets/Sahngmin/SpreadRAG&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;SpreadRAG：证据传播作为多证据检索的难点&lt;br/&gt;&lt;br/&gt;引入了一个基准，表明当所需的段落在嵌入空间中相距较远时，检索会变得更加困难，尤其是对于密集的检索器。&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.14861&lt;br/&gt;🤗https://huggingface.co/datasets/Sahngmin/SpreadRAG&lt;/p&gt;&lt;p&gt;SpreadRAG: Evidence Spread as a Difficulty Axis for Multi-Evidence Retrieval&lt;br/&gt;&lt;br/&gt;Introduces a benchmark showing that retrieval gets harder when the needed passages are far apart in embedding space, especially for dense retrievers.&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.14861&lt;br/&gt;🤗https://huggingface.co/datasets/Sahngmin/SpreadRAG&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2131211361032229029</guid>
-      <pubDate>Fri, 11 Dec 2026 02:15:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>WeMM-Embedding-Omni：跨模式、任务和规模推动嵌入前沿 腾讯发布了开放的嵌入模型，从</title>
-      <link>https://x.com/_reachsumit/status/2131211190382866594</link>
-      <description>&lt;p&gt;WeMM-Embedding-Omni：跨模式、任务和规模推动嵌入前沿&lt;br/&gt;&lt;br/&gt;腾讯发布了开放的嵌入模型，从0.9B到35B，适用于文本、图像、文档、音频和视频。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.15097&lt;br/&gt;👨🏽‍💻 https://github.com/Tencent/WeMM-Embedding&lt;br/&gt;🤗 https://huggingface.co/collections/tencent/wemm-embedding&lt;/p&gt;&lt;p&gt;WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales&lt;br/&gt;&lt;br/&gt;Tencent releases open embedding models, from 0.9B to 35B, for text, images, documents, audio, and video.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.15097&lt;br/&gt;👨🏽‍💻 https://github.com/Tencent/WeMM-Embedding&lt;br/&gt;🤗 https://huggingface.co/collections/tencent/wemm-embedding&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;WeMM-Embedding-Omni：跨模式、任务和规模推动嵌入前沿&lt;br/&gt;&lt;br/&gt;腾讯发布了开放的嵌入模型，从0.9B到35B，适用于文本、图像、文档、音频和视频。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.15097&lt;br/&gt;👨🏽‍💻 https://github.com/Tencent/WeMM-Embedding&lt;br/&gt;🤗 https://huggingface.co/collections/tencent/wemm-embedding&lt;/p&gt;&lt;p&gt;WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales&lt;br/&gt;&lt;br/&gt;Tencent releases open embedding models, from 0.9B to 35B, for text, images, documents, audio, and video.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.15097&lt;br/&gt;👨🏽‍💻 https://github.com/Tencent/WeMM-Embedding&lt;br/&gt;🤗 https://huggingface.co/collections/tencent/wemm-embedding&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2131211190382866594</guid>
-      <pubDate>Fri, 11 Dec 2026 02:15:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>LAG：检索增强系统中复杂推理的逻辑增强生成 引入了 RAG 框架，该框架将复杂的问题拆</title>
-      <link>https://x.com/_reachsumit/status/2130557819380531356</link>
-      <description>&lt;p&gt;LAG：检索增强系统中复杂推理的逻辑增强生成&lt;br/&gt;&lt;br/&gt;引入了 RAG 框架，该框架将复杂的问题拆分为有序的子问题，使用每个答案来指导下一次检索，并在无法回答的步骤上停止。&lt;br/&gt;&lt;br/&gt;📝 https://doi.org/10.1145/3872966&lt;/p&gt;&lt;p&gt;LAG: Logic-Augmented Generation for Complex Reasoning in Retrieval-Augmented System&lt;br/&gt;&lt;br/&gt;Introduces a RAG framework that splits a complex question into ordered sub-questions, uses each answer to guide the next retrieval, and halts on unanswerable steps.&lt;br/&gt;&lt;br/&gt;📝 https://doi.org/10.1145/3872966&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;LAG：检索增强系统中复杂推理的逻辑增强生成&lt;br/&gt;&lt;br/&gt;引入了 RAG 框架，该框架将复杂的问题拆分为有序的子问题，使用每个答案来指导下一次检索，并在无法回答的步骤上停止。&lt;br/&gt;&lt;br/&gt;📝 https://doi.org/10.1145/3872966&lt;/p&gt;&lt;p&gt;LAG: Logic-Augmented Generation for Complex Reasoning in Retrieval-Augmented System&lt;br/&gt;&lt;br/&gt;Introduces a RAG framework that splits a complex question into ordered sub-questions, uses each answer to guide the next retrieval, and halts on unanswerable steps.&lt;br/&gt;&lt;br/&gt;📝 https://doi.org/10.1145/3872966&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2130557819380531356</guid>
-      <pubDate>Wed, 09 Dec 2026 06:59:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>MaxSail：通过代理搜索在网络信息的海洋中航行 针对硬合成问题训练网络搜索代理，并添</title>
-      <link>https://x.com/_reachsumit/status/2130557593471107311</link>
-      <description>&lt;p&gt;MaxSail：通过代理搜索在网络信息的海洋中航行&lt;br/&gt;&lt;br/&gt;针对硬合成问题训练网络搜索代理，并添加一个推理时间循环来根据证据检查答案。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.12367&lt;br/&gt;👨🏽‍💻 https://github.com/maxwell-model&lt;br/&gt;🤗 https://huggingface.co/maxwell-model&lt;/p&gt;&lt;p&gt;MaxSail: Navigating the Sea of Web Information with Agentic Search&lt;br/&gt;&lt;br/&gt;Trains web search agents on hard synthetic questions and adds an inference-time loop that checks answers against evidence.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.12367&lt;br/&gt;👨🏽‍💻 https://github.com/maxwell-model&lt;br/&gt;🤗 https://huggingface.co/maxwell-model&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;MaxSail：通过代理搜索在网络信息的海洋中航行&lt;br/&gt;&lt;br/&gt;针对硬合成问题训练网络搜索代理，并添加一个推理时间循环来根据证据检查答案。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.12367&lt;br/&gt;👨🏽‍💻 https://github.com/maxwell-model&lt;br/&gt;🤗 https://huggingface.co/maxwell-model&lt;/p&gt;&lt;p&gt;MaxSail: Navigating the Sea of Web Information with Agentic Search&lt;br/&gt;&lt;br/&gt;Trains web search agents on hard synthetic questions and adds an inference-time loop that checks answers against evidence.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.12367&lt;br/&gt;👨🏽‍💻 https://github.com/maxwell-model&lt;br/&gt;🤗 https://huggingface.co/maxwell-model&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2130557593471107311</guid>
-      <pubDate>Wed, 09 Dec 2026 06:58:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>并非每个工作流程都有帮助：发现、验证和组装 Agentic RAG 的工作流程 在检索到的证据</title>
-      <link>https://x.com/_reachsumit/status/2130557465096044546</link>
-      <description>&lt;p&gt;并非每个工作流程都有帮助：发现、验证和组装 Agentic RAG 的工作流程&lt;br/&gt;&lt;br/&gt;在检索到的证据状态之间不进行干预的情况下测试每个可重用代理 RAG 工作流程，并仅在有帮助的情况下使用它。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.11788&lt;br/&gt;👨🏽‍💻 https://github.com/ZJU-REAL/Remedy-RAG&lt;/p&gt;&lt;p&gt;Not Every Workflow Helps: Discover, Verify, and Assemble Workflows for Agentic RAG&lt;br/&gt;&lt;br/&gt;Tests each reusable agentic RAG workflow against no intervention across retrieved-evidence states, and uses it only where it helps.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.11788&lt;br/&gt;👨🏽‍💻 https://github.com/ZJU-REAL/Remedy-RAG&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;并非每个工作流程都有帮助：发现、验证和组装 Agentic RAG 的工作流程&lt;br/&gt;&lt;br/&gt;在检索到的证据状态之间不进行干预的情况下测试每个可重用代理 RAG 工作流程，并仅在有帮助的情况下使用它。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.11788&lt;br/&gt;👨🏽‍💻 https://github.com/ZJU-REAL/Remedy-RAG&lt;/p&gt;&lt;p&gt;Not Every Workflow Helps: Discover, Verify, and Assemble Workflows for Agentic RAG&lt;br/&gt;&lt;br/&gt;Tests each reusable agentic RAG workflow against no intervention across retrieved-evidence states, and uses it only where it helps.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.11788&lt;br/&gt;👨🏽‍💻 https://github.com/ZJU-REAL/Remedy-RAG&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2130557465096044546</guid>
-      <pubDate>Wed, 09 Dec 2026 06:57:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>RecScale：减少堆栈，增加循环，以实现顺序推荐中的参数高效缩放 用一些循环共享块和</title>
-      <link>https://x.com/_reachsumit/status/2130557277296038119</link>
-      <description>&lt;p&gt;RecScale：减少堆栈，增加循环，以实现顺序推荐中的参数高效缩放&lt;br/&gt;&lt;br/&gt;用一些循环共享块和小型 LoRA 适配器替换顺序推荐器中独特层的深堆栈。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.12107&lt;br/&gt;👨🏽‍💻 https://github.com/KevinC2015/RecScale&lt;/p&gt;&lt;p&gt;RecScale: Stack Less, Loop More for Parameter-Efficient Scaling in Sequential Recommendation&lt;br/&gt;&lt;br/&gt;Replaces deep stacks of unique layers in sequential recommenders with a few looped shared blocks and small LoRA adapters.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.12107&lt;br/&gt;👨🏽‍💻 https://github.com/KevinC2015/RecScale&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;RecScale：减少堆栈，增加循环，以实现顺序推荐中的参数高效缩放&lt;br/&gt;&lt;br/&gt;用一些循环共享块和小型 LoRA 适配器替换顺序推荐器中独特层的深堆栈。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.12107&lt;br/&gt;👨🏽‍💻 https://github.com/KevinC2015/RecScale&lt;/p&gt;&lt;p&gt;RecScale: Stack Less, Loop More for Parameter-Efficient Scaling in Sequential Recommendation&lt;br/&gt;&lt;br/&gt;Replaces deep stacks of unique layers in sequential recommenders with a few looped shared blocks and small LoRA adapters.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.12107&lt;br/&gt;👨🏽‍💻 https://github.com/KevinC2015/RecScale&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2130557277296038119</guid>
-      <pubDate>Wed, 09 Dec 2026 06:56:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>歌剧技术报告 阿里巴巴将精细排名和混合合并到其视频源的单个评分通道中，并利用节省</title>
-      <link>https://x.com/_reachsumit/status/2130557131145490617</link>
-      <description>&lt;p&gt;歌剧技术报告&lt;br/&gt;&lt;br/&gt;阿里巴巴将精细排名和混合合并到其视频源的单个评分通道中，并利用节省的延迟对视频、直播和广告中大约八倍的候选者进行重新排名。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.12810&lt;/p&gt;&lt;p&gt;OPERA Technical Report&lt;br/&gt;&lt;br/&gt;Alibaba merges fine ranking and blending into a single scoring pass for its video feed and uses the saved latency to re-rank roughly eight times as many candidates across videos, live streams, and ads.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.12810&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;歌剧技术报告&lt;br/&gt;&lt;br/&gt;阿里巴巴将精细排名和混合合并到其视频源的单个评分通道中，并利用节省的延迟对视频、直播和广告中大约八倍的候选者进行重新排名。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.12810&lt;/p&gt;&lt;p&gt;OPERA Technical Report&lt;br/&gt;&lt;br/&gt;Alibaba merges fine ranking and blending into a single scoring pass for its video feed and uses the saved latency to re-rank roughly eight times as many candidates across videos, live streams, and ads.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.12810&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2130557131145490617</guid>
-      <pubDate>Wed, 09 Dec 2026 06:56:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>GRAM-RR：电子商务搜索中多意图检索和排名的生成原理对齐 JD 用检索和排名共享的并行</title>
-      <link>https://x.com/_reachsumit/status/2130556816081977838</link>
-      <description>&lt;p&gt;GRAM-RR：电子商务搜索中多意图检索和排名的生成原理对齐&lt;br/&gt;&lt;br/&gt;JD 用检索和排名共享的并行连续意图嵌入取代了语义 ID 解码，离线提炼了 LLM 推理。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.12974&lt;/p&gt;&lt;p&gt;GRAM-RR: Generative Rationale Alignment for Multi-Intent Retrieval and Ranking in E-commerce Search&lt;br/&gt;&lt;br/&gt;JD replaces Semantic ID decoding with parallel continuous intent embeddings shared by retrieval and ranking, distilling LLM reasoning offline.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.12974&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;GRAM-RR：电子商务搜索中多意图检索和排名的生成原理对齐&lt;br/&gt;&lt;br/&gt;JD 用检索和排名共享的并行连续意图嵌入取代了语义 ID 解码，离线提炼了 LLM 推理。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.12974&lt;/p&gt;&lt;p&gt;GRAM-RR: Generative Rationale Alignment for Multi-Intent Retrieval and Ranking in E-commerce Search&lt;br/&gt;&lt;br/&gt;JD replaces Semantic ID decoding with parallel continuous intent embeddings shared by retrieval and ranking, distilling LLM reasoning offline.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.12974&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2130556816081977838</guid>
-      <pubDate>Wed, 09 Dec 2026 06:55:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>当早期离线评估拒绝更好的转换模型时 表明在后期转化到达之前筛选最近点击的转化模型</title>
-      <link>https://x.com/_reachsumit/status/2130556653741449228</link>
-      <description>&lt;p&gt;当早期离线评估拒绝更好的转换模型时&lt;br/&gt;&lt;br/&gt;表明在后期转化到达之前筛选最近点击的转化模型可以拒绝更好的模型，并建议仅在两个标签更正一致时选择获胜者。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.13650&lt;/p&gt;&lt;p&gt;When Early Offline Evaluation Rejects Better Conversion Models&lt;br/&gt;&lt;br/&gt;Shows that screening conversion models on recent clicks, before late conversions arrive, can reject the better model, and proposes picking a winner only when two label corrections agree.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.13650&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;当早期离线评估拒绝更好的转换模型时&lt;br/&gt;&lt;br/&gt;表明在后期转化到达之前筛选最近点击的转化模型可以拒绝更好的模型，并建议仅在两个标签更正一致时选择获胜者。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.13650&lt;/p&gt;&lt;p&gt;When Early Offline Evaluation Rejects Better Conversion Models&lt;br/&gt;&lt;br/&gt;Shows that screening conversion models on recent clicks, before late conversions arrive, can reject the better model, and proposes picking a winner only when two label corrections agree.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.13650&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2130556653741449228</guid>
-      <pubDate>Wed, 09 Dec 2026 06:54:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>使用基于余弦的损失训练的两塔模型中流行度偏差的理论依据 表明使用普通 SGD 训练的简</title>
-      <link>https://x.com/_reachsumit/status/2130494027053375880</link>
-      <description>&lt;p&gt;使用基于余弦的损失训练的两塔模型中流行度偏差的理论依据&lt;br/&gt;&lt;br/&gt;表明使用普通 SGD 训练的简单 ID 嵌入项目塔可以支持点积检索中的热门项目。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.08068&lt;br/&gt;👨🏽‍💻 https://github.com/wrapper228/popularity_bias/&lt;/p&gt;&lt;p&gt;Theoretical Grounds for Popularity Bias in Two-Tower Models Trained with Cosine-Based Loss&lt;br/&gt;&lt;br/&gt;Shows that a simple ID-embedding item tower trained with plain SGD can favor popular items in dot-product retrieval.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.08068&lt;br/&gt;👨🏽‍💻 https://github.com/wrapper228/popularity_bias/&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;使用基于余弦的损失训练的两塔模型中流行度偏差的理论依据&lt;br/&gt;&lt;br/&gt;表明使用普通 SGD 训练的简单 ID 嵌入项目塔可以支持点积检索中的热门项目。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.08068&lt;br/&gt;👨🏽‍💻 https://github.com/wrapper228/popularity_bias/&lt;/p&gt;&lt;p&gt;Theoretical Grounds for Popularity Bias in Two-Tower Models Trained with Cosine-Based Loss&lt;br/&gt;&lt;br/&gt;Shows that a simple ID-embedding item tower trained with plain SGD can favor popular items in dot-product retrieval.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.08068&lt;br/&gt;👨🏽‍💻 https://github.com/wrapper228/popularity_bias/&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2130494027053375880</guid>
-      <pubDate>Wed, 09 Dec 2026 02:45:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>PAT：用于生成推荐的流行度感知标记化 引入了一种分词器训练方法，可以阻止流行的项目</title>
-      <link>https://x.com/_reachsumit/status/2130493863190294697</link>
-      <description>&lt;p&gt;PAT：用于生成推荐的流行度感知标记化&lt;br/&gt;&lt;br/&gt;引入了一种分词器训练方法，可以阻止流行的项目挤入几个语义标记中，从而减少生成推荐器中的流行度偏差，而无需额外的推理成本。&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.08742&lt;/p&gt;&lt;p&gt;PAT: Popularity-Aware Tokenization for Generative Recommendation&lt;br/&gt;&lt;br/&gt;Introduces a tokenizer training method that stops popular items from crowding into a few semantic tokens, reducing popularity bias in generative recommenders with no extra inference cost.&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.08742&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;PAT：用于生成推荐的流行度感知标记化&lt;br/&gt;&lt;br/&gt;引入了一种分词器训练方法，可以阻止流行的项目挤入几个语义标记中，从而减少生成推荐器中的流行度偏差，而无需额外的推理成本。&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.08742&lt;/p&gt;&lt;p&gt;PAT: Popularity-Aware Tokenization for Generative Recommendation&lt;br/&gt;&lt;br/&gt;Introduces a tokenizer training method that stops popular items from crowding into a few semantic tokens, reducing popularity bias in generative recommenders with no extra inference cost.&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.08742&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2130493863190294697</guid>
-      <pubDate>Wed, 09 Dec 2026 02:44:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>问两次，搜索一次：使用加权检索器增强语义查询 建议让法学硕士解释查询或概述其背后</title>
-      <link>https://x.com/_reachsumit/status/2130493715294949779</link>
-      <description>&lt;p&gt;问两次，搜索一次：使用加权检索器增强语义查询&lt;br/&gt;&lt;br/&gt;建议让法学硕士解释查询或概述其背后的事件，然后在一次加权传递中使用两个版本进行搜索，而不是运行单独的搜索。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.09303&lt;/p&gt;&lt;p&gt;Ask Twice, Search Once: Semantic Query Augmentation with a Weighted Retriever&lt;br/&gt;&lt;br/&gt;Proposes having an LLM paraphrase a query or outline the event behind it, then searching with both versions in a single weighted pass instead of running separate searches.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.09303&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;问两次，搜索一次：使用加权检索器增强语义查询&lt;br/&gt;&lt;br/&gt;建议让法学硕士解释查询或概述其背后的事件，然后在一次加权传递中使用两个版本进行搜索，而不是运行单独的搜索。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.09303&lt;/p&gt;&lt;p&gt;Ask Twice, Search Once: Semantic Query Augmentation with a Weighted Retriever&lt;br/&gt;&lt;br/&gt;Proposes having an LLM paraphrase a query or outline the event behind it, then searching with both versions in a single weighted pass instead of running separate searches.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.09303&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2130493715294949779</guid>
-      <pubDate>Wed, 09 Dec 2026 02:44:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>Omni2Vec：从全模态语言模型到统一嵌入 引入了一个完全开放的框架，将全模式法学硕士</title>
-      <link>https://x.com/_reachsumit/status/2130493523216724334</link>
-      <description>&lt;p&gt;Omni2Vec：从全模态语言模型到统一嵌入&lt;br/&gt;&lt;br/&gt;引入了一个完全开放的框架，将全模式法学硕士转变为一个嵌入模型，以便使用公共数据跨文本、图像、视频和音频进行检索。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.09747&lt;br/&gt;👨🏽‍💻 https://github.com/EIT-NLP/Omni2Vec&lt;/p&gt;&lt;p&gt;Omni2Vec: From Omni-Modal Language Models to Unified Embeddings&lt;br/&gt;&lt;br/&gt;Introduces a fully open framework that turns omni-modal LLMs into one embedding model for retrieval across text, images, video, and audio, using public data.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.09747&lt;br/&gt;👨🏽‍💻 https://github.com/EIT-NLP/Omni2Vec&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Omni2Vec：从全模态语言模型到统一嵌入&lt;br/&gt;&lt;br/&gt;引入了一个完全开放的框架，将全模式法学硕士转变为一个嵌入模型，以便使用公共数据跨文本、图像、视频和音频进行检索。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.09747&lt;br/&gt;👨🏽‍💻 https://github.com/EIT-NLP/Omni2Vec&lt;/p&gt;&lt;p&gt;Omni2Vec: From Omni-Modal Language Models to Unified Embeddings&lt;br/&gt;&lt;br/&gt;Introduces a fully open framework that turns omni-modal LLMs into one embedding model for retrieval across text, images, video, and audio, using public data.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.09747&lt;br/&gt;👨🏽‍💻 https://github.com/EIT-NLP/Omni2Vec&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2130493523216724334</guid>
-      <pubDate>Wed, 09 Dec 2026 02:43:33 +0000</pubDate>
     </item>
   </channel>
 </rss>
