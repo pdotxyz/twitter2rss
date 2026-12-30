@@ -6,7 +6,39 @@
     <description>Posts from x.com/_reachsumit</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 02:39:09 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 08:00:29 +0000</lastBuildDate>
+    <item>
+      <title>冷启动后：为什么截止后的项目仍然错过候选列表 跨六个域重放 575,488 个每日推荐请求</title>
+      <link>https://x.com/_reachsumit/status/2138183428097130785</link>
+      <description>&lt;p&gt;冷启动后：为什么截止后的项目仍然错过候选列表&lt;br/&gt;&lt;br/&gt;跨六个域重放 575,488 个每日推荐请求，以追踪截止后项目错过候选列表的原因，并评估选择性邻居扩展策略。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.45997&lt;/p&gt;&lt;p&gt;After Cold Start: Why Post-Cutoff Items Still Miss the Candidate List&lt;br/&gt;&lt;br/&gt;Replays 575,488 daily recommendation requests across six domains to trace why post-cutoff items miss the candidate list and evaluates selective neighbor expansion policies.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.45997&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;冷启动后：为什么截止后的项目仍然错过候选列表&lt;br/&gt;&lt;br/&gt;跨六个域重放 575,488 个每日推荐请求，以追踪截止后项目错过候选列表的原因，并评估选择性邻居扩展策略。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.45997&lt;/p&gt;&lt;p&gt;After Cold Start: Why Post-Cutoff Items Still Miss the Candidate List&lt;br/&gt;&lt;br/&gt;Replays 575,488 daily recommendation requests across six domains to trace why post-cutoff items miss the candidate list and evaluates selective neighbor expansion policies.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.45997&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2138183428097130785</guid>
+      <pubDate>Wed, 30 Dec 2026 08:00:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>再审视系统一：重新排名基准错过了什么 研究缺失的判断如何影响重新排名评估，并发现</title>
+      <link>https://x.com/_reachsumit/status/2138183214556754403</link>
+      <description>&lt;p&gt;再审视系统一：重新排名基准错过了什么&lt;br/&gt;&lt;br/&gt;研究缺失的判断如何影响重新排名评估，并发现无文本安慰剂比经过校准的 LLM 判断更能缩小差距。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.45640&lt;/p&gt;&lt;p&gt;A Second Look at System One: What Reranking Benchmarks Miss&lt;br/&gt;&lt;br/&gt;Investigates how missing judgments affect reranker evaluations and finds that a text-free placebo shrinks the gap more than calibrated LLM judges.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.45640&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;再审视系统一：重新排名基准错过了什么&lt;br/&gt;&lt;br/&gt;研究缺失的判断如何影响重新排名评估，并发现无文本安慰剂比经过校准的 LLM 判断更能缩小差距。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.45640&lt;/p&gt;&lt;p&gt;A Second Look at System One: What Reranking Benchmarks Miss&lt;br/&gt;&lt;br/&gt;Investigates how missing judgments affect reranker evaluations and finds that a text-free placebo shrinks the gap more than calibrated LLM judges.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.45640&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2138183214556754403</guid>
+      <pubDate>Wed, 30 Dec 2026 07:59:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>文本嵌入的内在维度作为 LLM 模型基准测试的标准 提出了一个基于文本嵌入的内在维度的</title>
+      <link>https://x.com/_reachsumit/status/2138183067856748906</link>
+      <description>&lt;p&gt;文本嵌入的内在维度作为 LLM 模型基准测试的标准&lt;br/&gt;&lt;br/&gt;提出了一个基于文本嵌入的内在维度的与任务无关的 LLM 基准，表明它随着模型能力的提高而提高。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.46511&lt;br/&gt;👨🏽‍💻 https://github.com/AlexandreCaro/Benchmarking-Model-ID&lt;/p&gt;&lt;p&gt;Intrinsic Dimension of text embeddings as a criterion for LLM model benchmarking&lt;br/&gt;&lt;br/&gt;Proposes a task-agnostic LLM benchmark based on intrinsic dimension of text embeddings, showing it rises with model capability.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.46511&lt;br/&gt;👨🏽‍💻 https://github.com/AlexandreCaro/Benchmarking-Model-ID&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;文本嵌入的内在维度作为 LLM 模型基准测试的标准&lt;br/&gt;&lt;br/&gt;提出了一个基于文本嵌入的内在维度的与任务无关的 LLM 基准，表明它随着模型能力的提高而提高。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.46511&lt;br/&gt;👨🏽‍💻 https://github.com/AlexandreCaro/Benchmarking-Model-ID&lt;/p&gt;&lt;p&gt;Intrinsic Dimension of text embeddings as a criterion for LLM model benchmarking&lt;br/&gt;&lt;br/&gt;Proposes a task-agnostic LLM benchmark based on intrinsic dimension of text embeddings, showing it rises with model capability.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.46511&lt;br/&gt;👨🏽‍💻 https://github.com/AlexandreCaro/Benchmarking-Model-ID&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2138183067856748906</guid>
+      <pubDate>Wed, 30 Dec 2026 07:59:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>数据稀疏下电子商务推荐算法比较研究 在两个数据集的受控稀疏度下对七种电子商务推荐</title>
+      <link>https://x.com/_reachsumit/status/2138182744891113509</link>
+      <description>&lt;p&gt;数据稀疏下电子商务推荐算法比较研究&lt;br/&gt;&lt;br/&gt;在两个数据集的受控稀疏度下对七种电子商务推荐算法进行基准测试。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.46741&lt;br/&gt;👨🏽‍💻 https://github.com/phuonggiant161/recsys-pipeline&lt;/p&gt;&lt;p&gt;A Comparative Study of Recommendation Algorithms for E-commerce Under Data Sparsity&lt;br/&gt;&lt;br/&gt;Benchmarks seven e-commerce recommendation algorithms under controlled sparsity across two datasets.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.46741&lt;br/&gt;👨🏽‍💻 https://github.com/phuonggiant161/recsys-pipeline&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;数据稀疏下电子商务推荐算法比较研究&lt;br/&gt;&lt;br/&gt;在两个数据集的受控稀疏度下对七种电子商务推荐算法进行基准测试。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.46741&lt;br/&gt;👨🏽‍💻 https://github.com/phuonggiant161/recsys-pipeline&lt;/p&gt;&lt;p&gt;A Comparative Study of Recommendation Algorithms for E-commerce Under Data Sparsity&lt;br/&gt;&lt;br/&gt;Benchmarks seven e-commerce recommendation algorithms under controlled sparsity across two datasets.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.46741&lt;br/&gt;👨🏽‍💻 https://github.com/phuonggiant161/recsys-pipeline&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2138182744891113509</guid>
+      <pubDate>Wed, 30 Dec 2026 07:57:46 +0000</pubDate>
+    </item>
     <item>
       <title>检索作为语言模型的局部梯度步骤 表明添加相似标记的存储损失梯度有助于冻结模型预测</title>
       <link>https://x.com/_reachsumit/status/2138102563102916966</link>
@@ -126,6 +158,16 @@
       <content:encoded>&lt;p&gt;了解存储位置：基于分区的最近邻居搜索的查询感知复制&lt;br/&gt;&lt;br/&gt;引入了一种方法，该方法使用示例查询将副本放置在基于分区的索引中，从而提高召回率，而无需额外的列表扫描。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.41460&lt;br/&gt;👨🏽‍💻 https://github.com/apadaki/qa-replication&lt;/p&gt;&lt;p&gt;Learning Where to Store: Query-Aware Replication for Partition-Based Nearest Neighbor Search&lt;br/&gt;&lt;br/&gt;Introduces a method that uses sample queries to place copies in partition-based indexes, improving recall without extra list scans.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.41460&lt;br/&gt;👨🏽‍💻 https://github.com/apadaki/qa-replication&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/_reachsumit/status/2138100295947481467</guid>
       <pubDate>Wed, 30 Dec 2026 02:30:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>RT @micahgoldblum: RAG 是一种在大量代理中发现的缓慢的事后支架。我们引入了一个稀疏注意力层，可以将其</title>
+      <link>https://x.com/micahgoldblum/status/2137948732205236497</link>
+      <description>&lt;p&gt;RAG 是一种在大量代理中发现的缓慢的事后支架。我们引入了一个稀疏注意力层，可以将其放入任何 LLM 中，为其提供本机检索。&lt;br/&gt;&lt;br/&gt;检索层经过端到端训练，在准确性和预填充速度上击败 RAG，并解锁超长上下文。🧵 1/n&lt;/p&gt;&lt;p&gt;RAG is a slow post-hoc scaffold found in tons of agents. We introduce a sparse-attention layer that can be dropped into any LLM, giving it native retrieval.&lt;br/&gt;&lt;br/&gt;Retrieval Layers are post-trained end-to-end, beat RAG on accuracy and prefill speed, and unlock ultra-long context.🧵 1/n&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Ftweet_video_thumb%2FHauDfpYWMAEs1Bi.jpg&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;RAG 是一种在大量代理中发现的缓慢的事后支架。我们引入了一个稀疏注意力层，可以将其放入任何 LLM 中，为其提供本机检索。&lt;br/&gt;&lt;br/&gt;检索层经过端到端训练，在准确性和预填充速度上击败 RAG，并解锁超长上下文。🧵 1/n&lt;/p&gt;&lt;p&gt;RAG is a slow post-hoc scaffold found in tons of agents. We introduce a sparse-attention layer that can be dropped into any LLM, giving it native retrieval.&lt;br/&gt;&lt;br/&gt;Retrieval Layers are post-trained end-to-end, beat RAG on accuracy and prefill speed, and unlock ultra-long context.🧵 1/n&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Ftweet_video_thumb%2FHauDfpYWMAEs1Bi.jpg&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/micahgoldblum/status/2137948732205236497</guid>
+      <pubDate>Tue, 29 Dec 2026 16:27:53 +0000</pubDate>
     </item>
     <item>
       <title>2026 年信息检索：回顾这一年 https://recsys.substack.com/p/information-retrieval-</title>
@@ -776,46 +818,6 @@
       <content:encoded>&lt;p&gt;一个模型，两个查询世界：网易云音乐统一关键字和自然语言查询理解&lt;br/&gt;&lt;br/&gt;网易提出了一个 4B 生成模型，可以解析关键字和自然语言音乐查询，而 RL 仅更新其查询扩展。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.16518&lt;/p&gt;&lt;p&gt;One Model, Two Query Worlds: Unifying Keyword and Natural-Language Query Understanding at NetEase Cloud Music&lt;br/&gt;&lt;br/&gt;NetEase presents a 4B generative model that parses keyword and natural-language music queries, with RL updating only its query expansions.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.16518&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/_reachsumit/status/2131276450422763930</guid>
       <pubDate>Fri, 11 Dec 2026 06:34:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>从稳定语义到细粒度信号：用于可扩展、稳健和可预测推荐的分层语义残差学习 元将广告</title>
-      <link>https://x.com/_reachsumit/status/2131276336140538182</link>
-      <description>&lt;p&gt;从稳定语义到细粒度信号：用于可扩展、稳健和可预测推荐的分层语义残差学习&lt;br/&gt;&lt;br/&gt;元将广告预测锚定在粗略的语义项目层上，并在更精细的层上添加轻微的残差校正。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.15929&lt;/p&gt;&lt;p&gt;From Stable Semantics to Fine-grained Signals: Hierarchical Semantic Residual Learning for Scalable, Robust and Predictable Recommendation&lt;br/&gt;&lt;br/&gt;Meta anchors ad predictions on coarse semantic item tiers and adds light residual corrections at finer tiers.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.15929&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;从稳定语义到细粒度信号：用于可扩展、稳健和可预测推荐的分层语义残差学习&lt;br/&gt;&lt;br/&gt;元将广告预测锚定在粗略的语义项目层上，并在更精细的层上添加轻微的残差校正。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.15929&lt;/p&gt;&lt;p&gt;From Stable Semantics to Fine-grained Signals: Hierarchical Semantic Residual Learning for Scalable, Robust and Predictable Recommendation&lt;br/&gt;&lt;br/&gt;Meta anchors ad predictions on coarse semantic item tiers and adds light residual corrections at finer tiers.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.15929&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2131276336140538182</guid>
-      <pubDate>Fri, 11 Dec 2026 06:34:10 +0000</pubDate>
-    </item>
-    <item>
-      <title>编码代理可以构建搜索引擎吗？ 引入了 Search-Engine Bench，其中有 47 项任务测试编</title>
-      <link>https://x.com/_reachsumit/status/2131276108851233275</link>
-      <description>&lt;p&gt;编码代理可以构建搜索引擎吗？&lt;br/&gt;&lt;br/&gt;引入了 Search-Engine Bench，其中有 47 项任务测试编码代理是否可以在延迟和内存限制下构建搜索管道、训练检索模型以及设置 RAG 系统。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.16984&lt;br/&gt;👨🏽‍💻 https://github.com/VectorSpaceLab/Search-Engine-Bench&lt;/p&gt;&lt;p&gt;Can Coding Agents Build Search Engines?&lt;br/&gt;&lt;br/&gt;Introduces Search-Engine Bench, 47 tasks testing whether coding agents can build search pipelines, train retrieval models, and set up RAG systems under latency and memory limits.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.16984&lt;br/&gt;👨🏽‍💻 https://github.com/VectorSpaceLab/Search-Engine-Bench&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;编码代理可以构建搜索引擎吗？&lt;br/&gt;&lt;br/&gt;引入了 Search-Engine Bench，其中有 47 项任务测试编码代理是否可以在延迟和内存限制下构建搜索管道、训练检索模型以及设置 RAG 系统。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.16984&lt;br/&gt;👨🏽‍💻 https://github.com/VectorSpaceLab/Search-Engine-Bench&lt;/p&gt;&lt;p&gt;Can Coding Agents Build Search Engines?&lt;br/&gt;&lt;br/&gt;Introduces Search-Engine Bench, 47 tasks testing whether coding agents can build search pipelines, train retrieval models, and set up RAG systems under latency and memory limits.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.16984&lt;br/&gt;👨🏽‍💻 https://github.com/VectorSpaceLab/Search-Engine-Bench&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2131276108851233275</guid>
-      <pubDate>Fri, 11 Dec 2026 06:33:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>好处还是负担？：将印象日志用于新闻推荐系统 认为印象日志扭曲了新闻推荐器的训练和</title>
-      <link>https://x.com/_reachsumit/status/2131212454315368783</link>
-      <description>&lt;p&gt;好处还是负担？：将印象日志用于新闻推荐系统&lt;br/&gt;&lt;br/&gt;认为印象日志扭曲了新闻推荐器的训练和测试方式，并建议随机抽样最近未点击的文章。&lt;br/&gt;&lt;br/&gt;📝 https://doi.org/10.1145/3874549&lt;br/&gt;👨🏽‍💻 https://github.com/jeewonahn/Benefit-or-Burden&lt;/p&gt;&lt;p&gt;Benefit or Burden?: Using Impression Logs for News Recommendation Systems&lt;br/&gt;&lt;br/&gt;Argues that impression logs skew how news recommenders are trained and tested, and proposes randomly sampling recent unclicked articles instead.&lt;br/&gt;&lt;br/&gt;📝 https://doi.org/10.1145/3874549&lt;br/&gt;👨🏽‍💻 https://github.com/jeewonahn/Benefit-or-Burden&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;好处还是负担？：将印象日志用于新闻推荐系统&lt;br/&gt;&lt;br/&gt;认为印象日志扭曲了新闻推荐器的训练和测试方式，并建议随机抽样最近未点击的文章。&lt;br/&gt;&lt;br/&gt;📝 https://doi.org/10.1145/3874549&lt;br/&gt;👨🏽‍💻 https://github.com/jeewonahn/Benefit-or-Burden&lt;/p&gt;&lt;p&gt;Benefit or Burden?: Using Impression Logs for News Recommendation Systems&lt;br/&gt;&lt;br/&gt;Argues that impression logs skew how news recommenders are trained and tested, and proposes randomly sampling recent unclicked articles instead.&lt;br/&gt;&lt;br/&gt;📝 https://doi.org/10.1145/3874549&lt;br/&gt;👨🏽‍💻 https://github.com/jeewonahn/Benefit-or-Burden&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2131212454315368783</guid>
-      <pubDate>Fri, 11 Dec 2026 02:20:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>ParetoPush：将搜索代理的准确性-效率前沿扩展到超出其自然部署范围 发现额外的搜索通</title>
-      <link>https://x.com/_reachsumit/status/2131212339911533006</link>
-      <description>&lt;p&gt;ParetoPush：将搜索代理的准确性-效率前沿扩展到超出其自然部署范围&lt;br/&gt;&lt;br/&gt;发现额外的搜索通常会削弱客服人员对正确答案的信心，并训练客服人员提前停止，从而通过更少的呼叫来提高准确性。&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.14034&lt;/p&gt;&lt;p&gt;ParetoPush: Expanding the Accuracy-Efficiency Frontier of Search Agents Beyond Their Natural Rollouts&lt;br/&gt;&lt;br/&gt;Finds that extra searches often weaken an agent&amp;#x27;s confidence in the right answer &amp;amp; trains agents to stop earlier, improving accuracy with fewer calls.&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.14034&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;ParetoPush：将搜索代理的准确性-效率前沿扩展到超出其自然部署范围&lt;br/&gt;&lt;br/&gt;发现额外的搜索通常会削弱客服人员对正确答案的信心，并训练客服人员提前停止，从而通过更少的呼叫来提高准确性。&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.14034&lt;/p&gt;&lt;p&gt;ParetoPush: Expanding the Accuracy-Efficiency Frontier of Search Agents Beyond Their Natural Rollouts&lt;br/&gt;&lt;br/&gt;Finds that extra searches often weaken an agent&amp;#x27;s confidence in the right answer &amp;amp; trains agents to stop earlier, improving accuracy with fewer calls.&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.14034&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2131212339911533006</guid>
-      <pubDate>Fri, 11 Dec 2026 02:19:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>MaxSim 不是一个函数：LIRK-Bench，ColBERT 式重排序的 CPU 后期交互内核基准 发现 Ma</title>
-      <link>https://x.com/_reachsumit/status/2131212151121654146</link>
-      <description>&lt;p&gt;MaxSim 不是一个函数：LIRK-Bench，ColBERT 式重排序的 CPU 后期交互内核基准&lt;br/&gt;&lt;br/&gt;发现 MaxSim 库对文档的评分不同，并且有些库存在错误。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.13986&lt;br/&gt;👨🏽‍💻 https://github.com/mrsladoje/sweet-search/tree/main/eval/maxsim-bench&lt;/p&gt;&lt;p&gt;MaxSim Is Not One Function: LIRK-Bench, a Benchmark of CPU Late-Interaction Kernels for ColBERT-Style Reranking&lt;br/&gt;&lt;br/&gt;Finds that MaxSim libraries score documents differently and some have bugs.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.13986&lt;br/&gt;👨🏽‍💻 https://github.com/mrsladoje/sweet-search/tree/main/eval/maxsim-bench&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;MaxSim 不是一个函数：LIRK-Bench，ColBERT 式重排序的 CPU 后期交互内核基准&lt;br/&gt;&lt;br/&gt;发现 MaxSim 库对文档的评分不同，并且有些库存在错误。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.13986&lt;br/&gt;👨🏽‍💻 https://github.com/mrsladoje/sweet-search/tree/main/eval/maxsim-bench&lt;/p&gt;&lt;p&gt;MaxSim Is Not One Function: LIRK-Bench, a Benchmark of CPU Late-Interaction Kernels for ColBERT-Style Reranking&lt;br/&gt;&lt;br/&gt;Finds that MaxSim libraries score documents differently and some have bugs.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.13986&lt;br/&gt;👨🏽‍💻 https://github.com/mrsladoje/sweet-search/tree/main/eval/maxsim-bench&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2131212151121654146</guid>
-      <pubDate>Fri, 11 Dec 2026 02:19:07 +0000</pubDate>
     </item>
   </channel>
 </rss>

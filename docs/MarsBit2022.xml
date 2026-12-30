@@ -6,7 +6,15 @@
     <description>Posts from x.com/MarsBit2022</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 04:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 08:00:00 +0000</lastBuildDate>
+    <item>
+      <title>火币HTX资产一周回顾（12.21-12.27）：抗量子与隐私赛道再度走强 12月21日至27日，加</title>
+      <link>https://x.com/MarsBit2022/status/2138183306583986381</link>
+      <description>&lt;p&gt;火币HTX资产一周回顾（12.21-12.27）：抗量子与隐私赛道再度走强&lt;br/&gt;&lt;br/&gt;12月21日至27日，加密市场呈现结构性行情，抗量子与隐私赛道领涨，STRK、ZEC、XMR大幅上涨；AI赛道PIEVERSE、TAO持续活跃；DeFi及Solana生态PUMP、STABLE等代币表现强劲；TRON生态WIN连续五周上榜。技术演进聚焦后量子安全、零知识证明与链上隐私保护。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261229142710312065.html?lang=zh-CN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;火币HTX资产一周回顾（12.21-12.27）：抗量子与隐私赛道再度走强&lt;br/&gt;&lt;br/&gt;12月21日至27日，加密市场呈现结构性行情，抗量子与隐私赛道领涨，STRK、ZEC、XMR大幅上涨；AI赛道PIEVERSE、TAO持续活跃；DeFi及Solana生态PUMP、STABLE等代币表现强劲；TRON生态WIN连续五周上榜。技术演进聚焦后量子安全、零知识证明与链上隐私保护。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261229142710312065.html?lang=zh-CN&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2138183306583986381</guid>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>突发：Claude被全网抵制，暗藏扫描器监控用户，Anthropic承认了 Anthropic旗下Claude</title>
       <link>https://x.com/MarsBit2022/status/2138122908539175120</link>
@@ -798,14 +806,6 @@
       <content:encoded>&lt;p&gt;AI 两个月找到漏洞，比特币换锁要几年&lt;br/&gt;&lt;br/&gt;AI公司在两个月内发现椭圆曲线密码学潜在弱点，威胁暴露公钥的比特币地址（约651万枚），而比特币因去中心化治理机制僵化，预计最早2028年才能完成抗量子签名算法升级，导致安全空档期引发机构加速迁移资产、监管与开发者紧急响应。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261217213326000555.html?lang=zh-CN&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/MarsBit2022/status/2134257437704401177</guid>
       <pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>⚡谷歌 AI 研究员警告“AI 版切尔诺贝利”风险 谷歌顶尖人工智能部门的核心研究员尼尔·</title>
-      <link>https://x.com/MarsBit2022/status/2134223818340352416</link>
-      <description>&lt;p&gt;⚡谷歌 AI 研究员警告“AI 版切尔诺贝利”风险&lt;br/&gt;&lt;br/&gt;谷歌顶尖人工智能部门的核心研究员尼尔·南达辞职时警告称，AI 行业可能引发 “AI 版切尔诺贝利” 灾难。他认为行业发展过快，可能导致人类失去对 AI 模型的监控能力，进而引发重大事故，改变公众和监管态度。南达曾是谷歌 DeepMind 团队负责人，于 2023 年加入谷歌，并于本周四离职。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;⚡谷歌 AI 研究员警告“AI 版切尔诺贝利”风险&lt;br/&gt;&lt;br/&gt;谷歌顶尖人工智能部门的核心研究员尼尔·南达辞职时警告称，AI 行业可能引发 “AI 版切尔诺贝利” 灾难。他认为行业发展过快，可能导致人类失去对 AI 模型的监控能力，进而引发重大事故，改变公众和监管态度。南达曾是谷歌 DeepMind 团队负责人，于 2023 年加入谷歌，并于本周四离职。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2134223818340352416</guid>
-      <pubDate>Sat, 19 Dec 2026 09:46:24 +0000</pubDate>
     </item>
   </channel>
 </rss>
