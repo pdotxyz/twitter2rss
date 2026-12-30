@@ -6,7 +6,21 @@
     <description>Posts from x.com/BlockBeatsAsia</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 09:00:01 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 10:30:01 +0000</lastBuildDate>
+    <item>
+      <title>Gemini 4 代码被盗，FBI 被曝介入调查。谷歌已经切断了攻击者的访问，但有个问题至今</title>
+      <link>https://x.com/BlockBeatsAsia/status/2138221059413364835</link>
+      <description>&lt;p&gt;Gemini 4 代码被盗，FBI 被曝介入调查。谷歌已经切断了攻击者的访问，但有个问题至今没说清楚。&lt;br/&gt;&lt;br/&gt;黑客有没有把模型权重一起带走？&lt;br/&gt;&lt;br/&gt;12 月 24 日至 25 日，攻击者利用与员工登录凭证有关的漏洞，侵入谷歌 @Google 的云端测试环境，复制了 @GeminiApp 4 Hydrogen 和 Carbon 两款模型相关版本的代码。&lt;br/&gt;&lt;br/&gt;12 月 29 日，谷歌母公司 Alphabet 在提交给美国 SEC 的 8-K 文件中，将此事列为「重大网络安全事件」。据《金融时报》报道，FBI 已介入调查。FBI 对此未予证实或否认。&lt;br/&gt;&lt;br/&gt;一位知情人士向《金融时报》透露，仅凭被盗的代码，很难复现这两款模型。&lt;br/&gt;&lt;br/&gt;权重里存着模型在训练中学到的参数。一旦有人拿到完整权重，配上相应的软件和算力，就可能绕过昂贵的训练过程，在谷歌的服务器之外运行自己的 Gemini。&lt;br/&gt;&lt;br/&gt;「模型权重能被偷走，也迟早会被偷走。」Hugging Face @huggingface 联合创始人兼 CEO @ClementDelangue 在谷歌披露事件后写道。&lt;br/&gt;&lt;br/&gt;他举了个例子。假如一家实验室的模型能力是其他机构的 10 倍，一次失窃就可能让攻击者跨过这道差距。这也是他支持开源的理由之一。&lt;br/&gt;&lt;br/&gt;过去，人们担心开放权重会让最强的 AI 落入不法分子手里。&lt;br/&gt;&lt;br/&gt;可如果闭源模型的权重也被偷走了，谷歌可以切断访问，又该怎么收回攻击者手里的副本？&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHaxck-sbEAAK6EZ.jpg%3Fname%3Dorig&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHaxcmFNaAAAXI5F.jpg%3Fname%3Dorig&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHaxcnPxbMAAnnML.jpg%3Fname%3Dorig&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Gemini 4 代码被盗，FBI 被曝介入调查。谷歌已经切断了攻击者的访问，但有个问题至今没说清楚。&lt;br/&gt;&lt;br/&gt;黑客有没有把模型权重一起带走？&lt;br/&gt;&lt;br/&gt;12 月 24 日至 25 日，攻击者利用与员工登录凭证有关的漏洞，侵入谷歌 @Google 的云端测试环境，复制了 @GeminiApp 4 Hydrogen 和 Carbon 两款模型相关版本的代码。&lt;br/&gt;&lt;br/&gt;12 月 29 日，谷歌母公司 Alphabet 在提交给美国 SEC 的 8-K 文件中，将此事列为「重大网络安全事件」。据《金融时报》报道，FBI 已介入调查。FBI 对此未予证实或否认。&lt;br/&gt;&lt;br/&gt;一位知情人士向《金融时报》透露，仅凭被盗的代码，很难复现这两款模型。&lt;br/&gt;&lt;br/&gt;权重里存着模型在训练中学到的参数。一旦有人拿到完整权重，配上相应的软件和算力，就可能绕过昂贵的训练过程，在谷歌的服务器之外运行自己的 Gemini。&lt;br/&gt;&lt;br/&gt;「模型权重能被偷走，也迟早会被偷走。」Hugging Face @huggingface 联合创始人兼 CEO @ClementDelangue 在谷歌披露事件后写道。&lt;br/&gt;&lt;br/&gt;他举了个例子。假如一家实验室的模型能力是其他机构的 10 倍，一次失窃就可能让攻击者跨过这道差距。这也是他支持开源的理由之一。&lt;br/&gt;&lt;br/&gt;过去，人们担心开放权重会让最强的 AI 落入不法分子手里。&lt;br/&gt;&lt;br/&gt;可如果闭源模型的权重也被偷走了，谷歌可以切断访问，又该怎么收回攻击者手里的副本？&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHaxck-sbEAAK6EZ.jpg%3Fname%3Dorig&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHaxcmFNaAAAXI5F.jpg%3Fname%3Dorig&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHaxcnPxbMAAnnML.jpg%3Fname%3Dorig&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2138221059413364835</guid>
+      <pubDate>Wed, 30 Dec 2026 10:30:01 +0000</pubDate>
+    </item>
     <item>
       <title>曾经不看好 $ZEC 的人开始买了，做空 ZEC 的巨鲸也开始撤了。 据 @TradingBeatsX 数据</title>
       <link>https://x.com/BlockBeatsAsia/status/2138198409844781451</link>
@@ -1168,16 +1182,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/ylecun/status/2134295429923676256"&gt;@ylecun&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@alexocheema“是时候宣布了” &lt;br/&gt;💯&lt;/p&gt;&lt;p&gt;@alexocheema &amp;quot;Time to declaude&amp;quot; &lt;br/&gt;💯&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2134458047217258707</guid>
       <pubDate>Sun, 20 Dec 2026 01:17:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>当硅谷还在争论 OpenAI、谷歌和 Anthropic 谁能赢得 AI 竞赛时，华尔街已经在考虑如何</title>
-      <link>https://x.com/BlockBeatsAsia/status/2134249891635544352</link>
-      <description>&lt;p&gt;当硅谷还在争论 OpenAI、谷歌和 Anthropic 谁能赢得 AI 竞赛时，华尔街已经在考虑如何收取未来 20 年的租金。&lt;br/&gt;&lt;br/&gt;12 月 18 日，a16z 对话管理着 3300 亿美元资产的 Blue Owl 联席 CEO @MarcLipschultz 。作为 Meta 数据中心项目的融资合作方，Blue Owl 并不需要押注哪家 AI 公司最终胜出，只要科技巨头能按时交租。&lt;br/&gt;&lt;br/&gt;在 Marc 看来，按占经济总量的比例衡量，这轮数万亿美元的数字基建投资，规模已经超过了历史上的铁路建设和电气化浪潮。&lt;br/&gt;&lt;br/&gt;如此庞大的投资，会重演 2000 年的互联网泡沫吗？&lt;br/&gt;&lt;br/&gt;Marc 举了思科的例子。互联网泡沫破裂后，思科的股价低迷了二十多年，但这并没有妨碍它按时偿还债务。&lt;br/&gt;&lt;br/&gt;对于债权人而言，一家公司的股价能否涨回来，和它能否按时还钱，是两个完全不同的问题。&lt;br/&gt;&lt;br/&gt;而今天，站在 AI 数据中心租约另一端的，是微软、谷歌、Meta 这些全球最赚钱的公司。&lt;br/&gt;&lt;br/&gt;不过，Marc 也承认，AI 基建的融资成本正在上升，最终能建成的数据中心，可能比市场预想的要少。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2134209849709969408/img/txc3PHoOAMWC-1V2.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;当硅谷还在争论 OpenAI、谷歌和 Anthropic 谁能赢得 AI 竞赛时，华尔街已经在考虑如何收取未来 20 年的租金。&lt;br/&gt;&lt;br/&gt;12 月 18 日，a16z 对话管理着 3300 亿美元资产的 Blue Owl 联席 CEO @MarcLipschultz 。作为 Meta 数据中心项目的融资合作方，Blue Owl 并不需要押注哪家 AI 公司最终胜出，只要科技巨头能按时交租。&lt;br/&gt;&lt;br/&gt;在 Marc 看来，按占经济总量的比例衡量，这轮数万亿美元的数字基建投资，规模已经超过了历史上的铁路建设和电气化浪潮。&lt;br/&gt;&lt;br/&gt;如此庞大的投资，会重演 2000 年的互联网泡沫吗？&lt;br/&gt;&lt;br/&gt;Marc 举了思科的例子。互联网泡沫破裂后，思科的股价低迷了二十多年，但这并没有妨碍它按时偿还债务。&lt;br/&gt;&lt;br/&gt;对于债权人而言，一家公司的股价能否涨回来，和它能否按时还钱，是两个完全不同的问题。&lt;br/&gt;&lt;br/&gt;而今天，站在 AI 数据中心租约另一端的，是微软、谷歌、Meta 这些全球最赚钱的公司。&lt;br/&gt;&lt;br/&gt;不过，Marc 也承认，AI 基建的融资成本正在上升，最终能建成的数据中心，可能比市场预想的要少。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2134209849709969408/img/txc3PHoOAMWC-1V2.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2134249891635544352</guid>
-      <pubDate>Sat, 19 Dec 2026 11:30:01 +0000</pubDate>
     </item>
   </channel>
 </rss>
