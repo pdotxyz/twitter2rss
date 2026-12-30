@@ -6,7 +6,15 @@
     <description>Posts from x.com/MarsBit2022</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 13:29:04 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 16:00:00 +0000</lastBuildDate>
+    <item>
+      <title>AI巨头毁灭文明，有人却在拯救互联网记忆 文章聚焦数字时代下互联网记忆的加速消亡现</title>
+      <link>https://x.com/MarsBit2022/status/2138304102748852509</link>
+      <description>&lt;p&gt;AI巨头毁灭文明，有人却在拯救互联网记忆&lt;br/&gt;&lt;br/&gt;文章聚焦数字时代下互联网记忆的加速消亡现象，即“数字衰退”，并以2026年新浪云关停引发的700TB数据抢救行动和‘安娜的档案’关停危机为典型案例，展现全球志愿者组织如Save The Web Project、Archive Team及互联网档案馆等自发开展的大规模数据保存行动，呼吁重视数字文化遗产的长期存续。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261229091441486511.html?lang=zh-CN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;AI巨头毁灭文明，有人却在拯救互联网记忆&lt;br/&gt;&lt;br/&gt;文章聚焦数字时代下互联网记忆的加速消亡现象，即“数字衰退”，并以2026年新浪云关停引发的700TB数据抢救行动和‘安娜的档案’关停危机为典型案例，展现全球志愿者组织如Save The Web Project、Archive Team及互联网档案馆等自发开展的大规模数据保存行动，呼吁重视数字文化遗产的长期存续。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261229091441486511.html?lang=zh-CN&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2138304102748852509</guid>
+      <pubDate>Wed, 30 Dec 2026 16:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>⚡观点：Bittensor在主网用证明替代签名是其自身决定，约3700万美元被盗源于RISC Zero</title>
       <link>https://x.com/MarsBit2022/status/2138266119542911023</link>
@@ -798,14 +806,6 @@
       <content:encoded>&lt;p&gt;刚刚，Anthropic开源编程语言Rattle！Rust危？&lt;br/&gt;&lt;br/&gt;Anthropic 开源新型编程语言 Rattle，旨在实现端到端形式化验证——从高级代码、编译器、运行时直至 x86 机器码层面全部可数学证明正确。它融合依赖类型系统、自研证明助手 AnTT 和完整 x86/Linux 形式化模型，目标是让 AI 编写的底层系统代码兼具内存安全、高性能与强正确性，挑战传统验证与性能不可兼得的工程困境。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261219093011093740.html?lang=zh-CN&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/MarsBit2022/status/2134317835329683917</guid>
       <pubDate>Sat, 19 Dec 2026 16:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>⚡Pantera 合伙人：AI 冲击密码学已接近恐慌顶点，将迎来更强的下一轮采用 12 月 17 </title>
-      <link>https://x.com/MarsBit2022/status/2134317687144935707</link>
-      <description>&lt;p&gt;⚡Pantera 合伙人：AI 冲击密码学已接近恐慌顶点，将迎来更强的下一轮采用&lt;br/&gt;&lt;br/&gt;12 月 17 日，加密投资基金 Pantera Capital 发布 12 月区块链投资者信《AI 加速，区块链适应》，由普通合伙人 Cosmo Jiang 撰写。信中称，2026 年数字资产走势受行业外部发展影响不亚于行业内部进展，全年大部分时间宏观环境与资金流的驱动大于基本面。市场结构立法在年初受阻后，伊朗冲突以及 AI 对资本的竞争压制了上半年价格。8 月和 9 月市场出现反弹，催化因素包括美国证券交易委员会推进行业监管明确，以及宏观流动性条件改善。信中称，市场近期正在消化 AI 加速数学进展对密码学安全的影响。相关担忧自 10 月初升温，OpenAI 发布一批数学论文，其中包括其内部 AI 模型推翻指数时间假设的说法。12 月 2 日，美国国家安全局发布公告，呼吁加快向后量子密码学过渡，Cloudflare 随后将建议升级时间定为 2027 年。公开披露尚未证实存在针对比特币、以太坊、Solana 等区块链数字签名的实际攻击，但相关风险需要加快应对。Pantera 认为价格可能先进一步走弱再好转，当前已接近恐慌顶点。Pantera 将相关进展拆为三类威胁：更快发现代码漏洞、可能找到削弱现有密码学的数学捷径，以及加快可破解密码学的量子计算机进展。信中回顾的 2026 年事件包括 Visa 稳定币结算年化规模达到 70 亿美元、万事达卡以 18 亿美元完成对 BVNK 的收购、Circle 推出 Arc 主网、CLARITY 法案在参议院以 49 比 50 未能推进，以及以太坊将抗量子目标定在 2029 年 12 月。Pantera 认为行业可通过协议升级应对这一阶段，AI 智能体未来也需要区块链提供的数字原生金融基础设施。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;⚡Pantera 合伙人：AI 冲击密码学已接近恐慌顶点，将迎来更强的下一轮采用&lt;br/&gt;&lt;br/&gt;12 月 17 日，加密投资基金 Pantera Capital 发布 12 月区块链投资者信《AI 加速，区块链适应》，由普通合伙人 Cosmo Jiang 撰写。信中称，2026 年数字资产走势受行业外部发展影响不亚于行业内部进展，全年大部分时间宏观环境与资金流的驱动大于基本面。市场结构立法在年初受阻后，伊朗冲突以及 AI 对资本的竞争压制了上半年价格。8 月和 9 月市场出现反弹，催化因素包括美国证券交易委员会推进行业监管明确，以及宏观流动性条件改善。信中称，市场近期正在消化 AI 加速数学进展对密码学安全的影响。相关担忧自 10 月初升温，OpenAI 发布一批数学论文，其中包括其内部 AI 模型推翻指数时间假设的说法。12 月 2 日，美国国家安全局发布公告，呼吁加快向后量子密码学过渡，Cloudflare 随后将建议升级时间定为 2027 年。公开披露尚未证实存在针对比特币、以太坊、Solana 等区块链数字签名的实际攻击，但相关风险需要加快应对。Pantera 认为价格可能先进一步走弱再好转，当前已接近恐慌顶点。Pantera 将相关进展拆为三类威胁：更快发现代码漏洞、可能找到削弱现有密码学的数学捷径，以及加快可破解密码学的量子计算机进展。信中回顾的 2026 年事件包括 Visa 稳定币结算年化规模达到 70 亿美元、万事达卡以 18 亿美元完成对 BVNK 的收购、Circle 推出 Arc 主网、CLARITY 法案在参议院以 49 比 50 未能推进，以及以太坊将抗量子目标定在 2029 年 12 月。Pantera 认为行业可通过协议升级应对这一阶段，AI 智能体未来也需要区块链提供的数字原生金融基础设施。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2134317687144935707</guid>
-      <pubDate>Sat, 19 Dec 2026 15:59:24 +0000</pubDate>
     </item>
   </channel>
 </rss>
