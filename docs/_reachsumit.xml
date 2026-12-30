@@ -6,7 +6,15 @@
     <description>Posts from x.com/_reachsumit</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 08:00:29 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 08:01:16 +0000</lastBuildDate>
+    <item>
+      <title>删除了罕见的成功：代理强化学习中的重要性比掩蔽和知识崩溃 表明代理强化学习中的重</title>
+      <link>https://x.com/_reachsumit/status/2138183625346888062</link>
+      <description>&lt;p&gt;删除了罕见的成功：代理强化学习中的重要性比掩蔽和知识崩溃&lt;br/&gt;&lt;br/&gt;表明代理强化学习中的重要性比屏蔽消除了维持尾部知识的罕见成功，并提出了一种限制而不是删除它们的屏蔽规则。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.45716&lt;/p&gt;&lt;p&gt;Deleted Rare Successes: Importance-Ratio Masking and Knowledge Collapse in Agentic RL&lt;br/&gt;&lt;br/&gt;Shows that importance-ratio masking in agentic RL erases rare successes that sustain tail knowledge, and proposes a masking rule that caps rather than deletes them.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.45716&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;删除了罕见的成功：代理强化学习中的重要性比掩蔽和知识崩溃&lt;br/&gt;&lt;br/&gt;表明代理强化学习中的重要性比屏蔽消除了维持尾部知识的罕见成功，并提出了一种限制而不是删除它们的屏蔽规则。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.45716&lt;/p&gt;&lt;p&gt;Deleted Rare Successes: Importance-Ratio Masking and Knowledge Collapse in Agentic RL&lt;br/&gt;&lt;br/&gt;Shows that importance-ratio masking in agentic RL erases rare successes that sustain tail knowledge, and proposes a masking rule that caps rather than deletes them.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.45716&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2138183625346888062</guid>
+      <pubDate>Wed, 30 Dec 2026 08:01:16 +0000</pubDate>
+    </item>
     <item>
       <title>冷启动后：为什么截止后的项目仍然错过候选列表 跨六个域重放 575,488 个每日推荐请求</title>
       <link>https://x.com/_reachsumit/status/2138183428097130785</link>
@@ -810,14 +818,6 @@
       <content:encoded>&lt;p&gt;SwiftMem：为 LLM 代理实现轻量级高效内存&lt;br/&gt;&lt;br/&gt;腾讯为 LLM 代理提供了一种高效的令牌存储系统，该系统将记忆存储为纯文本文件，并帮助代理决定何时检索以及返回多少记忆。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.15525&lt;/p&gt;&lt;p&gt;SwiftMem: Towards Lightweight and Efficient Memory for LLM Agents&lt;br/&gt;&lt;br/&gt;Tencent presents a token-efficient memory system for LLM agents that stores memories as plain text files and helps the agent decide when to retrieve and how many memories to return.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.15525&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/_reachsumit/status/2131276569327140990</guid>
       <pubDate>Fri, 11 Dec 2026 06:35:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>一个模型，两个查询世界：网易云音乐统一关键字和自然语言查询理解 网易提出了一个 4B</title>
-      <link>https://x.com/_reachsumit/status/2131276450422763930</link>
-      <description>&lt;p&gt;一个模型，两个查询世界：网易云音乐统一关键字和自然语言查询理解&lt;br/&gt;&lt;br/&gt;网易提出了一个 4B 生成模型，可以解析关键字和自然语言音乐查询，而 RL 仅更新其查询扩展。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.16518&lt;/p&gt;&lt;p&gt;One Model, Two Query Worlds: Unifying Keyword and Natural-Language Query Understanding at NetEase Cloud Music&lt;br/&gt;&lt;br/&gt;NetEase presents a 4B generative model that parses keyword and natural-language music queries, with RL updating only its query expansions.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.16518&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;一个模型，两个查询世界：网易云音乐统一关键字和自然语言查询理解&lt;br/&gt;&lt;br/&gt;网易提出了一个 4B 生成模型，可以解析关键字和自然语言音乐查询，而 RL 仅更新其查询扩展。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.16518&lt;/p&gt;&lt;p&gt;One Model, Two Query Worlds: Unifying Keyword and Natural-Language Query Understanding at NetEase Cloud Music&lt;br/&gt;&lt;br/&gt;NetEase presents a 4B generative model that parses keyword and natural-language music queries, with RL updating only its query expansions.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.16518&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2131276450422763930</guid>
-      <pubDate>Fri, 11 Dec 2026 06:34:37 +0000</pubDate>
     </item>
   </channel>
 </rss>

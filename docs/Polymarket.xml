@@ -6,7 +6,15 @@
     <description>Posts from x.com/Polymarket</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 06:11:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 08:12:00 +0000</lastBuildDate>
+    <item>
+      <title>刚刚：金正恩宣称他对唐纳德·特朗普总统有“好感”。</title>
+      <link>https://x.com/Polymarket/status/2138186325446598791</link>
+      <description>&lt;p&gt;刚刚：金正恩宣称他对唐纳德·特朗普总统有“好感”。&lt;/p&gt;&lt;p&gt;JUST IN: Kim Jong Un declares he has &amp;quot;good feelings&amp;quot; toward President Donald Trump.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;刚刚：金正恩宣称他对唐纳德·特朗普总统有“好感”。&lt;/p&gt;&lt;p&gt;JUST IN: Kim Jong Un declares he has &amp;quot;good feelings&amp;quot; toward President Donald Trump.&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/Polymarket/status/2138186325446598791</guid>
+      <pubDate>Wed, 30 Dec 2026 08:12:00 +0000</pubDate>
+    </item>
     <item>
       <title>🚨 NEW POLYMARKET: US imposes new sanctions on Cuba by...? https://polymarket.co</title>
       <link>https://x.com/Polymarket/status/2138155874812387555</link>
@@ -846,16 +854,6 @@
       <content:encoded>&lt;p&gt;在 Polymarket Perps 上以 50 倍杠杆交易 BTC👇&lt;br/&gt;&lt;br/&gt;https://polymarket.com/r/ihp9rDY&lt;/p&gt;&lt;p&gt;Trade BTC with 50x leverage on Polymarket Perps👇&lt;br/&gt;&lt;br/&gt;https://polymarket.com/r/ihp9rDY&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/Polymarket/status/2137697741728026917</guid>
       <pubDate>Mon, 28 Dec 2026 23:50:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>BREAKING: Bitcoin surges above $49,000.</title>
-      <link>https://x.com/Polymarket/status/2137696970441412997</link>
-      <description>&lt;p&gt;BREAKING: Bitcoin surges above $49,000.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaqgEODXIAAnBgB.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;BREAKING: Bitcoin surges above $49,000.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaqgEODXIAAnBgB.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/Polymarket/status/2137696970441412997</guid>
-      <pubDate>Mon, 28 Dec 2026 23:47:28 +0000</pubDate>
     </item>
   </channel>
 </rss>

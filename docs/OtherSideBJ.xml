@@ -6,7 +6,25 @@
     <description>Posts from x.com/OtherSideBJ</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 07:36:25 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 08:25:06 +0000</lastBuildDate>
+    <item>
+      <title>我把AI写的1000套英伟达交易策略，用2023年以来的真实行情全部测试了一遍，996套的收</title>
+      <link>https://x.com/OtherSideBJ/status/2138189621708341616</link>
+      <description>&lt;p&gt;我把AI写的1000套英伟达交易策略，用2023年以来的真实行情全部测试了一遍，996套的收益不如一直持有。&lt;br/&gt;&lt;br/&gt;2023年到2025年收益最高的那套，已经做成了TradingView脚本，免费放在评论区，换成别的股票也能测。&lt;br/&gt;&lt;br/&gt;复制以后粘贴到Pine编辑器，加到日线图上就能用，每次买卖的位置会自动标出来，右上角还会直接算好，按策略买卖和一直持有，1万美元各剩多少。&lt;br/&gt;&lt;br/&gt;这1000套用的都是均线，RSI，海龟突破这类常见的方法，再换成不同的参数，手续费也都算进去了。英伟达这几年涨得太多，大部分策略有一半以上的时间是空仓的，很多上涨都没赶上。&lt;br/&gt;&lt;br/&gt;测试分成了两段，先用2023年到2025年的行情选出第一名，再看它到了今年还能不能赚钱。&lt;br/&gt;第一名的规则很简单，英伟达连跌2天就买入，持有5个交易日再卖出。那三年英伟达跌两天多半很快就会涨回来，所以1万美元变成了13.9万，比一直持有还多。&lt;br/&gt;&lt;br/&gt;没想到今年接着用，1万美元只剩5666美元，在1000套里排到了倒数第三。&lt;br/&gt;主要是10月以后英伟达一路往下跌，它还是跌两天就买，结果连着4次都是买完接着跌，就是图上标黄的这4次。&lt;br/&gt;&lt;br/&gt;不只是它，那三年排在前20名的策略，今年没有一套是赚钱的，以前再赚钱的方法，行情变了也不一定管用。&lt;br/&gt;所以脚本里这两段是分开算的，换成别的股票的时候，可以先看今年这一行。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHawoeQpawAEynqi.jpg%3Fname%3Dorig&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;我把AI写的1000套英伟达交易策略，用2023年以来的真实行情全部测试了一遍，996套的收益不如一直持有。&lt;br/&gt;&lt;br/&gt;2023年到2025年收益最高的那套，已经做成了TradingView脚本，免费放在评论区，换成别的股票也能测。&lt;br/&gt;&lt;br/&gt;复制以后粘贴到Pine编辑器，加到日线图上就能用，每次买卖的位置会自动标出来，右上角还会直接算好，按策略买卖和一直持有，1万美元各剩多少。&lt;br/&gt;&lt;br/&gt;这1000套用的都是均线，RSI，海龟突破这类常见的方法，再换成不同的参数，手续费也都算进去了。英伟达这几年涨得太多，大部分策略有一半以上的时间是空仓的，很多上涨都没赶上。&lt;br/&gt;&lt;br/&gt;测试分成了两段，先用2023年到2025年的行情选出第一名，再看它到了今年还能不能赚钱。&lt;br/&gt;第一名的规则很简单，英伟达连跌2天就买入，持有5个交易日再卖出。那三年英伟达跌两天多半很快就会涨回来，所以1万美元变成了13.9万，比一直持有还多。&lt;br/&gt;&lt;br/&gt;没想到今年接着用，1万美元只剩5666美元，在1000套里排到了倒数第三。&lt;br/&gt;主要是10月以后英伟达一路往下跌，它还是跌两天就买，结果连着4次都是买完接着跌，就是图上标黄的这4次。&lt;br/&gt;&lt;br/&gt;不只是它，那三年排在前20名的策略，今年没有一套是赚钱的，以前再赚钱的方法，行情变了也不一定管用。&lt;br/&gt;所以脚本里这两段是分开算的，换成别的股票的时候，可以先看今年这一行。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHawoeQpawAEynqi.jpg%3Fname%3Dorig&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/OtherSideBJ/status/2138189621708341616</guid>
+      <pubDate>Wed, 30 Dec 2026 08:25:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>完整脚本在这里，建议用电脑打开，点代码右上角就能复制： https://spectacular-acai-</title>
+      <link>https://x.com/OtherSideBJ/status/2138189623826554903</link>
+      <description>&lt;p&gt;完整脚本在这里，建议用电脑打开，点代码右上角就能复制：&lt;br/&gt;https://spectacular-acai-43e.notion.site/TradingView-44636af7676d819584a1c9ee96fb16b3&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;完整脚本在这里，建议用电脑打开，点代码右上角就能复制：&lt;br/&gt;https://spectacular-acai-43e.notion.site/TradingView-44636af7676d819584a1c9ee96fb16b3&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/OtherSideBJ/status/2138189623826554903</guid>
+      <pubDate>Wed, 30 Dec 2026 08:25:06 +0000</pubDate>
+    </item>
     <item>
       <title>美国一个上班族，为了买微策略的股票，抵押了房子，连同老婆的退休金和孩子的学费，几</title>
       <link>https://x.com/OtherSideBJ/status/2138177373606740100</link>
@@ -1078,28 +1096,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaEk4qTbAAAAkIW.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/OtherSideBJ/status/2135155858292031779</guid>
       <pubDate>Mon, 21 Dec 2026 23:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>今年行情差，基本没怎么动这个OKX账户交易。 没想到这就打败了90%的用户了😂</title>
-      <link>https://x.com/OtherSideBJ/status/2134984204018753751</link>
-      <description>&lt;p&gt;今年行情差，基本没怎么动这个OKX账户交易。&lt;br/&gt;&lt;br/&gt;没想到这就打败了90%的用户了😂&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaD8OgcacAANECU.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaD8OghbsAAW0Fx.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;今年行情差，基本没怎么动这个OKX账户交易。&lt;br/&gt;&lt;br/&gt;没想到这就打败了90%的用户了😂&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaD8OgcacAANECU.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaD8OghbsAAW0Fx.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/OtherSideBJ/status/2134984204018753751</guid>
-      <pubDate>Mon, 21 Dec 2026 12:07:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>RT @Mercy_okx: 最近发推发的比较少，有朋友来问说是不是在休假😂 其实是近一个月都在筹备这场比赛👇 </title>
-      <link>https://x.com/Mercy_okx/status/2134974792914866231</link>
-      <description>&lt;p&gt;最近发推发的比较少，有朋友来问说是不是在休假😂 其实是近一个月都在筹备这场比赛👇&lt;br/&gt;&lt;br/&gt;想做的事很简单：给真正做实盘的交易员一个公平的赛场，也让大家能通过预言家活动参与其中，明天公布所有参赛交易员名单，相信不会让大家失望😉，敬请期待呀💚！&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/okxchinese/status/2134964285969510806"&gt;@okxchinese&lt;/a&gt;&lt;/p&gt;&lt;p&gt;🏆真金不怕火炼，首届 OKX 大师邀请赛（OPI）将在 12 月 23 日正式开启！&lt;br/&gt;&lt;br/&gt;30 位高手集结，全程实盘公开，两周线上厮杀，Top5 将晋级「OKX 年夜饭」线下决赛，角逐 $150,000 奖金。&lt;br/&gt;&lt;br/&gt;这次不只是看热闹，预测玩法&amp;amp;奖励后续公布；猜猜都有谁？欢迎在评论区 @ 出你心中的最强交易员~&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaDnYXmbsAEjbj7.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;最近发推发的比较少，有朋友来问说是不是在休假😂 其实是近一个月都在筹备这场比赛👇&lt;br/&gt;&lt;br/&gt;想做的事很简单：给真正做实盘的交易员一个公平的赛场，也让大家能通过预言家活动参与其中，明天公布所有参赛交易员名单，相信不会让大家失望😉，敬请期待呀💚！&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/okxchinese/status/2134964285969510806"&gt;@okxchinese&lt;/a&gt;&lt;/p&gt;&lt;p&gt;🏆真金不怕火炼，首届 OKX 大师邀请赛（OPI）将在 12 月 23 日正式开启！&lt;br/&gt;&lt;br/&gt;30 位高手集结，全程实盘公开，两周线上厮杀，Top5 将晋级「OKX 年夜饭」线下决赛，角逐 $150,000 奖金。&lt;br/&gt;&lt;br/&gt;这次不只是看热闹，预测玩法&amp;amp;奖励后续公布；猜猜都有谁？欢迎在评论区 @ 出你心中的最强交易员~&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaDnYXmbsAEjbj7.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/Mercy_okx/status/2134974792914866231</guid>
-      <pubDate>Mon, 21 Dec 2026 11:30:31 +0000</pubDate>
     </item>
   </channel>
 </rss>

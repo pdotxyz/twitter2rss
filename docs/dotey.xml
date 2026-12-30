@@ -6,7 +6,17 @@
     <description>Posts from x.com/dotey</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 03:14:11 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 08:40:27 +0000</lastBuildDate>
+    <item>
+      <title>开源项目推荐：书籍翻译 Skill，支持 EPUB、MOBI、PDF、DOCX 或 Markdown 格式，能让 </title>
+      <link>https://x.com/dotey/status/2138193486511780192</link>
+      <description>&lt;p&gt;开源项目推荐：书籍翻译 Skill，支持 EPUB、MOBI、PDF、DOCX 或 Markdown 格式，能让 AI 并行翻完整本，输出支持逐段对照的双语离线网页，还能直接打包成电子书、Word 文档或 PDF。作者 @0xdeusyu &lt;br/&gt;&lt;br/&gt;翻译时，会先把全书拆成几十上百个小文本块，抽样整理出一份全书共享的术语表并统计词频，再分批派出多个 AI 分身并行翻译。每个分身只领自己那一小块、用到的词条和前后衔接的邻近段落，翻完单独存档，合并打包前还有脚本逐块核对原稿和译稿是否一一对应。&lt;br/&gt;&lt;br/&gt;另外它的漫画翻译做的挺有意思，不是走的图片翻译，虽然我觉得那样效果更好，不过成本会高一些，它走的是图片文字识别与原地覆盖，把气泡位置的文字和坐标用Python 的 Pillow 库识别出来，翻译后的文字用 HTML+CSS 覆盖在上面。&lt;br/&gt;&lt;br/&gt;运行前本机需要装好 Python 3.9 以上版本、Pandoc 和 Calibre（Windows 需通过 Linux 子系统 WSL 运行）。&lt;br/&gt;&lt;br/&gt;遇到扫描版或公式表格密集的复杂 PDF，建议先做文字识别或用 MinerU、Marker 这类版面解析工具转成 Markdown 再翻。&lt;br/&gt;&lt;br/&gt;项目地址：https://github.com/deusyu/translate-book&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/0xdeusyu/status/2085289408866161094"&gt;@0xdeusyu&lt;/a&gt;&lt;/p&gt;&lt;p&gt;很不错👍&lt;br/&gt;&lt;br/&gt;我的项目：https://github.com/deusyu/translate-book&lt;/p&gt;&lt;p&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHPBvkdubQAAR9HZ.jpg%3Fname%3Dorig&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;开源项目推荐：书籍翻译 Skill，支持 EPUB、MOBI、PDF、DOCX 或 Markdown 格式，能让 AI 并行翻完整本，输出支持逐段对照的双语离线网页，还能直接打包成电子书、Word 文档或 PDF。作者 @0xdeusyu &lt;br/&gt;&lt;br/&gt;翻译时，会先把全书拆成几十上百个小文本块，抽样整理出一份全书共享的术语表并统计词频，再分批派出多个 AI 分身并行翻译。每个分身只领自己那一小块、用到的词条和前后衔接的邻近段落，翻完单独存档，合并打包前还有脚本逐块核对原稿和译稿是否一一对应。&lt;br/&gt;&lt;br/&gt;另外它的漫画翻译做的挺有意思，不是走的图片翻译，虽然我觉得那样效果更好，不过成本会高一些，它走的是图片文字识别与原地覆盖，把气泡位置的文字和坐标用Python 的 Pillow 库识别出来，翻译后的文字用 HTML+CSS 覆盖在上面。&lt;br/&gt;&lt;br/&gt;运行前本机需要装好 Python 3.9 以上版本、Pandoc 和 Calibre（Windows 需通过 Linux 子系统 WSL 运行）。&lt;br/&gt;&lt;br/&gt;遇到扫描版或公式表格密集的复杂 PDF，建议先做文字识别或用 MinerU、Marker 这类版面解析工具转成 Markdown 再翻。&lt;br/&gt;&lt;br/&gt;项目地址：https://github.com/deusyu/translate-book&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/0xdeusyu/status/2085289408866161094"&gt;@0xdeusyu&lt;/a&gt;&lt;/p&gt;&lt;p&gt;很不错👍&lt;br/&gt;&lt;br/&gt;我的项目：https://github.com/deusyu/translate-book&lt;/p&gt;&lt;p&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHPBvkdubQAAR9HZ.jpg%3Fname%3Dorig&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/dotey/status/2138193486511780192</guid>
+      <pubDate>Wed, 30 Dec 2026 08:40:27 +0000</pubDate>
+    </item>
     <item>
       <title>AI 解放了生产力，什么想法都能变成现实——监狱捡肥皂的游戏 😂</title>
       <link>https://x.com/dotey/status/2138111378372321478</link>
@@ -1008,16 +1018,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaFtvpHXQAAKGne.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/dotey/status/2135108731801100329</guid>
       <pubDate>Mon, 21 Dec 2026 20:22:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>Opus 5.6 做的鹈鹕骑自行车不错 提示词： "A pelican riding a bicycle. Take it as f</title>
-      <link>https://x.com/dotey/status/2135106621420548388</link>
-      <description>&lt;p&gt;Opus 5.6 做的鹈鹕骑自行车不错&lt;br/&gt;&lt;br/&gt;提示词：&lt;br/&gt;&amp;quot;A pelican riding a bicycle. Take it as far as it can possibly go.&amp;quot;&lt;br/&gt;&lt;br/&gt;加上 Blender 之类的工具配合&lt;br/&gt;&lt;br/&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2135100249622691840/img/-Zwm7FojHKHNn7dJ.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Opus 5.6 做的鹈鹕骑自行车不错&lt;br/&gt;&lt;br/&gt;提示词：&lt;br/&gt;&amp;quot;A pelican riding a bicycle. Take it as far as it can possibly go.&amp;quot;&lt;br/&gt;&lt;br/&gt;加上 Blender 之类的工具配合&lt;br/&gt;&lt;br/&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2135100249622691840/img/-Zwm7FojHKHNn7dJ.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/dotey/status/2135106621420548388</guid>
-      <pubDate>Mon, 21 Dec 2026 20:14:21 +0000</pubDate>
     </item>
   </channel>
 </rss>
