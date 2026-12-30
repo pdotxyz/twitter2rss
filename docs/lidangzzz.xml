@@ -6,7 +6,17 @@
     <description>Posts from x.com/lidangzzz</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 15:09:32 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 19:44:52 +0000</lastBuildDate>
+    <item>
+      <title>抖音网友越来越大胆了</title>
+      <link>https://x.com/lidangzzz/status/2138360692432622019</link>
+      <description>&lt;p&gt;抖音网友越来越大胆了&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHaz7t36WQAAxPN2.jpg%3Fname%3Dorig&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;抖音网友越来越大胆了&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHaz7t36WQAAxPN2.jpg%3Fname%3Dorig&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2138360692432622019</guid>
+      <pubDate>Wed, 30 Dec 2026 19:44:52 +0000</pubDate>
+    </item>
     <item>
       <title>党哥这次真的退出推特了，退出之前宣布一个非常重要的事情。 高考结束这几天，如果你</title>
       <link>https://x.com/lidangzzz/status/2138291402031169950</link>
@@ -928,14 +938,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/nongfuhanqing/status/2136104192569946156"&gt;@nongfuhanqing&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@lidangzzz 感觉李胜素方方面面都差一点，有如此成就是否和搭档的助力有关呢&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/lidangzzz/status/2136110879833767943</guid>
       <pubDate>Thu, 24 Dec 2026 14:44:55 +0000</pubDate>
-    </item>
-    <item>
-      <title>又到了一群狗鸡巴不懂的外行傻逼们拿formal verification这些工具做OS kernel、编译器</title>
-      <link>https://x.com/lidangzzz/status/2136103875996438680</link>
-      <description>&lt;p&gt;又到了一群狗鸡巴不懂的外行傻逼们拿formal verification这些工具做OS kernel、编译器、数据库、agent本体、小网站、小框架、中国法律、加拿大税法一堆乱七八糟的东西去强行验证的时刻了&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;又到了一群狗鸡巴不懂的外行傻逼们拿formal verification这些工具做OS kernel、编译器、数据库、agent本体、小网站、小框架、中国法律、加拿大税法一堆乱七八糟的东西去强行验证的时刻了&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2136103875996438680</guid>
-      <pubDate>Thu, 24 Dec 2026 14:17:05 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -6,7 +6,15 @@
     <description>Posts from x.com/MarsBit2022</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 16:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 20:00:00 +0000</lastBuildDate>
+    <item>
+      <title>「马斯克」的 AI 致富逻辑：2027，普通人的机会窗口 文章以马斯克的成长经历和第一性</title>
+      <link>https://x.com/MarsBit2022/status/2138364500642537619</link>
+      <description>&lt;p&gt;「马斯克」的 AI 致富逻辑：2027，普通人的机会窗口&lt;br/&gt;&lt;br/&gt;文章以马斯克的成长经历和第一性原理为引，阐述AI时代普通人于2027年前后的财富机会窗口：强调通过掌握AI工具提升解决问题的效率与稀缺判断力，提出五类致富路径（技能溢价、结果交付、无代码应用、受众建设、资产持有），并指出先行使用AI创造真实价值是拉开差距的关键。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261229091518269231.html?lang=zh-CN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;「马斯克」的 AI 致富逻辑：2027，普通人的机会窗口&lt;br/&gt;&lt;br/&gt;文章以马斯克的成长经历和第一性原理为引，阐述AI时代普通人于2027年前后的财富机会窗口：强调通过掌握AI工具提升解决问题的效率与稀缺判断力，提出五类致富路径（技能溢价、结果交付、无代码应用、受众建设、资产持有），并指出先行使用AI创造真实价值是拉开差距的关键。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261229091518269231.html?lang=zh-CN&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2138364500642537619</guid>
+      <pubDate>Wed, 30 Dec 2026 20:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>AI巨头毁灭文明，有人却在拯救互联网记忆 文章聚焦数字时代下互联网记忆的加速消亡现</title>
       <link>https://x.com/MarsBit2022/status/2138304102748852509</link>
@@ -798,14 +806,6 @@
       <content:encoded>&lt;p&gt;交易时刻：比特币4.3万支撑待考，区间震荡成主流预期，ETH/BTC汇率突破长期压制&lt;br/&gt;&lt;br/&gt;比特币在4.3万美元支撑位面临考验，短期呈区间震荡格局，技术面压力位在4.64万和4.73万美元；以太坊现货ETF逆势净流入，ETH/BTC汇率突破16个月下行趋势线，显示山寨币风险偏好回升；宏观上强势美元压制加密市场，日本加息落地推升日经指数破六万点，A股超3700只个股下跌，资金转向避险板块。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261218181619268679.html?lang=zh-CN&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/MarsBit2022/status/2134378234963976408</guid>
       <pubDate>Sat, 19 Dec 2026 20:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>刚刚，Anthropic开源编程语言Rattle！Rust危？ Anthropic 开源新型编程语言 Rattle，</title>
-      <link>https://x.com/MarsBit2022/status/2134317835329683917</link>
-      <description>&lt;p&gt;刚刚，Anthropic开源编程语言Rattle！Rust危？&lt;br/&gt;&lt;br/&gt;Anthropic 开源新型编程语言 Rattle，旨在实现端到端形式化验证——从高级代码、编译器、运行时直至 x86 机器码层面全部可数学证明正确。它融合依赖类型系统、自研证明助手 AnTT 和完整 x86/Linux 形式化模型，目标是让 AI 编写的底层系统代码兼具内存安全、高性能与强正确性，挑战传统验证与性能不可兼得的工程困境。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261219093011093740.html?lang=zh-CN&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;刚刚，Anthropic开源编程语言Rattle！Rust危？&lt;br/&gt;&lt;br/&gt;Anthropic 开源新型编程语言 Rattle，旨在实现端到端形式化验证——从高级代码、编译器、运行时直至 x86 机器码层面全部可数学证明正确。它融合依赖类型系统、自研证明助手 AnTT 和完整 x86/Linux 形式化模型，目标是让 AI 编写的底层系统代码兼具内存安全、高性能与强正确性，挑战传统验证与性能不可兼得的工程困境。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261219093011093740.html?lang=zh-CN&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2134317835329683917</guid>
-      <pubDate>Sat, 19 Dec 2026 16:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

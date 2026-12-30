@@ -6,7 +6,17 @@
     <description>Posts from x.com/dotey</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 18:37:17 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 19:43:53 +0000</lastBuildDate>
+    <item>
+      <title>推荐阅读：如果要制作交互式/可视化的博客文章，应该注意哪些技术问题。 或者也可以发</title>
+      <link>https://x.com/dotey/status/2138360444062462336</link>
+      <description>&lt;p&gt;推荐阅读：如果要制作交互式/可视化的博客文章，应该注意哪些技术问题。&lt;br/&gt;&lt;br/&gt;或者也可以发给你的 Agent 阅读，让它制作时注意这些技术问题。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/samwho/status/2138314134546440269"&gt;@samwho&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我看到很多人试图创建交互式/视觉博客文章，这在人工智能时代变得更加容易。但还是会犯很多新手错误。这个帖子是一堆好东西，你可以向你的经纪人询问，以帮助你做出更好的帖子。&lt;/p&gt;&lt;p&gt;I see lots of people trying to create interactive/visual blog posts, which has become easier in the era of AI. But there&amp;#x27;s a tonne of rookie mistakes being made. This thread is a bunch of goodies for you to ask your agent about to help you make better posts.&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;推荐阅读：如果要制作交互式/可视化的博客文章，应该注意哪些技术问题。&lt;br/&gt;&lt;br/&gt;或者也可以发给你的 Agent 阅读，让它制作时注意这些技术问题。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/samwho/status/2138314134546440269"&gt;@samwho&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我看到很多人试图创建交互式/视觉博客文章，这在人工智能时代变得更加容易。但还是会犯很多新手错误。这个帖子是一堆好东西，你可以向你的经纪人询问，以帮助你做出更好的帖子。&lt;/p&gt;&lt;p&gt;I see lots of people trying to create interactive/visual blog posts, which has become easier in the era of AI. But there&amp;#x27;s a tonne of rookie mistakes being made. This thread is a bunch of goodies for you to ask your agent about to help you make better posts.&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/dotey/status/2138360444062462336</guid>
+      <pubDate>Wed, 30 Dec 2026 19:43:53 +0000</pubDate>
+    </item>
     <item>
       <title>我第一时间试了 yetone 的工作流，也运行 loop 了一段时间，但后来还是放弃了，还是人</title>
       <link>https://x.com/dotey/status/2138343685464948914</link>
@@ -1008,16 +1018,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/brandongalang/status/2135105706399613052"&gt;@brandongalang&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sonnet 5.6 和 Opus 5.6 现已向公众开放。它们都有意义地推动了帕累托边界，以同样的价格提供了更多的性能。真正的主力模型。&lt;br/&gt;&lt;br/&gt;这两个模型都有意义地提高了 Claude 的视觉和 3D 理解能力。这是完全用代码创建的并且完全可以玩！&lt;br/&gt;&lt;br/&gt;在这里尝试一下：&lt;br/&gt;https://claude.ai/artifact/Ad1AgixsAzWAp4y6p6zkCA&lt;/p&gt;&lt;p&gt;Sonnet 5.6 and Opus 5.6 are available to the public today. They both meaningfully push on the pareto frontier, offering even more performance for the price. True workhorse models.&lt;br/&gt;&lt;br/&gt;Both models meaningfully advance Claude&amp;#x27;s visual and 3D understanding. This was created fully in code and is fully playable!&lt;br/&gt;&lt;br/&gt;Give it a try here:&lt;br/&gt;https://claude.ai/artifact/Ad1AgixsAzWAp4y6p6zkCA&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2135105623331405824/img/jF__wVM5jgV9DpBG.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/dotey/status/2135135765042725138</guid>
       <pubDate>Mon, 21 Dec 2026 22:10:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>Opus 5.6 用代码做的创意视频案例</title>
-      <link>https://x.com/dotey/status/2135130282621595914</link>
-      <description>&lt;p&gt;Opus 5.6 用代码做的创意视频案例&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/DaLucasGonzalez/status/2135110849840972190"&gt;@DaLucasGonzalez&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Opus 5.6 的代码到视频功能非常令人难以置信。玩起来很好玩，创意也太好了&lt;br/&gt;&lt;br/&gt;以下是通过告诉它不断改进可以获得的保真度的简短示例。这些来自高级查询和 8-12 小时的代码 + 3D 软件&lt;/p&gt;&lt;p&gt;The code to video capabilities of Opus 5.6 are pretty unbelievable. It&amp;#x27;s very fun to play with and the creativity is also so so good&lt;br/&gt;&lt;br/&gt;Here are short samples of the fidelity you can get by telling it to keep improving. These are from high level queries and 8-12h of code + 3d software&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2135109916662616064/img/Arx5z1_bwQWqq6c5.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;Opus 5.6 用代码做的创意视频案例&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/DaLucasGonzalez/status/2135110849840972190"&gt;@DaLucasGonzalez&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Opus 5.6 的代码到视频功能非常令人难以置信。玩起来很好玩，创意也太好了&lt;br/&gt;&lt;br/&gt;以下是通过告诉它不断改进可以获得的保真度的简短示例。这些来自高级查询和 8-12 小时的代码 + 3D 软件&lt;/p&gt;&lt;p&gt;The code to video capabilities of Opus 5.6 are pretty unbelievable. It&amp;#x27;s very fun to play with and the creativity is also so so good&lt;br/&gt;&lt;br/&gt;Here are short samples of the fidelity you can get by telling it to keep improving. These are from high level queries and 8-12h of code + 3d software&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2135109916662616064/img/Arx5z1_bwQWqq6c5.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/dotey/status/2135130282621595914</guid>
-      <pubDate>Mon, 21 Dec 2026 21:48:22 +0000</pubDate>
     </item>
   </channel>
 </rss>
