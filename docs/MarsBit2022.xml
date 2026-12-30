@@ -6,7 +6,15 @@
     <description>Posts from x.com/MarsBit2022</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:29:04 +0000</lastBuildDate>
+    <item>
+      <title>⚡观点：Bittensor在主网用证明替代签名是其自身决定，约3700万美元被盗源于RISC Zero</title>
+      <link>https://x.com/MarsBit2022/status/2138266119542911023</link>
+      <description>&lt;p&gt;⚡观点：Bittensor在主网用证明替代签名是其自身决定，约3700万美元被盗源于RISC Zero漏洞&lt;br/&gt;&lt;br/&gt;12 月 30 日，前 NEAR 核心开发者 Vadim 表示，Bittensor 已确认约 3700 万美元被盗事件的原因，是 RISC Zero 12 月 15 日安全公告中提到的漏洞。相关声明称该漏洞并非出自 Bittensor 核心代码，就这个库本身而言确实如此，但接受证明而不是签名，并在主网上启用这一功能，是 Bittensor 自己的决定，其自身文档也称该功能为原型。 Vadim 根据代码库和区块梳理了几点细节。RISC Zero 的修复版本在被盗前已公开 15 天，期间 Bittensor 发布了 7 个版本。攻击者把自己的密钥放到了 6 个钱包上，而不是 5 个，第六个钱包在链停止前未被转空。第一个钱包于北京时间 11:07 被接管，并在下一个区块发出一笔 0.999 TAO 的测试转账，真正的转出发生在 53 分钟之后。他还称，这次修复的发布方式与当初上线该功能时一样，只有一个拉取请求，开放了 11 分钟，GitHub 上唯一的审查者又是一个 AI 机器人。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;⚡观点：Bittensor在主网用证明替代签名是其自身决定，约3700万美元被盗源于RISC Zero漏洞&lt;br/&gt;&lt;br/&gt;12 月 30 日，前 NEAR 核心开发者 Vadim 表示，Bittensor 已确认约 3700 万美元被盗事件的原因，是 RISC Zero 12 月 15 日安全公告中提到的漏洞。相关声明称该漏洞并非出自 Bittensor 核心代码，就这个库本身而言确实如此，但接受证明而不是签名，并在主网上启用这一功能，是 Bittensor 自己的决定，其自身文档也称该功能为原型。 Vadim 根据代码库和区块梳理了几点细节。RISC Zero 的修复版本在被盗前已公开 15 天，期间 Bittensor 发布了 7 个版本。攻击者把自己的密钥放到了 6 个钱包上，而不是 5 个，第六个钱包在链停止前未被转空。第一个钱包于北京时间 11:07 被接管，并在下一个区块发出一笔 0.999 TAO 的测试转账，真正的转出发生在 53 分钟之后。他还称，这次修复的发布方式与当初上线该功能时一样，只有一个拉取请求，开放了 11 分钟，GitHub 上唯一的审查者又是一个 AI 机器人。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2138266119542911023</guid>
+      <pubDate>Wed, 30 Dec 2026 13:29:04 +0000</pubDate>
+    </item>
     <item>
       <title>开盘大涨100%，上海功率芯片公司港股敲钟，前中芯国际老兵创办 上海功率芯片公司瑶芯</title>
       <link>https://x.com/MarsBit2022/status/2138243704620249403</link>
@@ -798,14 +806,6 @@
       <content:encoded>&lt;p&gt;⚡Pantera 合伙人：AI 冲击密码学已接近恐慌顶点，将迎来更强的下一轮采用&lt;br/&gt;&lt;br/&gt;12 月 17 日，加密投资基金 Pantera Capital 发布 12 月区块链投资者信《AI 加速，区块链适应》，由普通合伙人 Cosmo Jiang 撰写。信中称，2026 年数字资产走势受行业外部发展影响不亚于行业内部进展，全年大部分时间宏观环境与资金流的驱动大于基本面。市场结构立法在年初受阻后，伊朗冲突以及 AI 对资本的竞争压制了上半年价格。8 月和 9 月市场出现反弹，催化因素包括美国证券交易委员会推进行业监管明确，以及宏观流动性条件改善。信中称，市场近期正在消化 AI 加速数学进展对密码学安全的影响。相关担忧自 10 月初升温，OpenAI 发布一批数学论文，其中包括其内部 AI 模型推翻指数时间假设的说法。12 月 2 日，美国国家安全局发布公告，呼吁加快向后量子密码学过渡，Cloudflare 随后将建议升级时间定为 2027 年。公开披露尚未证实存在针对比特币、以太坊、Solana 等区块链数字签名的实际攻击，但相关风险需要加快应对。Pantera 认为价格可能先进一步走弱再好转，当前已接近恐慌顶点。Pantera 将相关进展拆为三类威胁：更快发现代码漏洞、可能找到削弱现有密码学的数学捷径，以及加快可破解密码学的量子计算机进展。信中回顾的 2026 年事件包括 Visa 稳定币结算年化规模达到 70 亿美元、万事达卡以 18 亿美元完成对 BVNK 的收购、Circle 推出 Arc 主网、CLARITY 法案在参议院以 49 比 50 未能推进，以及以太坊将抗量子目标定在 2029 年 12 月。Pantera 认为行业可通过协议升级应对这一阶段，AI 智能体未来也需要区块链提供的数字原生金融基础设施。&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/MarsBit2022/status/2134317687144935707</guid>
       <pubDate>Sat, 19 Dec 2026 15:59:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>⚡CryptoQuant 创始人：比特币或需等待宏观市场触底，建议 2 月前逐步建立长期仓位 Cr</title>
-      <link>https://x.com/MarsBit2022/status/2134313870055612516</link>
-      <description>&lt;p&gt;⚡CryptoQuant 创始人：比特币或需等待宏观市场触底，建议 2 月前逐步建立长期仓位&lt;br/&gt;&lt;br/&gt;CryptoQuant 创始人 Ki Young Ju 发文称，比特币可能需要等待宏观市场触底。过去六个月，标普 500 指数有 55% 的交易日收跌；自 1950 年以来，历史上共有 15 次出现类似情况，且此后股市均进一步下跌，触底时间中位数约为 10 周。Ki Young Ju 建议不必急于入场，可在明年 2 月前逐步建立长期仓位。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;⚡CryptoQuant 创始人：比特币或需等待宏观市场触底，建议 2 月前逐步建立长期仓位&lt;br/&gt;&lt;br/&gt;CryptoQuant 创始人 Ki Young Ju 发文称，比特币可能需要等待宏观市场触底。过去六个月，标普 500 指数有 55% 的交易日收跌；自 1950 年以来，历史上共有 15 次出现类似情况，且此后股市均进一步下跌，触底时间中位数约为 10 周。Ki Young Ju 建议不必急于入场，可在明年 2 月前逐步建立长期仓位。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2134313870055612516</guid>
-      <pubDate>Sat, 19 Dec 2026 15:44:14 +0000</pubDate>
     </item>
   </channel>
 </rss>
