@@ -6,7 +6,17 @@
     <description>Posts from x.com/xicilion</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 29 Dec 2026 04:57:39 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:45:16 +0000</lastBuildDate>
+    <item>
+      <title>ai 负责规划，并对机器人编程，并处理异常。要是人体做什么动作都要想一遍，大脑早就</title>
+      <link>https://x.com/xicilion/status/2138073903738290670</link>
+      <description>&lt;p&gt;ai 负责规划，并对机器人编程，并处理异常。要是人体做什么动作都要想一遍，大脑早就烧冒烟了。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/MaxForAI/status/2138030020224487852"&gt;@MaxForAI&lt;/a&gt;&lt;/p&gt;&lt;p&gt;卧槽，OpenAI 翁家翌提出的 Heuristic Learning（启发式学习），居然真的有人在实体机器人上跑通了🤯&lt;br/&gt;&lt;br/&gt;前两天，OpenAI 的翁家翌提出了一个很有意思的观点，既然 AI 已经能写出一段很好的运动控制代码了，那我们为什么还要专门训练一个神经网络去拟合这段代码？&lt;br/&gt;为了验证这个想法，他仅用 365 字节的 Python 代码，就让宇树的灵巧手在仿真环境里学会了转笔，成功率达到 89.2%。&lt;br/&gt;但当时还有一个很大的疑问，这套方法出了仿真环境，在真实的物理世界里还能奏效吗？&lt;br/&gt;结果今天就有人给出了答案。&lt;br/&gt;&lt;br/&gt;一位网友直接拿了一台廉价机械臂来验证这套方法。&lt;br/&gt;按照他的描述，在单侧间隙仅有 1mm 的情况下，机械臂连续完成了 30 次无人值守的往返操作，全部成功。&lt;br/&gt;没有力传感器，没有强化学习，甚至整个运动控制回路里都没有神经网络。&lt;br/&gt;只有 Claude 写的 Python 代码，在 MuJoCo 里测试，再到真机上调试。&lt;br/&gt;&lt;br/&gt;翁家翌本人也转发确认了这个结果。&lt;br/&gt;&lt;br/&gt;我觉得翁家翌这个思路最有意思的地方在于，大模型可能只需要把一个动作想明白一次，剩下的几万次，机器人自己跑代码就行了。&lt;br/&gt;&lt;br/&gt;他之前在博客里举过一个很有意思的例子。&lt;br/&gt;&lt;br/&gt;假设一个机器人远远地看到了一段高低不一的楼梯，此时它还不知道该怎么爬。但在走向楼梯的十秒钟里，它完全可以现场写一段运动控制代码，顺便在模拟器里跑上几遍。&lt;br/&gt;&lt;br/&gt;刚看到楼梯的时候还不会爬，走到跟前就已经会了。下次再遇到类似的楼梯，直接调用之前写好的代码就行了。&lt;br/&gt;&lt;br/&gt;翁家翌把这个过程形容为，条件反射可能就是智能的缓存（Cache）。&lt;br/&gt;&lt;br/&gt;如果这条路真的能走通，那未来机器人每学会一项新技能，可能就只是给自己的代码库里多加了一个 Python 文件。&lt;/p&gt;&lt;p&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHavO0kxbwAAdFPT.jpg%3Fname%3Dorig&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;ai 负责规划，并对机器人编程，并处理异常。要是人体做什么动作都要想一遍，大脑早就烧冒烟了。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/MaxForAI/status/2138030020224487852"&gt;@MaxForAI&lt;/a&gt;&lt;/p&gt;&lt;p&gt;卧槽，OpenAI 翁家翌提出的 Heuristic Learning（启发式学习），居然真的有人在实体机器人上跑通了🤯&lt;br/&gt;&lt;br/&gt;前两天，OpenAI 的翁家翌提出了一个很有意思的观点，既然 AI 已经能写出一段很好的运动控制代码了，那我们为什么还要专门训练一个神经网络去拟合这段代码？&lt;br/&gt;为了验证这个想法，他仅用 365 字节的 Python 代码，就让宇树的灵巧手在仿真环境里学会了转笔，成功率达到 89.2%。&lt;br/&gt;但当时还有一个很大的疑问，这套方法出了仿真环境，在真实的物理世界里还能奏效吗？&lt;br/&gt;结果今天就有人给出了答案。&lt;br/&gt;&lt;br/&gt;一位网友直接拿了一台廉价机械臂来验证这套方法。&lt;br/&gt;按照他的描述，在单侧间隙仅有 1mm 的情况下，机械臂连续完成了 30 次无人值守的往返操作，全部成功。&lt;br/&gt;没有力传感器，没有强化学习，甚至整个运动控制回路里都没有神经网络。&lt;br/&gt;只有 Claude 写的 Python 代码，在 MuJoCo 里测试，再到真机上调试。&lt;br/&gt;&lt;br/&gt;翁家翌本人也转发确认了这个结果。&lt;br/&gt;&lt;br/&gt;我觉得翁家翌这个思路最有意思的地方在于，大模型可能只需要把一个动作想明白一次，剩下的几万次，机器人自己跑代码就行了。&lt;br/&gt;&lt;br/&gt;他之前在博客里举过一个很有意思的例子。&lt;br/&gt;&lt;br/&gt;假设一个机器人远远地看到了一段高低不一的楼梯，此时它还不知道该怎么爬。但在走向楼梯的十秒钟里，它完全可以现场写一段运动控制代码，顺便在模拟器里跑上几遍。&lt;br/&gt;&lt;br/&gt;刚看到楼梯的时候还不会爬，走到跟前就已经会了。下次再遇到类似的楼梯，直接调用之前写好的代码就行了。&lt;br/&gt;&lt;br/&gt;翁家翌把这个过程形容为，条件反射可能就是智能的缓存（Cache）。&lt;br/&gt;&lt;br/&gt;如果这条路真的能走通，那未来机器人每学会一项新技能，可能就只是给自己的代码库里多加了一个 Python 文件。&lt;/p&gt;&lt;p&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHavO0kxbwAAdFPT.jpg%3Fname%3Dorig&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/xicilion/status/2138073903738290670</guid>
+      <pubDate>Wed, 30 Dec 2026 00:45:16 +0000</pubDate>
+    </item>
     <item>
       <title>😂</title>
       <link>https://x.com/xicilion/status/2137775030687895970</link>
