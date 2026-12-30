@@ -6,7 +6,17 @@
     <description>Posts from x.com/dotey</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 29 Dec 2026 23:30:18 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 03:14:11 +0000</lastBuildDate>
+    <item>
+      <title>AI 解放了生产力，什么想法都能变成现实——监狱捡肥皂的游戏 😂</title>
+      <link>https://x.com/dotey/status/2138111378372321478</link>
+      <description>&lt;p&gt;AI 解放了生产力，什么想法都能变成现实——监狱捡肥皂的游戏 😂&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/weretuna/status/2137936656929784000"&gt;@weretuna&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我制作了一款游戏，你是一名囚犯，努力不让肥皂掉下来&lt;br/&gt;&lt;br/&gt;责怪阿斯特拉和作品 5.6&lt;br/&gt;&lt;br/&gt;https://spawn.co/@kohei/dont-drop-the-soap&lt;/p&gt;&lt;p&gt;I built a game where you are a prisoner trying not to drop the soap&lt;br/&gt;&lt;br/&gt;blame astra and opus 5.6&lt;br/&gt;&lt;br/&gt;https://spawn.co/@kohei/dont-drop-the-soap&lt;/p&gt;&lt;p&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Famplify_video_thumb%2F2137936354394673152%2Fimg%2FRjWTl0NZwJvoL8su.jpg&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;AI 解放了生产力，什么想法都能变成现实——监狱捡肥皂的游戏 😂&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/weretuna/status/2137936656929784000"&gt;@weretuna&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我制作了一款游戏，你是一名囚犯，努力不让肥皂掉下来&lt;br/&gt;&lt;br/&gt;责怪阿斯特拉和作品 5.6&lt;br/&gt;&lt;br/&gt;https://spawn.co/@kohei/dont-drop-the-soap&lt;/p&gt;&lt;p&gt;I built a game where you are a prisoner trying not to drop the soap&lt;br/&gt;&lt;br/&gt;blame astra and opus 5.6&lt;br/&gt;&lt;br/&gt;https://spawn.co/@kohei/dont-drop-the-soap&lt;/p&gt;&lt;p&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Famplify_video_thumb%2F2137936354394673152%2Fimg%2FRjWTl0NZwJvoL8su.jpg&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/dotey/status/2138111378372321478</guid>
+      <pubDate>Wed, 30 Dec 2026 03:14:11 +0000</pubDate>
+    </item>
     <item>
       <title>没有任何神经网络、没有任何人类演示、也完全没有任何外部奖励的方式，仅凭365字节的P</title>
       <link>https://x.com/dotey/status/2138055035900625231</link>
@@ -1008,16 +1018,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2135100249622691840/img/-Zwm7FojHKHNn7dJ.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/dotey/status/2135106621420548388</guid>
       <pubDate>Mon, 21 Dec 2026 20:14:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>Anthropic 发布了 Claude Opus 5.6 和 Claude Sonnet 5.6，API 定价和上一代一致（Opu</title>
-      <link>https://x.com/dotey/status/2135102325597598023</link>
-      <description>&lt;p&gt;Anthropic 发布了 Claude Opus 5.6 和 Claude Sonnet 5.6，API 定价和上一代一致（Opus 每百万输入/输出为 4 美元和 20 美元，Sonnet 为 2 美元和 10 美元）。其中 Sonnet 5.6 成了网页免费版的新默认模型。&lt;br/&gt;&lt;br/&gt;安全策略上也有新变化，首次对基础数学和大模型预训练启用了自动降级。因为 Anthropic 和 OpenAI 近期测试新模型时发现了部分互联网加密算法的漏洞，现在问到大部分密码学、数论、量子算法，或者用 Opus 5.6 问大模型预训练研发，系统会自动切回 5.5 回答。&lt;br/&gt;&lt;br/&gt;编程能力提升很明显。在 Agent 编程测试 FrontierCode 2.0 中，Sonnet 5.6 拿到 52.1%，超过了上一代 Opus 5.5 的最高分（47.3%），也高于 GPT-6.3 Astra（44.1%）和 Gemini 4 Neon（46.2%）。&lt;br/&gt;&lt;br/&gt;Opus 5.6 的最高分达到 57.6%。就算把它的思考力度调到低档（Low），单次任务花 1.28 美元也能跑出 56.2%，得分比上一代更高，单次成本反而更低。&lt;br/&gt;&lt;br/&gt;视觉和空间感知是这次升级的另一个重点。纯靠鼠标操作电脑、不看参考图拼 144 块拼图，Opus 5.5 五次都没完成，Opus 5.6 五次都在 13 到 17 分钟内拼完。官方还同步上线了 Claude 3D Builds，支持直接用文字描述生成可 3D 打印的模型。&lt;br/&gt;&lt;br/&gt;日常核对文档和界面细节时，Sonnet 5.6 的准确度提升不少。对比设计稿和实际界面，它能找出小到 2 像素的偏差并改对代码，审查 540 页文档时找出了 94% 的预设错误（5.5 为 65%）。&lt;br/&gt;&lt;br/&gt;最后有两个实用信息：两款 5.6 模型的思考模式（Thinking）现在强制开启，API 请求里手动关闭会报错，想降延迟或省成本可以把思考力度设为 Low。此外 12 月 21 日到 1 月 3 日期间，现有的 Pro、Max、Ultra、Team 等付费账号使用额度最高翻倍。&lt;br/&gt;&lt;br/&gt;官方博客：https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6&lt;br/&gt;发布推文：https://x.com/claudeai/status/2135097185549070631&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/claudeai/status/2135097185549070631"&gt;@claudeai&lt;/a&gt;&lt;/p&gt;&lt;p&gt;隆重推出 Claude Opus 5.6 和 Claude Sonnet 5.6，这两个更加智能的编码、分析和设计模型，在高风险领域提供强有力的保障。&lt;/p&gt;&lt;p&gt;Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas.&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaFlp0zW8AAdUTS.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;Anthropic 发布了 Claude Opus 5.6 和 Claude Sonnet 5.6，API 定价和上一代一致（Opus 每百万输入/输出为 4 美元和 20 美元，Sonnet 为 2 美元和 10 美元）。其中 Sonnet 5.6 成了网页免费版的新默认模型。&lt;br/&gt;&lt;br/&gt;安全策略上也有新变化，首次对基础数学和大模型预训练启用了自动降级。因为 Anthropic 和 OpenAI 近期测试新模型时发现了部分互联网加密算法的漏洞，现在问到大部分密码学、数论、量子算法，或者用 Opus 5.6 问大模型预训练研发，系统会自动切回 5.5 回答。&lt;br/&gt;&lt;br/&gt;编程能力提升很明显。在 Agent 编程测试 FrontierCode 2.0 中，Sonnet 5.6 拿到 52.1%，超过了上一代 Opus 5.5 的最高分（47.3%），也高于 GPT-6.3 Astra（44.1%）和 Gemini 4 Neon（46.2%）。&lt;br/&gt;&lt;br/&gt;Opus 5.6 的最高分达到 57.6%。就算把它的思考力度调到低档（Low），单次任务花 1.28 美元也能跑出 56.2%，得分比上一代更高，单次成本反而更低。&lt;br/&gt;&lt;br/&gt;视觉和空间感知是这次升级的另一个重点。纯靠鼠标操作电脑、不看参考图拼 144 块拼图，Opus 5.5 五次都没完成，Opus 5.6 五次都在 13 到 17 分钟内拼完。官方还同步上线了 Claude 3D Builds，支持直接用文字描述生成可 3D 打印的模型。&lt;br/&gt;&lt;br/&gt;日常核对文档和界面细节时，Sonnet 5.6 的准确度提升不少。对比设计稿和实际界面，它能找出小到 2 像素的偏差并改对代码，审查 540 页文档时找出了 94% 的预设错误（5.5 为 65%）。&lt;br/&gt;&lt;br/&gt;最后有两个实用信息：两款 5.6 模型的思考模式（Thinking）现在强制开启，API 请求里手动关闭会报错，想降延迟或省成本可以把思考力度设为 Low。此外 12 月 21 日到 1 月 3 日期间，现有的 Pro、Max、Ultra、Team 等付费账号使用额度最高翻倍。&lt;br/&gt;&lt;br/&gt;官方博客：https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6&lt;br/&gt;发布推文：https://x.com/claudeai/status/2135097185549070631&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/claudeai/status/2135097185549070631"&gt;@claudeai&lt;/a&gt;&lt;/p&gt;&lt;p&gt;隆重推出 Claude Opus 5.6 和 Claude Sonnet 5.6，这两个更加智能的编码、分析和设计模型，在高风险领域提供强有力的保障。&lt;/p&gt;&lt;p&gt;Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas.&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaFlp0zW8AAdUTS.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/dotey/status/2135102325597598023</guid>
-      <pubDate>Mon, 21 Dec 2026 19:57:17 +0000</pubDate>
     </item>
   </channel>
 </rss>

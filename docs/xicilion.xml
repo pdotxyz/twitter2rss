@@ -6,7 +6,17 @@
     <description>Posts from x.com/xicilion</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 02:55:31 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 03:35:06 +0000</lastBuildDate>
+    <item>
+      <title>RT @neuphonicspeech: 🔥 🚀</title>
+      <link>https://x.com/neuphonicspeech/status/2138116642383282657</link>
+      <description>&lt;p&gt;🔥 🚀&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/xicilion/status/2138088682028462551"&gt;@xicilion&lt;/a&gt;&lt;/p&gt;&lt;p&gt;NeuTTS 太棒了，纯 cpu 下生成速度都很快，还支持学习音色。不过我看了一下没有好的 npm 包，于是就发了一个。欢迎 pr，不限 ai。&lt;br/&gt;&lt;br/&gt;https://github.com/querycatai/neuttsjs&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;🔥 🚀&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/xicilion/status/2138088682028462551"&gt;@xicilion&lt;/a&gt;&lt;/p&gt;&lt;p&gt;NeuTTS 太棒了，纯 cpu 下生成速度都很快，还支持学习音色。不过我看了一下没有好的 npm 包，于是就发了一个。欢迎 pr，不限 ai。&lt;br/&gt;&lt;br/&gt;https://github.com/querycatai/neuttsjs&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/neuphonicspeech/status/2138116642383282657</guid>
+      <pubDate>Wed, 30 Dec 2026 03:35:06 +0000</pubDate>
+    </item>
     <item>
       <title>实测了一下，还是打算继续用 SenseVoiceSmall。</title>
       <link>https://x.com/xicilion/status/2138106681376874618</link>

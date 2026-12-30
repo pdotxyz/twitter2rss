@@ -6,7 +6,15 @@
     <description>Posts from x.com/lidangzzz</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 29 Dec 2026 21:50:32 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 03:49:17 +0000</lastBuildDate>
+    <item>
+      <title>等我当上了联合国秘书长，先把海带这种东西在全球范围内给禁了，操他妈的</title>
+      <link>https://x.com/lidangzzz/status/2138120213031723204</link>
+      <description>&lt;p&gt;等我当上了联合国秘书长，先把海带这种东西在全球范围内给禁了，操他妈的&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;等我当上了联合国秘书长，先把海带这种东西在全球范围内给禁了，操他妈的&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2138120213031723204</guid>
+      <pubDate>Wed, 30 Dec 2026 03:49:17 +0000</pubDate>
+    </item>
     <item>
       <title>已经有不少做programming language的人，看了我推文的翻译版之后，跑来说我素质低，建</title>
       <link>https://x.com/lidangzzz/status/2138029927597277596</link>
@@ -934,16 +942,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/DavidSunok47/status/2135726349117804762"&gt;@DavidSunok47&lt;/a&gt;&lt;/p&gt;&lt;p&gt;“‘一次拍摄’一词是指一次连续拍摄。”&lt;br/&gt;所有训练数据都是通过模拟生成的。&lt;/p&gt;&lt;p&gt;&amp;quot;The term &amp;#x27;one shot&amp;#x27; means a single continuous take.&amp;quot;&lt;br/&gt;All training data is generated from simulation.&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/lidangzzz/status/2135921484807717044</guid>
       <pubDate>Thu, 24 Dec 2026 02:12:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>RT @fiapp_pro: 老中享福了，以后大家都是吃好肉开好车</title>
-      <link>https://x.com/fiapp_pro/status/2135920397321441586</link>
-      <description>&lt;p&gt;老中享福了，以后大家都是吃好肉开好车&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaRQRkFbMAACpWk.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;老中享福了，以后大家都是吃好肉开好车&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaRQRkFbMAACpWk.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fiapp_pro/status/2135920397321441586</guid>
-      <pubDate>Thu, 24 Dec 2026 02:08:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
