@@ -6,7 +6,17 @@
     <description>Posts from x.com/InvestingVisual</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 29 Dec 2026 22:49:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 14:09:00 +0000</lastBuildDate>
+    <item>
+      <title>Media post</title>
+      <link>https://x.com/InvestingVisual/status/2138276167644000690</link>
+      <description>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHax21WGWIAA9pWw.jpg%3Fname%3Dorig&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHax21WGWIAA9pWw.jpg%3Fname%3Dorig&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/InvestingVisual/status/2138276167644000690</guid>
+      <pubDate>Wed, 30 Dec 2026 14:09:00 +0000</pubDate>
+    </item>
     <item>
       <title>$BAI: A thematic ETF focused on AI. 如果你不想保留个人名字，但仍想接触这个主题，</title>
       <link>https://x.com/InvestingVisual/status/2138044641882550487</link>
@@ -1126,16 +1136,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HY7gC1dWcAAQ-w7.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/InvestingVisual/status/2131395832092021002</guid>
       <pubDate>Fri, 11 Dec 2026 14:29:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>互联网泡沫与人工智能热潮</title>
-      <link>https://x.com/InvestingVisual/status/2131386520233799915</link>
-      <description>&lt;p&gt;互联网泡沫与人工智能热潮&lt;/p&gt;&lt;p&gt;The dot-com bubble vs the AI boom&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2131323100197179392/img/vxSPmMcL2U6c-Irw.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;互联网泡沫与人工智能热潮&lt;/p&gt;&lt;p&gt;The dot-com bubble vs the AI boom&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2131323100197179392/img/vxSPmMcL2U6c-Irw.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/InvestingVisual/status/2131386520233799915</guid>
-      <pubDate>Fri, 11 Dec 2026 13:52:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
