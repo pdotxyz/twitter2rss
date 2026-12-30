@@ -6,7 +6,19 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 11:20:05 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 16:50:56 +0000</lastBuildDate>
+    <item>
+      <title>RT @lewangx: 开野远程的服务器端代码开源了，MIT 协议，这是一个100% 由 AI 制作的远程桌面程序，P</title>
+      <link>https://x.com/lewangx/status/2138316918948061482</link>
+      <description>&lt;p&gt;开野远程的服务器端代码开源了，MIT 协议，这是一个100% 由 AI 制作的远程桌面程序，P2P 直连的时候完全免费， 无论是 4k 还是 120 帧，中转服务用自己的服务器，自己的服务器自己说了算。&lt;br/&gt;&lt;br/&gt;只需要一个程序就能搭好自己的远程桌面服务器：信令、STUN/TURN、加密中转、管理后台和网页客户端都在里面。优先 P2P 直连，画面和操作端到端加密：&lt;br/&gt;https://github.com/OpenFieldRemote/OpenFieldRemoteServer&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHazT5ysb0AAJvZ-.jpg%3Fname%3Dorig&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/lewangx/status/2137945866334056751"&gt;@lewangx&lt;/a&gt;&lt;/p&gt;&lt;p&gt;一周的时间，做了一个新玩具。这是一个全平台的远程桌面。AI帮我取了一个名字，叫开野远程，解决了远程桌面卡脖子的问题，我用了一个 20 刀的订阅账号，完成了几乎所有的开发，哈哈哈哈，经我测试的只有 Mac、安卓、iOS，还有 Windows，其他的平台如 AI所说都还没有测过。P2P 直连全免费，端到端加密。访问地址：https://openfieldremote.com&lt;/p&gt;&lt;p&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHauBSJcbgAABrCu.jpg%3Fname%3Dorig&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHauBSJhawAAO2n4.jpg%3Fname%3Dorig&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHauBSJQbsAAMrq_.jpg%3Fname%3Dorig&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHauBSJOa0AAgLUi.jpg%3Fname%3Dorig&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;开野远程的服务器端代码开源了，MIT 协议，这是一个100% 由 AI 制作的远程桌面程序，P2P 直连的时候完全免费， 无论是 4k 还是 120 帧，中转服务用自己的服务器，自己的服务器自己说了算。&lt;br/&gt;&lt;br/&gt;只需要一个程序就能搭好自己的远程桌面服务器：信令、STUN/TURN、加密中转、管理后台和网页客户端都在里面。优先 P2P 直连，画面和操作端到端加密：&lt;br/&gt;https://github.com/OpenFieldRemote/OpenFieldRemoteServer&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHazT5ysb0AAJvZ-.jpg%3Fname%3Dorig&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/lewangx/status/2137945866334056751"&gt;@lewangx&lt;/a&gt;&lt;/p&gt;&lt;p&gt;一周的时间，做了一个新玩具。这是一个全平台的远程桌面。AI帮我取了一个名字，叫开野远程，解决了远程桌面卡脖子的问题，我用了一个 20 刀的订阅账号，完成了几乎所有的开发，哈哈哈哈，经我测试的只有 Mac、安卓、iOS，还有 Windows，其他的平台如 AI所说都还没有测过。P2P 直连全免费，端到端加密。访问地址：https://openfieldremote.com&lt;/p&gt;&lt;p&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHauBSJcbgAABrCu.jpg%3Fname%3Dorig&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHauBSJhawAAO2n4.jpg%3Fname%3Dorig&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHauBSJQbsAAMrq_.jpg%3Fname%3Dorig&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHauBSJOa0AAgLUi.jpg%3Fname%3Dorig&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lewangx/status/2138316918948061482</guid>
+      <pubDate>Wed, 30 Dec 2026 16:50:56 +0000</pubDate>
+    </item>
     <item>
       <title>有点意思，翻了一下这几家机构 2025 年底对 2026 年的预测，跟现在的 7,419 点一比，</title>
       <link>https://x.com/geekbb/status/2138233657840345504</link>
@@ -1060,16 +1072,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZTgImcaoAA47Iy.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2131575078009831770</guid>
       <pubDate>Sat, 12 Dec 2026 02:21:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>我 Gemini 4 Neon 80% 的额度都耗在了 OpenWrt 上，要等到周日才重置，不知道还顶不顶</title>
-      <link>https://x.com/geekbb/status/2131358165925253198</link>
-      <description>&lt;p&gt;我 Gemini 4 Neon 80% 的额度都耗在了 OpenWrt 上，要等到周日才重置，不知道还顶不顶得住 😂&lt;br/&gt;&lt;br/&gt;宁可相信世上有鬼，也不要相信 AI 那张嘴。早上还说 PassWall + MosDNS + Sing-Box 是公认的黄金组合，这会又跟我说黄金组合是早一两年的经验啦，现在新版 PassWall + Sing-Box 之后原生整合了巴拉巴拉一堆，更快、更准、更省心。&lt;br/&gt;&lt;br/&gt;好吧，切换到简洁分流试试。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZQZ1lFbEAEBfWM.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;我 Gemini 4 Neon 80% 的额度都耗在了 OpenWrt 上，要等到周日才重置，不知道还顶不顶得住 😂&lt;br/&gt;&lt;br/&gt;宁可相信世上有鬼，也不要相信 AI 那张嘴。早上还说 PassWall + MosDNS + Sing-Box 是公认的黄金组合，这会又跟我说黄金组合是早一两年的经验啦，现在新版 PassWall + Sing-Box 之后原生整合了巴拉巴拉一堆，更快、更准、更省心。&lt;br/&gt;&lt;br/&gt;好吧，切换到简洁分流试试。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZQZ1lFbEAEBfWM.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2131358165925253198</guid>
-      <pubDate>Fri, 11 Dec 2026 11:59:20 +0000</pubDate>
     </item>
   </channel>
 </rss>

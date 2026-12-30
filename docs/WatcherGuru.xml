@@ -6,7 +6,15 @@
     <description>Posts from x.com/WatcherGuru</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 19:36:02 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:00:39 +0000</lastBuildDate>
+    <item>
+      <title>刚刚：🇺🇸 美国国家安全局警告人工智能将广泛使用的加密技术置于危险之中，并敦促公司</title>
+      <link>https://x.com/WatcherGuru/status/2138409964192608633</link>
+      <description>&lt;p&gt;刚刚：🇺🇸 美国国家安全局警告人工智能将广泛使用的加密技术置于危险之中，并敦促公司立即加速安全升级。&lt;/p&gt;&lt;p&gt;JUST IN: 🇺🇸 NSA warns AI puts widely used encryption at risk and urges companies to immediately accelerate security upgrades.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;刚刚：🇺🇸 美国国家安全局警告人工智能将广泛使用的加密技术置于危险之中，并敦促公司立即加速安全升级。&lt;/p&gt;&lt;p&gt;JUST IN: 🇺🇸 NSA warns AI puts widely used encryption at risk and urges companies to immediately accelerate security upgrades.&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/WatcherGuru/status/2138409964192608633</guid>
+      <pubDate>Wed, 30 Dec 2026 23:00:39 +0000</pubDate>
+    </item>
     <item>
       <title>刚刚：🇺🇸 美联储官员警告网络攻击可能威胁美国经济。</title>
       <link>https://x.com/WatcherGuru/status/2138358470386876654</link>
@@ -866,14 +874,6 @@
       <content:encoded>&lt;p&gt;最新消息：埃隆·马斯克 (Elon Musk) 表示，Neuralink 的大脑芯片可以让完全失明的人恢复视力，已准备好首次植入人体，正在等待 FDA 批准。&lt;/p&gt;&lt;p&gt;JUST IN: Elon Musk says Neuralink&amp;#x27;s brain chip that can restore sight to completely blind people is ready for its first human implant, pending FDA approval.&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/WatcherGuru/status/2135454705816138176</guid>
       <pubDate>Tue, 22 Dec 2026 19:17:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>最新消息：Anthropic 的防护措施被发现不足以检测流氓人工智能代理。</title>
-      <link>https://x.com/WatcherGuru/status/2135451616186667108</link>
-      <description>&lt;p&gt;最新消息：Anthropic 的防护措施被发现不足以检测流氓人工智能代理。&lt;/p&gt;&lt;p&gt;JUST IN: Anthropic&amp;#x27;s safeguards found to be insufficient to detect rogue AI agents.&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;最新消息：Anthropic 的防护措施被发现不足以检测流氓人工智能代理。&lt;/p&gt;&lt;p&gt;JUST IN: Anthropic&amp;#x27;s safeguards found to be insufficient to detect rogue AI agents.&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/WatcherGuru/status/2135451616186667108</guid>
-      <pubDate>Tue, 22 Dec 2026 19:05:14 +0000</pubDate>
     </item>
   </channel>
 </rss>

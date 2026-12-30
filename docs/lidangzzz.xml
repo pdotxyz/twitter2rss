@@ -6,7 +6,27 @@
     <description>Posts from x.com/lidangzzz</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 19:44:52 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 22:14:13 +0000</lastBuildDate>
+    <item>
+      <title>真好，真美好，真的</title>
+      <link>https://x.com/lidangzzz/status/2138398276038922407</link>
+      <description>&lt;p&gt;真好，真美好，真的&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://video.twimg.com/amplify_video/2138398255318794240/vid/avc1/864x576/EwOLsfuccbhg9oIq.mp4?tag=29" rel="noreferrer"&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Famplify_video_thumb%2F2138398255318794240%2Fimg%2FUdD2nQC0WrfeRP_l.jpg&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;br/&gt;▶ 播放视频&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;真好，真美好，真的&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://video.twimg.com/amplify_video/2138398255318794240/vid/avc1/864x576/EwOLsfuccbhg9oIq.mp4?tag=29" rel="noreferrer"&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Famplify_video_thumb%2F2138398255318794240%2Fimg%2FUdD2nQC0WrfeRP_l.jpg&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;br/&gt;▶ 播放视频&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2138398276038922407</guid>
+      <pubDate>Wed, 30 Dec 2026 22:14:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>我跟你不一样，我直接开骂。 硅谷的北京的深圳的杭州的上海的，做传统RL和VLA纯运动控</title>
+      <link>https://x.com/lidangzzz/status/2138394861376254379</link>
+      <description>&lt;p&gt;我跟你不一样，我直接开骂。&lt;br/&gt;&lt;br/&gt;硅谷的北京的深圳的杭州的上海的，做传统RL和VLA纯运动控制具身智能公司，有一家算一家，都是垃圾废物，一轮轮骗局没完没了，赶紧原地爆炸。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Trinkle23897/status/2138391328027443515"&gt;@Trinkle23897&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我一直很尊敬做具身智能硬件的公司，我个人的猜想是，原则上所有机器人问题都可以不用训练 NN 来解决。为了帮助各大具身智能公司节省训练 NN 的开支，next challenge：&lt;br/&gt;&lt;br/&gt;很多人在challenge，用heuristic learning搓出来的locomotion policy到底能不能在真机上work？我因为手边没有真机机器人，所以凡是使用heuristic learning做出来真机locomotion demo，无论是个人、实验室还是公司，都会得到相应的credit。如果是具身智能公司，将会得到猛烈的赞扬和流量，因为省了一大笔训练 NN 的钱可以去开发硬件、支付员工工资、融下一轮钱和提高股价！&lt;br/&gt;&lt;br/&gt;以下是要求：&lt;br/&gt;&lt;br/&gt;0. 时间不限，包括发X post的时间、视频时间（可以加速）、开发时间（假设智能水平指数上升，HL 开发时间指数下降）。&lt;br/&gt;1. 可以使用 heuristic learning + X，where X 可以是你自己的 inductive bias、经典控制算法、各种奇技淫巧，除了NN。&lt;br/&gt;2. 不允许使用任何 NN 完成 locomotion，包括套壳调用原厂 NN controller 和 hardcode NN 权重。允许使用底层电机控制、PD controller、状态估计等基础设施。除此之外，所有 locomotion 逻辑都算 policy，哪怕写在 env 或 SDK 里。如果你的 policy 只有一行 robot.walk()，麻烦把 walk() 的实现也交上来，这个要求是递归的😅&lt;br/&gt;3. 只能使用公开可用的 LLM，不然别人没法复现。需要展示有意义的 HL 迭代过程，包括 agent 如何根据 feedback 修改 policy code，以及修改前后的效果。整个迭代过程可以完全在仿真环境中进行。&lt;br/&gt;4. 直接给一个 PID、MPC、轨迹优化等经典算法就说解决了locomotion，这个算 slop。我更感兴趣的是，这个 MPC 第一版跑得不行，agent 看了 feedback 之后改了什么，为什么改完之后就行了？说不定这个过程中还能 invent 一个比现在更好的 MPC。&lt;br/&gt;5. 需要提供真机视频，不允许人在背后遥控操作，也不允许先用 heuristic learning 手搓一个视频生成模型再来交作业，这个算slop。&lt;br/&gt;6. 需要在 GitHub 开源完整的 policy、仿真环境 setup 及评测代码，保证其他人可以独立复现。仿真、真机和开源的 policy 必须一致，允许必要的硬件接口适配和传感器标定。&lt;br/&gt;7. 需要有稳定的成功率。提前定义成功标准，冻结 policy 后，原则上要求在随机初始条件下连续进行至少 10 次独立真机测试，成功率不低于 90%。特殊任务可以提前自行定义合理的评测标准，毕竟这只是一个技术路线的概念验证。需要公开测试所用的 Git commit、运行配置及完整测试记录，包括失败的，并提供证据证明视频里真机跑的就是所提交的 policy。保留随机出题在仿真环境里复测的权利。&lt;br/&gt;8. 需要记录 sim2real gap，比如第一版在仿真里 work 的 policy 直接放到真机上效果如何？采用了什么方法解决 sim2real gap？迭代了多久？效果提升了多少？我尤其想记录两个数字，一个是 zero-shot sim2real 的成功率，另一个是根据真机反馈修改 policy 的次数。我的猜想是，随着 LLM 智力水平的指数提升，后者可能会逐渐趋近于 0。&lt;br/&gt;9. 欢迎借鉴别人的解法，请注明出处，并说明自己的 contribution。换个机器人、换个任务、提出更好的算法、用更少的代码达到同样的效果，都可以。直接让自己的 Codex 把别人的 Python 翻译成 C++ 再来交作业，这个算 slop。&lt;br/&gt;10. 最后发一条 X，附上视频和 GitHub 链接，README 里写清楚具体的 env setup 和复现步骤。记得 @Trinkle23897，不然我的 Codex 又收集不到了。符合条件的 post 都会有相应的 credit！&lt;br/&gt;&lt;br/&gt;期待各位具身智能先驱、具身智能先驱实验室和具身智能先驱公司的大作🫡&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;我跟你不一样，我直接开骂。&lt;br/&gt;&lt;br/&gt;硅谷的北京的深圳的杭州的上海的，做传统RL和VLA纯运动控制具身智能公司，有一家算一家，都是垃圾废物，一轮轮骗局没完没了，赶紧原地爆炸。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Trinkle23897/status/2138391328027443515"&gt;@Trinkle23897&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我一直很尊敬做具身智能硬件的公司，我个人的猜想是，原则上所有机器人问题都可以不用训练 NN 来解决。为了帮助各大具身智能公司节省训练 NN 的开支，next challenge：&lt;br/&gt;&lt;br/&gt;很多人在challenge，用heuristic learning搓出来的locomotion policy到底能不能在真机上work？我因为手边没有真机机器人，所以凡是使用heuristic learning做出来真机locomotion demo，无论是个人、实验室还是公司，都会得到相应的credit。如果是具身智能公司，将会得到猛烈的赞扬和流量，因为省了一大笔训练 NN 的钱可以去开发硬件、支付员工工资、融下一轮钱和提高股价！&lt;br/&gt;&lt;br/&gt;以下是要求：&lt;br/&gt;&lt;br/&gt;0. 时间不限，包括发X post的时间、视频时间（可以加速）、开发时间（假设智能水平指数上升，HL 开发时间指数下降）。&lt;br/&gt;1. 可以使用 heuristic learning + X，where X 可以是你自己的 inductive bias、经典控制算法、各种奇技淫巧，除了NN。&lt;br/&gt;2. 不允许使用任何 NN 完成 locomotion，包括套壳调用原厂 NN controller 和 hardcode NN 权重。允许使用底层电机控制、PD controller、状态估计等基础设施。除此之外，所有 locomotion 逻辑都算 policy，哪怕写在 env 或 SDK 里。如果你的 policy 只有一行 robot.walk()，麻烦把 walk() 的实现也交上来，这个要求是递归的😅&lt;br/&gt;3. 只能使用公开可用的 LLM，不然别人没法复现。需要展示有意义的 HL 迭代过程，包括 agent 如何根据 feedback 修改 policy code，以及修改前后的效果。整个迭代过程可以完全在仿真环境中进行。&lt;br/&gt;4. 直接给一个 PID、MPC、轨迹优化等经典算法就说解决了locomotion，这个算 slop。我更感兴趣的是，这个 MPC 第一版跑得不行，agent 看了 feedback 之后改了什么，为什么改完之后就行了？说不定这个过程中还能 invent 一个比现在更好的 MPC。&lt;br/&gt;5. 需要提供真机视频，不允许人在背后遥控操作，也不允许先用 heuristic learning 手搓一个视频生成模型再来交作业，这个算slop。&lt;br/&gt;6. 需要在 GitHub 开源完整的 policy、仿真环境 setup 及评测代码，保证其他人可以独立复现。仿真、真机和开源的 policy 必须一致，允许必要的硬件接口适配和传感器标定。&lt;br/&gt;7. 需要有稳定的成功率。提前定义成功标准，冻结 policy 后，原则上要求在随机初始条件下连续进行至少 10 次独立真机测试，成功率不低于 90%。特殊任务可以提前自行定义合理的评测标准，毕竟这只是一个技术路线的概念验证。需要公开测试所用的 Git commit、运行配置及完整测试记录，包括失败的，并提供证据证明视频里真机跑的就是所提交的 policy。保留随机出题在仿真环境里复测的权利。&lt;br/&gt;8. 需要记录 sim2real gap，比如第一版在仿真里 work 的 policy 直接放到真机上效果如何？采用了什么方法解决 sim2real gap？迭代了多久？效果提升了多少？我尤其想记录两个数字，一个是 zero-shot sim2real 的成功率，另一个是根据真机反馈修改 policy 的次数。我的猜想是，随着 LLM 智力水平的指数提升，后者可能会逐渐趋近于 0。&lt;br/&gt;9. 欢迎借鉴别人的解法，请注明出处，并说明自己的 contribution。换个机器人、换个任务、提出更好的算法、用更少的代码达到同样的效果，都可以。直接让自己的 Codex 把别人的 Python 翻译成 C++ 再来交作业，这个算 slop。&lt;br/&gt;10. 最后发一条 X，附上视频和 GitHub 链接，README 里写清楚具体的 env setup 和复现步骤。记得 @Trinkle23897，不然我的 Codex 又收集不到了。符合条件的 post 都会有相应的 credit！&lt;br/&gt;&lt;br/&gt;期待各位具身智能先驱、具身智能先驱实验室和具身智能先驱公司的大作🫡&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2138394861376254379</guid>
+      <pubDate>Wed, 30 Dec 2026 22:00:39 +0000</pubDate>
+    </item>
     <item>
       <title>抖音网友越来越大胆了</title>
       <link>https://x.com/lidangzzz/status/2138360692432622019</link>
@@ -920,24 +940,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2136140879530278912/img/-NZ4ytiDDN6C8WWX.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/lidangzzz/status/2136140912270913987</guid>
       <pubDate>Thu, 24 Dec 2026 16:44:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>实话实说啊兄弟们，我是真的想看战鹰和柯洁上《后会有期2》</title>
-      <link>https://x.com/lidangzzz/status/2136114161168077075</link>
-      <description>&lt;p&gt;实话实说啊兄弟们，我是真的想看战鹰和柯洁上《后会有期2》&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;实话实说啊兄弟们，我是真的想看战鹰和柯洁上《后会有期2》&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2136114161168077075</guid>
-      <pubDate>Thu, 24 Dec 2026 14:57:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>跟李胜素的背景有关。 李胜素在十几年前就堪称中国戏剧头号大青衣，基本上要年年上春</title>
-      <link>https://x.com/lidangzzz/status/2136110879833767943</link>
-      <description>&lt;p&gt;跟李胜素的背景有关。&lt;br/&gt;&lt;br/&gt;李胜素在十几年前就堪称中国戏剧头号大青衣，基本上要年年上春晚、节目、重大任务、大型国家级晚会、晚宴，所以她的吐字不能太黏黏糊糊，不能像史依弘一样咬字完全服从于声腔、为了韵味和发音牺牲咬字这种毛病。&lt;br/&gt;&lt;br/&gt;所以李胜素的梅派必须字正腔圆，必须让晚会现场听得清清楚楚，长期曝光在这种演出环境下，只能被老戏迷骂没有韵味，跟白开水一样。&lt;br/&gt;&lt;br/&gt;这一点她的搭档于魁智也是同一个困境。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/nongfuhanqing/status/2136104192569946156"&gt;@nongfuhanqing&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@lidangzzz 感觉李胜素方方面面都差一点，有如此成就是否和搭档的助力有关呢&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;跟李胜素的背景有关。&lt;br/&gt;&lt;br/&gt;李胜素在十几年前就堪称中国戏剧头号大青衣，基本上要年年上春晚、节目、重大任务、大型国家级晚会、晚宴，所以她的吐字不能太黏黏糊糊，不能像史依弘一样咬字完全服从于声腔、为了韵味和发音牺牲咬字这种毛病。&lt;br/&gt;&lt;br/&gt;所以李胜素的梅派必须字正腔圆，必须让晚会现场听得清清楚楚，长期曝光在这种演出环境下，只能被老戏迷骂没有韵味，跟白开水一样。&lt;br/&gt;&lt;br/&gt;这一点她的搭档于魁智也是同一个困境。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/nongfuhanqing/status/2136104192569946156"&gt;@nongfuhanqing&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@lidangzzz 感觉李胜素方方面面都差一点，有如此成就是否和搭档的助力有关呢&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2136110879833767943</guid>
-      <pubDate>Thu, 24 Dec 2026 14:44:55 +0000</pubDate>
     </item>
   </channel>
 </rss>
