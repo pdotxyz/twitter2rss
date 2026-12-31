@@ -6,7 +6,17 @@
     <description>Posts from x.com/WatcherGuru</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 31 Dec 2026 04:03:50 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 09:19:26 +0000</lastBuildDate>
+    <item>
+      <title>刚刚：由于担心美国可能恢复对伊朗的打击，油价飙升 5% 至 80 美元。</title>
+      <link>https://x.com/WatcherGuru/status/2138565685731373328</link>
+      <description>&lt;p&gt;刚刚：由于担心美国可能恢复对伊朗的打击，油价飙升 5% 至 80 美元。&lt;/p&gt;&lt;p&gt;JUST IN: 🇺🇸🇮🇷 Oil prices surge 5% to $80 over fears US may resume strikes on Iran.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha22J_8W8AAc5FD.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;刚刚：由于担心美国可能恢复对伊朗的打击，油价飙升 5% 至 80 美元。&lt;/p&gt;&lt;p&gt;JUST IN: 🇺🇸🇮🇷 Oil prices surge 5% to $80 over fears US may resume strikes on Iran.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha22J_8W8AAc5FD.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/WatcherGuru/status/2138565685731373328</guid>
+      <pubDate>Thu, 31 Dec 2026 09:19:26 +0000</pubDate>
+    </item>
     <item>
       <title>最新报道：埃隆·马斯克 (Elon Musk) 表示 SpaceX $SPCX“将在月球上建立文明”。</title>
       <link>https://x.com/WatcherGuru/status/2138486261824548911</link>
@@ -860,14 +870,6 @@
       <content:encoded>&lt;p&gt;https://watcherguru.com/alert/WBQj6wT&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/WatcherGuru/status/2135509623457423468</guid>
       <pubDate>Tue, 22 Dec 2026 22:55:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>Track real-time liquidations: https://watcherguru.com/liquidations</title>
-      <link>https://x.com/WatcherGuru/status/2135503518974840863</link>
-      <description>&lt;p&gt;Track real-time liquidations: https://watcherguru.com/liquidations&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Track real-time liquidations: https://watcherguru.com/liquidations&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/WatcherGuru/status/2135503518974840863</guid>
-      <pubDate>Tue, 22 Dec 2026 22:31:29 +0000</pubDate>
     </item>
   </channel>
 </rss>
