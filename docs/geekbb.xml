@@ -6,7 +6,27 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 31 Dec 2026 03:53:43 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 13:28:04 +0000</lastBuildDate>
+    <item>
+      <title>又一个好看的 OpenWrt 主题</title>
+      <link>https://x.com/geekbb/status/2138628256714862941</link>
+      <description>&lt;p&gt;又一个好看的 OpenWrt 主题&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/LxinDev/status/2138571057447710877"&gt;@LxinDev&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Argon用了好多年有点审美疲劳了&lt;br/&gt;&lt;br/&gt;https://github.com/52Lxcloud/luci-theme-lxinwrt&lt;/p&gt;&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha2668_XEAArusj.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;又一个好看的 OpenWrt 主题&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/LxinDev/status/2138571057447710877"&gt;@LxinDev&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Argon用了好多年有点审美疲劳了&lt;br/&gt;&lt;br/&gt;https://github.com/52Lxcloud/luci-theme-lxinwrt&lt;/p&gt;&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha2668_XEAArusj.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2138628256714862941</guid>
+      <pubDate>Thu, 31 Dec 2026 13:28:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>RT @ygkkkg: 💡Xray作者发表2026年终感言：（见下图） ✅提到了不建议首选直连协议问题！ 说白了，</title>
+      <link>https://x.com/ygkkkg/status/2138598547511808160</link>
+      <description>&lt;p&gt;💡Xray作者发表2026年终感言：（见下图）&lt;br/&gt;&lt;br/&gt;✅提到了不建议首选直连协议问题！&lt;br/&gt;说白了，现在封IP也不是针对你用什么协议进行封锁了，都是“大数据撒网抓鱼”式封锁，所以容易挂的就是TCP直连，而UDP直连可能会被运营商针对限速阻断，也看脸啦。&lt;br/&gt;&lt;br/&gt;🌟文中提到的CDN节点还是重要的一环，每个人至少要准备个CDN节点做为备用，关键时防失联。&lt;br/&gt;明年2027首个敏感封锁期就是3月份的两会，我们拭目以待吧😅！&lt;br/&gt;&lt;br/&gt;🔥以下感言的总结就是：别盲目追新、拼速度，选对方案，稳定隐蔽、长期好用，才是关键。&lt;br/&gt;就目前来说，中国的GFW防火墙，相比其他激进的国家，算是比较松的了！&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha23_DKbsAAC76m.png?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;💡Xray作者发表2026年终感言：（见下图）&lt;br/&gt;&lt;br/&gt;✅提到了不建议首选直连协议问题！&lt;br/&gt;说白了，现在封IP也不是针对你用什么协议进行封锁了，都是“大数据撒网抓鱼”式封锁，所以容易挂的就是TCP直连，而UDP直连可能会被运营商针对限速阻断，也看脸啦。&lt;br/&gt;&lt;br/&gt;🌟文中提到的CDN节点还是重要的一环，每个人至少要准备个CDN节点做为备用，关键时防失联。&lt;br/&gt;明年2027首个敏感封锁期就是3月份的两会，我们拭目以待吧😅！&lt;br/&gt;&lt;br/&gt;🔥以下感言的总结就是：别盲目追新、拼速度，选对方案，稳定隐蔽、长期好用，才是关键。&lt;br/&gt;就目前来说，中国的GFW防火墙，相比其他激进的国家，算是比较松的了！&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha23_DKbsAAC76m.png?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/ygkkkg/status/2138598547511808160</guid>
+      <pubDate>Thu, 31 Dec 2026 11:30:01 +0000</pubDate>
+    </item>
     <item>
       <title>Skydive + iPhone 镜像 我怎么没想到👍</title>
       <link>https://x.com/geekbb/status/2138483713839391178</link>
@@ -44,6 +64,14 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/EryxDev/status/2138003356324921467"&gt;@EryxDev&lt;/a&gt;&lt;/p&gt;&lt;p&gt;امروز رسماً از Melli 1.0 رونمایی می‌کنیم؛ اولین مدل هوش مصنوعی Frontier ایرانی. 🇮🇷&lt;br/&gt;به لطف تلاش های شبانه روزی مهندسان غیور ایران زمین؛ بعد از ۸ ماه تحقیق و توسعه متداوم بالاخره مدل بومی ″ ملّی 1.0 ″ آماده افتخار آفرینی‌ای تاریخی شد.&lt;br/&gt;آنچه را که عیان است چه حاجت به بیان است.&lt;/p&gt;&lt;p&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHau17nHW0AAKPHB.jpg%3Fname%3Dorig&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2138412233860514285</guid>
       <pubDate>Wed, 30 Dec 2026 23:09:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>RT @huangjinbo: #Codync Grok Bot 的开源替代方案。接入你自己的智能体与订阅服务（涵盖 Claude Code</title>
+      <link>https://x.com/huangjinbo/status/2138406023740404108</link>
+      <description>&lt;p&gt;#Codync Grok Bot 的开源替代方案。接入你自己的智能体与订阅服务（涵盖 Claude Code、Codex、Gemini CLI、Cursor 等 40 多种选择），让它们成为你的“队友”——你可以直接通过手机与它们进行对话。&lt;br/&gt;&lt;br/&gt; https://github.com/leepokai/Codync&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;#Codync Grok Bot 的开源替代方案。接入你自己的智能体与订阅服务（涵盖 Claude Code、Codex、Gemini CLI、Cursor 等 40 多种选择），让它们成为你的“队友”——你可以直接通过手机与它们进行对话。&lt;br/&gt;&lt;br/&gt; https://github.com/leepokai/Codync&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/huangjinbo/status/2138406023740404108</guid>
+      <pubDate>Wed, 30 Dec 2026 22:45:00 +0000</pubDate>
     </item>
     <item>
       <title>RT @lewangx: 开野远程的服务器端代码开源了，MIT 协议，这是一个100% 由 AI 制作的远程桌面程序，P</title>
@@ -1020,40 +1048,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZYzeLNbcAAP6At.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2131948080987869410</guid>
       <pubDate>Sun, 13 Dec 2026 03:03:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>跑通了，这张图就是 Antigravity 指挥 Gemini APP 完成的，以后生图就交给它，能省点</title>
-      <link>https://x.com/geekbb/status/2131923359709671564</link>
-      <description>&lt;p&gt;跑通了，这张图就是 Antigravity 指挥 Gemini APP 完成的，以后生图就交给它，能省点算点。&lt;br/&gt;&lt;br/&gt;https://github.com/hejingzhouai/geminidock&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZYcQAPaUAElsKu.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/hejingzhouai/status/2131666344831820147"&gt;@hejingzhouai&lt;/a&gt;&lt;/p&gt;&lt;p&gt;走过路过不要错过！谷歌200美金的慷慨我们也能享受一下了。&lt;br/&gt;&lt;br/&gt;我把我自己在用的GeminiDock插件开源分享出来了，大家快来点个star。&lt;br/&gt;&lt;br/&gt;这不是一个完美的方案，也不是一个非此不可的选项。但是对于被暗砍了额度的用户来说，也不失为一个补充额度的方案。&lt;br/&gt;&lt;br/&gt;Github开源地址：https://github.com/hejingzhouai/geminidock&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;跑通了，这张图就是 Antigravity 指挥 Gemini APP 完成的，以后生图就交给它，能省点算点。&lt;br/&gt;&lt;br/&gt;https://github.com/hejingzhouai/geminidock&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZYcQAPaUAElsKu.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/hejingzhouai/status/2131666344831820147"&gt;@hejingzhouai&lt;/a&gt;&lt;/p&gt;&lt;p&gt;走过路过不要错过！谷歌200美金的慷慨我们也能享受一下了。&lt;br/&gt;&lt;br/&gt;我把我自己在用的GeminiDock插件开源分享出来了，大家快来点个star。&lt;br/&gt;&lt;br/&gt;这不是一个完美的方案，也不是一个非此不可的选项。但是对于被暗砍了额度的用户来说，也不失为一个补充额度的方案。&lt;br/&gt;&lt;br/&gt;Github开源地址：https://github.com/hejingzhouai/geminidock&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2131923359709671564</guid>
-      <pubDate>Sun, 13 Dec 2026 01:25:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>RT @xsser_w: 之前就把gemini网页里的额度拉出来用了，现在用起来比较舒服了，就把工具开源了。 支</title>
-      <link>https://x.com/xsser_w/status/2131689789506367778</link>
-      <description>&lt;p&gt;之前就把gemini网页里的额度拉出来用了，现在用起来比较舒服了，就把工具开源了。&lt;br/&gt;支持mcp和terminal。&lt;br/&gt;也就是你自己可以开个命令来执行 不用网页切换了，而且可以变成mcp让agy直接使用subagent。 额度也很好的用起来，反正网页的额度也很大很大 用不完。主要是网页的速度快，carbon速度起飞&lt;br/&gt;https://github.com/xsser/agx&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZVIBzhbwAAshP8.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZVIV4PakAAMqh3.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;之前就把gemini网页里的额度拉出来用了，现在用起来比较舒服了，就把工具开源了。&lt;br/&gt;支持mcp和terminal。&lt;br/&gt;也就是你自己可以开个命令来执行 不用网页切换了，而且可以变成mcp让agy直接使用subagent。 额度也很好的用起来，反正网页的额度也很大很大 用不完。主要是网页的速度快，carbon速度起飞&lt;br/&gt;https://github.com/xsser/agx&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZVIBzhbwAAshP8.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZVIV4PakAAMqh3.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/xsser_w/status/2131689789506367778</guid>
-      <pubDate>Sat, 12 Dec 2026 09:57:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>RT @oran_ge: 根本不需要什么提示词 直接丢照片 让 Astra 6.3 3D 建模 五分钟后...</title>
-      <link>https://x.com/oran_ge/status/2131661361600155665</link>
-      <description>&lt;p&gt;根本不需要什么提示词&lt;br/&gt;直接丢照片&lt;br/&gt;让 Astra 6.3 3D 建模&lt;br/&gt;五分钟后...&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZUulxYbwAAU5uQ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;根本不需要什么提示词&lt;br/&gt;直接丢照片&lt;br/&gt;让 Astra 6.3 3D 建模&lt;br/&gt;五分钟后...&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZUulxYbwAAU5uQ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/oran_ge/status/2131661361600155665</guid>
-      <pubDate>Sat, 12 Dec 2026 08:04:07 +0000</pubDate>
     </item>
   </channel>
 </rss>
