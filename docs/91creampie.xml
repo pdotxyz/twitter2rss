@@ -6,7 +6,101 @@
     <description>Posts from x.com/91creampie</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 01:39:40 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 15:01:18 +0000</lastBuildDate>
+    <item>
+      <title>RT @Dropstab_com: 🎄 2026 年大型股票平均上涨 6%，而 BTC 则下跌 42%。 @HyperliquidX 上涨 176%，@Zca</title>
+      <link>https://x.com/Dropstab_com/status/2138651718753702069</link>
+      <description>&lt;p&gt;🎄 2026 年大型股票平均上涨 6%，而 BTC 则下跌 42%。&lt;br/&gt;&lt;br/&gt;@HyperliquidX 上涨 176%，@Zcash 上涨 100%，是前 12 名币中最好的两个成绩。&lt;/p&gt;&lt;p&gt;🎄 Large stocks gained 6% on average in 2026, while $BTC fell 42%.&lt;br/&gt;&lt;br/&gt;@HyperliquidX rose 176% and @Zcash 100%, the two best results among the top 12 coins.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha4EXhkXgAA5Ssg.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;🎄 2026 年大型股票平均上涨 6%，而 BTC 则下跌 42%。&lt;br/&gt;&lt;br/&gt;@HyperliquidX 上涨 176%，@Zcash 上涨 100%，是前 12 名币中最好的两个成绩。&lt;/p&gt;&lt;p&gt;🎄 Large stocks gained 6% on average in 2026, while $BTC fell 42%.&lt;br/&gt;&lt;br/&gt;@HyperliquidX rose 176% and @Zcash 100%, the two best results among the top 12 coins.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha4EXhkXgAA5Ssg.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/Dropstab_com/status/2138651718753702069</guid>
+      <pubDate>Thu, 31 Dec 2026 15:01:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>RT @AIEngineering_: 矢量搜索实际上如何找到匹配项！ 对于此查询，乘积量化通过 6 次全向量比较找到最接近</title>
+      <link>https://x.com/AIEngineering_/status/2138618246840414266</link>
+      <description>&lt;p&gt;矢量搜索实际上如何找到匹配项！&lt;br/&gt;&lt;br/&gt;对于此查询，乘积量化通过 6 次全向量比较找到最接近的匹配，而局部敏感哈希则找到 7 次并错过了它。&lt;br/&gt;&lt;br/&gt;为什么一次搜索会错过最接近的匹配，即使它完整地检查了更多向量？&lt;br/&gt;&lt;br/&gt;因为它如何挑选这 7 个。它们都来自同一个桶，而最近的向量恰好落在边界的另一侧。&lt;br/&gt;&lt;br/&gt;以下是 6 种方法中的每一种如何决定要比较哪些向量：&lt;br/&gt;&lt;br/&gt;→ 平面搜索将查询与所有 60 个向量进行比较，以便找到最接近的匹配项。&lt;br/&gt;&lt;br/&gt;→ IVF 将向量分组。在这里，它检查两个簇中中心最接近查询的 16 个向量。&lt;br/&gt;&lt;br/&gt;→ HNSW 遵循向量之间的链接。它需要在上层的图形中进行较长的跳跃，然后探索下层中的附近点。&lt;br/&gt;&lt;br/&gt;→ 随机树以不同的方式分割搜索空间。搜索将来自多个树的候选组合起来，并将它们与查询进行比较。&lt;br/&gt;&lt;br/&gt;→ 乘积量化 (PQ) 使用压缩代码来估计与所有 60 个向量的距离，然后再全面比较 6 个最有希望的候选向量。&lt;br/&gt;&lt;br/&gt;→ 局部敏感散列（LSH）使用散列函数，使附近的向量更有可能落在同一个桶中。搜索更多桶可以帮助捕获边界附近的匹配项。&lt;br/&gt;&lt;br/&gt;当 RAG 应用程序不断返回错误文档时，请检查正确的文档是否排名太低或从未进入候选名单。&lt;br/&gt;&lt;br/&gt;重新排名器可以解决第一个问题。它无法带回从未见过的文档。&lt;/p&gt;&lt;p&gt;How vector search actually finds a match!&lt;br/&gt;&lt;br/&gt;For this query, product quantization finds the closest match with 6 full-vector comparisons, while locality-sensitive hashing makes 7 and misses it.&lt;br/&gt;&lt;br/&gt;Why does one search miss the closest match even though it checks more vectors in full?&lt;br/&gt;&lt;br/&gt;Because of how it picks those 7. They all come from one bucket, and the closest vector happens to fall on the other side of the boundary.&lt;br/&gt;&lt;br/&gt;Here’s how each of the 6 methods decides which vectors to compare:&lt;br/&gt;&lt;br/&gt;→ Flat search compares the query with all 60 vectors, so it finds the exact nearest match.&lt;br/&gt;&lt;br/&gt;→ IVF groups vectors into clusters. Here, it checks the 16 vectors in the two clusters whose centres are closest to the query.&lt;br/&gt;&lt;br/&gt;→ HNSW follows links between vectors. It takes long hops across the graph in the upper layers, then explores nearby points in the lower layers.&lt;br/&gt;&lt;br/&gt;→ Random trees split the search space in different ways. The search combines candidates from several trees and compares them with the query.&lt;br/&gt;&lt;br/&gt;→ Product quantization (PQ) uses compressed codes to estimate distances to all 60 vectors before comparing the 6 most promising candidates in full.&lt;br/&gt;&lt;br/&gt;→ Locality-sensitive hashing (LSH) uses hash functions that make nearby vectors more likely to land in the same bucket. Searching more buckets can help catch matches near a boundary.&lt;br/&gt;&lt;br/&gt;When a RAG app keeps returning the wrong document, check whether the right one ranked too low or never made the shortlist.&lt;br/&gt;&lt;br/&gt;A reranker can fix the first problem. It can’t bring back a document it never saw.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/AIEngineering_/status/2138618246840414266"&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/amplify_video_thumb/2138617979264720896/img/8i5Ep6R6skmxjQaA.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;br/&gt;▶ 播放视频&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;矢量搜索实际上如何找到匹配项！&lt;br/&gt;&lt;br/&gt;对于此查询，乘积量化通过 6 次全向量比较找到最接近的匹配，而局部敏感哈希则找到 7 次并错过了它。&lt;br/&gt;&lt;br/&gt;为什么一次搜索会错过最接近的匹配，即使它完整地检查了更多向量？&lt;br/&gt;&lt;br/&gt;因为它如何挑选这 7 个。它们都来自同一个桶，而最近的向量恰好落在边界的另一侧。&lt;br/&gt;&lt;br/&gt;以下是 6 种方法中的每一种如何决定要比较哪些向量：&lt;br/&gt;&lt;br/&gt;→ 平面搜索将查询与所有 60 个向量进行比较，以便找到最接近的匹配项。&lt;br/&gt;&lt;br/&gt;→ IVF 将向量分组。在这里，它检查两个簇中中心最接近查询的 16 个向量。&lt;br/&gt;&lt;br/&gt;→ HNSW 遵循向量之间的链接。它需要在上层的图形中进行较长的跳跃，然后探索下层中的附近点。&lt;br/&gt;&lt;br/&gt;→ 随机树以不同的方式分割搜索空间。搜索将来自多个树的候选组合起来，并将它们与查询进行比较。&lt;br/&gt;&lt;br/&gt;→ 乘积量化 (PQ) 使用压缩代码来估计与所有 60 个向量的距离，然后再全面比较 6 个最有希望的候选向量。&lt;br/&gt;&lt;br/&gt;→ 局部敏感散列（LSH）使用散列函数，使附近的向量更有可能落在同一个桶中。搜索更多桶可以帮助捕获边界附近的匹配项。&lt;br/&gt;&lt;br/&gt;当 RAG 应用程序不断返回错误文档时，请检查正确的文档是否排名太低或从未进入候选名单。&lt;br/&gt;&lt;br/&gt;重新排名器可以解决第一个问题。它无法带回从未见过的文档。&lt;/p&gt;&lt;p&gt;How vector search actually finds a match!&lt;br/&gt;&lt;br/&gt;For this query, product quantization finds the closest match with 6 full-vector comparisons, while locality-sensitive hashing makes 7 and misses it.&lt;br/&gt;&lt;br/&gt;Why does one search miss the closest match even though it checks more vectors in full?&lt;br/&gt;&lt;br/&gt;Because of how it picks those 7. They all come from one bucket, and the closest vector happens to fall on the other side of the boundary.&lt;br/&gt;&lt;br/&gt;Here’s how each of the 6 methods decides which vectors to compare:&lt;br/&gt;&lt;br/&gt;→ Flat search compares the query with all 60 vectors, so it finds the exact nearest match.&lt;br/&gt;&lt;br/&gt;→ IVF groups vectors into clusters. Here, it checks the 16 vectors in the two clusters whose centres are closest to the query.&lt;br/&gt;&lt;br/&gt;→ HNSW follows links between vectors. It takes long hops across the graph in the upper layers, then explores nearby points in the lower layers.&lt;br/&gt;&lt;br/&gt;→ Random trees split the search space in different ways. The search combines candidates from several trees and compares them with the query.&lt;br/&gt;&lt;br/&gt;→ Product quantization (PQ) uses compressed codes to estimate distances to all 60 vectors before comparing the 6 most promising candidates in full.&lt;br/&gt;&lt;br/&gt;→ Locality-sensitive hashing (LSH) uses hash functions that make nearby vectors more likely to land in the same bucket. Searching more buckets can help catch matches near a boundary.&lt;br/&gt;&lt;br/&gt;When a RAG app keeps returning the wrong document, check whether the right one ranked too low or never made the shortlist.&lt;br/&gt;&lt;br/&gt;A reranker can fix the first problem. It can’t bring back a document it never saw.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/AIEngineering_/status/2138618246840414266"&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/amplify_video_thumb/2138617979264720896/img/8i5Ep6R6skmxjQaA.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;br/&gt;▶ 播放视频&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/AIEngineering_/status/2138618246840414266</guid>
+      <pubDate>Thu, 31 Dec 2026 12:48:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>RT @_avichawla: 想要真正擅长 LLM 推理工程吗？ 至少学习这 10 种技术，更重要的是，了解它们如何协同</title>
+      <link>https://x.com/_avichawla/status/2138598185207747058</link>
+      <description>&lt;p&gt;想要真正擅长 LLM 推理工程吗？&lt;br/&gt;&lt;br/&gt;至少学习这 10 种技术，更重要的是，了解它们如何协同工作。&lt;br/&gt;&lt;br/&gt;一切都直观地解释了。&lt;/p&gt;&lt;p&gt;Want to get really good at LLM inference engineering?&lt;br/&gt;&lt;br/&gt;Learn at least these 10 techniques and, more importantly, understand how they work together.&lt;br/&gt;&lt;br/&gt;All visually explained.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha3SlOnbAAEEWRN.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha3SlOxbsAAgpnE.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha3SlO2bMAActa7.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha3SlOxaEAAfrUU.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha3SlPGaYAAoiau.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha3SlO2bkAAtitn.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha3SlQIbkAAP81d.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha3SlObaAAINaYD.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha3SlOxa4AA8OVL.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha3SlOmb0AEtL1u.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha3SlOrbwAA55f-.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;想要真正擅长 LLM 推理工程吗？&lt;br/&gt;&lt;br/&gt;至少学习这 10 种技术，更重要的是，了解它们如何协同工作。&lt;br/&gt;&lt;br/&gt;一切都直观地解释了。&lt;/p&gt;&lt;p&gt;Want to get really good at LLM inference engineering?&lt;br/&gt;&lt;br/&gt;Learn at least these 10 techniques and, more importantly, understand how they work together.&lt;br/&gt;&lt;br/&gt;All visually explained.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha3SlOnbAAEEWRN.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha3SlOxbsAAgpnE.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha3SlO2bMAActa7.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha3SlOxaEAAfrUU.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha3SlPGaYAAoiau.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha3SlO2bkAAtitn.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha3SlQIbkAAP81d.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha3SlObaAAINaYD.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha3SlOxa4AA8OVL.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha3SlOmb0AEtL1u.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha3SlOrbwAA55f-.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_avichawla/status/2138598185207747058</guid>
+      <pubDate>Thu, 31 Dec 2026 11:28:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>RT @AIEngineering_: 2027年如何成为一名人工智能工程师</title>
+      <link>https://x.com/AIEngineering_/status/2138543413385711948</link>
+      <description>&lt;p&gt;2027年如何成为一名人工智能工程师&lt;/p&gt;&lt;p&gt;How to become an AI engineer in 2027&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha2gt7BWcAAIssJ.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha2gvP3WoAAb0SO.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha2gwwwXoAE8DXU.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha2gyV1WoAAsTVU.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha2g0mCXIAAnev9.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha2g6_2WMAAlxkG.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha2g8FqWYAATJKF.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha2g9niWQAA-qhY.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;2027年如何成为一名人工智能工程师&lt;/p&gt;&lt;p&gt;How to become an AI engineer in 2027&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha2gt7BWcAAIssJ.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha2gvP3WoAAb0SO.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha2gwwwXoAE8DXU.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha2gyV1WoAAsTVU.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha2g0mCXIAAnev9.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha2g6_2WMAAlxkG.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha2g8FqWYAATJKF.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha2g9niWQAA-qhY.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/AIEngineering_/status/2138543413385711948</guid>
+      <pubDate>Thu, 31 Dec 2026 07:50:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>RT @zuhayeer: 根据 https://Levels.fyi 数据，自 2022 年以来美国高级软件工程师薪酬最高的公司</title>
+      <link>https://x.com/zuhayeer/status/2138336952873308240</link>
+      <description>&lt;p&gt;根据 https://Levels.fyi 数据，自 2022 年以来美国高级软件工程师薪酬最高的公司&lt;/p&gt;&lt;p&gt;Top paying companies for senior software engineers in the US since 2022, according to https://Levels.fyi data&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/zuhayeer/status/2138336952873308240"&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/amplify_video_thumb/2138336838175887360/img/4H-z1QdbBIpUxKvT.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;br/&gt;▶ 播放视频&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;根据 https://Levels.fyi 数据，自 2022 年以来美国高级软件工程师薪酬最高的公司&lt;/p&gt;&lt;p&gt;Top paying companies for senior software engineers in the US since 2022, according to https://Levels.fyi data&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/zuhayeer/status/2138336952873308240"&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/amplify_video_thumb/2138336838175887360/img/4H-z1QdbBIpUxKvT.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;br/&gt;▶ 播放视频&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/zuhayeer/status/2138336952873308240</guid>
+      <pubDate>Wed, 30 Dec 2026 18:10:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>RT @Barchart: 萨斯奎哈纳 (Susquehanna) 表示，交易员正在买入看涨期权，以期新年伊始股市反弹 📈 </title>
+      <link>https://x.com/Barchart/status/2138228293501321436</link>
+      <description>&lt;p&gt;萨斯奎哈纳 (Susquehanna) 表示，交易员正在买入看涨期权，以期新年伊始股市反弹 📈 🤑 🥳&lt;/p&gt;&lt;p&gt;Traders are loading up on call options in anticipation of a stock market rally to start the new year, says Susquehanna 📈 🤑 🥳&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/HayDTWbWMAA7qej.png?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;萨斯奎哈纳 (Susquehanna) 表示，交易员正在买入看涨期权，以期新年伊始股市反弹 📈 🤑 🥳&lt;/p&gt;&lt;p&gt;Traders are loading up on call options in anticipation of a stock market rally to start the new year, says Susquehanna 📈 🤑 🥳&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/HayDTWbWMAA7qej.png?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/Barchart/status/2138228293501321436</guid>
+      <pubDate>Wed, 30 Dec 2026 10:58:46 +0000</pubDate>
+    </item>
     <item>
       <title>RT @OtherSideBJ: 10位著名交易员的买入时机。 同样是买入，Minervini等股价突破，Martin Luk等股价回调</title>
       <link>https://x.com/OtherSideBJ/status/2138087592461816018</link>

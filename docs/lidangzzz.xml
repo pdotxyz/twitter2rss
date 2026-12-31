@@ -6,7 +6,15 @@
     <description>Posts from x.com/lidangzzz</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 31 Dec 2026 14:47:56 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 15:27:42 +0000</lastBuildDate>
+    <item>
+      <title>@Trinkle23897 快来看</title>
+      <link>https://x.com/lidangzzz/status/2138658362828972538</link>
+      <description>&lt;p&gt;@Trinkle23897 快来看&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;@Trinkle23897 快来看&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2138658362828972538</guid>
+      <pubDate>Thu, 31 Dec 2026 15:27:42 +0000</pubDate>
+    </item>
     <item>
       <title>用人话解释一下， https://github.com/lidangzzz/RSI-heuristic-learning 用heuristic</title>
       <link>https://x.com/lidangzzz/status/2138648355697730042</link>
@@ -936,14 +944,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/Zen_with_AI/status/2136303667167048008"&gt;@Zen_with_AI&lt;/a&gt;&lt;/p&gt;&lt;p&gt;创业点子：基于AI的心理咨询。 这个服务我看有人在做，但是试了一下，还是非常非常非常的粗燥。&lt;br/&gt;远远达不到和真人沟通的效果。&lt;br/&gt;如果有startup能把这个跑通面向的是1000亿美元的市场。&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/lidangzzz/status/2136412174587470003</guid>
       <pubDate>Fri, 25 Dec 2026 10:42:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>RT @fiapp_pro: 以后程序员赚钱的模式就三种， 自己做产品，用户充点小钱提需求，程序员用自己的经验</title>
-      <link>https://x.com/fiapp_pro/status/2136316670054670771</link>
-      <description>&lt;p&gt;以后程序员赚钱的模式就三种，&lt;br/&gt;&lt;br/&gt;自己做产品，用户充点小钱提需求，程序员用自己的经验指挥 AI 把需求做好一百倍，交付给用户，或者充点大钱发布重量级需求。（fiapp 的模式）&lt;br/&gt;&lt;br/&gt;给岗位越来越少的大公司打工（迟早归零），&lt;br/&gt;&lt;br/&gt;到处抓风口，利用职业经验帮助风口上的 startup 加速落地，拿大饼和小包（connection + 能力）&lt;br/&gt;&lt;br/&gt;以前学个 cs 刷刷题就躺平的好日子再也不会有了。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;以后程序员赚钱的模式就三种，&lt;br/&gt;&lt;br/&gt;自己做产品，用户充点小钱提需求，程序员用自己的经验指挥 AI 把需求做好一百倍，交付给用户，或者充点大钱发布重量级需求。（fiapp 的模式）&lt;br/&gt;&lt;br/&gt;给岗位越来越少的大公司打工（迟早归零），&lt;br/&gt;&lt;br/&gt;到处抓风口，利用职业经验帮助风口上的 startup 加速落地，拿大饼和小包（connection + 能力）&lt;br/&gt;&lt;br/&gt;以前学个 cs 刷刷题就躺平的好日子再也不会有了。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fiapp_pro/status/2136316670054670771</guid>
-      <pubDate>Fri, 25 Dec 2026 04:22:39 +0000</pubDate>
     </item>
   </channel>
 </rss>
