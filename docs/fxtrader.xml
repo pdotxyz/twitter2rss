@@ -6,7 +6,27 @@
     <description>Posts from x.com/fxtrader</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 23:15:56 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:29:33 +0000</lastBuildDate>
+    <item>
+      <title>#后续 马斯克提出四点，回应纽约时报的报道，并解释Claude生成的token约占Grok训练数</title>
+      <link>https://x.com/fxtrader/status/2138432333166612793</link>
+      <description>&lt;p&gt;#后续 马斯克提出四点，回应纽约时报的报道，并解释Claude生成的token约占Grok训练数据的0.0001%，完全无关紧要，与真正“蒸馏”Anthropic相去甚远；是自己主动切断Claude的访问，报道本末倒置。&lt;br/&gt;https://x.com/fxtrader/status/2138431580347740564?LW=_LWZlO7_TrJTxQeC8jY&amp;amp;s=20&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/fxtrader/status/2138431580347740564"&gt;@fxtrader&lt;/a&gt;&lt;/p&gt;&lt;p&gt;马斯克进一步回应纽约时报的报道，解释SpaceX与Anthropic的争议。第一点，Grok训练中使用Claude的数据规模非常小。Grok的训练规模约为130万亿Tokens，而Anthropic提供的编程示例只是微不足道的一小部分，根本不重要。即使存在使用Claude生成内容的情况，也不足以对Grok的整体训练产生实质性影响。&lt;br/&gt;&lt;br/&gt;第二点，否认Anthropic切断了SpaceX的使用权限。马斯克将争议描述为一个关于数据污染的问题，是SpaceX主动切断了Claude的访问。&lt;br/&gt;&lt;br/&gt;第三点，强调AI服务商不能因为处理企业数据就获得数据所有权。SpaceX和Tesla使用Anthropic、OpenAI或者Google的AI工具处理内部数据，不意味着这些AI公司就能获得相关数据的所有权。&lt;br/&gt;如果AI服务商可以因为接触过企业数据，就主张拥有这些数据，那么随着AI工具越来越普及，所有数据最终都会受到所谓的AI污染，企业将无法正常使用任何AI工具。&lt;br/&gt;&lt;br/&gt;第四点，澄清双方关系已经恢复正常，自己在几天内恢复了Anthropic的使用权限。特斯拉与Anthropic的关系非常积极，上周已经与Anthropic签订长期使用协议。&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;#后续 马斯克提出四点，回应纽约时报的报道，并解释Claude生成的token约占Grok训练数据的0.0001%，完全无关紧要，与真正“蒸馏”Anthropic相去甚远；是自己主动切断Claude的访问，报道本末倒置。&lt;br/&gt;https://x.com/fxtrader/status/2138431580347740564?LW=_LWZlO7_TrJTxQeC8jY&amp;amp;s=20&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/fxtrader/status/2138431580347740564"&gt;@fxtrader&lt;/a&gt;&lt;/p&gt;&lt;p&gt;马斯克进一步回应纽约时报的报道，解释SpaceX与Anthropic的争议。第一点，Grok训练中使用Claude的数据规模非常小。Grok的训练规模约为130万亿Tokens，而Anthropic提供的编程示例只是微不足道的一小部分，根本不重要。即使存在使用Claude生成内容的情况，也不足以对Grok的整体训练产生实质性影响。&lt;br/&gt;&lt;br/&gt;第二点，否认Anthropic切断了SpaceX的使用权限。马斯克将争议描述为一个关于数据污染的问题，是SpaceX主动切断了Claude的访问。&lt;br/&gt;&lt;br/&gt;第三点，强调AI服务商不能因为处理企业数据就获得数据所有权。SpaceX和Tesla使用Anthropic、OpenAI或者Google的AI工具处理内部数据，不意味着这些AI公司就能获得相关数据的所有权。&lt;br/&gt;如果AI服务商可以因为接触过企业数据，就主张拥有这些数据，那么随着AI工具越来越普及，所有数据最终都会受到所谓的AI污染，企业将无法正常使用任何AI工具。&lt;br/&gt;&lt;br/&gt;第四点，澄清双方关系已经恢复正常，自己在几天内恢复了Anthropic的使用权限。特斯拉与Anthropic的关系非常积极，上周已经与Anthropic签订长期使用协议。&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fxtrader/status/2138432333166612793</guid>
+      <pubDate>Thu, 31 Dec 2026 00:29:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>马斯克进一步回应纽约时报的报道，解释SpaceX与Anthropic的争议。第一点，Grok训练中</title>
+      <link>https://x.com/fxtrader/status/2138431580347740564</link>
+      <description>&lt;p&gt;马斯克进一步回应纽约时报的报道，解释SpaceX与Anthropic的争议。第一点，Grok训练中使用Claude的数据规模非常小。Grok的训练规模约为130万亿Tokens，而Anthropic提供的编程示例只是微不足道的一小部分，根本不重要。即使存在使用Claude生成内容的情况，也不足以对Grok的整体训练产生实质性影响。&lt;br/&gt;&lt;br/&gt;第二点，否认Anthropic切断了SpaceX的使用权限。马斯克将争议描述为一个关于数据污染的问题，是SpaceX主动切断了Claude的访问。&lt;br/&gt;&lt;br/&gt;第三点，强调AI服务商不能因为处理企业数据就获得数据所有权。SpaceX和Tesla使用Anthropic、OpenAI或者Google的AI工具处理内部数据，不意味着这些AI公司就能获得相关数据的所有权。&lt;br/&gt;如果AI服务商可以因为接触过企业数据，就主张拥有这些数据，那么随着AI工具越来越普及，所有数据最终都会受到所谓的AI污染，企业将无法正常使用任何AI工具。&lt;br/&gt;&lt;br/&gt;第四点，澄清双方关系已经恢复正常，自己在几天内恢复了Anthropic的使用权限。特斯拉与Anthropic的关系非常积极，上周已经与Anthropic签订长期使用协议。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/elonmusk/status/2138338069463912780"&gt;@elonmusk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;《纽约时报》充斥着半真半假的事实和彻头彻尾的谎言。 2013年，他们发表了一个完全捏造的故事，称特斯拉没电了，不得不被拖走，但被车辆日志证明是假的！彻头彻尾的垃圾出版物。  &lt;br/&gt;&lt;br/&gt;至于 Grok，我们使用约 130 万亿代币进行训练。一些微观数量的人择编码示例是无关紧要的。 &lt;br/&gt;&lt;br/&gt;最近，由于一场关于我所说的“污染数据”的争议，我曾短暂地停止了 SpaceX 和特斯拉对 Anthropic 的使用。需要明确的是，他们并没有切断我们的联系，而是我切断了他们的联系。 &lt;br/&gt;&lt;br/&gt;Anthropic、OpenAI 或 Google 触及的任何 SpaceX/Tesla 数据都不可能意味着他们现在以任何方式拥有该数据，就像使用其他软件应用程序进行工程工作意味着该公司现在拥​​有您的 IP 一样！&lt;br/&gt;&lt;br/&gt;这对每个人来说都是一种不可能的情况，因为最终所有数据都将被多个 AI/SI 程序污染，而没有人能够对其做任何事情。明显的荒谬。&lt;br/&gt;&lt;br/&gt;与 Anthropic 的争议以常识方式迅速解决，几天之内我就恢复了访问。特斯拉上周与 Anthropic 签署了长期使用协议，与 Anthropic 的关系非常积极。&lt;/p&gt;&lt;p&gt;The NY Times trades in half-truths and outright lies. In 2013, they published a completely fabricated story about Tesla running out of charge and having to be towed, which was proven false by the vehicle logs! Utter garbage publication.  &lt;br/&gt;&lt;br/&gt;Regarding Grok, we train with ~130 trillion tokens. Some microscopic number of Anthropic coding examples is irrelevant. &lt;br/&gt;&lt;br/&gt;I was the one who briefly cut Anthropic usage off at SpaceX and Tesla recently over a dispute regarding what I would call “tainted data”. To be clear, they did not cut us off, I cut them off. &lt;br/&gt;&lt;br/&gt;It simply cannot be the case that any SpaceX/Tesla data that is touched by Anthropic, OpenAI or Google means that they now own that data in any way shape or form, anymore than using other software applications to do engineering work means that that company now owns your IP!&lt;br/&gt;&lt;br/&gt;This is an impossible situation for EVERYONE, as eventually all data will be contaminated by multiple AI/SI programs and no one will be able to do anything with it. An obvious absurdity.&lt;br/&gt;&lt;br/&gt;The dispute with Anthropic was resolved rapidly in a common sense way and I restored access within a few days. Tesla signed a long-term usage agreement with Anthropic last week and the relationship with Anthropic is very positive.&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;马斯克进一步回应纽约时报的报道，解释SpaceX与Anthropic的争议。第一点，Grok训练中使用Claude的数据规模非常小。Grok的训练规模约为130万亿Tokens，而Anthropic提供的编程示例只是微不足道的一小部分，根本不重要。即使存在使用Claude生成内容的情况，也不足以对Grok的整体训练产生实质性影响。&lt;br/&gt;&lt;br/&gt;第二点，否认Anthropic切断了SpaceX的使用权限。马斯克将争议描述为一个关于数据污染的问题，是SpaceX主动切断了Claude的访问。&lt;br/&gt;&lt;br/&gt;第三点，强调AI服务商不能因为处理企业数据就获得数据所有权。SpaceX和Tesla使用Anthropic、OpenAI或者Google的AI工具处理内部数据，不意味着这些AI公司就能获得相关数据的所有权。&lt;br/&gt;如果AI服务商可以因为接触过企业数据，就主张拥有这些数据，那么随着AI工具越来越普及，所有数据最终都会受到所谓的AI污染，企业将无法正常使用任何AI工具。&lt;br/&gt;&lt;br/&gt;第四点，澄清双方关系已经恢复正常，自己在几天内恢复了Anthropic的使用权限。特斯拉与Anthropic的关系非常积极，上周已经与Anthropic签订长期使用协议。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/elonmusk/status/2138338069463912780"&gt;@elonmusk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;《纽约时报》充斥着半真半假的事实和彻头彻尾的谎言。 2013年，他们发表了一个完全捏造的故事，称特斯拉没电了，不得不被拖走，但被车辆日志证明是假的！彻头彻尾的垃圾出版物。  &lt;br/&gt;&lt;br/&gt;至于 Grok，我们使用约 130 万亿代币进行训练。一些微观数量的人择编码示例是无关紧要的。 &lt;br/&gt;&lt;br/&gt;最近，由于一场关于我所说的“污染数据”的争议，我曾短暂地停止了 SpaceX 和特斯拉对 Anthropic 的使用。需要明确的是，他们并没有切断我们的联系，而是我切断了他们的联系。 &lt;br/&gt;&lt;br/&gt;Anthropic、OpenAI 或 Google 触及的任何 SpaceX/Tesla 数据都不可能意味着他们现在以任何方式拥有该数据，就像使用其他软件应用程序进行工程工作意味着该公司现在拥​​有您的 IP 一样！&lt;br/&gt;&lt;br/&gt;这对每个人来说都是一种不可能的情况，因为最终所有数据都将被多个 AI/SI 程序污染，而没有人能够对其做任何事情。明显的荒谬。&lt;br/&gt;&lt;br/&gt;与 Anthropic 的争议以常识方式迅速解决，几天之内我就恢复了访问。特斯拉上周与 Anthropic 签署了长期使用协议，与 Anthropic 的关系非常积极。&lt;/p&gt;&lt;p&gt;The NY Times trades in half-truths and outright lies. In 2013, they published a completely fabricated story about Tesla running out of charge and having to be towed, which was proven false by the vehicle logs! Utter garbage publication.  &lt;br/&gt;&lt;br/&gt;Regarding Grok, we train with ~130 trillion tokens. Some microscopic number of Anthropic coding examples is irrelevant. &lt;br/&gt;&lt;br/&gt;I was the one who briefly cut Anthropic usage off at SpaceX and Tesla recently over a dispute regarding what I would call “tainted data”. To be clear, they did not cut us off, I cut them off. &lt;br/&gt;&lt;br/&gt;It simply cannot be the case that any SpaceX/Tesla data that is touched by Anthropic, OpenAI or Google means that they now own that data in any way shape or form, anymore than using other software applications to do engineering work means that that company now owns your IP!&lt;br/&gt;&lt;br/&gt;This is an impossible situation for EVERYONE, as eventually all data will be contaminated by multiple AI/SI programs and no one will be able to do anything with it. An obvious absurdity.&lt;br/&gt;&lt;br/&gt;The dispute with Anthropic was resolved rapidly in a common sense way and I restored access within a few days. Tesla signed a long-term usage agreement with Anthropic last week and the relationship with Anthropic is very positive.&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fxtrader/status/2138431580347740564</guid>
+      <pubDate>Thu, 31 Dec 2026 00:26:33 +0000</pubDate>
+    </item>
     <item>
       <title>马斯克回应关于“Grok蒸馏Claude”的报道：“《纽约时报》真是有史以来玷污地球的最烂的</title>
       <link>https://x.com/fxtrader/status/2138413808720982437</link>
@@ -1028,24 +1048,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2135536661081812992/img/jDyIyBxfOnojXBEE.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/fxtrader/status/2135537342727561550</guid>
       <pubDate>Wed, 23 Dec 2026 00:45:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>被问及是否会签署美国国会通过的旨在限制出口先进AI芯片的法案时，特朗普表示，“我们</title>
-      <link>https://x.com/fxtrader/status/2135529505343279252</link>
-      <description>&lt;p&gt;被问及是否会签署美国国会通过的旨在限制出口先进AI芯片的法案时，特朗普表示，“我们拭目以待”。&lt;br/&gt;特朗普表示，他刚刚收到该法案，“现在正在研究”。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;被问及是否会签署美国国会通过的旨在限制出口先进AI芯片的法案时，特朗普表示，“我们拭目以待”。&lt;br/&gt;特朗普表示，他刚刚收到该法案，“现在正在研究”。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fxtrader/status/2135529505343279252</guid>
-      <pubDate>Wed, 23 Dec 2026 00:14:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>网友评论：“希望东哥不要成为下一个孙宏斌”</title>
-      <link>https://x.com/fxtrader/status/2135338296876372404</link>
-      <description>&lt;p&gt;网友评论：“希望东哥不要成为下一个孙宏斌”&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaI-16KawAA0rRS.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;网友评论：“希望东哥不要成为下一个孙宏斌”&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaI-16KawAA0rRS.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/fxtrader/status/2135338296876372404</guid>
-      <pubDate>Tue, 22 Dec 2026 11:34:57 +0000</pubDate>
     </item>
   </channel>
 </rss>
