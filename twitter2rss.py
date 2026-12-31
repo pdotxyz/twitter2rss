@@ -16,8 +16,8 @@ One <user>.xml per user.
 
 LIMITS
 - Public accounts only; each run sees the latest ~20 posts.
-- Photos are embedded via the wsrv.nl image proxy; videos show a thumbnail
-  that links to the mp4 (opens in the browser).
+- Photos are embedded via the i0.wp.com image proxy; videos show a thumbnail
+  that links to the post on X.
 """
 
 import argparse
@@ -52,21 +52,22 @@ def fetch_statuses(user):
     return response.json().get("results") or []
 
 
-def media_html(media):
+def media_html(media, post_url):
     parts = []
     for item in (media or {}).get("all", []):
         url = item.get("url") if item.get("type") == "photo" else item.get("thumbnail_url")
         if url:
             # pbs.twimg.com is blocked in mainland China; load via an image proxy.
-            url = f"https://wsrv.nl/?url={requests.utils.quote(url, safe='')}&w=1000&we"
+            # Not wsrv.nl: it is on Cloudflare, which some VPNs misroute (error 1034).
+            url = f"https://i0.wp.com/{url.split('://', 1)[-1].split('?')[0]}?w=1000&ssl=1"
             img = (
                 f'<img src="{html.escape(url, quote=True)}" '
                 f'style="max-width:100%;height:auto;" />'
             )
-            if item.get("type") != "photo" and item.get("url"):
+            if item.get("type") != "photo" and post_url:
                 # Mail clients can't play inline; video.twimg.com rejects foreign referers.
-                link = html.escape(item["url"], quote=True)
-                img = f'<a href="{link}" rel="noreferrer">{img}<br/>▶ 播放视频</a>'
+                link = html.escape(post_url, quote=True)
+                img = f'<a href="{link}">{img}<br/>▶ 播放视频</a>'
             parts.append(f"<p>{img}</p>")
     return parts
 
@@ -109,7 +110,7 @@ def bilingual_html(status, zh):
 
 def build_description(status, translations):
     parts = [bilingual_html(status, translations.get(id(status)))]
-    parts += media_html(status.get("media"))
+    parts += media_html(status.get("media"), status.get("url"))
 
     quote = status.get("quote")
     if quote:
@@ -117,7 +118,7 @@ def build_description(status, translations):
         link = html.escape(quote.get("url", ""), quote=True)
         parts.append(
             f'<blockquote><p><a href="{link}">@{who}</a></p>'
-            f"{bilingual_html(quote, translations.get(id(quote)))}{''.join(media_html(quote.get('media')))}</blockquote>"
+            f"{bilingual_html(quote, translations.get(id(quote)))}{''.join(media_html(quote.get('media'), quote.get('url')))}</blockquote>"
         )
 
     return "\n".join(parts)
