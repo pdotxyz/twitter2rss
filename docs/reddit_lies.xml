@@ -6,7 +6,17 @@
     <description>Posts from x.com/reddit_lies</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 31 Dec 2026 17:31:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 18:12:36 +0000</lastBuildDate>
+    <item>
+      <title>Lol, lmao even.</title>
+      <link>https://x.com/reddit_lies/status/2138699859699851374</link>
+      <description>&lt;p&gt;Lol, lmao even.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha4wMENW4AANxRJ.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Lol, lmao even.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha4wMENW4AANxRJ.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/reddit_lies/status/2138699859699851374</guid>
+      <pubDate>Thu, 31 Dec 2026 18:12:36 +0000</pubDate>
+    </item>
     <item>
       <title>我们没有给予蒂姆·沃尔兹足够的信任。他正在一一消灭D市，阻止人口增长并使其停滞不前</title>
       <link>https://x.com/reddit_lies/status/2138689390209577093</link>
@@ -1020,16 +1030,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaobbIRWUAAVT1t.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/reddit_lies/status/2137551128032059875</guid>
       <pubDate>Mon, 28 Dec 2026 14:07:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>None of this happened.关于赛博卡车的纯粹粉丝小说。</title>
-      <link>https://x.com/reddit_lies/status/2137535961919570025</link>
-      <description>&lt;p&gt;None of this happened.关于赛博卡车的纯粹粉丝小说。&lt;/p&gt;&lt;p&gt;None of this happened. Pure fan fiction about a cybertruck.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaoNoUeXwAAoSVp.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;None of this happened.关于赛博卡车的纯粹粉丝小说。&lt;/p&gt;&lt;p&gt;None of this happened. Pure fan fiction about a cybertruck.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaoNoUeXwAAoSVp.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/reddit_lies/status/2137535961919570025</guid>
-      <pubDate>Mon, 28 Dec 2026 13:07:41 +0000</pubDate>
     </item>
   </channel>
 </rss>

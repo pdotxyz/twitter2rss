@@ -6,7 +6,25 @@
     <description>Posts from x.com/lidangzzz</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 31 Dec 2026 17:52:14 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 18:53:15 +0000</lastBuildDate>
+    <item>
+      <title>我跟你们不一样，我每次直播解答世间万物的时候，必说一次，必发视频，从来不嫌烦。 </title>
+      <link>https://x.com/lidangzzz/status/2138710088290378111</link>
+      <description>&lt;p&gt;我跟你们不一样，我每次直播解答世间万物的时候，必说一次，必发视频，从来不嫌烦。&lt;br/&gt;&lt;br/&gt;拿了奖就必须说。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/R3YYY_evio/status/2138696033555366019"&gt;@R3YYY_evio&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我高中也有bio&amp;amp;math的....hhh都是嘉豪组织是吗😂组乐队吧&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;我跟你们不一样，我每次直播解答世间万物的时候，必说一次，必发视频，从来不嫌烦。&lt;br/&gt;&lt;br/&gt;拿了奖就必须说。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/R3YYY_evio/status/2138696033555366019"&gt;@R3YYY_evio&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我高中也有bio&amp;amp;math的....hhh都是嘉豪组织是吗😂组乐队吧&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2138710088290378111</guid>
+      <pubDate>Thu, 31 Dec 2026 18:53:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>我们现在认真讨论一个问题。 从heuristic learning的路线出发，我从古典machine learn</title>
+      <link>https://x.com/lidangzzz/status/2138699426839277805</link>
+      <description>&lt;p&gt;我们现在认真讨论一个问题。&lt;br/&gt;&lt;br/&gt;从heuristic learning的路线出发，我从古典machine learning的方法和大规模规则分支的方法，摸到了300M BERT的门槛，&lt;br/&gt;&lt;br/&gt;党哥的亲学弟 @ShuaizhiC54843 从纯粹rule based的方法出发，摸到了Qwen 2.5 0.5B的门槛，&lt;br/&gt;&lt;br/&gt;两个路线除了都体现了规格严格、功夫到家的校训以外，&lt;br/&gt;&lt;br/&gt;也都指向了同一个问题，就是heuristic learning出现了不到一周时间，已经要剑指先进LLM的一些场景了。&lt;br/&gt;&lt;br/&gt;如果heuristic learning未来能逐渐创造出policy system，并且足够聪明，那么heuristic learning本身不仅可能完全可以实现RSI，&lt;br/&gt;&lt;br/&gt;而且我可以断定的是，一定比几千上万张GPU糊一套非常复杂笨重的infrastructure然后每个环节靠Agent以及human in the loop来semi supervised进化要高效得多。&lt;br/&gt;&lt;br/&gt;如果最终所谓的AGI、SuperIntelligence可以在一个超级大超级昂贵的LLM，&lt;br/&gt;&lt;br/&gt;和一个非常复杂的一堆古典ML、embedding、古典feature、手写巨大庞大复杂逻辑但并不需要任何万卡GPU集群只需要大量机器和大量小GPU和CPU SIMD加速的heuristic learning中缓慢迭代出来，&lt;br/&gt;&lt;br/&gt;那么后者一定是RSI各种途径里最便宜实惠的一个，有可能实现对OpenAI、Anthropic、gemini、deepseek、kimi、GLM、华为盘古工业大模型的弯道超车。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;我们现在认真讨论一个问题。&lt;br/&gt;&lt;br/&gt;从heuristic learning的路线出发，我从古典machine learning的方法和大规模规则分支的方法，摸到了300M BERT的门槛，&lt;br/&gt;&lt;br/&gt;党哥的亲学弟 @ShuaizhiC54843 从纯粹rule based的方法出发，摸到了Qwen 2.5 0.5B的门槛，&lt;br/&gt;&lt;br/&gt;两个路线除了都体现了规格严格、功夫到家的校训以外，&lt;br/&gt;&lt;br/&gt;也都指向了同一个问题，就是heuristic learning出现了不到一周时间，已经要剑指先进LLM的一些场景了。&lt;br/&gt;&lt;br/&gt;如果heuristic learning未来能逐渐创造出policy system，并且足够聪明，那么heuristic learning本身不仅可能完全可以实现RSI，&lt;br/&gt;&lt;br/&gt;而且我可以断定的是，一定比几千上万张GPU糊一套非常复杂笨重的infrastructure然后每个环节靠Agent以及human in the loop来semi supervised进化要高效得多。&lt;br/&gt;&lt;br/&gt;如果最终所谓的AGI、SuperIntelligence可以在一个超级大超级昂贵的LLM，&lt;br/&gt;&lt;br/&gt;和一个非常复杂的一堆古典ML、embedding、古典feature、手写巨大庞大复杂逻辑但并不需要任何万卡GPU集群只需要大量机器和大量小GPU和CPU SIMD加速的heuristic learning中缓慢迭代出来，&lt;br/&gt;&lt;br/&gt;那么后者一定是RSI各种途径里最便宜实惠的一个，有可能实现对OpenAI、Anthropic、gemini、deepseek、kimi、GLM、华为盘古工业大模型的弯道超车。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2138699426839277805</guid>
+      <pubDate>Thu, 31 Dec 2026 18:10:53 +0000</pubDate>
+    </item>
     <item>
       <title>heuristic learning已经追上了qwen的小模型了， 党哥在深工哈的亲学弟，在党哥发布成</title>
       <link>https://x.com/lidangzzz/status/2138694737003413613</link>
@@ -926,22 +944,6 @@
       <content:encoded>&lt;p&gt;祝大家圣诞节快乐，感恩节快乐，万圣节快乐，生日快乐，旅游快乐，假期快乐，抖音快乐，旅游快乐，小酌快乐，聚餐快乐，游戏快乐，做爱快乐。&lt;br/&gt;&lt;br/&gt;祝大家在每一个能让你开心的日子和场景里，都能无比快乐，快乐到升天。&lt;br/&gt;&lt;br/&gt;你的快乐是专属于你自己的快乐，比世界上任何宏大叙事和意识形态都重要一万倍。&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/lidangzzz/status/2136443740273185034</guid>
       <pubDate>Fri, 25 Dec 2026 12:47:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>为什么有人要拿长津湖压着年轻人过圣诞节？ 因为消费主义是最解放、最自由、最商业化</title>
-      <link>https://x.com/lidangzzz/status/2136440543957692653</link>
-      <description>&lt;p&gt;为什么有人要拿长津湖压着年轻人过圣诞节？&lt;br/&gt;&lt;br/&gt;因为消费主义是最解放、最自由、最商业化的形态，圣诞节就是消费主义拉满到极致的终点。&lt;br/&gt;&lt;br/&gt;尤其在中国，圣诞节不用滚回农村县城老家挨家挨户拜年，年轻人在一二线大城市聚一起逛街、喝奶茶、大吃特吃、买各种礼物，穿各种衣服。&lt;br/&gt;&lt;br/&gt;在反消费主义的一些人眼里， 包括老人，包括保守主义，包括压根没有渠道融入进来的你们在县城农村的那些同学，看到你们聚一起吃喝玩乐，比杀了他们亲妈还难受。&lt;br/&gt;&lt;br/&gt;前几年他们的方法就是拿“不过洋节”、“毛泽东诞辰”打压你们，现在有了长津湖，直接拿起“长津湖”来打压你们，&lt;br/&gt;&lt;br/&gt;说到底，这批人既然消灭不了你们消费主义的爽感快感，就互相抱团取暖，拿另一种匪夷所思的政治正确来压你们，至少先在网络上把声势吵起来，来恶心过圣诞节的这批城市青年，并且互相印证自己舆论价值观的正确性。&lt;br/&gt;&lt;br/&gt;既然我不开心，我就让那些在一线大城市立起来圣诞树的大商场里开心吃喝玩乐的那批人像吃了屎一样恶心——你们恶心了，我就开心了。&lt;br/&gt;&lt;br/&gt;这才是他们的真实目的。&lt;br/&gt;&lt;br/&gt;其实官方如果想刺激经济，圣诞节是一个非常好的时间点，&lt;br/&gt;&lt;br/&gt;因为冬季是典型实体社会消费零售收缩的时期，圣诞节恰好是所有年轻人呆在一线大城市的时候，不用回老家县城，能轻松让每个年轻人吃喝玩乐买衣服买香水开房一晚上平均花出去1000块钱，&lt;br/&gt;&lt;br/&gt;这在整个冬天都是极其稀缺的商业驱动力。&lt;br/&gt;&lt;br/&gt;可惜官方实际的态度是谨慎派，默许“不过洋节”、“长津湖战役”、“毛泽东诞辰”这种东西满天飞，甚至有些地方区县级直接下令，全面禁止商场装饰圣诞树搞圣诞节运营，把自发的商业运营彻底掐死了。&lt;br/&gt;&lt;br/&gt;结果就是以前热热闹闹出来吃喝消费的商业综合体，现在圣诞树没了，内部装饰没了，穿圣诞老人衣服的大批NPC运营也没了，一个个商场大屏幕苦大仇深地纪念长津湖、纪念毛泽东、纪念各种学术造假的院士。&lt;br/&gt;&lt;br/&gt;那他妈谁还来逛商场，一抬头就恶心你，只能大家整个冬天不消费了。&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;为什么有人要拿长津湖压着年轻人过圣诞节？&lt;br/&gt;&lt;br/&gt;因为消费主义是最解放、最自由、最商业化的形态，圣诞节就是消费主义拉满到极致的终点。&lt;br/&gt;&lt;br/&gt;尤其在中国，圣诞节不用滚回农村县城老家挨家挨户拜年，年轻人在一二线大城市聚一起逛街、喝奶茶、大吃特吃、买各种礼物，穿各种衣服。&lt;br/&gt;&lt;br/&gt;在反消费主义的一些人眼里， 包括老人，包括保守主义，包括压根没有渠道融入进来的你们在县城农村的那些同学，看到你们聚一起吃喝玩乐，比杀了他们亲妈还难受。&lt;br/&gt;&lt;br/&gt;前几年他们的方法就是拿“不过洋节”、“毛泽东诞辰”打压你们，现在有了长津湖，直接拿起“长津湖”来打压你们，&lt;br/&gt;&lt;br/&gt;说到底，这批人既然消灭不了你们消费主义的爽感快感，就互相抱团取暖，拿另一种匪夷所思的政治正确来压你们，至少先在网络上把声势吵起来，来恶心过圣诞节的这批城市青年，并且互相印证自己舆论价值观的正确性。&lt;br/&gt;&lt;br/&gt;既然我不开心，我就让那些在一线大城市立起来圣诞树的大商场里开心吃喝玩乐的那批人像吃了屎一样恶心——你们恶心了，我就开心了。&lt;br/&gt;&lt;br/&gt;这才是他们的真实目的。&lt;br/&gt;&lt;br/&gt;其实官方如果想刺激经济，圣诞节是一个非常好的时间点，&lt;br/&gt;&lt;br/&gt;因为冬季是典型实体社会消费零售收缩的时期，圣诞节恰好是所有年轻人呆在一线大城市的时候，不用回老家县城，能轻松让每个年轻人吃喝玩乐买衣服买香水开房一晚上平均花出去1000块钱，&lt;br/&gt;&lt;br/&gt;这在整个冬天都是极其稀缺的商业驱动力。&lt;br/&gt;&lt;br/&gt;可惜官方实际的态度是谨慎派，默许“不过洋节”、“长津湖战役”、“毛泽东诞辰”这种东西满天飞，甚至有些地方区县级直接下令，全面禁止商场装饰圣诞树搞圣诞节运营，把自发的商业运营彻底掐死了。&lt;br/&gt;&lt;br/&gt;结果就是以前热热闹闹出来吃喝消费的商业综合体，现在圣诞树没了，内部装饰没了，穿圣诞老人衣服的大批NPC运营也没了，一个个商场大屏幕苦大仇深地纪念长津湖、纪念毛泽东、纪念各种学术造假的院士。&lt;br/&gt;&lt;br/&gt;那他妈谁还来逛商场，一抬头就恶心你，只能大家整个冬天不消费了。&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2136440543957692653</guid>
-      <pubDate>Fri, 25 Dec 2026 12:34:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>解答世间万物（不要用蓝牙耳机） https://x.com/i/spaces/1OdydOQZEKLAdZ</title>
-      <link>https://x.com/lidangzzz/status/2136426165338333502</link>
-      <description>&lt;p&gt;解答世间万物（不要用蓝牙耳机） https://x.com/i/spaces/1OdydOQZEKLAdZ&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;解答世间万物（不要用蓝牙耳机） https://x.com/i/spaces/1OdydOQZEKLAdZ&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2136426165338333502</guid>
-      <pubDate>Fri, 25 Dec 2026 11:37:45 +0000</pubDate>
     </item>
   </channel>
 </rss>
