@@ -6,7 +6,15 @@
     <description>Posts from x.com/fchimpai</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 14:23:19 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 10:35:34 +0000</lastBuildDate>
+    <item>
+      <title>Pi Web 0.27.0 发布，新版重点是性能和手机访问。 性能优化 · 跑 1500 步的长任务，页</title>
+      <link>https://x.com/fchimpai/status/2138584844372201942</link>
+      <description>&lt;p&gt;Pi Web 0.27.0 发布，新版重点是性能和手机访问。&lt;br/&gt;&lt;br/&gt;性能优化&lt;br/&gt;· 跑 1500 步的长任务，页面主线程占用从 51% 降到 13%，内存省一半以上&lt;br/&gt;· 同时启动 8 个长会话，从 0.6 秒降到 0.1 秒&lt;br/&gt;· 同时开 12 个运行中的标签页也不卡，以前 6 个就会失去响应&lt;br/&gt;&lt;br/&gt;手机访问&lt;br/&gt;· 远距离连接快了 10 倍以上（模拟网络实测，1 MB 从 7.6 秒降到 0.6 秒）&lt;br/&gt;· 任务跑完或等你回答时，手机会收到通知&lt;br/&gt;· 手机和电脑无法直连时，自动走中转&lt;br/&gt;&lt;br/&gt;小玩具：装上远程桌面插件，在手机上就能看到并操作家里的 Mac 或 Windows 电脑。&lt;br/&gt;&lt;br/&gt;⚠️ 用手机访问的朋友，电脑端和安卓应用要一起更新：桌面版 0.27.0 + 安卓 0.10.0。&lt;br/&gt;&lt;br/&gt;完整说明&lt;br/&gt;https://github.com/agegr/pi-web/releases/tag/v0.27.0&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Pi Web 0.27.0 发布，新版重点是性能和手机访问。&lt;br/&gt;&lt;br/&gt;性能优化&lt;br/&gt;· 跑 1500 步的长任务，页面主线程占用从 51% 降到 13%，内存省一半以上&lt;br/&gt;· 同时启动 8 个长会话，从 0.6 秒降到 0.1 秒&lt;br/&gt;· 同时开 12 个运行中的标签页也不卡，以前 6 个就会失去响应&lt;br/&gt;&lt;br/&gt;手机访问&lt;br/&gt;· 远距离连接快了 10 倍以上（模拟网络实测，1 MB 从 7.6 秒降到 0.6 秒）&lt;br/&gt;· 任务跑完或等你回答时，手机会收到通知&lt;br/&gt;· 手机和电脑无法直连时，自动走中转&lt;br/&gt;&lt;br/&gt;小玩具：装上远程桌面插件，在手机上就能看到并操作家里的 Mac 或 Windows 电脑。&lt;br/&gt;&lt;br/&gt;⚠️ 用手机访问的朋友，电脑端和安卓应用要一起更新：桌面版 0.27.0 + 安卓 0.10.0。&lt;br/&gt;&lt;br/&gt;完整说明&lt;br/&gt;https://github.com/agegr/pi-web/releases/tag/v0.27.0&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/fchimpai/status/2138584844372201942</guid>
+      <pubDate>Thu, 31 Dec 2026 10:35:34 +0000</pubDate>
+    </item>
     <item>
       <title>Claude内置的 Umber Finch 模块在 Windows 上发起153次系统查询，生成了一份包含136个</title>
       <link>https://x.com/fchimpai/status/2138279771809501383</link>
