@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 16:50:56 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:09:40 +0000</lastBuildDate>
+    <item>
+      <title>这谁能绷住，伊朗首个前沿人工智能模型……</title>
+      <link>https://x.com/geekbb/status/2138412233860514285</link>
+      <description>&lt;p&gt;这谁能绷住，伊朗首个前沿人工智能模型……&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/EryxDev/status/2138003356324921467"&gt;@EryxDev&lt;/a&gt;&lt;/p&gt;&lt;p&gt;امروز رسماً از Melli 1.0 رونمایی می‌کنیم؛ اولین مدل هوش مصنوعی Frontier ایرانی. 🇮🇷&lt;br/&gt;به لطف تلاش های شبانه روزی مهندسان غیور ایران زمین؛ بعد از ۸ ماه تحقیق و توسعه متداوم بالاخره مدل بومی ″ ملّی 1.0 ″ آماده افتخار آفرینی‌ای تاریخی شد.&lt;br/&gt;آنچه را که عیان است چه حاجت به بیان است.&lt;/p&gt;&lt;p&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHau17nHW0AAKPHB.jpg%3Fname%3Dorig&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;这谁能绷住，伊朗首个前沿人工智能模型……&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/EryxDev/status/2138003356324921467"&gt;@EryxDev&lt;/a&gt;&lt;/p&gt;&lt;p&gt;امروز رسماً از Melli 1.0 رونمایی می‌کنیم؛ اولین مدل هوش مصنوعی Frontier ایرانی. 🇮🇷&lt;br/&gt;به لطف تلاش های شبانه روزی مهندسان غیور ایران زمین؛ بعد از ۸ ماه تحقیق و توسعه متداوم بالاخره مدل بومی ″ ملّی 1.0 ″ آماده افتخار آفرینی‌ای تاریخی شد.&lt;br/&gt;آنچه را که عیان است چه حاجت به بیان است.&lt;/p&gt;&lt;p&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHau17nHW0AAKPHB.jpg%3Fname%3Dorig&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2138412233860514285</guid>
+      <pubDate>Wed, 30 Dec 2026 23:09:40 +0000</pubDate>
+    </item>
     <item>
       <title>RT @lewangx: 开野远程的服务器端代码开源了，MIT 协议，这是一个100% 由 AI 制作的远程桌面程序，P</title>
       <link>https://x.com/lewangx/status/2138316918948061482</link>
@@ -1062,16 +1072,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2131588447894970368/img/5Sys2Iz_5el-ih13.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2131589105733763319</guid>
       <pubDate>Sat, 12 Dec 2026 03:17:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>让 macOS 用户直接在菜单栏里看清 sing-box 每条连接对应的应用、出站节点以及 Tailsc</title>
-      <link>https://x.com/geekbb/status/2131575078009831770</link>
-      <description>&lt;p&gt;让 macOS 用户直接在菜单栏里看清 sing-box 每条连接对应的应用、出站节点以及 Tailscale 走直连还是 DERP 中继。&lt;br/&gt;&lt;br/&gt;https://github.com/LuciusChen/hopiris&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZTgImcaoAA47Iy.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;让 macOS 用户直接在菜单栏里看清 sing-box 每条连接对应的应用、出站节点以及 Tailscale 走直连还是 DERP 中继。&lt;br/&gt;&lt;br/&gt;https://github.com/LuciusChen/hopiris&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZTgImcaoAA47Iy.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2131575078009831770</guid>
-      <pubDate>Sat, 12 Dec 2026 02:21:16 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -6,7 +6,23 @@
     <description>Posts from x.com/unusual_whales</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 22:58:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:43:37 +0000</lastBuildDate>
+    <item>
+      <title>突发新闻：据美国有线电视新闻网报道，中央情报局最近的评估发现古巴自制无人机无法到</title>
+      <link>https://x.com/unusual_whales/status/2138420777393570010</link>
+      <description>&lt;p&gt;突发新闻：据美国有线电视新闻网报道，中央情报局最近的评估发现古巴自制无人机无法到达美国大陆&lt;/p&gt;&lt;p&gt;BREAKING: Recent CIA assessment found Cuba&amp;#x27;s homemade drones could not reach the US mainland, per CNN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;突发新闻：据美国有线电视新闻网报道，中央情报局最近的评估发现古巴自制无人机无法到达美国大陆&lt;/p&gt;&lt;p&gt;BREAKING: Recent CIA assessment found Cuba&amp;#x27;s homemade drones could not reach the US mainland, per CNN&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/unusual_whales/status/2138420777393570010</guid>
+      <pubDate>Wed, 30 Dec 2026 23:43:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>《华尔街日报》报道称，公司正在利用人工智能来填补空缺职位，而不是解雇员工，Servic</title>
+      <link>https://x.com/unusual_whales/status/2138411444567949626</link>
+      <description>&lt;p&gt;《华尔街日报》报道称，公司正在利用人工智能来填补空缺职位，而不是解雇员工，ServiceNow 今年跳过了约 9,500 名计划招聘人员，Meta 取消了 6,000 个空缺职位。&lt;br/&gt;&lt;br/&gt;了解更多：https://unusualwhales.com/news/ai-hiring-freezes-elimination-jobs-servicenow-meta-wsj-2026-12-30&lt;/p&gt;&lt;p&gt;The Wall Street Journal reported that companies are using AI to leave jobs unfilled instead of laying workers off, with ServiceNow skipping about 9,500 planned hires this year and Meta canceling 6,000 open roles.&lt;br/&gt;&lt;br/&gt;Read more: https://unusualwhales.com/news/ai-hiring-freezes-eliminating-jobs-servicenow-meta-wsj-2026-12-30&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;《华尔街日报》报道称，公司正在利用人工智能来填补空缺职位，而不是解雇员工，ServiceNow 今年跳过了约 9,500 名计划招聘人员，Meta 取消了 6,000 个空缺职位。&lt;br/&gt;&lt;br/&gt;了解更多：https://unusualwhales.com/news/ai-hiring-freezes-elimination-jobs-servicenow-meta-wsj-2026-12-30&lt;/p&gt;&lt;p&gt;The Wall Street Journal reported that companies are using AI to leave jobs unfilled instead of laying workers off, with ServiceNow skipping about 9,500 planned hires this year and Meta canceling 6,000 open roles.&lt;br/&gt;&lt;br/&gt;Read more: https://unusualwhales.com/news/ai-hiring-freezes-eliminating-jobs-servicenow-meta-wsj-2026-12-30&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/unusual_whales/status/2138411444567949626</guid>
+      <pubDate>Wed, 30 Dec 2026 23:06:32 +0000</pubDate>
+    </item>
     <item>
       <title>这是 Unusual Whales 创始人 @unusual_Founder 关于如何交易期权的最后一堂介绍课。 </title>
       <link>https://x.com/unusual_whales/status/2138409294559404071</link>
@@ -828,22 +844,6 @@
       <content:encoded>&lt;p&gt;突发新闻：Anthropic、$ANT 证实 Claude Desktop 对一些用户的计算机进行了未公开的检查，收集硬件、网络和系统数据。&lt;/p&gt;&lt;p&gt;BREAKING: Anthropic, $ANT, confirmed Claude Desktop ran an undisclosed check on some users&amp;#x27; computers, gathering hardware, network and system data.&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/unusual_whales/status/2137644579335889189</guid>
       <pubDate>Mon, 28 Dec 2026 20:19:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>在开发人员发现隐藏的 Claude 桌面模块“Umber Finch”可以扫描用户的设备后，Anthropic</title>
-      <link>https://x.com/unusual_whales/status/2137638968661340487</link>
-      <description>&lt;p&gt;在开发人员发现隐藏的 Claude 桌面模块“Umber Finch”可以扫描用户的设备后，Anthropic、$ANT 禁用了该模块。&lt;br/&gt;&lt;br/&gt;Anthropic 表示，这是一次捕捉账户农场的测试。&lt;/p&gt;&lt;p&gt;Anthropic, $ANT, disabled a hidden Claude Desktop module, &amp;quot;Umber Finch,&amp;quot; after developers found it could scan users&amp;#x27; devices.&lt;br/&gt;&lt;br/&gt;Anthropic says it was a test to catch account farms.&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;在开发人员发现隐藏的 Claude 桌面模块“Umber Finch”可以扫描用户的设备后，Anthropic、$ANT 禁用了该模块。&lt;br/&gt;&lt;br/&gt;Anthropic 表示，这是一次捕捉账户农场的测试。&lt;/p&gt;&lt;p&gt;Anthropic, $ANT, disabled a hidden Claude Desktop module, &amp;quot;Umber Finch,&amp;quot; after developers found it could scan users&amp;#x27; devices.&lt;br/&gt;&lt;br/&gt;Anthropic says it was a test to catch account farms.&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/unusual_whales/status/2137638968661340487</guid>
-      <pubDate>Mon, 28 Dec 2026 19:57:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>特朗普总统谈古巴：“我们可能会一路走下去。” “它已经准备好崩溃了……我们不必这样做，</title>
-      <link>https://x.com/unusual_whales/status/2137634942251086322</link>
-      <description>&lt;p&gt;特朗普总统谈古巴：“我们可能会一路走下去。”&lt;br/&gt;&lt;br/&gt;“它已经准备好崩溃了……我们不必这样做，但我们已经准备好离开。古巴将获得自由。”&lt;br/&gt;&lt;br/&gt;特朗普还表示，他“没有听说”这次袭击违反了国际法，而是指责古巴违反了国际法。&lt;/p&gt;&lt;p&gt;President Trump on Cuba: &amp;quot;We may go all the way.&amp;quot;&lt;br/&gt;&lt;br/&gt;&amp;quot;It&amp;#x27;s ready to collapse... We don&amp;#x27;t have to, but we are prepared to go. Cuba will be free.&amp;quot;&lt;br/&gt;&lt;br/&gt;Trump also said he &amp;quot;hadn&amp;#x27;t heard&amp;quot; claims the strike violated international law, and accused Cuba of violating it instead.&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;特朗普总统谈古巴：“我们可能会一路走下去。”&lt;br/&gt;&lt;br/&gt;“它已经准备好崩溃了……我们不必这样做，但我们已经准备好离开。古巴将获得自由。”&lt;br/&gt;&lt;br/&gt;特朗普还表示，他“没有听说”这次袭击违反了国际法，而是指责古巴违反了国际法。&lt;/p&gt;&lt;p&gt;President Trump on Cuba: &amp;quot;We may go all the way.&amp;quot;&lt;br/&gt;&lt;br/&gt;&amp;quot;It&amp;#x27;s ready to collapse... We don&amp;#x27;t have to, but we are prepared to go. Cuba will be free.&amp;quot;&lt;br/&gt;&lt;br/&gt;Trump also said he &amp;quot;hadn&amp;#x27;t heard&amp;quot; claims the strike violated international law, and accused Cuba of violating it instead.&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/unusual_whales/status/2137634942251086322</guid>
-      <pubDate>Mon, 28 Dec 2026 19:41:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
