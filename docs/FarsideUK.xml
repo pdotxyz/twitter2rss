@@ -6,7 +6,17 @@
     <description>Posts from x.com/FarsideUK</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 31 Dec 2026 05:02:31 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 20:47:43 +0000</lastBuildDate>
+    <item>
+      <title>&gt; 奇怪的是，人们坚持我们将独立的 k1 放入新的地址类型中。为什么？ 我以为 @nic_car</title>
+      <link>https://x.com/FarsideUK/status/2138738896141754514</link>
+      <description>&lt;p&gt;&amp;gt; 奇怪的是，人们坚持我们将独立的 k1 放入新的地址类型中。为什么？&lt;br/&gt;&lt;br/&gt;我以为 @nic_carter 支持“加密敏捷性”......&lt;/p&gt;&lt;p&gt;&amp;gt; weird is people insisting we put standalone k1 in the new address type. Why?&lt;br/&gt;&lt;br/&gt;I thought @nic_carter supported &amp;quot;crypto agility&amp;quot;...&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/nic_carter/status/2138661045912707471"&gt;@nic_carter&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@kyletorpey 今天没有人建议我们弃用 k1 &lt;br/&gt;&lt;br/&gt;奇怪的是，人们坚持要求我们将独立的 k1 放入新的地址类型中。为什么？&lt;/p&gt;&lt;p&gt;@kyletorpey No one is suggesting we deprecate k1 today &lt;br/&gt;&lt;br/&gt;The thing that is weird is people insisting we put standalone k1 in the new address type. Why?&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;&amp;gt; 奇怪的是，人们坚持我们将独立的 k1 放入新的地址类型中。为什么？&lt;br/&gt;&lt;br/&gt;我以为 @nic_carter 支持“加密敏捷性”......&lt;/p&gt;&lt;p&gt;&amp;gt; weird is people insisting we put standalone k1 in the new address type. Why?&lt;br/&gt;&lt;br/&gt;I thought @nic_carter supported &amp;quot;crypto agility&amp;quot;...&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/nic_carter/status/2138661045912707471"&gt;@nic_carter&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@kyletorpey 今天没有人建议我们弃用 k1 &lt;br/&gt;&lt;br/&gt;奇怪的是，人们坚持要求我们将独立的 k1 放入新的地址类型中。为什么？&lt;/p&gt;&lt;p&gt;@kyletorpey No one is suggesting we deprecate k1 today &lt;br/&gt;&lt;br/&gt;The thing that is weird is people insisting we put standalone k1 in the new address type. Why?&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/FarsideUK/status/2138738896141754514</guid>
+      <pubDate>Thu, 31 Dec 2026 20:47:43 +0000</pubDate>
+    </item>
     <item>
       <title>𝗕𝗶𝘁𝗰𝗼𝗶𝗻 𝗘𝗧𝗙 𝗙𝗹𝗼𝘄 (𝗨𝗦$ 𝗺𝗶𝗹𝗹𝗶𝗼𝗻) – 2026-12-30 TOTAL NET FLOW: 53.2 IBIT: -8.7 比特</title>
       <link>https://x.com/FarsideUK/status/2138501028010201469</link>
@@ -882,14 +892,6 @@
       <content:encoded>&lt;p&gt;Solana ETF 每日流量 - 美元&lt;br/&gt;&lt;br/&gt;21 股 ($TSOL): 0 百万&lt;/p&gt;&lt;p&gt;Solana ETF Daily Flow - US$&lt;br/&gt;&lt;br/&gt;21 Shares ($TSOL): 0 million&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/FarsideUK/status/2137712556802285650</guid>
       <pubDate>Tue, 29 Dec 2026 00:49:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>以太坊 ETF 每日流量 - 美元 按位 ($ETHW): 0 百万</title>
-      <link>https://x.com/FarsideUK/status/2137712550670152163</link>
-      <description>&lt;p&gt;以太坊 ETF 每日流量 - 美元&lt;br/&gt;&lt;br/&gt;按位 ($ETHW): 0 百万&lt;/p&gt;&lt;p&gt;Ethereum ETF Daily Flow - US$&lt;br/&gt;&lt;br/&gt;Bitwise ($ETHW): 0 million&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;以太坊 ETF 每日流量 - 美元&lt;br/&gt;&lt;br/&gt;按位 ($ETHW): 0 百万&lt;/p&gt;&lt;p&gt;Ethereum ETF Daily Flow - US$&lt;br/&gt;&lt;br/&gt;Bitwise ($ETHW): 0 million&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/FarsideUK/status/2137712550670152163</guid>
-      <pubDate>Tue, 29 Dec 2026 00:49:23 +0000</pubDate>
     </item>
   </channel>
 </rss>
