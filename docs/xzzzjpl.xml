@@ -6,7 +6,15 @@
     <description>Posts from x.com/xzzzjpl</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 23:51:46 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 01:42:39 +0000</lastBuildDate>
+    <item>
+      <title>油管频道推出了《鲁社长快评》序列，主要是针对一些时政热点进行简短的、快速评论，剪</title>
+      <link>https://x.com/xzzzjpl/status/2138450733309788523</link>
+      <description>&lt;p&gt;油管频道推出了《鲁社长快评》序列，主要是针对一些时政热点进行简短的、快速评论，剪辑主要是借助claude，感谢AI，让我摆脱了一直以来的剪辑瓶颈。以下第一期，欢迎大家提意见，也欢迎ai高手过来指导下我这个老登：&lt;br/&gt;https://youtu.be/L7hrcJTj13g&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;油管频道推出了《鲁社长快评》序列，主要是针对一些时政热点进行简短的、快速评论，剪辑主要是借助claude，感谢AI，让我摆脱了一直以来的剪辑瓶颈。以下第一期，欢迎大家提意见，也欢迎ai高手过来指导下我这个老登：&lt;br/&gt;https://youtu.be/L7hrcJTj13g&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/xzzzjpl/status/2138450733309788523</guid>
+      <pubDate>Thu, 31 Dec 2026 01:42:39 +0000</pubDate>
+    </item>
     <item>
       <title>假如谭秦东和鸿茅药酒的纠纷发生在美国………</title>
       <link>https://x.com/xzzzjpl/status/2138422828362072240</link>
@@ -944,14 +952,6 @@
       <content:encoded>&lt;p&gt;&amp;quot;破山中贼易，破心中贼难&amp;quot;—王阳明。&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/xzzzjpl/status/2131201631152931203</guid>
       <pubDate>Fri, 11 Dec 2026 01:37:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>@TaoRay @Alex_perception @NanshanTalk @LenardReads</title>
-      <link>https://x.com/xzzzjpl/status/2131022845702779113</link>
-      <description>&lt;p&gt;@TaoRay @Alex_perception @NanshanTalk @LenardReads&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;@TaoRay @Alex_perception @NanshanTalk @LenardReads&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/xzzzjpl/status/2131022845702779113</guid>
-      <pubDate>Thu, 10 Dec 2026 13:46:53 +0000</pubDate>
     </item>
   </channel>
 </rss>
