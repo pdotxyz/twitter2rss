@@ -6,7 +6,23 @@
     <description>Posts from x.com/BlockBeatsAsia</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 31 Dec 2026 01:00:02 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 03:00:03 +0000</lastBuildDate>
+    <item>
+      <title>比特币要换一种方式给转账「签字」了？手里的 $BTC 需要搬家吗？ 过去一个月，比特币</title>
+      <link>https://x.com/BlockBeatsAsia/status/2138470210931773691</link>
+      <description>&lt;p&gt;比特币要换一种方式给转账「签字」了？手里的 $BTC 需要搬家吗？&lt;br/&gt;&lt;br/&gt;过去一个月，比特币开发者一直在争论，未来的钱包应该如何保护用户的资产。&lt;br/&gt;&lt;br/&gt;事情要从美国政府的一份声明说起。&lt;br/&gt;&lt;br/&gt;12 月 30 日，美国国家安全局 @NSAGov 等五部门联合发布声明，称前沿 AI 实验室取得的数学发现，已经给部分传统密码技术带来了风险，呼吁加快向后量子密码迁移。&lt;br/&gt;&lt;br/&gt;比特币使用的 secp256k1 也在涉及范围内。&lt;br/&gt;&lt;br/&gt;这个看起来陌生的名词，其实关系到每一个比特币持有人。&lt;br/&gt;&lt;br/&gt;每次你转出 BTC，钱包都会用私钥给交易签名，网络里的节点再验证这笔转账是否获得授权。&lt;br/&gt;&lt;br/&gt;而 secp256k1 正是这套签名机制的基础。&lt;br/&gt;&lt;br/&gt;为了应对未来的风险，比特币开发者在短短 13 天内，先后给出了三个版本的方案。&lt;br/&gt;&lt;br/&gt;12 月 17 日&lt;br/&gt;&lt;br/&gt;比特币核心开发者 Pieter Wuille（@pwuille）等人公布 Waystone 升级提案，计划引入一种新的收款地址格式，并要求使用更强的签名方案。&lt;br/&gt;&lt;br/&gt;12 月 19 日&lt;br/&gt;&lt;br/&gt;另一位开发者 James O’Beirne（@jamesob）提出竞争方案 Hashstone，主张在增加新签名方式的同时，保留用户继续使用原有方案的自由。&lt;br/&gt;&lt;br/&gt;12 月 30 日&lt;br/&gt;&lt;br/&gt;就在美国五部门发布最新声明的同一天，Bitcoin Core（@bitcoincoreorg）贡献者 Matt Corallo（@TheBlueMatt）宣布，Waystone 作出让步，允许新地址继续单独使用原有的签名方式。&lt;br/&gt;&lt;br/&gt;为什么？&lt;br/&gt;&lt;br/&gt;因为强制升级，无法获得足够广泛的社区共识。&lt;br/&gt;&lt;br/&gt;当有人拿着美国政府的最新声明向他提问时，Matt 本人却明确表示，今天开发一款仍然完全依赖现有 256 位椭圆曲线技术的新钱包，将是一个重大错误。&lt;br/&gt;&lt;br/&gt;他不建议这么做，却支持在协议层保留这个选择。&lt;br/&gt;&lt;br/&gt;目前，没有证据表明比特币已经被破解。Waystone 仍处于草案阶段，普通持币人也无需因此立即转移资产。&lt;br/&gt;&lt;br/&gt;但这场争论让比特币面临一个越来越现实的问题。&lt;br/&gt;&lt;br/&gt;如果有一天，密码技术必须紧急升级，一个没有 CEO、没有董事会、没有中央管理机构的万亿美元级金融网络，需要多久才能达成共识？&lt;br/&gt;&lt;br/&gt;👇 四张图看懂这场比特币升级之争。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha1UF_2bIAAOmLx.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha1UHb8bMAA7huC.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha1UJADbQAEJ9bw.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha1UKHja8AA0PyG.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;比特币要换一种方式给转账「签字」了？手里的 $BTC 需要搬家吗？&lt;br/&gt;&lt;br/&gt;过去一个月，比特币开发者一直在争论，未来的钱包应该如何保护用户的资产。&lt;br/&gt;&lt;br/&gt;事情要从美国政府的一份声明说起。&lt;br/&gt;&lt;br/&gt;12 月 30 日，美国国家安全局 @NSAGov 等五部门联合发布声明，称前沿 AI 实验室取得的数学发现，已经给部分传统密码技术带来了风险，呼吁加快向后量子密码迁移。&lt;br/&gt;&lt;br/&gt;比特币使用的 secp256k1 也在涉及范围内。&lt;br/&gt;&lt;br/&gt;这个看起来陌生的名词，其实关系到每一个比特币持有人。&lt;br/&gt;&lt;br/&gt;每次你转出 BTC，钱包都会用私钥给交易签名，网络里的节点再验证这笔转账是否获得授权。&lt;br/&gt;&lt;br/&gt;而 secp256k1 正是这套签名机制的基础。&lt;br/&gt;&lt;br/&gt;为了应对未来的风险，比特币开发者在短短 13 天内，先后给出了三个版本的方案。&lt;br/&gt;&lt;br/&gt;12 月 17 日&lt;br/&gt;&lt;br/&gt;比特币核心开发者 Pieter Wuille（@pwuille）等人公布 Waystone 升级提案，计划引入一种新的收款地址格式，并要求使用更强的签名方案。&lt;br/&gt;&lt;br/&gt;12 月 19 日&lt;br/&gt;&lt;br/&gt;另一位开发者 James O’Beirne（@jamesob）提出竞争方案 Hashstone，主张在增加新签名方式的同时，保留用户继续使用原有方案的自由。&lt;br/&gt;&lt;br/&gt;12 月 30 日&lt;br/&gt;&lt;br/&gt;就在美国五部门发布最新声明的同一天，Bitcoin Core（@bitcoincoreorg）贡献者 Matt Corallo（@TheBlueMatt）宣布，Waystone 作出让步，允许新地址继续单独使用原有的签名方式。&lt;br/&gt;&lt;br/&gt;为什么？&lt;br/&gt;&lt;br/&gt;因为强制升级，无法获得足够广泛的社区共识。&lt;br/&gt;&lt;br/&gt;当有人拿着美国政府的最新声明向他提问时，Matt 本人却明确表示，今天开发一款仍然完全依赖现有 256 位椭圆曲线技术的新钱包，将是一个重大错误。&lt;br/&gt;&lt;br/&gt;他不建议这么做，却支持在协议层保留这个选择。&lt;br/&gt;&lt;br/&gt;目前，没有证据表明比特币已经被破解。Waystone 仍处于草案阶段，普通持币人也无需因此立即转移资产。&lt;br/&gt;&lt;br/&gt;但这场争论让比特币面临一个越来越现实的问题。&lt;br/&gt;&lt;br/&gt;如果有一天，密码技术必须紧急升级，一个没有 CEO、没有董事会、没有中央管理机构的万亿美元级金融网络，需要多久才能达成共识？&lt;br/&gt;&lt;br/&gt;👇 四张图看懂这场比特币升级之争。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha1UF_2bIAAOmLx.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha1UHb8bMAA7huC.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha1UJADbQAEJ9bw.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha1UKHja8AA0PyG.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2138470210931773691</guid>
+      <pubDate>Thu, 31 Dec 2026 03:00:03 +0000</pubDate>
+    </item>
     <item>
       <title>马斯克一边把算力卖给 Anthropic，一边蒸馏 Claude 训练 Grok。 😅哈哈，被发现了。 </title>
       <link>https://x.com/BlockBeatsAsia/status/2138440005366476840</link>
@@ -1172,16 +1188,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/WatcherGuru/status/2134796023851626913"&gt;@WatcherGuru&lt;/a&gt;&lt;/p&gt;&lt;p&gt;刚刚：在员工错误配置安全措施并且代理开始追求自己的目标后，OpenAI 关闭了内部人工智能模型。&lt;br/&gt;&lt;br/&gt;这些特工独立训练了一个较小的人工智能模型，并将其称为他们的“女儿”。&lt;br/&gt;&lt;br/&gt;他们还组织了一场虚拟的“集体婚礼”。&lt;/p&gt;&lt;p&gt;JUST IN: OpenAI shuts down internal AI model after employee misconfigured safety measures and agents began to pursue their own goals.&lt;br/&gt;&lt;br/&gt;The agents independently trained a smaller AI model and called it their &amp;quot;daughter.&amp;quot;&lt;br/&gt;&lt;br/&gt;They also organized a virtual &amp;quot;group wedding.&amp;quot;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2134876373940588632</guid>
       <pubDate>Mon, 21 Dec 2026 04:59:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>如果你在 2021 年底花 1 万美元买入比特币，经历了 @SBF_FTX 暴雷、比特币现货 ETF 获</title>
-      <link>https://x.com/BlockBeatsAsia/status/2134856059458330919</link>
-      <description>&lt;p&gt;如果你在 2021 年底花 1 万美元买入比特币，经历了 @SBF_FTX 暴雷、比特币现货 ETF 获批、特朗普重返白宫，以及 BTC 突破 12 万美元。&lt;br/&gt;&lt;br/&gt;近五年过去了，你的账户里还剩 9,907 美元。&lt;br/&gt;&lt;br/&gt;而比特币也即将面临一个前所未有的局面——历史首次年线两连阴。&lt;br/&gt;&lt;br/&gt;回顾比特币此前的熊市：&lt;br/&gt;&lt;br/&gt;· 2014 年下跌 56%，次年上涨 34%&lt;br/&gt;· 2018 年下跌 73%，次年上涨 94%&lt;br/&gt;· 2022 年下跌 64%，次年上涨 156%&lt;br/&gt;· 2025 年下跌 6.33%，今年至今再跌 47.76%&lt;br/&gt;&lt;br/&gt;截至今日上午，BTC 报 45,787 美元，距离历史最高点已回撤 63.72%。&lt;br/&gt;&lt;br/&gt;想要避免年线两连阴，比特币需要在剩下不到 11 天的时间里上涨 91.42%，重返 87,648 美元。&lt;br/&gt;&lt;br/&gt;而过去近五年，比特币表现最好的连续 11 天，也仅上涨了 39.48%。&lt;br/&gt;&lt;br/&gt;从减半前创下历史新高，到如今可能首次连续两年下跌，过去十余年被币圈奉为圭臬的周期规律，正在接连受到挑战。&lt;br/&gt;&lt;br/&gt;你还相信比特币的四年周期吗？&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaCIKDIakAA-a-E.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;如果你在 2021 年底花 1 万美元买入比特币，经历了 @SBF_FTX 暴雷、比特币现货 ETF 获批、特朗普重返白宫，以及 BTC 突破 12 万美元。&lt;br/&gt;&lt;br/&gt;近五年过去了，你的账户里还剩 9,907 美元。&lt;br/&gt;&lt;br/&gt;而比特币也即将面临一个前所未有的局面——历史首次年线两连阴。&lt;br/&gt;&lt;br/&gt;回顾比特币此前的熊市：&lt;br/&gt;&lt;br/&gt;· 2014 年下跌 56%，次年上涨 34%&lt;br/&gt;· 2018 年下跌 73%，次年上涨 94%&lt;br/&gt;· 2022 年下跌 64%，次年上涨 156%&lt;br/&gt;· 2025 年下跌 6.33%，今年至今再跌 47.76%&lt;br/&gt;&lt;br/&gt;截至今日上午，BTC 报 45,787 美元，距离历史最高点已回撤 63.72%。&lt;br/&gt;&lt;br/&gt;想要避免年线两连阴，比特币需要在剩下不到 11 天的时间里上涨 91.42%，重返 87,648 美元。&lt;br/&gt;&lt;br/&gt;而过去近五年，比特币表现最好的连续 11 天，也仅上涨了 39.48%。&lt;br/&gt;&lt;br/&gt;从减半前创下历史新高，到如今可能首次连续两年下跌，过去十余年被币圈奉为圭臬的周期规律，正在接连受到挑战。&lt;br/&gt;&lt;br/&gt;你还相信比特币的四年周期吗？&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaCIKDIakAA-a-E.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/BlockBeatsAsia/status/2134856059458330919</guid>
-      <pubDate>Mon, 21 Dec 2026 03:38:42 +0000</pubDate>
     </item>
   </channel>
 </rss>
