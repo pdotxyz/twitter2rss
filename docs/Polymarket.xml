@@ -6,7 +6,15 @@
     <description>Posts from x.com/Polymarket</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 31 Dec 2026 05:53:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:06:00 +0000</lastBuildDate>
+    <item>
+      <title>突发新闻：克里姆林宫透露，美国斡旋的新一轮乌克兰和平谈判最早可能在一月份在阿布扎</title>
+      <link>https://x.com/Polymarket/status/2138517004512530923</link>
+      <description>&lt;p&gt;突发新闻：克里姆林宫透露，美国斡旋的新一轮乌克兰和平谈判最早可能在一月份在阿布扎比开始。&lt;/p&gt;&lt;p&gt;BREAKING: Kremlin reveals a new round of U.S.-brokered Ukraine peace talks could begin in Abu Dhabi as early as January.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;突发新闻：克里姆林宫透露，美国斡旋的新一轮乌克兰和平谈判最早可能在一月份在阿布扎比开始。&lt;/p&gt;&lt;p&gt;BREAKING: Kremlin reveals a new round of U.S.-brokered Ukraine peace talks could begin in Abu Dhabi as early as January.&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/Polymarket/status/2138517004512530923</guid>
+      <pubDate>Thu, 31 Dec 2026 06:06:00 +0000</pubDate>
+    </item>
     <item>
       <title>刚刚：由于伊朗冲突推高价格，中国液化天然气进口量将降至八年来的最低水平。</title>
       <link>https://x.com/Polymarket/status/2138513732867109355</link>
@@ -850,14 +858,6 @@
       <content:encoded>&lt;p&gt;上一篇：纽约 LGBTQ+ 酒吧在一名调酒师在欢乐时光播放 HBO 新《哈利·波特》系列节目后发表了 4 页的道歉声明，引发了网上的强烈反对。&lt;/p&gt;&lt;p&gt;JUST IN: New York City LGBTQ+ bar releases 4-page apology after a bartender played HBO&amp;#x27;s new &amp;quot;Harry Potter&amp;quot; series during happy hour, sparking online backlash.&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/Polymarket/status/2138306546245493043</guid>
       <pubDate>Wed, 30 Dec 2026 16:09:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>突发新闻：中国情报部门据称利用美国一家大型律师事务所的律师来引诱美国外交官并提取</title>
-      <link>https://x.com/Polymarket/status/2138305110270783961</link>
-      <description>&lt;p&gt;突发新闻：中国情报部门据称利用美国一家大型律师事务所的律师来引诱美国外交官并提取机密信息。 ——纽约时报&lt;/p&gt;&lt;p&gt;BREAKING: Chinese intelligence allegedly used a lawyer at a major U.S. law firm to seduce American diplomats &amp;amp; extract classified information. — NYT&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;突发新闻：中国情报部门据称利用美国一家大型律师事务所的律师来引诱美国外交官并提取机密信息。 ——纽约时报&lt;/p&gt;&lt;p&gt;BREAKING: Chinese intelligence allegedly used a lawyer at a major U.S. law firm to seduce American diplomats &amp;amp; extract classified information. — NYT&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/Polymarket/status/2138305110270783961</guid>
-      <pubDate>Wed, 30 Dec 2026 16:04:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

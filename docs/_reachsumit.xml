@@ -6,7 +6,47 @@
     <description>Posts from x.com/_reachsumit</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 08:01:16 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:38:04 +0000</lastBuildDate>
+    <item>
+      <title>用并行混合代替串行去噪以进行生成推荐 腾讯提出了一种一次性扩散框架，用并行混合预</title>
+      <link>https://x.com/_reachsumit/status/2138525073304875085</link>
+      <description>&lt;p&gt;用并行混合代替串行去噪以进行生成推荐&lt;br/&gt;&lt;br/&gt;腾讯提出了一种一次性扩散框架，用并行混合预测代替串行去噪，将三个扩散推荐器的速度提高了 140 倍。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.48268&lt;/p&gt;&lt;p&gt;Replacing Serial Denoising with Parallel Mixtures for Generative Recommendation&lt;br/&gt;&lt;br/&gt;Tencent presents a one-pass diffusion framework that replaces serial denoising with parallel mixture prediction, accelerating three diffusion recommenders by up to 140x.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.48268&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;用并行混合代替串行去噪以进行生成推荐&lt;br/&gt;&lt;br/&gt;腾讯提出了一种一次性扩散框架，用并行混合预测代替串行去噪，将三个扩散推荐器的速度提高了 140 倍。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.48268&lt;/p&gt;&lt;p&gt;Replacing Serial Denoising with Parallel Mixtures for Generative Recommendation&lt;br/&gt;&lt;br/&gt;Tencent presents a one-pass diffusion framework that replaces serial denoising with parallel mixture prediction, accelerating three diffusion recommenders by up to 140x.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.48268&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2138525073304875085</guid>
+      <pubDate>Thu, 31 Dec 2026 06:38:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>通过密集检索器中的激活引导使用知识图进行查询扩展 建议通过 LLM 评分的激活引导向量</title>
+      <link>https://x.com/_reachsumit/status/2138524988324126921</link>
+      <description>&lt;p&gt;通过密集检索器中的激活引导使用知识图进行查询扩展&lt;br/&gt;&lt;br/&gt;建议通过 LLM 评分的激活引导向量将知识图三元组注入密集检索器的隐藏层，保持查询文本不变。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.47634&lt;/p&gt;&lt;p&gt;Query Expansion with Knowledge Graphs via Activation Steering in Dense Retrievers&lt;br/&gt;&lt;br/&gt;Proposes injecting knowledge graph triples into a dense retriever&amp;#x27;s hidden layer via LLM-scored activation steering vectors, leaving the query text unchanged.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.47634&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;通过密集检索器中的激活引导使用知识图进行查询扩展&lt;br/&gt;&lt;br/&gt;建议通过 LLM 评分的激活引导向量将知识图三元组注入密集检索器的隐藏层，保持查询文本不变。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.47634&lt;/p&gt;&lt;p&gt;Query Expansion with Knowledge Graphs via Activation Steering in Dense Retrievers&lt;br/&gt;&lt;br/&gt;Proposes injecting knowledge graph triples into a dense retriever&amp;#x27;s hidden layer via LLM-scored activation steering vectors, leaving the query text unchanged.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.47634&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2138524988324126921</guid>
+      <pubDate>Thu, 31 Dec 2026 06:37:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>使用学习的稀疏表示重新思考通过代理搜索进行视觉文档检索 @xuzihuan4 等人。提出通过</title>
+      <link>https://x.com/_reachsumit/status/2138524898876404096</link>
+      <description>&lt;p&gt;使用学习的稀疏表示重新思考通过代理搜索进行视觉文档检索&lt;br/&gt;&lt;br/&gt;@xuzihuan4 等人。提出通过将学习的稀疏倒排索引与视觉语言代理配对，将文本搜索代理扩展到视觉文档检索。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.48794&lt;/p&gt;&lt;p&gt;Rethinking Visual Document Retrieval with Agentic Search using Learned Sparse Representations&lt;br/&gt;&lt;br/&gt;@xuzihuan4 et al. propose extending a text search agent to visual document retrieval by pairing learned sparse inverted indexes with a vision-language agent.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.48794&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;使用学习的稀疏表示重新思考通过代理搜索进行视觉文档检索&lt;br/&gt;&lt;br/&gt;@xuzihuan4 等人。提出通过将学习的稀疏倒排索引与视觉语言代理配对，将文本搜索代理扩展到视觉文档检索。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.48794&lt;/p&gt;&lt;p&gt;Rethinking Visual Document Retrieval with Agentic Search using Learned Sparse Representations&lt;br/&gt;&lt;br/&gt;@xuzihuan4 et al. propose extending a text search agent to visual document retrieval by pairing learned sparse inverted indexes with a vision-language agent.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.48794&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2138524898876404096</guid>
+      <pubDate>Thu, 31 Dec 2026 06:37:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>从预训练法学硕士到工业生成检索：适应、个性化和效率 快手提出了一个框架，通过更广</title>
+      <link>https://x.com/_reachsumit/status/2138524812612092199</link>
+      <description>&lt;p&gt;从预训练法学硕士到工业生成检索：适应、个性化和效率&lt;br/&gt;&lt;br/&gt;快手提出了一个框架，通过更广泛的调整和高效的波束解码，采用预训练的 LLM 进行生成检索。&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.48404&lt;br/&gt;👨🏽‍💻https://github.com/Greek-Guardian/KADllm&lt;/p&gt;&lt;p&gt;From Pretrained LLMs to Industrial Generative Retrieval: Adaptation, Personalization, and Efficiency&lt;br/&gt;&lt;br/&gt;Kuaishou presents a framework adapting pretrained LLMs for generative retrieval via widened tuning &amp;amp; efficient beam decoding.&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.48404&lt;br/&gt;👨🏽‍💻https://github.com/Greek-Guardian/KADllm&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;从预训练法学硕士到工业生成检索：适应、个性化和效率&lt;br/&gt;&lt;br/&gt;快手提出了一个框架，通过更广泛的调整和高效的波束解码，采用预训练的 LLM 进行生成检索。&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.48404&lt;br/&gt;👨🏽‍💻https://github.com/Greek-Guardian/KADllm&lt;/p&gt;&lt;p&gt;From Pretrained LLMs to Industrial Generative Retrieval: Adaptation, Personalization, and Efficiency&lt;br/&gt;&lt;br/&gt;Kuaishou presents a framework adapting pretrained LLMs for generative retrieval via widened tuning &amp;amp; efficient beam decoding.&lt;br/&gt;&lt;br/&gt;📝https://arxiv.org/abs/2612.48404&lt;br/&gt;👨🏽‍💻https://github.com/Greek-Guardian/KADllm&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2138524812612092199</guid>
+      <pubDate>Thu, 31 Dec 2026 06:37:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Reason2Vec：密集检索器可以通过 LLM 推理自学 @perdactor 等人。提出一种自蒸馏方法</title>
+      <link>https://x.com/_reachsumit/status/2138524660979703977</link>
+      <description>&lt;p&gt;Reason2Vec：密集检索器可以通过 LLM 推理自学&lt;br/&gt;&lt;br/&gt;@perdactor 等人。提出一种自蒸馏方法，其中密集检索器在训练期间读取推理文本，但在测试时不需要。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.47471&lt;br/&gt;👨🏽‍💻 https://github.com/DataScienceUIBK/Reason2Vec&lt;/p&gt;&lt;p&gt;Reason2Vec: Dense Retrievers Can Teach Themselves with LLM Reasoning&lt;br/&gt;&lt;br/&gt;@perdactor et al. propose a self-distillation method where a dense retriever reads reasoning texts during training but needs none at test time.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.47471&lt;br/&gt;👨🏽‍💻 https://github.com/DataScienceUIBK/Reason2Vec&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Reason2Vec：密集检索器可以通过 LLM 推理自学&lt;br/&gt;&lt;br/&gt;@perdactor 等人。提出一种自蒸馏方法，其中密集检索器在训练期间读取推理文本，但在测试时不需要。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.47471&lt;br/&gt;👨🏽‍💻 https://github.com/DataScienceUIBK/Reason2Vec&lt;/p&gt;&lt;p&gt;Reason2Vec: Dense Retrievers Can Teach Themselves with LLM Reasoning&lt;br/&gt;&lt;br/&gt;@perdactor et al. propose a self-distillation method where a dense retriever reads reasoning texts during training but needs none at test time.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.47471&lt;br/&gt;👨🏽‍💻 https://github.com/DataScienceUIBK/Reason2Vec&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2138524660979703977</guid>
+      <pubDate>Thu, 31 Dec 2026 06:36:25 +0000</pubDate>
+    </item>
     <item>
       <title>删除了罕见的成功：代理强化学习中的重要性比掩蔽和知识崩溃 表明代理强化学习中的重</title>
       <link>https://x.com/_reachsumit/status/2138183625346888062</link>
@@ -776,48 +816,6 @@
       <content:encoded>&lt;p&gt;MaLaCo：用于高效生成推荐的屏蔽潜在完成&lt;br/&gt;&lt;br/&gt;沃尔玛将语义 ID 检索分为双向历史完成通道和小型自回归头，在提高召回率的同时降低了生成成本。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.17464&lt;/p&gt;&lt;p&gt;MaLaCo: Masked Latent Completion for Efficient Generative Recommendation&lt;br/&gt;&lt;br/&gt;Walmart splits semantic-ID retrieval into a bidirectional history-completion pass and a small autoregressive head, cutting generation cost while improving recall.&lt;br/&gt;&lt;br/&gt;📝  https://arxiv.org/abs/2612.17464&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/_reachsumit/status/2132366568189477009</guid>
       <pubDate>Mon, 14 Dec 2026 06:46:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>分解序列以进行生成推荐 引入了一个生成推荐器，可分解序列，以便共同购买模式塑造语</title>
-      <link>https://x.com/_reachsumit/status/2132366213628166184</link>
-      <description>&lt;p&gt;分解序列以进行生成推荐&lt;br/&gt;&lt;br/&gt;引入了一个生成推荐器，可分解序列，以便共同购买模式塑造语义 ID，同时购买方向驱动重新排名。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.17611&lt;/p&gt;&lt;p&gt;Factorizing Sequences for Generative Recommendation&lt;br/&gt;&lt;br/&gt;Introduces a generative recommender that factorizes sequences so co-purchase patterns shape semantic IDs while purchase direction drives re-ranking.&lt;br/&gt;&lt;br/&gt;📝  https://arxiv.org/abs/2612.17611&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;分解序列以进行生成推荐&lt;br/&gt;&lt;br/&gt;引入了一个生成推荐器，可分解序列，以便共同购买模式塑造语义 ID，同时购买方向驱动重新排名。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.17611&lt;/p&gt;&lt;p&gt;Factorizing Sequences for Generative Recommendation&lt;br/&gt;&lt;br/&gt;Introduces a generative recommender that factorizes sequences so co-purchase patterns shape semantic IDs while purchase direction drives re-ranking.&lt;br/&gt;&lt;br/&gt;📝  https://arxiv.org/abs/2612.17611&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2132366213628166184</guid>
-      <pubDate>Mon, 14 Dec 2026 06:44:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>我出版了卷。 Substack 上的“本周热门信息检索论文”第 186 篇。 🔗 https://recsys.su</title>
-      <link>https://x.com/_reachsumit/status/2132166738410430695</link>
-      <description>&lt;p&gt;我出版了卷。 Substack 上的“本周热门信息检索论文”第 186 篇。&lt;br/&gt;🔗 https://recsys.substack.com/p/can-coding-agents-build-search-engines&lt;/p&gt;&lt;p&gt;I published Vol. 186 of &amp;quot;Top Information Retrieval Papers of the Week&amp;quot; on Substack.&lt;br/&gt;🔗 https://recsys.substack.com/p/can-coding-agents-build-search-engines&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZb6V-_agAAcLDK.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;我出版了卷。 Substack 上的“本周热门信息检索论文”第 186 篇。&lt;br/&gt;🔗 https://recsys.substack.com/p/can-coding-agents-build-search-engines&lt;/p&gt;&lt;p&gt;I published Vol. 186 of &amp;quot;Top Information Retrieval Papers of the Week&amp;quot; on Substack.&lt;br/&gt;🔗 https://recsys.substack.com/p/can-coding-agents-build-search-engines&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZb6V-_agAAcLDK.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2132166738410430695</guid>
-      <pubDate>Sun, 13 Dec 2026 17:32:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>迷你前沿实验室：智能体能否自动化人工智能研究并从头开始训练语言模型？ Meta 在 8-G</title>
-      <link>https://x.com/_reachsumit/status/2131276954234151306</link>
-      <description>&lt;p&gt;迷你前沿实验室：智能体能否自动化人工智能研究并从头开始训练语言模型？&lt;br/&gt;&lt;br/&gt;Meta 在 8-GPU 节点上引入了 29 个开放式 LLM 研发任务的基准，其中任务可以链接以端到端地训练 LLM。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.17333&lt;br/&gt;👨🏽‍💻 https://github.com/facebookresearch/mini-frontier-lab&lt;/p&gt;&lt;p&gt;Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?&lt;br/&gt;&lt;br/&gt;Meta introduces a benchmark of 29 open-ended LLM R&amp;amp;D tasks on an 8-GPU node, where tasks can chain to train an LLM end-to-end.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.17333&lt;br/&gt;👨🏽‍💻 https://github.com/facebookresearch/mini-frontier-lab&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;迷你前沿实验室：智能体能否自动化人工智能研究并从头开始训练语言模型？&lt;br/&gt;&lt;br/&gt;Meta 在 8-GPU 节点上引入了 29 个开放式 LLM 研发任务的基准，其中任务可以链接以端到端地训练 LLM。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.17333&lt;br/&gt;👨🏽‍💻 https://github.com/facebookresearch/mini-frontier-lab&lt;/p&gt;&lt;p&gt;Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?&lt;br/&gt;&lt;br/&gt;Meta introduces a benchmark of 29 open-ended LLM R&amp;amp;D tasks on an 8-GPU node, where tasks can chain to train an LLM end-to-end.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.17333&lt;br/&gt;👨🏽‍💻 https://github.com/facebookresearch/mini-frontier-lab&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2131276954234151306</guid>
-      <pubDate>Fri, 11 Dec 2026 06:36:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>推荐系统的开放式自治模型研究 谷歌提出了一个推荐模型的研究代理，它以明确的假设而</title>
-      <link>https://x.com/_reachsumit/status/2131276704538820616</link>
-      <description>&lt;p&gt;推荐系统的开放式自治模型研究&lt;br/&gt;&lt;br/&gt;谷歌提出了一个推荐模型的研究代理，它以明确的假设而不是分数为指导，并行批量测试想法，并将每次试验记录在谱系图中。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.16576&lt;/p&gt;&lt;p&gt;Open-Ended Autonomous Model Research for Recommendation Systems&lt;br/&gt;&lt;br/&gt;Google presents a research agent for recommender models that is guided by explicit hypotheses rather than scores, tests ideas in parallel batches, and logs every trial in a lineage graph.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.16576&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;推荐系统的开放式自治模型研究&lt;br/&gt;&lt;br/&gt;谷歌提出了一个推荐模型的研究代理，它以明确的假设而不是分数为指导，并行批量测试想法，并将每次试验记录在谱系图中。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.16576&lt;/p&gt;&lt;p&gt;Open-Ended Autonomous Model Research for Recommendation Systems&lt;br/&gt;&lt;br/&gt;Google presents a research agent for recommender models that is guided by explicit hypotheses rather than scores, tests ideas in parallel batches, and logs every trial in a lineage graph.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.16576&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2131276704538820616</guid>
-      <pubDate>Fri, 11 Dec 2026 06:35:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>SwiftMem：为 LLM 代理实现轻量级高效内存 腾讯为 LLM 代理提供了一种高效的令牌存储</title>
-      <link>https://x.com/_reachsumit/status/2131276569327140990</link>
-      <description>&lt;p&gt;SwiftMem：为 LLM 代理实现轻量级高效内存&lt;br/&gt;&lt;br/&gt;腾讯为 LLM 代理提供了一种高效的令牌存储系统，该系统将记忆存储为纯文本文件，并帮助代理决定何时检索以及返回多少记忆。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.15525&lt;/p&gt;&lt;p&gt;SwiftMem: Towards Lightweight and Efficient Memory for LLM Agents&lt;br/&gt;&lt;br/&gt;Tencent presents a token-efficient memory system for LLM agents that stores memories as plain text files and helps the agent decide when to retrieve and how many memories to return.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.15525&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;SwiftMem：为 LLM 代理实现轻量级高效内存&lt;br/&gt;&lt;br/&gt;腾讯为 LLM 代理提供了一种高效的令牌存储系统，该系统将记忆存储为纯文本文件，并帮助代理决定何时检索以及返回多少记忆。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.15525&lt;/p&gt;&lt;p&gt;SwiftMem: Towards Lightweight and Efficient Memory for LLM Agents&lt;br/&gt;&lt;br/&gt;Tencent presents a token-efficient memory system for LLM agents that stores memories as plain text files and helps the agent decide when to retrieve and how many memories to return.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.15525&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2131276569327140990</guid>
-      <pubDate>Fri, 11 Dec 2026 06:35:05 +0000</pubDate>
     </item>
   </channel>
 </rss>
