@@ -6,7 +6,17 @@
     <description>Posts from x.com/dotey</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 01 Jan 2027 03:27:16 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 14:26:34 +0000</lastBuildDate>
+    <item>
+      <title>RT @CuiMao: 中文x，第一只Grok5鹈鹕骑单车他来了！使用了Grok5 Max，一共用了40分钟。接下来我将</title>
+      <link>https://x.com/CuiMao/status/2139005364712730741</link>
+      <description>&lt;p&gt;中文x，第一只Grok5鹈鹕骑单车他来了！使用了Grok5 Max，一共用了40分钟。接下来我将会持续更新评论区测试想法。感谢Grok团队给我的大力支持。牛逼！&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/CuiMao/status/2139005364712730741"&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha9C4TFW0AAOvZi.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;br/&gt;▶ 播放视频&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;中文x，第一只Grok5鹈鹕骑单车他来了！使用了Grok5 Max，一共用了40分钟。接下来我将会持续更新评论区测试想法。感谢Grok团队给我的大力支持。牛逼！&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/CuiMao/status/2139005364712730741"&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha9C4TFW0AAOvZi.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;br/&gt;▶ 播放视频&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/CuiMao/status/2139005364712730741</guid>
+      <pubDate>Fri, 01 Jan 2027 14:26:34 +0000</pubDate>
+    </item>
     <item>
       <title>这么快就被社区备注了： “Anthropic 将两起隐私事件描述为近期的失误，披露缓慢，但细</title>
       <link>https://x.com/dotey/status/2138839447571669195</link>
@@ -1012,14 +1022,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/saranormous/status/2135205517157126270"&gt;@saranormous&lt;/a&gt;&lt;/p&gt;&lt;p&gt;黄仁勋表示，他对自己的错误深感谦卑，但他正在将所学到的知识转化为成为更好的父亲、丈夫和领导者。&lt;br/&gt;&lt;br/&gt;他已经100%回来了。&lt;/p&gt;&lt;p&gt;Jensen Huang said he is deeply humbled by his mistakes, but he’s channeling what he’s learned into being a better father, husband and leader.&lt;br/&gt;&lt;br/&gt;And he’s 100% back.&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2135205305793560576/img/wn3RRl_9zpR0RY71.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/dotey/status/2135279985141182972</guid>
       <pubDate>Tue, 22 Dec 2026 07:43:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>https://x.com/i/article/2135265722074816512</title>
-      <link>https://x.com/dotey/status/2135266792629055938</link>
-      <description>&lt;p&gt;https://x.com/i/article/2135265722074816512&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;https://x.com/i/article/2135265722074816512&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/dotey/status/2135266792629055938</guid>
-      <pubDate>Tue, 22 Dec 2026 06:50:49 +0000</pubDate>
     </item>
   </channel>
 </rss>
