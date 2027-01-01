@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 31 Dec 2026 13:28:04 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 23:55:54 +0000</lastBuildDate>
+    <item>
+      <title>格洛克5！</title>
+      <link>https://x.com/geekbb/status/2138786256771531006</link>
+      <description>&lt;p&gt;格洛克5！&lt;/p&gt;&lt;p&gt;Grok 5！&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/SpaceXSI/status/2138737888007487986"&gt;@SpaceXSI&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Grok 5 在现实世界的 SpaceX 和 Tesla 工程基准测试中超过了所有其他前沿模型，并且得分为 60，是人工分析中最强的模型之一。&lt;br/&gt;&lt;br/&gt;这使得 SpaceX 跻身超级智能公司前三名。&lt;/p&gt;&lt;p&gt;Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is one of the strongest models on Artificial Analysis.&lt;br/&gt;&lt;br/&gt;This brings SpaceX into the top three Super Intelligence companies.&lt;/p&gt;&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;格洛克5！&lt;/p&gt;&lt;p&gt;Grok 5！&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/SpaceXSI/status/2138737888007487986"&gt;@SpaceXSI&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Grok 5 在现实世界的 SpaceX 和 Tesla 工程基准测试中超过了所有其他前沿模型，并且得分为 60，是人工分析中最强的模型之一。&lt;br/&gt;&lt;br/&gt;这使得 SpaceX 跻身超级智能公司前三名。&lt;/p&gt;&lt;p&gt;Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is one of the strongest models on Artificial Analysis.&lt;br/&gt;&lt;br/&gt;This brings SpaceX into the top three Super Intelligence companies.&lt;/p&gt;&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2138786256771531006</guid>
+      <pubDate>Thu, 31 Dec 2026 23:55:54 +0000</pubDate>
+    </item>
     <item>
       <title>又一个好看的 OpenWrt 主题</title>
       <link>https://x.com/geekbb/status/2138628256714862941</link>
@@ -1036,18 +1046,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZZb70CbkAAEKMg.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2131992720742981691</guid>
       <pubDate>Sun, 13 Dec 2026 06:00:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>Media post</title>
-      <link>https://x.com/geekbb/status/2131948080987869410</link>
-      <description>&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZYzIcSawAAT_zV.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZYzeLNbcAAP6At.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZYzIcSawAAT_zV.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZYzeLNbcAAP6At.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2131948080987869410</guid>
-      <pubDate>Sun, 13 Dec 2026 03:03:26 +0000</pubDate>
     </item>
   </channel>
 </rss>

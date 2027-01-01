@@ -6,7 +6,35 @@
     <description>Posts from x.com/dotey</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 31 Dec 2026 20:30:28 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 23:59:27 +0000</lastBuildDate>
+    <item>
+      <title>建议定期检查一下自己的 ~/.agents/skills ~/.claude/skills ~/.codex/skills 一不小</title>
+      <link>https://x.com/dotey/status/2138787146429288904</link>
+      <description>&lt;p&gt;建议定期检查一下自己的&lt;br/&gt; ~/.agents/skills&lt;br/&gt; ~/.claude/skills&lt;br/&gt;~/.codex/skills&lt;br/&gt;&lt;br/&gt;一不小心，里面会有好多没必要的 skills，该删的删，不然浪费你的上下文空间&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;建议定期检查一下自己的&lt;br/&gt; ~/.agents/skills&lt;br/&gt; ~/.claude/skills&lt;br/&gt;~/.codex/skills&lt;br/&gt;&lt;br/&gt;一不小心，里面会有好多没必要的 skills，该删的删，不然浪费你的上下文空间&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/dotey/status/2138787146429288904</guid>
+      <pubDate>Thu, 31 Dec 2026 23:59:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>开发 App 的太多，下载的变少（很多人都自己开发了，或者用 AI 搞定了）</title>
+      <link>https://x.com/dotey/status/2138781706299879563</link>
+      <description>&lt;p&gt;开发 App 的太多，下载的变少（很多人都自己开发了，或者用 AI 搞定了）&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha4d9-7WAAEiURC.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;开发 App 的太多，下载的变少（很多人都自己开发了，或者用 AI 搞定了）&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha4d9-7WAAEiURC.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/dotey/status/2138781706299879563</guid>
+      <pubDate>Thu, 31 Dec 2026 23:37:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>SpaceXSI 发布了 Grok 5 Beta，主打写代码、工程和办公。在第三方机构 Artificial Ana</title>
+      <link>https://x.com/dotey/status/2138774959824748988</link>
+      <description>&lt;p&gt;SpaceXSI 发布了 Grok 5 Beta，主打写代码、工程和办公。在第三方机构 Artificial Analysis 的综合智能指数上，它从上一代 Grok 4.7 的 34 分涨到 60 分，回到第一梯队。&lt;br/&gt;&lt;br/&gt;前面还有 Claude Opus 5.6（65 分）、Claude Fable 5.2（62 分）和 GPT-6.3 Astra（61 分），Gemini 4 Neon 以 59 分紧跟在 Grok 5 之后。&lt;br/&gt;&lt;br/&gt;每月 200 美元的 Ultra 用户现在就能用。其他人可以用 Grok 账号在 http://grok.com 申请，等邮件邀请。拿到资格后，也能在编程工具 Grok Build（以前的 Cursor）里试。&lt;br/&gt;&lt;br/&gt;API 目前只给部分企业团队，每百万 Token 输入 2 美元、输出 6 美元，测试期再打五折。对比一下，Opus 5.6 是 4/20 美元，GPT-6.3 Astra 是 8/40 美元，Neon 是 3/15 美元。&lt;br/&gt;&lt;br/&gt;提示词达到 25.6 万 Token，整个请求按两倍计价。100 万 Token 的长上下文要等测试期结束后开放，按标价的三倍收费。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/SpaceXSI/status/2138737888007487986"&gt;@SpaceXSI&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Grok 5 在现实世界的 SpaceX 和 Tesla 工程基准测试中超过了所有其他前沿模型，并且得分为 60，是人工分析中最强的模型之一。&lt;br/&gt;&lt;br/&gt;这使得 SpaceX 跻身超级智能公司前三名。&lt;/p&gt;&lt;p&gt;Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is one of the strongest models on Artificial Analysis.&lt;br/&gt;&lt;br/&gt;This brings SpaceX into the top three Super Intelligence companies.&lt;/p&gt;&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;SpaceXSI 发布了 Grok 5 Beta，主打写代码、工程和办公。在第三方机构 Artificial Analysis 的综合智能指数上，它从上一代 Grok 4.7 的 34 分涨到 60 分，回到第一梯队。&lt;br/&gt;&lt;br/&gt;前面还有 Claude Opus 5.6（65 分）、Claude Fable 5.2（62 分）和 GPT-6.3 Astra（61 分），Gemini 4 Neon 以 59 分紧跟在 Grok 5 之后。&lt;br/&gt;&lt;br/&gt;每月 200 美元的 Ultra 用户现在就能用。其他人可以用 Grok 账号在 http://grok.com 申请，等邮件邀请。拿到资格后，也能在编程工具 Grok Build（以前的 Cursor）里试。&lt;br/&gt;&lt;br/&gt;API 目前只给部分企业团队，每百万 Token 输入 2 美元、输出 6 美元，测试期再打五折。对比一下，Opus 5.6 是 4/20 美元，GPT-6.3 Astra 是 8/40 美元，Neon 是 3/15 美元。&lt;br/&gt;&lt;br/&gt;提示词达到 25.6 万 Token，整个请求按两倍计价。100 万 Token 的长上下文要等测试期结束后开放，按标价的三倍收费。&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/SpaceXSI/status/2138737888007487986"&gt;@SpaceXSI&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Grok 5 在现实世界的 SpaceX 和 Tesla 工程基准测试中超过了所有其他前沿模型，并且得分为 60，是人工分析中最强的模型之一。&lt;br/&gt;&lt;br/&gt;这使得 SpaceX 跻身超级智能公司前三名。&lt;/p&gt;&lt;p&gt;Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is one of the strongest models on Artificial Analysis.&lt;br/&gt;&lt;br/&gt;This brings SpaceX into the top three Super Intelligence companies.&lt;/p&gt;&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/dotey/status/2138774959824748988</guid>
+      <pubDate>Thu, 31 Dec 2026 23:11:01 +0000</pubDate>
+    </item>
     <item>
       <title>特斯拉 12 月 31 日放出 Optimus Gen 3 的首段视频，两分半钟，主角是两台在草地上一</title>
       <link>https://x.com/dotey/status/2138734557658513498</link>
@@ -990,34 +1018,6 @@
       <content:encoded>&lt;p&gt;https://x.com/i/article/2135259768881127425&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/dotey/status/2135264166793322924</guid>
       <pubDate>Tue, 22 Dec 2026 06:40:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>https://x.com/i/article/2135249968092921856</title>
-      <link>https://x.com/dotey/status/2135251139629101296</link>
-      <description>&lt;p&gt;https://x.com/i/article/2135249968092921856&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;https://x.com/i/article/2135249968092921856&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/dotey/status/2135251139629101296</guid>
-      <pubDate>Tue, 22 Dec 2026 05:48:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>RT @jimnox: 我最近已经在一个项目里把我的所有 Figma 设计稿全部迁移到了 Open Artifacts。 除了</title>
-      <link>https://x.com/jimnox/status/2135250388760789060</link>
-      <description>&lt;p&gt;我最近已经在一个项目里把我的所有 Figma 设计稿全部迁移到了 Open Artifacts。&lt;br/&gt;除了图片以外，它几乎所有设计稿都是文本格式的文件，所以对 Git 非常友好。另一方面，Figma 和 Agent 之间的互操作说起来已经很成熟但实际用起来还是一言难尽。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/dotey/status/2134870554838733004"&gt;@dotey&lt;/a&gt;&lt;/p&gt;&lt;p&gt;开源版的 Artifacts，可以应用于任何 Agent Harness 和模型：&lt;br/&gt;https://github.com/openartifactsai/open-artifacts&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaCVbamWgAAylhP.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;我最近已经在一个项目里把我的所有 Figma 设计稿全部迁移到了 Open Artifacts。&lt;br/&gt;除了图片以外，它几乎所有设计稿都是文本格式的文件，所以对 Git 非常友好。另一方面，Figma 和 Agent 之间的互操作说起来已经很成熟但实际用起来还是一言难尽。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/dotey/status/2134870554838733004"&gt;@dotey&lt;/a&gt;&lt;/p&gt;&lt;p&gt;开源版的 Artifacts，可以应用于任何 Agent Harness 和模型：&lt;br/&gt;https://github.com/openartifactsai/open-artifacts&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaCVbamWgAAylhP.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/jimnox/status/2135250388760789060</guid>
-      <pubDate>Tue, 22 Dec 2026 05:45:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>RT @yan5xu: 唉，不太同意，ADE 本质是 Claude code/codex/agy 这些订阅强绑定的软件有低价 token </title>
-      <link>https://x.com/yan5xu/status/2135226332007334042</link>
-      <description>&lt;p&gt;唉，不太同意，ADE 本质是 Claude code/codex/agy 这些订阅强绑定的软件有低价 token 的产物。是低价 token 附属产品的附属产品。闭源模型搞订阅+harness 强绑定能走多久，个人觉得是个未知数。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/code7forzn/status/2135214468997206112"&gt;@code7forzn&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Orca这个方向，今年4、5月份的时候，我和多少中国团队说过，agent跨平台协作是非常好的方向，一定要尝试，上手门槛要简单、要丝滑。得到的反馈非常寡淡，都和我说之前有团队做类似的，没多少人用。过去没多少人用，等于现在就没有人用么？一号位的认知永远是团队最大的短板。&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;唉，不太同意，ADE 本质是 Claude code/codex/agy 这些订阅强绑定的软件有低价 token 的产物。是低价 token 附属产品的附属产品。闭源模型搞订阅+harness 强绑定能走多久，个人觉得是个未知数。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/code7forzn/status/2135214468997206112"&gt;@code7forzn&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Orca这个方向，今年4、5月份的时候，我和多少中国团队说过，agent跨平台协作是非常好的方向，一定要尝试，上手门槛要简单、要丝滑。得到的反馈非常寡淡，都和我说之前有团队做类似的，没多少人用。过去没多少人用，等于现在就没有人用么？一号位的认知永远是团队最大的短板。&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/yan5xu/status/2135226332007334042</guid>
-      <pubDate>Tue, 22 Dec 2026 04:10:02 +0000</pubDate>
     </item>
   </channel>
 </rss>
