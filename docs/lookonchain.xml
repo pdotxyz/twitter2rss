@@ -6,7 +6,19 @@
     <description>Posts from x.com/lookonchain</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 01 Jan 2027 05:13:01 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 08:50:08 +0000</lastBuildDate>
+    <item>
+      <title>据 @zachxbt 称，一小时前，中继协议似乎已在 EVM 链上被利用，价值超过 1050 万美元</title>
+      <link>https://x.com/lookonchain/status/2138920698903200077</link>
+      <description>&lt;p&gt;据 @zachxbt 称，一小时前，中继协议似乎已在 EVM 链上被利用，价值超过 1050 万美元。🚨&lt;br/&gt;&lt;br/&gt;https://arkm.com/explorer/address/0xF12f96d0F31614b8Da5853D8Ab8Bf80B2B8d6436&lt;br/&gt;https://arkm.com/explorer/address/0x04dEa25b8661F1e88b769CF75BD3d33e776D811D&lt;/p&gt;&lt;p&gt;According to @zachxbt, Relay Protocol appears to have been exploited for over $10.5M across EVM chains an hour ago.🚨&lt;br/&gt;&lt;br/&gt;https://arkm.com/explorer/address/0xF12f96d0F31614b8Da5853D8Ab8Bf80B2B8d6436&lt;br/&gt;https://arkm.com/explorer/address/0x04dEa25b8661F1e88b769CF75BD3d33e776D811D&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha74_2FbAAE5ZP1.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha75AkgbwAAXlhD.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;据 @zachxbt 称，一小时前，中继协议似乎已在 EVM 链上被利用，价值超过 1050 万美元。🚨&lt;br/&gt;&lt;br/&gt;https://arkm.com/explorer/address/0xF12f96d0F31614b8Da5853D8Ab8Bf80B2B8d6436&lt;br/&gt;https://arkm.com/explorer/address/0x04dEa25b8661F1e88b769CF75BD3d33e776D811D&lt;/p&gt;&lt;p&gt;According to @zachxbt, Relay Protocol appears to have been exploited for over $10.5M across EVM chains an hour ago.🚨&lt;br/&gt;&lt;br/&gt;https://arkm.com/explorer/address/0xF12f96d0F31614b8Da5853D8Ab8Bf80B2B8d6436&lt;br/&gt;https://arkm.com/explorer/address/0x04dEa25b8661F1e88b769CF75BD3d33e776D811D&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha74_2FbAAE5ZP1.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha75AkgbwAAXlhD.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lookonchain/status/2138920698903200077</guid>
+      <pubDate>Fri, 01 Jan 2027 08:50:08 +0000</pubDate>
+    </item>
     <item>
       <title>这位“4.2 万美元 BTC 底部买家”在 2 小时前平仓了他所有的 1,511 美元 BTC（7400 万美</title>
       <link>https://x.com/lookonchain/status/2138866058593542634</link>
@@ -1142,16 +1154,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaG_-O9b0AA87ls.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/lookonchain/status/2135198798133772583</guid>
       <pubDate>Tue, 22 Dec 2026 02:20:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>一个新创建的钱包 (0x61AB) 刚刚从 #OKX 提取了 5,433 美元 ETH (803 万美元)。 https</title>
-      <link>https://x.com/lookonchain/status/2135193783503663351</link>
-      <description>&lt;p&gt;一个新创建的钱包 (0x61AB) 刚刚从 #OKX 提取了 5,433 美元 ETH (803 万美元)。&lt;br/&gt;&lt;br/&gt;https://arkm.com/explorer/address/0x61ABfb8154740381eFde275a71990f6Fb5F650e2&lt;/p&gt;&lt;p&gt;A newly created wallet (0x61AB) just withdrew 5,433 $ETH ($8.03M) from #OKX.&lt;br/&gt;&lt;br/&gt;https://arkm.com/explorer/address/0x61ABfb8154740381eFde275a71990f6Fb5F650e2&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaG7ZEwbEAASFV8.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;一个新创建的钱包 (0x61AB) 刚刚从 #OKX 提取了 5,433 美元 ETH (803 万美元)。&lt;br/&gt;&lt;br/&gt;https://arkm.com/explorer/address/0x61ABfb8154740381eFde275a71990f6Fb5F650e2&lt;/p&gt;&lt;p&gt;A newly created wallet (0x61AB) just withdrew 5,433 $ETH ($8.03M) from #OKX.&lt;br/&gt;&lt;br/&gt;https://arkm.com/explorer/address/0x61ABfb8154740381eFde275a71990f6Fb5F650e2&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaG7ZEwbEAASFV8.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lookonchain/status/2135193783503663351</guid>
-      <pubDate>Tue, 22 Dec 2026 02:00:42 +0000</pubDate>
     </item>
   </channel>
 </rss>

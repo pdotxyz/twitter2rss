@@ -6,7 +6,17 @@
     <description>Posts from x.com/reddit_lies</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 01 Jan 2027 07:03:40 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 08:08:15 +0000</lastBuildDate>
+    <item>
+      <title>这里的人们因为哈利·波特而分手</title>
+      <link>https://x.com/reddit_lies/status/2138910159619477956</link>
+      <description>&lt;p&gt;这里的人们因为哈利·波特而分手&lt;/p&gt;&lt;p&gt;People out here breaking up over Harry Potter&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha7vdLAXEAAqt-8.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;这里的人们因为哈利·波特而分手&lt;/p&gt;&lt;p&gt;People out here breaking up over Harry Potter&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha7vdLAXEAAqt-8.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/reddit_lies/status/2138910159619477956</guid>
+      <pubDate>Fri, 01 Jan 2027 08:08:15 +0000</pubDate>
+    </item>
     <item>
       <title>由于哈利波特秀，Reddit 上正在发生跨世界末日，而我就是为了它而来的。</title>
       <link>https://x.com/reddit_lies/status/2138893904422281606</link>
@@ -1016,16 +1026,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaptkTJWEAAY1FT.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/reddit_lies/status/2137641445796245988</guid>
       <pubDate>Mon, 28 Dec 2026 20:06:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>兄弟，你不能通过注射雌激素来让自己变成女性。你有恋物癖。</title>
-      <link>https://x.com/reddit_lies/status/2137626815602544784</link>
-      <description>&lt;p&gt;兄弟，你不能通过注射雌激素来让自己变成女性。你有恋物癖。&lt;/p&gt;&lt;p&gt;You can&amp;#x27;t inject estrogen to turn yourself female, bro. You have a fetish.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HapgQq8WUAA-1z5.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;兄弟，你不能通过注射雌激素来让自己变成女性。你有恋物癖。&lt;/p&gt;&lt;p&gt;You can&amp;#x27;t inject estrogen to turn yourself female, bro. You have a fetish.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HapgQq8WUAA-1z5.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/reddit_lies/status/2137626815602544784</guid>
-      <pubDate>Mon, 28 Dec 2026 19:08:42 +0000</pubDate>
     </item>
   </channel>
 </rss>
