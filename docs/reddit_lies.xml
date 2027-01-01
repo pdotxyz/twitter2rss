@@ -6,7 +6,17 @@
     <description>Posts from x.com/reddit_lies</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 01 Jan 2027 04:02:10 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 05:03:07 +0000</lastBuildDate>
+    <item>
+      <title>'Happy covid-free new year"</title>
+      <link>https://x.com/reddit_lies/status/2138863567109497003</link>
+      <description>&lt;p&gt;&amp;#x27;Happy covid-free new year&amp;quot;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha7FFGXXcAA_TxR.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&amp;#x27;Happy covid-free new year&amp;quot;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha7FFGXXcAA_TxR.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/reddit_lies/status/2138863567109497003</guid>
+      <pubDate>Fri, 01 Jan 2027 05:03:07 +0000</pubDate>
+    </item>
     <item>
       <title>红迪时刻</title>
       <link>https://x.com/reddit_lies/status/2138848231010299979</link>
@@ -1018,16 +1028,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HapTGQpXMAA6Dmt.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/reddit_lies/status/2137612342317781217</guid>
       <pubDate>Mon, 28 Dec 2026 18:11:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>RT @Howlingmutant0: 因困惑而得意地扬起眉毛，因为有人将我描述为因困惑而得意地扬起眉毛</title>
-      <link>https://x.com/Howlingmutant0/status/2137603947485442146</link>
-      <description>&lt;p&gt;因困惑而得意地扬起眉毛，因为有人将我描述为因困惑而得意地扬起眉毛&lt;/p&gt;&lt;p&gt;Smugly raising my eyebrow in bemused incredulity because someone depicted me as smugly raising my eyebrow in bemused incredulity&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/SheevTalks/status/2136853582733553945"&gt;@SheevTalks&lt;/a&gt;&lt;/p&gt;&lt;p&gt;有史以来最愚蠢的右翼模因之一，每次我看到它，都会让我困惑地扬起眉毛，难以置信&lt;/p&gt;&lt;p&gt;One of the stupidest right-wing memes ever made and every time I see it it makes me raise an eyebrow in bemused incredulity&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaehAggWcAAouIr.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;因困惑而得意地扬起眉毛，因为有人将我描述为因困惑而得意地扬起眉毛&lt;/p&gt;&lt;p&gt;Smugly raising my eyebrow in bemused incredulity because someone depicted me as smugly raising my eyebrow in bemused incredulity&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/SheevTalks/status/2136853582733553945"&gt;@SheevTalks&lt;/a&gt;&lt;/p&gt;&lt;p&gt;有史以来最愚蠢的右翼模因之一，每次我看到它，都会让我困惑地扬起眉毛，难以置信&lt;/p&gt;&lt;p&gt;One of the stupidest right-wing memes ever made and every time I see it it makes me raise an eyebrow in bemused incredulity&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaehAggWcAAouIr.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/Howlingmutant0/status/2137603947485442146</guid>
-      <pubDate>Mon, 28 Dec 2026 17:37:50 +0000</pubDate>
     </item>
   </channel>
 </rss>
