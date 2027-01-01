@@ -6,7 +6,39 @@
     <description>Posts from x.com/_reachsumit</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 31 Dec 2026 06:38:04 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 06:40:25 +0000</lastBuildDate>
+    <item>
+      <title>WSP4Rec：面向推荐系统的可控权重空间编程 引入了一种方法，其中法学硕士直接修改推荐</title>
+      <link>https://x.com/_reachsumit/status/2138888053708255692</link>
+      <description>&lt;p&gt;WSP4Rec：面向推荐系统的可控权重空间编程&lt;br/&gt;&lt;br/&gt;引入了一种方法，其中法学硕士直接修改推荐模型权重以满足不断发展的平台目标，并遵循稀疏-密集耦合导出的原则。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.50459&lt;/p&gt;&lt;p&gt;WSP4Rec: Towards Controllable Weight-Space Programming for Recommender Systems&lt;br/&gt;&lt;br/&gt;Introduces a method where LLMs directly modify recommender model weights to meet evolving platform objectives, guided by principles derived from sparse-dense coupling.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.50459&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;WSP4Rec：面向推荐系统的可控权重空间编程&lt;br/&gt;&lt;br/&gt;引入了一种方法，其中法学硕士直接修改推荐模型权重以满足不断发展的平台目标，并遵循稀疏-密集耦合导出的原则。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.50459&lt;/p&gt;&lt;p&gt;WSP4Rec: Towards Controllable Weight-Space Programming for Recommender Systems&lt;br/&gt;&lt;br/&gt;Introduces a method where LLMs directly modify recommender model weights to meet evolving platform objectives, guided by principles derived from sparse-dense coupling.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.50459&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2138888053708255692</guid>
+      <pubDate>Fri, 01 Jan 2027 06:40:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>Bool-SPLADE：扩展学习稀疏检索的逻辑表达能力 从冻结的稀疏编码器中解析逻辑要求、替</title>
+      <link>https://x.com/_reachsumit/status/2138887939652563376</link>
+      <description>&lt;p&gt;Bool-SPLADE：扩展学习稀疏检索的逻辑表达能力&lt;br/&gt;&lt;br/&gt;从冻结的稀疏编码器中解析逻辑要求、替代方案和排除项，并分别对每个条件进行评分。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.50164&lt;/p&gt;&lt;p&gt;Bool-SPLADE: Expanding the Logical Expressivity of Learned Sparse Retrieval&lt;br/&gt;&lt;br/&gt;Parses logical requirements, alternatives, and exclusions from a frozen sparse encoder and scores each condition separately.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.50164&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Bool-SPLADE：扩展学习稀疏检索的逻辑表达能力&lt;br/&gt;&lt;br/&gt;从冻结的稀疏编码器中解析逻辑要求、替代方案和排除项，并分别对每个条件进行评分。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.50164&lt;/p&gt;&lt;p&gt;Bool-SPLADE: Expanding the Logical Expressivity of Learned Sparse Retrieval&lt;br/&gt;&lt;br/&gt;Parses logical requirements, alternatives, and exclusions from a frozen sparse encoder and scores each condition separately.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.50164&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2138887939652563376</guid>
+      <pubDate>Fri, 01 Jan 2027 06:39:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>跨越光束，沿着路径：学习在生成推荐中生存光束搜索 腾讯引入了一个训练目标，可以在</title>
+      <link>https://x.com/_reachsumit/status/2138887819636715565</link>
+      <description>&lt;p&gt;跨越光束，沿着路径：学习在生成推荐中生存光束搜索&lt;br/&gt;&lt;br/&gt;腾讯引入了一个训练目标，可以在生成推荐器的波束搜索过程中保持目标路径处于活动状态，从而加快解码速度。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.49878&lt;/p&gt;&lt;p&gt;Across the Beam, Along the Path: Learning to Survive Beam Search in Generative Recommendation&lt;br/&gt;&lt;br/&gt;Tencent introduces a training objective that keeps target paths alive during beam search in generative recommenders, speeding up decoding.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.49878&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;跨越光束，沿着路径：学习在生成推荐中生存光束搜索&lt;br/&gt;&lt;br/&gt;腾讯引入了一个训练目标，可以在生成推荐器的波束搜索过程中保持目标路径处于活动状态，从而加快解码速度。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.49878&lt;/p&gt;&lt;p&gt;Across the Beam, Along the Path: Learning to Survive Beam Search in Generative Recommendation&lt;br/&gt;&lt;br/&gt;Tencent introduces a training objective that keeps target paths alive during beam search in generative recommenders, speeding up decoding.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.49878&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2138887819636715565</guid>
+      <pubDate>Fri, 01 Jan 2027 06:39:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>GainRank：深度研究代理的边际增益重新排名 引入了一个紧凑的交叉编码器，可根据代理</title>
+      <link>https://x.com/_reachsumit/status/2138887731422093406</link>
+      <description>&lt;p&gt;GainRank：深度研究代理的边际增益重新排名&lt;br/&gt;&lt;br/&gt;引入了一个紧凑的交叉编码器，可根据代理访问历史记录的边际增益对搜索结果进行重新排名，从而减少代理步骤并提高深度研究基准的答案准确性。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.49492&lt;/p&gt;&lt;p&gt;GainRank: Marginal-Gain Reranking for Deep-Research Agents&lt;br/&gt;&lt;br/&gt;Introduces a compact cross-encoder that reranks search results by marginal gain over the agent&amp;#x27;s visit history, reducing agent steps and improving answer accuracy on deep-research benchmarks.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.49492&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;GainRank：深度研究代理的边际增益重新排名&lt;br/&gt;&lt;br/&gt;引入了一个紧凑的交叉编码器，可根据代理访问历史记录的边际增益对搜索结果进行重新排名，从而减少代理步骤并提高深度研究基准的答案准确性。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.49492&lt;/p&gt;&lt;p&gt;GainRank: Marginal-Gain Reranking for Deep-Research Agents&lt;br/&gt;&lt;br/&gt;Introduces a compact cross-encoder that reranks search results by marginal gain over the agent&amp;#x27;s visit history, reducing agent steps and improving answer accuracy on deep-research benchmarks.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.49492&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/_reachsumit/status/2138887731422093406</guid>
+      <pubDate>Fri, 01 Jan 2027 06:39:08 +0000</pubDate>
+    </item>
     <item>
       <title>用并行混合代替串行去噪以进行生成推荐 腾讯提出了一种一次性扩散框架，用并行混合预</title>
       <link>https://x.com/_reachsumit/status/2138525073304875085</link>
@@ -784,38 +816,6 @@
       <content:encoded>&lt;p&gt;消除决策模型中的立场偏差&lt;br/&gt;&lt;br/&gt;@deliprao 等人。 Rev，决策模型在选项之间共享前缀特里树，但隔离循环状态，一次性消除顺序偏差。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.17970&lt;br/&gt;🤗 https://huggingface.co/collections/delip/rev-gen1&lt;/p&gt;&lt;p&gt;Removing Position Bias in Decision Models&lt;br/&gt;&lt;br/&gt;@deliprao et al. present Rev, decision models that share a prefix trie across options but isolate recurrent state, eliminating order bias in one pass.&lt;br/&gt;&lt;br/&gt;📝  https://arxiv.org/abs/2612.17970&lt;br/&gt;🤗  https://huggingface.co/collections/delip/rev-gen1&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/_reachsumit/status/2132370985655693692</guid>
       <pubDate>Mon, 14 Dec 2026 07:03:55 +0000</pubDate>
-    </item>
-    <item>
-      <title>递归密集检索 @j_st_s 等人。提出了一种递归密集检索框架，通过使用指令条件编码器生</title>
-      <link>https://x.com/_reachsumit/status/2132369471625179486</link>
-      <description>&lt;p&gt;递归密集检索&lt;br/&gt;&lt;br/&gt;@j_st_s 等人。提出了一种递归密集检索框架，通过使用指令条件编码器生长检索树来统一单跳和多跳搜索。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.18472&lt;br/&gt;👨🏽‍💻 https://github.com/UKPLab/RecursiveDenseRetrieval&lt;br/&gt;🤗 https://huggingface.co/UKPLab/RDR-8B&lt;/p&gt;&lt;p&gt;Recursive Dense Retrieval&lt;br/&gt;&lt;br/&gt;@j_st_s et al. present a recursive dense retrieval framework that unifies single- and multi-hop search by growing a retrieval tree with an instruction-conditioned encoder.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.18472&lt;br/&gt;👨🏽‍💻 https://github.com/UKPLab/RecursiveDenseRetrieval&lt;br/&gt;🤗 https://huggingface.co/UKPLab/RDR-8B&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;递归密集检索&lt;br/&gt;&lt;br/&gt;@j_st_s 等人。提出了一种递归密集检索框架，通过使用指令条件编码器生长检索树来统一单跳和多跳搜索。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.18472&lt;br/&gt;👨🏽‍💻 https://github.com/UKPLab/RecursiveDenseRetrieval&lt;br/&gt;🤗 https://huggingface.co/UKPLab/RDR-8B&lt;/p&gt;&lt;p&gt;Recursive Dense Retrieval&lt;br/&gt;&lt;br/&gt;@j_st_s et al. present a recursive dense retrieval framework that unifies single- and multi-hop search by growing a retrieval tree with an instruction-conditioned encoder.&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.18472&lt;br/&gt;👨🏽‍💻 https://github.com/UKPLab/RecursiveDenseRetrieval&lt;br/&gt;🤗 https://huggingface.co/UKPLab/RDR-8B&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2132369471625179486</guid>
-      <pubDate>Mon, 14 Dec 2026 06:57:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>SEISMOS：语义分块的统计信号检测框架 引入了一种统计分块方法，该方法可以从句子嵌入</title>
-      <link>https://x.com/_reachsumit/status/2132369133157355760</link>
-      <description>&lt;p&gt;SEISMOS：语义分块的统计信号检测框架&lt;br/&gt;&lt;br/&gt;引入了一种统计分块方法，该方法可以从句子嵌入相似性信号中导出文档边界，而无需 LLM 或全局阈值&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.17483&lt;br/&gt;👨🏽‍💻 https://github.com/SEISMOS-sc/SEISMOS-sc&lt;/p&gt;&lt;p&gt;SEISMOS: A Statistical Signal Detection Framework for Semantic Chunking&lt;br/&gt;&lt;br/&gt;Introduces a statistical chunking method that derives document boundaries from sentence-embedding similarity signals without LLMs or global thresholds&lt;br/&gt;&lt;br/&gt;📝  https://arxiv.org/abs/2612.17483&lt;br/&gt;👨🏽‍💻  https://github.com/SEISMOS-sc/SEISMOS-sc&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;SEISMOS：语义分块的统计信号检测框架&lt;br/&gt;&lt;br/&gt;引入了一种统计分块方法，该方法可以从句子嵌入相似性信号中导出文档边界，而无需 LLM 或全局阈值&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.17483&lt;br/&gt;👨🏽‍💻 https://github.com/SEISMOS-sc/SEISMOS-sc&lt;/p&gt;&lt;p&gt;SEISMOS: A Statistical Signal Detection Framework for Semantic Chunking&lt;br/&gt;&lt;br/&gt;Introduces a statistical chunking method that derives document boundaries from sentence-embedding similarity signals without LLMs or global thresholds&lt;br/&gt;&lt;br/&gt;📝  https://arxiv.org/abs/2612.17483&lt;br/&gt;👨🏽‍💻  https://github.com/SEISMOS-sc/SEISMOS-sc&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2132369133157355760</guid>
-      <pubDate>Mon, 14 Dec 2026 06:56:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>迷失在扩展中：锚定引导调整以实现扩展稳健的 LLM 重新排名 引入了即插即用的调整目标</title>
-      <link>https://x.com/_reachsumit/status/2132367538483024280</link>
-      <description>&lt;p&gt;迷失在扩展中：锚定引导调整以实现扩展稳健的 LLM 重新排名&lt;br/&gt;&lt;br/&gt;引入了即插即用的调整目标，可防止生成列表重排序器丢失更深候选池的证据。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.18476&lt;br/&gt;👨🏽‍💻 https://github.com/BdLI-group/AGLET&lt;/p&gt;&lt;p&gt;Lost in the Expansion: Anchor-Guided Tuning for Expansion-Robust LLM Reranking&lt;br/&gt;&lt;br/&gt;Introduces a plug-and-play tuning objective that stops generative listwise rerankers from losing evidence on deeper candidate pools.&lt;br/&gt;&lt;br/&gt;📝  https://arxiv.org/abs/2612.18476&lt;br/&gt;👨🏽‍💻  https://github.com/BdLI-group/AGLET&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;迷失在扩展中：锚定引导调整以实现扩展稳健的 LLM 重新排名&lt;br/&gt;&lt;br/&gt;引入了即插即用的调整目标，可防止生成列表重排序器丢失更深候选池的证据。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.18476&lt;br/&gt;👨🏽‍💻 https://github.com/BdLI-group/AGLET&lt;/p&gt;&lt;p&gt;Lost in the Expansion: Anchor-Guided Tuning for Expansion-Robust LLM Reranking&lt;br/&gt;&lt;br/&gt;Introduces a plug-and-play tuning objective that stops generative listwise rerankers from losing evidence on deeper candidate pools.&lt;br/&gt;&lt;br/&gt;📝  https://arxiv.org/abs/2612.18476&lt;br/&gt;👨🏽‍💻  https://github.com/BdLI-group/AGLET&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2132367538483024280</guid>
-      <pubDate>Mon, 14 Dec 2026 06:50:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>MaLaCo：用于高效生成推荐的屏蔽潜在完成 沃尔玛将语义 ID 检索分为双向历史完成通道</title>
-      <link>https://x.com/_reachsumit/status/2132366568189477009</link>
-      <description>&lt;p&gt;MaLaCo：用于高效生成推荐的屏蔽潜在完成&lt;br/&gt;&lt;br/&gt;沃尔玛将语义 ID 检索分为双向历史完成通道和小型自回归头，在提高召回率的同时降低了生成成本。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.17464&lt;/p&gt;&lt;p&gt;MaLaCo: Masked Latent Completion for Efficient Generative Recommendation&lt;br/&gt;&lt;br/&gt;Walmart splits semantic-ID retrieval into a bidirectional history-completion pass and a small autoregressive head, cutting generation cost while improving recall.&lt;br/&gt;&lt;br/&gt;📝  https://arxiv.org/abs/2612.17464&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;MaLaCo：用于高效生成推荐的屏蔽潜在完成&lt;br/&gt;&lt;br/&gt;沃尔玛将语义 ID 检索分为双向历史完成通道和小型自回归头，在提高召回率的同时降低了生成成本。&lt;br/&gt;&lt;br/&gt;📝 https://arxiv.org/abs/2612.17464&lt;/p&gt;&lt;p&gt;MaLaCo: Masked Latent Completion for Efficient Generative Recommendation&lt;br/&gt;&lt;br/&gt;Walmart splits semantic-ID retrieval into a bidirectional history-completion pass and a small autoregressive head, cutting generation cost while improving recall.&lt;br/&gt;&lt;br/&gt;📝  https://arxiv.org/abs/2612.17464&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/_reachsumit/status/2132366568189477009</guid>
-      <pubDate>Mon, 14 Dec 2026 06:46:21 +0000</pubDate>
     </item>
   </channel>
 </rss>

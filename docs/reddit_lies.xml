@@ -6,7 +6,17 @@
     <description>Posts from x.com/reddit_lies</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 01 Jan 2027 05:03:07 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 06:03:29 +0000</lastBuildDate>
+    <item>
+      <title>Media post</title>
+      <link>https://x.com/reddit_lies/status/2138878761730715762</link>
+      <description>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha7S5lgWsAE5HKW.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha7S5lgWsAE5HKW.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/reddit_lies/status/2138878761730715762</guid>
+      <pubDate>Fri, 01 Jan 2027 06:03:29 +0000</pubDate>
+    </item>
     <item>
       <title>'Happy covid-free new year"</title>
       <link>https://x.com/reddit_lies/status/2138863567109497003</link>
@@ -1018,16 +1028,6 @@
 &lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/benghunt/status/2137600518734131314"&gt;@benghunt&lt;/a&gt;&lt;/p&gt;&lt;p&gt;@cremieuxrecueil 要是有一个追踪器来追踪单个法官造成的死亡人数就好了&lt;/p&gt;&lt;p&gt;@cremieuxrecueil If only there were a tracker for how many deaths an individual judge caused&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/RepeatOffxWatch/status/2137624024138256398</guid>
       <pubDate>Mon, 28 Dec 2026 18:57:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>为了让左撇子远离你，你所要做的就是使用老本·富兰克林的旗帜。</title>
-      <link>https://x.com/reddit_lies/status/2137612342317781217</link>
-      <description>&lt;p&gt;为了让左撇子远离你，你所要做的就是使用老本·富兰克林的旗帜。&lt;/p&gt;&lt;p&gt;All you have to do to keep lefties away is use ol&amp;#x27; Ben Franklin&amp;#x27;s flag.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HapTGQpXMAA6Dmt.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;为了让左撇子远离你，你所要做的就是使用老本·富兰克林的旗帜。&lt;/p&gt;&lt;p&gt;All you have to do to keep lefties away is use ol&amp;#x27; Ben Franklin&amp;#x27;s flag.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HapTGQpXMAA6Dmt.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/reddit_lies/status/2137612342317781217</guid>
-      <pubDate>Mon, 28 Dec 2026 18:11:11 +0000</pubDate>
     </item>
   </channel>
 </rss>
