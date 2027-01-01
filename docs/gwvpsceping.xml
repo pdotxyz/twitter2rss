@@ -6,7 +6,19 @@
     <description>Posts from x.com/gwvpsceping</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 01 Jan 2027 09:00:36 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:46:52 +0000</lastBuildDate>
+    <item>
+      <title>📢 DediOne洛杉矶 LA2 宿主机故障恢复通知 此前出现故障的一台 AMD 宿主机现已恢复正</title>
+      <link>https://x.com/gwvpsceping/status/2138934974535655621</link>
+      <description>&lt;p&gt;📢 DediOne洛杉矶 LA2 宿主机故障恢复通知&lt;br/&gt;&lt;br/&gt;此前出现故障的一台 AMD 宿主机现已恢复正常运行。&lt;br/&gt;&lt;br/&gt;经现场技术人员排查，发现此次故障竟然是由于这台新采购的 AMD 服务器的 PCIe Riser 转接卡未安装固定螺丝所导致。&lt;br/&gt;&lt;br/&gt;对于服务器硬件供应商如此不严谨、不负责任的装配行为，我们在此表示强烈谴责。一个如此基础的装配疏忽，却导致了长时间的服务中断，实在令人难以接受。&lt;br/&gt;&lt;br/&gt;对于此次故障给受影响客户带来的不便，我们深表歉意，感谢大家的耐心等待与理解。&lt;br/&gt;&lt;br/&gt;DediOne 运维团队&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha8F8zeaEAAFo5J.png?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/gwvpsceping/status/2138675915693732141"&gt;@gwvpsceping&lt;/a&gt;&lt;/p&gt;&lt;p&gt;⚠️ DediOne 洛杉矶 LA2 节点故障通知&lt;br/&gt;&lt;br/&gt;DediOne 洛杉矶 LA2 数据中心一台宿主机突发故障，导致该节点下 VPS 暂时无法访问。&lt;br/&gt;&lt;br/&gt;技术人员远程重启及排查未果，目前正安排人员前往机房进行物理断电及硬件检修。&lt;br/&gt;&lt;br/&gt;目前恢复时间暂不确定，官方表示将尽快恢复服务，并及时同步进展。&lt;br/&gt;&lt;br/&gt;受影响用户请耐心等待。&lt;/p&gt;&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha4aYgha8AA-e7t.png?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;📢 DediOne洛杉矶 LA2 宿主机故障恢复通知&lt;br/&gt;&lt;br/&gt;此前出现故障的一台 AMD 宿主机现已恢复正常运行。&lt;br/&gt;&lt;br/&gt;经现场技术人员排查，发现此次故障竟然是由于这台新采购的 AMD 服务器的 PCIe Riser 转接卡未安装固定螺丝所导致。&lt;br/&gt;&lt;br/&gt;对于服务器硬件供应商如此不严谨、不负责任的装配行为，我们在此表示强烈谴责。一个如此基础的装配疏忽，却导致了长时间的服务中断，实在令人难以接受。&lt;br/&gt;&lt;br/&gt;对于此次故障给受影响客户带来的不便，我们深表歉意，感谢大家的耐心等待与理解。&lt;br/&gt;&lt;br/&gt;DediOne 运维团队&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha8F8zeaEAAFo5J.png?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/gwvpsceping/status/2138675915693732141"&gt;@gwvpsceping&lt;/a&gt;&lt;/p&gt;&lt;p&gt;⚠️ DediOne 洛杉矶 LA2 节点故障通知&lt;br/&gt;&lt;br/&gt;DediOne 洛杉矶 LA2 数据中心一台宿主机突发故障，导致该节点下 VPS 暂时无法访问。&lt;br/&gt;&lt;br/&gt;技术人员远程重启及排查未果，目前正安排人员前往机房进行物理断电及硬件检修。&lt;br/&gt;&lt;br/&gt;目前恢复时间暂不确定，官方表示将尽快恢复服务，并及时同步进展。&lt;br/&gt;&lt;br/&gt;受影响用户请耐心等待。&lt;/p&gt;&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha4aYgha8AA-e7t.png?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2138934974535655621</guid>
+      <pubDate>Fri, 01 Jan 2027 09:46:52 +0000</pubDate>
+    </item>
     <item>
       <title>🇹🇼 智贸云台湾 VPS：大陆优化线路，¥149/月起！ 台湾原生 IPv4，KVM 虚拟化，1Gbps 大</title>
       <link>https://x.com/gwvpsceping/status/2138923333928550773</link>
@@ -1018,14 +1030,6 @@
 &lt;p&gt;&lt;img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHazfBN5bYAAJbR8.jpg%3Fname%3Dorig&amp;amp;w=1000&amp;amp;we" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/gwvpsceping/status/2138329312474628341</guid>
       <pubDate>Wed, 30 Dec 2026 17:40:10 +0000</pubDate>
-    </item>
-    <item>
-      <title>https://x.com/i/article/2138325774180683776</title>
-      <link>https://x.com/gwvpsceping/status/2138326936518877602</link>
-      <description>&lt;p&gt;https://x.com/i/article/2138325774180683776&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;https://x.com/i/article/2138325774180683776&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/gwvpsceping/status/2138326936518877602</guid>
-      <pubDate>Wed, 30 Dec 2026 17:30:44 +0000</pubDate>
     </item>
   </channel>
 </rss>
