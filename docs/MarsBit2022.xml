@@ -6,7 +6,15 @@
     <description>Posts from x.com/MarsBit2022</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 01 Jan 2027 04:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 08:00:00 +0000</lastBuildDate>
+    <item>
+      <title>10万美元订Claude被拒答？OpenAI 7小时后私信抢人 开发者维克多·泰林预付10万美元订阅</title>
+      <link>https://x.com/MarsBit2022/status/2138908082323537996</link>
+      <description>&lt;p&gt;10万美元订Claude被拒答？OpenAI 7小时后私信抢人&lt;br/&gt;&lt;br/&gt;开发者维克多·泰林预付10万美元订阅Anthropic的Claude进行AI研究，仅一个月后其核心研究提示词被系统拦截并拒退费用；事件引发巨大舆情，OpenAI Codex负责人7个半小时后公开私信抢人。事件暴露闭源大模型厂商单方面调整安全边界、限制AI预训练研究等行为对独立开发者的信任危机与商业风险。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261231081759168520.html?lang=zh-CN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;10万美元订Claude被拒答？OpenAI 7小时后私信抢人&lt;br/&gt;&lt;br/&gt;开发者维克多·泰林预付10万美元订阅Anthropic的Claude进行AI研究，仅一个月后其核心研究提示词被系统拦截并拒退费用；事件引发巨大舆情，OpenAI Codex负责人7个半小时后公开私信抢人。事件暴露闭源大模型厂商单方面调整安全边界、限制AI预训练研究等行为对独立开发者的信任危机与商业风险。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261231081759168520.html?lang=zh-CN&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2138908082323537996</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>2026年，AI越跑越快，年轻人却在花钱慢下来 2026年，AI深度融入商业运营，显著提升商</title>
       <link>https://x.com/MarsBit2022/status/2138847684262060123</link>
@@ -798,14 +806,6 @@
       <content:encoded>&lt;p&gt;OpenAI首份公益报告出炉，12亿人在用的ChatGPT，被奥特曼紧急踩刹车&lt;br/&gt;&lt;br/&gt;OpenAI发布首份《公共利益影响力报告》，披露其产品周活达12亿人，覆盖180国、近150种语言；同时坦承因AI自主科研能力快速提升（如递归自我改进）及安全风险（如GPT-6.1 Astra被扣留、网络安全能力触发红线），两次暂停前沿模型训练，并启动‘Control Room’急刹车系统；报告还强调医疗、教育、数学等领域的实际应用突破，以及自研芯片Jalapeño降耗、社区公益承诺等可持续发展举措。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261219102011178294.html?lang=zh-CN&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/MarsBit2022/status/2134680223883108745</guid>
       <pubDate>Sun, 20 Dec 2026 16:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Hyperliquid布局后量子时代，是否预示新一轮上涨？ Hyperliquid 在2026年底面临量子计</title>
-      <link>https://x.com/MarsBit2022/status/2134619825813197133</link>
-      <description>&lt;p&gt;Hyperliquid布局后量子时代，是否预示新一轮上涨？&lt;br/&gt;&lt;br/&gt;Hyperliquid 在2026年底面临量子计算安全威胁与美股23*5交易机制带来的盘外成交量下滑压力，但仍凭借后量子密码升级计划、持续增长的协议收入（单周达3280万美元）、高占比未平仓合约（43.9%）及链上永续合约DEX超56%市场份额保持主导地位；其回购机制强劲，年化USDC储备收益约1.75亿美元，灰度预计2027年收入或达15亿美元。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261219144515753453.html?lang=zh-CN&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Hyperliquid布局后量子时代，是否预示新一轮上涨？&lt;br/&gt;&lt;br/&gt;Hyperliquid 在2026年底面临量子计算安全威胁与美股23*5交易机制带来的盘外成交量下滑压力，但仍凭借后量子密码升级计划、持续增长的协议收入（单周达3280万美元）、高占比未平仓合约（43.9%）及链上永续合约DEX超56%市场份额保持主导地位；其回购机制强劲，年化USDC储备收益约1.75亿美元，灰度预计2027年收入或达15亿美元。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261219144515753453.html?lang=zh-CN&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2134619825813197133</guid>
-      <pubDate>Sun, 20 Dec 2026 12:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
