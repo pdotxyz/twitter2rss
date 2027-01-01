@@ -6,7 +6,15 @@
     <description>Posts from x.com/WatcherGuru</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 31 Dec 2026 21:58:01 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 03:28:21 +0000</lastBuildDate>
+    <item>
+      <title>最新消息：在研究人员在一周内揭露多个侵犯隐私问题后，Anthropic $ANT 启动了对所有</title>
+      <link>https://x.com/WatcherGuru/status/2138839721539440989</link>
+      <description>&lt;p&gt;最新消息：在研究人员在一周内揭露多个侵犯隐私问题后，Anthropic $ANT 启动了对所有用户数据收集实践的审计。&lt;/p&gt;&lt;p&gt;JUST IN: Anthropic $ANT launches audit of all user data collection practices after researchers expose multiple invasive privacy issues in one week.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;最新消息：在研究人员在一周内揭露多个侵犯隐私问题后，Anthropic $ANT 启动了对所有用户数据收集实践的审计。&lt;/p&gt;&lt;p&gt;JUST IN: Anthropic $ANT launches audit of all user data collection practices after researchers expose multiple invasive privacy issues in one week.&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/WatcherGuru/status/2138839721539440989</guid>
+      <pubDate>Fri, 01 Jan 2027 03:28:21 +0000</pubDate>
+    </item>
     <item>
       <title>2026 年加密货币和股票回报： 加密货币： 🔴瑞波币：-60% 🔴币安币：-47% 🟢 炒作：+1</title>
       <link>https://x.com/WatcherGuru/status/2138756588022161788</link>
@@ -868,14 +876,6 @@
       <content:encoded>&lt;p&gt;https://watcherguru.com/alert/fWugLpv&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/WatcherGuru/status/2135781228745769439</guid>
       <pubDate>Wed, 23 Dec 2026 16:55:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>最新消息：Ripple 和 XRP Ledger 基金会成功测试了抗量子数字签名。 XRP Ledger 的目</title>
-      <link>https://x.com/WatcherGuru/status/2135780728264958302</link>
-      <description>&lt;p&gt;最新消息：Ripple 和 XRP Ledger 基金会成功测试了抗量子数字签名。&lt;br/&gt;&lt;br/&gt;XRP Ledger 的目标是在 2027 年全面过渡到抗量子安全。&lt;/p&gt;&lt;p&gt;JUST IN: Ripple and XRP Ledger Foundation successfully test quantum-resistant digital signatures.&lt;br/&gt;&lt;br/&gt;XRP Ledger targets a full transition to quantum-resistant security in 2027.&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;最新消息：Ripple 和 XRP Ledger 基金会成功测试了抗量子数字签名。&lt;br/&gt;&lt;br/&gt;XRP Ledger 的目标是在 2027 年全面过渡到抗量子安全。&lt;/p&gt;&lt;p&gt;JUST IN: Ripple and XRP Ledger Foundation successfully test quantum-resistant digital signatures.&lt;br/&gt;&lt;br/&gt;XRP Ledger targets a full transition to quantum-resistant security in 2027.&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/WatcherGuru/status/2135780728264958302</guid>
-      <pubDate>Wed, 23 Dec 2026 16:53:01 +0000</pubDate>
     </item>
   </channel>
 </rss>
