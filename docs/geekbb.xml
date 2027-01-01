@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 01 Jan 2027 05:56:45 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 10:00:45 +0000</lastBuildDate>
+    <item>
+      <title>👍 基于 Rust、GPUI 和 Mihomo 打造的原生跨平台桌面代理与网络控制工具 https://gith</title>
+      <link>https://x.com/geekbb/status/2138938470408331747</link>
+      <description>&lt;p&gt;👍 基于 Rust、GPUI 和 Mihomo 打造的原生跨平台桌面代理与网络控制工具&lt;br/&gt;&lt;br/&gt;https://github.com/zzzgydi/verge&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/zzzgydi/status/2138917813775655003"&gt;@zzzgydi&lt;/a&gt;&lt;/p&gt;&lt;p&gt;大家好，我是原 Clash Verge 作者 GyDi&lt;br/&gt;新的一年 给大家分享一个新的网络调试工具 — Verge&lt;br/&gt;咱不搞啥代理软件 不好，咱搞网络调试工具&lt;br/&gt;咱 Vibe Coder 平时要让 AI 调试接口&lt;br/&gt;遇到代理和抓包软件冲突的时候很麻烦&lt;br/&gt;我将他们结合到一起 并 AI Native&lt;br/&gt;Mihomo + MITM + Local MCP&lt;br/&gt;Rust + GPUI 内存占用 仅几十 MB&lt;/p&gt;&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha7jOrGbsAIuiED.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha7nZIbbAAAs77M.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;👍 基于 Rust、GPUI 和 Mihomo 打造的原生跨平台桌面代理与网络控制工具&lt;br/&gt;&lt;br/&gt;https://github.com/zzzgydi/verge&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/zzzgydi/status/2138917813775655003"&gt;@zzzgydi&lt;/a&gt;&lt;/p&gt;&lt;p&gt;大家好，我是原 Clash Verge 作者 GyDi&lt;br/&gt;新的一年 给大家分享一个新的网络调试工具 — Verge&lt;br/&gt;咱不搞啥代理软件 不好，咱搞网络调试工具&lt;br/&gt;咱 Vibe Coder 平时要让 AI 调试接口&lt;br/&gt;遇到代理和抓包软件冲突的时候很麻烦&lt;br/&gt;我将他们结合到一起 并 AI Native&lt;br/&gt;Mihomo + MITM + Local MCP&lt;br/&gt;Rust + GPUI 内存占用 仅几十 MB&lt;/p&gt;&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha7jOrGbsAIuiED.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha7nZIbbAAAs77M.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2138938470408331747</guid>
+      <pubDate>Fri, 01 Jan 2027 10:00:45 +0000</pubDate>
+    </item>
     <item>
       <title>平时偶尔调几次的话，Tavily 和 Exa 的免费额度确实够用了。 真到跑重度 Agent 天天查</title>
       <link>https://x.com/geekbb/status/2138877065625731146</link>
@@ -1030,18 +1040,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZaoo2caIAA_2BI.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2132107269135622504</guid>
       <pubDate>Sun, 13 Dec 2026 13:36:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>PassWall 新增一个 智能优选 功能，节点多的兄弟可以试试，看起来不错。</title>
-      <link>https://x.com/geekbb/status/2132090338387075317</link>
-      <description>&lt;p&gt;PassWall 新增一个 智能优选 功能，节点多的兄弟可以试试，看起来不错。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZa0Ig2a8AAmGjJ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZa0oU_bMAER1Xq.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;PassWall 新增一个 智能优选 功能，节点多的兄弟可以试试，看起来不错。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZa0Ig2a8AAmGjJ.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZa0oU_bMAER1Xq.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2132090338387075317</guid>
-      <pubDate>Sun, 13 Dec 2026 12:28:43 +0000</pubDate>
     </item>
   </channel>
 </rss>
