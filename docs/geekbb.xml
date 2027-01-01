@@ -6,7 +6,19 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 01 Jan 2027 10:00:45 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:48:02 +0000</lastBuildDate>
+    <item>
+      <title>未来家电的正确方向，就是统一向 AI Agent 开放接口。把网络、Homelab、摄像头、热水</title>
+      <link>https://x.com/geekbb/status/2138980566876004395</link>
+      <description>&lt;p&gt;未来家电的正确方向，就是统一向 AI Agent 开放接口。把网络、Homelab、摄像头、热水器、洗衣机、冰箱、微波炉，连同水、电、燃气全部交给 AI 统筹调度，单是省下来的电费就很可观，普通家庭其实藏着太多无意识的能耗浪费。&lt;br/&gt;&lt;br/&gt;比如我家热水器，长期处于全胆速热状态我完全没察觉，直到电费飙升、逐项排查，才知道它本来就有低功耗模式。这种事根本不该靠人去琢磨，就该交给 AI 接管。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha8tv_4aUAAzJMA.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha8uwnzasAAP6Pf.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;未来家电的正确方向，就是统一向 AI Agent 开放接口。把网络、Homelab、摄像头、热水器、洗衣机、冰箱、微波炉，连同水、电、燃气全部交给 AI 统筹调度，单是省下来的电费就很可观，普通家庭其实藏着太多无意识的能耗浪费。&lt;br/&gt;&lt;br/&gt;比如我家热水器，长期处于全胆速热状态我完全没察觉，直到电费飙升、逐项排查，才知道它本来就有低功耗模式。这种事根本不该靠人去琢磨，就该交给 AI 接管。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha8tv_4aUAAzJMA.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha8uwnzasAAP6Pf.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2138980566876004395</guid>
+      <pubDate>Fri, 01 Jan 2027 12:48:02 +0000</pubDate>
+    </item>
     <item>
       <title>👍 基于 Rust、GPUI 和 Mihomo 打造的原生跨平台桌面代理与网络控制工具 https://gith</title>
       <link>https://x.com/geekbb/status/2138938470408331747</link>
@@ -1030,16 +1042,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZbYeIQaMAAcXYa.png?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2132140236377579818</guid>
       <pubDate>Sun, 13 Dec 2026 15:47:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>想在非苹果电脑上体验带图形加速的 macOS，门槛已经压到双击运行一个 exe。 Go 加 Wai</title>
-      <link>https://x.com/geekbb/status/2132107269135622504</link>
-      <description>&lt;p&gt;想在非苹果电脑上体验带图形加速的 macOS，门槛已经压到双击运行一个 exe。&lt;br/&gt;&lt;br/&gt;Go 加 Wails 封装 reims-vgpu，Vulkan 转发 Metal 指令到 Windows 独显。苹果官方直连拉取 Tahoe 26 镜像，16 GB 内存、150 GB 空闲盘起跑。&lt;br/&gt;&lt;br/&gt;*我接受不了这种黑苹果方式😅&lt;br/&gt;https://github.com/Nwflower/Reims-Go&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZaoo2caIAA_2BI.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;想在非苹果电脑上体验带图形加速的 macOS，门槛已经压到双击运行一个 exe。&lt;br/&gt;&lt;br/&gt;Go 加 Wails 封装 reims-vgpu，Vulkan 转发 Metal 指令到 Windows 独显。苹果官方直连拉取 Tahoe 26 镜像，16 GB 内存、150 GB 空闲盘起跑。&lt;br/&gt;&lt;br/&gt;*我接受不了这种黑苹果方式😅&lt;br/&gt;https://github.com/Nwflower/Reims-Go&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZaoo2caIAA_2BI.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2132107269135622504</guid>
-      <pubDate>Sun, 13 Dec 2026 13:36:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

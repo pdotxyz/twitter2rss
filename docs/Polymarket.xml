@@ -6,7 +6,15 @@
     <description>Posts from x.com/Polymarket</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 01 Jan 2027 11:33:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:12:00 +0000</lastBuildDate>
+    <item>
+      <title>最新消息：乌干达将于 1 月 22 日开始生产原油，距首次发现具有商业价值的矿藏已有 20</title>
+      <link>https://x.com/Polymarket/status/2138971499256041484</link>
+      <description>&lt;p&gt;最新消息：乌干达将于 1 月 22 日开始生产原油，距首次发现具有商业价值的矿藏已有 20 年历史。&lt;/p&gt;&lt;p&gt;JUST IN: Uganda to start producing crude oil on January 22, two decades after first discovering commercially viable deposits.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;最新消息：乌干达将于 1 月 22 日开始生产原油，距首次发现具有商业价值的矿藏已有 20 年历史。&lt;/p&gt;&lt;p&gt;JUST IN: Uganda to start producing crude oil on January 22, two decades after first discovering commercially viable deposits.&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/Polymarket/status/2138971499256041484</guid>
+      <pubDate>Fri, 01 Jan 2027 12:12:00 +0000</pubDate>
+    </item>
     <item>
       <title>突发事件：荷兰央行警告银行网络事件“急剧增加”。</title>
       <link>https://x.com/Polymarket/status/2138961684798562799</link>
@@ -856,14 +864,6 @@
       <content:encoded>&lt;p&gt;中国有 18% 的机会在 2028 年之前封锁台湾。 https://polymarket.com/r/XSsDN0f&lt;/p&gt;&lt;p&gt;18% chance China blockades Taiwan before 2028. https://polymarket.com/r/XSsDN0f&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/Polymarket/status/2138709919738294566</guid>
       <pubDate>Thu, 31 Dec 2026 18:52:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>刚刚：进入 2027 年，美国人口将减少，每 2.5 分钟就会失去一个人。 — 人口普查局</title>
-      <link>https://x.com/Polymarket/status/2138709790918660240</link>
-      <description>&lt;p&gt;刚刚：进入 2027 年，美国人口将减少，每 2.5 分钟就会失去一个人。 — 人口普查局&lt;/p&gt;&lt;p&gt;JUST IN: U.S. set to enter 2027 with a shrinking population, losing one person every 2.5 minutes. — Census Bureau&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;刚刚：进入 2027 年，美国人口将减少，每 2.5 分钟就会失去一个人。 — 人口普查局&lt;/p&gt;&lt;p&gt;JUST IN: U.S. set to enter 2027 with a shrinking population, losing one person every 2.5 minutes. — Census Bureau&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/Polymarket/status/2138709790918660240</guid>
-      <pubDate>Thu, 31 Dec 2026 18:52:04 +0000</pubDate>
     </item>
   </channel>
 </rss>

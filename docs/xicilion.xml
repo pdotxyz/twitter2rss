@@ -6,7 +6,17 @@
     <description>Posts from x.com/xicilion</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 01 Jan 2027 09:26:50 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:05:15 +0000</lastBuildDate>
+    <item>
+      <title>2026 年空白的一周。</title>
+      <link>https://x.com/xicilion/status/2138969802807128446</link>
+      <description>&lt;p&gt;2026 年空白的一周。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha8lqGda4AAsZXC.png?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;2026 年空白的一周。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha8lqGda4AAsZXC.png?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/xicilion/status/2138969802807128446</guid>
+      <pubDate>Fri, 01 Jan 2027 12:05:15 +0000</pubDate>
+    </item>
     <item>
       <title>说起来，我从来没注册过 claude 账户，也没下载过 codex。 一直使用 vscode copilot。</title>
       <link>https://x.com/xicilion/status/2138929935834333484</link>
