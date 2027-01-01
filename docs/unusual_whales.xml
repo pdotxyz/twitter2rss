@@ -6,7 +6,17 @@
     <description>Posts from x.com/unusual_whales</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 01 Jan 2027 08:24:19 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 14:01:00 +0000</lastBuildDate>
+    <item>
+      <title>这很不寻常。 关注@unusual_Founder 以获取更新。 它来了。</title>
+      <link>https://x.com/unusual_whales/status/2138998931178565787</link>
+      <description>&lt;p&gt;这很不寻常。  &lt;br/&gt;&lt;br/&gt;关注@unusual_Founder 以获取更新。 &lt;br/&gt;&lt;br/&gt;它来了。&lt;/p&gt;&lt;p&gt;This is unusual.  &lt;br/&gt;&lt;br/&gt;Follow @unusual_founder to get the updates. &lt;br/&gt;&lt;br/&gt;It&amp;#x27;s coming.&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/unusual_founder/status/2138748763057664301"&gt;@unusual_founder&lt;/a&gt;&lt;/p&gt;&lt;p&gt;新的一年里将会有大事发生。准备。&lt;/p&gt;&lt;p&gt;Something big is coming in the new year. Get ready.&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;这很不寻常。  &lt;br/&gt;&lt;br/&gt;关注@unusual_Founder 以获取更新。 &lt;br/&gt;&lt;br/&gt;它来了。&lt;/p&gt;&lt;p&gt;This is unusual.  &lt;br/&gt;&lt;br/&gt;Follow @unusual_founder to get the updates. &lt;br/&gt;&lt;br/&gt;It&amp;#x27;s coming.&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/unusual_founder/status/2138748763057664301"&gt;@unusual_founder&lt;/a&gt;&lt;/p&gt;&lt;p&gt;新的一年里将会有大事发生。准备。&lt;/p&gt;&lt;p&gt;Something big is coming in the new year. Get ready.&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/unusual_whales/status/2138998931178565787</guid>
+      <pubDate>Fri, 01 Jan 2027 14:01:00 +0000</pubDate>
+    </item>
     <item>
       <title>突发新闻：英国永久禁止向 2008 年之后出生的任何人销售或供应香烟</title>
       <link>https://x.com/unusual_whales/status/2138914203507556427</link>
@@ -838,14 +848,6 @@
       <content:encoded>&lt;p&gt;周一黎明前，美国袭击哈瓦那的军事目标后，数百人聚集在小哈瓦那的凡尔赛咖啡馆外，挥舞着古巴和美国国旗。&lt;br/&gt;&lt;br/&gt;了解更多：https://unusualwhales.com/news/miami-little-havana-celebrates-us-strikes-cuba-2026-12-28&lt;/p&gt;&lt;p&gt;Hundreds of people gathered outside Café Versailles in Little Havana before dawn on Monday, waving Cuban and American flags after the US struck military targets in Havana.&lt;br/&gt;&lt;br/&gt;Read more: https://unusualwhales.com/news/miami-little-havana-celebrates-us-strikes-cuba-2026-12-28&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/unusual_whales/status/2138115609778946422</guid>
       <pubDate>Wed, 30 Dec 2026 03:31:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>人口普查局估计，截至 2026 年 7 月，美国新增人口 507,881 人，增长率为 0.15%，而国</title>
-      <link>https://x.com/unusual_whales/status/2138107304663023947</link>
-      <description>&lt;p&gt;人口普查局估计，截至 2026 年 7 月，美国新增人口 507,881 人，增长率为 0.15%，而国际净移民人数为负数 28,344 人。&lt;br/&gt;&lt;br/&gt;阅读更多：https://unusualwhales.com/news/us-population-growth-slowest-rate-history-net-migration-negative-2026-12-28&lt;/p&gt;&lt;p&gt;Census Bureau estimates show the US added 507,881 people in the year to July 2026, a growth rate of 0.15%, while net international migration turned negative by 28,344 people.&lt;br/&gt;&lt;br/&gt;Read more: https://unusualwhales.com/news/us-population-growth-slowest-rate-history-net-migration-negative-2026-12-28&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;人口普查局估计，截至 2026 年 7 月，美国新增人口 507,881 人，增长率为 0.15%，而国际净移民人数为负数 28,344 人。&lt;br/&gt;&lt;br/&gt;阅读更多：https://unusualwhales.com/news/us-population-growth-slowest-rate-history-net-migration-negative-2026-12-28&lt;/p&gt;&lt;p&gt;Census Bureau estimates show the US added 507,881 people in the year to July 2026, a growth rate of 0.15%, while net international migration turned negative by 28,344 people.&lt;br/&gt;&lt;br/&gt;Read more: https://unusualwhales.com/news/us-population-growth-slowest-rate-history-net-migration-negative-2026-12-28&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/unusual_whales/status/2138107304663023947</guid>
-      <pubDate>Wed, 30 Dec 2026 02:58:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
