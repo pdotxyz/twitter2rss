@@ -6,7 +6,15 @@
     <description>Posts from x.com/MarsBit2022</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 01 Jan 2027 20:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Strive 高管：比特币唯一“修不好”的漏洞，正在被修复 文章指出比特币最严峻的潜在风险</title>
+      <link>https://x.com/MarsBit2022/status/2139149674116477321</link>
+      <description>&lt;p&gt;Strive 高管：比特币唯一“修不好”的漏洞，正在被修复&lt;br/&gt;&lt;br/&gt;文章指出比特币最严峻的潜在风险是其依赖的单一椭圆曲线secp256k1可能被数学突破（如AI加速的密码分析或量子计算）攻破，导致私钥可被推导；该漏洞一旦触发几乎无法修复，因攻击者与合法持有者具备同等签名能力；当前Waystone与Hashstone升级提案正推动叠加式密码学安全（整合P-521、SHRINCS等多重签名算法），通过要求多算法协同验证，使比特币在单点密码失效时仍能保障资产安全。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261231120611043488.html?lang=zh-CN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Strive 高管：比特币唯一“修不好”的漏洞，正在被修复&lt;br/&gt;&lt;br/&gt;文章指出比特币最严峻的潜在风险是其依赖的单一椭圆曲线secp256k1可能被数学突破（如AI加速的密码分析或量子计算）攻破，导致私钥可被推导；该漏洞一旦触发几乎无法修复，因攻击者与合法持有者具备同等签名能力；当前Waystone与Hashstone升级提案正推动叠加式密码学安全（整合P-521、SHRINCS等多重签名算法），通过要求多算法协同验证，使比特币在单点密码失效时仍能保障资产安全。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261231120611043488.html?lang=zh-CN&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2139149674116477321</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>2027会不会是加密史上最关键的一年？ 文章分析2027年加密行业关键趋势，核心聚焦以太</title>
       <link>https://x.com/MarsBit2022/status/2139089276398936071</link>
@@ -798,14 +806,6 @@
       <content:encoded>&lt;p&gt;Seedance 2.6更强了，但HappyWan更香？&lt;br/&gt;&lt;br/&gt;文章对比字节跳动新发布的Seedance 2.6与阿里新推出的HappyWan两款AI视频生成模型，在创意动画、动作大片、春晚小品、末世短剧四类任务中测试其演技、镜头调度、画面审美、指令理解、生成速度及价格表现，指出Seedance 2.6强在情绪刻画与导演能力，HappyWan胜在性价比与视觉冲击力。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261220031809330981.html?lang=zh-CN&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/MarsBit2022/status/2134982214765179017</guid>
       <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Edge AI Daily 早报（12月20日） 美国加强AI算力出口管制，将远程访问纳入监管；英伟</title>
-      <link>https://x.com/MarsBit2022/status/2134921815659261970</link>
-      <description>&lt;p&gt;Edge AI Daily 早报（12月20日）&lt;br/&gt;&lt;br/&gt;美国加强AI算力出口管制，将远程访问纳入监管；英伟达营收高增但面临政策风险与库存损失；Alphabet等云厂商现金流承压，AI支出进入分层竞争阶段；数据中心扩张引发电网负荷危机，亚马逊等押注核电保障零碳电力；OpenAI、Anthropic等公司面临安全治理、算力自用、代理监督及人机交互新挑战。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261220092208077137.html?lang=zh-CN&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Edge AI Daily 早报（12月20日）&lt;br/&gt;&lt;br/&gt;美国加强AI算力出口管制，将远程访问纳入监管；英伟达营收高增但面临政策风险与库存损失；Alphabet等云厂商现金流承压，AI支出进入分层竞争阶段；数据中心扩张引发电网负荷危机，亚马逊等押注核电保障零碳电力；OpenAI、Anthropic等公司面临安全治理、算力自用、代理监督及人机交互新挑战。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261220092208077137.html?lang=zh-CN&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2134921815659261970</guid>
-      <pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
