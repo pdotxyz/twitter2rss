@@ -6,7 +6,15 @@
     <description>Posts from x.com/MarsBit2022</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 02 Jan 2027 04:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 08:00:00 +0000</lastBuildDate>
+    <item>
+      <title>马斯克与 LeCun 达成共识：具身智能不可硬塞大模型 马斯克与Yann LeCun在Tesla Optimu</title>
+      <link>https://x.com/MarsBit2022/status/2139270470121968093</link>
+      <description>&lt;p&gt;马斯克与 LeCun 达成共识：具身智能不可硬塞大模型&lt;br/&gt;&lt;br/&gt;马斯克与Yann LeCun在Tesla Optimus Gen 3人形机器人演示视频引发的讨论中达成关键共识：具身智能无法直接套用大语言模型（LLM），必须针对物理世界实时控制需求，采用低延迟、低功耗架构，强调视觉语义压缩与编码端智能，弱化解码端依赖；双方认同LLM术语已过时，应转向多模态大型模型。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20270102084809726326.html?lang=zh-CN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;马斯克与 LeCun 达成共识：具身智能不可硬塞大模型&lt;br/&gt;&lt;br/&gt;马斯克与Yann LeCun在Tesla Optimus Gen 3人形机器人演示视频引发的讨论中达成关键共识：具身智能无法直接套用大语言模型（LLM），必须针对物理世界实时控制需求，采用低延迟、低功耗架构，强调视觉语义压缩与编码端智能，弱化解码端依赖；双方认同LLM术语已过时，应转向多模态大型模型。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20270102084809726326.html?lang=zh-CN&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2139270470121968093</guid>
+      <pubDate>Sat, 02 Jan 2027 08:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>从比特币的路线之争到以太坊提速，后量子迁移走到哪一步了？ 文章聚焦加密行业应对量</title>
       <link>https://x.com/MarsBit2022/status/2139210072219885802</link>
@@ -798,14 +806,6 @@
       <content:encoded>&lt;p&gt;DeepSeek为什么缓存保留72小时？梁文锋：打工人也要过周末&lt;br/&gt;&lt;br/&gt;DeepSeek开源分布式文件系统3FS，专为大模型推理缓存优化，通过KV Cache机制显著提升响应效率；其缓存策略设定Agent任务缓存保留72小时以覆盖周末，兼顾用户连续性与存储成本；该系统源于幻方量化超算实践，支撑高并发、低延迟的AI服务。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261220125009872115.html?lang=zh-CN&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/MarsBit2022/status/2135103009646690631</guid>
       <pubDate>Mon, 21 Dec 2026 20:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>拆解有望在2027年生存并增长的9大DeFi趋势 文章分析2027年DeFi领域有望生存并增长的九</title>
-      <link>https://x.com/MarsBit2022/status/2135042611882955150</link>
-      <description>&lt;p&gt;拆解有望在2027年生存并增长的9大DeFi趋势&lt;br/&gt;&lt;br/&gt;文章分析2027年DeFi领域有望生存并增长的九大趋势，聚焦货币层（Token化RWA、稳定币支付）、现金流协议（永续合约DEX、链上期权、消费级应用、成熟借代）及新驱动力（Crypto×AI、隐私合规、后量子安全），强调真实收入增长、机构采用与基础设施升级正推动行业从投机走向成熟金融范式。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261221090710910569.html?lang=zh-CN&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;拆解有望在2027年生存并增长的9大DeFi趋势&lt;br/&gt;&lt;br/&gt;文章分析2027年DeFi领域有望生存并增长的九大趋势，聚焦货币层（Token化RWA、稳定币支付）、现金流协议（永续合约DEX、链上期权、消费级应用、成熟借代）及新驱动力（Crypto×AI、隐私合规、后量子安全），强调真实收入增长、机构采用与基础设施升级正推动行业从投机走向成熟金融范式。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261221090710910569.html?lang=zh-CN&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2135042611882955150</guid>
-      <pubDate>Mon, 21 Dec 2026 16:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

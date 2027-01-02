@@ -6,7 +6,15 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 02 Jan 2027 06:29:08 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 07:51:15 +0000</lastBuildDate>
+    <item>
+      <title>27 年不是奇点，28 年才是。</title>
+      <link>https://x.com/geekbb/status/2139268269240647769</link>
+      <description>&lt;p&gt;27 年不是奇点，28 年才是。&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;27 年不是奇点，28 年才是。&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2139268269240647769</guid>
+      <pubDate>Sat, 02 Jan 2027 07:51:15 +0000</pubDate>
+    </item>
     <item>
       <title>Anthropic 的神操作，我觉得百度都要甘拜下风了。</title>
       <link>https://x.com/geekbb/status/2139247602743009638</link>
@@ -1034,14 +1042,6 @@
 &lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZgFXARbYAA1L-L.jpg?name=orig" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/geekbb/status/2132460605869343148</guid>
       <pubDate>Mon, 14 Dec 2026 13:00:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>RT @deepseek_ai: 🌐 一如既往的开源。 DeepSeek-V4.1-Flash-1214 现已推出： 🤗 拥抱脸：https://huggi</title>
-      <link>https://x.com/deepseek_ai/status/2132452707676094917</link>
-      <description>&lt;p&gt;🌐 一如既往的开源。&lt;br/&gt;&lt;br/&gt;DeepSeek-V4.1-Flash-1214 现已推出：&lt;br/&gt;&lt;br/&gt;🤗 拥抱脸：https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214&lt;br/&gt;🔹ModelScope：https://modelscope.cn/models/deepseek-ai/DeepSeek-V4.1-Flash-1214&lt;br/&gt;&lt;br/&gt;快乐建设！ 🐳&lt;br/&gt;&lt;br/&gt;5/5&lt;/p&gt;&lt;p&gt;🌐 Open source, as always.&lt;br/&gt;&lt;br/&gt;DeepSeek-V4.1-Flash-1214 is now available on:&lt;br/&gt;&lt;br/&gt;🤗 Hugging Face: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214&lt;br/&gt;🔹 ModelScope: https://modelscope.cn/models/deepseek-ai/DeepSeek-V4.1-Flash-1214&lt;br/&gt;&lt;br/&gt;Happy building! 🐳&lt;br/&gt;&lt;br/&gt;5/5&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;🌐 一如既往的开源。&lt;br/&gt;&lt;br/&gt;DeepSeek-V4.1-Flash-1214 现已推出：&lt;br/&gt;&lt;br/&gt;🤗 拥抱脸：https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214&lt;br/&gt;🔹ModelScope：https://modelscope.cn/models/deepseek-ai/DeepSeek-V4.1-Flash-1214&lt;br/&gt;&lt;br/&gt;快乐建设！ 🐳&lt;br/&gt;&lt;br/&gt;5/5&lt;/p&gt;&lt;p&gt;🌐 Open source, as always.&lt;br/&gt;&lt;br/&gt;DeepSeek-V4.1-Flash-1214 is now available on:&lt;br/&gt;&lt;br/&gt;🤗 Hugging Face: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214&lt;br/&gt;🔹 ModelScope: https://modelscope.cn/models/deepseek-ai/DeepSeek-V4.1-Flash-1214&lt;br/&gt;&lt;br/&gt;Happy building! 🐳&lt;br/&gt;&lt;br/&gt;5/5&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/deepseek_ai/status/2132452707676094917</guid>
-      <pubDate>Mon, 14 Dec 2026 12:28:39 +0000</pubDate>
     </item>
   </channel>
 </rss>
