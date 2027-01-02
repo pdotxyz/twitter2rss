@@ -6,7 +6,15 @@
     <description>Posts from x.com/MarsBit2022</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 02 Jan 2027 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 04:00:00 +0000</lastBuildDate>
+    <item>
+      <title>从比特币的路线之争到以太坊提速，后量子迁移走到哪一步了？ 文章聚焦加密行业应对量</title>
+      <link>https://x.com/MarsBit2022/status/2139210072219885802</link>
+      <description>&lt;p&gt;从比特币的路线之争到以太坊提速，后量子迁移走到哪一步了？&lt;br/&gt;&lt;br/&gt;文章聚焦加密行业应对量子计算威胁的后量子密码学迁移进展，重点分析比特币社区在Waystone与Hashstone方案间的路线分歧，以及以太坊加速推进Hegotá、Izar等升级以实现协议层抗量子能力；同时指出托管机构（如BitGo）已开始通过地址更换等过渡手段降低风险，强调网络升级与用户资产实际获得保护之间存在显著时间差。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20270101103311284607.html?lang=zh-CN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;从比特币的路线之争到以太坊提速，后量子迁移走到哪一步了？&lt;br/&gt;&lt;br/&gt;文章聚焦加密行业应对量子计算威胁的后量子密码学迁移进展，重点分析比特币社区在Waystone与Hashstone方案间的路线分歧，以及以太坊加速推进Hegotá、Izar等升级以实现协议层抗量子能力；同时指出托管机构（如BitGo）已开始通过地址更换等过渡手段降低风险，强调网络升级与用户资产实际获得保护之间存在显著时间差。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20270101103311284607.html?lang=zh-CN&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2139210072219885802</guid>
+      <pubDate>Sat, 02 Jan 2027 04:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Strive 高管：比特币唯一“修不好”的漏洞，正在被修复 文章指出比特币最严峻的潜在风险</title>
       <link>https://x.com/MarsBit2022/status/2139149674116477321</link>
@@ -798,14 +806,6 @@
       <content:encoded>&lt;p&gt;拆解有望在2027年生存并增长的9大DeFi趋势&lt;br/&gt;&lt;br/&gt;文章分析2027年DeFi领域有望生存并增长的九大趋势，聚焦货币层（Token化RWA、稳定币支付）、现金流协议（永续合约DEX、链上期权、消费级应用、成熟借代）及新驱动力（Crypto×AI、隐私合规、后量子安全），强调真实收入增长、机构采用与基础设施升级正推动行业从投机走向成熟金融范式。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261221090710910569.html?lang=zh-CN&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/MarsBit2022/status/2135042611882955150</guid>
       <pubDate>Mon, 21 Dec 2026 16:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Seedance 2.6更强了，但HappyWan更香？ 文章对比字节跳动新发布的Seedance 2.6与阿里</title>
-      <link>https://x.com/MarsBit2022/status/2134982214765179017</link>
-      <description>&lt;p&gt;Seedance 2.6更强了，但HappyWan更香？&lt;br/&gt;&lt;br/&gt;文章对比字节跳动新发布的Seedance 2.6与阿里新推出的HappyWan两款AI视频生成模型，在创意动画、动作大片、春晚小品、末世短剧四类任务中测试其演技、镜头调度、画面审美、指令理解、生成速度及价格表现，指出Seedance 2.6强在情绪刻画与导演能力，HappyWan胜在性价比与视觉冲击力。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261220031809330981.html?lang=zh-CN&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Seedance 2.6更强了，但HappyWan更香？&lt;br/&gt;&lt;br/&gt;文章对比字节跳动新发布的Seedance 2.6与阿里新推出的HappyWan两款AI视频生成模型，在创意动画、动作大片、春晚小品、末世短剧四类任务中测试其演技、镜头调度、画面审美、指令理解、生成速度及价格表现，指出Seedance 2.6强在情绪刻画与导演能力，HappyWan胜在性价比与视觉冲击力。&lt;br/&gt;&lt;br/&gt;https://m.marsbit.co/newsdetailShare/20261220031809330981.html?lang=zh-CN&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/MarsBit2022/status/2134982214765179017</guid>
-      <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
