@@ -6,7 +6,19 @@
     <description>Posts from x.com/abskoop</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 01 Jan 2027 11:43:49 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 10:21:17 +0000</lastBuildDate>
+    <item>
+      <title>如果使用 Chrome + iCloud Passwords 你会发现iCloud的密码填充设计不太适配Chrome 默</title>
+      <link>https://x.com/abskoop/status/2139306023940943881</link>
+      <description>&lt;p&gt;如果使用 Chrome + iCloud Passwords&lt;br/&gt;&lt;br/&gt;你会发现iCloud的密码填充设计不太适配Chrome&lt;br/&gt;&lt;br/&gt;默认会关闭 Chrome 自带的自动填充功能，导致Chrome保存的银行卡、账单地址等信息都得手动填写&lt;br/&gt;&lt;br/&gt;其实不用停用iCloud Passwords插件，即可单独关闭的填充功能，实现iCloud 管密码，Chrome 管银行卡和地址&lt;br/&gt;&lt;br/&gt;操作步骤👇&lt;br/&gt;&lt;br/&gt;1️⃣ 打开 chrome://extensions/&lt;br/&gt;2️⃣ 找到 iCloud Passwords → 详情（Details）&lt;br/&gt;3️⃣ 点击扩展程序选项（Extension options）&lt;br/&gt;4️⃣ 取消勾选「Turn Off Chrome AutoFill」&lt;br/&gt;保留「In-Page AutoFill」勾选即可&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/HbBU7RYaQAAaeE_.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/HbBXPh9aQAAOWFr.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;如果使用 Chrome + iCloud Passwords&lt;br/&gt;&lt;br/&gt;你会发现iCloud的密码填充设计不太适配Chrome&lt;br/&gt;&lt;br/&gt;默认会关闭 Chrome 自带的自动填充功能，导致Chrome保存的银行卡、账单地址等信息都得手动填写&lt;br/&gt;&lt;br/&gt;其实不用停用iCloud Passwords插件，即可单独关闭的填充功能，实现iCloud 管密码，Chrome 管银行卡和地址&lt;br/&gt;&lt;br/&gt;操作步骤👇&lt;br/&gt;&lt;br/&gt;1️⃣ 打开 chrome://extensions/&lt;br/&gt;2️⃣ 找到 iCloud Passwords → 详情（Details）&lt;br/&gt;3️⃣ 点击扩展程序选项（Extension options）&lt;br/&gt;4️⃣ 取消勾选「Turn Off Chrome AutoFill」&lt;br/&gt;保留「In-Page AutoFill」勾选即可&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/HbBU7RYaQAAaeE_.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/HbBXPh9aQAAOWFr.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/abskoop/status/2139306023940943881</guid>
+      <pubDate>Sat, 02 Jan 2027 10:21:17 +0000</pubDate>
+    </item>
     <item>
       <title>Apple官网购买礼品卡的唯一缺点就是 慢 不是即时的</title>
       <link>https://x.com/abskoop/status/2138964406264631437</link>
