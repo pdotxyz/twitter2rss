@@ -6,7 +6,17 @@
     <description>Posts from x.com/geekbb</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 02 Jan 2027 03:22:36 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 06:29:08 +0000</lastBuildDate>
+    <item>
+      <title>Anthropic 的神操作，我觉得百度都要甘拜下风了。</title>
+      <link>https://x.com/geekbb/status/2139247602743009638</link>
+      <description>&lt;p&gt;Anthropic 的神操作，我觉得百度都要甘拜下风了。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/HbAiL6ebcAAK-vF.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Anthropic 的神操作，我觉得百度都要甘拜下风了。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/HbAiL6ebcAAK-vF.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2139247602743009638</guid>
+      <pubDate>Sat, 02 Jan 2027 06:29:08 +0000</pubDate>
+    </item>
     <item>
       <title>手痒痒，我也想弄。</title>
       <link>https://x.com/geekbb/status/2139200662135288260</link>
@@ -1032,16 +1042,6 @@
       <content:encoded>&lt;p&gt;🌐 一如既往的开源。&lt;br/&gt;&lt;br/&gt;DeepSeek-V4.1-Flash-1214 现已推出：&lt;br/&gt;&lt;br/&gt;🤗 拥抱脸：https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214&lt;br/&gt;🔹ModelScope：https://modelscope.cn/models/deepseek-ai/DeepSeek-V4.1-Flash-1214&lt;br/&gt;&lt;br/&gt;快乐建设！ 🐳&lt;br/&gt;&lt;br/&gt;5/5&lt;/p&gt;&lt;p&gt;🌐 Open source, as always.&lt;br/&gt;&lt;br/&gt;DeepSeek-V4.1-Flash-1214 is now available on:&lt;br/&gt;&lt;br/&gt;🤗 Hugging Face: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214&lt;br/&gt;🔹 ModelScope: https://modelscope.cn/models/deepseek-ai/DeepSeek-V4.1-Flash-1214&lt;br/&gt;&lt;br/&gt;Happy building! 🐳&lt;br/&gt;&lt;br/&gt;5/5&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/deepseek_ai/status/2132452707676094917</guid>
       <pubDate>Mon, 14 Dec 2026 12:28:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>这很酷，把一整套电影级体积云拆成几十 KB 静态模块塞进浏览器。 https://github.com/</title>
-      <link>https://x.com/geekbb/status/2132355912019157335</link>
-      <description>&lt;p&gt;这很酷，把一整套电影级体积云拆成几十 KB 静态模块塞进浏览器。&lt;br/&gt;&lt;br/&gt;https://github.com/lovisdotio/cloud-lab&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2132355501593972736/img/HLn4Av5f7dvVH4Ta.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;这很酷，把一整套电影级体积云拆成几十 KB 静态模块塞进浏览器。&lt;br/&gt;&lt;br/&gt;https://github.com/lovisdotio/cloud-lab&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2132355501593972736/img/HLn4Av5f7dvVH4Ta.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/geekbb/status/2132355912019157335</guid>
-      <pubDate>Mon, 14 Dec 2026 06:04:01 +0000</pubDate>
     </item>
   </channel>
 </rss>
