@@ -6,7 +6,15 @@
     <description>Posts from x.com/Polymarket</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 02 Jan 2027 07:21:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 08:14:00 +0000</lastBuildDate>
+    <item>
+      <title>突发新闻：伊朗禁止油轮停靠在波斯湾的码头。</title>
+      <link>https://x.com/Polymarket/status/2139273992284356797</link>
+      <description>&lt;p&gt;突发新闻：伊朗禁止油轮停靠在波斯湾的码头。&lt;/p&gt;&lt;p&gt;BREAKING: Iran bans oil tankers from docking at terminals across the Persian Gulf.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;突发新闻：伊朗禁止油轮停靠在波斯湾的码头。&lt;/p&gt;&lt;p&gt;BREAKING: Iran bans oil tankers from docking at terminals across the Persian Gulf.&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/Polymarket/status/2139273992284356797</guid>
+      <pubDate>Sat, 02 Jan 2027 08:14:00 +0000</pubDate>
+    </item>
     <item>
       <title>刚刚：伊朗平民被命令不要询问美国和以色列袭击后他们的领导人发生了什么。</title>
       <link>https://x.com/Polymarket/status/2139260654393421898</link>
@@ -842,14 +850,6 @@
       <content:encoded>&lt;p&gt;刚刚：古巴官员证实美国拍摄的其无人机照片是真实的。&lt;/p&gt;&lt;p&gt;JUST IN: Cuban official confirms U.S. photos of its drones are authentic.&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/Polymarket/status/2139050488339255443</guid>
       <pubDate>Fri, 01 Jan 2027 17:25:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>实时赔率和潜在候选人的完整列表： https://polymarket.com/r/6SlOh7J</title>
-      <link>https://x.com/Polymarket/status/2139048390965297502</link>
-      <description>&lt;p&gt;实时赔率和潜在候选人的完整列表：&lt;br/&gt;&lt;br/&gt;https://polymarket.com/r/6SlOh7J&lt;/p&gt;&lt;p&gt;Live odds &amp;amp; full list of potential candidates:&lt;br/&gt;&lt;br/&gt;https://polymarket.com/r/6SlOh7J&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;实时赔率和潜在候选人的完整列表：&lt;br/&gt;&lt;br/&gt;https://polymarket.com/r/6SlOh7J&lt;/p&gt;&lt;p&gt;Live odds &amp;amp; full list of potential candidates:&lt;br/&gt;&lt;br/&gt;https://polymarket.com/r/6SlOh7J&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/Polymarket/status/2139048390965297502</guid>
-      <pubDate>Fri, 01 Jan 2027 17:17:32 +0000</pubDate>
     </item>
   </channel>
 </rss>
