@@ -6,7 +6,17 @@
     <description>Posts from x.com/openmarket_xyz</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 29 Dec 2026 15:03:35 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 04:35:29 +0000</lastBuildDate>
+    <item>
+      <title>新年快乐-</title>
+      <link>https://x.com/openmarket_xyz/status/2139219002874532196</link>
+      <description>&lt;p&gt;新年快乐-&lt;/p&gt;&lt;p&gt;happy new ye-&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/HbAIMKbbQAA8iJb.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;新年快乐-&lt;/p&gt;&lt;p&gt;happy new ye-&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/HbAIMKbbQAA8iJb.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/openmarket_xyz/status/2139219002874532196</guid>
+      <pubDate>Sat, 02 Jan 2027 04:35:29 +0000</pubDate>
+    </item>
     <item>
       <title>您现在还可以通过 Telegram 私信我们获取图表。只需向@OpenMarketChartsBot 发送消息</title>
       <link>https://x.com/openmarket_xyz/status/2137927518674174051</link>

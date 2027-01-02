@@ -6,7 +6,17 @@
     <description>Posts from x.com/Polymarket</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 02 Jan 2027 03:46:18 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 05:01:00 +0000</lastBuildDate>
+    <item>
+      <title>突发新闻：亲政府人群聚集在德黑兰，举着最高领袖哈梅内伊的海报。</title>
+      <link>https://x.com/Polymarket/status/2139225422659518604</link>
+      <description>&lt;p&gt;突发新闻：亲政府人群聚集在德黑兰，举着最高领袖哈梅内伊的海报。&lt;/p&gt;&lt;p&gt;BREAKING: Pro-government crowds gather in Tehran with posters of Supreme Leader Khamenei.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/HbANwKbXAAAqxj8.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;突发新闻：亲政府人群聚集在德黑兰，举着最高领袖哈梅内伊的海报。&lt;/p&gt;&lt;p&gt;BREAKING: Pro-government crowds gather in Tehran with posters of Supreme Leader Khamenei.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/HbANwKbXAAAqxj8.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/Polymarket/status/2139225422659518604</guid>
+      <pubDate>Sat, 02 Jan 2027 05:01:00 +0000</pubDate>
+    </item>
     <item>
       <title>上一篇：特朗普透露，他选择发动袭击，而不是等待对伊朗的制裁生效——“我是一个更有活</title>
       <link>https://x.com/Polymarket/status/2139206623482523878</link>
@@ -844,14 +854,6 @@
       <content:encoded>&lt;p&gt;突发新闻：医疗补助工作要求正式生效，要求成年人每月至少工作 80 小时才能保持医疗保险覆盖。&lt;/p&gt;&lt;p&gt;BREAKING: Medicaid work requirements officially take effect, requiring adults to log at least 80 hours a month to keep their coverage.&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/Polymarket/status/2139043915844231597</guid>
       <pubDate>Fri, 01 Jan 2027 16:59:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>2027 年，卡斯特罗有 19% 的机会成为马杜罗政权。 https://polymarket.com/r/NKuqnjs</title>
-      <link>https://x.com/Polymarket/status/2139038450485715013</link>
-      <description>&lt;p&gt;2027 年，卡斯特罗有 19% 的机会成为马杜罗政权。&lt;br/&gt;&lt;br/&gt;https://polymarket.com/r/NKuqnjs&lt;/p&gt;&lt;p&gt;19% chance Castro is Maduro’d in 2027.&lt;br/&gt;&lt;br/&gt;https://polymarket.com/r/NKuqnjs&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;2027 年，卡斯特罗有 19% 的机会成为马杜罗政权。&lt;br/&gt;&lt;br/&gt;https://polymarket.com/r/NKuqnjs&lt;/p&gt;&lt;p&gt;19% chance Castro is Maduro’d in 2027.&lt;br/&gt;&lt;br/&gt;https://polymarket.com/r/NKuqnjs&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/Polymarket/status/2139038450485715013</guid>
-      <pubDate>Fri, 01 Jan 2027 16:38:02 +0000</pubDate>
     </item>
   </channel>
 </rss>
