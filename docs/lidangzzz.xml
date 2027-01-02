@@ -6,7 +6,15 @@
     <description>Posts from x.com/lidangzzz</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 02 Jan 2027 10:03:27 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 11:12:34 +0000</lastBuildDate>
+    <item>
+      <title>有没有非常热爱并支持毛泽东的朋友，你们在评论区报道一下，我一会儿挨个回关你们</title>
+      <link>https://x.com/lidangzzz/status/2139318933333172454</link>
+      <description>&lt;p&gt;有没有非常热爱并支持毛泽东的朋友，你们在评论区报道一下，我一会儿挨个回关你们&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;有没有非常热爱并支持毛泽东的朋友，你们在评论区报道一下，我一会儿挨个回关你们&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/lidangzzz/status/2139318933333172454</guid>
+      <pubDate>Sat, 02 Jan 2027 11:12:34 +0000</pubDate>
+    </item>
     <item>
       <title>我实话实说，许艺馨的死，很大程度上来自于她的原生家庭和生物爹。 中国一大类独生女</title>
       <link>https://x.com/lidangzzz/status/2139301538900177353</link>
@@ -938,14 +946,6 @@
       <content:encoded>&lt;p&gt;诶，云朵！&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/lidangzzz/status/2136966851213369384</guid>
       <pubDate>Sat, 26 Dec 2026 23:26:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>FLTC是一个恶魔，所有人必须禁用这个东西，它比原子弹和生化武器对人类的威胁更大</title>
-      <link>https://x.com/lidangzzz/status/2136921304120848796</link>
-      <description>&lt;p&gt;FLTC是一个恶魔，所有人必须禁用这个东西，它比原子弹和生化武器对人类的威胁更大&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;FLTC是一个恶魔，所有人必须禁用这个东西，它比原子弹和生化武器对人类的威胁更大&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/lidangzzz/status/2136921304120848796</guid>
-      <pubDate>Sat, 26 Dec 2026 20:25:15 +0000</pubDate>
     </item>
   </channel>
 </rss>
