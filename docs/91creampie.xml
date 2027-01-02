@@ -6,7 +6,17 @@
     <description>Posts from x.com/91creampie</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 31 Dec 2026 22:01:03 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 03:19:00 +0000</lastBuildDate>
+    <item>
+      <title>RT @geekbb: 才发现 Grok Bot 原生支持接 Tailscale 了，不用在云端 Bot 电脑上装任何客户端，也不</title>
+      <link>https://x.com/geekbb/status/2138837365456076954</link>
+      <description>&lt;p&gt;才发现 Grok Bot 原生支持接 Tailscale 了，不用在云端 Bot 电脑上装任何客户端，也不用把内网服务暴露到公网。&lt;br/&gt;&lt;br/&gt;管理员连一次公司 tailnet，成员用自己的 Tailscale 账号登录就行，权限跟着本人走。连上之后 MCP 和 Bot 电脑都能走 MagicDNS 域名访问内网的 Web、SSH 和数据库，设备带 custom:grokbot 属性，可以在 Tailscale ACL 里单独限权或随时吊销。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha6eTN-bAAA3eFU.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;才发现 Grok Bot 原生支持接 Tailscale 了，不用在云端 Bot 电脑上装任何客户端，也不用把内网服务暴露到公网。&lt;br/&gt;&lt;br/&gt;管理员连一次公司 tailnet，成员用自己的 Tailscale 账号登录就行，权限跟着本人走。连上之后 MCP 和 Bot 电脑都能走 MagicDNS 域名访问内网的 Web、SSH 和数据库，设备带 custom:grokbot 属性，可以在 Tailscale ACL 里单独限权或随时吊销。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/Ha6eTN-bAAA3eFU.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/geekbb/status/2138837365456076954</guid>
+      <pubDate>Fri, 01 Jan 2027 03:19:00 +0000</pubDate>
+    </item>
     <item>
       <title>RT @Fiscal_ai: 过去十年中 20 家最大的股票食人者。 平均总回报率：+250%</title>
       <link>https://x.com/Fiscal_ai/status/2138757350794363039</link>
