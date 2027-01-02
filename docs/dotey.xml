@@ -6,7 +6,33 @@
     <description>Posts from x.com/dotey</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 02 Jan 2027 04:43:15 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 05:51:50 +0000</lastBuildDate>
+    <item>
+      <title>如果你想做出这样的小红书风格读书卡，不一定要用 nano banana 这样的画图模型，其实</title>
+      <link>https://x.com/dotey/status/2139238218117587304</link>
+      <description>&lt;p&gt;如果你想做出这样的小红书风格读书卡，不一定要用 nano banana 这样的画图模型，其实用 Claude、Gemini、GPT 这样的大语言模型就可以画出来，其中的插图完全可以用 SVG 替代。&lt;br/&gt;&lt;br/&gt;可以试试 Open Artifacts 的小红书读书卡模板，安装好 Open Artifacts 插件后，使用提示词：&lt;br/&gt;&lt;br/&gt;Use the Open Artifacts template “Knowledge &amp;amp; book cards for Xiaohongshu” (open-artifacts://type/xhs-book-cards@open-artifacts).&lt;br/&gt;My request: [Book name or URL or Content or Topic...]&lt;br/&gt;&lt;br/&gt;示例：&lt;br/&gt;https://openartifacts.net/a/mupt4cqv8dsg7u3vurts&lt;br/&gt;&lt;br/&gt;Open Artifacts：https://github.com/openartifactsai/open-artifacts&lt;br/&gt;&lt;br/&gt;模板地址：https://open-artifacts.ai/templates/xhs-book-cards/&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/HbAZjlfXkAAJbkt.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/HbAZnerXMAAWaAv.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/HbAZwSEXkAAqiMM.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/dotey/status/2137684072419696924"&gt;@dotey&lt;/a&gt;&lt;/p&gt;&lt;p&gt;如果你更喜欢看文字版的播客视频摘要，可以试试用 Open Artifacts 的播客精华摘要模板，安装 Open Artifacts 插件后，输入下面的提示词，把占位符的内容替换为 YouTube URL 就可以，配合 Antigravity + Gemini Neon 效果最佳。&lt;br/&gt;&lt;br/&gt;默认会生成一份精华摘要和一份精华文稿，前者是总结，后者是完整全文。&lt;br/&gt;&lt;br/&gt;会自动对视频内容截图放在正文中，尤其是 Slides，基本都会抓下来，还可以配合着画一些信息图。&lt;br/&gt;&lt;br/&gt;参考提示词：&lt;br/&gt;/open-artifacts podcast-digest@open-artifacts 【Video URL, subtitle or transcript】 Output language: Simplified Chinese&lt;br/&gt;&lt;br/&gt;Open Artifacts 插件：https://github.com/openartifactsai/open-artifacts&lt;br/&gt;示例文档：https://openartifacts.net/a/uj2w7yixx8j8oax53vf4#c0f1beb6-5acb&lt;/p&gt;&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/HaqSZ_AWcAAn235.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/HaqSwZyW4AEYybT.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/HaqTAgjWUAAxV5l.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/HaqUMy8XQAA69TI.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;如果你想做出这样的小红书风格读书卡，不一定要用 nano banana 这样的画图模型，其实用 Claude、Gemini、GPT 这样的大语言模型就可以画出来，其中的插图完全可以用 SVG 替代。&lt;br/&gt;&lt;br/&gt;可以试试 Open Artifacts 的小红书读书卡模板，安装好 Open Artifacts 插件后，使用提示词：&lt;br/&gt;&lt;br/&gt;Use the Open Artifacts template “Knowledge &amp;amp; book cards for Xiaohongshu” (open-artifacts://type/xhs-book-cards@open-artifacts).&lt;br/&gt;My request: [Book name or URL or Content or Topic...]&lt;br/&gt;&lt;br/&gt;示例：&lt;br/&gt;https://openartifacts.net/a/mupt4cqv8dsg7u3vurts&lt;br/&gt;&lt;br/&gt;Open Artifacts：https://github.com/openartifactsai/open-artifacts&lt;br/&gt;&lt;br/&gt;模板地址：https://open-artifacts.ai/templates/xhs-book-cards/&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/HbAZjlfXkAAJbkt.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/HbAZnerXMAAWaAv.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/HbAZwSEXkAAqiMM.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/dotey/status/2137684072419696924"&gt;@dotey&lt;/a&gt;&lt;/p&gt;&lt;p&gt;如果你更喜欢看文字版的播客视频摘要，可以试试用 Open Artifacts 的播客精华摘要模板，安装 Open Artifacts 插件后，输入下面的提示词，把占位符的内容替换为 YouTube URL 就可以，配合 Antigravity + Gemini Neon 效果最佳。&lt;br/&gt;&lt;br/&gt;默认会生成一份精华摘要和一份精华文稿，前者是总结，后者是完整全文。&lt;br/&gt;&lt;br/&gt;会自动对视频内容截图放在正文中，尤其是 Slides，基本都会抓下来，还可以配合着画一些信息图。&lt;br/&gt;&lt;br/&gt;参考提示词：&lt;br/&gt;/open-artifacts podcast-digest@open-artifacts 【Video URL, subtitle or transcript】 Output language: Simplified Chinese&lt;br/&gt;&lt;br/&gt;Open Artifacts 插件：https://github.com/openartifactsai/open-artifacts&lt;br/&gt;示例文档：https://openartifacts.net/a/uj2w7yixx8j8oax53vf4#c0f1beb6-5acb&lt;/p&gt;&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/HaqSZ_AWcAAn235.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/HaqSwZyW4AEYybT.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/HaqTAgjWUAAxV5l.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/media/HaqUMy8XQAA69TI.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/dotey/status/2139238218117587304</guid>
+      <pubDate>Sat, 02 Jan 2027 05:51:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>RT @suwakopro: 这个领域的发展真的好快 DiT模型就应该作为一个renderer，让LLM去约束它</title>
+      <link>https://x.com/suwakopro/status/2139232175656718608</link>
+      <description>&lt;p&gt;这个领域的发展真的好快&lt;br/&gt;DiT模型就应该作为一个renderer，让LLM去约束它&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/xiynfi1520580/status/2139216601249374623"&gt;@xiynfi1520580&lt;/a&gt;&lt;/p&gt;&lt;p&gt;[1/6]&lt;br/&gt;&lt;br/&gt;人们认为编码代理+3D模拟器将取代视频扩散。&lt;br/&gt;&lt;br/&gt;他们将引擎与渲染器混合在一起。&lt;br/&gt;&lt;br/&gt;代码可以表达因果关系、几何结构和状态转换，而无需重型 3D 物理引擎来确定对象移动的位置。&lt;br/&gt;&lt;br/&gt;视频扩散绘制最终像素；它是最便宜的真实感渲染器。&lt;br/&gt;&lt;br/&gt;将代码引入因果关系：用于更好的视频传播和世界建模的语言模型程序 &lt;br/&gt;&lt;br/&gt;法学硕士编写 Python 来计算像素空间草稿，并使用冻结视频模型渲染最终视频。&lt;br/&gt;&lt;br/&gt;No 3D reconstruction.没有物理引擎。无需微调。 No latent-space editing.&lt;br/&gt;&lt;br/&gt;项目站点：https://code-as-causality.github.io/&lt;/p&gt;&lt;p&gt;[1/6]&lt;br/&gt;&lt;br/&gt;People think coding agents + 3D simulators will replace video diffusion.&lt;br/&gt;&lt;br/&gt;They are mixing up the engine with the renderer.&lt;br/&gt;&lt;br/&gt;Code can express causality, geometry, and state transitions without a heavy 3D physics engine to determine where objects move.&lt;br/&gt;&lt;br/&gt;Video diffusion paints the final pixels; it&amp;#x27;s the cheapest photorealistic renderer.&lt;br/&gt;&lt;br/&gt;Introducing Code as Causality: Language Model Programs for Better Video Diffusion and World Modeling &lt;br/&gt;&lt;br/&gt;An LLM writes Python to compute a pixel-space draft, and a frozen video model renders the final video.&lt;br/&gt;&lt;br/&gt;No 3D reconstruction. No physics engine. No fine-tuning. No latent-space editing.&lt;br/&gt;&lt;br/&gt;Project site: https://code-as-causality.github.io/&lt;/p&gt;&lt;p&gt;&lt;a href="https://x.com/xiynfi1520580/status/2139216601249374623"&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/amplify_video_thumb/2139212425140305920/img/_i0EqgyuEPc3dqcj.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;br/&gt;▶ 播放视频&lt;/a&gt;&lt;/p&gt;&lt;/blockquote&gt;</description>
+      <content:encoded>&lt;p&gt;这个领域的发展真的好快&lt;br/&gt;DiT模型就应该作为一个renderer，让LLM去约束它&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/xiynfi1520580/status/2139216601249374623"&gt;@xiynfi1520580&lt;/a&gt;&lt;/p&gt;&lt;p&gt;[1/6]&lt;br/&gt;&lt;br/&gt;人们认为编码代理+3D模拟器将取代视频扩散。&lt;br/&gt;&lt;br/&gt;他们将引擎与渲染器混合在一起。&lt;br/&gt;&lt;br/&gt;代码可以表达因果关系、几何结构和状态转换，而无需重型 3D 物理引擎来确定对象移动的位置。&lt;br/&gt;&lt;br/&gt;视频扩散绘制最终像素；它是最便宜的真实感渲染器。&lt;br/&gt;&lt;br/&gt;将代码引入因果关系：用于更好的视频传播和世界建模的语言模型程序 &lt;br/&gt;&lt;br/&gt;法学硕士编写 Python 来计算像素空间草稿，并使用冻结视频模型渲染最终视频。&lt;br/&gt;&lt;br/&gt;No 3D reconstruction.没有物理引擎。无需微调。 No latent-space editing.&lt;br/&gt;&lt;br/&gt;项目站点：https://code-as-causality.github.io/&lt;/p&gt;&lt;p&gt;[1/6]&lt;br/&gt;&lt;br/&gt;People think coding agents + 3D simulators will replace video diffusion.&lt;br/&gt;&lt;br/&gt;They are mixing up the engine with the renderer.&lt;br/&gt;&lt;br/&gt;Code can express causality, geometry, and state transitions without a heavy 3D physics engine to determine where objects move.&lt;br/&gt;&lt;br/&gt;Video diffusion paints the final pixels; it&amp;#x27;s the cheapest photorealistic renderer.&lt;br/&gt;&lt;br/&gt;Introducing Code as Causality: Language Model Programs for Better Video Diffusion and World Modeling &lt;br/&gt;&lt;br/&gt;An LLM writes Python to compute a pixel-space draft, and a frozen video model renders the final video.&lt;br/&gt;&lt;br/&gt;No 3D reconstruction. No physics engine. No fine-tuning. No latent-space editing.&lt;br/&gt;&lt;br/&gt;Project site: https://code-as-causality.github.io/&lt;/p&gt;&lt;p&gt;&lt;a href="https://x.com/xiynfi1520580/status/2139216601249374623"&gt;&lt;img src="https://i0.wp.com/pbs.twimg.com/amplify_video_thumb/2139212425140305920/img/_i0EqgyuEPc3dqcj.jpg?w=1000&amp;amp;ssl=1" style="max-width:100%;height:auto;" /&gt;&lt;br/&gt;▶ 播放视频&lt;/a&gt;&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
+      <guid isPermaLink="false">https://x.com/suwakopro/status/2139232175656718608</guid>
+      <pubDate>Sat, 02 Jan 2027 05:27:50 +0000</pubDate>
+    </item>
     <item>
       <title>看起来Grok 5 真的有点东西👍</title>
       <link>https://x.com/dotey/status/2139220957084762411</link>
@@ -982,26 +1008,6 @@
       <content:encoded>&lt;p&gt;https://x.com/i/article/2135465241186033664&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://x.com/dotey/status/2135466692025163854</guid>
       <pubDate>Tue, 22 Dec 2026 20:05:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>项目地址：https://x.com/DanielZambrini/status/2135395561293357091?a=tQTFS0xMq7T9</title>
-      <link>https://x.com/dotey/status/2135452751136280760</link>
-      <description>&lt;p&gt;项目地址：https://x.com/DanielZambrini/status/2135395561293357091?a=tQTFS0xMq7T9vfpKkZo&amp;amp;s=20&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/DanielZambrini/status/2135395561293357091"&gt;@DanielZambrini&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Repo: &lt;br/&gt;https://github.com/Zambrini/squirrel-view-opus-5-6&lt;/p&gt;&lt;/blockquote&gt;</description>
-      <content:encoded>&lt;p&gt;项目地址：https://x.com/DanielZambrini/status/2135395561293357091?a=tQTFS0xMq7T9vfpKkZo&amp;amp;s=20&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;&lt;a href="https://x.com/DanielZambrini/status/2135395561293357091"&gt;@DanielZambrini&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Repo: &lt;br/&gt;https://github.com/Zambrini/squirrel-view-opus-5-6&lt;/p&gt;&lt;/blockquote&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/dotey/status/2135452751136280760</guid>
-      <pubDate>Tue, 22 Dec 2026 19:09:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>电影《塞尔达传说》 要来了， 4 月底上映</title>
-      <link>https://x.com/dotey/status/2135443744858226765</link>
-      <description>&lt;p&gt;电影《塞尔达传说》 要来了， 4 月底上映&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaJkoVma4AAfJrg.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;电影《塞尔达传说》 要来了， 4 月底上映&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaJkoVma4AAfJrg.jpg" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://x.com/dotey/status/2135443744858226765</guid>
-      <pubDate>Tue, 22 Dec 2026 18:33:58 +0000</pubDate>
     </item>
   </channel>
 </rss>
